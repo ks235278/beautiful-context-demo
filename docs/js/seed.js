@@ -1116,7 +1116,7 @@
       summary: 'イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。'
     },
     xGinga: {
-      title: '宮沢賢治『銀河鉄道の夜』', type: '小説', year: '1934', creator: '宮沢賢治',
+      title: '宮沢賢治『銀河鉄道の夜』', type: '書籍', year: '1934', creator: '宮沢賢治',
       slug: 'night-on-the-galactic-railroad', order: 158, image: 'img/works/night-on-the-galactic-railroad.jpg',
       credit: '新潮文庫『新編 銀河鉄道の夜』（1989）の表紙／© 権利者／出典 Apple Books',
       creditUrl: 'https://books.apple.com/jp/book/id828440706',
