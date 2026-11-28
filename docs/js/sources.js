@@ -4958,5 +4958,375 @@ window.BC_SOURCES = {
    "url": "https://ciatr.jp/topics/339802",
    "primary": false
   }
+ ],
+ "rms-titanic--night-on-the-galactic-railroad": [
+  {
+   "title": "銀河鉄道の夜",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C",
+   "primary": false
+  },
+  {
+   "title": "Nearer, My God, to Thee",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee",
+   "primary": false
+  }
+ ],
+ "hosono-haruomi--night-on-the-galactic-railroad": [
+  {
+   "title": "銀河鉄道の夜",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C",
+   "primary": false
+  },
+  {
+   "title": "細野晴臣",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3",
+   "primary": false
+  }
+ ],
+ "der-zauberberg--the-wind-rises": [
+  {
+   "title": "風立ちぬ (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "The Wind Rises",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+   "primary": false
+  },
+  {
+   "title": "The Magic Mountain",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Magic_Mountain",
+   "primary": false
+  }
+ ],
+ "matsuda-seiko--the-wind-rises": [
+  {
+   "title": "風立ちぬ (松田聖子の曲)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(%E6%9D%BE%E7%94%B0%E8%81%96%E5%AD%90%E3%81%AE%E6%9B%B2)",
+   "primary": false
+  },
+  {
+   "title": "風立ちぬ (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
+ ],
+ "t-e-lawrence--george-bernard-shaw": [
+  {
+   "title": "T. E. Lawrence",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+   "primary": false
+  },
+  {
+   "title": "トーマス・エドワード・ロレンス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%AD%E3%83%AC%E3%83%B3%E3%82%B9",
+   "primary": false
+  }
+ ],
+ "john-galsworthy--joseph-conrad": [
+  {
+   "title": "John Galsworthy",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/John_Galsworthy",
+   "primary": false
+  },
+  {
+   "title": "Joseph Conrad",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+   "primary": false
+  }
+ ],
+ "rudyard-kipling--t-s-eliot": [
+  {
+   "title": "A Choice of Kipling's Verse",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/A_Choice_of_Kipling%27s_Verse",
+   "primary": false
+  },
+  {
+   "title": "Rudyard Kipling",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+   "primary": false
+  },
+  {
+   "title": "T. S. Eliot",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/T._S._Eliot",
+   "primary": false
+  }
+ ],
+ "the-white-mans-burden--shooting-an-elephant": [
+  {
+   "title": "Shooting an Elephant",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Shooting_an_Elephant",
+   "primary": false
+  },
+  {
+   "title": "Rudyard Kipling（George Orwell）",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/rudyard-kipling/",
+   "primary": true
+  }
+ ],
+ "w-b-yeats--ezra-pound": [
+  {
+   "title": "W. B. Yeats",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/W._B._Yeats",
+   "primary": false
+  },
+  {
+   "title": "Ernest Fenollosa",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Ernest_Fenollosa",
+   "primary": false
+  },
+  {
+   "title": "At the Hawk's Well",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/At_the_Hawk%27s_Well",
+   "primary": false
+  }
+ ],
+ "romain-rolland--thomas-mann": [
+  {
+   "title": "Reflections of a Nonpolitical Man",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Reflections_of_a_Nonpolitical_Man",
+   "primary": false
+  },
+  {
+   "title": "Romain Rolland – Facts",
+   "site": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/literature/1915/rolland/facts/",
+   "primary": true
+  },
+  {
+   "title": "Thomas Mann – Facts",
+   "site": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/literature/1929/mann/facts/",
+   "primary": true
+  }
+ ],
+ "yakusho-koji--wim-wenders": [
+  {
+   "title": "Perfect Days",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Perfect_Days",
+   "primary": false
+  },
+  {
+   "title": "PERFECT DAYS",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/PERFECT_DAYS",
+   "primary": false
+  }
+ ],
+ "king-lear--anthony-hopkins": [
+  {
+   "title": "King Lear (2018 film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/King_Lear_(2018_film)",
+   "primary": false
+  },
+  {
+   "title": "Anthony Hopkins",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Hopkins",
+   "primary": false
+  }
+ ],
+ "william-shakespeare--natsume-soseki": [
+  {
+   "title": "夏目漱石",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3",
+   "primary": false
+  },
+  {
+   "title": "永日小品（夏目漱石）",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/758_14936.html",
+   "primary": true
+  }
+ ],
+ "hosono-haruomi--shoplifters": [
+  {
+   "title": "万引き家族",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BC%95%E3%81%8D%E5%AE%B6%E6%97%8F",
+   "primary": false
+  },
+  {
+   "title": "細野晴臣",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3",
+   "primary": false
+  }
+ ],
+ "yellow-magic-orchestra--merry-christmas-mr-lawrence": [
+  {
+   "title": "Merry Christmas, Mr. Lawrence",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Merry_Christmas,_Mr._Lawrence",
+   "primary": false
+  },
+  {
+   "title": "イエロー・マジック・オーケストラ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E3%83%BB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9",
+   "primary": false
+  }
+ ],
+ "t-s-eliot--henri-bergson": [
+  {
+   "title": "T. S. Eliot",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/T._S._Eliot",
+   "primary": false
+  },
+  {
+   "title": "Henri Bergson",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Henri_Bergson",
+   "primary": false
+  },
+  {
+   "title": "Henri Bergson – Facts",
+   "site": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/literature/1927/bergson/facts/",
+   "primary": true
+  }
+ ],
+ "henri-bergson--marcel-proust": [
+  {
+   "title": "Henri Bergson",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Henri_Bergson",
+   "primary": false
+  },
+  {
+   "title": "Henri Bergson",
+   "site": "Wikipedia（フランス語版）",
+   "url": "https://fr.wikipedia.org/wiki/Henri_Bergson",
+   "primary": false
+  }
+ ],
+ "anatole-france--marcel-proust": [
+  {
+   "title": "Les Plaisirs et les Jours",
+   "site": "Wikipedia（フランス語版）",
+   "url": "https://fr.wikipedia.org/wiki/Les_Plaisirs_et_les_Jours",
+   "primary": false
+  },
+  {
+   "title": "Anatole France",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Anatole_France",
+   "primary": false
+  }
+ ],
+ "vincent-van-gogh--akira-kurosawas-dreams": [
+  {
+   "title": "Dreams (1990 film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Dreams_(1990_film)",
+   "primary": false
+  },
+  {
+   "title": "夢 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
+ ],
+ "george-bernard-shaw--bob-dylan": [
+  {
+   "title": "George Bernard Shaw",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+   "primary": false
+  },
+  {
+   "title": "Bob Dylan",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Bob_Dylan",
+   "primary": false
+  },
+  {
+   "title": "The only two people to have won an Oscar and a Nobel Prize",
+   "site": "Far Out Magazine",
+   "url": "https://faroutmagazine.co.uk/only-people-won-oscar-and-nobel-prize/",
+   "primary": false
+  }
+ ],
+ "happy-end--lost-in-translation": [
+  {
+   "title": "はっぴいえんど",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%81%A3%E3%81%B4%E3%81%84%E3%81%88%E3%82%93%E3%81%A9",
+   "primary": false
+  },
+  {
+   "title": "Lost in Translation (film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Lost_in_Translation_(film)",
+   "primary": false
+  },
+  {
+   "title": "風街ろまん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E8%A1%97%E3%82%8D%E3%81%BE%E3%82%93",
+   "primary": false
+  }
+ ],
+ "lost-in-translation--francis-ford-coppola": [
+  {
+   "title": "Lost in Translation (film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Lost_in_Translation_(film)",
+   "primary": false
+  },
+  {
+   "title": "Kagemusha",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kagemusha",
+   "primary": false
+  }
+ ],
+ "la-nausee--nobel-literature-laureates": [
+  {
+   "title": "Jean-Paul Sartre",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+   "primary": false
+  },
+  {
+   "title": "Jean-Paul Sartre – Facts",
+   "site": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/literature/1964/sartre/facts/",
+   "primary": true
+  },
+  {
+   "title": "Albert Camus",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+   "primary": false
+  }
  ]
 };

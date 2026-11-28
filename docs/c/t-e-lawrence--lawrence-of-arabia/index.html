@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/the-outsider--t-e-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>英雄は、名前を捨てて兵卒に。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>本人が生前に、止めていた映画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lawrence-of-arabia.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/natsume-soseki--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>漱石はロンドンで、周恩来は東京で書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>百年前の留学生は、神田の街を歩いていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--gyoza-sakaba-kachidoki/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>勝どきの名も、漢陽楼も日露戦争とつながる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/adan--tanaka-isson/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>アダンの海辺は、一村の「閻魔大王への土産」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/adan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>本人が生前に、止めていた映画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lawrence-of-arabia.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/niji-iro-no-trotsky--historie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>どちらの民族にも、属しきれない主人公。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/niji-iro-no-trotsky.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/the-outsider--t-e-lawrence/" aria-label="英雄は、名前を捨てて兵卒に。：コリン・ウィルソン『アウトサイダー』 ＋ T・E・ロレンス"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［名前を捨てた英雄］</span><i class="rt">約40秒</i></small><b>英雄は、名前を捨てて兵卒に。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">T・E・ロレンス</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/t-e-lawrence--george-bernard-shaw/" aria-label="アラビアのロレンスは、ショーを名乗った。：T・E・ロレンス ＋ ジョージ・バーナード・ショー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［借りた名前］</span><i class="rt">約30秒</i></small><b>アラビアのロレンスは、ショーを名乗った。</b><em>T・E・ロレンス ＋ <span class="nb">ジョージ・バーナード・ショー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-outsider--t-e-lawrence/" aria-label="英雄は、名前を捨てて兵卒に。：コリン・ウィルソン『アウトサイダー』 ＋ T・E・ロレンス"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［名前を捨てた英雄］</span><i class="rt">約40秒</i></small><b>英雄は、名前を捨てて兵卒に。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">T・E・ロレンス</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/natsume-soseki--zhou-tokyo-diary/" aria-label="漱石はロンドンで、周恩来は東京で書いた。：夏目漱石 ＋ 周恩来『十九歳の東京日記』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［異国の都の記録］</span><i class="rt">約40秒</i></small><b>漱石はロンドンで、周恩来は東京で書いた。</b><em>夏目漱石 ＋ <span class="nb">周恩来『十九歳の東京日記』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/iwaaki-hitoshi--parasyte/" aria-label="右手に寄生した生き物が人間を問い直す。：岩明均 ＋ 岩明均『寄生獣』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［作者と代表作］</span><i class="rt">約35秒</i></small><b>右手に寄生した生き物が人間を問い直す。</b><em>岩明均 ＋ <span class="nb">岩明均『寄生獣』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/zhou-tokyo-diary/?c=natsume-soseki--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1918年</small>
-              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--parasyte">
+            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1960年</small>
+              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--zhou-tokyo-diary/">
+          <a class="seg" href="c/iwaaki-hitoshi--historie/">
             
-            <small>［若き日の東京］　事実</small>
-            <b><span class="seg-copy">百年前の留学生は、神田の街を歩いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kanyoro/?c=kanyoro--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店・1911年</small>
-              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+            <small>［古代を描く］　作者と作品</small>
+            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/historie/?c=iwaaki-hitoshi--historie">
+            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2003年</small>
+              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
             
-            <small>［勝鬨と留学生］　ハブ</small>
-            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
-            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
+            <small>［二つの民族のあいだで］　似ている</small>
+            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
+            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1990年</small>
+              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/gyoza-sakaba-kachidoki--daiyame/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
             
-            <small>［今夜のだいやめ］　似ている</small>
-            <b><span class="seg-copy">「だいやめ」とは、つまり今夜の一杯だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/daiyame/?c=gyoza-sakaba-kachidoki--daiyame">
-            <span class="st-img"><img src="img/works/daiyame.jpg" alt="芋焼酎『だいやめ DAIYAME』" data-k="daiyame" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>酒</small>
-              <b>芋焼酎『だいやめ DAIYAME』</b><span>鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。</span></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
+            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/daiyame--domaine-tetta/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
             
-            <small>［名前が語る産地］　似ている</small>
-            <b><span class="seg-copy">焼酎の名は晩酌の言葉、ワイナリーの名は地名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/domaine-tetta/?c=daiyame--domaine-tetta">
-            <span class="st-img"><img src="img/works/domaine-tetta.jpg" alt="ドメーヌ・テッタ" data-k="domaine-tetta" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ワイナリー</small>
-              <b>ドメーヌ・テッタ</b><span>岡山県新見市哲多町でぶどうを育て、ワインを造るワイナリー。名前は土地の名から。</span></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
+            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2001年</small>
+              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
+            
+            <small>［争奪戦の新人バンド］　事実</small>
+            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
+            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽</small>
+              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tengoku-film--tengoku-book/">
+            
+            <small>［原作から映画へ］　事実</small>
+            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
+            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1966年</small>
+              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/daiyame--tanqueray-no-ten/">
+          <a class="seg" href="c/tengoku-book--rebellion-ordre-et-morale/">
             
-            <small>［香りで選ぶ蒸留酒］　似ている</small>
-            <b><span class="seg-copy">ライチのような芋焼酎と生の柑橘のジン。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tanqueray-no-ten/?c=daiyame--tanqueray-no-ten">
-            <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>酒</small>
-              <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
+            <small>［天国の島の裏側］　ハブ</small>
+            <b><span class="seg-copy">天国にいちばん近い島は人質事件の島でもある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rebellion-ordre-et-morale/?c=tengoku-book--rebellion-ordre-et-morale">
+            <span class="st-img"><img src="img/works/rebellion-ordre-et-morale.jpg" alt="映画『裏切りの戦場 葬られた誓い』" data-k="rebellion-ordre-et-morale" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2011年</small>
+              <b>映画『裏切りの戦場 葬られた誓い』</b><span>1988年、フランス領ニューカレドニアのウベア島で起きた人質事件を、交渉にあたった国家憲兵隊の特殊部隊の隊長の視点から描いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--nurungji/">
+          <a class="seg" href="c/tengoku-film--harada-tomoyo/">
             
-            <small>［東京の中の隣国］　似ている</small>
-            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
-            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
+            <small>［主演］　作者と作品</small>
+            <b><span class="seg-copy">亡き父の言葉を頼りに、少女は南の島へ向かう。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/harada-tomoyo/?c=tengoku-film--harada-tomoyo">
+            <span class="st-img"><img src="img/works/harada-tomoyo.jpg" alt="原田知世" data-k="harada-tomoyo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1967年</small>
+              <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/sobagome-jiru--grechka/">
+            
+            <small>［そばの実］　ハブ</small>
+            <b><span class="seg-copy">麺にしないそばを、祖谷もロシアも食べる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/grechka/?c=sobagome-jiru--grechka">
+            <span class="st-img"><img src="img/works/grechka.jpg" alt="ロシア「そばの実（グレーチカ）」" data-k="grechka" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>料理</small>
+              <b>ロシア「そばの実（グレーチカ）」</b><span>ロシアで粥（カーシャ）にして食べられる、そばの実。ロシア語ではグレーチカと呼ぶ。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/lorenzos-oil--adrenoleukodystrophy/">
+            
+            <small>［実話の病］　事実</small>
+            <b><span class="seg-copy">息子を救う方法を、両親は自ら探した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/adrenoleukodystrophy/?c=lorenzos-oil--adrenoleukodystrophy">
+            <span class="st-img"><img src="img/works/adrenoleukodystrophy.jpg" alt="副腎白質ジストロフィー（ALD）" data-k="adrenoleukodystrophy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>病気</small>
+              <b>副腎白質ジストロフィー（ALD）</b><span>脳の白質と副腎が侵される遺伝性の病気。主に男の子に発症する。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/zhou-enlai--zhou-tokyo-diary/">
+          <a class="seg" href="c/highest-2-lowest--high-and-low/">
             
-            <small>［書き手と日記］　作者と作品</small>
-            <b><span class="seg-copy">のちの総理は、十九歳で東京にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-enlai/?c=zhou-enlai--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1898年</small>
-              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/minakata-mandala--minakata-toki-letters/">
-            
-            <small>［手紙の中の曼荼羅］　事実</small>
-            <b><span class="seg-copy">その図は、手紙に描かれていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minakata-toki-letters/?c=minakata-mandala--minakata-toki-letters">
-            <span class="st-img"><img src="img/works/minakata-toki-letters.jpg" alt="『南方熊楠 土宜法竜 往復書簡』" data-k="minakata-toki-letters" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1990年</small>
-              <b>『南方熊楠 土宜法竜 往復書簡』</b><span>ロンドンで出会った南方熊楠と、真言宗の僧・土宜法龍が交わした手紙をまとめたもの。二人は仏教と科学をめぐって長い議論を交わした。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/james-j-gibson--affordance/">
-            
-            <small>［名づけた人］　作者と作品</small>
-            <b><span class="seg-copy">椅子は「座る」ことを差し出している。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/james-j-gibson/?c=james-j-gibson--affordance">
-            <span class="st-img"><img src="img/works/james-j-gibson.jpg" alt="ジェームズ・J・ギブソン" data-k="james-j-gibson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1904年</small>
-              <b>ジェームズ・J・ギブソン</b><span>アメリカの知覚心理学者。環境が動物に差し出す行為の可能性を「アフォーダンス」と名づけた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/think-different--uniqlock/">
-            
-            <small>［時代を刻んだ広告］　似ている</small>
-            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
-            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>CM・2007年</small>
-              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/peter-handke--nobel-literature-laureates/">
-            
-            <small>［2019年の受賞］　事実</small>
-            <b><span class="seg-copy">『天使の詩』の脚本家がノーベル文学賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/peter-handke/?c=peter-handke--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/peter-handke.jpg" alt="ペーター・ハントケ" data-k="peter-handke" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ペーター・ハントケ</b><span>オーストリアの作家・劇作家。『ベルリン・天使の詩』の脚本に加わり、2019年にノーベル文学賞を受賞した。</span></span>
+            <small>［原作から再解釈へ］　事実</small>
+            <b><span class="seg-copy">誘拐劇は、60年後にアメリカへ戻った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
+            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1963年</small>
+              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"本人が生前に、止めていた映画。","alternativeHeadline":"本人が止めた映画","about":[{"@type":"Person","name":"T・E・ロレンス","description":"第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。"},{"@type":"Movie","name":"アラビアのロレンス","description":"T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。","creator":{"@type":"Person","name":"デヴィッド・リーン監督"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:44:00.000Z","dateModified":"2026-11-28T08:44:00.000Z","inLanguage":"ja","articleBody":"T・E・ロレンス本人は、自分が映画になることを望んでいなかった。1934年12月、アレクサンダー・コルダの映画会社は、ロレンスの著作を管理する人々と映画化の契約を結んだ。同じ年、ロレンスは空軍の政務次官フィリップ・サスーンへの手紙で、コルダという映画商人が『アラビアのロレンス』という映画を作ると言っている、と書いている。コルダの企画は実現しないまま、1935年、ロレンスはオートバイの事故で亡くなった。コルダは1959年に権利を製作者サム・スピーゲルに売り、スピーゲルは『知恵の七柱』の映画化権も手に入れた。デヴィッド・リーン監督、ピーター・オトゥール主演の映画は1962年に完成し、アカデミー賞7部門を受けた。本人が嫌った映画が、その名をいちばん広く知らせることになった。","url":"https://beautifulcontext.com/c/t-e-lawrence--lawrence-of-arabia/","citation":[{"@type":"CreativeWork","name":"The Mysterious Origins of Lawrence of Arabia","url":"https://openjournals.uwaterloo.ca/index.php/kinema/article/download/757/604?inline=1","publisher":{"@type":"Organization","name":"Kinema（University of Waterloo）"}},{"@type":"CreativeWork","name":"Lawrence's rude refusal of film epic","url":"https://www.inkl.com/news/lawrence-s-rude-refusal-of-film-epic","publisher":{"@type":"Organization","name":"inkl"}},{"@type":"CreativeWork","name":"Lawrence of Arabia (1962)","url":"https://catalog.afi.com/Catalog/moviedetails/23993","publisher":{"@type":"Organization","name":"AFI Catalog"}}],"image":"https://beautifulcontext.com/img/works/t-e-lawrence.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

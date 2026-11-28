@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="T・S・エリオットの作品ページへ"><div class="art"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="『うつろな人々』The Hollow Menの作品ページへ"><div class="art"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：T・S・エリオット">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="T・S・エリオットの作品ページへ"><div class="art"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="『うつろな人々』The Hollow Menの作品ページへ"><div class="art"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：『うつろな人々』The Hollow Men">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/the-hollow-men--heart-of-darkness/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>詩の冒頭に、小説の一行がある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/t-s-eliot--nobel-literature-laureates/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>『荒地』の詩人は、1948年に受賞した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-grapes-of-wrath--nobel-literature-laureates/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>砂嵐の時代を描く作家はノーベル文学賞を得た。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-grapes-of-wrath.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/interstellar--the-grapes-of-wrath/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>砂嵐の農場から、星の海へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/interstellar.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-grapes-of-wrath.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/rudyard-kipling--t-s-eliot/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>荒地の詩人が、キップリングを選んだ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-hollow-men--heart-of-darkness/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>詩の冒頭に、小説の一行がある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/heart-of-darkness--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>コンゴの川は、ベトナムの川になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/shoplifters--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ジャングルの奥の戦争と東京の片隅の家族。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/t-s-eliot--nobel-literature-laureates/" aria-label="『荒地』の詩人は、1948年に受賞した。：T・S・エリオット ＋ ノーベル文学賞受賞者"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［1948年の受賞］</span><i class="rt">約30秒</i></small><b>『荒地』の詩人は、1948年に受賞した。</b><em>T・S・エリオット ＋ <span class="nb">ノーベル文学賞受賞者</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/cats--t-s-eliot/" aria-label="『荒地』の詩人が、猫の詩も書いていた。：ミュージカル『キャッツ』 ＋ T・S・エリオット"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/cats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［猫の詩集］</span><i class="rt">約45秒</i></small><b>『荒地』の詩人が、猫の詩も書いていた。</b><em>ミュージカル『キャッツ』 ＋ <span class="nb">T・S・エリオット</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/t-s-eliot--the-waste-land/" aria-label="四月は、いちばん残酷な月。：T・S・エリオット ＋ 長編詩『荒地』The Waste Land"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［詩人と作品］</span><i class="rt">約25秒</i></small><b>四月は、いちばん残酷な月。</b><em>T・S・エリオット ＋ <span class="nb">長編詩『荒地』The Waste Land</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rudyard-kipling--t-s-eliot/" aria-label="荒地の詩人が、キップリングを選んだ。：ラドヤード・キップリング ＋ T・S・エリオット"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［詩人が選んだ詩］</span><i class="rt">約30秒</i></small><b>荒地の詩人が、キップリングを選んだ。</b><em>ラドヤード・キップリング ＋ <span class="nb">T・S・エリオット</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/t-s-eliot--henri-bergson/" aria-label="若いエリオットは、ベルクソンを聴いた。：T・S・エリオット ＋ アンリ・ベルクソン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［パリの聴講生］</span><i class="rt">約25秒</i></small><b>若いエリオットは、ベルクソンを聴いた。</b><em>T・S・エリオット ＋ <span class="nb">アンリ・ベルクソン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/t-s-eliot--nobel-literature-laureates/" aria-label="『荒地』の詩人は、1948年に受賞した。：T・S・エリオット ＋ ノーベル文学賞受賞者"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［1948年の受賞］</span><i class="rt">約30秒</i></small><b>『荒地』の詩人は、1948年に受賞した。</b><em>T・S・エリオット ＋ <span class="nb">ノーベル文学賞受賞者</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/t-s-eliot--nobel-literature-laureates/" aria-label="『荒地』の詩人は、1948年に受賞した。：T・S・エリオット ＋ ノーベル文学賞受賞者"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［1948年の受賞］</span><i class="rt">約30秒</i></small><b>『荒地』の詩人は、1948年に受賞した。</b><em>T・S・エリオット ＋ <span class="nb">ノーベル文学賞受賞者</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/the-hollow-men--heart-of-darkness/" aria-label="詩の冒頭に、小説の一行がある。：『うつろな人々』The Hollow Men ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［題辞］</span><i class="rt">約20秒</i></small><b>詩の冒頭に、小説の一行がある。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/nobel-literature-laureates/?c=t-s-eliot--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/nobel-literature-laureates.jpg" alt="ノーベル文学賞受賞者" data-k="nobel-literature-laureates" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1901–年</small>
-              <b>ノーベル文学賞受賞者</b><span>1901年から続くノーベル文学賞を受けた作家たち。</span></span>
+          <a class="fstop" href="w/heart-of-darkness/?c=the-hollow-men--heart-of-darkness">
+            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1899年</small>
+              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-grapes-of-wrath--nobel-literature-laureates/">
+          <a class="seg" href="c/heart-of-darkness--apocalypse-now/">
             
-            <small>［1962年の受賞］　ハブ</small>
-            <b><span class="seg-copy">砂嵐の時代を描く作家はノーベル文学賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-grapes-of-wrath/?c=the-grapes-of-wrath--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/the-grapes-of-wrath.jpg" alt="ジョン・スタインベック『怒りの葡萄』" data-k="the-grapes-of-wrath" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1939年</small>
-              <b>ジョン・スタインベック『怒りの葡萄』</b><span>干ばつと砂嵐、そして差し押さえで土地を追われたオクラホマの農民ジョード一家が、仕事を求めてカリフォルニアへ向かう。ピューリッツァー賞を受けた。</span></span>
+            <small>［川を遡る物語］　事実</small>
+            <b><span class="seg-copy">コンゴの川は、ベトナムの川になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=heart-of-darkness--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--the-grapes-of-wrath/">
+          <a class="seg" href="c/shoplifters--apocalypse-now/">
             
-            <small>［ダストボウル］　事実</small>
-            <b><span class="seg-copy">砂嵐の農場から、星の海へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=interstellar--the-grapes-of-wrath">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
+            <small>［パルム・ドールの系譜］　ハブ</small>
+            <b><span class="seg-copy">ジャングルの奥の戦争と東京の片隅の家族。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=shoplifters--apocalypse-now">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--christopher-nolan/">
+          <a class="seg" href="c/koreeda-hirokazu--shoplifters/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">父と娘の時間のずれを、兄弟で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/christopher-nolan/?c=interstellar--christopher-nolan">
-            <span class="st-img"><img src="img/works/christopher-nolan.jpg" alt="クリストファー・ノーラン" data-k="christopher-nolan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1970年</small>
-              <b>クリストファー・ノーラン</b><span>ロンドン生まれの映画監督。『ダークナイト』『インセプション』『インターステラー』『ダンケルク』『オッペンハイマー』。</span></span>
+            <small>［家族とは何か］　作者と作品</small>
+            <b><span class="seg-copy">日本映画が21年ぶりにパルム・ドールを得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/koreeda-hirokazu/?c=koreeda-hirokazu--shoplifters">
+            <span class="st-img"><img src="img/works/koreeda-hirokazu.jpg" alt="是枝裕和" data-k="koreeda-hirokazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>是枝裕和</b><span>テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/war-of-the-worlds-2005--interstellar/">
+          <a class="seg" href="c/koreeda-hirokazu--nobody-knows/">
             
-            <small>［スピルバーグを経由して］　ハブ</small>
-            <b><span class="seg-copy">守る父を撮った監督は、旅立つ父の企画にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/war-of-the-worlds-2005/?c=war-of-the-worlds-2005--interstellar">
-            <span class="st-img"><img src="img/works/war-of-the-worlds-2005.jpg" alt="スピルバーグ『宇宙戦争』" data-k="war-of-the-worlds-2005" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2005年</small>
-              <b>スピルバーグ『宇宙戦争』</b><span>ウェルズの小説を現代のアメリカに移し、別れた妻のもとで暮らす子どもたちを連れて逃げる父親をトム・クルーズが演じた。</span></span>
+            <small>［見過ごされた子どもたち］　作者と作品</small>
+            <b><span class="seg-copy">14歳が、カンヌで最年少の男優賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobody-knows/?c=koreeda-hirokazu--nobody-knows">
+            <span class="st-img"><img src="img/works/nobody-knows.jpg" alt="是枝裕和『誰も知らない』" data-k="nobody-knows" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2004年</small>
+              <b>是枝裕和『誰も知らない』</b><span>母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/war-of-the-worlds-2005--reacher/">
+          <a class="seg" href="c/nobody-knows--shoplifters/">
             
-            <small>［クルーズを経由して］　ハブ</small>
-            <b><span class="seg-copy">『宇宙戦争』の主演は、リーチャーも演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/reacher/?c=war-of-the-worlds-2005--reacher">
-            <span class="st-img"><img src="img/works/reacher.jpg" alt="『リーチャー 正義のアウトロー』" data-k="reacher" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2022年</small>
-              <b>『リーチャー 正義のアウトロー』</b><span>リー・チャイルドの小説シリーズを原作にしたドラマ。元軍人のジャック・リーチャーが、各地の事件に立ち向かう。</span></span>
+            <small>［誰にも見えない家］　似ている</small>
+            <b><span class="seg-copy">社会の外側で、子どもたちは暮らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=nobody-knows--shoplifters">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-war-of-the-worlds--war-of-the-worlds-2005/">
+          <a class="seg" href="c/hosono-haruomi--shoplifters/">
             
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">異星人の侵略は、父と子の逃避行になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-war-of-the-worlds/?c=the-war-of-the-worlds--war-of-the-worlds-2005">
-            <span class="st-img"><img src="img/works/the-war-of-the-worlds.jpg" alt="H・G・ウェルズ『宇宙戦争』" data-k="the-war-of-the-worlds" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1898年</small>
-              <b>H・G・ウェルズ『宇宙戦争』</b><span>火星人がロンドン近郊に降り立ち、当時最大の植民地帝国だった英国に襲いかかる。侵略SFの古典。</span></span>
+            <small>［家族の音］　事実</small>
+            <b><span class="seg-copy">万引き家族の音楽は、細野晴臣だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--shoplifters">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-planets--the-war-of-the-worlds/">
+          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
-            <small>［火星、戦争をもたらす者］　似ている</small>
-            <b><span class="seg-copy">組曲の最初の星は、戦争の神だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-planets/?c=the-planets--the-war-of-the-worlds">
-            <span class="st-img"><img src="img/works/the-planets.jpg" alt="ホルスト『惑星』" data-k="the-planets" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1918年</small>
-              <b>ホルスト『惑星』</b><span>火星・金星・水星・木星・土星・天王星・海王星の七つの楽章からなる管弦楽組曲。「木星」の旋律は、のちに英国の愛国歌「我は汝に誓う、我が祖国よ」になった。</span></span>
+            <small>［祖父の手紙］　事実</small>
+            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--spaceship-earth/">
+          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
             
-            <small>［地球という船］　似ている</small>
-            <b><span class="seg-copy">人類は、船を乗り換えられるか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/spaceship-earth/?c=interstellar--spaceship-earth">
-            <span class="st-img"><img src="img/works/spaceship-earth.jpg" alt="バックミンスター・フラー『宇宙船地球号 操縦マニュアル』" data-k="spaceship-earth" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1969年</small>
-              <b>バックミンスター・フラー『宇宙船地球号 操縦マニュアル』</b><span>地球を、限られた資源で航行する一隻の宇宙船にたとえ、人類はその操縦のしかたを学ばねばならないと説いた。</span></span>
+            <small>［二等船室の日本人］　事実</small>
+            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/encyclopedia-titanica/?c=encyclopedia-titanica--hosono-masabumi">
+            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ウェブサイト・1996年</small>
+              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/buckminster-fuller--spaceship-earth/">
+          <a class="seg" href="c/rms-titanic--encyclopedia-titanica/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">地球には、操縦マニュアルがない。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/buckminster-fuller/?c=buckminster-fuller--spaceship-earth">
-            <span class="st-img"><img src="img/works/buckminster-fuller.jpg" alt="バックミンスター・フラー" data-k="buckminster-fuller" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1895年</small>
-              <b>バックミンスター・フラー</b><span>ジオデシック・ドームで知られるアメリカの思想家・建築家。「宇宙船地球号」という言葉を広めた。</span></span>
+            <small>［全員にページを］　事実</small>
+            <b><span class="seg-copy">乗っていた全員に、一人一ページ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--encyclopedia-titanica">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/buckminster-fuller--think-different/">
+          <a class="seg" href="c/titanic-1997--rms-titanic/">
             
-            <small>［クレイジーな人たち］　事実</small>
-            <b><span class="seg-copy">世界を変えられると本気で信じる一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/think-different/?c=buckminster-fuller--think-different">
-            <span class="st-img"><img src="img/works/think-different.jpg" alt="アップル「Think Different」" data-k="think-different" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>広告・1997年</small>
-              <b>アップル「Think Different」</b><span>1997年にアップルが始めた広告キャンペーン。アインシュタイン、ガンディー、ピカソら、世界を変えた「クレイジーな人たち」への賛辞を掲げた。</span></span>
+            <small>［本物の船を撮る］　事実</small>
+            <b><span class="seg-copy">冒頭の沈没船は、海の底で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--rms-titanic">
+            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1997年</small>
+              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/nineteen-eighty-four--think-different/">
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
             
-            <small>［1984年は『1984年』のようにはならない］　ハブ</small>
-            <b><span class="seg-copy">ビッグ・ブラザーを、ハンマーが打ち砕いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nineteen-eighty-four/?c=nineteen-eighty-four--think-different">
-            <span class="st-img"><img src="img/works/nineteen-eighty-four.jpg" alt="ジョージ・オーウェル『1984年』" data-k="nineteen-eighty-four" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1949年</small>
-              <b>ジョージ・オーウェル『1984年』</b><span>「ビッグ・ブラザー」がすべてを監視する全体主義国家オセアニアで、真理省に勤めるウィンストンが体制に疑いを抱く。</span></span>
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"爆発ではなく、すすり泣きで。","alternativeHeadline":"詩人と作品","about":[{"@type":"Person","name":"T・S・エリオット","description":"アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。"},{"@type":"CreativeWork","name":"うつろな人々","description":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:10:00.000Z","dateModified":"2026-09-30T06:10:00.000Z","inLanguage":"ja","articleBody":"世界は派手には終わらない、とこの詩は言う。『うつろな人々』（1925）は、「わたしたちはうつろな人間」と始まり、「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる。中身を失った人々の姿を描いたこの詩は、のちに映画『地獄の黙示録』（1979）や小説『Children of the Dust』（1985）でも引用された。","url":"https://beautifulcontext.com/c/t-s-eliot--the-hollow-men/","citation":[{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikisource.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikisource"}},{"@type":"CreativeWork","name":"The Hollow Men by T. S. Eliot","url":"https://poets.org/poem/hollow-men","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikipedia.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/t-s-eliot.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

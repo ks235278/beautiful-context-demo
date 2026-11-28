@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/david-bowie--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ロックスターは、捕虜の少佐になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ボウイ「ヒーローズ」をガブリエルが歌い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/peter-gabriel.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/youssou-ndour--peter-gabriel/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>セネガルの声が、英国の曲の最後を歌う。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/youssou-ndour.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/peter-gabriel.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>捕虜の記憶が、一つの映画になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-seed-and-the-sower.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/david-bowie--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ロックスターは、捕虜の少佐になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ボウイ「ヒーローズ」をガブリエルが歌い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/peter-gabriel.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/youssou-ndour--peter-gabriel/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>セネガルの声が、英国の曲の最後を歌う。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/youssou-ndour.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/peter-gabriel.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>捕虜の記憶が、一つの映画になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-seed-and-the-sower.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-haruomi--happy-end/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ロックを、日本語で歌った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -286,122 +286,122 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
+          <a class="seg" href="c/hosono-haruomi--happy-end/">
             
-            <small>［作者と代表作］　作者と作品</small>
-            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--parasyte">
-            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1960年</small>
-              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
+            <small>［日本語のロック］　作者と作品</small>
+            <b><span class="seg-copy">ロックを、日本語で歌った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=hosono-haruomi--happy-end">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--historie/">
+          <a class="seg" href="c/happy-end--matsuda-seiko/">
             
-            <small>［古代を描く］　作者と作品</small>
-            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/historie/?c=iwaaki-hitoshi--historie">
-            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2003年</small>
-              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
+            <small>［ガラスの林檎］　事実</small>
+            <b><span class="seg-copy">アイドルの名曲を、元バンド仲間が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/matsuda-seiko/?c=happy-end--matsuda-seiko">
+            <span class="st-img"><img src="img/works/matsuda-seiko.jpg" alt="松田聖子" data-k="matsuda-seiko" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>松田聖子</b><span>1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
+          <a class="seg" href="c/matsuda-seiko--the-wind-rises/">
             
-            <small>［二つの民族のあいだで］　似ている</small>
-            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
-            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1990年</small>
-              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
+            <small>［もう一つの風立ちぬ］　ハブ</small>
+            <b><span class="seg-copy">聖子とジブリが、同じ小説の題を借りた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=matsuda-seiko--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
-            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
-            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2001年</small>
-              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
-            
-            <small>［争奪戦の新人バンド］　事実</small>
-            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
-            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/tengoku-film--tengoku-book/">
-            
-            <small>［原作から映画へ］　事実</small>
-            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
-            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1966年</small>
-              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/tengoku-book--rebellion-ordre-et-morale/">
+          <a class="seg" href="c/romain-rolland--thomas-mann/">
             
-            <small>［天国の島の裏側］　ハブ</small>
-            <b><span class="seg-copy">天国にいちばん近い島は人質事件の島でもある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rebellion-ordre-et-morale/?c=tengoku-book--rebellion-ordre-et-morale">
-            <span class="st-img"><img src="img/works/rebellion-ordre-et-morale.jpg" alt="映画『裏切りの戦場 葬られた誓い』" data-k="rebellion-ordre-et-morale" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2011年</small>
-              <b>映画『裏切りの戦場 葬られた誓い』</b><span>1988年、フランス領ニューカレドニアのウベア島で起きた人質事件を、交渉にあたった国家憲兵隊の特殊部隊の隊長の視点から描いた。</span></span>
+            <small>［戦争をめぐる論争］　事実</small>
+            <b><span class="seg-copy">ロランの非難に、マンは一冊で答えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/romain-rolland/?c=romain-rolland--thomas-mann">
+            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/tengoku-film--harada-tomoyo/">
+          <a class="seg" href="c/rabindranath-tagore--romain-rolland/">
             
-            <small>［主演］　作者と作品</small>
-            <b><span class="seg-copy">亡き父の言葉を頼りに、少女は南の島へ向かう。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/harada-tomoyo/?c=tengoku-film--harada-tomoyo">
-            <span class="st-img"><img src="img/works/harada-tomoyo.jpg" alt="原田知世" data-k="harada-tomoyo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1967年</small>
-              <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
+            <small>［一通の手紙から］　事実</small>
+            <b><span class="seg-copy">一通の手紙が、東西の友をつくった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--romain-rolland">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/sobagome-jiru--grechka/">
+          
+          <a class="seg" href="c/happy-end--lost-in-translation/">
             
-            <small>［そばの実］　ハブ</small>
-            <b><span class="seg-copy">麺にしないそばを、祖谷もロシアも食べる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/grechka/?c=sobagome-jiru--grechka">
-            <span class="st-img"><img src="img/works/grechka.jpg" alt="ロシア「そばの実（グレーチカ）」" data-k="grechka" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>料理</small>
-              <b>ロシア「そばの実（グレーチカ）」</b><span>ロシアで粥（カーシャ）にして食べられる、そばの実。ロシア語ではグレーチカと呼ぶ。</span></span>
+            <small>［東京の夜の歌］　事実</small>
+            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lost-in-translation/?c=happy-end--lost-in-translation">
+            <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2003年</small>
+              <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/lost-in-translation--francis-ford-coppola/">
+            
+            <small>［ウイスキーの広告］　事実</small>
+            <b><span class="seg-copy">父と黒澤のCMが、娘の映画の設定に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/francis-ford-coppola/?c=lost-in-translation--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1939年</small>
+              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
+            
+            <small>［黒澤明を経由して］　ハブ</small>
+            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
+            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1963年</small>
+              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ボウイ「ヒーローズ」をガブリエルが歌い直す。","alternativeHeadline":"「ヒーローズ」","about":[{"@type":"Person","name":"ピーター・ガブリエル","description":"ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。"},{"@type":"Person","name":"デヴィッド・ボウイ","description":"「スペイス・オディティ」「ヒーローズ」の音楽家。俳優としても、大島渚監督『戦場のメリークリスマス』でセリアズ少佐を演じた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T03:50:00.000Z","dateModified":"2026-09-14T03:50:00.000Z","inLanguage":"ja","articleBody":"ハブは一曲の歌。デヴィッド・ボウイの「ヒーローズ」（1977）は、ベルリンの壁のそばで逢う恋人たちを歌った曲である。ピーター・ガブリエルは2010年のアルバム『スクラッチ・マイ・バック』で、この曲をオーケストラだけの伴奏で歌い直した。二人の音楽家が、一曲の歌を通じて向き合っている。","url":"https://beautifulcontext.com/c/peter-gabriel--david-bowie/","citation":[{"@type":"CreativeWork","name":"Scratch My Back - PeterGabriel.com","url":"https://petergabriel.com/release/scratch-my-back/","publisher":{"@type":"Organization","name":"PeterGabriel.com"}},{"@type":"CreativeWork","name":"\"Heroes\" — David Bowie","url":"https://www.davidbowie.com/heroes","publisher":{"@type":"Organization","name":"David Bowie 公式サイト"}},{"@type":"CreativeWork","name":"Scratch My Back","url":"https://en.wikipedia.org/wiki/Scratch_My_Back","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/peter-gabriel.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

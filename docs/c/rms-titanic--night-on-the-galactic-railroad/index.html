@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<!-- 表紙のロゴは「画面」の真ん中に置く（ページの枠ではなく）。iOS 26 のホーム画面から開くと、ページの枠が
+     画面より下で短くなり、枠の真ん中では起動画面のマークより上にずれる。画面の高さを最初の一コマより前に渡す -->
+<script>
+document.documentElement.style.setProperty('--sh', (screen.height || innerHeight) + 'px');
+/* 見えないところで読み直したあと（新しい版への入れ替え）は、離れたときの画面のまま。灯る演出はしない */
+try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classList.add('resume'); } catch (e) {}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>タイタニック号 ＋ 宮沢賢治『銀河鉄道の夜』｜Beautiful Context</title>
+<meta name="description" content="銀河鉄道に乗ってきた、沈んだ船の姉弟。 タイタニック号 と 宮沢賢治『銀河鉄道の夜』。宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフ…">
+<meta name="theme-color" content="#071a30">
+<link rel="canonical" href="https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/">
+<meta property="og:site_name" content="Beautiful Context">
+<meta property="og:title" content="タイタニック号 ＋ 宮沢賢治『銀河鉄道の夜』｜Beautiful Context">
+<meta property="og:description" content="銀河鉄道に乗ってきた、沈んだ船の姉弟。 タイタニック号 と 宮沢賢治『銀河鉄道の夜』。宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフ…">
+<meta property="og:image" content="https://beautifulcontext.com/img/works/rms-titanic.jpg">
+<meta name="twitter:card" content="summary">
+<!-- ホーム画面から開くとき、読み込みのあいだに出る起動画面。表紙の最初の一コマ（墨の山の絵とロゴ）と同じ絵
+     （端末ごとの大きさ。iOS は PNG を求める。表紙をその大きさで写したもの。≡ は写さない：表紙では少しあとに出る） -->
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/440x956@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/402x874@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/430x932@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/393x852@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/420x912@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/428x926@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/390x844@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/375x812@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/414x896@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/414x896@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/375x667@2.png">
+<!-- 表紙に最初から出すもの（墨の山の絵とロゴ）は先に読む。描くときに待たせない。
+     絵は携帯（縦長に切り出した絵）とタブレット・パソコン（横長の絵）で別。app.css の 760px の境と同じ -->
+<link rel="preload" as="image" href="img/ink-navy.jpg" media="(max-width:759.98px)">
+<link rel="preload" as="image" href="img/ink-navy-wide.jpg" media="(min-width:760px)">
+<link rel="preload" as="image" href="img/logo-layer-mark.png">
+<link rel="preload" as="image" href="img/logo-layer-words.png">
+<!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
+     src と同じアドレス（?v= まで）でないと、二度取りに行く -->
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
+<link rel="apple-touch-icon" href="icon-180.png">
+<!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
+     そのとき初めて Dynamic Island の裏までページが描ける。 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Beautiful Context">
+<!-- 表紙の BEAUTIFUL CONTEXT は、先生の構成図と同じ Bebas Neue -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- フォントは最初の一コマを待たせない（表紙のロゴは絵。Lato は UniverseIt! が出るまでに届く） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap"></noscript>
+<!-- ログインの画面の題（見本の太い明朝）。使う字だけを取る（text=。題の言葉を変えたら、ここの字も足す） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;800;900&display=swap&text=Geglo%E3%80%81%E3%80%82%E3%80%8C%E3%80%8D%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%8F%E3%81%91%E3%81%93%E3%81%97%E3%81%99%E3%81%9B%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AC%E3%81%AE%E3%81%AF%E3%81%B8%E3%81%B9%E3%81%BE%E3%81%BF%E3%82%82%E3%82%86%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8C%E3%82%92%E3%82%93%E3%82%A2%E3%82%A4%E3%82%A6%E3%82%AB%E3%82%AF%E3%82%B0%E3%82%B3%E3%82%B7%E3%82%B8%E3%82%B9%E3%82%BB%E3%82%BF%E3%83%86%E3%83%87%E3%83%88%E3%83%89%E3%83%90%E3%83%96%E3%83%97%E3%83%9A%E3%83%9E%E3%83%A1%E3%83%A9%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%BC%E4%B8%80%E4%B8%96%E4%BC%9A%E4%BD%9C%E4%BE%A1%E4%BF%9D%E4%BF%A1%E5%80%A4%E5%83%8F%E5%85%88%E5%85%B8%E5%87%BA%E5%88%A9%E5%89%8A%E5%8A%9B%E5%8C%96%E5%93%81%E5%A0%B1%E5%A4%96%E5%AD%98%E5%AE%B6%E6%80%9D%E6%8E%A2%E6%96%87%E6%96%B0%E6%96%B9%E6%98%A0%E6%9E%90%E6%9E%9C%E6%A4%9C%E6%B7%B1%E7%82%B9%E7%89%A9%E7%94%9F%E7%94%A8%E7%94%BB%E7%95%8C%E7%99%BD%E7%9F%A5%E7%A4%BA%E7%AB%A0%E7%B4%84%E7%B4%A2%E7%B5%90%E8%84%88%E8%91%89%E8%A1%A8%E8%A6%8B%E8%A6%8F%E8%A6%96%E8%A7%A3%E8%A8%80%E8%AA%9E%E8%AA%AD%E8%AA%B0%E8%B1%8A%E9%80%81%E9%80%9A%E9%83%A8%E9%99%A4%E9%9D%A2%EF%BC%88%EF%BC%89" onload="this.onload=null;this.rel='stylesheet'">
+<!-- アクセス解析（Google アナリティクス 4）。表示を待たせないよう非同期で読む。何を送るかは 利用規約・プライバシー に書いた。
+     本番のアドレスで開いたときだけ数える（静的なページの書き出しや、手元での確かめは数えない）。
+     ページの表示は app.js が画面の替わるたびに送る（ここで送ると、表紙と # の先の道が数えられない） -->
+<script>
+if (location.hostname === 'beautifulcontext.com'){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', 'G-Z955G7G1ZG', { send_page_view: false });
+  var ga = document.createElement('script'); ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z955G7G1ZG';
+  document.head.appendChild(ga);
+}
+</script>
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
+<!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
+<!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
+<link rel="stylesheet" href="ink.css?v=185">
+<!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
+     app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
+<style>
+body:not(.app-ready) .back-close,body:not(.app-ready) #uniBtn,body:not(.app-ready) .ctx-nav{animation:bc-dim .2s ease .3s both}
+@keyframes bc-dim{to{opacity:.55}}
+body:not(.app-ready) .dock::before{content:"";position:absolute;z-index:3;left:0;top:0;width:28%;height:2px;border-radius:1px;background:#a97717;
+  animation:bc-show .2s ease .3s both,bc-load 1.1s ease-in-out .3s infinite alternate}
+@keyframes bc-show{from{opacity:0}}
+@keyframes bc-load{from{transform:translateX(0)}to{transform:translateX(257%)}}
+</style>
+</head>
+<body class="stage-uni viewing has-route route" data-route="#/c/rms-titanic--night-on-the-galactic-railroad">
+<!-- 台本が届く前に触れた一回を覚えておく（つながりを辿る・‹・絵の横の ‹ ›）。app.js が起き上がったら、その一回を行う。
+     遅い回線で「押したのに何も起きない」を無くす -->
+<script>
+document.addEventListener('click', function (e) {
+  if (document.body.classList.contains('app-ready')) return;
+  var t = e.target && e.target.closest ? e.target.closest('#uniBtn,.back-close,[data-ctx-go]') : null;
+  if (!t) return;
+  e.preventDefault();
+  if (!window.__early) window.__early = t.id === 'uniBtn' ? 'uni' : t.hasAttribute('data-ctx-go') ? (+t.getAttribute('data-ctx-go') > 0 ? 'next' : 'prev') : 'close';
+}, true);
+</script>
+
+<!-- 背景は墨の山（炭）と和紙（白）の絵（以前は先生の構成図 flow0921-2 の画像）。
+     表紙では原寸の濃さ、UniverseIt! からは少しだけ落とす（文字が読める分だけ）。 -->
+<!-- 二つの画面が左右に並ぶ：左 ReMixIt!（A / WHITE）、右 UniverseIt!（B / CHARCOAL）。左右にスライドして入れ替わる -->
+<div id="bg" aria-hidden="true"><div class="pcb pcb-c"></div><div class="pcb pcb-w"></div><div class="veil"></div></div>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+
+<section class="intro" id="intro" aria-label="表紙">
+  <!-- 白（和紙の地）のときは紺のロゴ二枚（words-n・markl-n）に替える。炭のときは読み込まない -->
+  <h1 class="wordmark" id="wordmark" aria-label="BEAUTIFUL CONTEXT"><span class="lockup"><img class="words" src="img/logo-layer-words.png" alt="" decoding="sync"><img class="markl" src="img/logo-layer-mark.png" alt="" decoding="sync"><img class="words-n" src="img/logo-words-navy.png" alt="" loading="lazy"><img class="markl-n" src="img/logo-layer-mark-navy.png" alt="" loading="lazy"></span></h1>
+</section>
+
+<main class="uni" id="uni" aria-label="UniverseIt!">
+  <div class="uni-frame" aria-hidden="true"><i class="fr fr-c"></i><i class="fr fr-w"></i></div>
+  <header class="uni-head" id="uniHead">
+    <h1 class="uni-title"><span class="tt tt-u">UniverseIt!</span><span class="tt tt-r" aria-hidden="true">ReMixIt!</span></h1>
+    <p class="uni-sub"><span class="tt tt-u" id="tagline">言葉から、つながりを辿る。</span><span class="tt tt-r" aria-hidden="true">言葉から、つながりを創る。</span></p>
+    <a class="to-today" href="#/today" data-home>TODAY'S EDITOR'S CHOICE ›</a>
+  </header>
+  <div class="uni-list" id="tags" aria-label="言葉"></div>
+</main>
+
+<div class="dock" id="dock">
+  <div class="map" id="map"></div>
+  <p class="sel-hint" id="selHint" aria-live="polite"></p>
+  <!-- 携帯：つながりを辿るの行き先を一行で（パソコンは次の札 next-peek） -->
+  <p class="dock-next" id="dockNext"></p>
+  <p class="dock-brand" id="dockBrand">BEAUTIFUL CONTEXT</p>
+  <!-- 読む画面（Today・コンテクスト・作品）では NEXT UNIVERSE だけ。戻るのは左の端から右へ払う（iPhone と同じ）か、上の ‹。
+       ReMixIt!（つながりを創る）は編集の側の道具なので、UniverseIt! の画面とメニューに置く -->
+  <!-- パソコン：つながりを辿るの行き先を、絵と題で先に見せる（次のエピソードのように）。触れても同じく次へ -->
+  <button type="button" class="next-peek" id="nextPeek" hidden><span class="np-imgs"></span><span class="np-txt"><small></small><b></b><span></span></span></button>
+  <p class="next-hint" id="nextHint" hidden>→ キーか「つながりを辿る」で、次のつながりへ</p>
+  <div class="actions">
+    <a class="act remix" id="remix" href="editor.html?new=1">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="8.5"/><circle cx="20" cy="16" r="8.5"/></svg>
+      <span><b>つながりを創る</b><small>ReMixIt!</small></span>
+    </a>
+    <!-- 次のつながりへ。BEAUTIFUL CONTEXT のマークと「つながりを辿る - Next Context -」（前田先生 2026.10.22） -->
+    <button class="act uni-btn" id="uniBtn" type="button">
+      <img class="act-mark" src="img/logo-mark.png" alt="" aria-hidden="true">
+      <span><b>つながりを辿る</b><small>NEXT CONTEXT</small><small id="uniLabel" hidden></small></span>
+      <i class="act-go" aria-hidden="true">→</i>
+    </button>
+  </div>
+</div>
+
+<nav class="menu" id="menu" aria-label="メニュー" hidden>
+  <!-- パソコンでは、メニューは左にいつも出ている列。その一番上に名前（触れると一覧へ）。携帯の紙のメニューでは紺の名前を ✕ の右に -->
+  <a class="menu-logo" href="#/list" data-top aria-label="BEAUTIFUL CONTEXT（つながりの一覧へ）"><img src="img/logo.png" alt=""><img class="on-paper" src="img/logo-navy.png" alt=""></a>
+  <form class="seek" role="search" data-seek>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+    <input type="search" name="q" placeholder="言葉で辿る" enterkeyhint="search" aria-label="言葉で辿る">
+  </form>
+  <a href="#/today" data-home>Today's Editor's Choice<small>今日のつながり</small></a>
+  <!-- About：このメディアが何か（開発会議 2026.10.23 で最優先に） -->
+  <a href="#/about">Beautiful Context とは<small>このメディアについて</small></a>
+  <a href="#/list">つながりの一覧<small>辿る順に、すべてのつながり</small></a>
+  <!-- 一画面に一つのつながり。上へ払うと次へ（先生の道筋とは別の入口） -->
+  <a href="flow.html">縦スクロールで観る<small>一枚ずつ、上へ払って辿る</small></a>
+  <a href="#/" data-uni>UniverseIt!<small>すべての言葉から辿る</small></a>
+  <!-- 編集者向け。ログインしていない読者には、エディターへ移る前に app.js が一度たずねる（data-remix） -->
+  <a href="editor.html?new=1" data-remix>ReMixIt!<small>つながりを創る</small></a>
+  <button type="button" class="menu-account" id="menuAccount" data-login>ログイン<small>アカウントを作る</small></button>
+  <!-- 案内と運営の入口。パソコンでは列の下に小さくまとめる（辿る道の邪魔をしない） -->
+  <div class="menu-foot">
+    <a href="#/mission">Our Mission</a>
+    <a href="#/ad">広告枠のご案内</a>
+    <a href="#/credits">画像の出典</a>
+    <a href="#/terms">利用規約・プライバシー</a>
+    <!-- 運営者メニューは、運営の画面を一度でも開いた端末（localStorage の bc-operator）にだけ。app.js が hidden を外す -->
+    <a href="manage.html" data-operator hidden>運営者メニュー</a>
+    <!-- 地の切り替え。何を切り替えるのかがわかる名前に（A / WHITE・B / CHARCOAL の白と炭） -->
+    <div class="theme-pick" role="group" aria-label="地">
+      <button type="button" data-theme-set="white">画面：ReMixIt!（白）</button>
+      <button type="button" data-theme-set="charcoal">画面：UniverseIt!（炭）</button>
+    </div>
+  </div>
+</nav>
+
+<!-- パソコン：右の余白に、いまの前後の路線図（区間と駅を、つながりを辿ると同じ順に） -->
+<nav class="route-mini" id="routeMini" aria-label="路線図"></nav>
+
+<div class="view on" id="view" role="dialog" aria-modal="true" aria-label="タイタニック号 ＋ 宮沢賢治『銀河鉄道の夜』">
+  <div class="view-in" id="viewIn"><!--bc-body-->
+      <article class="page cpage">
+        <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="タイタニック号の作品ページへ"><div class="art"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="宮沢賢治『銀河鉄道の夜』の作品ページへ"><div class="art"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：宮沢賢治『銀河鉄道の夜』">›</button></div>
+        <section class="context-lead">
+          
+          <div class="ed-row">
+      <a class="ed-link" href="e/desk/"><span class="ava" aria-hidden="true">部</span><span><b>BC 編集部</b><small>EDITORIAL DESK</small></span></a>
+      <button type="button" class="follow" data-follow="desk" aria-pressed="false">フォロー</button></div>
+          <p class="route-label">CONTEXT　［氷山の客船］</p>
+          <h2>銀河鉄道に乗ってきた、<br>沈んだ船の姉弟。</h2>
+          <div class="pair"><span>タイタニック号</span><span>氷山に沈んだ客船</span><span>宮沢賢治『銀河鉄道の夜』</span></div>
+          <button type="button" class="read" data-read="">このつながりを読む<small>約30秒</small><span aria-hidden="true">↓</span></button>
+          <i class="story-cue" aria-hidden="true"></i>
+        </section>
+        
+        <section class="src-cards" aria-label="つながる二つの作品">
+          <p class="meta">SOURCE CONNECTION</p>
+          <div class="src-row"><button type="button" class="src" data-step="0" aria-label="タイタニック号の作品ページへ"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>船・1912</small><b>タイタニック号</b><em>ホワイト・スター・ライン</em><span class="src-s">1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span><i aria-hidden="true">作品ページへ　→</i></span></button><span class="src-link" aria-hidden="true">↔</span><button type="button" class="src" data-step="2" aria-label="宮沢賢治『銀河鉄道の夜』の作品ページへ"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>小説・1934</small><b>宮沢賢治『銀河鉄道の夜』</b><em>宮沢賢治</em><span class="src-s">孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span><i aria-hidden="true">作品ページへ　→</i></span></button></div>
+        </section>
+        
+        <section class="journey" aria-label="CONTEXT JOURNEY">
+          <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
+          <p class="jr-sub">このつながりから、たどる道</p>
+          <ol class="jr"><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>銀河鉄道に乗ってきた、沈んだ船の姉弟。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-haruomi--yellow-magic-orchestra/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>始まりは、一曲のカバー計画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>YMOの坂本龍一が、収容所の大尉になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+        </section>
+        <article class="context-body" id="story">
+          <p class="meta">CONTEXT STORY</p>
+          <h2>宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。</h2><p>青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフにした場面とされる。</p><p>草稿の一つには、賛美歌「主よみもとに近づかん」の歌詞が書かれていた。1912年、沈みゆくタイタニック号の上で楽団が演奏したと伝えられる曲である。物語は1924年ごろに書きはじめられ、賢治の死後、1934年に初めて刊行された。</p>
+          
+      <section class="axes" aria-label="このつながりの型と評価">
+        <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
+        <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>氷山に沈んだ客船</b></span></p>
+        <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
+      </section>
+          
+          
+          <section class="refs" aria-label="参考・出典">
+            <p class="meta">参考・出典</p>
+            <ol><li><a href="https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C" target="_blank" rel="noopener">銀河鉄道の夜</a><small>Wikipedia（日本語版）</small></li><li><a href="https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee" target="_blank" rel="noopener">Nearer, My God, to Thee</a><small>Wikipedia（英語版）</small></li></ol>
+          </section>
+          <p class="byline">BC 編集部　·　2026/11/28</p>
+          
+      <section class="comments" id="comments" data-ctx="seed-rms-titanic--night-on-the-galactic-railroad">
+        <p class="meta">COMMENTS<span class="cm-n">0</span></p>
+        <p class="cm-empty">まだコメントはありません。このつながりについて、最初のひとことを。</p>
+        
+        <form class="cm-form" data-comment="seed-rms-titanic--night-on-the-galactic-railroad">
+          <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
+          <button type="submit">送る</button>
+        </form>
+        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+      </section>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/titanic-1997--rms-titanic/" aria-label="冒頭の沈没船は、海の底で撮った。：ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本物の船を撮る］</span><i class="rt">約35秒</i></small><b>冒頭の沈没船は、海の底で撮った。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">タイタニック号</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--encyclopedia-titanica/" aria-label="乗っていた全員に、一人一ページ。：タイタニック号 ＋ エンサイクロペディア・タイタニカ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［全員にページを］</span><i class="rt">約40秒</i></small><b>乗っていた全員に、一人一ページ。</b><em>タイタニック号 ＋ <span class="nb">エンサイクロペディア・タイタニカ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          
+      <aside class="c-ad" aria-label="広告">
+        <a href="#/ad">
+          <img class="c-ad-img" src="img/ad-hands.jpg" alt="" loading="lazy" decoding="async">
+          <span class="ad-mark">AD</span>
+          <span class="ad-copy"><b>この場所に、作品の広告を。</b><small>映画・音楽・書籍・イベント ── 広告枠のご案内</small></span>
+        </a>
+      </aside>
+          <p class="img-credit">画像：サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons　<a href="https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg" target="_blank" rel="noopener nofollow">出典</a></p><p class="img-credit">画像：新潮文庫『新編 銀河鉄道の夜』（1989）の表紙／© 権利者／出典 Apple Books　<a href="https://books.apple.com/jp/book/id828440706" target="_blank" rel="noopener nofollow">出典</a></p>
+          
+          <section class="next-ctx" aria-label="次に読むつながり">
+            <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
+            <a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+          </section>
+          
+          <section class="ctx-rail" aria-label="この先のつながり">
+            <p class="meta more-label">この先のつながり</p>
+            <ol class="rail" id="rail">
+        <li class="stop first">
+          
+          
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/hosono-haruomi--yellow-magic-orchestra/">
+            
+            <small>［ファイアークラッカー］　事実</small>
+            <b><span class="seg-copy">始まりは、一曲のカバー計画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yellow-magic-orchestra/?c=hosono-haruomi--yellow-magic-orchestra">
+            <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1978年</small>
+              <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/">
+            
+            <small>［ヨノイ大尉］　事実</small>
+            <b><span class="seg-copy">YMOの坂本龍一が、収容所の大尉になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/merry-christmas-mr-lawrence/?c=yellow-magic-orchestra--merry-christmas-mr-lawrence">
+            <span class="st-img"><img src="img/works/merry-christmas-mr-lawrence.jpg" alt="大島渚『戦場のメリークリスマス』" data-k="merry-christmas-mr-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1983年</small>
+              <b>大島渚『戦場のメリークリスマス』</b><span>1942年、ジャワの日本軍捕虜収容所。デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティが演じた。音楽は坂本龍一。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--minamata/">
+            
+            <small>［坂本龍一を経由して］　ハブ</small>
+            <b><span class="seg-copy">37年を隔てて、音楽は同じ作曲家だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minamata/?c=merry-christmas-mr-lawrence--minamata">
+            <span class="st-img"><img src="img/works/minamata.jpg" alt="『MINAMATA』" data-k="minamata" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2020年</small>
+              <b>『MINAMATA』</b><span>水俣病を世界に伝えた写真家W・ユージン・スミスと、アイリーン・美緒子・スミスの水俣での日々を描いた映画。音楽は坂本龍一。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/david-bowie--merry-christmas-mr-lawrence/">
+            
+            <small>［出演］　作者と作品</small>
+            <b><span class="seg-copy">ロックスターは、捕虜の少佐になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/david-bowie/?c=david-bowie--merry-christmas-mr-lawrence">
+            <span class="st-img"><img src="img/works/david-bowie.jpg" alt="デヴィッド・ボウイ" data-k="david-bowie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>デヴィッド・ボウイ</b><span>「スペイス・オディティ」「ヒーローズ」の音楽家。俳優としても、大島渚監督『戦場のメリークリスマス』でセリアズ少佐を演じた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/peter-gabriel--david-bowie/">
+            
+            <small>［「ヒーローズ」］　事実</small>
+            <b><span class="seg-copy">ボウイ「ヒーローズ」をガブリエルが歌い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/peter-gabriel/?c=peter-gabriel--david-bowie">
+            <span class="st-img"><img src="img/works/peter-gabriel.jpg" alt="ピーター・ガブリエル" data-k="peter-gabriel" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1950年</small>
+              <b>ピーター・ガブリエル</b><span>ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/youssou-ndour--peter-gabriel/">
+            
+            <small>［「イン・ユア・アイズ」］　事実</small>
+            <b><span class="seg-copy">セネガルの声が、英国の曲の最後を歌う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/youssou-ndour/?c=youssou-ndour--peter-gabriel">
+            <span class="st-img"><img src="img/works/youssou-ndour.jpg" alt="ユッスー・ンドゥール" data-k="youssou-ndour" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1959年</small>
+              <b>ユッスー・ンドゥール</b><span>セネガルの歌手。ンバラと呼ばれる音楽を世界に広めた。ピーター・ガブリエルとの共演でも知られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/">
+            
+            <small>［小説から映画へ］　事実</small>
+            <b><span class="seg-copy">捕虜の記憶が、一つの映画になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-seed-and-the-sower/?c=merry-christmas-mr-lawrence--the-seed-and-the-sower">
+            <span class="st-img"><img src="img/works/the-seed-and-the-sower.jpg" alt="ヴァン・デル・ポスト『影の獄にて』" data-k="the-seed-and-the-sower" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1963年</small>
+              <b>ヴァン・デル・ポスト『影の獄にて』</b><span>ジャワの日本軍捕虜収容所での体験をもとにした物語。映画『戦場のメリークリスマス』の原作。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/hosono-haruomi--happy-end/">
+            
+            <small>［日本語のロック］　作者と作品</small>
+            <b><span class="seg-copy">ロックを、日本語で歌った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=hosono-haruomi--happy-end">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/happy-end--matsuda-seiko/">
+            
+            <small>［ガラスの林檎］　事実</small>
+            <b><span class="seg-copy">アイドルの名曲を、元バンド仲間が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/matsuda-seiko/?c=happy-end--matsuda-seiko">
+            <span class="st-img"><img src="img/works/matsuda-seiko.jpg" alt="松田聖子" data-k="matsuda-seiko" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>松田聖子</b><span>1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/matsuda-seiko--the-wind-rises/">
+            
+            <small>［もう一つの風立ちぬ］　ハブ</small>
+            <b><span class="seg-copy">聖子とジブリが、同じ小説の題を借りた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=matsuda-seiko--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
+            
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li></ol>
+            <div class="rail-more" id="railMore" aria-hidden="true"></div>
+          </section>
+          
+          <nav class="c-foot" aria-label="Beautiful Context の案内"><span><a href="about/">Beautiful Context とは</a> ·</span> <span><a href="#/today" data-home="">Today's Editor's Choice</a> ·</span> <span><a href="#/list">つながりの一覧</a> ·</span> <span><a href="#/search">言葉で辿る</a></span></nav>
+        </article>
+      </article><!--/bc-body--></div>
+</div>
+<!-- 左の端：ここから右へ払うと、ひとつ前の画面へ戻る（指に付いてページが動く） -->
+<div class="edge-back" id="edgeBack" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"銀河鉄道に乗ってきた、沈んだ船の姉弟。","alternativeHeadline":"氷山の客船","about":[{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}},{"@type":"CreativeWork","name":"銀河鉄道の夜","description":"孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。","creator":{"@type":"Person","name":"宮沢賢治"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T11:00:00.000Z","dateModified":"2026-11-28T11:00:00.000Z","inLanguage":"ja","articleBody":"宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフにした場面とされる。草稿の一つには、賛美歌「主よみもとに近づかん」の歌詞が書かれていた。1912年、沈みゆくタイタニック号の上で楽団が演奏したと伝えられる曲である。物語は1924年ごろに書きはじめられ、賢治の死後、1934年に初めて刊行された。","url":"https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/","citation":[{"@type":"CreativeWork","name":"銀河鉄道の夜","url":"https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"Nearer, My God, to Thee","url":"https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/rms-titanic.jpg"}</script>
+
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
+</body>
+</html>

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/the-hollow-men--apocalypse-now/" aria-label="ジャングルの奥で、カーツ大佐が詩を読む。：『うつろな人々』The Hollow Men ＋ コッポラ『地獄の黙示録』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カーツ大佐の朗読］</span><i class="rt">約25秒</i></small><b>ジャングルの奥で、カーツ大佐が詩を読む。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">コッポラ『地獄の黙示録』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/koreeda-hirokazu--shoplifters/" aria-label="日本映画が21年ぶりにパルム・ドールを得た。：是枝裕和 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/koreeda-hirokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［家族とは何か］</span><i class="rt">約30秒</i></small><b>日本映画が21年ぶりにパルム・ドールを得た。</b><em>是枝裕和 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/nobody-knows--shoplifters/" aria-label="社会の外側で、子どもたちは暮らした。：是枝裕和『誰も知らない』 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/nobody-knows.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［誰にも見えない家］</span><i class="rt">約30秒</i></small><b>社会の外側で、子どもたちは暮らした。</b><em>是枝裕和『誰も知らない』 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/hosono-haruomi--shoplifters/" aria-label="万引き家族の音楽は、細野晴臣だった。：細野晴臣 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［家族の音］</span><i class="rt">約20秒</i></small><b>万引き家族の音楽は、細野晴臣だった。</b><em>細野晴臣 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-hollow-men--apocalypse-now/" aria-label="ジャングルの奥で、カーツ大佐が詩を読む。：『うつろな人々』The Hollow Men ＋ コッポラ『地獄の黙示録』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カーツ大佐の朗読］</span><i class="rt">約25秒</i></small><b>ジャングルの奥で、カーツ大佐が詩を読む。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">コッポラ『地獄の黙示録』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/koreeda-hirokazu--shoplifters/" aria-label="日本映画が21年ぶりにパルム・ドールを得た。：是枝裕和 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/koreeda-hirokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［家族とは何か］</span><i class="rt">約30秒</i></small><b>日本映画が21年ぶりにパルム・ドールを得た。</b><em>是枝裕和 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -298,110 +298,110 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
+          <a class="seg" href="c/hosono-haruomi--shoplifters/">
             
-            <small>［監督も奥地へ］　作者と作品</small>
-            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
-            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1939年</small>
-              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
+            <small>［家族の音］　事実</small>
+            <b><span class="seg-copy">万引き家族の音楽は、細野晴臣だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--shoplifters">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
+          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
-            <small>［黒澤明を経由して］　ハブ</small>
-            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［祖父の手紙］　事実</small>
+            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
             
-            <small>［カーツ大佐の朗読］　事実</small>
-            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-hollow-men/?c=the-hollow-men--apocalypse-now">
-            <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1925年</small>
-              <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+            <small>［二等船室の日本人］　事実</small>
+            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/encyclopedia-titanica/?c=encyclopedia-titanica--hosono-masabumi">
+            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ウェブサイト・1996年</small>
+              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-hollow-men--heart-of-darkness/">
+          <a class="seg" href="c/rms-titanic--encyclopedia-titanica/">
             
-            <small>［題辞］　事実</small>
-            <b><span class="seg-copy">詩の冒頭に、小説の一行がある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/heart-of-darkness/?c=the-hollow-men--heart-of-darkness">
-            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1899年</small>
-              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
+            <small>［全員にページを］　事実</small>
+            <b><span class="seg-copy">乗っていた全員に、一人一ページ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--encyclopedia-titanica">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--the-hollow-men/">
+          <a class="seg" href="c/titanic-1997--rms-titanic/">
             
-            <small>［詩人と作品］　作者と作品</small>
-            <b><span class="seg-copy">爆発ではなく、すすり泣きで。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-s-eliot/?c=t-s-eliot--the-hollow-men">
-            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
+            <small>［本物の船を撮る］　事実</small>
+            <b><span class="seg-copy">冒頭の沈没船は、海の底で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--rms-titanic">
+            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1997年</small>
+              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--nobel-literature-laureates/">
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
             
-            <small>［1948年の受賞］　事実</small>
-            <b><span class="seg-copy">『荒地』の詩人は、1948年に受賞した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nobel-literature-laureates/?c=t-s-eliot--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/nobel-literature-laureates.jpg" alt="ノーベル文学賞受賞者" data-k="nobel-literature-laureates" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1901–年</small>
-              <b>ノーベル文学賞受賞者</b><span>1901年から続くノーベル文学賞を受けた作家たち。</span></span>
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-grapes-of-wrath--nobel-literature-laureates/">
+          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
             
-            <small>［1962年の受賞］　ハブ</small>
-            <b><span class="seg-copy">砂嵐の時代を描く作家はノーベル文学賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-grapes-of-wrath/?c=the-grapes-of-wrath--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/the-grapes-of-wrath.jpg" alt="ジョン・スタインベック『怒りの葡萄』" data-k="the-grapes-of-wrath" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1939年</small>
-              <b>ジョン・スタインベック『怒りの葡萄』</b><span>干ばつと砂嵐、そして差し押さえで土地を追われたオクラホマの農民ジョード一家が、仕事を求めてカリフォルニアへ向かう。ピューリッツァー賞を受けた。</span></span>
+            <small>［氷山の客船］　ハブ</small>
+            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=rms-titanic--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>小説・1934年</small>
+              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--the-grapes-of-wrath/">
+          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
             
-            <small>［ダストボウル］　事実</small>
-            <b><span class="seg-copy">砂嵐の農場から、星の海へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=interstellar--the-grapes-of-wrath">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
+            <small>［運命の映画音楽］　事実</small>
+            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--christopher-nolan/">
+          <a class="seg" href="c/hosono-haruomi--yellow-magic-orchestra/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">父と娘の時間のずれを、兄弟で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/christopher-nolan/?c=interstellar--christopher-nolan">
-            <span class="st-img"><img src="img/works/christopher-nolan.jpg" alt="クリストファー・ノーラン" data-k="christopher-nolan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1970年</small>
-              <b>クリストファー・ノーラン</b><span>ロンドン生まれの映画監督。『ダークナイト』『インセプション』『インターステラー』『ダンケルク』『オッペンハイマー』。</span></span>
+            <small>［ファイアークラッカー］　事実</small>
+            <b><span class="seg-copy">始まりは、一曲のカバー計画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yellow-magic-orchestra/?c=hosono-haruomi--yellow-magic-orchestra">
+            <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1978年</small>
+              <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ジャングルの奥の戦争と東京の片隅の家族。","alternativeHeadline":"パルム・ドールの系譜","about":[{"@type":"Movie","name":"万引き家族","description":"万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。","creator":{"@type":"Person","name":"是枝裕和監督"}},{"@type":"Movie","name":"地獄の黙示録","description":"ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。","creator":{"@type":"Person","name":"フランシス・フォード・コッポラ監督"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T06:00:00.000Z","dateModified":"2026-09-15T06:00:00.000Z","inLanguage":"ja","articleBody":"ハブはカンヌ国際映画祭の最高賞。まったく違う二本が、同じ賞でつながる。コッポラの『地獄の黙示録』は1979年のパルム・ドールを受けた（『ブリキの太鼓』と同時受賞）。予算は倍増して2,500万ドルを超え、撮影も1年以上に延びた末に完成した、ベトナム戦争を舞台にした大作である。39年後の2018年、日本映画として21年ぶりに同じ賞を受けたのは、東京で貧しさのなか身を寄せ合って暮らす一家を描いた『万引き家族』だった。国家の戦争と、社会の片隅の暮らし。題材も規模も遠く離れた二本が、同じ賞を受けている。","url":"https://beautifulcontext.com/c/shoplifters--apocalypse-now/","citation":[{"@type":"CreativeWork","name":"Professor Hirokazu Kore-eda’s “Shoplifters” wins Palme d’Or at Cannes Film Festival – Waseda University","url":"https://www.waseda.jp/top/en-news/59255","publisher":{"@type":"Organization","name":"早稲田大学"}},{"@type":"CreativeWork","name":"1979 Cannes Film Festival - Wikipedia","url":"https://en.wikipedia.org/wiki/1979_Cannes_Film_Festival","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Apocalypse Now - Wikipedia","url":"https://en.wikipedia.org/wiki/Apocalypse_Now","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"2018 Cannes Film Festival - Wikipedia","url":"https://en.wikipedia.org/wiki/2018_Cannes_Film_Festival","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/shoplifters.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

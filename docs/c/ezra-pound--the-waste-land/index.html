@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/t-s-eliot--the-waste-land/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>四月は、いちばん残酷な月。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>友人の赤ペンが、『荒地』を形にした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--minamata/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>37年を隔てて、音楽は同じ作曲家だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minamata.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/david-bowie--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>ロックスターは、捕虜の少佐になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/peter-gabriel--david-bowie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ボウイ「ヒーローズ」をガブリエルが歌い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/peter-gabriel.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/t-s-eliot--the-waste-land/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>四月は、いちばん残酷な月。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>友人の赤ペンが、『荒地』を形にした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/w-b-yeats--ezra-pound/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>秘書の若い詩人が、能の遺稿を持っていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rabindranath-tagore--w-b-yeats/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>受賞作の序文は、イェイツが書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>インドから生まれた、二つの「初めて」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/t-s-eliot--the-waste-land/" aria-label="四月は、いちばん残酷な月。：T・S・エリオット ＋ 長編詩『荒地』The Waste Land"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［詩人と作品］</span><i class="rt">約25秒</i></small><b>四月は、いちばん残酷な月。</b><em>T・S・エリオット ＋ <span class="nb">長編詩『荒地』The Waste Land</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/w-b-yeats--ezra-pound/" aria-label="秘書の若い詩人が、能の遺稿を持っていた。：W・B・イェイツ ＋ エズラ・パウンド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［石の家の冬］</span><i class="rt">約30秒</i></small><b>秘書の若い詩人が、能の遺稿を持っていた。</b><em>W・B・イェイツ ＋ <span class="nb">エズラ・パウンド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/t-s-eliot--the-waste-land/" aria-label="四月は、いちばん残酷な月。：T・S・エリオット ＋ 長編詩『荒地』The Waste Land"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-waste-land.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［詩人と作品］</span><i class="rt">約25秒</i></small><b>四月は、いちばん残酷な月。</b><em>T・S・エリオット ＋ <span class="nb">長編詩『荒地』The Waste Land</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/merry-christmas-mr-lawrence--minamata/" aria-label="37年を隔てて、音楽は同じ作曲家だ。：大島渚『戦場のメリークリスマス』 ＋ 『MINAMATA』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minamata.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［坂本龍一を経由して］</span><i class="rt">約25秒</i></small><b>37年を隔てて、音楽は同じ作曲家だ。</b><em>大島渚『戦場のメリークリスマス』 ＋ <span class="nb">『MINAMATA』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/w-b-yeats--ezra-pound/" aria-label="秘書の若い詩人が、能の遺稿を持っていた。：W・B・イェイツ ＋ エズラ・パウンド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［石の家の冬］</span><i class="rt">約30秒</i></small><b>秘書の若い詩人が、能の遺稿を持っていた。</b><em>W・B・イェイツ ＋ <span class="nb">エズラ・パウンド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/merry-christmas-mr-lawrence/?c=merry-christmas-mr-lawrence--minamata">
-            <span class="st-img"><img src="img/works/merry-christmas-mr-lawrence.jpg" alt="大島渚『戦場のメリークリスマス』" data-k="merry-christmas-mr-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1983年</small>
-              <b>大島渚『戦場のメリークリスマス』</b><span>1942年、ジャワの日本軍捕虜収容所。デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティが演じた。音楽は坂本龍一。</span></span>
+          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--ezra-pound">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/david-bowie--merry-christmas-mr-lawrence/">
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
             
-            <small>［出演］　作者と作品</small>
-            <b><span class="seg-copy">ロックスターは、捕虜の少佐になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/david-bowie/?c=david-bowie--merry-christmas-mr-lawrence">
-            <span class="st-img"><img src="img/works/david-bowie.jpg" alt="デヴィッド・ボウイ" data-k="david-bowie" loading="lazy" decoding="async"></span>
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--rabindranath-tagore/">
+            
+            <small>［インドの二人］　ハブ</small>
+            <b><span class="seg-copy">インドから生まれた、二つの「初めて」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rudyard-kipling/?c=rudyard-kipling--rabindranath-tagore">
+            <span class="st-img"><img src="img/works/rudyard-kipling.jpg" alt="ラドヤード・キップリング" data-k="rudyard-kipling" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>ラドヤード・キップリング</b><span>インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--t-s-eliot/">
+            
+            <small>［詩人が選んだ詩］　事実</small>
+            <b><span class="seg-copy">荒地の詩人が、キップリングを選んだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-s-eliot/?c=rudyard-kipling--t-s-eliot">
+            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-s-eliot--the-hollow-men/">
+            
+            <small>［詩人と作品］　作者と作品</small>
+            <b><span class="seg-copy">爆発ではなく、すすり泣きで。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-hollow-men/?c=t-s-eliot--the-hollow-men">
+            <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1925年</small>
+              <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-hollow-men--heart-of-darkness/">
+            
+            <small>［題辞］　事実</small>
+            <b><span class="seg-copy">詩の冒頭に、小説の一行がある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/heart-of-darkness/?c=the-hollow-men--heart-of-darkness">
+            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1899年</small>
+              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/heart-of-darkness--apocalypse-now/">
+            
+            <small>［川を遡る物語］　事実</small>
+            <b><span class="seg-copy">コンゴの川は、ベトナムの川になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=heart-of-darkness--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/shoplifters--apocalypse-now/">
+            
+            <small>［パルム・ドールの系譜］　ハブ</small>
+            <b><span class="seg-copy">ジャングルの奥の戦争と東京の片隅の家族。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=shoplifters--apocalypse-now">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/koreeda-hirokazu--shoplifters/">
+            
+            <small>［家族とは何か］　作者と作品</small>
+            <b><span class="seg-copy">日本映画が21年ぶりにパルム・ドールを得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/koreeda-hirokazu/?c=koreeda-hirokazu--shoplifters">
+            <span class="st-img"><img src="img/works/koreeda-hirokazu.jpg" alt="是枝裕和" data-k="koreeda-hirokazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>是枝裕和</b><span>テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/koreeda-hirokazu--nobody-knows/">
+            
+            <small>［見過ごされた子どもたち］　作者と作品</small>
+            <b><span class="seg-copy">14歳が、カンヌで最年少の男優賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobody-knows/?c=koreeda-hirokazu--nobody-knows">
+            <span class="st-img"><img src="img/works/nobody-knows.jpg" alt="是枝裕和『誰も知らない』" data-k="nobody-knows" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2004年</small>
+              <b>是枝裕和『誰も知らない』</b><span>母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/nobody-knows--shoplifters/">
+            
+            <small>［誰にも見えない家］　似ている</small>
+            <b><span class="seg-copy">社会の外側で、子どもたちは暮らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=nobody-knows--shoplifters">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/hosono-haruomi--shoplifters/">
+            
+            <small>［家族の音］　事実</small>
+            <b><span class="seg-copy">万引き家族の音楽は、細野晴臣だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--shoplifters">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1947年</small>
-              <b>デヴィッド・ボウイ</b><span>「スペイス・オディティ」「ヒーローズ」の音楽家。俳優としても、大島渚監督『戦場のメリークリスマス』でセリアズ少佐を演じた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/peter-gabriel--david-bowie/">
-            
-            <small>［「ヒーローズ」］　事実</small>
-            <b><span class="seg-copy">ボウイ「ヒーローズ」をガブリエルが歌い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/peter-gabriel/?c=peter-gabriel--david-bowie">
-            <span class="st-img"><img src="img/works/peter-gabriel.jpg" alt="ピーター・ガブリエル" data-k="peter-gabriel" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1950年</small>
-              <b>ピーター・ガブリエル</b><span>ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/youssou-ndour--peter-gabriel/">
-            
-            <small>［「イン・ユア・アイズ」］　事実</small>
-            <b><span class="seg-copy">セネガルの声が、英国の曲の最後を歌う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/youssou-ndour/?c=youssou-ndour--peter-gabriel">
-            <span class="st-img"><img src="img/works/youssou-ndour.jpg" alt="ユッスー・ンドゥール" data-k="youssou-ndour" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1959年</small>
-              <b>ユッスー・ンドゥール</b><span>セネガルの歌手。ンバラと呼ばれる音楽を世界に広めた。ピーター・ガブリエルとの共演でも知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/">
-            
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">捕虜の記憶が、一つの映画になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-seed-and-the-sower/?c=merry-christmas-mr-lawrence--the-seed-and-the-sower">
-            <span class="st-img"><img src="img/works/the-seed-and-the-sower.jpg" alt="ヴァン・デル・ポスト『影の獄にて』" data-k="the-seed-and-the-sower" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1963年</small>
-              <b>ヴァン・デル・ポスト『影の獄にて』</b><span>ジャワの日本軍捕虜収容所での体験をもとにした物語。映画『戦場のメリークリスマス』の原作。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
-            
-            <small>［作者と代表作］　作者と作品</small>
-            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--parasyte">
-            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1960年</small>
-              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iwaaki-hitoshi--historie/">
-            
-            <small>［古代を描く］　作者と作品</small>
-            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/historie/?c=iwaaki-hitoshi--historie">
-            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2003年</small>
-              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
-            
-            <small>［二つの民族のあいだで］　似ている</small>
-            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
-            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1990年</small>
-              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
-            
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
-            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
-            
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
-            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2001年</small>
-              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
-            
-            <small>［争奪戦の新人バンド］　事実</small>
-            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
-            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/tengoku-film--tengoku-book/">
-            
-            <small>［原作から映画へ］　事実</small>
-            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
-            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1966年</small>
-              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"友人の赤ペンが、『荒地』を形にした。","alternativeHeadline":"削った友人","about":[{"@type":"Person","name":"エズラ・パウンド","description":"アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。"},{"@type":"CreativeWork","name":"荒地","description":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:20:00.000Z","dateModified":"2026-09-30T06:20:00.000Z","inLanguage":"ja","articleBody":"『荒地』は、もっと長い詩だった。エリオットは『荒地』の草稿を、友人の詩人エズラ・パウンドに見せた。パウンドは大胆に手を入れ、詩はおよそ半分の長さになった。1925年の再刊で、エリオットはこの詩をパウンドに捧げ、「より優れた匠」（il miglior fabbro）という献辞を添えた。ダンテ『神曲』煉獄篇に由来する言葉だ。一篇の詩の後ろには、もう一人の詩人の手がある。","url":"https://beautifulcontext.com/c/ezra-pound--the-waste-land/","citation":[{"@type":"CreativeWork","name":"The Waste Land by T. S. Eliot","url":"https://poets.org/poem/waste-land","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Waste Land","url":"https://en.wikipedia.org/wiki/The_Waste_Land","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Ezra Pound","url":"https://en.wikipedia.org/wiki/Ezra_Pound","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/ezra-pound.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

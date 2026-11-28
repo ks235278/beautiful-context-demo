@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジェームズ・キャメロン『タイタニック』の作品ページへ"><div class="art"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="タイタニック号の作品ページへ"><div class="art"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：タイタニック号">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジェームズ・キャメロン『タイタニック』の作品ページへ"><div class="art"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="タイタニック号の作品ページへ"><div class="art"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ジェームズ・キャメロン『タイタニック』">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/lorenzos-oil--adrenoleukodystrophy/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>冒頭の沈没船は、海の底で撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rms-titanic--encyclopedia-titanica/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>乗っていた全員に、一人一ページ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/encyclopedia-titanica--hosono-masabumi/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>名簿のなかに、日本人が一人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-masabumi--hosono-haruomi/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>祖父の便箋が、家の名を晴らした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/rms-titanic--encyclopedia-titanica/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>乗っていた全員に、一人一ページ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>冒頭の沈没船は、海の底で撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rms-titanic--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>銀河鉄道に乗ってきた、沈んだ船の姉弟。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--encyclopedia-titanica/" aria-label="乗っていた全員に、一人一ページ。：タイタニック号 ＋ エンサイクロペディア・タイタニカ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［全員にページを］</span><i class="rt">約40秒</i></small><b>乗っていた全員に、一人一ページ。</b><em>タイタニック号 ＋ <span class="nb">エンサイクロペディア・タイタニカ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/titanic-1997--the-sinking-of-the-titanic/" aria-label="楽団の最後の曲は、どちらだったのか。：ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最後の曲］</span><i class="rt">約40秒</i></small><b>楽団の最後の曲は、どちらだったのか。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--night-on-the-galactic-railroad/" aria-label="銀河鉄道に乗ってきた、沈んだ船の姉弟。：タイタニック号 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［氷山の客船］</span><i class="rt">約30秒</i></small><b>銀河鉄道に乗ってきた、沈んだ船の姉弟。</b><em>タイタニック号 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--encyclopedia-titanica/" aria-label="乗っていた全員に、一人一ページ。：タイタニック号 ＋ エンサイクロペディア・タイタニカ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［全員にページを］</span><i class="rt">約40秒</i></small><b>乗っていた全員に、一人一ページ。</b><em>タイタニック号 ＋ <span class="nb">エンサイクロペディア・タイタニカ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/titanic-1997--the-sinking-of-the-titanic/" aria-label="楽団の最後の曲は、どちらだったのか。：ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最後の曲］</span><i class="rt">約40秒</i></small><b>楽団の最後の曲は、どちらだったのか。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/rms-titanic--encyclopedia-titanica/" aria-label="乗っていた全員に、一人一ページ。：タイタニック号 ＋ エンサイクロペディア・タイタニカ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［全員にページを］</span><i class="rt">約40秒</i></small><b>乗っていた全員に、一人一ページ。</b><em>タイタニック号 ＋ <span class="nb">エンサイクロペディア・タイタニカ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/titanic-1997--the-sinking-of-the-titanic/" aria-label="楽団の最後の曲は、どちらだったのか。：ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最後の曲］</span><i class="rt">約40秒</i></small><b>楽団の最後の曲は、どちらだったのか。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,31 +266,31 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/encyclopedia-titanica/?c=rms-titanic--encyclopedia-titanica">
-            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ウェブサイト・1996年</small>
-              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
+          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
             
-            <small>［二等船室の日本人］　事実</small>
-            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=encyclopedia-titanica--hosono-masabumi">
-            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1870年</small>
-              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
+            <small>［氷山の客船］　ハブ</small>
+            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=rms-titanic--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>小説・1934年</small>
+              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
+          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
             
-            <small>［祖父の手紙］　事実</small>
-            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-haruomi/?c=hosono-masabumi--hosono-haruomi">
+            <small>［運命の映画音楽］　事実</small>
+            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--night-on-the-galactic-railroad">
             <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1947年</small>
               <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
@@ -306,6 +306,78 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>音楽・1978年</small>
               <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/">
+            
+            <small>［ヨノイ大尉］　事実</small>
+            <b><span class="seg-copy">YMOの坂本龍一が、収容所の大尉になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/merry-christmas-mr-lawrence/?c=yellow-magic-orchestra--merry-christmas-mr-lawrence">
+            <span class="st-img"><img src="img/works/merry-christmas-mr-lawrence.jpg" alt="大島渚『戦場のメリークリスマス』" data-k="merry-christmas-mr-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1983年</small>
+              <b>大島渚『戦場のメリークリスマス』</b><span>1942年、ジャワの日本軍捕虜収容所。デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティが演じた。音楽は坂本龍一。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--minamata/">
+            
+            <small>［坂本龍一を経由して］　ハブ</small>
+            <b><span class="seg-copy">37年を隔てて、音楽は同じ作曲家だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minamata/?c=merry-christmas-mr-lawrence--minamata">
+            <span class="st-img"><img src="img/works/minamata.jpg" alt="『MINAMATA』" data-k="minamata" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2020年</small>
+              <b>『MINAMATA』</b><span>水俣病を世界に伝えた写真家W・ユージン・スミスと、アイリーン・美緒子・スミスの水俣での日々を描いた映画。音楽は坂本龍一。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/david-bowie--merry-christmas-mr-lawrence/">
+            
+            <small>［出演］　作者と作品</small>
+            <b><span class="seg-copy">ロックスターは、捕虜の少佐になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/david-bowie/?c=david-bowie--merry-christmas-mr-lawrence">
+            <span class="st-img"><img src="img/works/david-bowie.jpg" alt="デヴィッド・ボウイ" data-k="david-bowie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>デヴィッド・ボウイ</b><span>「スペイス・オディティ」「ヒーローズ」の音楽家。俳優としても、大島渚監督『戦場のメリークリスマス』でセリアズ少佐を演じた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/peter-gabriel--david-bowie/">
+            
+            <small>［「ヒーローズ」］　事実</small>
+            <b><span class="seg-copy">ボウイ「ヒーローズ」をガブリエルが歌い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/peter-gabriel/?c=peter-gabriel--david-bowie">
+            <span class="st-img"><img src="img/works/peter-gabriel.jpg" alt="ピーター・ガブリエル" data-k="peter-gabriel" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1950年</small>
+              <b>ピーター・ガブリエル</b><span>ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/youssou-ndour--peter-gabriel/">
+            
+            <small>［「イン・ユア・アイズ」］　事実</small>
+            <b><span class="seg-copy">セネガルの声が、英国の曲の最後を歌う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/youssou-ndour/?c=youssou-ndour--peter-gabriel">
+            <span class="st-img"><img src="img/works/youssou-ndour.jpg" alt="ユッスー・ンドゥール" data-k="youssou-ndour" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1959年</small>
+              <b>ユッスー・ンドゥール</b><span>セネガルの歌手。ンバラと呼ばれる音楽を世界に広めた。ピーター・ガブリエルとの共演でも知られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/">
+            
+            <small>［小説から映画へ］　事実</small>
+            <b><span class="seg-copy">捕虜の記憶が、一つの映画になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-seed-and-the-sower/?c=merry-christmas-mr-lawrence--the-seed-and-the-sower">
+            <span class="st-img"><img src="img/works/the-seed-and-the-sower.jpg" alt="ヴァン・デル・ポスト『影の獄にて』" data-k="the-seed-and-the-sower" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1963年</small>
+              <b>ヴァン・デル・ポスト『影の獄にて』</b><span>ジャワの日本軍捕虜収容所での体験をもとにした物語。映画『戦場のメリークリスマス』の原作。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -331,78 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1962年</small>
               <b>松田聖子</b><span>1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
-            
-            <small>［最後の曲］　ハブ</small>
-            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
-            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1969年</small>
-              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
-            
-            <small>［米国への呼びかけ］　作者と作品</small>
-            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
-            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1899年</small>
-              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--rabindranath-tagore/">
-            
-            <small>［インドの二人］　ハブ</small>
-            <b><span class="seg-copy">インドから生まれた、二つの「初めて」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rabindranath-tagore/?c=rudyard-kipling--rabindranath-tagore">
-            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1861年</small>
-              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
-            
-            <small>［序文を書いた詩人］　事実</small>
-            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/w-b-yeats/?c=rabindranath-tagore--w-b-yeats">
-            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
-            
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
-            
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1867年</small>
-              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"冒頭の沈没船は、海の底で撮った。","alternativeHeadline":"本物の船を撮る","about":[{"@type":"Movie","name":"タイタニック","description":"沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。","creator":{"@type":"Person","name":"ジェームズ・キャメロン監督"}},{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T09:00:00.000Z","dateModified":"2026-11-28T09:00:00.000Z","inLanguage":"ja","articleBody":"映画『タイタニック』の冒頭に映る沈没船は、セットではなく、北大西洋の海底に眠る本物の船体である。タイタニック号は1912年4月、処女航海の途中で氷山に衝突して沈んだ。船体は長く行方が分からず、1985年に海底で見つかった。ジェームズ・キャメロン監督は撮影に入る前から、潜水艇で船体まで何度も潜った。1995年、撮影班は沈没船を12回にわたって撮影している。映画は、海底の船内を探る現代の場面から始まり、生き残った老女の語りで1912年へさかのぼっていく。完成した映画は1997年に公開された。撮影所で組んだ船と、海の底の船体。二つのタイタニック号が、一本の映画の中でつながっている。","url":"https://beautifulcontext.com/c/titanic-1997--rms-titanic/","citation":[{"@type":"CreativeWork","name":"Wreck of the Titanic","url":"https://en.wikipedia.org/wiki/Wreck_of_the_Titanic","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/titanic-1997.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

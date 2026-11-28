@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>インドから生まれた、二つの「初めて」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rabindranath-tagore--w-b-yeats/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>受賞作の序文は、イェイツが書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>イェイツが頼み、そして断った戯曲。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/anatole-france--marcel-proust/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>最初の本の序文は、アナトール・フランス。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anatole-france.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>イェイツが頼み、そして断った戯曲。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rudyard-kipling--rabindranath-tagore/" aria-label="インドから生まれた、二つの「初めて」。：ラドヤード・キップリング ＋ ラビンドラナート・タゴール"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［インドの二人］</span><i class="rt">約30秒</i></small><b>インドから生まれた、二つの「初めて」。</b><em>ラドヤード・キップリング ＋ <span class="nb">ラビンドラナート・タゴール</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rudyard-kipling--pearl-s-buck/" aria-label="アジアで育った、二人の受賞者。：ラドヤード・キップリング ＋ パール・S・バック"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［アジアで育つ］</span><i class="rt">約35秒</i></small><b>アジアで育った、二人の受賞者。</b><em>ラドヤード・キップリング ＋ <span class="nb">パール・S・バック</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rudyard-kipling--t-s-eliot/" aria-label="荒地の詩人が、キップリングを選んだ。：ラドヤード・キップリング ＋ T・S・エリオット"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［詩人が選んだ詩］</span><i class="rt">約30秒</i></small><b>荒地の詩人が、キップリングを選んだ。</b><em>ラドヤード・キップリング ＋ <span class="nb">T・S・エリオット</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-white-mans-burden--shooting-an-elephant/" aria-label="帝国の詩の裏側を、ビルマの警官が書いた。：キップリング「白人の責務」 ＋ ジョージ・オーウェル『象を撃つ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［帝国の内側］</span><i class="rt">約30秒</i></small><b>帝国の詩の裏側を、ビルマの警官が書いた。</b><em>キップリング「白人の責務」 ＋ <span class="nb">ジョージ・オーウェル『象を撃つ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rudyard-kipling--rabindranath-tagore/" aria-label="インドから生まれた、二つの「初めて」。：ラドヤード・キップリング ＋ ラビンドラナート・タゴール"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［インドの二人］</span><i class="rt">約30秒</i></small><b>インドから生まれた、二つの「初めて」。</b><em>ラドヤード・キップリング ＋ <span class="nb">ラビンドラナート・タゴール</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/rudyard-kipling--rabindranath-tagore/" aria-label="インドから生まれた、二つの「初めて」。：ラドヤード・キップリング ＋ ラビンドラナート・タゴール"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［インドの二人］</span><i class="rt">約30秒</i></small><b>インドから生まれた、二つの「初めて」。</b><em>ラドヤード・キップリング ＋ <span class="nb">ラビンドラナート・タゴール</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/the-white-mans-burden--shooting-an-elephant/" aria-label="帝国の詩の裏側を、ビルマの警官が書いた。：キップリング「白人の責務」 ＋ ジョージ・オーウェル『象を撃つ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［帝国の内側］</span><i class="rt">約30秒</i></small><b>帝国の詩の裏側を、ビルマの警官が書いた。</b><em>キップリング「白人の責務」 ＋ <span class="nb">ジョージ・オーウェル『象を撃つ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,22 +266,22 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/rabindranath-tagore/?c=rudyard-kipling--rabindranath-tagore">
-            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1861年</small>
-              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
+            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1936年</small>
+              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
+          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
             
-            <small>［序文を書いた詩人］　事実</small>
-            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/w-b-yeats/?c=rabindranath-tagore--w-b-yeats">
-            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+            <small>［アジアで育つ］　似ている</small>
+            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
+            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1892年</small>
+              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -298,110 +298,110 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
             
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1867年</small>
-              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
+            <small>［二つの賞］　ハブ</small>
+            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
+            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1941年</small>
+              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rabindranath-tagore--romain-rolland/">
+          <a class="seg" href="c/elmer-gantry--nobel-literature-laureates/">
             
-            <small>［一通の手紙から］　事実</small>
-            <b><span class="seg-copy">一通の手紙が、東西の友をつくった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/romain-rolland/?c=rabindranath-tagore--romain-rolland">
-            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1866年</small>
-              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
+            <small>［1930年の受賞］　ハブ</small>
+            <b><span class="seg-copy">伝道者を皮肉る作家は、アメリカ初の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/elmer-gantry/?c=elmer-gantry--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/elmer-gantry.jpg" alt="映画「エルマー・ガントリー」" data-k="elmer-gantry" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1960年</small>
+              <b>映画「エルマー・ガントリー」</b><span>シンクレア・ルイスの小説をもとに、口のうまい男が信仰復興運動の伝道者として成り上がっていく姿を描いた映画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
+          <a class="seg" href="c/elmer-gantry--anti-intellectualism-in-american-life/">
             
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/thomas-mann--der-zauberberg/">
-            
-            <small>［名前の出なかった傑作］　事実</small>
-            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
-            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1924年</small>
-              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
-            
-            <small>［忘れられた名優］　事実</small>
-            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
-            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1956年</small>
-              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+            <small>［信仰復興運動］　似ている</small>
+            <b><span class="seg-copy">熱狂させる伝道者を、映画も歴史書も描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anti-intellectualism-in-american-life/?c=elmer-gantry--anti-intellectualism-in-american-life">
+            <span class="st-img"><img src="img/works/anti-intellectualism-in-american-life.jpg" alt="アメリカの反知性主義" data-k="anti-intellectualism-in-american-life" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1963年</small>
+              <b>アメリカの反知性主義</b><span>アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--kudo-kankuro/">
+          <a class="seg" href="c/anti-intellectualism--anti-intellectualism-in-american-life/">
             
-            <small>［承認欲求］　作者と作品</small>
-            <b><span class="seg-copy">宮藤官九郎が描く、「承認欲求」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kudo-kankuro/?c=did-someone-happen-to-mention-me--kudo-kankuro">
-            <span class="st-img"><img src="img/works/kudo-kankuro.jpg" alt="宮藤官九郎" data-k="kudo-kankuro" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1970年</small>
-              <b>宮藤官九郎</b><span>『池袋ウエストゲートパーク』『あまちゃん』『不適切にもほどがある！』などの脚本で知られる。</span></span>
+            <small>［言葉と本］　事実</small>
+            <b><span class="seg-copy">ひとつの言葉を、一冊の本が論じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anti-intellectualism/?c=anti-intellectualism--anti-intellectualism-in-american-life">
+            <span class="st-img"><img src="img/works/anti-intellectualism.jpg" alt="反知性主義" data-k="anti-intellectualism" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>言葉</small>
+              <b>反知性主義</b><span>知性や知識人への反発・不信を表す言葉。ホーフスタッター『アメリカの反知性主義』（1963）は、この言葉をテーマにアメリカ社会の歴史を論じた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--king-lear/">
+          <a class="seg" href="c/anti-intellectualism-in-american-life--richard-hofstadter/">
             
-            <small>［リア王の俳優］　事実</small>
-            <b><span class="seg-copy">王座を失う王を演じ、自分も忘れられた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/king-lear/?c=did-someone-happen-to-mention-me--king-lear">
-            <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>戯曲・1606年</small>
-              <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
+            <small>［著者と作品］　作者と作品</small>
+            <b><span class="seg-copy">ピュリッツァー賞を二度受けた歴史家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/richard-hofstadter/?c=anti-intellectualism-in-american-life--richard-hofstadter">
+            <span class="st-img"><img src="img/works/richard-hofstadter.jpg" alt="リチャード・ホーフスタッター" data-k="richard-hofstadter" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>リチャード・ホーフスタッター</b><span>アメリカの歴史家。コロンビア大学で教え、『アメリカの反知性主義』などで二度ピュリッツァー賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/king-lear--william-shakespeare/">
+          <a class="seg" href="c/la-nausee--nobel-literature-laureates/">
             
-            <small>［王の前の初演］　作者と作品</small>
-            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/william-shakespeare/?c=king-lear--william-shakespeare">
-            <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1564年</small>
-              <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
+            <small>［辞退した作家］　事実</small>
+            <b><span class="seg-copy">『嘔吐』の作家は、ノーベル賞を断った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/la-nausee/?c=la-nausee--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1938年</small>
+              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--high-and-low/">
+          <a class="seg" href="c/the-outsider--la-nausee/">
             
-            <small>［原作から再解釈へ］　事実</small>
-            <b><span class="seg-copy">誘拐劇は、60年後にアメリカへ戻った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［吐き気］　事実</small>
+            <b><span class="seg-copy">世界がただ在ることに、吐き気がした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--la-nausee">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--colin-wilson/">
+            
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">24歳の作家は、図書館で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/colin-wilson/?c=the-outsider--colin-wilson">
+            <span class="st-img"><img src="img/works/colin-wilson.jpg" alt="コリン・ウィルソン" data-k="colin-wilson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1931年</small>
+              <b>コリン・ウィルソン</b><span>英国の作家・評論家。『アウトサイダー』でデビューし、犯罪やオカルトまで、幅広い主題を書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--k-pax/">
+            
+            <small>［外から来た者］　似ている</small>
+            <b><span class="seg-copy">彼は、遠い星から来たと言う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/k-pax/?c=the-outsider--k-pax">
+            <span class="st-img"><img src="img/works/k-pax.jpg" alt="『光の旅人 K-PAX』" data-k="k-pax" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2001年</small>
+              <b>『光の旅人 K-PAX』</b><span>「K-PAX という星から来た」と語る男プロートと、彼を診る精神科医の物語。ケヴィン・スペイシーとジェフ・ブリッジスが演じた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"英国の詩人が、米国に呼びかけた。","alternativeHeadline":"米国への呼びかけ","about":[{"@type":"Person","name":"ラドヤード・キップリング","description":"インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。"},{"@type":"CreativeWork","name":"キップリング「白人の責務」","description":"1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。","creator":{"@type":"Person","name":"ラドヤード・キップリング"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:43:00.000Z","dateModified":"2026-11-28T08:43:00.000Z","inLanguage":"ja","articleBody":"キップリングの詩「白人の責務」は、英国ではなく米国に向けて書かれた。1899年2月に発表されたこの詩は、米西戦争ののち米国が手に入れたフィリピンを、米国自身が治めるよう促すものだった。「白人の責務を担え」と繰り返す詩句は、文明を広めることを白人の使命とみなす考えを表し、のちに帝国主義を象徴する言葉として引かれるようになる。8年後の1907年、キップリングは英語で書く作家として初めて、また41歳という史上最年少で、ノーベル文学賞を受けた。","url":"https://beautifulcontext.com/c/rudyard-kipling--the-white-mans-burden/","citation":[{"@type":"CreativeWork","name":"The White Man's Burden","url":"https://en.wikipedia.org/wiki/The_White_Man%27s_Burden","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"1907 Nobel Prize in Literature","url":"https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Youngest recipient of the Nobel Prize for literature","url":"https://guinnessworldrecords.com/world-records/youngest-recipient-of-the-nobel-prize-for-literature","publisher":{"@type":"Organization","name":"Guinness World Records"}}],"image":"https://beautifulcontext.com/img/works/rudyard-kipling.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

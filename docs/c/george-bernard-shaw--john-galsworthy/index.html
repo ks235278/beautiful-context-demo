@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジョージ・バーナード・ショーの作品ページへ"><div class="art"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ジョン・ゴールズワージーの作品ページへ"><div class="art"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ジョン・ゴールズワージー">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジョージ・バーナード・ショーの作品ページへ"><div class="art"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ジョン・ゴールズワージーの作品ページへ"><div class="art"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ジョージ・バーナード・ショー">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>イェイツが頼み、そして断った戯曲。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>同じ劇場から、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rabindranath-tagore--romain-rolland/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>一通の手紙が、東西の友をつくった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/john-galsworthy--joseph-conrad/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>船の一等航海士は、まだ作家ではなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>同じ劇場から、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/t-e-lawrence--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>アラビアのロレンスは、ショーを名乗った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--t-e-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>英雄は、名前を捨てて兵卒に。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--tanaka-isson/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>画壇の外で、描き続けた画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/w-b-yeats--george-bernard-shaw/" aria-label="イェイツが頼み、そして断った戯曲。：W・B・イェイツ ＋ ジョージ・バーナード・ショー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［断られた戯曲］</span><i class="rt">約35秒</i></small><b>イェイツが頼み、そして断った戯曲。</b><em>W・B・イェイツ ＋ <span class="nb">ジョージ・バーナード・ショー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/t-e-lawrence--george-bernard-shaw/" aria-label="アラビアのロレンスは、ショーを名乗った。：T・E・ロレンス ＋ ジョージ・バーナード・ショー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［借りた名前］</span><i class="rt">約30秒</i></small><b>アラビアのロレンスは、ショーを名乗った。</b><em>T・E・ロレンス ＋ <span class="nb">ジョージ・バーナード・ショー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/john-galsworthy--joseph-conrad/" aria-label="船の一等航海士は、まだ作家ではなかった。：ジョン・ゴールズワージー ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トレンズ号の航海士］</span><i class="rt">約30秒</i></small><b>船の一等航海士は、まだ作家ではなかった。</b><em>ジョン・ゴールズワージー ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/george-bernard-shaw--bob-dylan/" aria-label="ノーベル賞とオスカー、両方を持つ二人。：ジョージ・バーナード・ショー ＋ ボブ・ディラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［二つの賞］</span><i class="rt">約30秒</i></small><b>ノーベル賞とオスカー、両方を持つ二人。</b><em>ジョージ・バーナード・ショー ＋ <span class="nb">ボブ・ディラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/rabindranath-tagore--romain-rolland/" aria-label="一通の手紙が、東西の友をつくった。：ラビンドラナート・タゴール ＋ ロマン・ロラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［一通の手紙から］</span><i class="rt">約35秒</i></small><b>一通の手紙が、東西の友をつくった。</b><em>ラビンドラナート・タゴール ＋ <span class="nb">ロマン・ロラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/t-e-lawrence--george-bernard-shaw/" aria-label="アラビアのロレンスは、ショーを名乗った。：T・E・ロレンス ＋ ジョージ・バーナード・ショー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［借りた名前］</span><i class="rt">約30秒</i></small><b>アラビアのロレンスは、ショーを名乗った。</b><em>T・E・ロレンス ＋ <span class="nb">ジョージ・バーナード・ショー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/romain-rolland/?c=rabindranath-tagore--romain-rolland">
-            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1866年</small>
-              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
+          <a class="fstop" href="w/t-e-lawrence/?c=t-e-lawrence--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1888年</small>
+              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
+          <a class="seg" href="c/the-outsider--t-e-lawrence/">
             
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/thomas-mann--der-zauberberg/">
-            
-            <small>［名前の出なかった傑作］　事実</small>
-            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
-            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1924年</small>
-              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
-            
-            <small>［忘れられた名優］　事実</small>
-            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
-            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1956年</small>
-              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+            <small>［名前を捨てた英雄］　事実</small>
+            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--t-e-lawrence">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--kudo-kankuro/">
+          <a class="seg" href="c/the-outsider--tanaka-isson/">
             
-            <small>［承認欲求］　作者と作品</small>
-            <b><span class="seg-copy">宮藤官九郎が描く、「承認欲求」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kudo-kankuro/?c=did-someone-happen-to-mention-me--kudo-kankuro">
-            <span class="st-img"><img src="img/works/kudo-kankuro.jpg" alt="宮藤官九郎" data-k="kudo-kankuro" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1970年</small>
-              <b>宮藤官九郎</b><span>『池袋ウエストゲートパーク』『あまちゃん』『不適切にもほどがある！』などの脚本で知られる。</span></span>
+            <small>［中央から離れて］　似ている</small>
+            <b><span class="seg-copy">画壇の外で、描き続けた画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tanaka-isson/?c=the-outsider--tanaka-isson">
+            <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1908年</small>
+              <b>田中一村</b><span>50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--king-lear/">
+          <a class="seg" href="c/tanaka-isson--kusamakura/">
             
-            <small>［リア王の俳優］　事実</small>
-            <b><span class="seg-copy">王座を失う王を演じ、自分も忘れられた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/king-lear/?c=did-someone-happen-to-mention-me--king-lear">
-            <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>戯曲・1606年</small>
-              <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
+            <small>［世を離れて描く］　似ている</small>
+            <b><span class="seg-copy">小説の画工を、生きたかのような画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kusamakura/?c=tanaka-isson--kusamakura">
+            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1906年</small>
+              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/king-lear--william-shakespeare/">
+          <a class="seg" href="c/glenn-gould--kusamakura/">
             
-            <small>［王の前の初演］　作者と作品</small>
-            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/william-shakespeare/?c=king-lear--william-shakespeare">
-            <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1564年</small>
-              <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
+            <small>［非人情という共通言語］　事実</small>
+            <b><span class="seg-copy">枕元にあった二冊は、聖書と『草枕』だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/glenn-gould/?c=glenn-gould--kusamakura">
+            <span class="st-img"><img src="img/gould.jpg" alt="グレン・グールド" data-k="glenn-gould" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1932年</small>
+              <b>グレン・グールド</b><span>バッハ演奏で知られ、クラシック音楽における「演奏とは何か」という考え方そのものを変えた20世紀を代表するピアニスト。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--high-and-low/">
+          <a class="seg" href="c/glenn-gould--goldberg-variations/">
             
-            <small>［原作から再解釈へ］　事実</small>
-            <b><span class="seg-copy">誘拐劇は、60年後にアメリカへ戻った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［デビューと再録音］　事実</small>
+            <b><span class="seg-copy">デビュー盤と同じ曲を、死の前年に録り直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/goldberg-variations/?c=glenn-gould--goldberg-variations">
+            <span class="st-img"><img src="img/works/goldberg-variations.jpg" alt="バッハ『ゴールドベルク変奏曲』" data-k="goldberg-variations" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1741年</small>
+              <b>バッハ『ゴールドベルク変奏曲』</b><span>アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/high-and-low--kings-ransom/">
+          <a class="seg" href="c/goldberg-variations--brad-mehldau/">
             
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">身代金の電話は、横浜の高台で鳴った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kings-ransom/?c=high-and-low--kings-ransom">
-            <span class="st-img"><img src="img/kings-ransom.jpg" alt="エド・マクベイン『キングの身代金』" data-k="kings-ransom" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1959年</small>
-              <b>エド・マクベイン『キングの身代金』</b><span>架空の街アイソラの87分署を舞台にした警察小説シリーズの一作。原題『King’s Ransom』。靴会社の重役のもとに、身代金を要求する電話がかかってくる。</span></span>
+            <small>［バッハを経由して］　ハブ</small>
+            <b><span class="seg-copy">ゴールドベルクの主題にジャズ奏者が応えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/brad-mehldau/?c=goldberg-variations--brad-mehldau">
+            <span class="st-img"><img src="img/works/brad-mehldau.jpg" alt="ブラッド・メルドー" data-k="brad-mehldau" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1970年</small>
+              <b>ブラッド・メルドー</b><span>アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--kings-ransom/">
+          <a class="seg" href="c/kusamakura--natsume-soseki/">
             
-            <small>［もう一本の源流］　事実</small>
-            <b><span class="seg-copy">黒澤の映画の前にも、一冊の小説があった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/highest-2-lowest/?c=highest-2-lowest--kings-ransom">
-            <span class="st-img"><img src="img/highest.jpg" alt="『HIGHEST 2 LOWEST』" data-k="highest-2-lowest" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2025年</small>
-              <b>『HIGHEST 2 LOWEST』</b><span>スパイク・リーが、黒澤明『天国と地獄』の構造を現代のニューヨークへ移し替えた作品。富、家族、選択の価値が問われる。</span></span>
+            <small>［旅が生んだ『草枕』］　作者と作品</small>
+            <b><span class="seg-copy">「非人情」の小説には、漱石の芸術論が表れた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/natsume-soseki/?c=kusamakura--natsume-soseki">
+            <span class="st-img"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>夏目漱石</b><span>『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--pluribus/">
+          <a class="seg" href="c/natsume-soseki--zhou-tokyo-diary/">
             
-            <small>［同じ配信の窓］　事実</small>
-            <b><span class="seg-copy">誘拐劇とSFが、同じ画面から届く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pluribus/?c=highest-2-lowest--pluribus">
-            <span class="st-img"><img src="img/works/pluribus.jpg" alt="ヴィンス・ギリガン『プルリブス』" data-k="pluribus" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2025年</small>
-              <b>ヴィンス・ギリガン『プルリブス』</b><span>『ブレイキング・バッド』のヴィンス・ギリガンが手がけた Apple TV のドラマ。人々の心がひとつに溶け合っていく世界で、その輪に加われない数少ない人間の一人である女性を描く。</span></span>
+            <small>［異国の都の記録］　似ている</small>
+            <b><span class="seg-copy">漱石はロンドンで、周恩来は東京で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=natsume-soseki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/pluribus--parasyte/">
+          <a class="seg" href="c/kanyoro--zhou-tokyo-diary/">
             
-            <small>［内側から入れ替わる人類］　似ている</small>
-            <b><span class="seg-copy">隣の人が、昨日までの人ではない。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/parasyte/?c=pluribus--parasyte">
-            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1989年</small>
-              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
+            <small>［若き日の東京］　事実</small>
+            <b><span class="seg-copy">百年前の留学生は、神田の街を歩いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+            
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--daiyame/">
+            
+            <small>［今夜のだいやめ］　似ている</small>
+            <b><span class="seg-copy">「だいやめ」とは、つまり今夜の一杯だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/daiyame/?c=gyoza-sakaba-kachidoki--daiyame">
+            <span class="st-img"><img src="img/works/daiyame.jpg" alt="芋焼酎『だいやめ DAIYAME』" data-k="daiyame" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>酒</small>
+              <b>芋焼酎『だいやめ DAIYAME』</b><span>鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"同じ劇場から、二人の受賞者。","alternativeHeadline":"ロイヤル・コート","about":[{"@type":"Person","name":"ジョージ・バーナード・ショー","description":"ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。"},{"@type":"Person","name":"ジョン・ゴールズワージー","description":"英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:38:00.000Z","dateModified":"2026-11-28T08:38:00.000Z","inLanguage":"ja","articleBody":"ロンドンのロイヤル・コート劇場は、20世紀のはじめ、ショーとゴールズワージーの新作を相次いで世に出した。1904年から1907年まで、この劇場はJ・E・ヴェドレンヌとハーリー・グランヴィル＝バーカーの運営のもとで新作を上演した。ショーの『ジョン・ブルのもう一つの島』や『バーバラ少佐』も、ここで初演されている。1906年9月25日には、ゴールズワージーの最初の戯曲『銀の箱』が幕を開けた。酒に酔った金持ちの息子の盗みと、貧しい男の盗みを並べ、裁きの不公平を描いた作品である。同じ舞台から出た二人の劇作家は、1925年と1932年に、それぞれノーベル文学賞を受けた。","url":"https://beautifulcontext.com/c/george-bernard-shaw--john-galsworthy/","citation":[{"@type":"CreativeWork","name":"The Silver Box","url":"https://en.wikipedia.org/wiki/The_Silver_Box","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"John Bull's Other Island","url":"https://en.wikipedia.org/wiki/John_Bull%27s_Other_Island","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Major Barbara","url":"https://en.wikipedia.org/wiki/Major_Barbara","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"All Nobel Prizes in Literature","url":"https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/","publisher":{"@type":"Organization","name":"Nobel Prize"}}],"image":"https://beautifulcontext.com/img/works/george-bernard-shaw.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コリン・ウィルソン『アウトサイダー』の作品ページへ"><div class="art"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="田中一村の作品ページへ"><div class="art"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：コリン・ウィルソン『アウトサイダー』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コリン・ウィルソン『アウトサイダー』の作品ページへ"><div class="art"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="田中一村の作品ページへ"><div class="art"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：田中一村">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/adan--tanaka-isson/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>アダンの海辺は、一村の「閻魔大王への土産」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/adan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>画壇の外で、描き続けた画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-outsider--colin-wilson/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>24歳の作家は、図書館で書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/colin-wilson.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--k-pax/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>彼は、遠い星から来たと言う。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/k-pax.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--fyodor-dostoevsky/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>着想の日の回想に、ラスコーリニコフの名。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/fyodor-dostoevsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/the-outsider--t-e-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>英雄は、名前を捨てて兵卒に。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>画壇の外で、描き続けた画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/tanaka-isson--kusamakura/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>小説の画工を、生きたかのような画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/glenn-gould--kusamakura/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>枕元にあった二冊は、聖書と『草枕』だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/glenn-gould--goldberg-variations/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>デビュー盤と同じ曲を、死の前年に録り直した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/goldberg-variations.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-outsider--colin-wilson/" aria-label="24歳の作家は、図書館で書いた。：コリン・ウィルソン『アウトサイダー』 ＋ コリン・ウィルソン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/colin-wilson.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［作者と作品］</span><i class="rt">約20秒</i></small><b>24歳の作家は、図書館で書いた。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">コリン・ウィルソン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/tanaka-isson--kusamakura/" aria-label="小説の画工を、生きたかのような画家。：田中一村 ＋ 夏目漱石『草枕』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［世を離れて描く］</span><i class="rt">約25秒</i></small><b>小説の画工を、生きたかのような画家。</b><em>田中一村 ＋ <span class="nb">夏目漱石『草枕』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/colin-wilson/?c=the-outsider--colin-wilson">
-            <span class="st-img"><img src="img/works/colin-wilson.jpg" alt="コリン・ウィルソン" data-k="colin-wilson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1931年</small>
-              <b>コリン・ウィルソン</b><span>英国の作家・評論家。『アウトサイダー』でデビューし、犯罪やオカルトまで、幅広い主題を書いた。</span></span>
+          <a class="fstop" href="w/kusamakura/?c=tanaka-isson--kusamakura">
+            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1906年</small>
+              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--k-pax/">
+          <a class="seg" href="c/glenn-gould--kusamakura/">
             
-            <small>［外から来た者］　似ている</small>
-            <b><span class="seg-copy">彼は、遠い星から来たと言う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/k-pax/?c=the-outsider--k-pax">
-            <span class="st-img"><img src="img/works/k-pax.jpg" alt="『光の旅人 K-PAX』" data-k="k-pax" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2001年</small>
-              <b>『光の旅人 K-PAX』</b><span>「K-PAX という星から来た」と語る男プロートと、彼を診る精神科医の物語。ケヴィン・スペイシーとジェフ・ブリッジスが演じた。</span></span>
+            <small>［非人情という共通言語］　事実</small>
+            <b><span class="seg-copy">枕元にあった二冊は、聖書と『草枕』だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/glenn-gould/?c=glenn-gould--kusamakura">
+            <span class="st-img"><img src="img/gould.jpg" alt="グレン・グールド" data-k="glenn-gould" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1932年</small>
+              <b>グレン・グールド</b><span>バッハ演奏で知られ、クラシック音楽における「演奏とは何か」という考え方そのものを変えた20世紀を代表するピアニスト。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--fyodor-dostoevsky/">
+          <a class="seg" href="c/glenn-gould--goldberg-variations/">
             
-            <small>［アウトサイダーの系譜］　事実</small>
-            <b><span class="seg-copy">着想の日の回想に、ラスコーリニコフの名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fyodor-dostoevsky/?c=the-outsider--fyodor-dostoevsky">
-            <span class="st-img"><img src="img/works/fyodor-dostoevsky.jpg" alt="ドストエフスキー" data-k="fyodor-dostoevsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ドストエフスキー</b><span>ロシアの作家。『罪と罰』『カラマーゾフの兄弟』などで、人間の内面と信仰を深く描いた。</span></span>
+            <small>［デビューと再録音］　事実</small>
+            <b><span class="seg-copy">デビュー盤と同じ曲を、死の前年に録り直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/goldberg-variations/?c=glenn-gould--goldberg-variations">
+            <span class="st-img"><img src="img/works/goldberg-variations.jpg" alt="バッハ『ゴールドベルク変奏曲』" data-k="goldberg-variations" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1741年</small>
+              <b>バッハ『ゴールドベルク変奏曲』</b><span>アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/crime-and-punishment--fyodor-dostoevsky/">
+          <a class="seg" href="c/goldberg-variations--brad-mehldau/">
             
-            <small>［作家と作品］　作者と作品</small>
-            <b><span class="seg-copy">理屈で殺した青年を、罪の意識が追いつめる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/crime-and-punishment/?c=crime-and-punishment--fyodor-dostoevsky">
-            <span class="st-img"><img src="img/works/crime-and-punishment.jpg" alt="罪と罰" data-k="crime-and-punishment" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1866年</small>
-              <b>罪と罰</b><span>貧しい元学生ラスコーリニコフが、自分の理屈で老婆を殺し、罪の意識に追いつめられていく長編小説。</span></span>
+            <small>［バッハを経由して］　ハブ</small>
+            <b><span class="seg-copy">ゴールドベルクの主題にジャズ奏者が応えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/brad-mehldau/?c=goldberg-variations--brad-mehldau">
+            <span class="st-img"><img src="img/works/brad-mehldau.jpg" alt="ブラッド・メルドー" data-k="brad-mehldau" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1970年</small>
+              <b>ブラッド・メルドー</b><span>アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--barbusse-l-enfer/">
+          <a class="seg" href="c/kusamakura--natsume-soseki/">
             
-            <small>［壁の穴から］　事実</small>
-            <b><span class="seg-copy">壁の穴から、世界を覗いた男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/barbusse-l-enfer/?c=the-outsider--barbusse-l-enfer">
-            <span class="st-img"><img src="img/works/barbusse-l-enfer.jpg" alt="アンリ・バルビュス『地獄』" data-k="barbusse-l-enfer" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1908年</small>
-              <b>アンリ・バルビュス『地獄』</b><span>パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。</span></span>
+            <small>［旅が生んだ『草枕』］　作者と作品</small>
+            <b><span class="seg-copy">「非人情」の小説には、漱石の芸術論が表れた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/natsume-soseki/?c=kusamakura--natsume-soseki">
+            <span class="st-img"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>夏目漱石</b><span>『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--h-g-wells/">
+          <a class="seg" href="c/natsume-soseki--zhou-tokyo-diary/">
             
-            <small>［盲人の国］　事実</small>
-            <b><span class="seg-copy">第1章の題は、ウェルズの短編から。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/h-g-wells/?c=the-outsider--h-g-wells">
-            <span class="st-img"><img src="img/works/h-g-wells.jpg" alt="H・G・ウェルズ" data-k="h-g-wells" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1866年</small>
-              <b>H・G・ウェルズ</b><span>『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。</span></span>
+            <small>［異国の都の記録］　似ている</small>
+            <b><span class="seg-copy">漱石はロンドンで、周恩来は東京で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=natsume-soseki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--la-nausee/">
+          <a class="seg" href="c/kanyoro--zhou-tokyo-diary/">
             
-            <small>［吐き気］　事実</small>
-            <b><span class="seg-copy">世界がただ在ることに、吐き気がした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/la-nausee/?c=the-outsider--la-nausee">
-            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1938年</small>
-              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
+            <small>［若き日の東京］　事実</small>
+            <b><span class="seg-copy">百年前の留学生は、神田の街を歩いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/la-nausee--l-etranger/">
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
             
-            <small>［書評の往復］　事実</small>
-            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/l-etranger/?c=la-nausee--l-etranger">
-            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1942年</small>
-              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--l-etranger/">
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--daiyame/">
             
-            <small>［同じ英題］　事実</small>
-            <b><span class="seg-copy">英訳の題も、アウトサイダー。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--l-etranger">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+            <small>［今夜のだいやめ］　似ている</small>
+            <b><span class="seg-copy">「だいやめ」とは、つまり今夜の一杯だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/daiyame/?c=gyoza-sakaba-kachidoki--daiyame">
+            <span class="st-img"><img src="img/works/daiyame.jpg" alt="芋焼酎『だいやめ DAIYAME』" data-k="daiyame" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>酒</small>
+              <b>芋焼酎『だいやめ DAIYAME』</b><span>鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--vaslav-nijinsky/">
+          <a class="seg" href="c/daiyame--domaine-tetta/">
             
-            <small>［最も不快な記録］　事実</small>
-            <b><span class="seg-copy">いちばん不快な記録と呼ばれた手記。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/vaslav-nijinsky/?c=the-outsider--vaslav-nijinsky">
-            <span class="st-img"><img src="img/works/vaslav-nijinsky.jpg" alt="ヴァーツラフ・ニジンスキー" data-k="vaslav-nijinsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1889年</small>
-              <b>ヴァーツラフ・ニジンスキー</b><span>バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。</span></span>
+            <small>［名前が語る産地］　似ている</small>
+            <b><span class="seg-copy">焼酎の名は晩酌の言葉、ワイナリーの名は地名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/domaine-tetta/?c=daiyame--domaine-tetta">
+            <span class="st-img"><img src="img/works/domaine-tetta.jpg" alt="ドメーヌ・テッタ" data-k="domaine-tetta" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ワイナリー</small>
+              <b>ドメーヌ・テッタ</b><span>岡山県新見市哲多町でぶどうを育て、ワインを造るワイナリー。名前は土地の名から。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--vincent-van-gogh/">
+          <a class="seg" href="c/daiyame--tanqueray-no-ten/">
             
-            <small>［星月夜と最後の言葉］　事実</small>
-            <b><span class="seg-copy">『星月夜』と、最後の言葉のあいだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/vincent-van-gogh/?c=the-outsider--vincent-van-gogh">
-            <span class="st-img"><img src="img/works/vincent-van-gogh.jpg" alt="フィンセント・ファン・ゴッホ" data-k="vincent-van-gogh" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1853年</small>
-              <b>フィンセント・ファン・ゴッホ</b><span>オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。</span></span>
+            <small>［香りで選ぶ蒸留酒］　似ている</small>
+            <b><span class="seg-copy">ライチのような芋焼酎と生の柑橘のジン。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tanqueray-no-ten/?c=daiyame--tanqueray-no-ten">
+            <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>酒</small>
+              <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
+          <a class="seg" href="c/kanyoro--nurungji/">
             
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"画壇の外で、描き続けた画家。","alternativeHeadline":"中央から離れて","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Person","name":"田中一村","description":"50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T01:20:00.000Z","dateModified":"2026-09-14T01:20:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。ウィルソンの『アウトサイダー』は、社会の中に居場所を見いだせず、それでも自分の見たものを表現しようとした人々をたどった。田中一村は、中央の画壇に認められないまま50歳で奄美大島に渡り、大島紬の染色工として働きながら、亜熱帯の植物と鳥を描き続けた。その作品が広く知られたのは、亡くなったあとのことである。一村の生き方は、ウィルソンが描いたアウトサイダーの、日本のひとつの姿のように見える。","url":"https://beautifulcontext.com/c/the-outsider--tanaka-isson/","citation":[{"@type":"CreativeWork","name":"田中一村について","url":"https://amamipark.com/isson/%e7%94%b0%e4%b8%ad%e4%b8%80%e6%9d%91%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/","publisher":{"@type":"Organization","name":"鹿児島県奄美パーク"}},{"@type":"CreativeWork","name":"田中一村記念美術館","url":"https://www.amamipark.com/isson/","publisher":{"@type":"Organization","name":"鹿児島県奄美パーク"}},{"@type":"CreativeWork","name":"田中一村","url":"https://ja.wikipedia.org/wiki/田中一村","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"コリン・ウィルソン","url":"https://ja.wikipedia.org/wiki/コリン・ウィルソン","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>

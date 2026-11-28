@@ -1114,6 +1114,62 @@
       credit: 'チャンドス肖像画／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shakespeare.jpg',
       summary: 'イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。'
+    },
+    xGinga: {
+      title: '宮沢賢治『銀河鉄道の夜』', type: '小説', year: '1934', creator: '宮沢賢治',
+      slug: 'night-on-the-galactic-railroad', order: 158, image: 'img/works/night-on-the-galactic-railroad.jpg',
+      credit: '新潮文庫『新編 銀河鉄道の夜』（1989）の表紙／© 権利者／出典 Apple Books',
+      creditUrl: 'https://books.apple.com/jp/book/id828440706',
+      summary: '孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。'
+    },
+    xKazetachinu: {
+      title: '宮崎駿『風立ちぬ』', type: '映画', year: '2013', creator: '宮崎駿',
+      slug: 'the-wind-rises', order: 159, image: 'img/works/the-wind-rises.jpg',
+      credit: '『風立ちぬ』の場面写真／© 2013 Hayao Miyazaki/Studio Ghibli, NDHDMTK／出典 スタジオジブリ公式サイト',
+      creditUrl: 'https://www.ghibli.jp/works/kazetachinu/',
+      summary: '航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。'
+    },
+    xBergson: {
+      title: 'アンリ・ベルクソン', type: '人物', year: '1859', creator: '哲学者（1859–1941）',
+      slug: 'henri-bergson', order: 160, image: 'img/works/henri-bergson.jpg',
+      credit: 'アンリ・ベルクソン（撮影 アンリ・マニュエル）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg',
+      summary: '時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。'
+    },
+    xProust: {
+      title: 'マルセル・プルースト', type: '人物', year: '1871', creator: '作家（1871–1922）',
+      slug: 'marcel-proust', order: 161, image: 'img/works/marcel-proust.jpg',
+      credit: 'マルセル・プルースト（1895年、撮影 オットー・ヴェゲナー）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Marcel_Proust_1895.jpg',
+      summary: '長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。'
+    },
+    xFrance: {
+      title: 'アナトール・フランス', type: '人物', year: '1844', creator: '作家（1844–1924）',
+      slug: 'anatole-france', order: 162, image: 'img/works/anatole-france.jpg',
+      credit: 'アナトール・フランス（1893年、撮影 ポール・ナダール）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Anatole_France_1893.jpg',
+      summary: '書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。'
+    },
+    xYume: {
+      title: '黒澤明『夢』', type: '映画', year: '1990', creator: '黒澤明',
+      slug: 'akira-kurosawas-dreams', order: 163, image: 'img/works/akira-kurosawas-dreams.jpg',
+      credit: '© 権利者／出典 映画.com',
+      creditUrl: 'https://eiga.com/movie/30817/',
+      summary: '黒澤明が実際に繰り返し見た夢をもとにした、八つの短い話からなる映画。寺尾聰が全編の「私」を演じた。'
+    },
+    xDylan: {
+      title: 'ボブ・ディラン', type: '人物', year: '1941', creator: 'シンガーソングライター（1941–）',
+      slug: 'bob-dylan', order: 164, image: 'img/works/bob-dylan.jpg',
+      credit: 'ボブ・ディラン（1965年の宣伝写真、撮影 ダニエル・クレイマー）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bob_Dylan_1965_publicity_photo.jpg',
+      summary: 'アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。'
+    },
+    xLit: {
+      title: 'ソフィア・コッポラ『ロスト・イン・トランスレーション』', type: '映画', year: '2003', creator: 'ソフィア・コッポラ',
+      slug: 'lost-in-translation', order: 165, image: 'img/works/lost-in-translation.jpg',
+      credit: '© 権利者／出典 映画.com',
+      creditUrl: 'https://eiga.com/movie/1507/',
+      summary: '東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。'
     }
   };
 
@@ -5382,6 +5438,650 @@
           '<p>書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。</p>' +
           '<p>作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。</p>' +
           '<p>それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rms-titanic--night-on-the-galactic-railroad',
+      createdAt: '2026-11-28T11:00:00.000Z',
+      updatedAt: '2026-11-28T11:00:00.000Z',
+      a: W.lTitanic,
+      b: W.xGinga,
+      context: {
+        routeName: '氷山の客船',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '氷山に沈んだ客船',
+        score: [5, 5, 5, 4],
+        headline: '銀河鉄道に乗ってきた、\n沈んだ船の姉弟。',
+        slug: 'rms-titanic--night-on-the-galactic-railroad',
+        relation: 'タイタニック号 ── 氷山に沈んだ客船 ── 宮沢賢治『銀河鉄道の夜』',
+        leftStation: 'タイタニック号',
+        rightStation: '銀河鉄道の夜',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。</strong></p>' +
+          '<p>青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフにした場面とされる。</p>' +
+          '<p>草稿の一つには、賛美歌「主よみもとに近づかん」の歌詞が書かれていた。1912年、沈みゆくタイタニック号の上で楽団が演奏したと伝えられる曲である。物語は1924年ごろに書きはじめられ、賢治の死後、1934年に初めて刊行された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-haruomi--night-on-the-galactic-railroad',
+      createdAt: '2026-11-28T10:59:00.000Z',
+      updatedAt: '2026-11-28T10:59:00.000Z',
+      a: W.lHaruomi,
+      b: W.xGinga,
+      context: {
+        routeName: '運命の映画音楽',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1985年のアニメ映画',
+        score: [5, 5, 5, 5],
+        headline: '生還者の孫が、\n銀河鉄道に音をつけた。',
+        slug: 'hosono-haruomi--night-on-the-galactic-railroad',
+        relation: '細野晴臣 ── 1985年のアニメ映画 ── 宮沢賢治『銀河鉄道の夜』',
+        leftStation: '細野晴臣',
+        rightStation: '銀河鉄道の夜',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1985年、ますむらひろしの描く猫のキャラクターで作られたアニメ映画『銀河鉄道の夜』の音楽を、細野晴臣が担当した。</strong></p>' +
+          '<p>物語には、氷山にぶつかって沈んだ客船の乗客が出てくる。タイタニック号の沈没をモチーフにした場面だ。そして細野の祖父・細野正文は、そのタイタニック号から生還した日本人だった。</p>' +
+          '<p>公開当時、この組み合わせは奇縁として紹介された。細野自身も、偶然ではなく運命的なものと受けとめたと語っている。映画は、この船の場面だけを猫の世界ではなく人間の世界の出来事として描いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-der-zauberberg--the-wind-rises',
+      createdAt: '2026-11-28T10:58:00.000Z',
+      updatedAt: '2026-11-28T10:58:00.000Z',
+      a: W.lZauberberg,
+      b: W.xKazetachinu,
+      context: {
+        routeName: '軽井沢の魔の山',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'カストルプ',
+        score: [5, 4, 5, 5],
+        headline: '二郎が軽井沢で会った\nカストルプという男。',
+        slug: 'der-zauberberg--the-wind-rises',
+        relation: 'トーマス・マン『魔の山』 ── カストルプ ── 宮崎駿『風立ちぬ』',
+        leftStation: '魔の山',
+        rightStation: '風立ちぬ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>宮崎駿『風立ちぬ』（2013年）で、堀越二郎は避暑地・軽井沢のホテルで、カストルプと呼ばれるドイツ人に出会う。</strong></p>' +
+          '<p>トーマス・マン『魔の山』の主人公の名も、ハンス・カストルプである。『魔の山』は、スイスの高原の結核療養所で七年を過ごす青年の物語だ。</p>' +
+          '<p>映画の菜穂子もまた、結核を患っている。宮崎は療養の地・軽井沢を『魔の山』の舞台に重ねたとされる。ナチスに批判的なカストルプは、やがて国家に追われる人物として描かれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-matsuda-seiko--the-wind-rises',
+      createdAt: '2026-11-28T10:57:00.000Z',
+      updatedAt: '2026-11-28T10:57:00.000Z',
+      a: W.lSeiko,
+      b: W.xKazetachinu,
+      context: {
+        routeName: 'もう一つの風立ちぬ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '堀辰雄『風立ちぬ』',
+        score: [4, 5, 4, 4],
+        headline: '聖子とジブリが、\n同じ小説の題を借りた。',
+        slug: 'matsuda-seiko--the-wind-rises',
+        relation: '松田聖子 ── 堀辰雄『風立ちぬ』 ── 宮崎駿『風立ちぬ』',
+        leftStation: '松田聖子',
+        rightStation: '風立ちぬ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>松田聖子の「風立ちぬ」（1981年）と、宮崎駿の『風立ちぬ』（2013年）。題はどちらも、堀辰雄の小説『風立ちぬ』から来ている。</strong></p>' +
+          '<p>聖子の曲は、堀辰雄の小説が大好きだったというプロデューサー若松宗雄の企画だった。作詞の松本隆は、軽井沢の万平ホテルの風が抜けるカフェテラスを思い浮かべて詞を書いたという。作曲は、松本とはっぴいえんどで組んでいた大瀧詠一。大瀧が作曲した聖子のシングルは、この一曲だけである。</p>' +
+          '<p>宮崎の映画は、堀辰雄の小説と航空技術者・堀越二郎の半生を重ねた物語で、やはり軽井沢が大切な舞台になる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-t-e-lawrence--george-bernard-shaw',
+      createdAt: '2026-11-28T10:56:00.000Z',
+      updatedAt: '2026-11-28T10:56:00.000Z',
+      a: W.lTelawrence,
+      b: W.lShaw,
+      context: {
+        routeName: '借りた名前',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'T・E・ショー',
+        score: [5, 4, 4, 3],
+        headline: 'アラビアのロレンスは、\nショーを名乗った。',
+        slug: 't-e-lawrence--george-bernard-shaw',
+        relation: 'T・E・ロレンス ── T・E・ショー ── ジョージ・バーナード・ショー',
+        leftStation: 'T・E・ロレンス',
+        rightStation: 'バーナード・ショー',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>「アラビアのロレンス」ことT・E・ロレンスは、1923年から「T・E・ショー」という名で生きた。</strong></p>' +
+          '<p>名声を避けて偽名で空軍に入ったロレンスは、正体が知られて除隊させられる。その翌月、陸軍の戦車隊に入り直すときに名乗ったのがショーだった。劇作家バーナード・ショーとその妻シャーロットとの親交から取ったとみられている。</p>' +
+          '<p>ショーは『知恵の七柱』の編集を手伝い、ロレンスは序文でその助けに謝意を記した。シャーロットには数多くの手紙を書き送っている。砂漠の英雄は、友人の劇作家の名の陰で暮らした。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-galsworthy--joseph-conrad',
+      createdAt: '2026-11-28T10:55:00.000Z',
+      updatedAt: '2026-11-28T10:55:00.000Z',
+      a: W.lGalsworthy,
+      b: W.conrad,
+      context: {
+        routeName: 'トレンズ号の航海士',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '帆船トレンズ号',
+        score: [5, 4, 4, 4],
+        headline: '船の一等航海士は、\nまだ作家ではなかった。',
+        slug: 'john-galsworthy--joseph-conrad',
+        relation: 'ジョン・ゴールズワージー ── 帆船トレンズ号 ── ジョセフ・コンラッド',
+        leftStation: 'ゴールズワージー',
+        rightStation: 'コンラッド',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1893年、アデレードからケープタウンへ向かう帆船トレンズ号で、25歳の弁護士ゴールズワージーは一人の一等航海士と知り合った。のちの作家ジョセフ・コンラッドである。</strong></p>' +
+          '<p>コンラッドはまだ作家として歩みだしてもいなかった。二人は生涯の友となり、ゴールズワージーが書いた初期の小説には、コンラッドをモデルにした一等航海士が登場する。</p>' +
+          '<p>のちに『闇の奥』を書くコンラッドは、暮らしに困るとゴールズワージーにも金を借りた。ゴールズワージーはコンラッドの没後、『コンラッドについての二つのエッセイ』（1930年）も出している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--t-s-eliot',
+      createdAt: '2026-11-28T10:54:00.000Z',
+      updatedAt: '2026-11-28T10:54:00.000Z',
+      a: W.lKipling,
+      b: W.eliot,
+      context: {
+        routeName: '詩人が選んだ詩',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『キップリング詩選』',
+        score: [4, 3, 4, 4],
+        headline: '荒地の詩人が、\nキップリングを選んだ。',
+        slug: 'rudyard-kipling--t-s-eliot',
+        relation: 'ラドヤード・キップリング ── 『キップリング詩選』 ── T・S・エリオット',
+        leftStation: 'キップリング',
+        rightStation: 'T・S・エリオット',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>『荒地』の詩人T・S・エリオットは1941年、自ら作品を選んだ『キップリング詩選』を出した。</strong></p>' +
+          '<p>巻頭の長い評論で、エリオットはキップリングに向けられた非難を一つずつ退けている。人種の優越を説いたという批判には、その根拠を見いだせないと書いた。</p>' +
+          '<p>そのうえで、偉大な詩を書いた詩人は多くても、偉大な韻文の書き手と呼べる人はごくわずかで、キップリングはその中でも高い位置にいると評した。二人はともにノーベル文学賞を受けている。キップリングは1907年、エリオットは1948年だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-white-mans-burden--shooting-an-elephant',
+      createdAt: '2026-11-28T10:53:00.000Z',
+      updatedAt: '2026-11-28T10:53:00.000Z',
+      a: W.lBurden,
+      b: W.elephant,
+      context: {
+        routeName: '帝国の内側',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'オーウェルのキップリング論',
+        score: [4, 4, 4, 5],
+        headline: '帝国の詩の裏側を、\nビルマの警官が書いた。',
+        slug: 'the-white-mans-burden--shooting-an-elephant',
+        relation: 'キップリング「白人の責務」 ── オーウェルのキップリング論 ── ジョージ・オーウェル『象を撃つ』',
+        leftStation: '白人の責務',
+        rightStation: '象を撃つ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>キップリングは1899年、詩「白人の責務」で、植民地を治めることを白人の重い務めとうたった。</strong></p>' +
+          '<p>ジョージ・オーウェルは1920年代、英領ビルマで警察官をしていた。その経験から書いたとされる『象を撃つ』（1936年）で、語り手は見物する群衆の期待に押され、撃ちたくない象を撃つ。白人が暴君になるとき、失うのは自分自身の自由だ、と作中にある。</p>' +
+          '<p>のちにオーウェルはエリオットが編んだキップリングの詩選を論じ、キップリングを好戦的な帝国主義者と呼んだ。そのうえで、なぜその詩が今も生き残るのかを問いつづけた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-w-b-yeats--ezra-pound',
+      createdAt: '2026-11-28T10:52:00.000Z',
+      updatedAt: '2026-11-28T10:52:00.000Z',
+      a: W.lYeats,
+      b: W.pound,
+      context: {
+        routeName: '石の家の冬',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ストーン・コテージ',
+        score: [4, 3, 4, 4],
+        headline: '秘書の若い詩人が、\n能の遺稿を持っていた。',
+        slug: 'w-b-yeats--ezra-pound',
+        relation: 'W・B・イェイツ ── ストーン・コテージ ── エズラ・パウンド',
+        leftStation: 'イェイツ',
+        rightStation: 'エズラ・パウンド',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1913年から1916年まで、W・B・イェイツとエズラ・パウンドは、イングランド南部の森にある小さな家「ストーン・コテージ」で冬を過ごした。</strong></p>' +
+          '<p>目の弱ってきたイェイツのために、パウンドは名目上の秘書を務めた。そのころパウンドは、日本美術の研究で知られるフェノロサの未亡人から、漢詩と能についての遺稿を託されていた。</p>' +
+          '<p>パウンドはイェイツとともにこの遺稿を用い、東アジアの文学への関心を広めていく。1916年、イェイツは能に強く影響を受けた最初の英語劇とされる『鷹の井戸』を初演した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-romain-rolland--thomas-mann',
+      createdAt: '2026-11-28T10:51:00.000Z',
+      updatedAt: '2026-11-28T10:51:00.000Z',
+      a: W.lRolland,
+      b: W.lMann,
+      context: {
+        routeName: '戦争をめぐる論争',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『非政治的人間の考察』',
+        score: [4, 3, 4, 4],
+        headline: 'ロランの非難に、\nマンは一冊で答えた。',
+        slug: 'romain-rolland--thomas-mann',
+        relation: 'ロマン・ロラン ── 『非政治的人間の考察』 ── トーマス・マン',
+        leftStation: 'ロマン・ロラン',
+        rightStation: 'トーマス・マン',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>第一次世界大戦が始まると、トーマス・マンはドイツの戦争を擁護する文章を書いた。これを公然と批判したのが、フランスの作家ロマン・ロランだった。</strong></p>' +
+          '<p>ロランは評論集『戦いを超えて』に収めた「偶像」で、マンの軍国主義と狂信を非難した。この非難は、マンが『非政治的人間の考察』（1918年）を書きはじめる大きなきっかけになった。</p>' +
+          '<p>のちに二人ともノーベル文学賞を受ける。ロランは大戦さなかの1915年、マンは1929年だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yakusho-koji--wim-wenders',
+      createdAt: '2026-11-28T10:50:00.000Z',
+      updatedAt: '2026-11-28T10:50:00.000Z',
+      a: W.lYakusho,
+      b: W.wenders,
+      context: {
+        routeName: '東京のトイレ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『PERFECT DAYS』',
+        score: [3, 5, 4, 4],
+        headline: '天使の街の監督が、\n東京の清掃員を撮った。',
+        slug: 'yakusho-koji--wim-wenders',
+        relation: '役所広司 ── 『PERFECT DAYS』 ── ヴィム・ヴェンダース',
+        leftStation: '役所広司',
+        rightStation: 'ヴィム・ヴェンダース',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>『ベルリン・天使の詩』の監督ヴィム・ヴェンダースは2023年、役所広司を主演に、東京で『PERFECT DAYS』を撮った。</strong></p>' +
+          '<p>役所が演じたのは、東京の公共トイレを清掃して暮らす平山という男。ほとんど同じことを繰り返す毎日を、映画は静かに追っていく。日本とドイツの合作で、日本語の映画である。</p>' +
+          '<p>作品はカンヌ国際映画祭のコンペティション部門で上映され、役所は男優賞を受けた。日本人俳優の男優賞は、是枝裕和『誰も知らない』の柳楽優弥以来、19年ぶり二人目だった。翌年にはアカデミー賞の国際長編映画賞にノミネートされている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-king-lear--anthony-hopkins',
+      createdAt: '2026-11-28T10:49:00.000Z',
+      updatedAt: '2026-11-28T10:49:00.000Z',
+      a: W.lLear,
+      b: W.hopkins,
+      context: {
+        routeName: '八十歳の王',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2018年の『リア王』',
+        score: [3, 4, 4, 4],
+        headline: 'レクター博士は、\n八十歳でリアになった。',
+        slug: 'king-lear--anthony-hopkins',
+        relation: 'シェイクスピア『リア王』 ── 2018年の『リア王』 ── アンソニー・ホプキンス',
+        leftStation: 'リア王',
+        rightStation: 'アンソニー・ホプキンス',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『羊たちの沈黙』のレクター博士で知られるアンソニー・ホプキンスは、2018年、80歳でリア王を演じた。</strong></p>' +
+          '<p>リチャード・エアが監督したテレビ映画『リア王』は、物語を軍事色の濃い21世紀に移し、115分に縮めて、英国のBBC Twoで放送された。</p>' +
+          '<p>ホプキンスは若いころ、ローレンス・オリヴィエに誘われて英国の国立劇場に入った。そこで出演した舞台にも『リア王』がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-william-shakespeare--natsume-soseki',
+      createdAt: '2026-11-28T10:48:00.000Z',
+      updatedAt: '2026-11-28T10:48:00.000Z',
+      a: W.lShakespeare,
+      b: W.soseki,
+      context: {
+        routeName: 'クレイグ先生',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ロンドンの個人教授',
+        score: [4, 5, 4, 3],
+        headline: '漱石の個人教授は、\nシェイクスピア学者。',
+        slug: 'william-shakespeare--natsume-soseki',
+        relation: 'ウィリアム・シェイクスピア ── ロンドンの個人教授 ── 夏目漱石',
+        leftStation: 'シェイクスピア',
+        rightStation: '夏目漱石',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>ロンドンに留学した夏目漱石は、大学の講義をやめて、シェイクスピア研究家ウィリアム・クレイグの個人教授を受けた。</strong></p>' +
+          '<p>漱石は『永日小品』の「クレイグ先生」で、この老学者を描いている。先生は燕のように建物の四階に住み、青表紙の手帳十冊ほどに、シェイクスピアの字引をこつこつ書きためていた。</p>' +
+          '<p>帰国して二年ほどたったころ、漱石は文芸雑誌でクレイグの死を知る。記事にはシェイクスピアの専門学者だったと二、三行あるだけだった。漱石は、あの字引は完成されずに反故になってしまったのかと考えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-haruomi--shoplifters',
+      createdAt: '2026-11-28T10:47:00.000Z',
+      updatedAt: '2026-11-28T10:47:00.000Z',
+      a: W.lHaruomi,
+      b: W.manbiki,
+      context: {
+        routeName: '家族の音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画音楽',
+        score: [3, 4, 4, 3],
+        headline: '万引き家族の音楽は、\n細野晴臣だった。',
+        slug: 'hosono-haruomi--shoplifters',
+        relation: '細野晴臣 ── 映画音楽 ── 是枝裕和『万引き家族』',
+        leftStation: '細野晴臣',
+        rightStation: '万引き家族',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>2018年にカンヌ国際映画祭でパルム・ドールを受けた是枝裕和監督の『万引き家族』。その音楽を手がけたのは細野晴臣だった。</strong></p>' +
+          '<p>映画は、東京の下町で、年金と万引きで暮らしをつなぐ家族を描く。細野の音楽は日本アカデミー賞の最優秀音楽賞を受けた。</p>' +
+          '<p>はっぴいえんど、YMOを経た細野は、1985年のアニメ映画『銀河鉄道の夜』をはじめ、映画の音楽も数多く書いてきた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yellow-magic-orchestra--merry-christmas-mr-lawrence',
+      createdAt: '2026-11-28T10:46:00.000Z',
+      updatedAt: '2026-11-28T10:46:00.000Z',
+      a: W.lYmo,
+      b: W.merryxmas,
+      context: {
+        routeName: 'ヨノイ大尉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '坂本龍一',
+        score: [3, 5, 4, 3],
+        headline: 'YMOの坂本龍一が、\n収容所の大尉になった。',
+        slug: 'yellow-magic-orchestra--merry-christmas-mr-lawrence',
+        relation: 'イエロー・マジック・オーケストラ ── 坂本龍一 ── 大島渚『戦場のメリークリスマス』',
+        leftStation: 'YMO',
+        rightStation: '戦場のメリークリスマス',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>大島渚『戦場のメリークリスマス』（1983年）で、日本軍の捕虜収容所を率いるヨノイ大尉を演じたのは、YMOの坂本龍一だった。</strong></p>' +
+          '<p>坂本は出演に加えて音楽も作曲・演奏した。主題曲には、デヴィッド・シルヴィアンが詞を書いて歌った「禁じられた色彩」もある。</p>' +
+          '<p>YMOは細野晴臣、高橋幸宏、坂本龍一の三人組。映画が公開された1983年、YMOは「散開」した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-t-s-eliot--henri-bergson',
+      createdAt: '2026-11-28T10:45:00.000Z',
+      updatedAt: '2026-11-28T10:45:00.000Z',
+      a: W.eliot,
+      b: W.xBergson,
+      context: {
+        routeName: 'パリの聴講生',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'パリでの講義',
+        score: [3, 3, 4, 4],
+        headline: '若いエリオットは、\nベルクソンを聴いた。',
+        slug: 't-s-eliot--henri-bergson',
+        relation: 'T・S・エリオット ── パリでの講義 ── アンリ・ベルクソン',
+        leftStation: 'T・S・エリオット',
+        rightStation: 'ベルクソン',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>1910年から翌年にかけて、ハーバードで学んでいたT・S・エリオットはパリに渡り、哲学を学びながらアンリ・ベルクソンの講義に出ていた。</strong></p>' +
+          '<p>ベルクソンは、時計で測れる時間とは別の、意識の内側で流れる時間を「持続」と呼んだ哲学者である。</p>' +
+          '<p>エリオットはのちにベルクソンの考えを批判する側にも回る。それでも二人は、ともにノーベル文学賞を受けた。哲学者のベルクソンが1927年、エリオットが1948年である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-henri-bergson--marcel-proust',
+      createdAt: '2026-11-28T10:44:00.000Z',
+      updatedAt: '2026-11-28T10:44:00.000Z',
+      a: W.xBergson,
+      b: W.xProust,
+      context: {
+        routeName: '結婚式の付添人',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '花嫁のいとこ',
+        score: [5, 3, 4, 4],
+        headline: 'ベルクソンの結婚式に、\n若いプルーストがいた。',
+        slug: 'henri-bergson--marcel-proust',
+        relation: 'アンリ・ベルクソン ── 花嫁のいとこ ── マルセル・プルースト',
+        leftStation: 'ベルクソン',
+        rightStation: 'プルースト',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>哲学者アンリ・ベルクソンが結婚した相手ルイーズ・ヌーベルジェは、マルセル・プルーストのいとこだった。結婚式で付添人を務めたのは、そのプルーストである。</strong></p>' +
+          '<p>プルーストはまだ二十歳ほど。のちに『失われた時を求めて』で、ふとした味や匂いからよみがえる記憶と時間を書きつくす作家になる。</p>' +
+          '<p>ベルクソンは、時計で測る時間とは異なる、意識の内側で流れる時間を「持続」と呼んだ。二人の時間の考え方はしばしば並べて語られてきたが、どこまで影響があったのかは研究者の間でも意見が分かれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-anatole-france--marcel-proust',
+      createdAt: '2026-11-28T10:43:00.000Z',
+      updatedAt: '2026-11-28T10:43:00.000Z',
+      a: W.xFrance,
+      b: W.xProust,
+      context: {
+        routeName: '最初の本の序文',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『楽しみと日々』',
+        score: [4, 3, 4, 4],
+        headline: '最初の本の序文は、\nアナトール・フランス。',
+        slug: 'anatole-france--marcel-proust',
+        relation: 'アナトール・フランス ── 『楽しみと日々』 ── マルセル・プルースト',
+        leftStation: 'アナトール・フランス',
+        rightStation: 'プルースト',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1896年、マルセル・プルーストは初めての本『楽しみと日々』を出した。序文を書いたのは、すでに名の知られた作家アナトール・フランスだった。</strong></p>' +
+          '<p>散文詩と短い小説を集めたこの本は、のちの大長編からはまだ遠い、若い書き手の最初の一冊である。</p>' +
+          '<p>やがて書かれる『失われた時を求めて』には、語り手が憧れる作家ベルゴットが登場する。そのモデルはアナトール・フランスだと広く考えられている。フランスは1921年にノーベル文学賞を受けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vincent-van-gogh--akira-kurosawas-dreams',
+      createdAt: '2026-11-28T10:42:00.000Z',
+      updatedAt: '2026-11-28T10:42:00.000Z',
+      a: W.lVangogh,
+      b: W.xYume,
+      context: {
+        routeName: '鴉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第五話「鴉」',
+        score: [5, 4, 5, 4],
+        headline: '黒澤の夢のゴッホを、\nスコセッシが演じた。',
+        slug: 'vincent-van-gogh--akira-kurosawas-dreams',
+        relation: 'フィンセント・ファン・ゴッホ ── 第五話「鴉」 ── 黒澤明『夢』',
+        leftStation: 'ゴッホ',
+        rightStation: '夢',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>黒澤明の『夢』（1990年）は、黒澤が実際に繰り返し見た夢をもとにした八つの短い話でできている。その一つ「鴉」で、ゴッホを演じたのは映画監督のマーティン・スコセッシだった。</strong></p>' +
+          '<p>絵を学ぶ若者が、ゴッホの絵の中に入りこみ、麦畑で画家本人に出会って言葉を交わす。若者を演じたのは寺尾聰である。スコセッシは『グッドフェローズ』を監督していたさなかに来日し、北海道・女満別町の麦畑でのロケに加わった。</p>' +
+          '<p>『夢』は、黒澤が45年ぶりにひとりで脚本を書いた映画でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-george-bernard-shaw--bob-dylan',
+      createdAt: '2026-11-28T10:41:00.000Z',
+      updatedAt: '2026-11-28T10:41:00.000Z',
+      a: W.lShaw,
+      b: W.xDylan,
+      context: {
+        routeName: '二つの賞',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ノーベル文学賞とアカデミー賞',
+        score: [5, 4, 4, 3],
+        headline: 'ノーベル賞とオスカー、\n両方を持つ二人。',
+        slug: 'george-bernard-shaw--bob-dylan',
+        relation: 'ジョージ・バーナード・ショー ── ノーベル文学賞とアカデミー賞 ── ボブ・ディラン',
+        leftStation: 'バーナード・ショー',
+        rightStation: 'ボブ・ディラン',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ノーベル文学賞とアカデミー賞の両方を受けた人は、これまでに二人しかいないとされる。劇作家ジョージ・バーナード・ショーと、ボブ・ディランである。</strong></p>' +
+          '<p>ショーは1925年にノーベル文学賞を受け、1938年の映画『ピグマリオン』の脚本でアカデミー賞を受けた。原作は自身の戯曲で、のちのミュージカル『マイ・フェア・レディ』のもとになった作品だ。</p>' +
+          '<p>ディランは2001年、映画『ワンダー・ボーイズ』のための「シングス・ハヴ・チェンジド」でアカデミー歌曲賞を受けた。そして2016年、ノーベル文学賞を受けている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-happy-end--lost-in-translation',
+      createdAt: '2026-11-28T10:40:00.000Z',
+      updatedAt: '2026-11-28T10:40:00.000Z',
+      a: W.lHappyend,
+      b: W.xLit,
+      context: {
+        routeName: '東京の夜の歌',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「風をあつめて」',
+        score: [4, 5, 4, 4],
+        headline: '東京に迷う二人に、\nはっぴいえんどの歌。',
+        slug: 'happy-end--lost-in-translation',
+        relation: 'はっぴいえんど ── 「風をあつめて」 ── ソフィア・コッポラ『ロスト・イン・トランスレーション』',
+        leftStation: 'はっぴいえんど',
+        rightStation: 'ロスト・イン・トランスレーション',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>ソフィア・コッポラ監督の『ロスト・イン・トランスレーション』（2003年）には、はっぴいえんどの「風をあつめて」が使われている。</strong></p>' +
+          '<p>映画は、東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。サウンドトラックには、ジーザス＆メリー・チェインやマイ・ブラッディ・ヴァレンタインの曲と並んで、はっぴいえんどの曲が選ばれた。</p>' +
+          '<p>「風をあつめて」は1971年のアルバム『風街ろまん』の一曲で、作詞は松本隆、作曲は細野晴臣である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lost-in-translation--francis-ford-coppola',
+      createdAt: '2026-11-28T10:39:00.000Z',
+      updatedAt: '2026-11-28T10:39:00.000Z',
+      a: W.xLit,
+      b: W.coppola,
+      context: {
+        routeName: 'ウイスキーの広告',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'サントリーの広告',
+        score: [4, 4, 4, 3],
+        headline: '父と黒澤のCMが、\n娘の映画の設定に。',
+        slug: 'lost-in-translation--francis-ford-coppola',
+        relation: 'ソフィア・コッポラ『ロスト・イン・トランスレーション』 ── サントリーの広告 ── フランシス・フォード・コッポラ',
+        leftStation: 'ロスト・イン・トランスレーション',
+        rightStation: 'コッポラ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>『ロスト・イン・トランスレーション』でビル・マーレイが演じる俳優は、サントリーのウイスキーの広告を撮るために東京へ来ている。</strong></p>' +
+          '<p>この設定は、監督ソフィア・コッポラの父フランシス・フォード・コッポラと黒澤明による、1970年代のサントリーウイスキーの広告から思いついたものだという。</p>' +
+          '<p>『地獄の黙示録』の監督である父は、ジョージ・ルーカスとともに、黒澤の『影武者』の海外版で製作総指揮にも名を連ねた。父の日本での記憶が、娘の映画の一場面に入りこんでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-la-nausee--nobel-literature-laureates',
+      createdAt: '2026-11-28T10:38:00.000Z',
+      updatedAt: '2026-11-28T10:38:00.000Z',
+      a: W.lNausea,
+      b: W.nobel,
+      context: {
+        routeName: '辞退した作家',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1964年の辞退',
+        score: [4, 4, 4, 3],
+        headline: '『嘔吐』の作家は、\nノーベル賞を断った。',
+        slug: 'la-nausee--nobel-literature-laureates',
+        relation: 'サルトル『嘔吐』 ── 1964年の辞退 ── ノーベル文学賞受賞者',
+        leftStation: '嘔吐',
+        rightStation: 'ノーベル文学賞',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1964年、ノーベル文学賞はジャン＝ポール・サルトルに贈られた。しかしサルトルは、それを辞退しようとした。</strong></p>' +
+          '<p>理由は、公的な栄誉はいつも断ってきたこと、そして作家は自分を制度にしてはならない、という考えだった。賞はそれでも授与されたものとして記録されている。</p>' +
+          '<p>サルトルの最初の小説『嘔吐』（1938年）は、港町に暮らす男の日記の形をとる。七年前の1957年には、サルトルが書評で論じた『異邦人』の作者カミュが、44歳で同じ賞を受けていた。</p>'
       }
     }
   ];

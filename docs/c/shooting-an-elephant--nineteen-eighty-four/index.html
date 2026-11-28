@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=184">
-<link rel="preload" as="script" href="js/app.js?v=184">
-<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="preload" as="script" href="js/seed.js?v=185">
+<link rel="preload" as="script" href="js/app.js?v=185">
+<link rel="manifest" href="manifest.webmanifest?v=185">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=184"></script>
-<link rel="stylesheet" href="app.css?v=184">
+<script src="js/theme.js?v=185"></script>
+<link rel="stylesheet" href="app.css?v=185">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=184">
-<link rel="stylesheet" href="fade.css?v=184">
+<link rel="stylesheet" href="ux.css?v=185">
+<link rel="stylesheet" href="fade.css?v=185">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=184">
+<link rel="stylesheet" href="ink.css?v=185">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/shooting-an-elephant--heart-of-darkness/" aria-label="植民地を統べる者の心の奥。：ジョージ・オーウェル『象を撃つ』 ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［支配する側の闇］</span><i class="rt">約50秒</i></small><b>植民地を統べる者の心の奥。</b><em>ジョージ・オーウェル『象を撃つ』 ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/nineteen-eighty-four--think-different/" aria-label="ビッグ・ブラザーを、ハンマーが打ち砕いた。：ジョージ・オーウェル『1984年』 ＋ アップル「Think Different」"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/nineteen-eighty-four.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［1984年は『1984年』のようにはならない］</span><i class="rt">約50秒</i></small><b>ビッグ・ブラザーを、ハンマーが打ち砕いた。</b><em>ジョージ・オーウェル『1984年』 ＋ <span class="nb">アップル「Think Different」</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/nineteen-eighty-four--blade-runner/" aria-label="広告「1984」も、スコットが撮っていた。：ジョージ・オーウェル『1984年』 ＋ リドリー・スコット『ブレードランナー』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/nineteen-eighty-four.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/blade-runner.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［リドリー・スコットを経由して］</span><i class="rt">約40秒</i></small><b>広告「1984」も、スコットが撮っていた。</b><em>ジョージ・オーウェル『1984年』 ＋ <span class="nb">リドリー・スコット『ブレードランナー』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/the-white-mans-burden--shooting-an-elephant/" aria-label="帝国の詩の裏側を、ビルマの警官が書いた。：キップリング「白人の責務」 ＋ ジョージ・オーウェル『象を撃つ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［帝国の内側］</span><i class="rt">約30秒</i></small><b>帝国の詩の裏側を、ビルマの警官が書いた。</b><em>キップリング「白人の責務」 ＋ <span class="nb">ジョージ・オーウェル『象を撃つ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/shooting-an-elephant--heart-of-darkness/" aria-label="植民地を統べる者の心の奥。：ジョージ・オーウェル『象を撃つ』 ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［支配する側の闇］</span><i class="rt">約50秒</i></small><b>植民地を統べる者の心の奥。</b><em>ジョージ・オーウェル『象を撃つ』 ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/nineteen-eighty-four--think-different/" aria-label="ビッグ・ブラザーを、ハンマーが打ち砕いた。：ジョージ・オーウェル『1984年』 ＋ アップル「Think Different」"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/nineteen-eighty-four.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［1984年は『1984年』のようにはならない］</span><i class="rt">約50秒</i></small><b>ビッグ・ブラザーを、ハンマーが打ち砕いた。</b><em>ジョージ・オーウェル『1984年』 ＋ <span class="nb">アップル「Think Different」</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -298,110 +298,110 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/heart-of-darkness--apocalypse-now/">
+          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
             
-            <small>［川を遡る物語］　事実</small>
-            <b><span class="seg-copy">コンゴの川は、ベトナムの川になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/apocalypse-now/?c=heart-of-darkness--apocalypse-now">
-            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1979年</small>
-              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+            <small>［トレンズ号の航海士］　事実</small>
+            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/shoplifters--apocalypse-now/">
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
             
-            <small>［パルム・ドールの系譜］　ハブ</small>
-            <b><span class="seg-copy">ジャングルの奥の戦争と東京の片隅の家族。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/shoplifters/?c=shoplifters--apocalypse-now">
-            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2018年</small>
-              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/koreeda-hirokazu--shoplifters/">
+          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
             
-            <small>［家族とは何か］　作者と作品</small>
-            <b><span class="seg-copy">日本映画が21年ぶりにパルム・ドールを得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/koreeda-hirokazu/?c=koreeda-hirokazu--shoplifters">
-            <span class="st-img"><img src="img/works/koreeda-hirokazu.jpg" alt="是枝裕和" data-k="koreeda-hirokazu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1962年</small>
-              <b>是枝裕和</b><span>テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。</span></span>
+            <small>［借りた名前］　事実</small>
+            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-e-lawrence/?c=t-e-lawrence--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1888年</small>
+              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/koreeda-hirokazu--nobody-knows/">
+          <a class="seg" href="c/the-outsider--t-e-lawrence/">
             
-            <small>［見過ごされた子どもたち］　作者と作品</small>
-            <b><span class="seg-copy">14歳が、カンヌで最年少の男優賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nobody-knows/?c=koreeda-hirokazu--nobody-knows">
-            <span class="st-img"><img src="img/works/nobody-knows.jpg" alt="是枝裕和『誰も知らない』" data-k="nobody-knows" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2004年</small>
-              <b>是枝裕和『誰も知らない』</b><span>母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。</span></span>
+            <small>［名前を捨てた英雄］　事実</small>
+            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--t-e-lawrence">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/nobody-knows--shoplifters/">
+          <a class="seg" href="c/the-outsider--tanaka-isson/">
             
-            <small>［誰にも見えない家］　似ている</small>
-            <b><span class="seg-copy">社会の外側で、子どもたちは暮らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/shoplifters/?c=nobody-knows--shoplifters">
-            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2018年</small>
-              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+            <small>［中央から離れて］　似ている</small>
+            <b><span class="seg-copy">画壇の外で、描き続けた画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tanaka-isson/?c=the-outsider--tanaka-isson">
+            <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1908年</small>
+              <b>田中一村</b><span>50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
+          <a class="seg" href="c/tanaka-isson--kusamakura/">
             
-            <small>［監督も奥地へ］　作者と作品</small>
-            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
-            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1939年</small>
-              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
+            <small>［世を離れて描く］　似ている</small>
+            <b><span class="seg-copy">小説の画工を、生きたかのような画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kusamakura/?c=tanaka-isson--kusamakura">
+            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1906年</small>
+              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
+          <a class="seg" href="c/glenn-gould--kusamakura/">
             
-            <small>［黒澤明を経由して］　ハブ</small>
-            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［非人情という共通言語］　事実</small>
+            <b><span class="seg-copy">枕元にあった二冊は、聖書と『草枕』だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/glenn-gould/?c=glenn-gould--kusamakura">
+            <span class="st-img"><img src="img/gould.jpg" alt="グレン・グールド" data-k="glenn-gould" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1932年</small>
+              <b>グレン・グールド</b><span>バッハ演奏で知られ、クラシック音楽における「演奏とは何か」という考え方そのものを変えた20世紀を代表するピアニスト。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+          <a class="seg" href="c/glenn-gould--goldberg-variations/">
             
-            <small>［カーツ大佐の朗読］　事実</small>
-            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-hollow-men/?c=the-hollow-men--apocalypse-now">
-            <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1925年</small>
-              <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+            <small>［デビューと再録音］　事実</small>
+            <b><span class="seg-copy">デビュー盤と同じ曲を、死の前年に録り直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/goldberg-variations/?c=glenn-gould--goldberg-variations">
+            <span class="st-img"><img src="img/works/goldberg-variations.jpg" alt="バッハ『ゴールドベルク変奏曲』" data-k="goldberg-variations" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1741年</small>
+              <b>バッハ『ゴールドベルク変奏曲』</b><span>アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-hollow-men--heart-of-darkness/">
+          <a class="seg" href="c/goldberg-variations--brad-mehldau/">
             
-            <small>［題辞］　事実</small>
-            <b><span class="seg-copy">詩の冒頭に、小説の一行がある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/heart-of-darkness/?c=the-hollow-men--heart-of-darkness">
-            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1899年</small>
-              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
+            <small>［バッハを経由して］　ハブ</small>
+            <b><span class="seg-copy">ゴールドベルクの主題にジャズ奏者が応えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/brad-mehldau/?c=goldberg-variations--brad-mehldau">
+            <span class="st-img"><img src="img/works/brad-mehldau.jpg" alt="ブラッド・メルドー" data-k="brad-mehldau" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1970年</small>
+              <b>ブラッド・メルドー</b><span>アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"『象を撃つ』の作者は、後に監視国家を書いた。","alternativeHeadline":"ビルマから『1984年』へ","about":[{"@type":"Book","name":"象を撃つ","description":"英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。","creator":{"@type":"Person","name":"ジョージ・オーウェル"}},{"@type":"Book","name":"1984年","description":"「ビッグ・ブラザー」がすべてを監視する全体主義国家オセアニアで、真理省に勤めるウィンストンが体制に疑いを抱く。","creator":{"@type":"Person","name":"ジョージ・オーウェル"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T08:00:00.000Z","dateModified":"2026-09-14T08:00:00.000Z","inLanguage":"ja","articleBody":"ハブは書き手オーウェル。権力の側に立った経験から、権力の物語が生まれた。本名エリック・ブレアは、1920年代に英領ビルマで警察官をしていた。『象を撃つ』は、暴れた象を、群衆の期待に押されて撃たねばならなくなった警官の「私」を書いたエッセイである。作者自身の体験に基づくとされるが、事実か創作かは確定していない。オーウェルはやがて警官を辞め、ビルマを舞台にした小説『ビルマの日々』を書いた。前田先生は note で、この小説にも『象を撃つ』と同じく統治する側の人間の内面的な敗北が描かれていて、それこそ警官を辞めた理由そのものだと書いている。オーウェルの目は、『動物農場』『1984年』で、国家が人を支配するしくみそのものへ向かっていく。前田先生の2018年の note によれば、ビルマ（現ミャンマー）では少し前まで、この二冊が出版禁止の「禁書」だった。軍事独裁の暗い歴史を予言し、批判する内容だったからだという。エマ・ラーキンは『Finding George Orwell in Burma』で、この二冊がビルマの軍事独裁を予見していたと論じている。ラーキンが旅した当時のビルマには、オーウェルを「予言者」と呼ぶ人がいたという。","url":"https://beautifulcontext.com/c/shooting-an-elephant--nineteen-eighty-four/","citation":[{"@type":"CreativeWork","name":"Shooting an Elephant | The Orwell Foundation","url":"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/shooting-an-elephant/","publisher":{"@type":"Organization","name":"The Orwell Foundation"}},{"@type":"CreativeWork","name":"ビルマからミャンマーへ, ラングーンからヤンゴンへ","url":"https://note.com/mdkh/n/n4dec6741097a","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"Shooting an Elephant - Wikipedia","url":"https://en.wikipedia.org/wiki/Shooting_an_Elephant","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"George Orwell - Wikipedia","url":"https://en.wikipedia.org/wiki/George_Orwell","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"ジョージ・オーウェル - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%AA%E3%83%BC%E3%82%A6%E3%82%A7%E3%83%AB","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Emma Larkin - Wikipedia","url":"https://en.wikipedia.org/wiki/Emma_Larkin","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Big Brother’s Burmese Comeback","url":"https://foreignpolicy.com/2014/02/15/big-brothers-burmese-comeback/","publisher":{"@type":"Organization","name":"Foreign Policy"}},{"@type":"CreativeWork","name":"Big Brother Is Watching","url":"https://www.newsweek.com/big-brother-watching-121511","publisher":{"@type":"Organization","name":"Newsweek"}},{"@type":"CreativeWork","name":"Nineteen Eighty-Four - Wikipedia","url":"https://en.wikipedia.org/wiki/Nineteen_Eighty-Four","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/shooting-an-elephant.jpg"}</script>
 
-<script src="js/config.js?v=184"></script>
-<script src="js/seed.js?v=184"></script>
-<script src="js/sources.js?v=184"></script>
-<script src="js/backend.js?v=184"></script>
-<script src="js/store.js?v=184"></script>
-<script src="js/social.js?v=184"></script>
-<script src="js/render.js?v=184"></script>
-<script src="js/login.js?v=184"></script>
-<script src="js/login-page.js?v=184"></script>
-<script src="js/report.js?v=184"></script>
-<script src="js/transition.js?v=184"></script>
-<script src="js/app.js?v=184"></script>
+<script src="js/config.js?v=185"></script>
+<script src="js/seed.js?v=185"></script>
+<script src="js/sources.js?v=185"></script>
+<script src="js/backend.js?v=185"></script>
+<script src="js/store.js?v=185"></script>
+<script src="js/social.js?v=185"></script>
+<script src="js/render.js?v=185"></script>
+<script src="js/login.js?v=185"></script>
+<script src="js/login-page.js?v=185"></script>
+<script src="js/report.js?v=185"></script>
+<script src="js/transition.js?v=185"></script>
+<script src="js/app.js?v=185"></script>
 </body>
 </html>
