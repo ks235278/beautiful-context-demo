@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=183">
-<link rel="preload" as="script" href="js/app.js?v=183">
-<link rel="manifest" href="manifest.webmanifest?v=183">
+<link rel="preload" as="script" href="js/seed.js?v=184">
+<link rel="preload" as="script" href="js/app.js?v=184">
+<link rel="manifest" href="manifest.webmanifest?v=184">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=183"></script>
-<link rel="stylesheet" href="app.css?v=183">
+<script src="js/theme.js?v=184"></script>
+<link rel="stylesheet" href="app.css?v=184">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=183">
-<link rel="stylesheet" href="fade.css?v=183">
+<link rel="stylesheet" href="ux.css?v=184">
+<link rel="stylesheet" href="fade.css?v=184">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=183">
+<link rel="stylesheet" href="ink.css?v=184">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -357,51 +357,51 @@ document.addEventListener('click', function (e) {
           </a>
         </li>
         <li class="stop">
-          
-          <a class="seg" href="c/highest-2-lowest--high-and-low/">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/titanic-1997--rms-titanic/">
             
-            <small>［原作から再解釈へ］　事実</small>
-            <b><span class="seg-copy">誘拐劇は、60年後にアメリカへ戻った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［本物の船を撮る］　事実</small>
+            <b><span class="seg-copy">冒頭の沈没船は、海の底で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=titanic-1997--rms-titanic">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/high-and-low--kings-ransom/">
+          <a class="seg" href="c/rms-titanic--encyclopedia-titanica/">
             
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">身代金の電話は、横浜の高台で鳴った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kings-ransom/?c=high-and-low--kings-ransom">
-            <span class="st-img"><img src="img/kings-ransom.jpg" alt="エド・マクベイン『キングの身代金』" data-k="kings-ransom" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1959年</small>
-              <b>エド・マクベイン『キングの身代金』</b><span>架空の街アイソラの87分署を舞台にした警察小説シリーズの一作。原題『King’s Ransom』。靴会社の重役のもとに、身代金を要求する電話がかかってくる。</span></span>
+            <small>［全員にページを］　事実</small>
+            <b><span class="seg-copy">乗っていた全員に、一人一ページ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/encyclopedia-titanica/?c=rms-titanic--encyclopedia-titanica">
+            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ウェブサイト・1996年</small>
+              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--kings-ransom/">
+          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
             
-            <small>［もう一本の源流］　事実</small>
-            <b><span class="seg-copy">黒澤の映画の前にも、一冊の小説があった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/highest-2-lowest/?c=highest-2-lowest--kings-ransom">
-            <span class="st-img"><img src="img/highest.jpg" alt="『HIGHEST 2 LOWEST』" data-k="highest-2-lowest" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2025年</small>
-              <b>『HIGHEST 2 LOWEST』</b><span>スパイク・リーが、黒澤明『天国と地獄』の構造を現代のニューヨークへ移し替えた作品。富、家族、選択の価値が問われる。</span></span>
+            <small>［二等船室の日本人］　事実</small>
+            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=encyclopedia-titanica--hosono-masabumi">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--pluribus/">
+          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
-            <small>［同じ配信の窓］　事実</small>
-            <b><span class="seg-copy">誘拐劇とSFが、同じ画面から届く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pluribus/?c=highest-2-lowest--pluribus">
-            <span class="st-img"><img src="img/works/pluribus.jpg" alt="ヴィンス・ギリガン『プルリブス』" data-k="pluribus" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2025年</small>
-              <b>ヴィンス・ギリガン『プルリブス』</b><span>『ブレイキング・バッド』のヴィンス・ギリガンが手がけた Apple TV のドラマ。人々の心がひとつに溶け合っていく世界で、その輪に加われない数少ない人間の一人である女性を描く。</span></span>
+            <small>［祖父の手紙］　事実</small>
+            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"どちらの民族にも、属しきれない主人公。","alternativeHeadline":"二つの民族のあいだで","about":[{"@type":"CreativeWork","name":"虹色のトロツキー","description":"1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。","creator":{"@type":"Person","name":"安彦良和"}},{"@type":"CreativeWork","name":"ヒストリエ","description":"アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。","creator":{"@type":"Person","name":"岩明均"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T00:40:00.000Z","dateModified":"2026-09-14T00:40:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。『虹色のトロツキー』のウムボルトは、日本人の父とモンゴル人の母のあいだに生まれた。混血ゆえの曖昧なアイデンティティを抱え、満州で周囲とぶつかり合いながら、自分が何者かを求めていく。『ヒストリエ』のエウメネスは、作中ではスキタイ人の子として生まれながら、ギリシア人として育てられ、その出自が周囲に暴かれたとき、居場所を失う。歴史の大きなうねりの中で、二つの民族のあいだに立つ若者。時代も場所も違う二つの歴史漫画が、似た主人公像を持っている。","url":"https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/","citation":[{"@type":"CreativeWork","name":"ヒストリエ｜アフタヌーン公式サイト - 講談社の青年漫画誌","url":"https://afternoon.kodansha.co.jp/c/historie/","publisher":{"@type":"Organization","name":"講談社 アフタヌーン公式サイト"}},{"@type":"CreativeWork","name":"虹色のトロツキー","url":"https://ja.wikipedia.org/wiki/虹色のトロツキー","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"ヒストリエ","url":"https://ja.wikipedia.org/wiki/ヒストリエ","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"Historié","url":"https://en.wikipedia.org/wiki/Historie","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/niji-iro-no-trotsky.jpg"}</script>
 
-<script src="js/config.js?v=183"></script>
-<script src="js/seed.js?v=183"></script>
-<script src="js/sources.js?v=183"></script>
-<script src="js/backend.js?v=183"></script>
-<script src="js/store.js?v=183"></script>
-<script src="js/social.js?v=183"></script>
-<script src="js/render.js?v=183"></script>
-<script src="js/login.js?v=183"></script>
-<script src="js/login-page.js?v=183"></script>
-<script src="js/report.js?v=183"></script>
-<script src="js/transition.js?v=183"></script>
-<script src="js/app.js?v=183"></script>
+<script src="js/config.js?v=184"></script>
+<script src="js/seed.js?v=184"></script>
+<script src="js/sources.js?v=184"></script>
+<script src="js/backend.js?v=184"></script>
+<script src="js/store.js?v=184"></script>
+<script src="js/social.js?v=184"></script>
+<script src="js/render.js?v=184"></script>
+<script src="js/login.js?v=184"></script>
+<script src="js/login-page.js?v=184"></script>
+<script src="js/report.js?v=184"></script>
+<script src="js/transition.js?v=184"></script>
+<script src="js/app.js?v=184"></script>
 </body>
 </html>

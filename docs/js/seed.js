@@ -890,6 +890,230 @@
       credit: 'ヴァシーリー・ペローフ画（1872）／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg',
       summary: 'ロシアの作家。『罪と罰』『カラマーゾフの兄弟』などで、人間の内面と信仰を深く描いた。'
+    },
+    lTitanicFilm: {
+      title: 'ジェームズ・キャメロン『タイタニック』', type: '映画', year: '1997', creator: 'ジェームズ・キャメロン監督',
+      slug: 'titanic-1997', order: 126, image: 'img/works/titanic-1997.jpg',
+      credit: '© 権利者／出典 映画.com',
+      creditUrl: 'https://eiga.com/movie/46423/',
+      summary: '沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。'
+    },
+    lTitanic: {
+      title: 'タイタニック号', type: '船', year: '1912', creator: 'ホワイト・スター・ライン',
+      slug: 'rms-titanic', order: 127, image: 'img/works/rms-titanic.jpg',
+      credit: 'サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg',
+      summary: '1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。'
+    },
+    lEt: {
+      title: 'エンサイクロペディア・タイタニカ', type: 'ウェブサイト', year: '1996', creator: 'フィリップ・ハインド',
+      slug: 'encyclopedia-titanica', order: 128, image: 'img/works/encyclopedia-titanica.jpg',
+      credit: 'タイタニック号の二等船客の名簿（撮影 トリー准将）／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:List_of_2nd-class_passengers_on_TITANIC.jpg',
+      summary: 'タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。'
+    },
+    lMasabumi: {
+      title: '細野正文', type: '人物', year: '1870', creator: '鉄道院副参事（1870–1939）',
+      slug: 'hosono-masabumi', order: 129, image: 'img/works/hosono-masabumi.jpg',
+      credit: '細野正文がタイタニック号の便箋に書いた手記（1912）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masabumi_Hosono_titanic_diary.jpg',
+      summary: 'タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。'
+    },
+    lHaruomi: {
+      title: '細野晴臣', type: '人物', year: '1947', creator: '音楽家（1947–）',
+      slug: 'hosono-haruomi', order: 130, image: 'img/works/hosono-haruomi.jpg',
+      credit: '第32回東京国際映画祭（2019）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg',
+      summary: 'はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。'
+    },
+    lYmo: {
+      title: 'イエロー・マジック・オーケストラ', type: '音楽', year: '1978', creator: '細野晴臣・坂本龍一・高橋幸宏',
+      slug: 'yellow-magic-orchestra', order: 131, image: 'img/works/yellow-magic-orchestra.jpg',
+      credit: 'アルバム『ソリッド・ステイト・サヴァイヴァー』（1979）のジャケット／© 権利者／出典 Apple Music',
+      creditUrl: 'https://music.apple.com/jp/album/1537214897',
+      summary: '1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。'
+    },
+    lHappyend: {
+      title: 'はっぴいえんど', type: '音楽', year: '1969', creator: '細野晴臣・大瀧詠一・松本隆・鈴木茂',
+      slug: 'happy-end', order: 132, image: 'img/works/happy-end.jpg',
+      credit: 'アルバム『風街ろまん』（1971）のジャケット／© 権利者／出典 Apple Music',
+      creditUrl: 'https://music.apple.com/jp/album/%E9%A2%A8%E8%A1%97%E3%82%8D%E3%81%BE%E3%82%93/1675259114',
+      summary: '1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。'
+    },
+    lSeiko: {
+      title: '松田聖子', type: '人物', year: '1962', creator: '歌手（1962–）',
+      slug: 'matsuda-seiko', order: 133, image: 'img/works/matsuda-seiko.jpg',
+      credit: '「ガラスの林檎」を収めた『SEIKO STORY〜80\'s HITS COLLECTION〜』のジャケット／© 権利者／出典 Apple Music',
+      creditUrl: 'https://music.apple.com/jp/album/seiko-story-80s-hits-collection/1536759774',
+      summary: '1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。'
+    },
+    lSinking: {
+      title: 'ギャビン・ブライヤーズ『タイタニック号の沈没』', type: '音楽', year: '1969', creator: 'ギャビン・ブライヤーズ作曲',
+      slug: 'the-sinking-of-the-titanic', order: 134, image: 'img/works/the-sinking-of-the-titanic.jpg',
+      credit: 'ギャビン・ブライヤーズ・アンサンブル盤（1994）のジャケット／© 権利者／出典 Apple Music',
+      creditUrl: 'https://music.apple.com/jp/album/bryars-the-sinking-of-the-titanic/1452257591',
+      summary: '沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。'
+    },
+    lHell: {
+      title: 'アンリ・バルビュス『地獄』', type: '書籍', year: '1908', creator: 'アンリ・バルビュス',
+      slug: 'barbusse-l-enfer', order: 135, image: 'img/works/barbusse-l-enfer.jpg',
+      credit: '1925年クレス社版の表紙／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Barbusse_-_L%E2%80%99Enfer.djvu',
+      summary: 'パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。'
+    },
+    lWells: {
+      title: 'H・G・ウェルズ', type: '人物', year: '1866', creator: '作家（1866–1946）',
+      slug: 'h-g-wells', order: 136, image: 'img/works/h-g-wells.jpg',
+      credit: '1922年以前の肖像写真／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_H._G._Wells.jpg',
+      summary: '『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。'
+    },
+    lNausea: {
+      title: 'サルトル『嘔吐』', type: '書籍', year: '1938', creator: 'ジャン＝ポール・サルトル',
+      slug: 'la-nausee', order: 137, image: 'img/works/la-nausee.jpg',
+      credit: '鈴木道彦訳『嘔吐 新訳』の表紙／© 人文書院／出典 版元ドットコム',
+      creditUrl: 'https://www.hanmoto.com/bd/isbn/9784409130315',
+      summary: '港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。'
+    },
+    lStranger: {
+      title: 'カミュ『異邦人』', type: '書籍', year: '1942', creator: 'アルベール・カミュ',
+      slug: 'l-etranger', order: 138, image: 'img/works/l-etranger.jpg',
+      credit: 'ガリマール社版の表紙／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:L\'%C3%89tranger_(Albert_Camus).jpg',
+      summary: '母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。'
+    },
+    lNijinsky: {
+      title: 'ヴァーツラフ・ニジンスキー', type: '人物', year: '1889', creator: 'バレエダンサー（1950年没）',
+      slug: 'vaslav-nijinsky', order: 139, image: 'img/works/vaslav-nijinsky.jpg',
+      credit: '『シェエラザード』のニジンスキー（1912年ごろ）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nijinsky_in_Scheherazade2.jpg',
+      summary: 'バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。'
+    },
+    lVangogh: {
+      title: 'フィンセント・ファン・ゴッホ', type: '人物', year: '1853', creator: '画家（1853–1890）',
+      slug: 'vincent-van-gogh', order: 140, image: 'img/works/vincent-van-gogh.jpg',
+      credit: '自画像（1887）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:VanGogh_1887_Selbstbildnis.jpg',
+      summary: 'オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。'
+    },
+    lTelawrence: {
+      title: 'T・E・ロレンス', type: '人物', year: '1888', creator: '軍人・作家（1888–1935）',
+      slug: 't-e-lawrence', order: 141, image: 'img/works/t-e-lawrence.jpg',
+      credit: '1918年（撮影 ハリー・チェイス、帝国戦争博物館 Q 46093）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:T_E_LAWRENCE_1888-1935_-_IWM_Q_46093.jpg',
+      summary: '第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。'
+    },
+    lLawrenceFilm: {
+      title: 'デヴィッド・リーン『アラビアのロレンス』', type: '映画', year: '1962', creator: 'デヴィッド・リーン監督',
+      slug: 'lawrence-of-arabia', order: 142, image: 'img/works/lawrence-of-arabia.jpg',
+      credit: '1963年のポスター（絵 ハワード・ターピン）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Lawrence_of_arabia_ver3_xxlg.jpg',
+      summary: 'T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。'
+    },
+    lKipling: {
+      title: 'ラドヤード・キップリング', type: '人物', year: '1865', creator: '作家（1865–1936）',
+      slug: 'rudyard-kipling', order: 143, image: 'img/works/rudyard-kipling.jpg',
+      credit: '1895年（撮影 Elliott & Fry）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg',
+      summary: 'インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。'
+    },
+    lBurden: {
+      title: 'キップリング「白人の責務」', type: '詩', year: '1899', creator: 'ラドヤード・キップリング',
+      slug: 'the-white-mans-burden', order: 144, image: 'img/works/the-white-mans-burden.jpg',
+      credit: '雑誌『ジャッジ』の風刺画（1899、ヴィクター・ギラム画）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%22The_White_Man\'s_Burden%22_Judge_1899.png',
+      summary: '1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。'
+    },
+    lTagore: {
+      title: 'ラビンドラナート・タゴール', type: '人物', year: '1861', creator: '詩人（1861–1941）',
+      slug: 'rabindranath-tagore', order: 145, image: 'img/works/rabindranath-tagore.jpg',
+      credit: '1909年／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg',
+      summary: 'ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。'
+    },
+    lYeats: {
+      title: 'W・B・イェイツ', type: '人物', year: '1865', creator: '詩人・劇作家（1865–1939）',
+      slug: 'w-b-yeats', order: 146, image: 'img/works/w-b-yeats.jpg',
+      credit: '1911年（撮影 G・C・ベレスフォード）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:William_Butler_Yeats_by_George_Charles_Beresford.jpg',
+      summary: 'ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。'
+    },
+    lRolland: {
+      title: 'ロマン・ロラン', type: '人物', year: '1866', creator: '作家（1866–1944）',
+      slug: 'romain-rolland', order: 147, image: 'img/works/romain-rolland.jpg',
+      credit: '1914年（ムーリス通信社）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Romain_Rolland%2C_Meurisse%2C_1914.jpg',
+      summary: 'フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。'
+    },
+    lShaw: {
+      title: 'ジョージ・バーナード・ショー', type: '人物', year: '1856', creator: '劇作家（1856–1950）',
+      slug: 'george-bernard-shaw', order: 148, image: 'img/works/george-bernard-shaw.jpg',
+      credit: '1908年（撮影 アルヴィン・ラングドン・コバーン）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Bernard_Shaw_by_Coburn%2C_1908.jpg',
+      summary: 'ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。'
+    },
+    lGalsworthy: {
+      title: 'ジョン・ゴールズワージー', type: '人物', year: '1867', creator: '作家・劇作家（1867–1933）',
+      slug: 'john-galsworthy', order: 149, image: 'img/works/john-galsworthy.jpg',
+      credit: '1929年（オリーヴ・エディスのオートクローム）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_John_Galsworthy%2C_autochrome%2C_1929_(by_Olive_Edis)_%E2%80%93_National_Portrait_Gallery%2C_London.jpg',
+      summary: '英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。'
+    },
+    lMann: {
+      title: 'トーマス・マン', type: '人物', year: '1875', creator: '作家（1875–1955）',
+      slug: 'thomas-mann', order: 150, image: 'img/works/thomas-mann.jpg',
+      credit: '1929年（ノーベル財団）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Thomas_Mann_1929.jpg',
+      summary: 'ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。'
+    },
+    lZauberberg: {
+      title: 'トーマス・マン『魔の山』', type: '書籍', year: '1924', creator: 'トーマス・マン',
+      slug: 'der-zauberberg', order: 151, image: 'img/works/der-zauberberg.jpg',
+      credit: '初版（1924、S・フィッシャー社）（撮影 H.-P. Haack）／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Der_Zauberberg_(1924)_Foto_H.-P.Haack.jpg',
+      summary: 'スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。'
+    },
+    lBuck: {
+      title: 'パール・S・バック', type: '人物', year: '1892', creator: '作家（1892–1973）',
+      slug: 'pearl-s-buck', order: 152, image: 'img/works/pearl-s-buck.jpg',
+      credit: '1932年ごろ（撮影 アーノルド・ゲンテ）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Pearl_S._Buck_cph.3a12720.jpg',
+      summary: '米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。'
+    },
+    lOreno: {
+      title: '『俺のこと、なんか言ってた？』', type: 'ドラマ', year: '2026', creator: '脚本 宮藤官九郎／Netflix',
+      slug: 'did-someone-happen-to-mention-me', order: 153, image: 'img/works/did-someone-happen-to-mention-me.jpg',
+      credit: '© Netflix／出典 ORICON NEWS',
+      creditUrl: 'https://www.oricon.co.jp/drama/1313/',
+      summary: 'ロンドンで『リア王』の主演を務めた俳優が、帰国すると誰からも忘れられていた。役所広司主演、宮藤官九郎脚本のNetflixシリーズ。2026年10月配信。'
+    },
+    lYakusho: {
+      title: '役所広司', type: '人物', year: '1956', creator: '俳優（1956–）',
+      slug: 'yakusho-koji', order: 154, image: 'img/works/yakusho-koji.jpg',
+      credit: '第31回東京国際映画祭（2018）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yakusho_Koji_from_%22Actor_in_Focus_Koji_YAKUSHO%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2018_(31747028528).jpg',
+      summary: '『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。'
+    },
+    lKudo: {
+      title: '宮藤官九郎', type: '人物', year: '1970', creator: '脚本家・監督（1970–）',
+      slug: 'kudo-kankuro', order: 155, image: 'img/works/kudo-kankuro.jpg',
+      credit: 'エッセイ集『いまなんつった？』の表紙／© 宮藤官九郎／文藝春秋／出典 Apple Books',
+      creditUrl: 'https://books.apple.com/jp/book/id731349973',
+      summary: '『池袋ウエストゲートパーク』『あまちゃん』『不適切にもほどがある！』などの脚本で知られる。'
+    },
+    lLear: {
+      title: 'シェイクスピア『リア王』', type: '戯曲', year: '1606', creator: 'ウィリアム・シェイクスピア',
+      slug: 'king-lear', order: 156, image: 'img/works/king-lear.jpg',
+      credit: '末娘コーディリア（アレクサンダー・ジョンストン画、1849）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Cordelia%2C_King_Lear%2C_Alexander_Johnston_(artist).jpg',
+      summary: '老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。'
+    },
+    lShakespeare: {
+      title: 'ウィリアム・シェイクスピア', type: '人物', year: '1564', creator: '劇作家（1564–1616）',
+      slug: 'william-shakespeare', order: 157, image: 'img/works/william-shakespeare.jpg',
+      credit: 'チャンドス肖像画／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shakespeare.jpg',
+      summary: 'イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。'
     }
   };
 
@@ -4318,6 +4542,846 @@
         line: { shape: 1, color: '#f2cf12' },
         body:
           '<p><strong>『アウトサイダー』の着想は、ラスコーリニコフに自分を重ねた日に生まれた。</strong></p><p>コリン・ウィルソンの『アウトサイダー』（1956）は、社会の外側に立つ作家や芸術家、思想家たちを論じた本だ。そのなかで、ドストエフスキーも取り上げられている。</p><p>ウィルソン自身の回想によれば、1954年のクリスマス、彼は一人きりの部屋で日記を書きはじめた。社会から完全に切り離された自分は、好きな小説の登場人物たちと同じ立場にいる。ドストエフスキーのラスコーリニコフ、リルケ『マルテの手記』のマルテ、ハムスン『飢え』の若い作家。それを書き進めるうちに、これは一冊の本になると気づいた。日記の後ろのページの冒頭には、「文学におけるアウトサイダー」という本のためのノートと書きつけた。</p><p>『罪と罰』のラスコーリニコフは、非凡な人間には法を踏み越える権利があると考えて老婆を殺し、やがて社会から切り離されていく。ウィルソンが自分の姿を重ねたのは、そうして孤立していく青年だったとも読める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-titanic-1997--rms-titanic',
+      createdAt: '2026-11-28T09:00:00.000Z',
+      updatedAt: '2026-11-28T09:00:00.000Z',
+      a: W.lTitanicFilm,
+      b: W.lTitanic,
+      context: {
+        routeName: '本物の船を撮る',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '海底の船体',
+        score: [3, 4, 4, 4],
+        headline: '冒頭の沈没船は、\n海の底で撮った。',
+        slug: 'titanic-1997--rms-titanic',
+        relation: 'ジェームズ・キャメロン『タイタニック』 ── 海底の船体 ── タイタニック号',
+        leftStation: 'タイタニック（1997）',
+        rightStation: 'タイタニック号',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>映画『タイタニック』の冒頭に映る沈没船は、セットではなく、北大西洋の海底に眠る本物の船体である。</strong></p>' +
+          '<p>タイタニック号は1912年4月、処女航海の途中で氷山に衝突して沈んだ。船体は長く行方が分からず、1985年に海底で見つかった。</p>' +
+          '<p>ジェームズ・キャメロン監督は撮影に入る前から、潜水艇で船体まで何度も潜った。1995年、撮影班は沈没船を12回にわたって撮影している。映画は、海底の船内を探る現代の場面から始まり、生き残った老女の語りで1912年へさかのぼっていく。</p>' +
+          '<p>完成した映画は1997年に公開された。撮影所で組んだ船と、海の底の船体。二つのタイタニック号が、一本の映画の中でつながっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rms-titanic--encyclopedia-titanica',
+      createdAt: '2026-11-28T08:59:00.000Z',
+      updatedAt: '2026-11-28T08:59:00.000Z',
+      a: W.lTitanic,
+      b: W.lEt,
+      context: {
+        routeName: '全員にページを',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '乗客名簿',
+        score: [3, 3, 4, 3],
+        headline: '乗っていた全員に、\n一人一ページ。',
+        slug: 'rms-titanic--encyclopedia-titanica',
+        relation: 'タイタニック号 ── 乗客名簿 ── エンサイクロペディア・タイタニカ',
+        leftStation: 'タイタニック号',
+        rightStation: 'タイタニカ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>タイタニック号に乗っていた乗客と乗員の一人ひとりに、それぞれのページを設けたウェブサイトがある。</strong></p>' +
+          '<p>1912年4月10日、タイタニック号はサウサンプトンを出てニューヨークへ向かった。4月15日未明に沈み、1,500人以上が亡くなった。</p>' +
+          '<p>エンサイクロペディア・タイタニカは、フィリップ・ハインドがつくり、1996年9月1日に公開した。乗客と乗員の伝記、甲板の図面、歴史家や愛好家が寄せた記事を集めている。乗客と乗員にはそれぞれ独立したページがあり、名前から一人の人生へたどっていける。</p>' +
+          '<p>訪問は2024年までに200万回を超えた。船の名前だけで語られがちな事故を、乗っていた人の数だけの物語として読み直す場所になっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-encyclopedia-titanica--hosono-masabumi',
+      createdAt: '2026-11-28T08:58:00.000Z',
+      updatedAt: '2026-11-28T08:58:00.000Z',
+      a: W.lEt,
+      b: W.lMasabumi,
+      context: {
+        routeName: '二等船室の日本人',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '10号ボート',
+        score: [4, 4, 4, 4],
+        headline: '名簿のなかに、\n日本人が一人。',
+        slug: 'encyclopedia-titanica--hosono-masabumi',
+        relation: 'エンサイクロペディア・タイタニカ ── 10号ボート ── 細野正文',
+        leftStation: 'タイタニカ',
+        rightStation: '細野正文',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>エンサイクロペディア・タイタニカの乗客名簿をたどると、一人の日本人に行き当たる。鉄道院の官吏、細野正文である。</strong></p>' +
+          '<p>細野は1912年、ロシアの鉄道を視察した帰りだった。ロンドンからサウサンプトンへ出て、二等船室の客としてタイタニック号に乗った。沈没の夜、10号ボートに乗り込み、救助船カルパチア号に助けられた。</p>' +
+          '<p>生還ののち、細野は日本で、男が助かったことを責められた。生存者の手記には、10号ボートの「密航者」として書かれた記録もある。</p>' +
+          '<p>サイトには2003年、研究者マーガレット・メールの論考「The Last of the Last」が載った。名簿の一行は、こうして一人の生涯の記録へとつながっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-masabumi--hosono-haruomi',
+      createdAt: '2026-11-28T08:57:00.000Z',
+      updatedAt: '2026-11-28T08:57:00.000Z',
+      a: W.lMasabumi,
+      b: W.lHaruomi,
+      context: {
+        routeName: '祖父の手紙',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'タイタニック号の便箋',
+        score: [5, 5, 4, 4],
+        headline: '祖父の便箋が、\n家の名を晴らした。',
+        slug: 'hosono-masabumi--hosono-haruomi',
+        relation: '細野正文 ── タイタニック号の便箋 ── 細野晴臣',
+        leftStation: '細野正文',
+        rightStation: '細野晴臣',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>音楽家・細野晴臣の祖父は、タイタニック号から生還した細野正文である。</strong></p>' +
+          '<p>正文は出航の日から、船の便箋に英語で妻への手紙を書きはじめていた。救助されたカルパチア号の上では、同じ紙に日本語で、沈没の夜の出来事を書きとめている。</p>' +
+          '<p>生還した正文は、男が助かったことを責められた。手紙は没後に公にされ、1990年代の終わり、映画『タイタニック』が話題になったころ、細野家は改めて報道機関に公開した。</p>' +
+          '<p>そのとき晴臣は、名誉が回復されたと安堵を語ったと伝えられる。本人が書き残した記録が、80年以上たって家の名を晴らした。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-haruomi--yellow-magic-orchestra',
+      createdAt: '2026-11-28T08:56:00.000Z',
+      updatedAt: '2026-11-28T08:56:00.000Z',
+      a: W.lHaruomi,
+      b: W.lYmo,
+      context: {
+        routeName: 'ファイアークラッカー',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「ファイアークラッカー」',
+        score: [3, 4, 4, 4],
+        headline: '始まりは、\n一曲のカバー計画。',
+        slug: 'hosono-haruomi--yellow-magic-orchestra',
+        relation: '細野晴臣 ── 「ファイアークラッカー」 ── イエロー・マジック・オーケストラ',
+        leftStation: '細野晴臣',
+        rightStation: 'YMO',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>イエロー・マジック・オーケストラの出発点には、細野晴臣が温めていた一曲のカバーの構想があった。</strong></p>' +
+          '<p>細野は、マーティン・デニーの「ファイアークラッカー」を新しい形で演奏する計画を考えていた。林立夫や佐藤博と組む案は実を結ばなかったが、この曲がYMO結成の直接のヒントになったことはよく知られている。</p>' +
+          '<p>YMOは1978年2月、細野晴臣、坂本龍一、高橋幸宏の3人で結成された。デニーの曲は、のちに「Firecracker」としてYMOのアルバムに収められている。</p>' +
+          '<p>南洋の異国趣味の音楽を、シンセサイザーとコンピューターで鳴らす。一曲のカバー案から始まった発想が、3人のバンドの形になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-haruomi--happy-end',
+      createdAt: '2026-11-28T08:55:00.000Z',
+      updatedAt: '2026-11-28T08:55:00.000Z',
+      a: W.lHaruomi,
+      b: W.lHappyend,
+      context: {
+        routeName: '日本語のロック',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '日本語ロック',
+        score: [3, 4, 4, 4],
+        headline: 'ロックを、\n日本語で歌った。',
+        slug: 'hosono-haruomi--happy-end',
+        relation: '細野晴臣 ── 日本語ロック ── はっぴいえんど',
+        leftStation: '細野晴臣',
+        rightStation: 'はっぴいえんど',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>細野晴臣が最初に名を知られたのは、日本語でロックを歌ったバンド、はっぴいえんどのベーシストとしてである。</strong></p>' +
+          '<p>はっぴいえんどは1969年、細野晴臣、大瀧詠一、松本隆、鈴木茂の4人で結成された。日本語で歌う最初のロックバンドといわれ、そのデビュー作は、ロックを日本語で歌うべきかをめぐる「日本語ロック論争」のきっかけになった。</p>' +
+          '<p>1971年の2作目『風街ろまん』は、日本語のロックが根づくことを示した作品とされ、のちに日本のロックの最高のアルバムに選ばれている。</p>' +
+          '<p>細野はその後、イエロー・マジック・オーケストラを結成する。日本語のロックから電子音楽へ。その道のりの最初の駅が、このバンドだった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-happy-end--matsuda-seiko',
+      createdAt: '2026-11-28T08:54:00.000Z',
+      updatedAt: '2026-11-28T08:54:00.000Z',
+      a: W.lHappyend,
+      b: W.lSeiko,
+      context: {
+        routeName: 'ガラスの林檎',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「ガラスの林檎」',
+        score: [4, 5, 4, 3],
+        headline: 'アイドルの名曲を、\n元バンド仲間が書いた。',
+        slug: 'happy-end--matsuda-seiko',
+        relation: 'はっぴいえんど ── 「ガラスの林檎」 ── 松田聖子',
+        leftStation: 'はっぴいえんど',
+        rightStation: '松田聖子',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>松田聖子の「ガラスの林檎」は、はっぴいえんどの元メンバー二人がつくった曲である。</strong></p>' +
+          '<p>1983年に発売されたこの曲は、作詞が松本隆、作曲が細野晴臣。はっぴいえんどで、松本はドラムと作詞を、細野はベースを担っていた。</p>' +
+          '<p>細野が松田聖子に曲を書いたのは、同じ1983年4月の「天国のキッス」が最初とされる。バンドの活動が終わってから10年あまり。日本語でロックを歌った二人が、80年代を代表するアイドルの歌で再び組んだことになる。</p>' +
+          '<p>松田聖子は、デビューした1980年に「青い珊瑚礁」をヒットさせていた。その3年後、はっぴいえんどの言葉と音が、彼女の歌に流れ込んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-titanic-1997--the-sinking-of-the-titanic',
+      createdAt: '2026-11-28T08:53:00.000Z',
+      updatedAt: '2026-11-28T08:53:00.000Z',
+      a: W.lTitanicFilm,
+      b: W.lSinking,
+      context: {
+        routeName: '最後の曲',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '楽団の最後の曲',
+        score: [5, 4, 4, 4],
+        headline: '楽団の最後の曲は、\nどちらだったのか。',
+        slug: 'titanic-1997--the-sinking-of-the-titanic',
+        relation: 'ジェームズ・キャメロン『タイタニック』 ── 楽団の最後の曲 ── ギャビン・ブライヤーズ『タイタニック号の沈没』',
+        leftStation: 'タイタニック（1997）',
+        rightStation: 'タイタニック号の沈没',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。</strong></p>' +
+          '<p>1997年の映画では、楽団長ウォレス・ハートリーが仲間と「主よ御許に近づかん」を弾く。広く知られた言い伝えに沿った場面である。</p>' +
+          '<p>一方、無線通信士のハロルド・ブライドは1912年、ニューヨーク・タイムズに、そのとき彼らは「オータム」を弾いていたと語った。ブライヤーズは『タイタニック号の沈没』で、この賛美歌「オータム」を曲の土台にした。楽団の音が海の中でどう響き続けたかを想像した曲で、1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</p>' +
+          '<p>最後の曲は今も確かめられていない。映画は言い伝えを、作曲家は証言を選んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--barbusse-l-enfer',
+      createdAt: '2026-11-28T08:52:00.000Z',
+      updatedAt: '2026-11-28T08:52:00.000Z',
+      a: W.outsider,
+      b: W.lHell,
+      context: {
+        routeName: '壁の穴から',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『地獄』',
+        score: [4, 3, 4, 4],
+        headline: '壁の穴から、\n世界を覗いた男。',
+        slug: 'the-outsider--barbusse-l-enfer',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── 『地獄』 ── アンリ・バルビュス『地獄』',
+        leftStation: 'アウトサイダー',
+        rightStation: '地獄',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>コリン・ウィルソンの『アウトサイダー』の第1章には、壁の穴から隣の部屋を覗く男が登場する。アンリ・バルビュスの小説『地獄』の主人公である。</strong></p>' +
+          '<p>1908年に出た『地獄』の主人公は、パリの下宿に部屋を借りた独り身の男だ。壁に小さな穴を見つけた彼は、隣の部屋で起きる誕生や死、密会を覗き続け、やがてその穴の前から離れられなくなる。</p>' +
+          '<p>1956年、24歳のウィルソンは第1章「盲人の国」でこの小説を取り上げ、続けてウェルズやサルトルを読んでいく。</p>' +
+          '<p>社会の中に住みながら、壁一枚へだてた場所から人間を見ている男。ウィルソンがアウトサイダーと呼んだ人々の姿が、この覗き穴にすでに表れている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--h-g-wells',
+      createdAt: '2026-11-28T08:51:00.000Z',
+      updatedAt: '2026-11-28T08:51:00.000Z',
+      a: W.outsider,
+      b: W.lWells,
+      context: {
+        routeName: '盲人の国',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「盲人の国」',
+        score: [4, 3, 4, 4],
+        headline: '第1章の題は、\nウェルズの短編から。',
+        slug: 'the-outsider--h-g-wells',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── 「盲人の国」 ── H・G・ウェルズ',
+        leftStation: 'アウトサイダー',
+        rightStation: 'H・G・ウェルズ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>『アウトサイダー』の第1章の題「盲人の国」は、H・G・ウェルズの短編と同じ名前である。</strong></p>' +
+          '<p>ウェルズの「盲人の国」は1904年に発表された。山で道を失った男が、住人がみな目の見えない谷に迷い込む。「盲人の国では片目の男が王になる」ということわざとは逆に、ただ一人見える男は、谷の人々に受け入れられない。</p>' +
+          '<p>コリン・ウィルソンはこの章で、この短編と、ウェルズ晩年の著作『Mind at the End of Its Tether』（1945）を取り上げた。</p>' +
+          '<p>見えない人々の中で、ひとりだけ見えてしまう者はどう生きるのか。『宇宙戦争』の作家の短編が、本の最初の問いに名前を与えている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--la-nausee',
+      createdAt: '2026-11-28T08:50:00.000Z',
+      updatedAt: '2026-11-28T08:50:00.000Z',
+      a: W.outsider,
+      b: W.lNausea,
+      context: {
+        routeName: '吐き気',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ロカンタン',
+        score: [3, 3, 4, 5],
+        headline: '世界がただ在ることに、\n吐き気がした。',
+        slug: 'the-outsider--la-nausee',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── ロカンタン ── サルトル『嘔吐』',
+        leftStation: 'アウトサイダー',
+        rightStation: '嘔吐',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>コリン・ウィルソンは『アウトサイダー』の第1章で、サルトルの『嘔吐』を読んでいる。物がただそこに在ることに耐えられなくなる男の小説である。</strong></p>' +
+          '<p>1938年に出た『嘔吐』の主人公ロカンタンは、港町ブーヴィルで歴史の研究をしている。浜辺で小石を拾ったとき、彼は説明のつかない吐き気に襲われる。やがて公園のマロニエの根を前にして、物が理由もなくそこに在ること自体が吐き気の正体だと気づく。</p>' +
+          '<p>ウィルソンはバルビュス、ウェルズに続いてこの小説を取り上げた。社会からはみ出した人というより、世界そのものに違和感を覚えてしまう人。その姿が、本の前半の軸になっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--l-etranger',
+      createdAt: '2026-11-28T08:49:00.000Z',
+      updatedAt: '2026-11-28T08:49:00.000Z',
+      a: W.outsider,
+      b: W.lStranger,
+      context: {
+        routeName: '同じ英題',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'The Outsider',
+        score: [5, 4, 4, 5],
+        headline: '英訳の題も、\nアウトサイダー。',
+        slug: 'the-outsider--l-etranger',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── The Outsider ── カミュ『異邦人』',
+        leftStation: 'アウトサイダー',
+        rightStation: '異邦人',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>カミュの『異邦人』は、英国では『The Outsider』の題で訳された。コリン・ウィルソンの本と同じ題である。</strong></p>' +
+          '<p>1942年に出た『異邦人』の主人公ムルソーは、母の葬儀でも涙を見せない。その後、浜辺でアラブ人を撃ち、裁判では殺人そのものより、葬儀での態度を責められていく。</p>' +
+          '<p>1946年、スチュアート・ギルバートの英訳は、英国では『The Outsider』、米国では『The Stranger』の題で出た。10年後の1956年、ウィルソンは同じ『The Outsider』を題にした本を出し、第2章「価値のない世界」でカミュのこの小説を取り上げている。</p>' +
+          '<p>一つの英語の題が、フランスの小説と英国の評論を結んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-la-nausee--l-etranger',
+      createdAt: '2026-11-28T08:48:00.000Z',
+      updatedAt: '2026-11-28T08:48:00.000Z',
+      a: W.lNausea,
+      b: W.lStranger,
+      context: {
+        routeName: '書評の往復',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '書評',
+        score: [4, 3, 4, 4],
+        headline: '互いの小説を、\n書評しあった二人。',
+        slug: 'la-nausee--l-etranger',
+        relation: 'サルトル『嘔吐』 ── 書評 ── カミュ『異邦人』',
+        leftStation: '嘔吐',
+        rightStation: '異邦人',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>サルトルとカミュは、互いの最初の長編を書評で論じあっている。</strong></p>' +
+          '<p>1938年10月20日、カミュはアルジェの新聞『アルジェ・レピュブリカン』で、サルトルの『嘔吐』を書評した。</p>' +
+          '<p>4年後、カミュの『異邦人』が出ると、今度はサルトルが論じる番だった。1943年2月、雑誌『カイエ・デュ・シュッド』に載った「『異邦人』解説」は、ムルソーを善でも悪でもない「不条理な人間」として読み解き、カミュの名を広めるとともに、この小説の読まれ方を長く方向づけた。</p>' +
+          '<p>のちに二人は激しく対立し、袂を分かつ。その前に、二つの小説は書評を通して向き合っていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--vaslav-nijinsky',
+      createdAt: '2026-11-28T08:47:00.000Z',
+      updatedAt: '2026-11-28T08:47:00.000Z',
+      a: W.outsider,
+      b: W.lNijinsky,
+      context: {
+        routeName: '最も不快な記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ニジンスキーの手記』',
+        score: [4, 3, 4, 4],
+        headline: 'いちばん不快な記録と\n呼ばれた手記。',
+        slug: 'the-outsider--vaslav-nijinsky',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── 『ニジンスキーの手記』 ── ヴァーツラフ・ニジンスキー',
+        leftStation: 'アウトサイダー',
+        rightStation: 'ニジンスキー',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>コリン・ウィルソンは『アウトサイダー』で、ニジンスキーの手記を、この本で触れなければならない最も不快な記録と呼んだ。</strong></p>' +
+          '<p>ヴァーツラフ・ニジンスキーはバレエ・リュスの踊り手として跳躍で喝采を浴び、『牧神の午後』などの振付も手がけた。1919年、心を病んで舞台を去る直前の数週間に、彼は手記を書いている。</p>' +
+          '<p>ウィルソンは第4章「自己を制御する試み」で、この手記を、T・E・ロレンスやゴッホとともに取り上げた。章の題が示すとおり、三人は自分自身を制御しようとして苦しんだ人として並んでいる。</p>' +
+          '<p>舞台の上で最も自由に見えた踊り手の、最も苦しい言葉。その落差が、本の後半を支える一章になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--vincent-van-gogh',
+      createdAt: '2026-11-28T08:46:00.000Z',
+      updatedAt: '2026-11-28T08:46:00.000Z',
+      a: W.outsider,
+      b: W.lVangogh,
+      context: {
+        routeName: '星月夜と最後の言葉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『星月夜』',
+        score: [4, 5, 4, 4],
+        headline: '『星月夜』と、\n最後の言葉のあいだ。',
+        slug: 'the-outsider--vincent-van-gogh',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── 『星月夜』 ── フィンセント・ファン・ゴッホ',
+        leftStation: 'アウトサイダー',
+        rightStation: 'ゴッホ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>コリン・ウィルソンは、ゴッホの『星月夜』と、ゴッホの最後の言葉とされるものとのあいだに、アウトサイダーの問題が凝縮されていると考えた。</strong></p>' +
+          '<p>『星月夜』は1889年、南仏サン＝レミの療養院で描かれた。渦を巻く夜空が、圧倒的な肯定の感覚で画面を満たしている。</p>' +
+          '<p>一方、1890年に37歳で世を去ったゴッホの最後の言葉として、悲しみは永遠に続く、という一句が伝えられている。ウィルソンは『アウトサイダー』で、この絵と言葉の落差を取り上げた。</p>' +
+          '<p>一枚の絵に表れた肯定と、言葉に残った絶望。その両方を抱えてしまう人を、ウィルソンはアウトサイダーと呼んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-outsider--t-e-lawrence',
+      createdAt: '2026-11-28T08:45:00.000Z',
+      updatedAt: '2026-11-28T08:45:00.000Z',
+      a: W.outsider,
+      b: W.lTelawrence,
+      context: {
+        routeName: '名前を捨てた英雄',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '偽名の入隊',
+        score: [4, 4, 4, 4],
+        headline: '英雄は、\n名前を捨てて兵卒に。',
+        slug: 'the-outsider--t-e-lawrence',
+        relation: 'コリン・ウィルソン『アウトサイダー』 ── 偽名の入隊 ── T・E・ロレンス',
+        leftStation: 'アウトサイダー',
+        rightStation: 'T・E・ロレンス',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>「アラビアのロレンス」と呼ばれた英雄は、戦後、名前を変えて一兵卒として軍に入り直した。コリン・ウィルソンは『アウトサイダー』でそのロレンスを論じている。</strong></p>' +
+          '<p>T・E・ロレンスは第一次世界大戦でアラブの反乱に加わり、その体験を『知恵の七柱』に書いた。名声を得たのち、1922年にジョン・ヒューム・ロスの名で空軍に入り、正体が知られると、今度はT・E・ショーの名で陸軍の戦車部隊に入った。1927年には正式にショーと改名している。</p>' +
+          '<p>ウィルソンは第4章「自己を制御する試み」で、『知恵の七柱』を手がかりに、ロレンスをゴッホやニジンスキーと並べた。</p>' +
+          '<p>英雄の名を自ら手放した男の振る舞いは、この本の主題にそのまま重なる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-t-e-lawrence--lawrence-of-arabia',
+      createdAt: '2026-11-28T08:44:00.000Z',
+      updatedAt: '2026-11-28T08:44:00.000Z',
+      a: W.lTelawrence,
+      b: W.lLawrenceFilm,
+      context: {
+        routeName: '本人が止めた映画',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画化権',
+        score: [4, 4, 4, 4],
+        headline: '本人が生前に、\n止めていた映画。',
+        slug: 't-e-lawrence--lawrence-of-arabia',
+        relation: 'T・E・ロレンス ── 映画化権 ── デヴィッド・リーン『アラビアのロレンス』',
+        leftStation: 'T・E・ロレンス',
+        rightStation: 'アラビアのロレンス',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>T・E・ロレンス本人は、自分が映画になることを望んでいなかった。</strong></p>' +
+          '<p>1934年12月、アレクサンダー・コルダの映画会社は、ロレンスの著作を管理する人々と映画化の契約を結んだ。同じ年、ロレンスは空軍の政務次官フィリップ・サスーンへの手紙で、コルダという映画商人が『アラビアのロレンス』という映画を作ると言っている、と書いている。</p>' +
+          '<p>コルダの企画は実現しないまま、1935年、ロレンスはオートバイの事故で亡くなった。コルダは1959年に権利を製作者サム・スピーゲルに売り、スピーゲルは『知恵の七柱』の映画化権も手に入れた。</p>' +
+          '<p>デヴィッド・リーン監督、ピーター・オトゥール主演の映画は1962年に完成し、アカデミー賞7部門を受けた。本人が嫌った映画が、その名をいちばん広く知らせることになった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--the-white-mans-burden',
+      createdAt: '2026-11-28T08:43:00.000Z',
+      updatedAt: '2026-11-28T08:43:00.000Z',
+      a: W.lKipling,
+      b: W.lBurden,
+      context: {
+        routeName: '米国への呼びかけ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '「白人の責務」',
+        score: [3, 3, 4, 4],
+        headline: '英国の詩人が、\n米国に呼びかけた。',
+        slug: 'rudyard-kipling--the-white-mans-burden',
+        relation: 'ラドヤード・キップリング ── 「白人の責務」 ── キップリング「白人の責務」',
+        leftStation: 'キップリング',
+        rightStation: '白人の責務',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>キップリングの詩「白人の責務」は、英国ではなく米国に向けて書かれた。</strong></p>' +
+          '<p>1899年2月に発表されたこの詩は、米西戦争ののち米国が手に入れたフィリピンを、米国自身が治めるよう促すものだった。</p>' +
+          '<p>「白人の責務を担え」と繰り返す詩句は、文明を広めることを白人の使命とみなす考えを表し、のちに帝国主義を象徴する言葉として引かれるようになる。</p>' +
+          '<p>8年後の1907年、キップリングは英語で書く作家として初めて、また41歳という史上最年少で、ノーベル文学賞を受けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--rabindranath-tagore',
+      createdAt: '2026-11-28T08:42:00.000Z',
+      updatedAt: '2026-11-28T08:42:00.000Z',
+      a: W.lKipling,
+      b: W.lTagore,
+      context: {
+        routeName: 'インドの二人',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'インド',
+        score: [3, 3, 4, 3],
+        headline: 'インドから生まれた、\n二つの「初めて」。',
+        slug: 'rudyard-kipling--rabindranath-tagore',
+        relation: 'ラドヤード・キップリング ── インド ── ラビンドラナート・タゴール',
+        leftStation: 'キップリング',
+        rightStation: 'タゴール',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>ノーベル文学賞の早い時期に、インドにゆかりのある二人が、続けて「初めて」の記録をつくった。</strong></p>' +
+          '<p>1907年のキップリングは、インドのボンベイで生まれた英国の作家である。英語で書く作家として初めての受賞者で、41歳での受賞は今も最年少とされる。</p>' +
+          '<p>その6年後の1913年、ベンガルの詩人タゴールが、ヨーロッパ以外の人として初めて受賞した。決め手になったのは、自ら英語に訳した詩集『ギーターンジャリ』だった。</p>' +
+          '<p>インドで生まれた英国人と、インドの詩人。帝国を治める側と治められる側から、二つの「初めて」が生まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rabindranath-tagore--w-b-yeats',
+      createdAt: '2026-11-28T08:41:00.000Z',
+      updatedAt: '2026-11-28T08:41:00.000Z',
+      a: W.lTagore,
+      b: W.lYeats,
+      context: {
+        routeName: '序文を書いた詩人',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ギーターンジャリ』',
+        score: [4, 4, 4, 4],
+        headline: '受賞作の序文は、\nイェイツが書いた。',
+        slug: 'rabindranath-tagore--w-b-yeats',
+        relation: 'ラビンドラナート・タゴール ── 『ギーターンジャリ』 ── W・B・イェイツ',
+        leftStation: 'タゴール',
+        rightStation: 'イェイツ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>タゴールのノーベル賞につながった英訳詩集『ギーターンジャリ』には、アイルランドの詩人イェイツが序文を寄せている。</strong></p>' +
+          '<p>1912年6月、タゴールはロンドンで、自ら英語に訳した詩を文学者たちに読み聞かせた。イェイツはこの6月に初めてタゴールに会い、詩集の序文を書いた。</p>' +
+          '<p>詩集は1912年、ロンドンのインド協会から750部限定で出て売り切れ、翌1913年3月にマクミラン社から再刊された。同じ年の11月、タゴールはヨーロッパ以外で初めてのノーベル文学賞受賞者となる。</p>' +
+          '<p>序文を書いたイェイツ自身が受賞したのは、その10年後の1923年だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rabindranath-tagore--romain-rolland',
+      createdAt: '2026-11-28T08:40:00.000Z',
+      updatedAt: '2026-11-28T08:40:00.000Z',
+      a: W.lTagore,
+      b: W.lRolland,
+      context: {
+        routeName: '一通の手紙から',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「精神の独立宣言」',
+        score: [4, 4, 4, 4],
+        headline: '一通の手紙が、\n東西の友をつくった。',
+        slug: 'rabindranath-tagore--romain-rolland',
+        relation: 'ラビンドラナート・タゴール ── 「精神の独立宣言」 ── ロマン・ロラン',
+        leftStation: 'タゴール',
+        rightStation: 'ロマン・ロラン',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>ロマン・ロランとタゴールの友情は、一通の署名の依頼から始まった。</strong></p>' +
+          '<p>1919年4月10日、スイスのヴィルヌーヴにいたロランは、タゴールに初めて手紙を書き、ロランが呼びかけていた「精神の独立宣言」への署名を求めた。第一次世界大戦が終わった翌年のことである。</p>' +
+          '<p>改まったやりとりはすぐ親しい友情に変わり、二人は1940年まで手紙と電報を交わした。1921年に初めて会い、1926年6月から7月には、タゴールがヴィルヌーヴのロランのもとに滞在している。</p>' +
+          '<p>1913年の受賞者と1915年の受賞者。アジアとヨーロッパの二人の作家が、戦争のあとの一通の手紙でつながった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-w-b-yeats--george-bernard-shaw',
+      createdAt: '2026-11-28T08:39:00.000Z',
+      updatedAt: '2026-11-28T08:39:00.000Z',
+      a: W.lYeats,
+      b: W.lShaw,
+      context: {
+        routeName: '断られた戯曲',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ジョン・ブルのもう一つの島』',
+        score: [4, 3, 4, 4],
+        headline: 'イェイツが頼み、\nそして断った戯曲。',
+        slug: 'w-b-yeats--george-bernard-shaw',
+        relation: 'W・B・イェイツ ── 『ジョン・ブルのもう一つの島』 ── ジョージ・バーナード・ショー',
+        leftStation: 'イェイツ',
+        rightStation: 'バーナード・ショー',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ショーの戯曲『ジョン・ブルのもう一つの島』は、イェイツに頼まれて書かれ、イェイツに断られた。</strong></p>' +
+          '<p>ショーは序文で、この戯曲を1904年、アイルランド文芸劇場の上演作として、イェイツの求めに応じて書いたと記している。ところがイェイツは、長すぎるうえに上演が難しいとして受け取らなかった。</p>' +
+          '<p>戯曲は同じ1904年の11月1日、ロンドンのロイヤル・コート劇場で初演された。アイルランドを舞台にイングランド人とアイルランド人を描いた作品が、ダブリンではなくロンドンで幕を開けたことになる。</p>' +
+          '<p>二人はともにダブリンの生まれで、のちにそろってノーベル文学賞を受ける。1923年のイェイツ、1925年のショーである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-george-bernard-shaw--john-galsworthy',
+      createdAt: '2026-11-28T08:38:00.000Z',
+      updatedAt: '2026-11-28T08:38:00.000Z',
+      a: W.lShaw,
+      b: W.lGalsworthy,
+      context: {
+        routeName: 'ロイヤル・コート',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ロイヤル・コート劇場',
+        score: [3, 3, 4, 4],
+        headline: '同じ劇場から、\n二人の受賞者。',
+        slug: 'george-bernard-shaw--john-galsworthy',
+        relation: 'ジョージ・バーナード・ショー ── ロイヤル・コート劇場 ── ジョン・ゴールズワージー',
+        leftStation: 'バーナード・ショー',
+        rightStation: 'ゴールズワージー',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>ロンドンのロイヤル・コート劇場は、20世紀のはじめ、ショーとゴールズワージーの新作を相次いで世に出した。</strong></p>' +
+          '<p>1904年から1907年まで、この劇場はJ・E・ヴェドレンヌとハーリー・グランヴィル＝バーカーの運営のもとで新作を上演した。ショーの『ジョン・ブルのもう一つの島』や『バーバラ少佐』も、ここで初演されている。</p>' +
+          '<p>1906年9月25日には、ゴールズワージーの最初の戯曲『銀の箱』が幕を開けた。酒に酔った金持ちの息子の盗みと、貧しい男の盗みを並べ、裁きの不公平を描いた作品である。</p>' +
+          '<p>同じ舞台から出た二人の劇作家は、1925年と1932年に、それぞれノーベル文学賞を受けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-thomas-mann--der-zauberberg',
+      createdAt: '2026-11-28T08:37:00.000Z',
+      updatedAt: '2026-11-28T08:37:00.000Z',
+      a: W.lMann,
+      b: W.lZauberberg,
+      context: {
+        routeName: '名前の出なかった傑作',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '受賞理由',
+        score: [5, 4, 4, 4],
+        headline: '受賞理由に、\n『魔の山』はなかった。',
+        slug: 'thomas-mann--der-zauberberg',
+        relation: 'トーマス・マン ── 受賞理由 ── トーマス・マン『魔の山』',
+        leftStation: 'トーマス・マン',
+        rightStation: '魔の山',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>トーマス・マンのノーベル文学賞の受賞理由に、『魔の山』の名は入らなかった。</strong></p>' +
+          '<p>1929年、スウェーデン・アカデミーはマンに賞を贈った。理由は「主としてその偉大な小説『ブッデンブローク家の人びと』に対して」。1901年に出た最初の長編である。</p>' +
+          '<p>1924年の『魔の山』は、のちにマンの代表作とみなされるようになるが、授賞式で選考委員フレドリク・ベークが述べた祝辞では、軽く触れられただけだった。選考委員会は、この小説を初期の作品ほど優れていないとみていたとされる。</p>' +
+          '<p>マン自身、受賞に心残りがあったとすれば、『魔の山』が受賞理由でほとんど顧みられなかったことだったと伝えられる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--pearl-s-buck',
+      createdAt: '2026-11-28T08:36:00.000Z',
+      updatedAt: '2026-11-28T08:36:00.000Z',
+      a: W.lKipling,
+      b: W.lBuck,
+      context: {
+        routeName: 'アジアで育つ',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: 'アジアの子ども時代',
+        score: [3, 3, 3, 3],
+        headline: 'アジアで育った、\n二人の受賞者。',
+        slug: 'rudyard-kipling--pearl-s-buck',
+        relation: 'ラドヤード・キップリング ── アジアの子ども時代 ── パール・S・バック',
+        leftStation: 'キップリング',
+        rightStation: 'パール・S・バック',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>キップリングとパール・S・バックは、ともにアジアで幼い日々を過ごしたノーベル文学賞受賞者である。</strong></p>' +
+          '<p>キップリングは1865年、インドのボンベイで生まれた。1907年、英語で書く作家として初めて受賞している。</p>' +
+          '<p>バックは1892年に米国で生まれ、宣教師の両親に連れられて、赤ん坊のころ中国へ渡った。長江沿いの鎮江で、英語を母から、土地の言葉を中国の遊び仲間から学んで育った。中国の農民の暮らしを描いた作品などで、1938年、米国の女性として初めて受賞した。</p>' +
+          '<p>インドと中国。異国で育った子どもが、のちにその土地を英語で書き、世界に届けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-did-someone-happen-to-mention-me--yakusho-koji',
+      createdAt: '2026-11-28T08:35:00.000Z',
+      updatedAt: '2026-11-28T08:35:00.000Z',
+      a: W.lOreno,
+      b: W.lYakusho,
+      context: {
+        routeName: '忘れられた名優',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '高瀬川玄',
+        score: [3, 4, 4, 4],
+        headline: '世界の名優が演じる、\n忘れられた名優。',
+        slug: 'did-someone-happen-to-mention-me--yakusho-koji',
+        relation: '『俺のこと、なんか言ってた？』 ── 高瀬川玄 ── 役所広司',
+        leftStation: '俺のこと、なんか言ってた？',
+        rightStation: '役所広司',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>Netflixの『俺のこと、なんか言ってた？』で役所広司が演じるのは、世間から忘れられてしまった名優である。</strong></p>' +
+          '<p>主人公の高瀬川玄は、ロンドンのシェイクスピア・グローブ座で、日本人として初めて『リア王』の主演を務めた俳優という設定だ。パンデミックを経て2年ぶりに帰国すると、世間からも家族からも忘れられていた。高瀬川はサウナの住み込みのアルバイトをしながら、エキストラとして新しい一歩を踏み出す。</p>' +
+          '<p>演じる役所広司は2023年、ヴィム・ヴェンダース監督の『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。世界の映画祭で認められた俳優が、名声を失った俳優を演じている。</p>' +
+          '<p>配信は2026年10月22日に始まった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-did-someone-happen-to-mention-me--kudo-kankuro',
+      createdAt: '2026-11-28T08:34:00.000Z',
+      updatedAt: '2026-11-28T08:34:00.000Z',
+      a: W.lOreno,
+      b: W.lKudo,
+      context: {
+        routeName: '承認欲求',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '「承認欲求」',
+        score: [3, 4, 4, 4],
+        headline: '宮藤官九郎が描く、\n「承認欲求」。',
+        slug: 'did-someone-happen-to-mention-me--kudo-kankuro',
+        relation: '『俺のこと、なんか言ってた？』 ── 「承認欲求」 ── 宮藤官九郎',
+        leftStation: '俺のこと、なんか言ってた？',
+        rightStation: '宮藤官九郎',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>『俺のこと、なんか言ってた？』は、宮藤官九郎が脚本を書き、「承認欲求」をテーマにしたNetflixのシリーズである。</strong></p>' +
+          '<p>題名そのものが、自分の噂を気にせずにいられない人の口ぐせのようだ。主人公は、ロンドンで『リア王』を成功させながら、帰国すると誰にも覚えられていなかった俳優・高瀬川玄である。</p>' +
+          '<p>企画とプロデュースは磯山晶。宮藤とはTBSの『不適切にもほどがある！』や、Netflixの『離婚しようよ』でも組んできた。今作は、磯山がTBSを退社してから初めてのNetflix作品にあたる。</p>' +
+          '<p>高瀬川のかつてのライバルで、いまも売れっ子の俳優・壬生大也を演じるのは濵田雅功。16年ぶりのドラマ出演である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-did-someone-happen-to-mention-me--king-lear',
+      createdAt: '2026-11-28T08:33:00.000Z',
+      updatedAt: '2026-11-28T08:33:00.000Z',
+      a: W.lOreno,
+      b: W.lLear,
+      context: {
+        routeName: 'リア王の俳優',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『リア王』',
+        score: [4, 4, 4, 4],
+        headline: '王座を失う王を演じ、\n自分も忘れられた。',
+        slug: 'did-someone-happen-to-mention-me--king-lear',
+        relation: '『俺のこと、なんか言ってた？』 ── 『リア王』 ── シェイクスピア『リア王』',
+        leftStation: '俺のこと、なんか言ってた？',
+        rightStation: 'リア王',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『俺のこと、なんか言ってた？』の主人公がロンドンで主演した芝居は、シェイクスピアの『リア王』である。</strong></p>' +
+          '<p>『リア王』は、老いた王が国を娘たちに分け与え、そのあとで居場所を失っていく悲劇だ。</p>' +
+          '<p>ドラマの高瀬川玄は、シェイクスピア・グローブ座で日本人初の主演としてリアを演じ、喝采を浴びた。ところがパンデミックを経て帰国すると、世間からも家族からも忘れられていた。役所広司が劇中で『リア王』まで演じ分けることは、予告でも紹介されている。</p>' +
+          '<p>国を手放して見捨てられる王と、名声を失って忘れられる俳優。劇中の役と主人公の境遇が、重なって見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-king-lear--william-shakespeare',
+      createdAt: '2026-11-28T08:32:00.000Z',
+      updatedAt: '2026-11-28T08:32:00.000Z',
+      a: W.lLear,
+      b: W.lShakespeare,
+      context: {
+        routeName: '王の前の初演',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '1606年の上演',
+        score: [3, 3, 4, 3],
+        headline: '記録に残る初演は、\n王の前だった。',
+        slug: 'king-lear--william-shakespeare',
+        relation: 'シェイクスピア『リア王』 ── 1606年の上演 ── ウィリアム・シェイクスピア',
+        leftStation: 'リア王',
+        rightStation: 'シェイクスピア',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。</strong></p>' +
+          '<p>書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。</p>' +
+          '<p>作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。</p>' +
+          '<p>それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。</p>'
       }
     }
   ];

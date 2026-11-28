@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<!-- 表紙のロゴは「画面」の真ん中に置く（ページの枠ではなく）。iOS 26 のホーム画面から開くと、ページの枠が
+     画面より下で短くなり、枠の真ん中では起動画面のマークより上にずれる。画面の高さを最初の一コマより前に渡す -->
+<script>
+document.documentElement.style.setProperty('--sh', (screen.height || innerHeight) + 'px');
+/* 見えないところで読み直したあと（新しい版への入れ替え）は、離れたときの画面のまま。灯る演出はしない */
+try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classList.add('resume'); } catch (e) {}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』｜Beautiful Context</title>
+<meta name="description" content="楽団の最後の曲は、どちらだったのか。 ジェームズ・キャメロン『タイタニック』 と ギャビン・ブライヤーズ『タイタニック号の沈没』。沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。1997年の映画では、楽団長ウォレス・…">
+<meta name="theme-color" content="#071a30">
+<link rel="canonical" href="https://beautifulcontext.com/c/titanic-1997--the-sinking-of-the-titanic/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beautifulcontext.com/c/titanic-1997--the-sinking-of-the-titanic/">
+<meta property="og:site_name" content="Beautiful Context">
+<meta property="og:title" content="ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』｜Beautiful Context">
+<meta property="og:description" content="楽団の最後の曲は、どちらだったのか。 ジェームズ・キャメロン『タイタニック』 と ギャビン・ブライヤーズ『タイタニック号の沈没』。沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。1997年の映画では、楽団長ウォレス・…">
+<meta property="og:image" content="https://beautifulcontext.com/img/works/titanic-1997.jpg">
+<meta name="twitter:card" content="summary">
+<!-- ホーム画面から開くとき、読み込みのあいだに出る起動画面。表紙の最初の一コマ（墨の山の絵とロゴ）と同じ絵
+     （端末ごとの大きさ。iOS は PNG を求める。表紙をその大きさで写したもの。≡ は写さない：表紙では少しあとに出る） -->
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/440x956@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/402x874@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/430x932@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/393x852@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/420x912@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/428x926@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/390x844@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/375x812@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/414x896@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/414x896@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/375x667@2.png">
+<!-- 表紙に最初から出すもの（墨の山の絵とロゴ）は先に読む。描くときに待たせない。
+     絵は携帯（縦長に切り出した絵）とタブレット・パソコン（横長の絵）で別。app.css の 760px の境と同じ -->
+<link rel="preload" as="image" href="img/ink-navy.jpg" media="(max-width:759.98px)">
+<link rel="preload" as="image" href="img/ink-navy-wide.jpg" media="(min-width:760px)">
+<link rel="preload" as="image" href="img/logo-layer-mark.png">
+<link rel="preload" as="image" href="img/logo-layer-words.png">
+<!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
+     src と同じアドレス（?v= まで）でないと、二度取りに行く -->
+<link rel="preload" as="script" href="js/seed.js?v=184">
+<link rel="preload" as="script" href="js/app.js?v=184">
+<link rel="manifest" href="manifest.webmanifest?v=184">
+<link rel="apple-touch-icon" href="icon-180.png">
+<!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
+     そのとき初めて Dynamic Island の裏までページが描ける。 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Beautiful Context">
+<!-- 表紙の BEAUTIFUL CONTEXT は、先生の構成図と同じ Bebas Neue -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- フォントは最初の一コマを待たせない（表紙のロゴは絵。Lato は UniverseIt! が出るまでに届く） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap"></noscript>
+<!-- ログインの画面の題（見本の太い明朝）。使う字だけを取る（text=。題の言葉を変えたら、ここの字も足す） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;800;900&display=swap&text=Geglo%E3%80%81%E3%80%82%E3%80%8C%E3%80%8D%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%8F%E3%81%91%E3%81%93%E3%81%97%E3%81%99%E3%81%9B%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AC%E3%81%AE%E3%81%AF%E3%81%B8%E3%81%B9%E3%81%BE%E3%81%BF%E3%82%82%E3%82%86%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8C%E3%82%92%E3%82%93%E3%82%A2%E3%82%A4%E3%82%A6%E3%82%AB%E3%82%AF%E3%82%B0%E3%82%B3%E3%82%B7%E3%82%B8%E3%82%B9%E3%82%BB%E3%82%BF%E3%83%86%E3%83%87%E3%83%88%E3%83%89%E3%83%90%E3%83%96%E3%83%97%E3%83%9A%E3%83%9E%E3%83%A1%E3%83%A9%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%BC%E4%B8%80%E4%B8%96%E4%BC%9A%E4%BD%9C%E4%BE%A1%E4%BF%9D%E4%BF%A1%E5%80%A4%E5%83%8F%E5%85%88%E5%85%B8%E5%87%BA%E5%88%A9%E5%89%8A%E5%8A%9B%E5%8C%96%E5%93%81%E5%A0%B1%E5%A4%96%E5%AD%98%E5%AE%B6%E6%80%9D%E6%8E%A2%E6%96%87%E6%96%B0%E6%96%B9%E6%98%A0%E6%9E%90%E6%9E%9C%E6%A4%9C%E6%B7%B1%E7%82%B9%E7%89%A9%E7%94%9F%E7%94%A8%E7%94%BB%E7%95%8C%E7%99%BD%E7%9F%A5%E7%A4%BA%E7%AB%A0%E7%B4%84%E7%B4%A2%E7%B5%90%E8%84%88%E8%91%89%E8%A1%A8%E8%A6%8B%E8%A6%8F%E8%A6%96%E8%A7%A3%E8%A8%80%E8%AA%9E%E8%AA%AD%E8%AA%B0%E8%B1%8A%E9%80%81%E9%80%9A%E9%83%A8%E9%99%A4%E9%9D%A2%EF%BC%88%EF%BC%89" onload="this.onload=null;this.rel='stylesheet'">
+<!-- アクセス解析（Google アナリティクス 4）。表示を待たせないよう非同期で読む。何を送るかは 利用規約・プライバシー に書いた。
+     本番のアドレスで開いたときだけ数える（静的なページの書き出しや、手元での確かめは数えない）。
+     ページの表示は app.js が画面の替わるたびに送る（ここで送ると、表紙と # の先の道が数えられない） -->
+<script>
+if (location.hostname === 'beautifulcontext.com'){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', 'G-Z955G7G1ZG', { send_page_view: false });
+  var ga = document.createElement('script'); ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z955G7G1ZG';
+  document.head.appendChild(ga);
+}
+</script>
+<script src="js/theme.js?v=184"></script>
+<link rel="stylesheet" href="app.css?v=184">
+<!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
+<link rel="stylesheet" href="ux.css?v=184">
+<link rel="stylesheet" href="fade.css?v=184">
+<!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
+<link rel="stylesheet" href="ink.css?v=184">
+<!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
+     app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
+<style>
+body:not(.app-ready) .back-close,body:not(.app-ready) #uniBtn,body:not(.app-ready) .ctx-nav{animation:bc-dim .2s ease .3s both}
+@keyframes bc-dim{to{opacity:.55}}
+body:not(.app-ready) .dock::before{content:"";position:absolute;z-index:3;left:0;top:0;width:28%;height:2px;border-radius:1px;background:#a97717;
+  animation:bc-show .2s ease .3s both,bc-load 1.1s ease-in-out .3s infinite alternate}
+@keyframes bc-show{from{opacity:0}}
+@keyframes bc-load{from{transform:translateX(0)}to{transform:translateX(257%)}}
+</style>
+</head>
+<body class="stage-uni viewing has-route route" data-route="#/c/titanic-1997--the-sinking-of-the-titanic">
+<!-- 台本が届く前に触れた一回を覚えておく（つながりを辿る・‹・絵の横の ‹ ›）。app.js が起き上がったら、その一回を行う。
+     遅い回線で「押したのに何も起きない」を無くす -->
+<script>
+document.addEventListener('click', function (e) {
+  if (document.body.classList.contains('app-ready')) return;
+  var t = e.target && e.target.closest ? e.target.closest('#uniBtn,.back-close,[data-ctx-go]') : null;
+  if (!t) return;
+  e.preventDefault();
+  if (!window.__early) window.__early = t.id === 'uniBtn' ? 'uni' : t.hasAttribute('data-ctx-go') ? (+t.getAttribute('data-ctx-go') > 0 ? 'next' : 'prev') : 'close';
+}, true);
+</script>
+
+<!-- 背景は墨の山（炭）と和紙（白）の絵（以前は先生の構成図 flow0921-2 の画像）。
+     表紙では原寸の濃さ、UniverseIt! からは少しだけ落とす（文字が読める分だけ）。 -->
+<!-- 二つの画面が左右に並ぶ：左 ReMixIt!（A / WHITE）、右 UniverseIt!（B / CHARCOAL）。左右にスライドして入れ替わる -->
+<div id="bg" aria-hidden="true"><div class="pcb pcb-c"></div><div class="pcb pcb-w"></div><div class="veil"></div></div>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+
+<section class="intro" id="intro" aria-label="表紙">
+  <!-- 白（和紙の地）のときは紺のロゴ二枚（words-n・markl-n）に替える。炭のときは読み込まない -->
+  <h1 class="wordmark" id="wordmark" aria-label="BEAUTIFUL CONTEXT"><span class="lockup"><img class="words" src="img/logo-layer-words.png" alt="" decoding="sync"><img class="markl" src="img/logo-layer-mark.png" alt="" decoding="sync"><img class="words-n" src="img/logo-words-navy.png" alt="" loading="lazy"><img class="markl-n" src="img/logo-layer-mark-navy.png" alt="" loading="lazy"></span></h1>
+</section>
+
+<main class="uni" id="uni" aria-label="UniverseIt!">
+  <div class="uni-frame" aria-hidden="true"><i class="fr fr-c"></i><i class="fr fr-w"></i></div>
+  <header class="uni-head" id="uniHead">
+    <h1 class="uni-title"><span class="tt tt-u">UniverseIt!</span><span class="tt tt-r" aria-hidden="true">ReMixIt!</span></h1>
+    <p class="uni-sub"><span class="tt tt-u" id="tagline">言葉から、つながりを辿る。</span><span class="tt tt-r" aria-hidden="true">言葉から、つながりを創る。</span></p>
+    <a class="to-today" href="#/today" data-home>TODAY'S EDITOR'S CHOICE ›</a>
+  </header>
+  <div class="uni-list" id="tags" aria-label="言葉"></div>
+</main>
+
+<div class="dock" id="dock">
+  <div class="map" id="map"></div>
+  <p class="sel-hint" id="selHint" aria-live="polite"></p>
+  <!-- 携帯：つながりを辿るの行き先を一行で（パソコンは次の札 next-peek） -->
+  <p class="dock-next" id="dockNext"></p>
+  <p class="dock-brand" id="dockBrand">BEAUTIFUL CONTEXT</p>
+  <!-- 読む画面（Today・コンテクスト・作品）では NEXT UNIVERSE だけ。戻るのは左の端から右へ払う（iPhone と同じ）か、上の ‹。
+       ReMixIt!（つながりを創る）は編集の側の道具なので、UniverseIt! の画面とメニューに置く -->
+  <!-- パソコン：つながりを辿るの行き先を、絵と題で先に見せる（次のエピソードのように）。触れても同じく次へ -->
+  <button type="button" class="next-peek" id="nextPeek" hidden><span class="np-imgs"></span><span class="np-txt"><small></small><b></b><span></span></span></button>
+  <p class="next-hint" id="nextHint" hidden>→ キーか「つながりを辿る」で、次のつながりへ</p>
+  <div class="actions">
+    <a class="act remix" id="remix" href="editor.html?new=1">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="8.5"/><circle cx="20" cy="16" r="8.5"/></svg>
+      <span><b>つながりを創る</b><small>ReMixIt!</small></span>
+    </a>
+    <!-- 次のつながりへ。BEAUTIFUL CONTEXT のマークと「つながりを辿る - Next Context -」（前田先生 2026.10.22） -->
+    <button class="act uni-btn" id="uniBtn" type="button">
+      <img class="act-mark" src="img/logo-mark.png" alt="" aria-hidden="true">
+      <span><b>つながりを辿る</b><small>NEXT CONTEXT</small><small id="uniLabel" hidden></small></span>
+      <i class="act-go" aria-hidden="true">→</i>
+    </button>
+  </div>
+</div>
+
+<nav class="menu" id="menu" aria-label="メニュー" hidden>
+  <!-- パソコンでは、メニューは左にいつも出ている列。その一番上に名前（触れると一覧へ）。携帯の紙のメニューでは紺の名前を ✕ の右に -->
+  <a class="menu-logo" href="#/list" data-top aria-label="BEAUTIFUL CONTEXT（つながりの一覧へ）"><img src="img/logo.png" alt=""><img class="on-paper" src="img/logo-navy.png" alt=""></a>
+  <form class="seek" role="search" data-seek>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+    <input type="search" name="q" placeholder="言葉で辿る" enterkeyhint="search" aria-label="言葉で辿る">
+  </form>
+  <a href="#/today" data-home>Today's Editor's Choice<small>今日のつながり</small></a>
+  <!-- About：このメディアが何か（開発会議 2026.10.23 で最優先に） -->
+  <a href="#/about">Beautiful Context とは<small>このメディアについて</small></a>
+  <a href="#/list">つながりの一覧<small>辿る順に、すべてのつながり</small></a>
+  <!-- 一画面に一つのつながり。上へ払うと次へ（先生の道筋とは別の入口） -->
+  <a href="flow.html">縦スクロールで観る<small>一枚ずつ、上へ払って辿る</small></a>
+  <a href="#/" data-uni>UniverseIt!<small>すべての言葉から辿る</small></a>
+  <!-- 編集者向け。ログインしていない読者には、エディターへ移る前に app.js が一度たずねる（data-remix） -->
+  <a href="editor.html?new=1" data-remix>ReMixIt!<small>つながりを創る</small></a>
+  <button type="button" class="menu-account" id="menuAccount" data-login>ログイン<small>アカウントを作る</small></button>
+  <!-- 案内と運営の入口。パソコンでは列の下に小さくまとめる（辿る道の邪魔をしない） -->
+  <div class="menu-foot">
+    <a href="#/mission">Our Mission</a>
+    <a href="#/ad">広告枠のご案内</a>
+    <a href="#/credits">画像の出典</a>
+    <a href="#/terms">利用規約・プライバシー</a>
+    <!-- 運営者メニューは、運営の画面を一度でも開いた端末（localStorage の bc-operator）にだけ。app.js が hidden を外す -->
+    <a href="manage.html" data-operator hidden>運営者メニュー</a>
+    <!-- 地の切り替え。何を切り替えるのかがわかる名前に（A / WHITE・B / CHARCOAL の白と炭） -->
+    <div class="theme-pick" role="group" aria-label="地">
+      <button type="button" data-theme-set="white">画面：ReMixIt!（白）</button>
+      <button type="button" data-theme-set="charcoal">画面：UniverseIt!（炭）</button>
+    </div>
+  </div>
+</nav>
+
+<!-- パソコン：右の余白に、いまの前後の路線図（区間と駅を、つながりを辿ると同じ順に） -->
+<nav class="route-mini" id="routeMini" aria-label="路線図"></nav>
+
+<div class="view on" id="view" role="dialog" aria-modal="true" aria-label="ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』">
+  <div class="view-in" id="viewIn"><!--bc-body-->
+      <article class="page cpage">
+        <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジェームズ・キャメロン『タイタニック』の作品ページへ"><div class="art"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ギャビン・ブライヤーズ『タイタニック号の沈没』の作品ページへ"><div class="art"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ギャビン・ブライヤーズ『タイタニック号の沈没』">›</button></div>
+        <section class="context-lead">
+          
+          <div class="ed-row">
+      <a class="ed-link" href="e/desk/"><span class="ava" aria-hidden="true">部</span><span><b>BC 編集部</b><small>EDITORIAL DESK</small></span></a>
+      <button type="button" class="follow" data-follow="desk" aria-pressed="false">フォロー</button></div>
+          <p class="route-label">CONTEXT　［最後の曲］</p>
+          <h2>楽団の最後の曲は、<br>どちらだったのか。</h2>
+          <div class="pair"><span>ジェームズ・キャメロン『タイタニック』</span><span>楽団の最後の曲</span><span>ギャビン・ブライヤーズ『タイタニック号の沈没』</span></div>
+          <button type="button" class="read" data-read="">このつながりを読む<small>約40秒</small><span aria-hidden="true">↓</span></button>
+          <i class="story-cue" aria-hidden="true"></i>
+        </section>
+        
+        <section class="src-cards" aria-label="つながる二つの作品">
+          <p class="meta">SOURCE CONNECTION</p>
+          <div class="src-row"><button type="button" class="src" data-step="0" aria-label="ジェームズ・キャメロン『タイタニック』の作品ページへ"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>映画・1997</small><b>ジェームズ・キャメロン『タイタニック』</b><em>ジェームズ・キャメロン監督</em><span class="src-s">沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span><i aria-hidden="true">作品ページへ　→</i></span></button><span class="src-link" aria-hidden="true">↔</span><button type="button" class="src" data-step="2" aria-label="ギャビン・ブライヤーズ『タイタニック号の沈没』の作品ページへ"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>音楽・1969</small><b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><em>ギャビン・ブライヤーズ作曲</em><span class="src-s">沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span><i aria-hidden="true">作品ページへ　→</i></span></button></div>
+        </section>
+        
+        <section class="journey" aria-label="CONTEXT JOURNEY">
+          <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
+          <p class="jr-sub">このつながりから、たどる道</p>
+          <ol class="jr"><li><a class="jr-row" href="c/happy-end--matsuda-seiko/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>アイドルの名曲を、元バンド仲間が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>インドから生まれた、二つの「初めて」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rabindranath-tagore--w-b-yeats/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>受賞作の序文は、イェイツが書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+        </section>
+        <article class="context-body" id="story">
+          <p class="meta">CONTEXT STORY</p>
+          <h2>沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。</h2><p>1997年の映画では、楽団長ウォレス・ハートリーが仲間と「主よ御許に近づかん」を弾く。広く知られた言い伝えに沿った場面である。</p><p>一方、無線通信士のハロルド・ブライドは1912年、ニューヨーク・タイムズに、そのとき彼らは「オータム」を弾いていたと語った。ブライヤーズは『タイタニック号の沈没』で、この賛美歌「オータム」を曲の土台にした。楽団の音が海の中でどう響き続けたかを想像した曲で、1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</p><p>最後の曲は今も確かめられていない。映画は言い伝えを、作曲家は証言を選んだ。</p>
+          
+      <section class="axes" aria-label="このつながりの型と評価">
+        <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
+        <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>楽団の最後の曲</b></span></p>
+        <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
+      </section>
+          
+          
+          <section class="refs" aria-label="参考・出典">
+            <p class="meta">参考・出典</p>
+            <ol><li><a href="https://en.wikipedia.org/wiki/Musicians_of_the_Titanic" target="_blank" rel="noopener">Musicians of the Titanic</a><small>Wikipedia（英語版）</small></li></ol>
+          </section>
+          <p class="byline">BC 編集部　·　2026/11/28</p>
+          
+      <section class="comments" id="comments" data-ctx="seed-titanic-1997--the-sinking-of-the-titanic">
+        <p class="meta">COMMENTS<span class="cm-n">0</span></p>
+        <p class="cm-empty">まだコメントはありません。このつながりについて、最初のひとことを。</p>
+        
+        <form class="cm-form" data-comment="seed-titanic-1997--the-sinking-of-the-titanic">
+          <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
+          <button type="submit">送る</button>
+        </form>
+        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+      </section>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/titanic-1997--rms-titanic/" aria-label="冒頭の沈没船は、海の底で撮った。：ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本物の船を撮る］</span><i class="rt">約35秒</i></small><b>冒頭の沈没船は、海の底で撮った。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">タイタニック号</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          
+      <aside class="c-ad" aria-label="広告">
+        <a href="#/ad">
+          <img class="c-ad-img" src="img/ad-hands.jpg" alt="" loading="lazy" decoding="async">
+          <span class="ad-mark">AD</span>
+          <span class="ad-copy"><b>この場所に、作品の広告を。</b><small>映画・音楽・書籍・イベント ── 広告枠のご案内</small></span>
+        </a>
+      </aside>
+          <p class="img-credit">画像：© 権利者／出典 映画.com　<a href="https://eiga.com/movie/46423/" target="_blank" rel="noopener nofollow">出典</a></p><p class="img-credit">画像：ギャビン・ブライヤーズ・アンサンブル盤（1994）のジャケット／© 権利者／出典 Apple Music　<a href="https://music.apple.com/jp/album/bryars-the-sinking-of-the-titanic/1452257591" target="_blank" rel="noopener nofollow">出典</a></p>
+          
+          <section class="next-ctx" aria-label="次に読むつながり">
+            <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
+            <a class="ctx-card" href="c/rudyard-kipling--the-white-mans-burden/" aria-label="英国の詩人が、米国に呼びかけた。：ラドヤード・キップリング ＋ キップリング「白人の責務」"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［米国への呼びかけ］</span><i class="rt">約30秒</i></small><b>英国の詩人が、米国に呼びかけた。</b><em>ラドヤード・キップリング ＋ <span class="nb">キップリング「白人の責務」</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+          </section>
+          
+          <section class="ctx-rail" aria-label="この先のつながり">
+            <p class="meta more-label">この先のつながり</p>
+            <ol class="rail" id="rail">
+        <li class="stop first">
+          
+          
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--rabindranath-tagore/">
+            
+            <small>［インドの二人］　ハブ</small>
+            <b><span class="seg-copy">インドから生まれた、二つの「初めて」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rudyard-kipling--rabindranath-tagore">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
+            
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/w-b-yeats/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+            
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+            
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rabindranath-tagore--romain-rolland/">
+            
+            <small>［一通の手紙から］　事実</small>
+            <b><span class="seg-copy">一通の手紙が、東西の友をつくった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/romain-rolland/?c=rabindranath-tagore--romain-rolland">
+            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
+            
+            <small>［アジアで育つ］　似ている</small>
+            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
+            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1892年</small>
+              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
+            
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
+            
+            <small>［忘れられた名優］　事実</small>
+            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
+            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1956年</small>
+              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/did-someone-happen-to-mention-me--kudo-kankuro/">
+            
+            <small>［承認欲求］　作者と作品</small>
+            <b><span class="seg-copy">宮藤官九郎が描く、「承認欲求」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kudo-kankuro/?c=did-someone-happen-to-mention-me--kudo-kankuro">
+            <span class="st-img"><img src="img/works/kudo-kankuro.jpg" alt="宮藤官九郎" data-k="kudo-kankuro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1970年</small>
+              <b>宮藤官九郎</b><span>『池袋ウエストゲートパーク』『あまちゃん』『不適切にもほどがある！』などの脚本で知られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/did-someone-happen-to-mention-me--king-lear/">
+            
+            <small>［リア王の俳優］　事実</small>
+            <b><span class="seg-copy">王座を失う王を演じ、自分も忘れられた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/king-lear/?c=did-someone-happen-to-mention-me--king-lear">
+            <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>戯曲・1606年</small>
+              <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/king-lear--william-shakespeare/">
+            
+            <small>［王の前の初演］　作者と作品</small>
+            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/william-shakespeare/?c=king-lear--william-shakespeare">
+            <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1564年</small>
+              <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
+          </a>
+        </li></ol>
+            <div class="rail-more" id="railMore" aria-hidden="true"></div>
+          </section>
+          
+          <nav class="c-foot" aria-label="Beautiful Context の案内"><span><a href="about/">Beautiful Context とは</a> ·</span> <span><a href="#/today" data-home="">Today's Editor's Choice</a> ·</span> <span><a href="#/list">つながりの一覧</a> ·</span> <span><a href="#/search">言葉で辿る</a></span></nav>
+        </article>
+      </article><!--/bc-body--></div>
+</div>
+<!-- 左の端：ここから右へ払うと、ひとつ前の画面へ戻る（指に付いてページが動く） -->
+<div class="edge-back" id="edgeBack" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"楽団の最後の曲は、どちらだったのか。","alternativeHeadline":"最後の曲","about":[{"@type":"Movie","name":"タイタニック","description":"沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。","creator":{"@type":"Person","name":"ジェームズ・キャメロン監督"}},{"@type":"MusicRecording","name":"タイタニック号の沈没","description":"沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。","creator":{"@type":"Person","name":"ギャビン・ブライヤーズ作曲"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:53:00.000Z","dateModified":"2026-11-28T08:53:00.000Z","inLanguage":"ja","articleBody":"沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。1997年の映画では、楽団長ウォレス・ハートリーが仲間と「主よ御許に近づかん」を弾く。広く知られた言い伝えに沿った場面である。一方、無線通信士のハロルド・ブライドは1912年、ニューヨーク・タイムズに、そのとき彼らは「オータム」を弾いていたと語った。ブライヤーズは『タイタニック号の沈没』で、この賛美歌「オータム」を曲の土台にした。楽団の音が海の中でどう響き続けたかを想像した曲で、1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。最後の曲は今も確かめられていない。映画は言い伝えを、作曲家は証言を選んだ。","url":"https://beautifulcontext.com/c/titanic-1997--the-sinking-of-the-titanic/","citation":[{"@type":"CreativeWork","name":"Musicians of the Titanic","url":"https://en.wikipedia.org/wiki/Musicians_of_the_Titanic","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/titanic-1997.jpg"}</script>
+
+<script src="js/config.js?v=184"></script>
+<script src="js/seed.js?v=184"></script>
+<script src="js/sources.js?v=184"></script>
+<script src="js/backend.js?v=184"></script>
+<script src="js/store.js?v=184"></script>
+<script src="js/social.js?v=184"></script>
+<script src="js/render.js?v=184"></script>
+<script src="js/login.js?v=184"></script>
+<script src="js/login-page.js?v=184"></script>
+<script src="js/report.js?v=184"></script>
+<script src="js/transition.js?v=184"></script>
+<script src="js/app.js?v=184"></script>
+</body>
+</html>

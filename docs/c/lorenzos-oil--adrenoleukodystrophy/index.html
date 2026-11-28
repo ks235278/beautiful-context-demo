@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=183">
-<link rel="preload" as="script" href="js/app.js?v=183">
-<link rel="manifest" href="manifest.webmanifest?v=183">
+<link rel="preload" as="script" href="js/seed.js?v=184">
+<link rel="preload" as="script" href="js/app.js?v=184">
+<link rel="manifest" href="manifest.webmanifest?v=184">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=183"></script>
-<link rel="stylesheet" href="app.css?v=183">
+<script src="js/theme.js?v=184"></script>
+<link rel="stylesheet" href="app.css?v=184">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=183">
-<link rel="stylesheet" href="fade.css?v=183">
+<link rel="stylesheet" href="ux.css?v=184">
+<link rel="stylesheet" href="fade.css?v=184">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=183">
+<link rel="stylesheet" href="ink.css?v=184">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/highest-2-lowest--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>誘拐劇は、60年後にアメリカへ戻った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/high-and-low--kings-ransom/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>身代金の電話は、横浜の高台で鳴った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kings-ransom.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/highest-2-lowest--kings-ransom/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>黒澤の映画の前にも、一冊の小説があった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kings-ransom.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/titanic-1997--rms-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>冒頭の沈没船は、海の底で撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rms-titanic--encyclopedia-titanica/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>乗っていた全員に、一人一ページ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/encyclopedia-titanica--hosono-masabumi/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>名簿のなかに、日本人が一人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/highest-2-lowest--high-and-low/" aria-label="誘拐劇は、60年後にアメリカへ戻った。：『HIGHEST 2 LOWEST』 ＋ 黒澤明『天国と地獄』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［原作から再解釈へ］</span><i class="rt">約1分</i></small><b>誘拐劇は、60年後にアメリカへ戻った。</b><em>『HIGHEST 2 LOWEST』 ＋ <span class="nb">黒澤明『天国と地獄』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/titanic-1997--rms-titanic/" aria-label="冒頭の沈没船は、海の底で撮った。：ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本物の船を撮る］</span><i class="rt">約35秒</i></small><b>冒頭の沈没船は、海の底で撮った。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">タイタニック号</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+          <a class="fstop" href="w/rms-titanic/?c=titanic-1997--rms-titanic">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/high-and-low--kings-ransom/">
+          <a class="seg" href="c/rms-titanic--encyclopedia-titanica/">
             
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">身代金の電話は、横浜の高台で鳴った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kings-ransom/?c=high-and-low--kings-ransom">
-            <span class="st-img"><img src="img/kings-ransom.jpg" alt="エド・マクベイン『キングの身代金』" data-k="kings-ransom" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1959年</small>
-              <b>エド・マクベイン『キングの身代金』</b><span>架空の街アイソラの87分署を舞台にした警察小説シリーズの一作。原題『King’s Ransom』。靴会社の重役のもとに、身代金を要求する電話がかかってくる。</span></span>
+            <small>［全員にページを］　事実</small>
+            <b><span class="seg-copy">乗っていた全員に、一人一ページ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/encyclopedia-titanica/?c=rms-titanic--encyclopedia-titanica">
+            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ウェブサイト・1996年</small>
+              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--kings-ransom/">
+          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
             
-            <small>［もう一本の源流］　事実</small>
-            <b><span class="seg-copy">黒澤の映画の前にも、一冊の小説があった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/highest-2-lowest/?c=highest-2-lowest--kings-ransom">
-            <span class="st-img"><img src="img/highest.jpg" alt="『HIGHEST 2 LOWEST』" data-k="highest-2-lowest" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2025年</small>
-              <b>『HIGHEST 2 LOWEST』</b><span>スパイク・リーが、黒澤明『天国と地獄』の構造を現代のニューヨークへ移し替えた作品。富、家族、選択の価値が問われる。</span></span>
+            <small>［二等船室の日本人］　事実</small>
+            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=encyclopedia-titanica--hosono-masabumi">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/highest-2-lowest--pluribus/">
+          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
-            <small>［同じ配信の窓］　事実</small>
-            <b><span class="seg-copy">誘拐劇とSFが、同じ画面から届く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pluribus/?c=highest-2-lowest--pluribus">
-            <span class="st-img"><img src="img/works/pluribus.jpg" alt="ヴィンス・ギリガン『プルリブス』" data-k="pluribus" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2025年</small>
-              <b>ヴィンス・ギリガン『プルリブス』</b><span>『ブレイキング・バッド』のヴィンス・ギリガンが手がけた Apple TV のドラマ。人々の心がひとつに溶け合っていく世界で、その輪に加われない数少ない人間の一人である女性を描く。</span></span>
+            <small>［祖父の手紙］　事実</small>
+            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/pluribus--parasyte/">
+          <a class="seg" href="c/hosono-haruomi--yellow-magic-orchestra/">
             
-            <small>［内側から入れ替わる人類］　似ている</small>
-            <b><span class="seg-copy">隣の人が、昨日までの人ではない。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/parasyte/?c=pluribus--parasyte">
-            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1989年</small>
-              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
+            <small>［ファイアークラッカー］　事実</small>
+            <b><span class="seg-copy">始まりは、一曲のカバー計画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yellow-magic-orchestra/?c=hosono-haruomi--yellow-magic-orchestra">
+            <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1978年</small>
+              <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/chainsaw-man--parasyte/">
+          <a class="seg" href="c/hosono-haruomi--happy-end/">
             
-            <small>［体に宿るもう一つの命］　似ている</small>
-            <b><span class="seg-copy">悪魔の心臓と、右手の寄生生物。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/chainsaw-man/?c=chainsaw-man--parasyte">
-            <span class="st-img"><img src="img/works/chainsaw-man.jpg" alt="藤本タツキ『チェンソーマン』" data-k="chainsaw-man" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2018年</small>
-              <b>藤本タツキ『チェンソーマン』</b><span>悪魔のポチタと一体になり、チェンソーの悪魔の力を得た少年デンジの物語。2018年に週刊少年ジャンプで連載が始まった。</span></span>
+            <small>［日本語のロック］　作者と作品</small>
+            <b><span class="seg-copy">ロックを、日本語で歌った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=hosono-haruomi--happy-end">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/fujimoto-tatsuki--chainsaw-man/">
+          <a class="seg" href="c/happy-end--matsuda-seiko/">
             
-            <small>［悪魔を狩る少年］　作者と作品</small>
-            <b><span class="seg-copy">チェンソーの心臓が、借金を負う少年に宿る。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fujimoto-tatsuki/?c=fujimoto-tatsuki--chainsaw-man">
-            <span class="st-img"><img src="img/works/fujimoto-tatsuki.jpg" alt="藤本タツキ" data-k="fujimoto-tatsuki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>藤本タツキ</b><span>『チェンソーマン』『ルックバック』『ファイアパンチ』の漫画家。</span></span>
+            <small>［ガラスの林檎］　事実</small>
+            <b><span class="seg-copy">アイドルの名曲を、元バンド仲間が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/matsuda-seiko/?c=happy-end--matsuda-seiko">
+            <span class="st-img"><img src="img/works/matsuda-seiko.jpg" alt="松田聖子" data-k="matsuda-seiko" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>松田聖子</b><span>1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/fujimoto-tatsuki--look-back/">
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
             
-            <small>［描く人を描く］　作者と作品</small>
-            <b><span class="seg-copy">漫画家が、漫画を描く人を描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/look-back/?c=fujimoto-tatsuki--look-back">
-            <span class="st-img"><img src="img/works/look-back.jpg" alt="藤本タツキ『ルックバック』" data-k="look-back" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2021年</small>
-              <b>藤本タツキ『ルックバック』</b><span>漫画を描くことに打ち込む二人の少女を描いた読み切り。2021年に少年ジャンプ＋で公開され、2024年にアニメーション映画になった。</span></span>
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
+            
+            <small>［米国への呼びかけ］　作者と作品</small>
+            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kono-sekai-no-katasumi-ni--look-back/">
+          <a class="seg" href="c/rudyard-kipling--rabindranath-tagore/">
             
-            <small>［描く手］　似ている</small>
-            <b><span class="seg-copy">描くことが好きな人が、喪失のあとを生きる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kono-sekai-no-katasumi-ni/?c=kono-sekai-no-katasumi-ni--look-back">
-            <span class="st-img"><img src="img/works/kono-sekai-no-katasumi-ni.jpg" alt="『この世界の片隅に』" data-k="kono-sekai-no-katasumi-ni" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2016年</small>
-              <b>『この世界の片隅に』</b><span>戦時中の広島と呉を舞台に、絵を描くことが好きな主人公すずの暮らしを描いたアニメーション映画。原作はこうの史代の漫画。</span></span>
+            <small>［インドの二人］　ハブ</small>
+            <b><span class="seg-copy">インドから生まれた、二つの「初めて」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rudyard-kipling--rabindranath-tagore">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanashikute-yarikirenai--kono-sekai-no-katasumi-ni/">
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
             
-            <small>［映画のはじまりの歌］　事実</small>
-            <b><span class="seg-copy">戦時下の日常は、この歌から始まる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kanashikute-yarikirenai/?c=kanashikute-yarikirenai--kono-sekai-no-katasumi-ni">
-            <span class="st-img"><img src="img/works/kanashikute-yarikirenai.jpg" alt="「悲しくてやりきれない」" data-k="kanashikute-yarikirenai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1968年</small>
-              <b>「悲しくてやりきれない」</b><span>1968年に発表されたザ・フォーク・クルセダーズの歌。多くの歌い手にうたい継がれてきた。</span></span>
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/w-b-yeats/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kotringo--kanashikute-yarikirenai/">
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
             
-            <small>［歌い直された歌］　事実</small>
-            <b><span class="seg-copy">1968年の歌を、静かな声が歌い直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kotringo/?c=kotringo--kanashikute-yarikirenai">
-            <span class="st-img"><img src="img/works/kotringo.jpg" alt="コトリンゴ" data-k="kotringo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>コトリンゴ</b><span>ピアノと歌のシンガーソングライター。アニメーション映画『この世界の片隅に』の音楽を手がけ、「悲しくてやりきれない」を歌った。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kono-sekai-no-katasumi-ni--kure/">
-            
-            <small>［嫁いだ先の町］　事実</small>
-            <b><span class="seg-copy">すずは広島から、軍港の町へ嫁いだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kure/?c=kono-sekai-no-katasumi-ni--kure">
-            <span class="st-img"><img src="img/works/kure.jpg" alt="広島県呉市" data-k="kure" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>場所</small>
-              <b>広島県呉市</b><span>瀬戸内海に面した港町。明治期に海軍の鎮守府が置かれ、戦艦大和が建造された海軍工廠の町として知られる。</span></span>
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"息子を救う方法を、両親は自ら探した。","alternativeHeadline":"実話の病","about":[{"@type":"CreativeWork","name":"映画「ロレンツォのオイル」","description":"難病ALDと診断された息子を救うため、医学の素人である両親が治療法を探し続けた実話の映画化。","creator":{"@type":"Person","name":"ジョージ・ミラー監督"}},{"@type":"CreativeWork","name":"副腎白質ジストロフィー（ALD）","description":"脳の白質と副腎が侵される遺伝性の病気。主に男の子に発症する。","creator":{"@type":"Person","name":"遺伝性の病気"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:40:00.000Z","dateModified":"2026-09-30T05:40:00.000Z","inLanguage":"ja","articleBody":"医師ではない両親が、治療法を探しはじめた。映画「ロレンツォのオイル」は、息子ロレンツォが副腎白質ジストロフィー（ALD）と診断された、オドーネ夫妻の実話をもとにしている。当時、有効な治療法はほとんどなかった。映画では、夫妻が医学図書館に通いつめて文献を読み込み、専門家に働きかけ、食事療法に使うオイルの開発にたどり着く姿が描かれる。この映画は、病気そのものだけでなく、知ろうとし続けることの力を描いた作品とも言える。ただし、オイルはすでに発症した子どもの神経症状の進行を止められないとされ、効果についてはその後も議論が続いている。","url":"https://beautifulcontext.com/c/lorenzos-oil--adrenoleukodystrophy/","citation":[{"@type":"CreativeWork","name":"X-linked adrenoleukodystrophy","url":"https://medlineplus.gov/genetics/condition/x-linked-adrenoleukodystrophy/","publisher":{"@type":"Organization","name":"MedlinePlus Genetics (米国国立医学図書館)"}},{"@type":"CreativeWork","name":"Lorenzo's Oil","url":"https://en.wikipedia.org/wiki/Lorenzo%27s_Oil","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"ロレンツォのオイル/命の詩","url":"https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%AC%E3%83%B3%E3%83%84%E3%82%A9%E3%81%AE%E3%82%AA%E3%82%A4%E3%83%AB/%E5%91%BD%E3%81%AE%E8%A9%A9","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Augusto and Michaela Odone","url":"https://en.wikipedia.org/wiki/Augusto_and_Michaela_Odone","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Adrenoleukodystrophy","url":"https://en.wikipedia.org/wiki/Adrenoleukodystrophy","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Augusto Odone, maker of 'Lorenzo's Oil,' dies","url":"https://www.nbcnews.com/healthmain/augusto-odone-maker-lorenzos-oil-dies-8C11469508","publisher":{"@type":"Organization","name":"NBC News"}}],"image":"https://beautifulcontext.com/img/works/lorenzos-oil.jpg"}</script>
 
-<script src="js/config.js?v=183"></script>
-<script src="js/seed.js?v=183"></script>
-<script src="js/sources.js?v=183"></script>
-<script src="js/backend.js?v=183"></script>
-<script src="js/store.js?v=183"></script>
-<script src="js/social.js?v=183"></script>
-<script src="js/render.js?v=183"></script>
-<script src="js/login.js?v=183"></script>
-<script src="js/login-page.js?v=183"></script>
-<script src="js/report.js?v=183"></script>
-<script src="js/transition.js?v=183"></script>
-<script src="js/app.js?v=183"></script>
+<script src="js/config.js?v=184"></script>
+<script src="js/seed.js?v=184"></script>
+<script src="js/sources.js?v=184"></script>
+<script src="js/backend.js?v=184"></script>
+<script src="js/store.js?v=184"></script>
+<script src="js/social.js?v=184"></script>
+<script src="js/render.js?v=184"></script>
+<script src="js/login.js?v=184"></script>
+<script src="js/login-page.js?v=184"></script>
+<script src="js/report.js?v=184"></script>
+<script src="js/transition.js?v=184"></script>
+<script src="js/app.js?v=184"></script>
 </body>
 </html>

@@ -4414,5 +4414,549 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
    "primary": false
   }
+ ],
+ "titanic-1997--rms-titanic": [
+  {
+   "title": "Titanic (1997 film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+   "primary": false
+  },
+  {
+   "title": "Wreck of the Titanic",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+   "primary": false
+  }
+ ],
+ "rms-titanic--encyclopedia-titanica": [
+  {
+   "title": "Encyclopedia Titanica",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Encyclopedia_Titanica",
+   "primary": false
+  },
+  {
+   "title": "Encyclopedia Titanica",
+   "site": "Encyclopedia Titanica",
+   "url": "https://www.encyclopedia-titanica.org/",
+   "primary": true
+  },
+  {
+   "title": "Titanic",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Titanic",
+   "primary": false
+  }
+ ],
+ "encyclopedia-titanica--hosono-masabumi": [
+  {
+   "title": "Masabumi Hosono",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono",
+   "primary": false
+  },
+  {
+   "title": "細野正文",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%AD%A3%E6%96%87",
+   "primary": false
+  }
+ ],
+ "hosono-masabumi--hosono-haruomi": [
+  {
+   "title": "Masabumi Hosono",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono",
+   "primary": false
+  },
+  {
+   "title": "細野正文",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%AD%A3%E6%96%87",
+   "primary": false
+  }
+ ],
+ "hosono-haruomi--yellow-magic-orchestra": [
+  {
+   "title": "YMO 特集 イントロダクション",
+   "site": "Sony Music Unlimited",
+   "url": "https://www.sony.jp/music-unlimited/special/ymo/introduction/",
+   "primary": true
+  },
+  {
+   "title": "イエロー・マジック・オーケストラ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E3%83%BB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9",
+   "primary": false
+  }
+ ],
+ "hosono-haruomi--happy-end": [
+  {
+   "title": "Happy End (band)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Happy_End_(band)",
+   "primary": false
+  },
+  {
+   "title": "Kazemachi Roman",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kazemachi_Roman",
+   "primary": false
+  }
+ ],
+ "happy-end--matsuda-seiko": [
+  {
+   "title": "ガラスの林檎",
+   "site": "ChordWiki",
+   "url": "https://ja.chordwiki.org/wiki/%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E6%9E%97%E6%AA%8E",
+   "primary": false
+  },
+  {
+   "title": "松田聖子の楽曲に関する論文",
+   "site": "山口大学学術機関リポジトリ",
+   "url": "https://petit.lib.yamaguchi-u.ac.jp/26744/files/157771",
+   "primary": false
+  },
+  {
+   "title": "Happy End (band)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Happy_End_(band)",
+   "primary": false
+  },
+  {
+   "title": "松田聖子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%81%96%E5%AD%90",
+   "primary": false
+  }
+ ],
+ "titanic-1997--the-sinking-of-the-titanic": [
+  {
+   "title": "Titanic (1997 film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+   "primary": false
+  },
+  {
+   "title": "The Sinking of the Titanic (Bryars)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Sinking_of_the_Titanic_(Bryars)",
+   "primary": false
+  },
+  {
+   "title": "Musicians of the Titanic",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Musicians_of_the_Titanic",
+   "primary": false
+  }
+ ],
+ "the-outsider--barbusse-l-enfer": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "Hell (Barbusse novel)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Hell_(Barbusse_novel)",
+   "primary": false
+  },
+  {
+   "title": "The Outsider (Wilson book)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Outsider_(Wilson_book)",
+   "primary": false
+  }
+ ],
+ "the-outsider--h-g-wells": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "The Country of the Blind",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Country_of_the_Blind",
+   "primary": false
+  }
+ ],
+ "the-outsider--la-nausee": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "Nausea (novel)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Nausea_(novel)",
+   "primary": false
+  },
+  {
+   "title": "The Outsider (Wilson book)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Outsider_(Wilson_book)",
+   "primary": false
+  }
+ ],
+ "the-outsider--l-etranger": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "The Stranger (Camus novel)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+   "primary": false
+  }
+ ],
+ "la-nausee--l-etranger": [
+  {
+   "title": "Nausea (novel)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Nausea_(novel)",
+   "primary": false
+  },
+  {
+   "title": "Why and how we read The Stranger",
+   "site": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/books/camus-the-stranger/why-and-how-we-read-the-stranger-a-guide-to-further-reading/9AEB7D412FC222FB5FC16429FF418E48",
+   "primary": false
+  },
+  {
+   "title": "Albert Camus",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+   "primary": false
+  }
+ ],
+ "the-outsider--vaslav-nijinsky": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "Vaslav Nijinsky",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Vaslav_Nijinsky",
+   "primary": false
+  }
+ ],
+ "the-outsider--vincent-van-gogh": [
+  {
+   "title": "Colin Wilson’s essays",
+   "site": "Colin Wilson Online",
+   "url": "https://colinwilsononline.com/cw-essays/",
+   "primary": false
+  },
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "The Starry Night",
+   "site": "MoMA",
+   "url": "https://www.moma.org/collection/works/79802",
+   "primary": true
+  }
+ ],
+ "the-outsider--t-e-lawrence": [
+  {
+   "title": "Works discussed in Colin Wilson’s The Outsider",
+   "site": "Murray Ewing",
+   "url": "https://murrayewing.co.uk/outsider/index.php",
+   "primary": false
+  },
+  {
+   "title": "T. E. Lawrence",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+   "primary": false
+  }
+ ],
+ "t-e-lawrence--lawrence-of-arabia": [
+  {
+   "title": "The Mysterious Origins of Lawrence of Arabia",
+   "site": "Kinema（University of Waterloo）",
+   "url": "https://openjournals.uwaterloo.ca/index.php/kinema/article/download/757/604?inline=1",
+   "primary": false
+  },
+  {
+   "title": "Lawrence's rude refusal of film epic",
+   "site": "inkl",
+   "url": "https://www.inkl.com/news/lawrence-s-rude-refusal-of-film-epic",
+   "primary": false
+  },
+  {
+   "title": "Lawrence of Arabia (1962)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/23993",
+   "primary": false
+  },
+  {
+   "title": "Lawrence of Arabia (film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+   "primary": false
+  }
+ ],
+ "rudyard-kipling--the-white-mans-burden": [
+  {
+   "title": "The White Man's Burden",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_White_Man%27s_Burden",
+   "primary": false
+  },
+  {
+   "title": "1907 Nobel Prize in Literature",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature",
+   "primary": false
+  },
+  {
+   "title": "Youngest recipient of the Nobel Prize for literature",
+   "site": "Guinness World Records",
+   "url": "https://guinnessworldrecords.com/world-records/youngest-recipient-of-the-nobel-prize-for-literature",
+   "primary": true
+  }
+ ],
+ "rudyard-kipling--rabindranath-tagore": [
+  {
+   "title": "1907 Nobel Prize in Literature",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature",
+   "primary": false
+  },
+  {
+   "title": "Rudyard Kipling",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/",
+   "primary": true
+  },
+  {
+   "title": "Gitanjali",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Gitanjali",
+   "primary": false
+  }
+ ],
+ "rabindranath-tagore--w-b-yeats": [
+  {
+   "title": "Gitanjali",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Gitanjali",
+   "primary": false
+  },
+  {
+   "title": "Gitanjali",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Gitanjali",
+   "primary": false
+  },
+  {
+   "title": "The Nobel Prize in Literature 1923",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1923/summary/",
+   "primary": true
+  }
+ ],
+ "rabindranath-tagore--romain-rolland": [
+  {
+   "title": "Tagore's letters to French writer Romain Rolland",
+   "site": "IFCCI",
+   "url": "https://www.ifcci.org.in/news/n/news/tagores-letters-to-french-writer-romain-rolland.html",
+   "primary": false
+  },
+  {
+   "title": "Questioning the Frontiers: Rabindranath Tagore and Romain Rolland",
+   "site": "SabrangIndia",
+   "url": "https://sabrangindia.in/questioning-frontiers-rabindranath-tagore-and-romain-rolland/",
+   "primary": false
+  },
+  {
+   "title": "Bridging East and West",
+   "site": "Oxford University Press India",
+   "url": "https://www.india.oup.com/product/bridging-east-and-west-9780199489046",
+   "primary": true
+  }
+ ],
+ "w-b-yeats--george-bernard-shaw": [
+  {
+   "title": "John Bull's Other Island",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/John_Bull%27s_Other_Island",
+   "primary": false
+  },
+  {
+   "title": "All Nobel Prizes in Literature",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/",
+   "primary": true
+  }
+ ],
+ "george-bernard-shaw--john-galsworthy": [
+  {
+   "title": "The Silver Box",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/The_Silver_Box",
+   "primary": false
+  },
+  {
+   "title": "John Bull's Other Island",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/John_Bull%27s_Other_Island",
+   "primary": false
+  },
+  {
+   "title": "Major Barbara",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Major_Barbara",
+   "primary": false
+  },
+  {
+   "title": "All Nobel Prizes in Literature",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/",
+   "primary": true
+  }
+ ],
+ "thomas-mann--der-zauberberg": [
+  {
+   "title": "The Nobel Prize in Literature 1929",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1929/summary/",
+   "primary": true
+  },
+  {
+   "title": "Award ceremony speech 1929",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1929/ceremony-speech/",
+   "primary": true
+  },
+  {
+   "title": "1929 Nobel Prize in Literature",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/1929_Nobel_Prize_in_Literature",
+   "primary": false
+  },
+  {
+   "title": "1929 Nobel Prize in Literature Presentation Speech",
+   "site": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/arts/culture-magazines/1929-nobel-prize-literature-presentation-speech",
+   "primary": false
+  }
+ ],
+ "rudyard-kipling--pearl-s-buck": [
+  {
+   "title": "Rudyard Kipling",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/",
+   "primary": true
+  },
+  {
+   "title": "Pearl S. Buck",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/biography/Pearl-S-Buck",
+   "primary": false
+  },
+  {
+   "title": "Pearl Buck – Facts",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1938/buck/facts/",
+   "primary": true
+  }
+ ],
+ "did-someone-happen-to-mention-me--yakusho-koji": [
+  {
+   "title": "『俺のこと、なんか言ってた？』本予告",
+   "site": "Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-main-trailer",
+   "primary": true
+  },
+  {
+   "title": "『俺のこと、なんか言ってた？』解説",
+   "site": "ciatr",
+   "url": "https://ciatr.jp/topics/339802",
+   "primary": false
+  },
+  {
+   "title": "濵田雅功、『俺のこと、なんか言ってた?』で16年ぶりドラマ出演",
+   "site": "Real Sound",
+   "url": "https://realsound.jp/movie/2026/05/post-2394538.html",
+   "primary": false
+  },
+  {
+   "title": "Best Performance by an Actor: Koji Yakusho in Perfect Days",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/medialibrary/best-performance-by-an-actor-koji-yakusho-in-perfect-days/",
+   "primary": true
+  }
+ ],
+ "did-someone-happen-to-mention-me--kudo-kankuro": [
+  {
+   "title": "『俺のこと、なんか言ってた？』本予告",
+   "site": "Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-main-trailer",
+   "primary": true
+  },
+  {
+   "title": "濵田雅功、『俺のこと、なんか言ってた?』で16年ぶりドラマ出演",
+   "site": "Real Sound",
+   "url": "https://realsound.jp/movie/2026/05/post-2394538.html",
+   "primary": false
+  }
+ ],
+ "did-someone-happen-to-mention-me--king-lear": [
+  {
+   "title": "『俺のこと、なんか言ってた？』解説",
+   "site": "ciatr",
+   "url": "https://ciatr.jp/topics/339802",
+   "primary": false
+  },
+  {
+   "title": "『俺のこと、なんか言ってた？』本予告",
+   "site": "Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-main-trailer",
+   "primary": true
+  },
+  {
+   "title": "濵田雅功、『俺のこと、なんか言ってた?』で16年ぶりドラマ出演",
+   "site": "Real Sound",
+   "url": "https://realsound.jp/movie/2026/05/post-2394538.html",
+   "primary": false
+  },
+  {
+   "title": "King Lear",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/King_Lear",
+   "primary": false
+  }
+ ],
+ "king-lear--william-shakespeare": [
+  {
+   "title": "King Lear",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/King_Lear",
+   "primary": false
+  },
+  {
+   "title": "『俺のこと、なんか言ってた？』解説",
+   "site": "ciatr",
+   "url": "https://ciatr.jp/topics/339802",
+   "primary": false
+  }
  ]
 };
