@@ -1170,6 +1170,62 @@
       credit: '© 権利者／出典 映画.com',
       creditUrl: 'https://eiga.com/movie/1507/',
       summary: '東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。'
+    },
+    vDiemxua: {
+      title: 'チン・コン・ソン「美しい昔」', type: '音楽', year: '1960', creator: 'チン・コン・ソン',
+      slug: 'diem-xua', order: 166, image: 'img/works/diem-xua.jpg',
+      credit: '「美しい昔」を大阪万博で歌ったカイン・リー（1971年、Vietnam Magazine より）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Miss_Khanh_Ly_(Vietnam_Magazine).jpg',
+      summary: 'ベトナムの国民的作曲家チン・コン・ソンが1960年に作った歌。ハノイからフエに移ってきた女性への恋心をつづる。日本では「美しい昔」の題で知られる。'
+    },
+    vTendo: {
+      title: '天童よしみ', type: '人物', year: '1954', creator: '演歌歌手（1954–）',
+      slug: 'tendo-yoshimi', order: 167, image: 'img/works/tendo-yoshimi.jpg',
+      credit: '『天童よしみ Mini Album 〜美しい昔〜』（2003）のジャケット／© 権利者／出典 Apple Music',
+      creditUrl: 'https://music.apple.com/jp/album/1864967033',
+      summary: '和歌山県出身の演歌歌手。1996年の「珍島物語」は130万枚を超えるミリオンセラーになった。1993年にNHK紅白歌合戦に初出場した。'
+    },
+    vTran: {
+      title: 'トラン・アン・ユン', type: '人物', year: '1962', creator: '映画監督（1962–）',
+      slug: 'tran-anh-hung', order: 168, image: 'img/works/tran-anh-hung.jpg',
+      credit: '第28回東京国際映画祭（2015）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tran_Anh_Hung_%22International_Competition_Jury%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(22453104525)_(cropped).jpg',
+      summary: 'ベトナム・ダナン生まれ、パリ育ちの映画監督。長編第一作『青いパパイヤの香り』（1993年）でカンヌ国際映画祭のカメラ・ドールを受けた。'
+    },
+    vNorwegian: {
+      title: '村上春樹『ノルウェイの森』', type: '書籍', year: '1987', creator: '村上春樹',
+      slug: 'norwegian-wood', order: 169, image: 'img/works/norwegian-wood.jpg',
+      credit: '電子書籍版の表紙／© 村上春樹／講談社／出典 Apple Books',
+      creditUrl: 'https://books.apple.com/jp/book/id1444616580',
+      summary: '1987年に刊行された村上春樹の長編小説。「100パーセントの恋愛小説」とうたわれ、上下巻で1000万部を超えるベストセラーになった。'
+    },
+    vPhan: {
+      title: 'ファン・ボイ・チャウ', type: '人物', year: '1867', creator: '民族運動家（1867–1940）',
+      slug: 'phan-boi-chau', order: 170, image: 'img/works/phan-boi-chau.jpg',
+      credit: 'ファン・ボイ・チャウ（1928年刊の著書の口絵）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Phan_B%E1%BB%99i_Ch%C3%A2u_1928.jpg',
+      summary: 'フランスの植民地支配からの独立を目指したベトナムの民族運動家。1905年に来日し、ベトナムの若者を日本に留学させる東遊（ドンズー）運動を起こした。'
+    },
+    vAsaba: {
+      title: '浅羽佐喜太郎', type: '人物', year: '1867', creator: '医師（1867–1910）',
+      slug: 'asaba-sakitaro', order: 171, image: 'img/works/asaba-sakitaro.jpg',
+      credit: '1918年、常林寺の浅羽佐喜太郎の記念碑の前で（座る右から二人目がファン・ボイ・チャウ）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mr._Phan_B%E1%BB%99i_Ch%C3%A2u_and_Asaba_Sakitar%C5%8D_Monument.jpg',
+      summary: '静岡県袋井市梅山出身の医師。貧しい患者から金を取らなかったと伝わる篤志家で、ファン・ボイ・チャウの東遊運動を支えた。'
+    },
+    vFujiko: {
+      title: '藤子・F・不二雄', type: '人物', year: '1933', creator: '漫画家（1933–1996）',
+      slug: 'fujiko-f-fujio', order: 172, image: 'img/works/fujiko-f-fujio.jpg',
+      credit: '『藤子・F・不二雄SF短編コンプリート・ワークス 1 ミノタウロスの皿』（2023）の表紙／© 藤子プロ／小学館／出典 Apple Books',
+      creditUrl: 'https://books.apple.com/jp/book/id6447048768',
+      summary: '富山県高岡市生まれの漫画家。『ドラえもん』『パーマン』『キテレツ大百科』などの作者。'
+    },
+    vDoremon: {
+      title: 'ベトナム語版『ドラえもん』（Đôrêmon）', type: '漫画', year: '1992', creator: 'キムドン出版社',
+      slug: 'doraemon-vietnam', order: 173, image: 'img/works/doraemon-vietnam.jpg',
+      credit: 'キムドン出版社のベトナム語版（現行版）第1巻の表紙／© 藤子プロ・小学館／出典 キムドン出版社',
+      creditUrl: 'https://nxbkimdong.com.vn/tap-le-doraemon-truyen-ngan-chu-meo-may-den-tu-tuong-lai',
+      summary: '1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。'
     }
   };
 
@@ -6082,6 +6138,118 @@
           '<p><strong>1964年、ノーベル文学賞はジャン＝ポール・サルトルに贈られた。しかしサルトルは、それを辞退しようとした。</strong></p>' +
           '<p>理由は、公的な栄誉はいつも断ってきたこと、そして作家は自分を制度にしてはならない、という考えだった。賞はそれでも授与されたものとして記録されている。</p>' +
           '<p>サルトルの最初の小説『嘔吐』（1938年）は、港町に暮らす男の日記の形をとる。七年前の1957年には、サルトルが書評で論じた『異邦人』の作者カミュが、44歳で同じ賞を受けていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-diem-xua--tendo-yoshimi',
+      createdAt: '2026-11-28T12:00:00.000Z',
+      updatedAt: '2026-11-28T12:00:00.000Z',
+      a: W.vDiemxua,
+      b: W.vTendo,
+      context: {
+        routeName: '紅白のトリ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第54回NHK紅白歌合戦',
+        score: [5, 5, 4, 4],
+        headline: '紅白の紅組のトリは、\nベトナムの歌だった。',
+        slug: 'diem-xua--tendo-yoshimi',
+        relation: 'チン・コン・ソン「美しい昔」 ── 第54回NHK紅白歌合戦 ── 天童よしみ',
+        leftStation: '美しい昔',
+        rightStation: '天童よしみ',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>2003年の第54回NHK紅白歌合戦で、紅組のトリを務めた天童よしみが歌ったのは「美しい昔」。ベトナムの作曲家チン・コン・ソンが1960年に作った「Diem Xua」の日本語版だった。</strong></p>' +
+          '<p>1970年、来日したベトナムの歌手カイン・リーが、大阪万博のステージでこの歌を歌っている。1979年には、近藤紘一のノンフィクションを原作とするNHKドラマ『サイゴンから来た妻と娘』の主題歌になり、「美しい昔」と改題された。</p>' +
+          '<p>2002年、天童はNHKの番組でこの曲のルーツを訪ねた。翌年アルバムに収め、その年の紅白で歌った。外国の曲が紅白のトリで歌われたのは、これが初めてだったとされる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tran-anh-hung--norwegian-wood',
+      createdAt: '2026-11-28T11:59:00.000Z',
+      updatedAt: '2026-11-28T11:59:00.000Z',
+      a: W.vTran,
+      b: W.vNorwegian,
+      context: {
+        routeName: '四年かかった許可',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『ノルウェイの森』（2010年）',
+        score: [4, 5, 4, 4],
+        headline: 'ダナン生まれの監督が\n撮ったノルウェイの森。',
+        slug: 'tran-anh-hung--norwegian-wood',
+        relation: 'トラン・アン・ユン ── 映画『ノルウェイの森』（2010年） ── 村上春樹『ノルウェイの森』',
+        leftStation: 'トラン・アン・ユン',
+        rightStation: 'ノルウェイの森',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>2010年の映画『ノルウェイの森』を撮ったのは、ベトナム・ダナン生まれの監督トラン・アン・ユンだった。</strong></p>' +
+          '<p>トランは12歳のころ、戦争を逃れて家族とフランスへ渡った。1993年の長編第一作『青いパパイヤの香り』で、カンヌ国際映画祭のカメラ・ドールを受けている。</p>' +
+          '<p>監督とプロデューサーによれば、村上春樹から映画化の許可を得るまでに4年かかった。主演は松山ケンイチ、菊地凛子、水原希子。ビートルズの原曲「ノルウェーの森」の使用も、異例の許諾を得た。レコード店の店長を細野晴臣、療養所の門番を高橋幸宏が演じている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-phan-boi-chau--asaba-sakitaro',
+      createdAt: '2026-11-28T11:58:00.000Z',
+      updatedAt: '2026-11-28T11:58:00.000Z',
+      a: W.vPhan,
+      b: W.vAsaba,
+      context: {
+        routeName: '報恩の碑',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '常林寺の記念碑',
+        score: [5, 5, 4, 4],
+        headline: '恩人の死を知り、\n海を渡って碑を建てた。',
+        slug: 'phan-boi-chau--asaba-sakitaro',
+        relation: 'ファン・ボイ・チャウ ── 常林寺の記念碑 ── 浅羽佐喜太郎',
+        leftStation: 'ファン・ボイ・チャウ',
+        rightStation: '浅羽佐喜太郎',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>1918年、静岡県の東浅羽村（いまの袋井市）の常林寺に、高さ2.7メートルの石碑が建った。建てたのはベトナムの民族運動家ファン・ボイ・チャウ。8年前に亡くなった医師・浅羽佐喜太郎への報恩の碑だった。</strong></p>' +
+          '<p>ファンは1905年に来日し、ベトナムの若者を日本に留学させる東遊運動を起こした。資金に苦しむファンに、浅羽は1700円もの大金を提供したと伝わる。</p>' +
+          '<p>1909年、フランスの働きかけで留学生は国外退去を命じられ、二人は再会を約して別れた。浅羽は翌年、43歳で亡くなる。中国でその死を知ったファンは、1917年に偽名で日本に入り、翌年、村の人々の援助を得て碑を建てた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fujiko-f-fujio--doraemon-vietnam',
+      createdAt: '2026-11-28T11:57:00.000Z',
+      updatedAt: '2026-11-28T11:57:00.000Z',
+      a: W.vFujiko,
+      b: W.vDoremon,
+      context: {
+        routeName: '印税の行き先',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ドラえもん教育基金',
+        score: [5, 5, 4, 4],
+        headline: '受け取るはずの印税を、\n作者は子どもに託した。',
+        slug: 'fujiko-f-fujio--doraemon-vietnam',
+        relation: '藤子・F・不二雄 ── ドラえもん教育基金 ── ベトナム語版『ドラえもん』（Đôrêmon）',
+        leftStation: '藤子・F・不二雄',
+        rightStation: 'ベトナム語版ドラえもん',
+        author: AI,
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>ベトナムでは1992年、キムドン出版社が『ドラえもん』を「Đôrêmon」の題で出しはじめた。正規版より前に出回った版は、1000万部以上売れたとされる。</strong></p>' +
+          '<p>正規の契約を結ぶにあたり、ベトナム側はそれまでの印税を作者に支払いたいと申し出た。藤子・F・不二雄の答えは、そのお金を現地の子どもたちのために役立ててほしい、というものだった。</p>' +
+          '<p>1996年1月、作者も立ち会って、ドラえもんの名を冠した子どものための教育基金が調印された。基金は貧しい家庭の子どもに奨学金を贈りつづけ、2026年に30年を迎えた。訪問先で四次元ポケットは持っていないのかと聞かれた作者は、ドラえもんの分と予備の二つしかないから、と答えたという。</p>'
       }
     }
   ];

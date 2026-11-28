@@ -5328,5 +5328,91 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Albert_Camus",
    "primary": false
   }
+ ],
+ "diem-xua--tendo-yoshimi": [
+  {
+   "title": "美しい昔",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%81%97%E3%81%84%E6%98%94",
+   "primary": false
+  },
+  {
+   "title": "思い出に残る紅白の大トリ",
+   "site": "ねとらぼ",
+   "url": "https://nlab.itmedia.co.jp/research/articles/1191149/6/",
+   "primary": false
+  },
+  {
+   "title": "Diem Xua",
+   "site": "Wikipedia（ベトナム語版）",
+   "url": "https://vi.wikipedia.org/wiki/Di%E1%BB%85m_x%C6%B0a",
+   "primary": false
+  }
+ ],
+ "tran-anh-hung--norwegian-wood": [
+  {
+   "title": "ノルウェイの森 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A4%E3%81%AE%E6%A3%AE_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "トラン・アン・ユン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%A6%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Norwegian Wood (film)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(film)",
+   "primary": false
+  }
+ ],
+ "phan-boi-chau--asaba-sakitaro": [
+  {
+   "title": "浅羽佐喜太郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E7%BE%BD%E4%BD%90%E5%96%9C%E5%A4%AA%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "ファン・ボイ・チャウ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%B3%E3%83%BB%E3%83%9C%E3%82%A4%E3%83%BB%E3%83%81%E3%83%A3%E3%82%A6",
+   "primary": false
+  },
+  {
+   "title": "浅羽佐喜太郎（袋井市の資料）",
+   "site": "袋井市",
+   "url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/84/sakitarou.pdf",
+   "primary": true
+  }
+ ],
+ "fujiko-f-fujio--doraemon-vietnam": [
+  {
+   "title": "ドラえもん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93",
+   "primary": false
+  },
+  {
+   "title": "Doraemon",
+   "site": "Wikipedia（ベトナム語版）",
+   "url": "https://vi.wikipedia.org/wiki/Doraemon",
+   "primary": false
+  },
+  {
+   "title": "ドラえもん基金、2023年に559人へ奨学金（ベトナム語の記事）",
+   "site": "Đại biểu Nhân dân",
+   "url": "https://daibieunhandan.vn/quy-doraemon-trao-559-suat-hoc-bong-nam-2023-10320819.html",
+   "primary": false
+  },
+  {
+   "title": "藤子・F・不二雄",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%AD%90%E3%83%BBF%E3%83%BB%E4%B8%8D%E4%BA%8C%E9%9B%84",
+   "primary": false
+  }
  ]
 };

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=185">
-<link rel="preload" as="script" href="js/app.js?v=185">
-<link rel="manifest" href="manifest.webmanifest?v=185">
+<link rel="preload" as="script" href="js/seed.js?v=186">
+<link rel="preload" as="script" href="js/app.js?v=186">
+<link rel="manifest" href="manifest.webmanifest?v=186">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=185"></script>
-<link rel="stylesheet" href="app.css?v=185">
+<script src="js/theme.js?v=186"></script>
+<link rel="stylesheet" href="app.css?v=186">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=185">
-<link rel="stylesheet" href="fade.css?v=185">
+<link rel="stylesheet" href="ux.css?v=186">
+<link rel="stylesheet" href="fade.css?v=186">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=185">
+<link rel="stylesheet" href="ink.css?v=186">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -321,6 +321,54 @@ document.addEventListener('click', function (e) {
           </a>
         </li>
         <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/diem-xua--tendo-yoshimi/">
+            
+            <small>［紅白のトリ］　事実</small>
+            <b><span class="seg-copy">紅白の紅組のトリは、ベトナムの歌だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tendo-yoshimi/?c=diem-xua--tendo-yoshimi">
+            <span class="st-img"><img src="img/works/tendo-yoshimi.jpg" alt="天童よしみ" data-k="tendo-yoshimi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1954年</small>
+              <b>天童よしみ</b><span>和歌山県出身の演歌歌手。1996年の「珍島物語」は130万枚を超えるミリオンセラーになった。1993年にNHK紅白歌合戦に初出場した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tran-anh-hung--norwegian-wood/">
+            
+            <small>［四年かかった許可］　事実</small>
+            <b><span class="seg-copy">ダナン生まれの監督が撮ったノルウェイの森。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/norwegian-wood/?c=tran-anh-hung--norwegian-wood">
+            <span class="st-img"><img src="img/works/norwegian-wood.jpg" alt="村上春樹『ノルウェイの森』" data-k="norwegian-wood" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1987年</small>
+              <b>村上春樹『ノルウェイの森』</b><span>1987年に刊行された村上春樹の長編小説。「100パーセントの恋愛小説」とうたわれ、上下巻で1000万部を超えるベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/phan-boi-chau--asaba-sakitaro/">
+            
+            <small>［報恩の碑］　事実</small>
+            <b><span class="seg-copy">恩人の死を知り、海を渡って碑を建てた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/asaba-sakitaro/?c=phan-boi-chau--asaba-sakitaro">
+            <span class="st-img"><img src="img/works/asaba-sakitaro.jpg" alt="浅羽佐喜太郎" data-k="asaba-sakitaro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>浅羽佐喜太郎</b><span>静岡県袋井市梅山出身の医師。貧しい患者から金を取らなかったと伝わる篤志家で、ファン・ボイ・チャウの東遊運動を支えた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/fujiko-f-fujio--doraemon-vietnam/">
+            
+            <small>［印税の行き先］　事実</small>
+            <b><span class="seg-copy">受け取るはずの印税を、作者は子どもに託した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/doraemon-vietnam/?c=fujiko-f-fujio--doraemon-vietnam">
+            <span class="st-img"><img src="img/works/doraemon-vietnam.jpg" alt="ベトナム語版『ドラえもん』（Đôrêmon）" data-k="doraemon-vietnam" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1992年</small>
+              <b>ベトナム語版『ドラえもん』（Đôrêmon）</b><span>1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
           
           <a class="seg" href="c/highest-2-lowest--high-and-low/">
             
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>映画・2025年</small>
               <b>『HIGHEST 2 LOWEST』</b><span>スパイク・リーが、黒澤明『天国と地獄』の構造を現代のニューヨークへ移し替えた作品。富、家族、選択の価値が問われる。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/highest-2-lowest--pluribus/">
-            
-            <small>［同じ配信の窓］　事実</small>
-            <b><span class="seg-copy">誘拐劇とSFが、同じ画面から届く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pluribus/?c=highest-2-lowest--pluribus">
-            <span class="st-img"><img src="img/works/pluribus.jpg" alt="ヴィンス・ギリガン『プルリブス』" data-k="pluribus" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2025年</small>
-              <b>ヴィンス・ギリガン『プルリブス』</b><span>『ブレイキング・バッド』のヴィンス・ギリガンが手がけた Apple TV のドラマ。人々の心がひとつに溶け合っていく世界で、その輪に加われない数少ない人間の一人である女性を描く。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/pluribus--parasyte/">
-            
-            <small>［内側から入れ替わる人類］　似ている</small>
-            <b><span class="seg-copy">隣の人が、昨日までの人ではない。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/parasyte/?c=pluribus--parasyte">
-            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1989年</small>
-              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/chainsaw-man--parasyte/">
-            
-            <small>［体に宿るもう一つの命］　似ている</small>
-            <b><span class="seg-copy">悪魔の心臓と、右手の寄生生物。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/chainsaw-man/?c=chainsaw-man--parasyte">
-            <span class="st-img"><img src="img/works/chainsaw-man.jpg" alt="藤本タツキ『チェンソーマン』" data-k="chainsaw-man" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2018年</small>
-              <b>藤本タツキ『チェンソーマン』</b><span>悪魔のポチタと一体になり、チェンソーの悪魔の力を得た少年デンジの物語。2018年に週刊少年ジャンプで連載が始まった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/fujimoto-tatsuki--chainsaw-man/">
-            
-            <small>［悪魔を狩る少年］　作者と作品</small>
-            <b><span class="seg-copy">チェンソーの心臓が、借金を負う少年に宿る。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fujimoto-tatsuki/?c=fujimoto-tatsuki--chainsaw-man">
-            <span class="st-img"><img src="img/works/fujimoto-tatsuki.jpg" alt="藤本タツキ" data-k="fujimoto-tatsuki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>藤本タツキ</b><span>『チェンソーマン』『ルックバック』『ファイアパンチ』の漫画家。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"新人バンドの契約を、野心家の男が狙う。","alternativeHeadline":"争奪戦の新人バンド","about":[{"@type":"Movie","name":"マッド・ドライヴ","description":"1990年代、ブリットポップ全盛の英国の音楽業界で、成り上がるために道を踏み外していくレコード会社の男を描いたブラックコメディ。主演はニコラス・ホルト。","creator":{"@type":"Person","name":"オーウェン・ハリス監督（原作 ジョン・ニヴン）"}},{"@type":"MusicRecording","name":"フリーダ・サンデモ","description":"スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。","creator":{"@type":"Person","name":"スウェーデンのシンガーソングライター"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T09:00:00.000Z","dateModified":"2026-09-14T09:00:00.000Z","inLanguage":"ja","articleBody":"映画の中の新人バンドのボーカルを、スウェーデンのシンガーソングライターが演じている。『マッド・ドライヴ』の原題は、ジョン・ニヴンの原作小説と同じ『Kill Your Friends』。1990年代のブリットポップに沸く英国で、レコード会社のA&R担当ステルフォックスが、成り上がるために道を踏み外していく。ある英国の映画評は、主人公が音楽も仕事も人生も憎んでいると書いた。作中には、業界が競って契約を狙う、前評判の高い架空の新人バンド「レイジーズ」（The Lazies）が登場する。ステルフォックスも、同業のA&R担当と契約を競い合う。そのボーカルを演じるのが、フリーダ・サンデモである。本人は、その歌手役を「映画の中でほぼ唯一のいい人」と冗談めかして語っている。前田先生は note で、この映画の鍵は「あえて目立たないよう配置されたアーティスト」、つまり彼女にあると書いた。先生によれば、主人公は、音楽を商売にする者に好みを聞くのは、投資家に銘柄を聞くのと同じで無意味だ、と嘯く。その直後、ライブハウスで彼女自身の曲が流れ、主人公は不用意にその音楽性に触れて、うろたえるという。先生は、彼女の仕草や歌いぶりに、本人か監督のノスタルジーが強く表れていると見て、「同年代の私もホロリときてしまった」と書く。彼女の活躍と賞賛を、それまでに多大な努力をしたA&Rの人間への「手向けの花」と読んでいる。","url":"https://beautifulcontext.com/c/kill-your-friends--frida-sundemo/","citation":[{"@type":"CreativeWork","name":"SWEDE IN A BRITFLICK – Frida Sundemo on her role in new visceral black comedy Kill Your Friends","url":"https://essentiallypop.com/epop/2015/11/swede-in-a-britflick-frida-sundemo-on-her-role-in-new-visceral-black-comedy-kill-your-friends/","publisher":{"@type":"Organization","name":"Essentially Pop（本人インタビュー）"}},{"@type":"CreativeWork","name":"映画『マッドドライヴ』とフリーダ・サンデモ","url":"https://note.com/mdkh/n/nd8aae37ea947","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"映画『Kill your friends』とフリーダ・サンデモ","url":"https://note.com/mdkh/n/n28788452c56f","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"マッド・ドライヴ","url":"https://ja.wikipedia.org/wiki/マッド・ドライヴ","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"'Kill Your Friends': Review","url":"https://www.screendaily.com/reviews/kill-your-friends-review/5092260.article","publisher":{"@type":"Organization","name":"Screen Daily"}},{"@type":"CreativeWork","name":"Kill Your Friends (2015) - Film Review","url":"https://www.eyeforfilm.co.uk/review/kill-your-friends-2015-film-review-by-angus-wolfe-murray","publisher":{"@type":"Organization","name":"Eye For Film"}},{"@type":"CreativeWork","name":"Frida Sundemo - Wikipedia","url":"https://sv.wikipedia.org/wiki/Frida_Sundemo","publisher":{"@type":"Organization","name":"Wikipedia（スウェーデン語版）"}}],"image":"https://beautifulcontext.com/img/works/kill-your-friends.jpg"}</script>
 
-<script src="js/config.js?v=185"></script>
-<script src="js/seed.js?v=185"></script>
-<script src="js/sources.js?v=185"></script>
-<script src="js/backend.js?v=185"></script>
-<script src="js/store.js?v=185"></script>
-<script src="js/social.js?v=185"></script>
-<script src="js/render.js?v=185"></script>
-<script src="js/login.js?v=185"></script>
-<script src="js/login-page.js?v=185"></script>
-<script src="js/report.js?v=185"></script>
-<script src="js/transition.js?v=185"></script>
-<script src="js/app.js?v=185"></script>
+<script src="js/config.js?v=186"></script>
+<script src="js/seed.js?v=186"></script>
+<script src="js/sources.js?v=186"></script>
+<script src="js/backend.js?v=186"></script>
+<script src="js/store.js?v=186"></script>
+<script src="js/social.js?v=186"></script>
+<script src="js/render.js?v=186"></script>
+<script src="js/login.js?v=186"></script>
+<script src="js/login-page.js?v=186"></script>
+<script src="js/report.js?v=186"></script>
+<script src="js/transition.js?v=186"></script>
+<script src="js/app.js?v=186"></script>
 </body>
 </html>

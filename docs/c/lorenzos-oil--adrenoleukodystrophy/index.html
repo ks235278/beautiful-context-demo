@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=185">
-<link rel="preload" as="script" href="js/app.js?v=185">
-<link rel="manifest" href="manifest.webmanifest?v=185">
+<link rel="preload" as="script" href="js/seed.js?v=186">
+<link rel="preload" as="script" href="js/app.js?v=186">
+<link rel="manifest" href="manifest.webmanifest?v=186">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=185"></script>
-<link rel="stylesheet" href="app.css?v=185">
+<script src="js/theme.js?v=186"></script>
+<link rel="stylesheet" href="app.css?v=186">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=185">
-<link rel="stylesheet" href="fade.css?v=185">
+<link rel="stylesheet" href="ux.css?v=186">
+<link rel="stylesheet" href="fade.css?v=186">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=185">
+<link rel="stylesheet" href="ink.css?v=186">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/highest-2-lowest--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>誘拐劇は、60年後にアメリカへ戻った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/high-and-low--kings-ransom/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>身代金の電話は、横浜の高台で鳴った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kings-ransom.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/highest-2-lowest--kings-ransom/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>黒澤の映画の前にも、一冊の小説があった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kings-ransom.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/diem-xua--tendo-yoshimi/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>紅白の紅組のトリは、ベトナムの歌だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/diem-xua.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tendo-yoshimi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/tran-anh-hung--norwegian-wood/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>ダナン生まれの監督が撮ったノルウェイの森。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tran-anh-hung.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/norwegian-wood.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/phan-boi-chau--asaba-sakitaro/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>恩人の死を知り、海を渡って碑を建てた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/phan-boi-chau.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/asaba-sakitaro.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/highest-2-lowest--high-and-low/" aria-label="誘拐劇は、60年後にアメリカへ戻った。：『HIGHEST 2 LOWEST』 ＋ 黒澤明『天国と地獄』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［原作から再解釈へ］</span><i class="rt">約1分</i></small><b>誘拐劇は、60年後にアメリカへ戻った。</b><em>『HIGHEST 2 LOWEST』 ＋ <span class="nb">黒澤明『天国と地獄』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/diem-xua--tendo-yoshimi/" aria-label="紅白の紅組のトリは、ベトナムの歌だった。：チン・コン・ソン「美しい昔」 ＋ 天童よしみ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/diem-xua.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tendo-yoshimi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［紅白のトリ］</span><i class="rt">約35秒</i></small><b>紅白の紅組のトリは、ベトナムの歌だった。</b><em>チン・コン・ソン「美しい昔」 ＋ <span class="nb">天童よしみ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,6 +266,54 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
+          <a class="fstop" href="w/tendo-yoshimi/?c=diem-xua--tendo-yoshimi">
+            <span class="st-img"><img src="img/works/tendo-yoshimi.jpg" alt="天童よしみ" data-k="tendo-yoshimi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1954年</small>
+              <b>天童よしみ</b><span>和歌山県出身の演歌歌手。1996年の「珍島物語」は130万枚を超えるミリオンセラーになった。1993年にNHK紅白歌合戦に初出場した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tran-anh-hung--norwegian-wood/">
+            
+            <small>［四年かかった許可］　事実</small>
+            <b><span class="seg-copy">ダナン生まれの監督が撮ったノルウェイの森。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/norwegian-wood/?c=tran-anh-hung--norwegian-wood">
+            <span class="st-img"><img src="img/works/norwegian-wood.jpg" alt="村上春樹『ノルウェイの森』" data-k="norwegian-wood" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1987年</small>
+              <b>村上春樹『ノルウェイの森』</b><span>1987年に刊行された村上春樹の長編小説。「100パーセントの恋愛小説」とうたわれ、上下巻で1000万部を超えるベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/phan-boi-chau--asaba-sakitaro/">
+            
+            <small>［報恩の碑］　事実</small>
+            <b><span class="seg-copy">恩人の死を知り、海を渡って碑を建てた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/asaba-sakitaro/?c=phan-boi-chau--asaba-sakitaro">
+            <span class="st-img"><img src="img/works/asaba-sakitaro.jpg" alt="浅羽佐喜太郎" data-k="asaba-sakitaro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>浅羽佐喜太郎</b><span>静岡県袋井市梅山出身の医師。貧しい患者から金を取らなかったと伝わる篤志家で、ファン・ボイ・チャウの東遊運動を支えた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/fujiko-f-fujio--doraemon-vietnam/">
+            
+            <small>［印税の行き先］　事実</small>
+            <b><span class="seg-copy">受け取るはずの印税を、作者は子どもに託した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/doraemon-vietnam/?c=fujiko-f-fujio--doraemon-vietnam">
+            <span class="st-img"><img src="img/works/doraemon-vietnam.jpg" alt="ベトナム語版『ドラえもん』（Đôrêmon）" data-k="doraemon-vietnam" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1992年</small>
+              <b>ベトナム語版『ドラえもん』（Đôrêmon）</b><span>1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/highest-2-lowest--high-and-low/">
+            
+            <small>［原作から再解釈へ］　事実</small>
+            <b><span class="seg-copy">誘拐劇は、60年後にアメリカへ戻った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/high-and-low/?c=highest-2-lowest--high-and-low">
             <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>映画・1963年</small>
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>漫画・2021年</small>
               <b>藤本タツキ『ルックバック』</b><span>漫画を描くことに打ち込む二人の少女を描いた読み切り。2021年に少年ジャンプ＋で公開され、2024年にアニメーション映画になった。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kono-sekai-no-katasumi-ni--look-back/">
-            
-            <small>［描く手］　似ている</small>
-            <b><span class="seg-copy">描くことが好きな人が、喪失のあとを生きる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kono-sekai-no-katasumi-ni/?c=kono-sekai-no-katasumi-ni--look-back">
-            <span class="st-img"><img src="img/works/kono-sekai-no-katasumi-ni.jpg" alt="『この世界の片隅に』" data-k="kono-sekai-no-katasumi-ni" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2016年</small>
-              <b>『この世界の片隅に』</b><span>戦時中の広島と呉を舞台に、絵を描くことが好きな主人公すずの暮らしを描いたアニメーション映画。原作はこうの史代の漫画。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kanashikute-yarikirenai--kono-sekai-no-katasumi-ni/">
-            
-            <small>［映画のはじまりの歌］　事実</small>
-            <b><span class="seg-copy">戦時下の日常は、この歌から始まる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kanashikute-yarikirenai/?c=kanashikute-yarikirenai--kono-sekai-no-katasumi-ni">
-            <span class="st-img"><img src="img/works/kanashikute-yarikirenai.jpg" alt="「悲しくてやりきれない」" data-k="kanashikute-yarikirenai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1968年</small>
-              <b>「悲しくてやりきれない」</b><span>1968年に発表されたザ・フォーク・クルセダーズの歌。多くの歌い手にうたい継がれてきた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kotringo--kanashikute-yarikirenai/">
-            
-            <small>［歌い直された歌］　事実</small>
-            <b><span class="seg-copy">1968年の歌を、静かな声が歌い直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kotringo/?c=kotringo--kanashikute-yarikirenai">
-            <span class="st-img"><img src="img/works/kotringo.jpg" alt="コトリンゴ" data-k="kotringo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>コトリンゴ</b><span>ピアノと歌のシンガーソングライター。アニメーション映画『この世界の片隅に』の音楽を手がけ、「悲しくてやりきれない」を歌った。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kono-sekai-no-katasumi-ni--kure/">
-            
-            <small>［嫁いだ先の町］　事実</small>
-            <b><span class="seg-copy">すずは広島から、軍港の町へ嫁いだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kure/?c=kono-sekai-no-katasumi-ni--kure">
-            <span class="st-img"><img src="img/works/kure.jpg" alt="広島県呉市" data-k="kure" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>場所</small>
-              <b>広島県呉市</b><span>瀬戸内海に面した港町。明治期に海軍の鎮守府が置かれ、戦艦大和が建造された海軍工廠の町として知られる。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"息子を救う方法を、両親は自ら探した。","alternativeHeadline":"実話の病","about":[{"@type":"CreativeWork","name":"映画「ロレンツォのオイル」","description":"難病ALDと診断された息子を救うため、医学の素人である両親が治療法を探し続けた実話の映画化。","creator":{"@type":"Person","name":"ジョージ・ミラー監督"}},{"@type":"CreativeWork","name":"副腎白質ジストロフィー（ALD）","description":"脳の白質と副腎が侵される遺伝性の病気。主に男の子に発症する。","creator":{"@type":"Person","name":"遺伝性の病気"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:40:00.000Z","dateModified":"2026-09-30T05:40:00.000Z","inLanguage":"ja","articleBody":"医師ではない両親が、治療法を探しはじめた。映画「ロレンツォのオイル」は、息子ロレンツォが副腎白質ジストロフィー（ALD）と診断された、オドーネ夫妻の実話をもとにしている。当時、有効な治療法はほとんどなかった。映画では、夫妻が医学図書館に通いつめて文献を読み込み、専門家に働きかけ、食事療法に使うオイルの開発にたどり着く姿が描かれる。この映画は、病気そのものだけでなく、知ろうとし続けることの力を描いた作品とも言える。ただし、オイルはすでに発症した子どもの神経症状の進行を止められないとされ、効果についてはその後も議論が続いている。","url":"https://beautifulcontext.com/c/lorenzos-oil--adrenoleukodystrophy/","citation":[{"@type":"CreativeWork","name":"X-linked adrenoleukodystrophy","url":"https://medlineplus.gov/genetics/condition/x-linked-adrenoleukodystrophy/","publisher":{"@type":"Organization","name":"MedlinePlus Genetics (米国国立医学図書館)"}},{"@type":"CreativeWork","name":"Lorenzo's Oil","url":"https://en.wikipedia.org/wiki/Lorenzo%27s_Oil","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"ロレンツォのオイル/命の詩","url":"https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%AC%E3%83%B3%E3%83%84%E3%82%A9%E3%81%AE%E3%82%AA%E3%82%A4%E3%83%AB/%E5%91%BD%E3%81%AE%E8%A9%A9","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Augusto and Michaela Odone","url":"https://en.wikipedia.org/wiki/Augusto_and_Michaela_Odone","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Adrenoleukodystrophy","url":"https://en.wikipedia.org/wiki/Adrenoleukodystrophy","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Augusto Odone, maker of 'Lorenzo's Oil,' dies","url":"https://www.nbcnews.com/healthmain/augusto-odone-maker-lorenzos-oil-dies-8C11469508","publisher":{"@type":"Organization","name":"NBC News"}}],"image":"https://beautifulcontext.com/img/works/lorenzos-oil.jpg"}</script>
 
-<script src="js/config.js?v=185"></script>
-<script src="js/seed.js?v=185"></script>
-<script src="js/sources.js?v=185"></script>
-<script src="js/backend.js?v=185"></script>
-<script src="js/store.js?v=185"></script>
-<script src="js/social.js?v=185"></script>
-<script src="js/render.js?v=185"></script>
-<script src="js/login.js?v=185"></script>
-<script src="js/login-page.js?v=185"></script>
-<script src="js/report.js?v=185"></script>
-<script src="js/transition.js?v=185"></script>
-<script src="js/app.js?v=185"></script>
+<script src="js/config.js?v=186"></script>
+<script src="js/seed.js?v=186"></script>
+<script src="js/sources.js?v=186"></script>
+<script src="js/backend.js?v=186"></script>
+<script src="js/store.js?v=186"></script>
+<script src="js/social.js?v=186"></script>
+<script src="js/render.js?v=186"></script>
+<script src="js/login.js?v=186"></script>
+<script src="js/login-page.js?v=186"></script>
+<script src="js/report.js?v=186"></script>
+<script src="js/transition.js?v=186"></script>
+<script src="js/app.js?v=186"></script>
 </body>
 </html>

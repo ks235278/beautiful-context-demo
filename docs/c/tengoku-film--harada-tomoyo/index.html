@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=185">
-<link rel="preload" as="script" href="js/app.js?v=185">
-<link rel="manifest" href="manifest.webmanifest?v=185">
+<link rel="preload" as="script" href="js/seed.js?v=186">
+<link rel="preload" as="script" href="js/app.js?v=186">
+<link rel="manifest" href="manifest.webmanifest?v=186">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=185"></script>
-<link rel="stylesheet" href="app.css?v=185">
+<script src="js/theme.js?v=186"></script>
+<link rel="stylesheet" href="app.css?v=186">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=185">
-<link rel="stylesheet" href="fade.css?v=185">
+<link rel="stylesheet" href="ux.css?v=186">
+<link rel="stylesheet" href="fade.css?v=186">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=185">
+<link rel="stylesheet" href="ink.css?v=186">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/tengoku-book--rebellion-ordre-et-morale/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>天国にいちばん近い島は人質事件の島でもある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tengoku-book.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rebellion-ordre-et-morale.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>亡き父の言葉を頼りに、少女は南の島へ向かう。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tengoku-film.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/harada-tomoyo.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/lorenzos-oil--adrenoleukodystrophy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/highest-2-lowest--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>誘拐劇は、60年後にアメリカへ戻った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/highest.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/tengoku-book--rebellion-ordre-et-morale/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>天国にいちばん近い島は人質事件の島でもある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tengoku-book.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rebellion-ordre-et-morale.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>亡き父の言葉を頼りに、少女は南の島へ向かう。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tengoku-film.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/harada-tomoyo.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/sobagome-jiru--grechka/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>麺にしないそばを、祖谷もロシアも食べる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/sobagome-jiru.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/grechka.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/lorenzos-oil--adrenoleukodystrophy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>息子を救う方法を、両親は自ら探した。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lorenzos-oil.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/adrenoleukodystrophy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/diem-xua--tendo-yoshimi/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>紅白の紅組のトリは、ベトナムの歌だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/diem-xua.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tendo-yoshimi.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -282,6 +282,54 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/adrenoleukodystrophy.jpg" alt="副腎白質ジストロフィー（ALD）" data-k="adrenoleukodystrophy" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>病気</small>
               <b>副腎白質ジストロフィー（ALD）</b><span>脳の白質と副腎が侵される遺伝性の病気。主に男の子に発症する。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/diem-xua--tendo-yoshimi/">
+            
+            <small>［紅白のトリ］　事実</small>
+            <b><span class="seg-copy">紅白の紅組のトリは、ベトナムの歌だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tendo-yoshimi/?c=diem-xua--tendo-yoshimi">
+            <span class="st-img"><img src="img/works/tendo-yoshimi.jpg" alt="天童よしみ" data-k="tendo-yoshimi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1954年</small>
+              <b>天童よしみ</b><span>和歌山県出身の演歌歌手。1996年の「珍島物語」は130万枚を超えるミリオンセラーになった。1993年にNHK紅白歌合戦に初出場した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tran-anh-hung--norwegian-wood/">
+            
+            <small>［四年かかった許可］　事実</small>
+            <b><span class="seg-copy">ダナン生まれの監督が撮ったノルウェイの森。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/norwegian-wood/?c=tran-anh-hung--norwegian-wood">
+            <span class="st-img"><img src="img/works/norwegian-wood.jpg" alt="村上春樹『ノルウェイの森』" data-k="norwegian-wood" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1987年</small>
+              <b>村上春樹『ノルウェイの森』</b><span>1987年に刊行された村上春樹の長編小説。「100パーセントの恋愛小説」とうたわれ、上下巻で1000万部を超えるベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/phan-boi-chau--asaba-sakitaro/">
+            
+            <small>［報恩の碑］　事実</small>
+            <b><span class="seg-copy">恩人の死を知り、海を渡って碑を建てた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/asaba-sakitaro/?c=phan-boi-chau--asaba-sakitaro">
+            <span class="st-img"><img src="img/works/asaba-sakitaro.jpg" alt="浅羽佐喜太郎" data-k="asaba-sakitaro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>浅羽佐喜太郎</b><span>静岡県袋井市梅山出身の医師。貧しい患者から金を取らなかったと伝わる篤志家で、ファン・ボイ・チャウの東遊運動を支えた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/fujiko-f-fujio--doraemon-vietnam/">
+            
+            <small>［印税の行き先］　事実</small>
+            <b><span class="seg-copy">受け取るはずの印税を、作者は子どもに託した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/doraemon-vietnam/?c=fujiko-f-fujio--doraemon-vietnam">
+            <span class="st-img"><img src="img/works/doraemon-vietnam.jpg" alt="ベトナム語版『ドラえもん』（Đôrêmon）" data-k="doraemon-vietnam" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1992年</small>
+              <b>ベトナム語版『ドラえもん』（Đôrêmon）</b><span>1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>漫画・2018年</small>
               <b>藤本タツキ『チェンソーマン』</b><span>悪魔のポチタと一体になり、チェンソーの悪魔の力を得た少年デンジの物語。2018年に週刊少年ジャンプで連載が始まった。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/fujimoto-tatsuki--chainsaw-man/">
-            
-            <small>［悪魔を狩る少年］　作者と作品</small>
-            <b><span class="seg-copy">チェンソーの心臓が、借金を負う少年に宿る。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fujimoto-tatsuki/?c=fujimoto-tatsuki--chainsaw-man">
-            <span class="st-img"><img src="img/works/fujimoto-tatsuki.jpg" alt="藤本タツキ" data-k="fujimoto-tatsuki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>藤本タツキ</b><span>『チェンソーマン』『ルックバック』『ファイアパンチ』の漫画家。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/fujimoto-tatsuki--look-back/">
-            
-            <small>［描く人を描く］　作者と作品</small>
-            <b><span class="seg-copy">漫画家が、漫画を描く人を描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/look-back/?c=fujimoto-tatsuki--look-back">
-            <span class="st-img"><img src="img/works/look-back.jpg" alt="藤本タツキ『ルックバック』" data-k="look-back" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2021年</small>
-              <b>藤本タツキ『ルックバック』</b><span>漫画を描くことに打ち込む二人の少女を描いた読み切り。2021年に少年ジャンプ＋で公開され、2024年にアニメーション映画になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kono-sekai-no-katasumi-ni--look-back/">
-            
-            <small>［描く手］　似ている</small>
-            <b><span class="seg-copy">描くことが好きな人が、喪失のあとを生きる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kono-sekai-no-katasumi-ni/?c=kono-sekai-no-katasumi-ni--look-back">
-            <span class="st-img"><img src="img/works/kono-sekai-no-katasumi-ni.jpg" alt="『この世界の片隅に』" data-k="kono-sekai-no-katasumi-ni" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2016年</small>
-              <b>『この世界の片隅に』</b><span>戦時中の広島と呉を舞台に、絵を描くことが好きな主人公すずの暮らしを描いたアニメーション映画。原作はこうの史代の漫画。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kanashikute-yarikirenai--kono-sekai-no-katasumi-ni/">
-            
-            <small>［映画のはじまりの歌］　事実</small>
-            <b><span class="seg-copy">戦時下の日常は、この歌から始まる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kanashikute-yarikirenai/?c=kanashikute-yarikirenai--kono-sekai-no-katasumi-ni">
-            <span class="st-img"><img src="img/works/kanashikute-yarikirenai.jpg" alt="「悲しくてやりきれない」" data-k="kanashikute-yarikirenai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1968年</small>
-              <b>「悲しくてやりきれない」</b><span>1968年に発表されたザ・フォーク・クルセダーズの歌。多くの歌い手にうたい継がれてきた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"亡き父の言葉を頼りに、少女は南の島へ向かう。","alternativeHeadline":"主演","about":[{"@type":"Movie","name":"天国にいちばん近い島","description":"亡き父から聞いた「天国にいちばん近い島」を探して、ニューカレドニアへ旅立つ少女の物語。主演は原田知世。","creator":{"@type":"Person","name":"大林宣彦監督"}},{"@type":"Person","name":"原田知世","description":"1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T08:10:00.000Z","dateModified":"2026-09-14T08:10:00.000Z","inLanguage":"ja","articleBody":"大林宣彦監督のもとで、原田知世は二年続けて主演した。原田知世は1983年7月公開の『時をかける少女』（大林宣彦監督、角川春樹事務所製作）で、映画に初主演した。その翌年、1984年12月15日に公開されたのが、同じ監督のもとで主演した『天国にいちばん近い島』である。亡き父の言葉を頼りに、南の島へ向かう少女。原作の森村桂『天国にいちばん近い島』は、著者自身のニューカレドニア旅行を描いた旅行記だが、映画はまったく別の筋の物語で、主人公は父を亡くした高校生・桂木万里である。前田先生の note は、若い女性が飛行機で海外を旅するという映画の設定を、原作の旅があった1964年には考えられなかったことだと指摘している。その万里を原田知世が演じ、同名の主題歌も歌った。主題歌は公開に先立つ1984年10月にシングルとして発売され、オリコン週間ランキングで1位になっている。","url":"https://beautifulcontext.com/c/tengoku-film--harada-tomoyo/","citation":[{"@type":"CreativeWork","name":"FILM | O3 Harada Tomoyo Official Site","url":"https://haradatomoyo.com/profile/film/","publisher":{"@type":"Organization","name":"原田知世 公式サイト（O3 Harada Tomoyo Official Site）"}},{"@type":"CreativeWork","name":"『天国に近い島』という蜃気楼","url":"https://note.com/mdkh/n/ndb1c39d07e16","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"原田知世 - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B0%E7%9F%A5%E4%B8%96","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"時をかける少女 (1983年の映画) - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E6%99%82%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B%E5%B0%91%E5%A5%B3_%281983%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB%29","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"天国にいちばん近い島 : 作品情報・キャスト・あらすじ - 映画.com","url":"https://eiga.com/movie/37981/","publisher":{"@type":"Organization","name":"映画.com"}},{"@type":"CreativeWork","name":"天国にいちばん近い島 (映画) - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9B%BD%E3%81%AB%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E8%BF%91%E3%81%84%E5%B3%B6_%28%E6%98%A0%E7%94%BB%29","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"大林宣彦 - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%97%E5%AE%A3%E5%BD%A6","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/tengoku-film.jpg"}</script>
 
-<script src="js/config.js?v=185"></script>
-<script src="js/seed.js?v=185"></script>
-<script src="js/sources.js?v=185"></script>
-<script src="js/backend.js?v=185"></script>
-<script src="js/store.js?v=185"></script>
-<script src="js/social.js?v=185"></script>
-<script src="js/render.js?v=185"></script>
-<script src="js/login.js?v=185"></script>
-<script src="js/login-page.js?v=185"></script>
-<script src="js/report.js?v=185"></script>
-<script src="js/transition.js?v=185"></script>
-<script src="js/app.js?v=185"></script>
+<script src="js/config.js?v=186"></script>
+<script src="js/seed.js?v=186"></script>
+<script src="js/sources.js?v=186"></script>
+<script src="js/backend.js?v=186"></script>
+<script src="js/store.js?v=186"></script>
+<script src="js/social.js?v=186"></script>
+<script src="js/render.js?v=186"></script>
+<script src="js/login.js?v=186"></script>
+<script src="js/login-page.js?v=186"></script>
+<script src="js/report.js?v=186"></script>
+<script src="js/transition.js?v=186"></script>
+<script src="js/app.js?v=186"></script>
 </body>
 </html>
