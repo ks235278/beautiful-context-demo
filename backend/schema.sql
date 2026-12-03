@@ -10,7 +10,7 @@
 -- 流し方
 --   `-- @migration <名前>` の行で六つに分かれている（01_types_tables 〜 06_views_initial_data）。
 --   本番（beautiful-context / jajlkgybusedmvjmnqjc）には、この六つを順に migration として流した（2026-10-22）。07〜11 もあとから流してある。
---   12・13 は 2026-10-25 に dev へ適用済み。これから書く migration は、頭に「まだ dev に流していない」と書いたものが未適用（backend/migrations/ に同じ文がある。流したら注を外す）。
+--   12・13 は 2026-10-25、14・15 は 2026-12-03 に dev へ適用済み。これから書く migration は、頭に「まだ dev に流していない」と書いたものが未適用（backend/migrations/ に同じ文がある。流したら注を外す）。
 --   一つの migration は一つのトランザクションで流れるので、失敗した部分だけを直して流し直せる。
 --   新しいプロジェクトなら、全体を SQL Editor に貼って一度に流してもよい（一つのトランザクションになる）。
 --   または supabase CLI で supabase/migrations/ に分けて置き、supabase db push。
@@ -2178,7 +2178,7 @@ grant select, insert, delete on public.user_mutes to authenticated;
 grant all on public.user_mutes to service_role;
 
 -- @migration 14_connection_requests
--- （まだ dev に流していない。2026-12-03 に書いた。確かめ：node tools/sql-test.mjs 14）
+-- （2026-12-03 に書き、同じ日に dev に流した。確かめ：tools/sql-test.mjs --applied 14 15 で全項目通過）
 --
 -- 編集者が「GPT に初稿を頼む」道。書くのは先生のパソコンで動く gpt-pipe（tools/gpt-pipe/。先生の ChatGPT を使う）。
 --   ・編集者（と運営者）は editor.html から、作品を二つ（片方だけでもよい）とメモを送る → connection_requests に一行。
@@ -2378,7 +2378,7 @@ grant execute on function public.pipe_claim(text) to anon, authenticated, servic
 grant execute on function public.pipe_finish(text, uuid, text, jsonb, text) to anon, authenticated, service_role;
 
 -- @migration 15_editor_wall
--- （まだ dev に流していない。2026-12-03 に書いた。14 のあとに流す。確かめ：node tools/sql-test.mjs 14 15）
+-- （2026-12-03 に書き、同じ日に 14 のあとで dev に流した。確かめ：tools/sql-test.mjs --applied 14 15 で全項目通過）
 --
 -- 編集者の「自分のページ（e/<id>/）」を、本当に人が書いたもので埋めるための三つ。
 --   1. 書き手名の固定：編集者が書いたコンテクストの author_name は、いつもその編集者の名前にする
