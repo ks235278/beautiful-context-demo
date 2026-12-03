@@ -64,17 +64,18 @@ export function loadSite(repo) {
 }
 
 /* 名前から、すでにある作品を探す（完全一致 → 片方がもう片方を含む、の順） */
+/* 題の『』「」の中身（作品名そのもの）。無ければ題のまま。「宮沢賢治『銀河鉄道の夜』」→「銀河鉄道の夜」 */
+const innerTitle = (t) => (String(t || '').match(/[『「]([^』」]+)[』」]/) || [])[1] || String(t || '');
 export function findWork(site, name) {
   const n = normTitle(name);
   if (!n) return null;
   if (site.works.has(name)) return site.works.get(name);
-  let hit = null;
   for (const w of site.works.values()) if (normTitle(w.title) === n) return w;
-  for (const w of site.works.values()) {
-    const t = normTitle(w.title);
-    if (t.length >= 2 && n.length >= 2 && (t.includes(n) || n.includes(t))) { if (hit) return null; hit = w; }
-  }
-  return hit;
+  /* 作品名どうしで比べる（題の頭の作者名では当てない：「宮沢賢治」で「宮沢賢治『銀河鉄道の夜』」を拾わない）。二つ以上当たれば決めない */
+  const one = (test) => { let hit = null; for (const w of site.works.values()) if (test(normTitle(innerTitle(w.title)))) { if (hit) return undefined; hit = w; } return hit; };
+  const exact = one((t) => t === n);
+  if (exact !== null) return exact || null;
+  return one((t) => t.length >= 2 && n.length >= 2 && (t.includes(n) || n.includes(t))) || null;
 }
 
 /* ---------- 書き足す ---------- */

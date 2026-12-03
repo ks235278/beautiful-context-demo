@@ -18,6 +18,9 @@ window.BC_CONFIG = {
      iPhone のホーム画面の BC で戻ってこられないと分かったら false に戻す */
   googleEnabled: false,
   appleEnabled: false,
+  /* editor.html の「GPT に初稿を頼む」。backend/migrations/14 を流し、先生のパソコンの gpt-pipe に合言葉を入れてから true にする
+     （tools/gpt-pipe/README.md）。false のあいだは何も出ない */
+  gptDrafts: false,
   /* 電波の悪いところで画面を待たせない（これを超えた通信は打ち切り、outbox に積む） */
   timeoutMs: 6000
 };

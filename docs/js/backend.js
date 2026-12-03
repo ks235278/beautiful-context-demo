@@ -325,6 +325,8 @@
 
   /* ---------- 送る ---------- */
   const COLS = 'id, user_id, display_name, body, status, created_at';
+  /* GPT への依頼（connection_requests）で画面が読む列 */
+  const GPT_COLS = 'id, a_title, b_title, note, status, result, message, created_at, started_at, finished_at';
   const toComment = (r) => ({ id: r.id, uid: r.user_id || '', name: r.display_name, text: r.body, at: r.created_at,
     pending: r.status === 'pending', hidden: r.status === 'hidden' || r.status === 'rejected' });
   async function send(c, op) {
@@ -917,6 +919,41 @@
       const { data, error } = await c.from('reports').update({ status, resolution: String(resolution || '').slice(0, 2000) }).eq('id', id).select('id');
       if (error) throw error;
       if (!data || !data.length) { const e = new Error('権限がありません'); e.code = '42501'; throw e; }
+    },
+
+    /* GPT に初稿を頼む（backend/migrations/14。書くのは先生のパソコンの gpt-pipe）。
+       頼めるのは編集者・運営者（最後に決めるのは DB）。config.js の gptDrafts が true のときだけ出す */
+    canAskGpt: () => !!(ON && C.gptDrafts && me && (me.role === 'editor' || me.role === 'operator') && me.status !== 'suspended'),
+    /* 自分の依頼（新しい順）。できあがったものは result に初稿 { a, b, context, sources, … } */
+    async gptRequests(limit = 8) {
+      await ready();
+      if (!me) return [];
+      const c = await load();
+      const { data, error } = await c.from('connection_requests').select(GPT_COLS)
+        .eq('user_id', me.uid).order('created_at', { ascending: false }).limit(limit);
+      if (error) throw error;
+      return data;
+    },
+    async gptRequest(id) {
+      await ready();
+      const c = await load();
+      const { data, error } = await c.from('connection_requests').select(GPT_COLS).eq('id', id).maybeSingle();
+      if (error) throw error;
+      return data;
+    },
+    async askGpt({ a, b, note }) {
+      const c = await load();
+      const row = { a_title: String(a || '').trim().slice(0, 120), b_title: String(b || '').trim().slice(0, 120), note: String(note || '').trim().slice(0, 400) };
+      const { data, error } = await c.from('connection_requests').insert(row).select(GPT_COLS).single();
+      if (error) throw error;
+      return data;
+    },
+    /* 取り消せるのは、まだ待っている依頼だけ */
+    async cancelGpt(id) {
+      const c = await load();
+      const { data, error } = await c.from('connection_requests').update({ status: 'canceled' }).eq('id', id).eq('status', 'queued').select('id');
+      if (error) throw error;
+      if (!data || !data.length) { const e = new Error('もう書き始めているので、取り消せません'); e.code = '42501'; throw e; }
     }
   };
 

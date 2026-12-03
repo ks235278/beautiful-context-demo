@@ -7,6 +7,7 @@ import { normalizeDraft, checkUrls } from './check.mjs';
 import { runGpt, GptError } from './gpt.mjs';
 import { fetchCommonsImage } from './image.mjs';
 import { syncSite, buildSite, commitAndPush } from './publish.mjs';
+import { pickPair, ALGORITHMS } from './pickers.mjs';
 
 const HERE = path.join(import.meta.dirname, '..');
 const tpl = (name) => fs.readFileSync(path.join(HERE, 'prompts', name), 'utf8');
@@ -25,10 +26,11 @@ function pairsList(site, around) {
 
 /* 依頼の文を作る。作品の一覧は、要る分だけ渡す（GPT の利用枠を節約する） */
 function buildRequest(job, site, ed) {
-  const A = job.a ? findWork(site, job.a) : null;
-  const B = job.b ? findWork(site, job.b) : null;
+  const A = job.aSlug ? site.works.get(job.aSlug) : job.a ? findWork(site, job.a) : null;
+  const B = job.bSlug ? site.works.get(job.bSlug) : job.b ? findWork(site, job.b) : null;
   const known = (name, w) => (w ? `「${name}」（BC にすでにある作品：slug は ${w.slug}、題は ${w.title}）` : `「${name}」（BC にはまだない。新しい作品として書く）`);
-  const extra = [job.route && `路線名の候補：${job.route}`, job.note && `先生のメモ：${job.note}`].filter(Boolean).join('\n');
+  const extra = [job.route && `路線名の候補：${job.route}`, job.note && `${job.noteLabel || '先生のメモ'}：${job.note}`,
+    job.why && `この二つを選んだ手がかり（BC の中を機械で数えただけ。事実かどうかは自分で確かめ、確かめられなければ no-connection にする）：${job.why}`].filter(Boolean).join('\n');
   if (job.a && job.b) {
     if (A && B && site.pairs.has(pairKey(A.slug, B.slug))) throw new Error(`「${A.title}」と「${B.title}」のつながりは BC にすでにあります`);
     const only = new Set([A?.slug, B?.slug].filter(Boolean));
@@ -53,13 +55,16 @@ export function loadEditors() {
 }
 function personaText(ed) {
   if (!ed) return 'BC 編集部（生成AI）として書く。';
-  return [`あなたは BC の AI 編集者「${ed.name}」（${ed.role.replace(/^AI EDITOR／?/, '')}という設定の、生成AIの編集者）として、この一本を選び、書く。`,
-    `- 好きな分野：${ed.taste}`, `- つながりの選び方：${ed.pick}`, `- 文の調子：${ed.voice}（ただし下の「書き方の決まり」が優先）`,
+  return [`あなたは BC の AI 編集者「${ed.name}」（${ed.role.replace(/^AI EDITOR／?/, '')}という設定の、生成AIの編集者）として、この一本を書く。`,
+    `- 好きな分野：${ed.taste}`, `- つながりの選び方：${ed.pick}（今回の二つは、この選び方で機械が選んだ。つながりの角度もこの選び方に沿って探す）`, `- 文の調子：${ed.voice}（ただし下の「書き方の決まり」が優先）`,
     `- 得意な型（先生の分類）：${ed.scale}`].join('\n');
 }
 
-/* job：{ id, a, b, route, note }。emit(step, text, extra) で途中経過を流す。終わりの状態を返す */
-export async function runJob(job, { cfg, stateDir, emit, signal }) {
+/* job：{ id, a, b, route, note, editor, auto, tried, recent, seed }。emit(step, text, extra) で途中経過を流す。終わりの状態を返す。
+   auto：AI 編集者の当番。何と何をつなぐかは、その編集者の選び方（pickers.mjs、GPT を使わない計算）で決め、GPT には書くことだけを頼む。
+         選んだ組（job.a / b / aSlug / bSlug / why / algorithm / pairKey）は job に書き込む（呼んだ側が記録に残し、二度と選ばない）。
+   mode 'draft'：人の編集者の依頼（BC の editor.html から）。BC には出さず、初稿だけを返す（status 'drafted'、draft） */
+export async function runJob(job, { cfg, stateDir, emit, signal, mode = 'publish' }) {
   const siteDir = cfg.siteDir ? path.resolve(cfg.siteDir) : path.join(stateDir, 'site');
   const jobDir = path.join(stateDir, 'jobs', job.id);
   fs.mkdirSync(jobDir, { recursive: true });
@@ -80,10 +85,22 @@ export async function runJob(job, { cfg, stateDir, emit, signal }) {
 
   const editor = job.editor ? loadEditors().find((e) => e.id === job.editor) || null : null;
   if (editor) emit('sync', `担当：AI 編集者 ${editor.name}（${editor.role}）`);
+  if (job.auto && editor && !job.a && !job.b) {
+    const p = pickPair({ site, algorithm: editor.algorithm, tried: new Set(job.tried || []), recent: new Set(job.recent || []), seed: job.seed || job.id });
+    if (p) {
+      Object.assign(job, { a: p.a.title, b: p.b.title, aSlug: p.a.slug, bSlug: p.b.slug, why: p.why, algorithm: p.algorithm, pairKey: p.key });
+      emit('pick', `${editor.name} の選び方「${ALGORITHMS[p.algorithm]}」：${p.a.title} × ${p.b.title}（${p.why}）`);
+    } else emit('pick', `${editor.name} の選び方で選べる組がない。GPT に選んでもらう`);
+  }
+  /* 人が二つとも BC の作品の名前で頼んだときも、その組で書かせる（別の組を書いてきたら直させる） */
+  if (!job.aSlug && job.a && job.b) {
+    const A = findWork(site, job.a), B = findWork(site, job.b);
+    if (A && B && A.slug !== B.slug) Object.assign(job, { aSlug: A.slug, bSlug: B.slug });
+  }
   const { request, works, pairs } = buildRequest(job, site, editor);
   const example = fs.readFileSync(path.join(HERE, 'prompts', 'example.json'), 'utf8');
-  let answer = await gpt(fill(tpl('write.md'), { PERSONA: personaText(editor), REQUEST: request, WORKS: works, PAIRS: pairs, EXAMPLE: example }),
-    editor ? `${editor.name} がつながりを探して書く` : 'GPT がつながりを探して書く');
+  let answer = await gpt(fill(tpl('write.md'), { PERSONA: job.persona || personaText(editor), REQUEST: request, WORKS: works, PAIRS: pairs, EXAMPLE: example }),
+    editor ? `${editor.name} が書く` : 'GPT が書く');
   save('1-write.json', answer);
   if (cfg.verify) {
     answer = await gpt(fill(tpl('verify.md'), { DRAFT: JSON.stringify(answer, null, 1) }), 'GPT が事実を確かめ直す');
@@ -96,6 +113,11 @@ export async function runJob(job, { cfg, stateDir, emit, signal }) {
     n = normalizeDraft(answer, site);
     if (n.noConnection) { emit('done', `GPT の判断：つながりは書けない ── ${n.noConnection}`); return { status: 'no-connection', reason: n.noConnection, usage }; }
     let errors = n.errors;
+    /* 二つとも BC の作品で頼んだ（選び方で選んだ・人が二つ書いた）のに、別の組を書いてきたら直させる */
+    if (!errors.length && job.aSlug && job.bSlug && n.draft
+        && [n.draft.aSlug, n.draft.bSlug].sort().join('|') !== [job.aSlug, job.bSlug].sort().join('|')) {
+      errors = [`頼んだ二つ（${job.aSlug} と ${job.bSlug}）とは違う組（${n.draft.aSlug} と ${n.draft.bSlug}）を書いています。頼んだ二つで書くか、結べなければ no-connection にしてください`];
+    }
     if (!errors.length) {
       emit('check', `機械チェック：形は合格。出典 ${n.draft.sources.length} 件を開いて確かめる`);
       urls = await checkUrls(n.draft.sources);
@@ -121,12 +143,27 @@ export async function runJob(job, { cfg, stateDir, emit, signal }) {
   for (const side of ['a', 'b']) {
     const w = draft[side];
     if (w.existing) continue;
-    const outFile = path.join(jobDir, `${w.slug}.jpg`);
+    /* 下書き（人の編集者へ返す）なら、絵は取ってこず Commons の URL のまま（ライセンスは同じように確かめる） */
+    const outFile = mode === 'draft' ? null : path.join(jobDir, `${w.slug}.jpg`);
     try {
       const got = await fetchCommonsImage({ cfg, file: w.commonsFile, slug: w.slug, title: w.title, outFile });
       if (got.skip) { emit('image', `「${w.title}」の絵：なし（${got.skip}）。頭文字の札で出す`); w.image = ''; }
-      else { Object.assign(w, got, { imageFile: outFile }); emit('image', `「${w.title}」の絵：${got.credit}`); }
+      else { Object.assign(w, got, outFile ? { imageFile: outFile } : {}); emit('image', `「${w.title}」の絵：${got.credit}`); }
     } catch (e) { emit('image', `「${w.title}」の絵：取れませんでした（${e.message}）`); w.image = ''; }
+  }
+
+  /* 人の編集者の依頼：BC には出さず、editor.html にそのまま入れられる形で返す */
+  if (mode === 'draft') {
+    const work = (w) => {
+      const s = w.existing ? site.works.get(w.existing) : w;
+      const o = { title: s.title, type: s.type || '', year: String(s.year || ''), creator: s.creator || '', slug: s.slug || w.existing, summary: s.summary || '', image: s.image || '', existing: !!w.existing };
+      if (o.image && s.credit) Object.assign(o, { credit: s.credit, creditUrl: s.creditUrl || '' });
+      return o;
+    };
+    const out = { a: work(draft.a), b: work(draft.b), context: draft.context, sources: draft.sources, editorName: job.editorName || '', warnings: n.warnings, model: cfg.codex?.model || 'gpt-6-luna', at: nowStamp() };
+    save('result.json', out);
+    emit('done', `初稿ができた：${out.a.title} × ${out.b.title}`);
+    return { status: 'drafted', draft: out, title: `${out.a.title} × ${out.b.title}`, headline: draft.context.headline, usage };
   }
 
   /* BC に足して出す。先に誰かが push していたら、取り直してやり直す */
@@ -151,6 +188,7 @@ export async function runJob(job, { cfg, stateDir, emit, signal }) {
     const msg = `GPT のつながり「${aT}」×「${bT}」を足す（?v=${v}）\n\n`
       + `${draft.context.headline.replace(/\n/g, '')}\n${draft.context.relation}\n\n`
       + (editor ? `担当：${editor.author}。` : '')
+      + (job.algorithm ? `組は選び方「${ALGORITHMS[job.algorithm]}」で機械が選んだ（${job.why}）。` : '')
       + `前田先生の ChatGPT（Codex・${cfg.codex?.model || 'gpt-6-luna'}）が書いた初稿。gpt-pipe が自動で載せた。\n`
       + `機械チェック：見出し二行・本文の字数・文体・出典 ${draft.sources.length} 件（開けた ${okUrls} 件）。事実は人が確かめていない（review: ai、サイトに「生成AIの初稿」と出る）。\n`;
     const pushed = commitAndPush(cfg, siteDir, msg);

@@ -34,6 +34,11 @@ export async function fetchCommonsImage({ cfg, file, slug, title, outFile }) {
   const license = strip(meta.LicenseShortName?.value);
   if (!FREE.test(license)) return { skip: `自由に使えるライセンスではありません（${license || '不明'}）` };
   if (Math.min(info.width, info.height) < 300) return { skip: '絵が小さすぎます' };
+  const artist0 = strip(meta.Artist?.value).slice(0, 60);
+  const lic0 = /^(public domain|pd)/i.test(license) ? 'Public domain' : license;
+  const credit = `${artist0 && !/unknown|anonymous|不明|作者不詳/i.test(artist0) ? `作者 ${artist0}` : `${title}の画像`}／${lic0}／Wikimedia Commons`;
+  /* outFile が無い：取ってこず、Commons の絵の URL を返す（人の編集者への下書き） */
+  if (!outFile) return { image: info.thumburl || info.url, credit, creditUrl: info.descriptionurl };
   const img = await fetch(info.thumburl || info.url, { headers: { 'user-agent': UA } });
   if (!img.ok) return { skip: `絵を取れませんでした（${img.status}）` };
   const tmp = path.join(os.tmpdir(), `bc-img-${Date.now()}`);
@@ -44,8 +49,5 @@ export async function fetchCommonsImage({ cfg, file, slug, title, outFile }) {
   const fit = spawnSync(py, [path.join(import.meta.dirname, '..', 'fit-image.py'), tmp, dest], { encoding: 'utf8' });
   fs.rmSync(tmp, { force: true });
   if (fit.status !== 0) return { skip: `絵を整えられませんでした：${(fit.stderr || '').slice(-200)}` };
-  const artist = strip(meta.Artist?.value).slice(0, 60);
-  const who = artist && !/unknown|anonymous|不明|作者不詳/i.test(artist) ? `作者 ${artist}` : `${title}の画像`;
-  const lic = /^(public domain|pd)/i.test(license) ? 'Public domain' : license;
-  return { image: `img/works/${slug}.jpg`, credit: `${who}／${lic}／Wikimedia Commons`, creditUrl: info.descriptionurl };
+  return { image: `img/works/${slug}.jpg`, credit, creditUrl: info.descriptionurl };
 }

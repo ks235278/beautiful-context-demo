@@ -82,7 +82,7 @@ function parseAnswer(text) {
 
 /* 一回呼ぶ。onEvent(step, text) で途中経過を流す。答え（オブジェクト）と使った量を返す */
 export async function runGpt({ cfg, prompt, schemaPath, onEvent = () => {}, signal }) {
-  if (cfg.codex?.mock) return runMock({ cfg, onEvent });
+  if (cfg.codex?.mock) return runMock({ cfg, onEvent, prompt });
   const c = resolveCodex(cfg);
   if (!c) throw new GptError('SETUP', 'Codex CLI が見つかりません（npm install -g @openai/codex）');
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'bc-gpt-'));
@@ -134,7 +134,8 @@ export async function runGpt({ cfg, prompt, schemaPath, onEvent = () => {}, sign
 }
 
 /* 試験用：本物の GPT を呼ばず、決まった答えを返す（config の codex.mock にファイルを指定） */
-async function runMock({ cfg, onEvent }) {
+async function runMock({ cfg, onEvent, prompt }) {
+  if (cfg.codex.mockSavePrompt) fs.appendFileSync(cfg.codex.mockSavePrompt, `\n===== prompt =====\n${prompt}`);   // 試験：GPT に渡した文を見る
   const files = [].concat(cfg.codex.mock);
   cfg._mockIndex = (cfg._mockIndex || 0);
   const f = files[Math.min(cfg._mockIndex++, files.length - 1)];

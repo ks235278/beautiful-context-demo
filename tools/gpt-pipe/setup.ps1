@@ -42,7 +42,27 @@ git -C (Join-Path $here 'state\site') push --dry-run origin HEAD:refs/heads/gpt-
 if ($LASTEXITCODE -ne 0) { Write-Host 'GitHub に書き込めません。先生のアカウントが ks235278/beautiful-context-demo の Collaborator（Write）になっているか確かめてください。' -ForegroundColor Red; exit 1 }
 Write-Host 'GitHub：書き込めます' -ForegroundColor Green
 
-Step '4. パソコンを立ち上げたら自動で動くように登録'
+Step '4. BC の編集者の依頼を受ける合言葉'
+# 合言葉はこのパソコンの config.json にだけ置く。BC（Supabase）には、その指紋（sha256）だけを運営が入れる
+$cfg = Get-Content $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
+$tok = $null
+if (($cfg.PSObject.Properties.Name -contains 'requests') -and $cfg.requests.token) { $tok = $cfg.requests.token }
+if (-not $tok) {
+  $bytes = New-Object byte[] 32
+  [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+  $tok = 'bcp_' + ([Convert]::ToBase64String($bytes).TrimEnd('=').Replace('+', '-').Replace('/', '_'))
+  $cfg | Add-Member -Force -NotePropertyName requests -NotePropertyValue ([pscustomobject]@{ enabled = $true; token = $tok })
+  ($cfg | ConvertTo-Json -Depth 6) | Set-Content -Path $cfgPath -Encoding UTF8
+}
+$sha = [System.Security.Cryptography.SHA256]::Create()
+$hash = -join ($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($tok)) | ForEach-Object { $_.ToString('x2') })
+$sql = "insert into private.pipe_tokens (token_hash, label) values ('$hash', '先生のパソコン') on conflict do nothing;"
+New-Item -ItemType Directory -Force (Join-Path $here 'state') | Out-Null
+Set-Content -Path (Join-Path $here 'state\pipe-token.sql') -Value $sql -Encoding UTF8
+Write-Host '次の一行を BC の運営（CTO）に送ってください。合言葉そのものではなく指紋なので、送っても安全です（state\pipe-token.sql にも保存しました）：'
+Write-Host $sql -ForegroundColor Yellow
+
+Step '5. パソコンを立ち上げたら自動で動くように登録'
 $node = (Get-Command node).Source
 $action = New-ScheduledTaskAction -Execute $node -Argument "`"$here\run.mjs`"" -WorkingDirectory $here
 $trigger = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
@@ -50,7 +70,7 @@ $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoi
 Register-ScheduledTask -TaskName 'BC-GPT-pipe' -Action $action -Trigger $trigger -Settings $settings -Description 'GPT が BC のつながりを作って載せる（gpt-pipe）' -Force | Out-Null
 Write-Host '登録しました（タスク名 BC-GPT-pipe）。スリープ中は動かないので、電源設定で「スリープしない」にしてください。'
 
-Step '5. 試しに一本'
+Step '6. 試しに一本'
 $yes = Read-Host '今すぐ一本作って BC に載せてみますか？（y/n）'
 if ($yes -eq 'y') { node run.mjs --once }
 Start-ScheduledTask -TaskName 'BC-GPT-pipe'

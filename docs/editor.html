@@ -7,7 +7,7 @@
   <!-- 編集の道具。検索結果には出さない（読み物のページだけを出す） -->
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#faf7f1">
-<link rel="manifest" href="manifest.webmanifest?v=186">
+<link rel="manifest" href="manifest.webmanifest?v=187">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
      そのとき初めて Dynamic Island の裏までページが描ける。 -->
@@ -159,39 +159,10 @@
     .phone{width:386px;height:728px;border:8px solid #151515;border-radius:46px;background:#050505;padding:10px;box-shadow:0 24px 45px rgba(0,0,0,.25),inset 0 0 0 2px #575757;position:relative}
     .phone:after{content:"";position:absolute;left:50%;bottom:8px;transform:translateX(-50%);width:116px;height:4px;background:#111;border-radius:9px;z-index:9}
     .dynamic-island{position:absolute;z-index:10;top:15px;left:50%;transform:translateX(-50%);width:126px;height:34px;background:#050505;border-radius:22px}
-    .screen{height:100%;background:var(--paper);border-radius:31px;overflow:auto;scrollbar-width:none;position:relative;padding-bottom:143px}
-    .screen::-webkit-scrollbar{display:none}
-    .hero-image{height:330px;background:linear-gradient(#0a1f3a,#06142b);position:relative;overflow:hidden;color:var(--gold-lite);display:grid;place-items:center}
-    .hero-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-    .poster-placeholder{border:1px solid rgba(239,176,47,.45);width:126px;height:190px;display:grid;place-items:center;font-family:Georgia,serif;font-size:4.2rem;background:linear-gradient(145deg,#16365f,#06142b);box-shadow:0 13px 24px rgba(0,0,0,.35)}
-    .dual-hero{height:270px;display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#0a1f3a}
-    .dual-photo{position:relative;overflow:hidden;background:#0a1f3a;display:grid;place-items:center;color:var(--gold-lite);font-family:Georgia,serif;font-size:3rem}
-    .dual-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-    .page-copy{padding:22px 22px 34px;font-family:var(--mincho);color:var(--ink)}
-    .meta{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;font-size:.69rem;font-weight:700;letter-spacing:.16em;color:var(--gold-ink);text-transform:uppercase;margin:0 0 12px}
-    .page-copy h3{font-size:1.47rem;line-height:1.45;font-weight:700;color:var(--ink);margin:0 0 15px}
-    .page-copy .body{font-size:.91rem;line-height:1.9;margin:0;color:var(--ink)}
-    .context-copy{text-align:center;padding-top:20px}
-    .context-copy h3{font-size:1.65rem;line-height:1.5;margin-bottom:13px}
-    .relation-summary{color:var(--ink-2);border-top:1px solid var(--rule-p);border-bottom:1px solid var(--rule-p);padding:12px 0;margin:13px 0 22px;font-size:.77rem;line-height:1.8}
-    .story{text-align:left;border-top:1px solid var(--rule-p);padding-top:20px}
-    .story-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.67rem;letter-spacing:.15em;color:var(--gold-ink);font-weight:700}
-    .story-content{font-size:.9rem;line-height:1.95;margin-top:10px}
-    .story-content p{margin:0 0 1em}
-    .fixed-nav{position:absolute;left:10px;right:10px;bottom:10px;z-index:11;background:rgba(250,247,241,.98);border-top:1px solid var(--rule-gold-soft);border-radius:0 0 29px 29px;box-shadow:0 -6px 18px -10px rgba(11,33,61,.2)}
-    .route{padding:8px 15px 6px}
-    .route-name{font-size:.59rem;color:var(--gold-ink);font-weight:800;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .line-map{height:28px;position:relative}
-    .line{height:3px;background:var(--gold);position:absolute;left:4px;right:4px;top:12px;border-radius:5px}
-    .station{position:absolute;top:6px;width:15px;height:15px;border:3px solid var(--gold);background:var(--paper);border-radius:50%;z-index:2;transform:translateX(-50%)}
-    .station.left{left:9%}.station.right{left:91%}
-    .station.current{width:19px;height:19px;top:4px;border-width:4px}
-    .segment-highlight{position:absolute;height:7px;left:9%;right:9%;top:10px;background:var(--gold);border-radius:5px}
-    .station-labels{display:flex;justify-content:space-between;font-family:var(--mincho);color:var(--ink);font-size:.54rem;margin-top:-2px;gap:10px}
-    .station-labels span:last-child{text-align:right}
-    .action-row{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:7px 9px 11px;border-top:1px solid var(--line)}
-    .phone-action{height:38px;border-radius:999px;border:1.5px solid var(--navy);background:var(--surface);color:var(--navy);font-size:.7rem;font-weight:800}
-    .phone-action.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+    /* 画面の中は公開ページそのもの（preview.html：render.js と app.css・ux.css・ink.css）。iPhone の幅 390 のまま描いて枠の幅に縮める。
+       上の 40px は時計と島の帯（Safari と同じく地の色）。縮める割合と高さはエディターの台本が測る（fitFrame） */
+    .screen{height:100%;background:#071a30;border-radius:31px;overflow:hidden;position:relative;padding-top:40px}
+    .screen iframe{display:block;width:390px;height:100%;border:0;transform-origin:0 0;background:var(--paper)}
 
     .empty-note{display:flex;gap:10px;align-items:flex-start;background:#fbf4e4;border:1px solid var(--rule-gold-soft);border-radius:6px;padding:12px;font-size:.73rem;color:#5f4b27;margin-top:14px}
     .checklist{display:grid;gap:9px}
@@ -216,10 +187,6 @@
       .phone-stage{min-height:auto;padding:13px 4px;overflow:hidden}.phone{transform:scale(.86);margin:-48px 0}
     }
     @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-    /* 公開ページのコンテクスト A―B と同じ形。二枚の絵を並べ、手書き風の線が渡る */
-    .dual-hero{position:relative}
-    .dual-hero .squiggle{position:absolute;left:24%;top:14%;width:52%;height:72%;z-index:3;pointer-events:none;overflow:visible}
-    .dual-hero .squiggle path{fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.45))}
     .from-note{margin:0 0 16px;padding:12px 14px;border:1px solid var(--rule-gold-soft);border-radius:6px;background:#fbf4e4;color:#5f4b27;font-size:.8rem;line-height:1.6}
     .status-pick{display:flex;gap:8px;flex-wrap:wrap}
     .status-pick label{display:flex;gap:7px;align-items:center;padding:8px 13px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:.8rem;cursor:pointer}
@@ -235,9 +202,30 @@
     .shape-pick button.on{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy)}
     .shape-pick svg{width:100%;height:100%;display:block}
     .shape-pick path{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+    /* GPT に初稿を頼む（config.js の gptDrafts、編集者・運営者だけ）。閉じた一行が既定。地は from-note と同じ */
+    .gpt-ask{margin:0 0 14px;border:1px solid var(--rule-gold-soft);border-radius:var(--radius);background:#fbf4e4;color:#5f4b27}
+    .gpt-ask>summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 14px;cursor:pointer;font-size:.8rem;list-style:none}
+    .gpt-ask>summary::-webkit-details-marker{display:none}
+    .gpt-ask>summary:after{content:"＋";margin-left:auto;color:var(--gold-ink);font-weight:700}
+    .gpt-ask[open]>summary:after{content:"－"}
+    .gpt-ask>summary b{font-family:var(--mincho);color:var(--ink);font-size:.94rem}
+    .gpt-badge{font-size:.72rem;color:var(--gold-ink);font-weight:700}
+    .gpt-body{padding:2px 14px 14px}
+    .gpt-body>p{margin:0 0 12px;font-size:.78rem;line-height:1.65}
+    .gpt-actions{display:flex;justify-content:flex-end;margin-top:12px}
+    .gpt-list{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--rule-gold-soft)}
+    .gpt-list li{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid rgba(215,179,122,.45);font-size:.78rem}
+    .gpt-list li:last-child{border-bottom:0}
+    .gpt-list .pair{flex:1 1 200px;min-width:0;font-family:var(--mincho);color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+    .gpt-list .st{color:var(--muted)}
+    .gpt-list .st.done{color:var(--success);font-weight:700}
+    .gpt-list .why{flex-basis:100%;margin:0;color:var(--muted);font-size:.72rem;overflow-wrap:anywhere}
+    /* 一覧のボタン（.btn.ghost はスマホで消える決まりなので、別の名前で同じ見た目に） */
+    .gpt-act{background:var(--paper);color:var(--navy);border-color:rgba(10,31,58,.35);padding:7px 12px;font-size:.76rem}
+    @media (hover:none){.gpt-act{min-height:44px}}
   </style>
 <style>:root{--veil:var(--canvas)}</style>
-  <link rel="stylesheet" href="fade.css?v=186">
+  <link rel="stylesheet" href="fade.css?v=187">
 </head>
 <body>
   <div class="app">
@@ -255,6 +243,19 @@
 
     <main class="layout">
       <section class="editor-column" aria-label="入力エディター">
+        <details class="gpt-ask" id="gptAsk" hidden>
+          <summary><b>GPT に初稿を頼む</b><span class="gpt-badge" id="gptBadge"></span></summary>
+          <div class="gpt-body">
+            <p>作品を二つ（一つだけでもよい）書いて頼むと、GPT がつながりの初稿を書き、ここに届きます（数分から一時間ほど）。初稿が見えるのは自分だけです。事実と出典を確かめ、手を入れてから公開してください。</p>
+            <div class="grid">
+              <div class="field"><label class="req" for="gptA">作品A</label><input id="gptA" type="text" maxlength="120" placeholder="例：銀河鉄道の夜"></div>
+              <div class="field"><label for="gptB">作品B</label><input id="gptB" type="text" maxlength="120" placeholder="空なら GPT が相手を探す"></div>
+              <div class="field full"><label for="gptNote">メモ</label><input id="gptNote" type="text" maxlength="400" placeholder="切り口・入れてほしい事実など（任意）"></div>
+            </div>
+            <div class="gpt-actions"><button class="btn primary" id="gptSend" type="button">GPT に頼む</button></div>
+            <ul class="gpt-list" id="gptList" hidden></ul>
+          </div>
+        </details>
         <nav class="workflow" role="tablist" aria-label="編集するページ">
           <button class="step-card" role="tab" aria-selected="true" data-page="a" type="button">
             <span class="step-head"><span class="step-no"><b>1</b> CONTENT A</span><span class="status complete">入力済み</span></span>
@@ -401,21 +402,7 @@
           <div class="phone-stage">
             <div class="phone">
               <div class="dynamic-island" aria-hidden="true"></div>
-              <div class="screen" id="phoneScreen">
-                
-                <div id="workPreview">
-                  <div class="hero-image"><div class="poster-placeholder" id="phonePlaceholder">A</div><img id="phoneImage" alt="" hidden></div>
-                  <article class="page-copy"><p class="meta" id="previewMeta">映画・2025年　CURRENT STATION</p><h3 id="previewTitle">『HIGHEST 2 LOWEST』</h3><p class="body" id="previewSummary"></p></article>
-                </div>
-                <div id="contextPreview" hidden>
-                  <div class="dual-hero"><div class="dual-photo"><span>A</span><img id="contextImageA" alt="" hidden></div><div class="dual-photo"><span>B</span><img id="contextImageB" alt="" hidden></div><svg class="squiggle" id="previewLine" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path/></svg></div>
-                  <article class="page-copy context-copy"><p class="meta"><span id="previewContextLabel">CONTEXT</span>　［<span id="previewRouteInline">原作から再解釈へ</span>］　<span id="previewReadingTime">約1分</span></p><h3 id="previewHeadline"></h3><div class="relation-summary" id="previewRelation"></div><div class="story"><span class="story-label">CONTEXT STORY</span><div class="story-content" id="previewBody"></div></div></article>
-                </div>
-              </div>
-              <div class="fixed-nav">
-                <div class="route"><div class="route-name">［<span id="previewRouteName">原作から再解釈へ</span>］</div><div class="line-map"><i class="line"></i><i class="segment-highlight" id="segmentHighlight" hidden></i><i class="station left current" id="stationA"></i><i class="station right" id="stationB"></i></div><div class="station-labels"><span id="previewStationA">HIGHEST 2 LOWEST</span><span id="previewStationB">天国と地獄</span></div></div>
-                <div class="action-row"><button class="phone-action" type="button">RemixIt!</button><button class="phone-action dark" type="button">UNIverseIt!</button></div>
-              </div>
+              <div class="screen" id="phoneScreen"><iframe id="phoneFrame" src="preview.html" title="公開ページのプレビュー（iPhone の幅 390 と同じ描き方）"></iframe></div>
             </div>
           </div>
         </div>
@@ -424,10 +411,12 @@
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/seed.js?v=186"></script>
-  <script src="js/sources.js?v=186"></script>
-  <script src="js/store.js?v=186"></script>
-  <script src="js/render.js?v=186"></script>
+  <script src="js/config.js?v=187"></script>
+  <script src="js/seed.js?v=187"></script>
+  <script src="js/sources.js?v=187"></script>
+  <script src="js/backend.js?v=187"></script>
+  <script src="js/store.js?v=187"></script>
+  <script src="js/render.js?v=187"></script>
 
   <script>
   (() => {
@@ -487,7 +476,7 @@
       $('relationCount').textContent=(state.context.relation || '').length;
       const plain=$('contextBody').innerText.trim(); $('bodyCount').textContent=plain.length;
       const minutes=Math.max(1,Math.ceil(plain.length/500));
-      $('readingTime').textContent=`約${minutes}分`; $('previewReadingTime').textContent=`約${minutes}分`;
+      $('readingTime').textContent=`約${minutes}分`;
     }
     function bindInputs(){
       workFields.forEach(id => $(id).addEventListener('input',e=>{ pageWork()[fieldMap[id]]=e.target.value; markDirty(); renderCards(); renderPreview(); updateCounters(); }));
@@ -542,7 +531,6 @@
         const w=pageWork(); workFields.forEach(id=>$(id).value=w[fieldMap[id]] || ''); renderEditorImage();
       }
       renderCards(); renderPreview(); updateCounters();
-      $('phoneScreen').scrollTop=0;
     }
     function renderEditorImage(){
       if(active==='context') return; const w=pageWork(); const img=$('editorImage'); $('editorPlaceholder').textContent=active.toUpperCase();
@@ -551,18 +539,24 @@
     function renderCards(){
       $('cardTitleA').textContent=state.a.title || '作品Aを入力'; $('cardTitleB').textContent=state.b.title || '作品Bを入力'; $('cardTitleContext').textContent=state.context.routeName || 'コンテクストを入力'; $('pairA').textContent=state.a.title || '未入力'; $('pairB').textContent=state.b.title || '未入力';
     }
-    function setImg(id,src){ const img=$(id); if(src){img.src=src;img.hidden=false}else{img.removeAttribute('src');img.hidden=true} }
-    function renderPreview(){
-      const isContext=active==='context'; $('workPreview').hidden=isContext; $('contextPreview').hidden=!isContext;
-      $('previewRouteName').textContent=state.context.routeName || '路線名未入力'; $('previewRouteInline').textContent=state.context.routeName || '路線名未入力'; $('previewStationA').textContent=state.context.leftStation || state.a.title; $('previewStationB').textContent=state.context.rightStation || state.b.title;
-      $('segmentHighlight').hidden=!isContext;
-      $('stationA').classList.toggle('current',active==='a'); $('stationB').classList.toggle('current',active==='b');
-      if(!isContext){
-        const w=pageWork(); $('phonePlaceholder').textContent=active.toUpperCase(); setImg('phoneImage',w.image); $('previewMeta').textContent=`${w.type || '作品'}・${w.year || '----'}年　CURRENT STATION`; $('previewTitle').textContent=w.title || '作品名'; $('previewSummary').textContent=w.summary || '作品解説を入力してください。';
-      } else {
-        setImg('contextImageA',state.a.image); setImg('contextImageB',state.b.image); drawPreviewLine(); $('previewContextLabel').textContent=state.context.label || 'CONTEXT'; $('previewHeadline').innerHTML=safeText(state.context.headline || 'キャッチコピーを入力').replace(/\n/g,'<br>'); $('previewRelation').textContent=state.context.relation || '二作品の関係を短く入力してください。'; $('previewBody').innerHTML=window.BCRender.clean(state.context.body) || '<p>長文コンテクストを入力してください。</p>';
-      }
+    /* 公開ページ プレビュー：電話の枠の中の preview.html が、公開ページと同じ描き方（render.js）で描く。
+       枠の中は iPhone の幅 390 のまま描いて、枠の幅に縮める */
+    function fitFrame(){
+      const scr=$('phoneScreen'), f=$('phoneFrame'), top=parseFloat(getComputedStyle(scr).paddingTop)||0, k=scr.clientWidth/390;
+      if(!k) return; f.style.transform=`scale(${k})`; f.style.height=((scr.clientHeight-top)/k)+'px';
     }
+    function renderPreview(){
+      const f=$('phoneFrame'), P=f.contentWindow && f.contentWindow.BCPreview;
+      if(!P) return;   /* まだ読み込み中。読み終わり（load）でもう一度描く */
+      P.show({ page: active, id: currentId, status, a: state.a, b: state.b, context: state.context });
+    }
+    $('phoneFrame').addEventListener('load',()=>{ fitFrame(); renderPreview(); });
+    window.addEventListener('resize',fitFrame); fitFrame();
+    /* 枠の中の二枚の絵・路線図の駅に触れたら、A・B・A–B の切り替えと同じ */
+    window.addEventListener('message',ev=>{
+      if(ev.origin!==location.origin || ev.source!==$('phoneFrame').contentWindow || !ev.data || ev.data.bcPreview!=='step') return;
+      switchPage(['a','context','b'][ev.data.step] || 'context');
+    });
     /* つながりの線。公開ページと同じ描き方を render.js から借りる */
     const R = window.BCRender;
     function lineOf(){
@@ -571,13 +565,6 @@
       const color = R.lineColor({ context: { slug, line: l } });
       const shape = Number.isInteger(l.shape) ? l.shape : null;
       return { color, shape };
-    }
-    function drawPreviewLine(){
-      const { color, shape } = lineOf();
-      const path = $('previewLine').querySelector('path');
-      const n = shape == null ? [...(state.context.slug || 'x')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,0) : shape;
-      path.setAttribute('d', R.linePath(Math.abs(n)));
-      path.style.stroke = color;
     }
     function renderLinePick(){
       const { color, shape } = lineOf();
@@ -606,6 +593,106 @@
       note.hidden = false;
       switchPage(both ? 'context' : 'b');   /* A と B が決まっていれば、コンテクストから */
     }
+
+    /* ---------- GPT に初稿を頼む（config.js の gptDrafts。編集者・運営者だけ。書くのは先生のパソコンの gpt-pipe） ----------
+       頼む → connection_requests に一行（backend/migrations/14）→ できたら result に初稿。
+       「この初稿を開く」で、作品A・B・コンテクストに入れる（公開の状態は非公開から。人が確かめてから公開する） */
+    const BB = window.BCBackend;
+    const GPT_STATE = { queued:'待っています', running:'GPT が書いています', done:'できました', no_connection:'つながりが見つかりませんでした', held:'機械チェックを通りませんでした', failed:'書けませんでした', canceled:'取り消しました' };
+    const TYPES = ['映画','書籍','音楽','舞台','その他'];
+    let gptRows = [], gptSeen = null, gptTimer = 0, gptBusy = false;
+    const gptPair = (r) => `${r.a_title} × ${r.b_title || '（GPT が探す）'}`;
+    function gptType(t){
+      t = String(t || '');
+      if (TYPES.includes(t)) return t;
+      if (/映画|ドラマ|アニメ|番組/.test(t)) return '映画';
+      if (/舞台|演劇|ミュージカル|オペラ|バレエ|歌舞伎|能/.test(t)) return '舞台';
+      if (/音楽|曲|アルバム|歌/.test(t)) return '音楽';
+      if (/本|書|小説|漫画|マンガ|詩|絵本/.test(t)) return '書籍';
+      return 'その他';
+    }
+    function gptWork(w){
+      const o = { title:w.title || '', type:gptType(w.type), year:w.year ? String(w.year) : '', creator:w.creator || '', slug:w.slug || '', image:w.image || '', summary:w.summary || '' };
+      if (o.image && w.credit){ o.credit = w.credit; o.creditUrl = w.creditUrl || ''; }
+      return o;
+    }
+    function gptBody(c, sources){
+      let h = c.lead ? `<p><strong>${safeText(c.lead)}</strong></p>` : '';
+      h += (c.paragraphs || []).map(p => `<p>${safeText(p)}</p>`).join('');
+      if (sources && sources.length) h += '<h4>出典</h4><ul>' + sources.map(s => `<li>${safeText([s.title, s.site].filter(Boolean).join('／'))}　${safeText(s.url || '')}</li>`).join('') + '</ul>';
+      return h;
+    }
+    function gptOpen(req){
+      const r = req && req.result;
+      if (!r || !r.a || !r.b || !r.context){ showToast('初稿が読めませんでした'); return; }
+      if ($('saveState').textContent === '編集中' && !confirm('いまの入力を、GPT の初稿で置き換えますか？')) return;
+      const c = r.context, me = BB.me();
+      state = { a:gptWork(r.a), b:gptWork(r.b), context:{ routeName:c.routeName || '', label:'CONTEXT', headline:c.headline || '', slug:c.slug || '', relation:c.relation || '', leftStation:c.leftStation || '', rightStation:c.rightStation || '', body:gptBody(c, r.sources), aiUrl:'', author:r.editorName || (me && me.name) || '', line:{} } };
+      currentId = null; status = 'private';
+      $('saveState').textContent = '未保存'; $('saveState').classList.remove('saved');
+      const note = $('fromNote');
+      note.textContent = `GPT の初稿「${gptPair(req)}」を入れました。公開の状態は「非公開（下書き）」です。事実と出典を確かめ、手を入れてから公開してください。`;
+      note.hidden = false;
+      $('gptAsk').open = false;
+      switchPage('context');
+      /* 上の帯（sticky）の下に、お知らせの一行が見えるところまで */
+      window.scrollTo({ top: Math.max(0, note.getBoundingClientRect().top + window.scrollY - document.querySelector('.topbar').offsetHeight - 12), behavior:'smooth' });
+    }
+    function gptTick(){ if (document.visibilityState === 'visible') gptRefresh(); else gptTimer = setTimeout(gptTick, 30000); }
+    async function gptRefresh(){
+      clearTimeout(gptTimer);
+      try { gptRows = await BB.gptRequests(); } catch (e) { gptTimer = setTimeout(gptTick, 60000); return; }
+      /* 開いているあいだに書き上がったら、一言 */
+      if (gptSeen && gptRows.some(r => r.status === 'done' && gptSeen[r.id] && gptSeen[r.id] !== 'done')) showToast('GPT の初稿ができました');
+      gptSeen = Object.fromEntries(gptRows.map(r => [r.id, r.status]));
+      const list = $('gptList');
+      list.hidden = !gptRows.length;
+      list.innerHTML = gptRows.map(r => {
+        const act = r.status === 'done' ? `<button class="btn gpt-act" type="button" data-gpt-open="${r.id}">この初稿を開く</button>`
+          : r.status === 'queued' ? `<button class="btn gpt-act" type="button" data-gpt-cancel="${r.id}">取り消す</button>` : '';
+        const why = r.message && !['done','queued','canceled'].includes(r.status) ? `<p class="why">${safeText(String(r.message).split('\n')[0].slice(0, 200))}</p>` : '';
+        return `<li><span class="pair">${safeText(gptPair(r))}</span><span class="st ${r.status}">${GPT_STATE[r.status] || ''}</span>${act}${why}</li>`;
+      }).join('');
+      const waiting = gptRows.some(r => r.status === 'queued' || r.status === 'running');
+      $('gptBadge').textContent = waiting ? 'GPT が書いています' : '';
+      if (waiting) gptTimer = setTimeout(gptTick, 30000);
+    }
+    async function gptSend(){
+      if (gptBusy) return;
+      const a = $('gptA').value.trim(), b = $('gptB').value.trim(), note = $('gptNote').value.trim();
+      if (!a){ showToast('作品Aを入れてください'); $('gptA').focus(); return; }
+      gptBusy = true; $('gptSend').disabled = true;
+      try { await BB.askGpt({ a, b, note }); $('gptB').value = ''; $('gptNote').value = ''; showToast('頼みました。できたら、ここに届きます'); await gptRefresh(); }
+      catch (e) { showToast(BB.message(e)); }
+      finally { gptBusy = false; $('gptSend').disabled = false; }
+    }
+    let gptOn = false;
+    async function gptShow(){
+      const can = BB.canAskGpt();
+      $('gptAsk').hidden = !can;
+      if (!can){ clearTimeout(gptTimer); gptOn = false; return; }
+      if (gptOn) return;
+      gptOn = true;
+      if (fromTitle){ $('gptA').value = state.a.title || ''; $('gptB').value = state.b.title || ''; }
+      await gptRefresh();
+      const want = new URLSearchParams(location.search).get('req');   /* お知らせの道（editor.html?req=<id>） */
+      if (want){
+        $('gptAsk').open = true;
+        const r = gptRows.find(x => x.id === want) || await BB.gptRequest(want).catch(() => null);
+        if (r && r.status === 'done') gptOpen(r);
+      }
+    }
+    if (BB && BB.enabled() && window.BC_CONFIG && window.BC_CONFIG.gptDrafts){
+      $('gptSend').addEventListener('click', gptSend);
+      $('gptList').addEventListener('click', async (e) => {
+        const o = e.target.closest('[data-gpt-open]'), x = e.target.closest('[data-gpt-cancel]');
+        if (o) gptOpen(gptRows.find(r => r.id === o.dataset.gptOpen));
+        if (x){ x.disabled = true; try { await BB.cancelGpt(x.dataset.gptCancel); showToast('取り消しました'); } catch (err) { showToast(BB.message(err)); } gptRefresh(); }
+      });
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && gptOn && gptRows.some(r => r.status === 'queued' || r.status === 'running')) gptRefresh(); });
+      BB.on('auth', () => gptShow());
+      BB.ready().then(gptShow, () => {});
+    }
   })();
   </script>
   <script>
@@ -615,6 +702,6 @@
     if (history.length > 1 && document.referrer.startsWith(location.origin + '/')){ ev.preventDefault(); ev.stopPropagation(); history.back(); }
   });
   </script>
-  <script src="js/transition.js?v=186"></script>
+  <script src="js/transition.js?v=187"></script>
 </body>
 </html>
