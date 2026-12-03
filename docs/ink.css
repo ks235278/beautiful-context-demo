@@ -316,7 +316,8 @@
 .src .ph{display:grid;place-items:center;background:#0a1f3a;color:var(--gold-lite);font:18px/1 var(--mincho)}
 .src-t{display:grid;gap:2px;min-width:0}
 .src-t small{color:var(--gold-ink);font:700 9.5px/1.4 var(--gothic);letter-spacing:.06em}
-.src-t b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--ink);font:700 13px/1.4 var(--mincho)}
+.src-t b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--ink);font:700 13px/1.4 var(--mincho);
+  overflow-wrap:anywhere}   /* 『MINAMATA』のような一続きの英字が、携帯の狭い札で右の 』 ごと切れていた（390px で 104/93px） */
 .src-t em{color:var(--muted);font:400 10.5px/1.4 var(--mincho);font-style:normal}
 .src-s{display:none}
 .src-t i{margin-top:5px;width:max-content;max-width:100%;padding:4px 10px;border:1px solid var(--navy);border-radius:999px;color:var(--navy);font:700 10px/1.3 var(--gothic);font-style:normal}
@@ -972,6 +973,8 @@ body.viewing .dock{border-top-color:transparent;box-shadow:0 -16px 26px -18px rg
 /* 欄 */
 .login-page .lp-card form{display:grid;gap:16px}
 .login-page .lp-card form[hidden]{display:none}
+/* 欄とリンクのボタンも、hidden を付けたら消す（display:grid・inline-flex のほうが強く、確かめ済みのコード欄が残っていた） */
+.login-page .lp-label[hidden],.login-page .lp-send[hidden]{display:none}
 .login-page .lp-label{display:grid;gap:8px;color:var(--ink);font:700 13px/1.4 var(--gothic);letter-spacing:.12em}
 .login-page .lp-field{position:relative;display:block}
 .login-page .lp-field svg{position:absolute;left:14px;top:50%;width:19px;height:19px;margin-top:-9.5px;fill:none;stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;display:none}
@@ -995,7 +998,8 @@ body.viewing .dock{border-top-color:transparent;box-shadow:0 -16px 26px -18px rg
 .login-page .lp-go:disabled{opacity:.7;cursor:progress}
 .login-page .lp-link{justify-self:center;padding:8px 6px;border:0;background:none;color:var(--ink);cursor:pointer;font:400 13px var(--gothic);
   text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.login-page .lp-msg{min-height:1.6em;margin:12px 0 0;color:var(--ink-2);font:400 12.5px/1.7 var(--gothic);text-align:center}
+.login-page .lp-msg{min-height:1.6em;margin:12px 0 0;color:var(--ink-2);font:400 12.5px/1.7 var(--gothic);text-align:center;
+  overflow-wrap:anywhere}   /* 長いメールアドレス（「… にメールを送りました」）が札の外へはみ出さないように */
 .login-page .lp-msg:empty{min-height:0;margin:0}
 .login-page .lp-msg.bad{color:#9b2c22}
 .login-page .lp-or{display:flex;align-items:center;gap:16px;margin:20px 0 14px;color:var(--gold-ink);font:700 14px/1 var(--mincho);letter-spacing:.14em}
@@ -1115,8 +1119,7 @@ body.viewing:has(#viewIn>.login-page) .login-page .content{padding-bottom:40px}
 .login-page .lp-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-4px 0 2px;text-align:left}
 .login-page .lp-row span{color:var(--muted);font:400 11.5px/1.5 var(--gothic)}
 .login-page .lp-send{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-height:32px;padding:0;border:0;background:none;color:var(--navy);cursor:pointer;
-  font:700 13px/1.4 var(--gothic);letter-spacing:.04em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.login-page .lp-send::after{content:"";width:6px;height:6px;margin-left:2px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+  font:700 13px/1.4 var(--gothic);letter-spacing:.04em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.login-page .lp-send::after{content:"";width:6px;height:6px;margin-left:2px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
 .login-page .lp-send:disabled{opacity:.6;cursor:progress}
 @media (hover:hover) and (pointer:fine){.login-page .lp-send:hover{color:var(--gold-ink)}}
 
@@ -1330,7 +1333,15 @@ body.viewing:has(#viewIn>.login-page) .login-page .content{padding-bottom:40px}
    パソコンの 1100〜1170px でも BEAUTIFUL CONTEXT を一行に。360px 幅でも規約のリンクを折らない */
 .login-page.naming .lp-tabs,.login-page.naming .lp-new,.login-page.naming .lp-terms{display:none}
 .login-page.naming .lp-in{display:block}
+/* 札を切り替える決まり（[data-on]、パソコンでは二枚とも出す決まり）のほうが強く、名前だけを聞くときにも
+   パソコンでは「アカウントを作る」が残り、携帯の「アカウント作成」の札では二枚とも消えていた。同じ向きで一段強く */
+.login-page.naming .lp-cards[data-on] .lp-new{display:none}
+.login-page.naming .lp-cards[data-on] .lp-in{display:block}
 @media (max-width:374.98px){.login-page .lp-terms{font-size:11px}}
+/* 375px より狭い幅：一番長い「パスワードを変える」の「る」に → が触れていた（320px で重なり、360px で 9px）。
+   字を少し小さく、字と字のあいだを少し詰める（375px からは今のまま） */
+@media (max-width:374.98px){.login-page .lp-go{font-size:17px;letter-spacing:.12em}}
+@media (max-width:339.98px){.login-page .lp-go{font-size:16px;letter-spacing:.1em}}
 @media (min-width:1100px){
   .login-page.naming .lp-cards{grid-template-columns:minmax(0,487px);justify-content:center}
   .login-page .lp-brand{white-space:nowrap}

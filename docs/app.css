@@ -907,6 +907,8 @@ html[data-theme="white"] .to-today{color:var(--gold-ink)}
   body.has-route{--col:min(1120px,calc(100vw - var(--side) - var(--rail)))}
   body.viewing.has-route .view{margin-right:var(--rail)}
   body.viewing.has-route .dock{right:var(--rail)}
+  /* 一言（toast）も、左の列と右の路線図のあいだ（読む列）の真ん中に。以前は左の列だけを引いて、右へ 129px ずれていた（1366px） */
+  body.viewing.has-route .toast{left:calc(50% + (var(--side) - var(--rail)) / 2)}
   body.has-route .ghost,body.has-route .underlay{right:var(--rail)}
   body.viewing.has-route .route-mini{display:flex}
   .route-mini{position:fixed;z-index:34;top:0;right:0;bottom:0;width:var(--rail);flex-direction:column;justify-content:center;
