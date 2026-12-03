@@ -1,0 +1,67 @@
+{
+ "status": "ok",
+ "reason": "",
+ "a": {
+  "existingSlug": null,
+  "title": "藤子・F・不二雄",
+  "type": "人物",
+  "year": "1933",
+  "creator": "漫画家（1933–1996）",
+  "slug": "fujiko-f-fujio",
+  "summary": "富山県高岡市生まれの漫画家。『ドラえもん』『パーマン』『キテレツ大百科』などの作者。",
+  "commonsFile": null
+ },
+ "b": {
+  "existingSlug": null,
+  "title": "ベトナム語版『ドラえもん』（Đôrêmon）",
+  "type": "漫画",
+  "year": "1992",
+  "creator": "キムドン出版社",
+  "slug": "doraemon-vietnam",
+  "summary": "1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。",
+  "commonsFile": null
+ },
+ "context": {
+  "routeName": "印税の行き先",
+  "kind": "事実",
+  "hub": "ドラえもん教育基金",
+  "score": [
+   5,
+   5,
+   4,
+   4
+  ],
+  "headline": "受け取るはずの印税を、\n作者は子どもに託した。",
+  "relation": "藤子・F・不二雄 ── ドラえもん教育基金 ── ベトナム語版『ドラえもん』",
+  "leftStation": "藤子・F・不二雄",
+  "rightStation": "ベトナム語版ドラえもん",
+  "lead": "ベトナムでは1992年、キムドン出版社が『ドラえもん』を「Đôrêmon」の題で出しはじめた。正規版より前に出回った版は、1000万部以上売れたとされる。",
+  "paragraphs": [
+   "正規の契約を結ぶにあたり、ベトナム側はそれまでの印税を作者に支払いたいと申し出た。藤子・F・不二雄の答えは、そのお金を現地の子どもたちのために役立ててほしい、というものだった。",
+   "1996年1月、作者も立ち会って、ドラえもんの名を冠した子どものための教育基金が調印された。基金は貧しい家庭の子どもに奨学金を贈りつづけ、2026年に30年を迎えた。訪問先で四次元ポケットは持っていないのかと聞かれた作者は、ドラえもんの分と予備の二つしかないから、と答えたという。"
+  ]
+ },
+ "sources": [
+  {
+   "claim": "ベトナムでは正規版以前に海賊版が1000万部以上売れ、正規版出版にあたり印税を支払いたいと申し出たが、藤子・F・不二雄が現地の子供たちのために役立ててほしいと希望し、「ベトナムの子供たちのためのドラえもん教育基金」が設立された。",
+   "title": "ドラえもん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93",
+   "primary": false
+  },
+  {
+   "claim": "Manga Doraemon được Nhà xuất bản Kim Đồng ấn hành lần đầu tại Việt Nam vào năm 1992, tựa phiên âm thành Đôrêmon.",
+   "title": "Doraemon",
+   "site": "Wikipedia（ベトナム語版）",
+   "url": "https://vi.wikipedia.org/wiki/Doraemon",
+   "primary": false
+  },
+  {
+   "claim": "Quỹ được thành lập năm 1996 từ 1 tỷ đồng tiền bản quyền bộ sách Doraemon mà tác giả Fujiko F. Fujio và Shogakukan ủng hộ trẻ em Việt Nam; con gái tác giả chứng kiến lễ ký kết thành lập Quỹ vào tháng 1.1996 cùng bố.",
+   "title": "ドラえもん基金、2023年に559人へ奨学金（ベトナム語の記事）",
+   "site": "Đại biểu Nhân dân",
+   "url": "https://daibieunhandan.vn/quy-doraemon-trao-559-suat-hoc-bong-nam-2023-10320819.html",
+   "primary": false
+  }
+ ]
+}

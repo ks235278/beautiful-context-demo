@@ -1,0 +1,26 @@
+{
+ "status": "ok",
+ "reason": "",
+ "a": { "existingSlug": "night-on-the-galactic-railroad", "title": "宮沢賢治『銀河鉄道の夜』", "type": "小説", "year": "1934", "creator": "宮沢賢治", "slug": "night-on-the-galactic-railroad", "summary": "", "commonsFile": null },
+ "b": { "existingSlug": null, "title": "宮沢賢治", "type": "人物", "year": "1896", "creator": "詩人・童話作家（1896–1933）", "slug": "miyazawa-kenji", "summary": "岩手県花巻出身の詩人・童話作家。生前に出した本は詩集と童話集の二冊だけだった。", "commonsFile": "File:Miyazawa Kenji.jpg" },
+ "context": {
+  "routeName": "書き直しの旅",
+  "kind": "作者と作品",
+  "hub": "未完の草稿",
+  "score": [3, 4, 4, 4],
+  "headline": "作者は最後まで、\n銀河の旅を書き直した。",
+  "relation": "宮沢賢治 ── 未完の草稿 ── 『銀河鉄道の夜』",
+  "leftStation": "銀河鉄道の夜",
+  "rightStation": "宮沢賢治",
+  "lead": "『銀河鉄道の夜』は、宮沢賢治が亡くなるまで手を入れつづけ、未完のまま残された物語である。",
+  "paragraphs": [
+   "原稿には何度も書き直した跡が残り、研究者は大きく分けて四つの段階があったとみている。初めの形と最後の形では、物語の始まり方も終わり方も違う。",
+   "賢治が1933年に37歳で亡くなったあと、草稿は弟の清六らによって整理され、1934年からの全集で初めて世に出た。私たちが読む『銀河鉄道の夜』は、作者が仕上げた一冊ではなく、遺された紙の束から組み立てられた物語なのである。"
+  ]
+ },
+ "sources": [
+  { "claim": "『銀河鉄道の夜』は宮沢賢治の没後に草稿の形で残された未完の作品で、何度も推敲された。", "title": "銀河鉄道の夜", "site": "Wikipedia（日本語版）", "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C", "primary": false },
+  { "claim": "宮沢賢治は1896年に岩手県で生まれ、1933年に亡くなった詩人・童話作家。", "title": "宮沢賢治", "site": "Wikipedia（日本語版）", "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB", "primary": false },
+  { "claim": "『銀河鉄道の夜』の本文と作品の紹介。", "title": "銀河鉄道の夜（宮沢賢治）", "site": "青空文庫", "url": "https://www.aozora.gr.jp/cards/000081/card456.html", "primary": true }
+ ]
+}

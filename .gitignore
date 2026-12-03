@@ -3,3 +3,7 @@ Thumbs.db
 desktop.ini
 ~$*
 ._*
+# gpt-pipe（先生のパソコンで動く道）の設定・記録・作業用の BC の写し
+tools/gpt-pipe/config.json
+tools/gpt-pipe/state/
+tools/gpt-pipe/inbox/

@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "reason", "a", "b", "context", "sources"],
+  "properties": {
+    "status": { "type": "string", "enum": ["ok", "no-connection"] },
+    "reason": { "type": "string" },
+    "a": { "$ref": "#/$defs/work" },
+    "b": { "$ref": "#/$defs/work" },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["routeName", "kind", "hub", "score", "headline", "relation", "leftStation", "rightStation", "lead", "paragraphs"],
+      "properties": {
+        "routeName": { "type": "string" },
+        "kind": { "type": "string", "enum": ["事実", "ハブ", "似ている", "作者と作品"] },
+        "hub": { "type": "string" },
+        "score": { "type": "array", "items": { "type": "integer" } },
+        "headline": { "type": "string" },
+        "relation": { "type": "string" },
+        "leftStation": { "type": "string" },
+        "rightStation": { "type": "string" },
+        "lead": { "type": "string" },
+        "paragraphs": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "title", "site", "url", "primary"],
+        "properties": {
+          "claim": { "type": "string" },
+          "title": { "type": "string" },
+          "site": { "type": "string" },
+          "url": { "type": "string" },
+          "primary": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["existingSlug", "title", "type", "year", "creator", "slug", "summary", "commonsFile"],
+      "properties": {
+        "existingSlug": { "type": ["string", "null"] },
+        "title": { "type": "string" },
+        "type": { "type": "string" },
+        "year": { "type": "string" },
+        "creator": { "type": "string" },
+        "slug": { "type": "string" },
+        "summary": { "type": "string" },
+        "commonsFile": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

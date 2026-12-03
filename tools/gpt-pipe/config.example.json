@@ -1,0 +1,9 @@
+{
+  "gitUser": { "name": "先生の GitHub ユーザー名", "email": "GitHub のメールアドレス" },
+  "publish": true,
+  "maxPerDay": 10,
+  "schedule": { "everyHours": 3, "fromHour": 9, "toHour": 21 },
+  "codex": { "model": "gpt-6-luna", "effort": "low", "webSearch": "cached", "fastMode": false, "timeoutMin": 15 },
+  "fixRounds": 1,
+  "verify": false
+}
