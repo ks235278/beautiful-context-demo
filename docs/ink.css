@@ -1998,3 +1998,9 @@ body.viewing:has(#viewIn>.login-page) .login-page .content{padding-bottom:40px}
 @media (min-width:1100px) and (max-width:1179.98px){
   :is(.search-page,.list-page) :is(.cc-t,.ed-txt) small .rn{display:none}
 }
+/* 共感（♡。config.js の ctxHeart のときだけ COMMENTS の行の右端に出る）。字は小見出しの金、押したら塗る。指で押せる広さは見た目より広く */
+.comments>.meta .cm-like{position:relative;margin-left:auto;display:inline-flex;align-items:center;gap:5px;padding:0;border:0;background:none;color:var(--gold-ink);font:700 12px/1 "Lato",var(--gothic);letter-spacing:.04em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.comments>.meta .cm-like::after{content:"";position:absolute;inset:-14px -12px}
+.comments>.meta .cm-like svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;transition:transform .18s var(--ease-out)}
+.comments>.meta .cm-like.on svg{fill:currentColor}
+.comments>.meta .cm-like:active svg{transform:scale(.86)}

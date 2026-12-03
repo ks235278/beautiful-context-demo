@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=188">
-<link rel="preload" as="script" href="js/app.js?v=188">
-<link rel="manifest" href="manifest.webmanifest?v=188">
+<link rel="preload" as="script" href="js/seed.js?v=189">
+<link rel="preload" as="script" href="js/app.js?v=189">
+<link rel="manifest" href="manifest.webmanifest?v=189">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=188"></script>
-<link rel="stylesheet" href="app.css?v=188">
+<script src="js/theme.js?v=189"></script>
+<link rel="stylesheet" href="app.css?v=189">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=188">
-<link rel="stylesheet" href="fade.css?v=188">
+<link rel="stylesheet" href="ux.css?v=189">
+<link rel="stylesheet" href="fade.css?v=189">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=188">
+<link rel="stylesheet" href="ink.css?v=189">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"受け取るはずの印税を、作者は子どもに託した。","alternativeHeadline":"印税の行き先","about":[{"@type":"Person","name":"藤子・F・不二雄","description":"富山県高岡市生まれの漫画家。『ドラえもん』『パーマン』『キテレツ大百科』などの作者。"},{"@type":"CreativeWork","name":"ドラえもん","description":"1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。","creator":{"@type":"Person","name":"キムドン出版社"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T11:57:00.000Z","dateModified":"2026-11-28T11:57:00.000Z","inLanguage":"ja","articleBody":"ベトナムでは1992年、キムドン出版社が『ドラえもん』を「Đôrêmon」の題で出しはじめた。正規版より前に出回った版は、1000万部以上売れたとされる。正規の契約を結ぶにあたり、ベトナム側はそれまでの印税を作者に支払いたいと申し出た。藤子・F・不二雄の答えは、そのお金を現地の子どもたちのために役立ててほしい、というものだった。1996年1月、作者も立ち会って、ドラえもんの名を冠した子どものための教育基金が調印された。基金は貧しい家庭の子どもに奨学金を贈りつづけ、2026年に30年を迎えた。訪問先で四次元ポケットは持っていないのかと聞かれた作者は、ドラえもんの分と予備の二つしかないから、と答えたという。","url":"https://beautifulcontext.com/c/fujiko-f-fujio--doraemon-vietnam/","citation":[{"@type":"CreativeWork","name":"ドラえもん","url":"https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"Doraemon","url":"https://vi.wikipedia.org/wiki/Doraemon","publisher":{"@type":"Organization","name":"Wikipedia（ベトナム語版）"}},{"@type":"CreativeWork","name":"ドラえもん基金、2023年に559人へ奨学金（ベトナム語の記事）","url":"https://daibieunhandan.vn/quy-doraemon-trao-559-suat-hoc-bong-nam-2023-10320819.html","publisher":{"@type":"Organization","name":"Đại biểu Nhân dân"}},{"@type":"CreativeWork","name":"藤子・F・不二雄","url":"https://ja.wikipedia.org/wiki/%E8%97%A4%E5%AD%90%E3%83%BBF%E3%83%BB%E4%B8%8D%E4%BA%8C%E9%9B%84","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/fujiko-f-fujio.jpg"}</script>
 
-<script src="js/config.js?v=188"></script>
-<script src="js/seed.js?v=188"></script>
-<script src="js/sources.js?v=188"></script>
-<script src="js/backend.js?v=188"></script>
-<script src="js/store.js?v=188"></script>
-<script src="js/social.js?v=188"></script>
-<script src="js/render.js?v=188"></script>
-<script src="js/login.js?v=188"></script>
-<script src="js/login-page.js?v=188"></script>
-<script src="js/report.js?v=188"></script>
-<script src="js/transition.js?v=188"></script>
-<script src="js/app.js?v=188"></script>
+<script src="js/config.js?v=189"></script>
+<script src="js/seed.js?v=189"></script>
+<script src="js/sources.js?v=189"></script>
+<script src="js/backend.js?v=189"></script>
+<script src="js/store.js?v=189"></script>
+<script src="js/social.js?v=189"></script>
+<script src="js/render.js?v=189"></script>
+<script src="js/login.js?v=189"></script>
+<script src="js/login-page.js?v=189"></script>
+<script src="js/report.js?v=189"></script>
+<script src="js/transition.js?v=189"></script>
+<script src="js/app.js?v=189"></script>
 </body>
 </html>

@@ -241,6 +241,10 @@
     if (code === '42501') return e && /[^\x00-\x7f]/.test(e.message || '') ? e.message : '権限がありません';
     if (code === '54000' || code === '22023') return e.message;   // schema.sql の言葉のまま（送りすぎ・表示名が要る）
     if (code === '23505') return 'もう登録されています';
+    if (code === '23514') return '空の項目か、長すぎる項目があります（路線名 40 字・キャッチコピー 80 字・要約 220 字まで）';
+    if (code === 'bc_image_big') return '画像が大きすぎます（2MB まで）';
+    if (code === 'bc_work') return '二つの作品の名前を入れてください';
+    if (code === 'bc_same_work') return '同じ作品どうしはつなげません';
     return '送れませんでした' + (code ? '（' + code + '）' : '');
   }
 
@@ -271,7 +275,7 @@
     })().finally(() => { idsLoading = null; });
     return idsLoading;
   }
-  const sid = (e) => (e && (cache.ids[e.id] || (e.context && cache.ids['slug:' + e.context.slug]))) || null;
+  const sid = (e) => (e && ((e.remote && e.id) || cache.ids[e.id] || (e.context && cache.ids['slug:' + e.context.slug]))) || null;
   /* id を知らないコンテクストに出会ったら読み直す（一日一回、知らないものがあれば 5 分に一回まで） */
   async function idOf(e) {
     let id = sid(e);
@@ -530,6 +534,7 @@
       else signedOut();
       lastPoll = Date.now();
       quiet(loadCounts());
+      quiet(loadPosts());
     })();
     boot.catch(() => { boot = null; });
     return boot;
@@ -545,6 +550,7 @@
       await flush();
       if (me) await loadMine();
       await loadCounts();
+      await loadPosts();
       Object.keys(cache.comments).forEach((k) => { cache.comments[k].at = 0; });
       changed();
     })());
@@ -585,6 +591,171 @@
     queue({ kind: 'comment', key: e.id, slug: e.context.slug, uid: me.uid, item });
     quiet(flush());
     return item;
+  }
+
+  /* ---------- 編集者が書いたもの（DB の contexts のうち、見本でないもの：legacy_id が null） ----------
+     読者のだれにでも見える（RLS：公開中・未削除・編集者が active）。store.js がこれを見本に重ねて、
+     路線・一覧・編集者のページ（e/<id>/）に出す。開いたとき一コマ目から出せるよう、控え（bc-cache-v3 の posts）にも持つ */
+  const WORK_COLS = 'slug, title, type, year, creator, summary, image, credit, credit_url, sort_order, created_by';
+  const POST_COLS = 'id, slug, route_name, label, kind, hub, basis, score, headline, relation, left_station, right_station, body, ' +
+    'author_name, editor_id, ai_url, line, status, review, approved_at, created_at, updated_at, published_at, ' +
+    `a:works!contexts_work_a_id_fkey(${WORK_COLS}), b:works!contexts_work_b_id_fkey(${WORK_COLS}), context_stats(reactions, comments)`;
+  const PEOPLE_COLS = 'id, name, mark, role_label, photo, note, bio, sort_order, can_publish';
+  const toWork = (w) => {
+    const o = { title: w.title, type: w.type, year: w.year, creator: w.creator, slug: w.slug, image: w.image || '', summary: w.summary };
+    if (w.credit) { o.credit = w.credit; o.creditUrl = w.credit_url || ''; }
+    if (w.sort_order != null) o.order = +w.sort_order;
+    return o;
+  };
+  const toEntry = (x) => ({
+    id: x.id, remote: true, status: x.status, createdAt: x.created_at, updatedAt: x.updated_at,
+    a: toWork(x.a || {}), b: toWork(x.b || {}),
+    context: { slug: x.slug, routeName: x.route_name, label: x.label, kind: x.kind || undefined, hub: x.hub, basis: x.basis,
+      score: x.score || undefined, headline: x.headline, relation: x.relation, leftStation: x.left_station, rightStation: x.right_station,
+      body: x.body, author: x.author_name, editorId: x.editor_id, aiUrl: x.ai_url, line: x.line || {},
+      review: x.review || undefined, approvedAt: x.approved_at || undefined }
+  });
+  const toPerson = (e) => ({ id: e.id, name: e.name, mark: e.mark || undefined, role: e.role_label || 'EDITOR', photo: e.photo || undefined,
+    note: e.note || undefined, bio: e.bio || '', authors: [], remote: true, canPublish: !!e.can_publish });
+  cache.posts = Array.isArray(cache.posts) ? cache.posts : [];     // 公開中の、人が書いたもの（toEntry の形）
+  cache.people = Array.isArray(cache.people) ? cache.people : [];   // 人に結びついた編集者（書いたものが無くても、自分のページを持つ）
+  let postsVer = 0, postsLoading = null;
+  const bumpPosts = () => { postsVer++; };
+  function loadPosts() {
+    if (postsLoading) return postsLoading;
+    postsLoading = (async () => {
+      const c = await load();
+      const [p, e] = await Promise.all([
+        c.from('contexts').select(POST_COLS).is('legacy_id', null).eq('status', 'public').is('deleted_at', null)
+          .order('created_at', { ascending: false }).limit(1000),
+        c.from('editors').select(PEOPLE_COLS).not('user_id', 'is', null).eq('status', 'active')
+      ]);
+      if (p.error) throw p.error;
+      if (e.error) throw e.error;
+      cache.posts = p.data.filter((x) => x.a && x.b).map((x) => {
+        const s = Array.isArray(x.context_stats) ? x.context_stats[0] : x.context_stats;
+        if (s) cache.stats[x.id] = { r: s.reactions, c: s.comments };
+        cache.ids[x.id] = x.id; cache.ids['slug:' + x.slug] = x.id; cache.rev[x.id] = x.id;
+        return toEntry(x);
+      });
+      cache.people = e.data.map(toPerson);
+      cache.postsAt = Date.now();
+      bumpPosts(); save(); changed();
+    })().finally(() => { postsLoading = null; });
+    return postsLoading;
+  }
+
+  /* 自分が編集者なら、その行（{ id, name, canPublish, … }）。読者なら null。ログインしていなければ null */
+  let mine_ = null;   // { uid, editor }
+  async function myEditor(fresh) {
+    if (!me) return null;
+    if (!fresh && mine_ && mine_.uid === me.uid) return mine_.editor;
+    const c = await load();
+    const { data, error } = await c.from('editors').select(PEOPLE_COLS + ', status').eq('user_id', me.uid).maybeSingle();
+    if (error) throw error;
+    mine_ = { uid: me.uid, editor: data && data.status !== 'suspended' ? toPerson(data) : null };
+    return mine_.editor;
+  }
+
+  /* 絵：editor.html は data:（WebP）で持っている。DB には data: を入れられないので、Storage の works/<自分の uid>/ に置いて URL にする */
+  async function putImage(c, w) {
+    const src = String(w.image || '');
+    if (!/^data:image\/(png|jpeg|webp);base64,/.test(src)) return src;
+    const blob = await (await window.fetch(src)).blob();
+    if (blob.size > 2 * 1024 * 1024) throw fail('bc_image_big');
+    const ext = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp' }[blob.type] || 'webp';
+    const path = `${me.uid}/${(w.slug || 'work').slice(0, 60)}-${Date.now().toString(36)}.${ext}`;
+    const up = await c.storage.from('works').upload(path, blob, { contentType: blob.type, upsert: false });
+    if (up.error) throw up.error;
+    return c.storage.from('works').getPublicUrl(path).data.publicUrl;
+  }
+  const clip = (s, n) => String(s == null ? '' : s).trim().slice(0, n);
+  const slugOf = (s) => (window.BCStore ? window.BCStore.slugify(s) : String(s || '').toLowerCase()).replace(/^-+|-+$/g, '').slice(0, 120);
+  /* 作品を slug で探し、無ければ足す。自分が足して、まだ公開に使っていない作品だけは、入れた値で直す */
+  async function workId(c, w) {
+    const slug = slugOf(w.slug || w.title);
+    if (!slug) throw fail('bc_work');
+    const got = await c.from('works').select('id, created_by').eq('slug', slug).maybeSingle();
+    if (got.error) throw got.error;
+    const row = { title: clip(w.title, 120), type: clip(w.type, 20) || 'その他', year: clip(w.year, 20), creator: clip(w.creator, 120),
+      summary: clip(w.summary, 280), credit: clip(w.credit, 300), credit_url: /^https?:\/\//i.test(w.creditUrl || '') ? clip(w.creditUrl, 500) : '' };
+    if (got.data) {
+      if (got.data.created_by === me.uid) {
+        row.image = await putImage(c, Object.assign({}, w, { slug }));
+        const u = await c.from('works').update(row).eq('id', got.data.id);
+        /* 一度公開に使った作品は運営だけが直せる（RLS で 0 行）。そのまま使う */
+        if (u.error && u.error.code !== '42501') throw u.error;
+      }
+      return got.data.id;
+    }
+    row.slug = slug;
+    row.image = await putImage(c, Object.assign({}, w, { slug }));
+    const ins = await c.from('works').insert(row).select('id').single();
+    if (ins.error) {
+      /* 同時にだれかが同じ slug を足した：その作品を使う */
+      if (ins.error.code === '23505') {
+        const again = await c.from('works').select('id').eq('slug', slug).maybeSingle();
+        if (!again.error && again.data) return again.data.id;
+        /* 見えない作品（ほかの編集者の下書きだけで使っている）と slug がぶつかった：印を付けて別の作品として足す */
+        const alt = Object.assign({}, row, { slug: `${slug.slice(0, 120)}-${Math.random().toString(36).slice(2, 6)}` });
+        const ins2 = await c.from('works').insert(alt).select('id').single();
+        if (!ins2.error) return ins2.data.id;
+      }
+      throw ins.error;
+    }
+    return ins.data.id;
+  }
+
+  /* 書いたものを DB に。status：'public'（公開してよい編集者なら公開、ほかは審査に出す）・'private'（下書き）。
+     id が DB の uuid なら直す（自分のもの）、無ければ新しく。返り値：{ entry, status }（status は DB に入った状態） */
+  async function publish({ id, a, b, context, status }) {
+    if (!me) throw fail('session_not_found');
+    const ed = await myEditor(true);
+    if (!ed) throw Object.assign(new Error('編集者だけが書けます'), { code: '42501' });
+    const c = await loadNow();
+    const [wa, wb] = [await workId(c, a), await workId(c, b)];
+    if (wa === wb) throw fail('bc_same_work');
+    const R = window.BCRender;
+    const ctx = context || {};
+    const want = status === 'private' ? 'private' : ed.canPublish ? 'public' : 'submitted';
+    const row = {
+      work_a_id: wa, work_b_id: wb, route_name: clip(ctx.routeName, 40), label: clip(ctx.label, 20) || 'CONTEXT',
+      headline: clip(ctx.headline, 80), relation: clip(ctx.relation, 220), left_station: clip(ctx.leftStation, 60), right_station: clip(ctx.rightStation, 60),
+      body: R && R.clean ? R.clean(ctx.body || '') : String(ctx.body || ''), ai_url: /^https?:\/\//i.test(ctx.aiUrl || '') ? clip(ctx.aiUrl, 500) : '',
+      line: ctx.line && typeof ctx.line === 'object' ? { shape: Number.isInteger(ctx.line.shape) ? ctx.line.shape : undefined,
+        color: /^#[0-9a-f]{6}$/i.test(ctx.line.color || '') ? ctx.line.color : undefined } : {},
+      status: want
+    };
+    let res;
+    const isDb = /^[0-9a-f-]{36}$/i.test(id || '');
+    if (isDb) {
+      res = await c.from('contexts').update(row).eq('id', id).select(POST_COLS).maybeSingle();
+      if (!res.error && !res.data) res = { error: Object.assign(new Error('このつながりを直す権限がありません'), { code: '42501' }) };
+    } else {
+      const base = slugOf(ctx.slug || ctx.routeName || (a.title + '--' + b.title)) || 'context';
+      for (let i = 0; i < 4; i++) {
+        const slug = i ? `${base.slice(0, 120)}-${Math.random().toString(36).slice(2, 6)}` : base;
+        res = await c.from('contexts').insert(Object.assign({ slug, editor_id: ed.id }, row)).select(POST_COLS).single();
+        if (!res.error || res.error.code !== '23505') break;   // 同じ slug がもうある：後ろに印を付けて、もう一度
+      }
+    }
+    if (res.error) throw res.error;
+    const entry = toEntry(res.data);
+    cache.ids[entry.id] = entry.id; cache.ids['slug:' + entry.context.slug] = entry.id; cache.rev[entry.id] = entry.id;
+    cache.posts = cache.posts.filter((x) => x.id !== entry.id);
+    if (entry.status === 'public') cache.posts.unshift(entry);
+    bumpPosts(); save(); changed();
+    return { entry, status: entry.status };
+  }
+  /* 自分が書いたもの（下書き・審査待ち・差し戻しも）。editor.html で開き直すため */
+  async function myPosts() {
+    const ed = await myEditor();
+    if (!ed) return [];
+    const c = await load();
+    const { data, error } = await c.from('contexts').select(POST_COLS).eq('editor_id', ed.id).is('deleted_at', null)
+      .order('updated_at', { ascending: false }).limit(200);
+    if (error) throw error;
+    return data.filter((x) => x.a && x.b).map(toEntry);
   }
 
   /* ---------- ログインの手続き（画面は BCSocial の同じ名前の関数から呼ぶ） ---------- */
@@ -954,6 +1125,66 @@
       const { data, error } = await c.from('connection_requests').update({ status: 'canceled' }).eq('id', id).eq('status', 'queued').select('id');
       if (error) throw error;
       if (!data || !data.length) { const e = new Error('もう書き始めているので、取り消せません'); e.code = '42501'; throw e; }
+    },
+
+    /* ---------- 編集者が書いたもの（backend/migrations/15） ----------
+       posts()：公開中の、人が書いたもの（同期。控えから。toEntry の形）。store.js が見本に重ねる（slug が同じなら見本が勝つ）。
+       people()：人に結びついた編集者（書いたものが無くても e/<id>/ を持つ）。postsVer() は読み直すたびに増える */
+    posts: () => (ON ? cache.posts : []),
+    people: () => (ON ? cache.people : []),
+    postsVer: () => postsVer,
+    loadPosts,
+    /* 編集者としてログインしているか（同期。profiles.role。細かい決まりは DB） */
+    isEditor: () => !!(me && (me.role === 'editor' || me.role === 'operator') && me.status !== 'suspended'),
+    myEditor, publish, myPosts,
+
+    /* 運営者：編集者を招く（invite_editor）。登録済みの人ならすぐ結びつき 'linked'、まだなら 'invited'（登録して確かめたときに結びつく） */
+    async inviteEditor({ email, id, name, canPublish } = {}) {
+      const c = await loadNow();
+      const { data, error } = await c.rpc('invite_editor', { p_email: String(email || '').trim(), p_id: String(id || '').trim().toLowerCase(),
+        p_name: String(name || '').trim().slice(0, 40), p_can_publish: !!canPublish });
+      if (error) throw error;
+      quiet(loadPosts());
+      return data;
+    },
+    /* 運営者：編集者の一覧（招待中のアドレスを添える）。can_publish・status を変えるのは setEditor */
+    async editorList() {
+      await ready();
+      const c = await load();
+      const [e, i] = await Promise.all([
+        c.from('editors').select(PEOPLE_COLS + ', status, is_ai_desk, created_at, user_id').order('created_at'),
+        c.from('editor_invites').select('email, editor_id, created_at, accepted_at')
+      ]);
+      if (e.error) throw e.error;
+      const inv = {};
+      if (!i.error) i.data.forEach((x) => { (inv[x.editor_id] = inv[x.editor_id] || []).push(x); });
+      return e.data.map((x) => Object.assign(toPerson(x), { status: x.status, ai: x.is_ai_desk, linked: !!x.user_id, createdAt: x.created_at, invites: inv[x.id] || [] }));
+    },
+    async setEditor(id, patch) {
+      const c = await load();
+      const row = {};
+      if (patch && 'canPublish' in patch) row.can_publish = !!patch.canPublish;
+      if (patch && /^(active|suspended)$/.test(patch.status || '')) row.status = patch.status;
+      const { data, error } = await c.from('editors').update(row).eq('id', id).select('id');
+      if (error) throw error;
+      if (!data || !data.length) { const e = new Error('権限がありません'); e.code = '42501'; throw e; }
+      quiet(loadPosts());
+    },
+    /* 運営者：審査待ち（審査に出された、人が書いたもの。古い順） */
+    async reviewQueue() {
+      await ready();
+      const c = await load();
+      const { data, error } = await c.from('contexts').select(POST_COLS).eq('status', 'submitted').is('deleted_at', null)
+        .order('updated_at', { ascending: true }).limit(200);
+      if (error) throw error;
+      return data.filter((x) => x.a && x.b).map(toEntry);
+    },
+    /* 審査：'public'（公開する）・'changes_requested'（差し戻す。note に理由） */
+    async review(id, status, note) {
+      const c = await load();
+      const { error } = await c.rpc('review_context', { p_context: id, p_status: status, p_note: String(note || '').slice(0, 1000) });
+      if (error) throw error;
+      quiet(loadPosts());
     }
   };
 

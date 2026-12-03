@@ -7,6 +7,7 @@ import { normalizeDraft, checkUrls } from './check.mjs';
 import { runGpt, GptError } from './gpt.mjs';
 import { fetchCommonsImage } from './image.mjs';
 import { syncSite, buildSite, commitAndPush } from './publish.mjs';
+import { syncSeed, describe as syncDescribe } from '../../sync-seed.mjs';
 import { pickPair, ALGORITHMS } from './pickers.mjs';
 
 const HERE = path.join(import.meta.dirname, '..');
@@ -195,7 +196,17 @@ export async function runJob(job, { cfg, stateDir, emit, signal, mode = 'publish
     if (pushed.retry) continue;
     const url = `${(cfg.siteUrl || 'https://beautifulcontext.com').replace(/\/$/, '')}/c/${draft.context.slug}/`;
     if (pushed.dryRun) emit('done', `試しの運転：コミット ${pushed.sha} まで（push はしていない）`);
-    else emit('done', `BC に出した：${url}（GitHub Pages が反映するまで1〜2分）`, { url });
+    else {
+      emit('done', `BC に出した：${url}（GitHub Pages が反映するまで1〜2分）`, { url });
+      /* Supabase にも写す（backend/migrations/15 の pipe_sync）。写すと、どの端末の共感・コメントも同じ数に入る。
+         合言葉は config.json の requests.token。写せなくても公開はできている（次の公開のときに、まとめて写る） */
+      if (cfg.requests?.token && cfg.syncDb !== false) {
+        try {
+          const r = await syncSeed({ docsDir: path.join(siteDir, 'docs'), token: cfg.requests.token, url: cfg.requests.supabaseUrl || undefined, key: cfg.requests.anonKey || undefined });
+          emit('sync-db', syncDescribe(r).split(/\r?\n/).slice(0, 3).join(' '));
+        } catch (e) { emit('sync-db', `Supabase に写せませんでした（公開はできています）：${e.message}`); }
+      }
+    }
     save('result.json', { sha: pushed.sha, url, pushed: pushed.pushed, at: nowStamp() });
     return { status: pushed.pushed ? 'published' : 'committed', editorName: editor?.name, url, sha: pushed.sha, slug: draft.context.slug, title: `${aT} × ${bT}`, headline: draft.context.headline, usage };
   }

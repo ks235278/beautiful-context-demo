@@ -29,6 +29,9 @@ BC の編集者は editor.html の「GPT に初稿を頼む」から、作品を
 - BC 側の準備（運営）：`backend/migrations/14_connection_requests.sql` を流し、setup.ps1 が出した一行（合言葉の指紋）を SQL Editor で入れ、`docs/js/config.js` の `gptDrafts` を `true` にする。
 - 頼めるのは編集者と運営者だけ。待っている依頼は一人3本まで、24時間で10本まで。
 
+## Supabase に写す（backend/migrations/15）
+公開して push したあと、同じ合言葉で seed.js を Supabase に写す（`tools/sync-seed.mjs` の pipe_sync）。写した区間は、どの端末で押した共感・コメントも同じ数に入る。写せなくても公開はできている（次の公開のときに、まとめて写る）。止めたいときは config.json に `"syncDb": false`。
+
 ## 先生の一覧から作らせたいとき
 `inbox` フォルダに、一覧を `.txt` で置く（形は 2026.11.23 の一覧と同じ）。次の回から、その組を先に作る。
 ```

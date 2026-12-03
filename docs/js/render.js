@@ -296,6 +296,14 @@
 
   /* コメント欄。つながりの下に、読んだ人が思ったことを置く。編集者が確かめたものだけが並び、
      書いた本人には確認待ちのものも見える */
+  /* 共感（♡）。先生の見本（flow0921-2 / demo-1）のコンテクストページには描かれていないので、config.js の ctxHeart が true のときだけ、
+     COMMENTS の行の右端に出す（flow.html の ♡ と同じ数・同じ控え：S.react） */
+  const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.6 13a4.4 4.4 0 0 1 6.2-6.2L12 8l1.2-1.2a4.4 4.4 0 0 1 6.2 6.2Z"/></svg>';
+  function likeBtn(e){
+    if (!(window.BC_CONFIG || {}).ctxHeart || !e) return '';
+    const on = S.liked(e.id);
+    return `<button type="button" class="cm-like${on ? ' on' : ''}" data-like="${attr(e.id)}" aria-pressed="${on}" aria-label="共感">${HEART}<span>${S.reactionCount(e)}</span></button>`;
+  }
   function comments(e, list, mine, me){
     const day = (iso) => { try { return new Date(iso).toLocaleDateString('ja-JP'); } catch (x) { return ''; } };
     /* 「…」：サーバーのコメント（id が uuid）にだけ。ほかの人のもの → 運営に知らせる・この人のコメントを表示しない（App Store 1.2）、
@@ -314,7 +322,7 @@
     const muted = S.mutedComments ? S.mutedComments(e) : 0;
     return `
       <section class="comments" id="comments" data-ctx="${attr(e.id)}">
-        <p class="meta">COMMENTS<span class="cm-n">${list.length}</span></p>
+        <p class="meta">COMMENTS<span class="cm-n">${list.length}</span>${likeBtn(e)}</p>
         ${items ? `<ul class="cm-list">${items}</ul>` : muted ? '' : '<p class="cm-empty">まだコメントはありません。このつながりについて、最初のひとことを。</p>'}
         ${muted ? `<p class="cm-muted">表示しないことにした人のコメントが ${muted} 件あります。<button type="button" data-unmute>すべて表示する</button></p>` : ''}
         <form class="cm-form" data-comment="${attr(e.id)}">
