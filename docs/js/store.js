@@ -188,6 +188,22 @@
   }
   function commit() { return writeRaw(ensure()); }
 
+  /* 編集者が DB に書いたもの（BCBackend.posts：公開中の、見本でないもの）を、見本・この端末のものに重ねる。
+     id か slug が同じなら、見本・端末のほうが勝つ（DB のものは出さない）。端末には書かない（DB が持ち主）。
+     ネットが無い・Supabase を使わない（?static=1）ときは、控えの分か、見本だけ */
+  let remote = { ver: -1, list: [] };
+  function entries() {
+    const data = ensure();
+    if (!B || !B.posts) return data.entries;
+    const v = B.postsVer();
+    if (remote.ver !== v || remote.src !== B.posts()) remote = { ver: v, src: B.posts(), list: B.posts().map(normalise) };
+    if (!remote.list.length) return data.entries;
+    const ids = new Set(), slugs = new Set();
+    data.entries.forEach((e) => { ids.add(e.id); slugs.add(e.context.slug); });
+    const extra = remote.list.filter((e) => !ids.has(e.id) && !slugs.has(e.context.slug));
+    return extra.length ? data.entries.concat(extra) : data.entries;
+  }
+
   /* 別のタブ（エディターや管理画面）で書き換えられたら読み直す */
   window.addEventListener('storage', (ev) => { if (ev.key === KEY) cache = null; });
 
@@ -215,7 +231,7 @@
 
     /* ---------- コンテクスト ---------- */
     all() {
-      return ensure().entries.slice().sort(byNewest);
+      return entries().slice().sort(byNewest);
     },
 
     /* 読者に見えるもの。公開中で、書き手も止められていないもの */
@@ -229,7 +245,8 @@
     },
 
     byContextSlug(slug) {
-      const find = (s) => ensure().entries.find((e) => e.context.slug === s) || null;
+      const list = entries();
+      const find = (s) => list.find((e) => e.context.slug === s) || null;
       /* 組み直して名前の変わった区間は、古い名前でも新しい区間を返す（移った先がまた移っていたら、たどる。prerender と同じ） */
       let s = slug;
       for (let i = 0; i < 10 && !find(s) && window.BC_MOVED && window.BC_MOVED[s]; i++) s = window.BC_MOVED[s];
@@ -237,7 +254,7 @@
     },
 
     byId(id) {
-      return ensure().entries.find((e) => e.id === id) || null;
+      return entries().find((e) => e.id === id) || null;
     },
 
     save(entry) {
@@ -517,6 +534,13 @@
        コンテクストの書き手（context.author）を、名前とプロフィールを持つ編集者に結びつける */
     editorOf(e) {
       const name = e && e.context ? e.context.author : '';
+      /* DB に書いたもの：書いた編集者の id（editor_id）で結ぶ。名前が見本の書き手と同じでも取り違えない */
+      const eid = e && e.context ? e.context.editorId : '';
+      if (eid) {
+        const hit = (window.BC_EDITORS || []).find((ed) => ed.id === eid) || (B && B.people ? B.people().find((p) => p.id === eid) : null);
+        if (hit) return hit;
+        return { id: eid, authors: [name], name: name || '編集部', role: 'EDITOR', bio: '' };
+      }
       const known = (window.BC_EDITORS || []).find((ed) => ed.authors.includes(name));
       if (known) return known;
       let h = 0; for (const ch of String(name)) h = (h * 31 + ch.charCodeAt(0)) | 0;
@@ -535,7 +559,9 @@
     },
 
     editorById(id) {
-      return this.editors().find((ed) => ed.id === id) || null;
+      /* まだ何も公開していない編集者も、自分のページ（e/<id>/）を持つ（DB で人に結びついた編集者だけ） */
+      return this.editors().find((ed) => ed.id === id) ||
+        (B && B.people ? (B.people().filter((p) => p.id === id).map((p) => Object.assign({}, p, { count: 0 }))[0] || null) : null);
     },
 
     /* その編集者のつながり：自分が書いたもの（書き手）と、ほかの人の区間から選んだもの（picks：区間の slug） */

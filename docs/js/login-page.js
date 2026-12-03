@@ -153,7 +153,7 @@
               <form data-lp-recover hidden novalidate>
                 ${codeField()}
                 ${pwField('新しいパスワード', '8文字以上で入力', PW_HINT, 'new-password')}
-                <p class="lp-row"><button type="button" class="lp-send" data-lp-back>ログインに戻る</button></p>
+                <p class="lp-row"><button type="button" class="lp-send" data-lp-back>ログインに戻る</button><button type="button" class="lp-send" data-lp-again>メールを送り直す</button></p>
                 ${go('パスワードを変える')}
               </form>
               <form data-lp-name${naming ? '' : ' hidden'} novalidate>
@@ -248,7 +248,8 @@
           finally { b.disabled = false; b.innerHTML = was; }
         };
         const bad = (input, text) => { input.setAttribute('aria-invalid', 'true'); say(text, true); focus(input); return null; };
-        const codeOf = (f) => f.elements.code.value.replace(/\D/g, '');
+        /* パソコンの日本語入力では数字が全角（１２３４５６）で入る。半角にそろえてから数字だけを取る */
+        const codeOf = (f) => f.elements.code.value.normalize('NFKC').replace(/\D/g, '');
         /* 「コードを送り直す」：送るあいだと、送ってから 60 秒は押せない（Supabase も 60 秒に一通まで） */
         let cool = 0;
         const unlock = (b) => { clearTimeout(cool); b.disabled = false; };   // 別のアドレスになったら、待たずに押せる
@@ -349,8 +350,9 @@
         if (!MAIL.test(v)) return K1.bad(em, 'メールアドレスを確かめてください');
         const openRecover = () => {
           email = v; verified = false; step.set('recover', v);
-          f.recover.elements.code.closest('.lp-label').hidden = false;
+          f.recover.elements.code.closest('.lp-label').hidden = false; again.hidden = false;
           K1.show(f.recover);
+          K1.hold(again);   // いま送った。60 秒は送り直せない（Supabase も 60 秒に一通まで）
         };
         const ok = await K1.busy(f.reset, '送っています…', () => Social.resetPassword(v, { returnTo: '#/login' }).then(() => true), (err) => {
           if (!sentJustNow(err)) return false;
@@ -361,6 +363,15 @@
         openRecover();
         K1.say(`${v} にメールを送りました（登録の無いアドレスには届きません）。メールのコードを入れてください。届かないときは、迷惑メールのフォルダも見てください。`);
         K1.focus(f.recover.elements.code);
+      });
+      /* パスワードを忘れた：コードのメールが届かないときに、同じアドレスへもう一度送る（以前はログインに戻って最初からだった） */
+      const again = f.recover.querySelector('[data-lp-again]');
+      again.addEventListener('click', () => {
+        if (again.disabled || !email) return;
+        again.disabled = true;
+        Social.resetPassword(email, { returnTo: '#/login' }).then(
+          () => { K1.say(`${email} にメールを送り直しました。前のメールのコードは使えなくなります。`); step.touch(); K1.hold(again); },
+          (err) => { if (sentJustNow(err)) { K1.say(SENT_BEFORE); K1.hold(again); return; } K1.say(Social.message(err), true); again.disabled = false; });
       });
       f.recover.addEventListener('submit', async (ev) => {
         ev.preventDefault();
@@ -373,7 +384,7 @@
           const again = verified;
           const v = verified ? { needsName: !Social.me() || Social.me().named === false } : await Social.verifyRecovery(email, code, { remember: remember() });
           verified = true; step.clear();
-          f.recover.elements.code.closest('.lp-label').hidden = true;   // 確かめ済み。パスワードだけ直してもう一度
+          f.recover.elements.code.closest('.lp-label').hidden = true; again.hidden = true;   // 確かめ済み。パスワードだけ直してもう一度（送り直しも要らない）
           /* もう一度のときの same_password は、前の一回が届いていた（返事だけ切れた）。変わっているので成功 */
           try { await Social.updatePassword(pw.value); }
           catch (e) { if (!(again && e.code === 'same_password')) throw e; }

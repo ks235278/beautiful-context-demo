@@ -7,7 +7,7 @@
   <!-- 編集の道具。検索結果には出さない（読み物のページだけを出す） -->
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#faf7f1">
-<link rel="manifest" href="manifest.webmanifest?v=187">
+<link rel="manifest" href="manifest.webmanifest?v=189">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
      そのとき初めて Dynamic Island の裏までページが描ける。 -->
@@ -188,6 +188,16 @@
     }
     @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
     .from-note{margin:0 0 16px;padding:12px 14px;border:1px solid var(--rule-gold-soft);border-radius:6px;background:#fbf4e4;color:#5f4b27;font-size:.8rem;line-height:1.6}
+    /* 編集者として書いているときの一行（自分のページと、自分が書いたもの） */
+    .wall-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+    .wall-mine{margin-top:8px}.wall-mine summary{cursor:pointer;font-weight:700}
+    .wall-mine ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
+    .wall-mine li{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    .wall-mine li a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .wall-mine .st{flex:none;font-size:.7rem;padding:2px 8px;border-radius:10px;border:1px solid var(--rule-gold-soft);background:#fff}
+    .wall-mine .st.public{border-color:var(--gold);background:var(--gold-soft)}
+    .wall-mine .st.changes_requested{border-color:#c0392b;color:#a02a1c}
+    @media (hover:none){.wall-mine li a{min-height:44px;display:flex;align-items:center}}
     .status-pick{display:flex;gap:8px;flex-wrap:wrap}
     .status-pick label{display:flex;gap:7px;align-items:center;padding:8px 13px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:.8rem;cursor:pointer}
     .status-pick label:has(input:checked){border-color:var(--gold);background:var(--gold-soft);box-shadow:0 0 0 1px var(--gold)}
@@ -225,7 +235,7 @@
     @media (hover:none){.gpt-act{min-height:44px}}
   </style>
 <style>:root{--veil:var(--canvas)}</style>
-  <link rel="stylesheet" href="fade.css?v=187">
+  <link rel="stylesheet" href="fade.css?v=189">
 </head>
 <body>
   <div class="app">
@@ -243,6 +253,7 @@
 
     <main class="layout">
       <section class="editor-column" aria-label="入力エディター">
+        <div class="from-note wall-note" id="wallNote" hidden></div>
         <details class="gpt-ask" id="gptAsk" hidden>
           <summary><b>GPT に初稿を頼む</b><span class="gpt-badge" id="gptBadge"></span></summary>
           <div class="gpt-body">
@@ -411,12 +422,12 @@
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/config.js?v=187"></script>
-  <script src="js/seed.js?v=187"></script>
-  <script src="js/sources.js?v=187"></script>
-  <script src="js/backend.js?v=187"></script>
-  <script src="js/store.js?v=187"></script>
-  <script src="js/render.js?v=187"></script>
+  <script src="js/config.js?v=189"></script>
+  <script src="js/seed.js?v=189"></script>
+  <script src="js/sources.js?v=189"></script>
+  <script src="js/backend.js?v=189"></script>
+  <script src="js/store.js?v=189"></script>
+  <script src="js/render.js?v=189"></script>
 
   <script>
   (() => {
@@ -577,6 +588,8 @@
       const ai = (state.context.aiUrl || '').trim();
       if (ai && !/^https?:\/\/[^\s"'()<>]+$/i.test(ai)){ showToast('生成AIの URL は https:// から入力してください'); switchPage('context'); return; }
       state.context.aiUrl = ai;
+      /* 編集者としてログインしている：Supabase へ（下の saveRemote） */
+      if (wall.ed){ saveRemote(); return; }
       const saved = window.BCStore.save({ id: currentId, a: state.a, b: state.b, context: state.context, status });
       if (!saved){ showToast('画像が大きすぎるため保存できませんでした'); return; }
       currentId = saved.id;
@@ -693,6 +706,83 @@
       BB.on('auth', () => gptShow());
       BB.ready().then(gptShow, () => {});
     }
+
+    /* ---------- 編集者として書く（backend/migrations/15） ----------
+       編集者のアカウントでログインしていれば、「公開する」は Supabase へ。公開したものは自分のページ（e/<id>/）と読む画面に並び、
+       読んだ人が共感・コメントできる。審査なしで公開してよい編集者（can_publish）でなければ「審査に出す」（運営が manage.html で公開する）。
+       ログインしていない・読者のときは、いままでどおりこの端末の中だけ（見本づくり） */
+    const wall = { ed: null, posts: [], busy: false, run: 0 };
+    const WALL_STATE = { public:'公開中', private:'下書き', submitted:'審査待ち', changes_requested:'差し戻し', hidden:'運営が非表示' };
+    function wallPaint(){
+      const n = $('wallNote'), ed = wall.ed, pub = document.querySelector('input[name="status"][value="public"]');
+      n.hidden = !ed;
+      $('author').readOnly = !!ed;
+      if (pub) pub.parentNode.lastChild.textContent = ed && !ed.canPublish ? ' 審査に出す' : ' 公開する';
+      $('saveBtn').textContent = ed && !ed.canPublish ? '審査に出す' : '公開する';
+      if (!ed) return;
+      /* 書き手の名前は編集者の名前（DB も入れ直す） */
+      $('author').value = ed.name; state.context.author = ed.name;
+      const mine = wall.posts.map(p => `<li><a href="editor.html?slug=${encodeURIComponent(p.context.slug)}">${safeText(p.context.routeName || (p.a.title + ' ＋ ' + p.b.title))}</a><span class="st ${p.status}">${WALL_STATE[p.status] || ''}</span></li>`).join('');
+      n.innerHTML = `<b>${safeText(ed.name)}</b> として書いています。公開したものは <a href="index.html#/e/${encodeURIComponent(ed.id)}">あなたのページ</a> に並び、読んだ人が共感・コメントできます。` +
+        (ed.canPublish ? '' : '<br>はじめのうちは、運営が確かめてから公開します（「審査に出す」）。') +
+        (mine ? `<details class="wall-mine"><summary>自分が書いたもの（${wall.posts.length}）</summary><ul>${mine}</ul></details>` : '');
+    }
+    /* ?slug= が自分の書いたもの（下書き・審査待ちも）なら、DB の版で開き直す（書き始めていたら触らない） */
+    function wallOpen(){
+      const slug = new URLSearchParams(location.search).get('slug');
+      const p = slug && wall.posts.find(x => x.context.slug === slug);
+      if (!p || $('saveState').textContent === '編集中') return;
+      state = JSON.parse(JSON.stringify({ a: p.a, b: p.b, context: p.context }));
+      currentId = p.id;
+      status = p.status === 'private' || p.status === 'changes_requested' ? 'private' : 'public';
+      $('saveState').textContent = WALL_STATE[p.status] || '未保存'; $('saveState').classList.toggle('saved', p.status === 'public');
+      switchPage('context');
+    }
+    async function wallStart(){
+      /* 起動（ready）とログインの知らせ（'in'・'profile'）が続けて来る：同じ人なら一度だけ読む */
+      const key = (BB.me() || {}).uid + '|' + (BB.isEditor ? BB.isEditor() : false);
+      if (key === wall.key && Date.now() - wall.at < 5000) return;
+      wall.key = key; wall.at = Date.now();
+      const run = ++wall.run;
+      let ed = null, posts = [];
+      if (BB.isEditor && BB.isEditor()){
+        try { ed = await BB.myEditor(true); } catch (e) {}
+        if (ed){ try { posts = await BB.myPosts(); } catch (e) {} }
+      }
+      if (run !== wall.run) return;
+      wall.ed = ed; wall.posts = posts;
+      wallPaint();
+      if (ed) wallOpen();
+    }
+    async function saveRemote(){
+      if (wall.busy) return;
+      if (!(state.context.headline || '').trim()){ showToast('キャッチコピーを入力してください'); switchPage('context'); return; }
+      wall.busy = true;
+      const btn = $('saveBtn'); btn.disabled = true;
+      $('saveState').textContent = '送っています…'; $('saveState').classList.remove('saved');
+      try {
+        const r = await BB.publish({ id: currentId, a: state.a, b: state.b, context: state.context, status });
+        const e = r.entry;
+        currentId = e.id;
+        /* 決まった slug・書き手名・絵（Storage の URL）を写す。開き直せるよう、アドレスにも slug を */
+        state = JSON.parse(JSON.stringify({ a: e.a, b: e.b, context: e.context }));
+        history.replaceState(history.state, '', 'editor.html?slug=' + encodeURIComponent(e.context.slug));
+        wall.posts = [e].concat(wall.posts.filter(x => x.id !== e.id));
+        wallPaint();
+        $('saveState').textContent = WALL_STATE[r.status] || '保存しました'; $('saveState').classList.add('saved');
+        if (r.status === 'public'){
+          showToast('公開しました。ページを開きます');
+          setTimeout(()=>{ const u='index.html#/c/'+encodeURIComponent(e.context.slug); if(window.BCLeave){window.BCLeave(u);}else{location.href=u;} }, 900);
+        } else showToast(r.status === 'submitted' ? '審査に出しました。運営が確かめてから公開されます' : '下書きとして保存しました（あなたにだけ見えます）');
+      } catch (err) {
+        $('saveState').textContent = '未保存';
+        showToast(BB.message(err));
+      } finally { wall.busy = false; btn.disabled = false; }
+    }
+    if (BB && BB.enabled()){
+      BB.on('auth', () => wallStart());
+      BB.ready().then(wallStart, () => {});
+    }
   })();
   </script>
   <script>
@@ -702,6 +792,6 @@
     if (history.length > 1 && document.referrer.startsWith(location.origin + '/')){ ev.preventDefault(); ev.stopPropagation(); history.back(); }
   });
   </script>
-  <script src="js/transition.js?v=187"></script>
+  <script src="js/transition.js?v=189"></script>
 </body>
 </html>

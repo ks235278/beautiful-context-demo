@@ -5,8 +5,8 @@
    service_role（secret key）は、ここにも、ほかのどのファイルにも絶対に書かない。
 
    backend
-     'supabase' … 本番。読むものは seed.js（のちに snapshot.js）のまま、
-                  ログイン・フォロー・共感・コメントだけ Supabase に送る
+     'supabase' … 本番。読むものは seed.js（のちに snapshot.js）と、編集者が Supabase に書いた公開中のもの（migration 15）。
+                  ログイン・フォロー・共感・コメント・編集者の公開も Supabase へ
      'local'    … いままでどおり、この端末の中だけ（戻すときはここを 'local' に）
      'snapshot' … プリレンダー（tools/prerender.mjs が ?static=1 で開く）。ネットに一切出ない */
 window.BC_CONFIG = {
@@ -21,6 +21,9 @@ window.BC_CONFIG = {
   /* editor.html の「GPT に初稿を頼む」。backend/migrations/14 を流し、先生のパソコンの gpt-pipe に合言葉を入れてから true にする
      （tools/gpt-pipe/README.md）。false のあいだは何も出ない */
   gptDrafts: false,
+  /* コンテクストページの COMMENTS の行に ♡（共感）を出す。先生の見本（flow0921-2 / demo-1）には描かれていないので、決まるまで false
+     （agent-notes/editor-wall-20261203.md「意見が割れた」） */
+  ctxHeart: false,
   /* 電波の悪いところで画面を待たせない（これを超えた通信は打ち切り、outbox に積む） */
   timeoutMs: 6000
 };

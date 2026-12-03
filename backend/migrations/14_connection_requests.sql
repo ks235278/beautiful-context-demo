@@ -1,5 +1,5 @@
 -- @migration 14_connection_requests
--- （まだ dev に流していない。2026-12-03 に書いた。確かめ：node tools/sql-test.mjs 14）
+-- （2026-12-03 に書き、同じ日に dev に流した。確かめ：tools/sql-test.mjs --applied 14 15 で全項目通過）
 --
 -- 編集者が「GPT に初稿を頼む」道。書くのは先生のパソコンで動く gpt-pipe（tools/gpt-pipe/。先生の ChatGPT を使う）。
 --   ・編集者（と運営者）は editor.html から、作品を二つ（片方だけでもよい）とメモを送る → connection_requests に一行。

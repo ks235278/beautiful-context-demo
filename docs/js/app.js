@@ -1715,7 +1715,24 @@
       if (ev.event === 'recovery' && window.BCLoginPage) go('#/login?reset=1');
     });
     BCBackend.on('notice', toast);
+    /* 編集者が DB に書いたもの（backend/migrations/15）が届いた：開こうとして見つからなかったページ（e/<id>/・c/<slug>/）なら、もう一度開く */
+    let postsSeen = BCBackend.postsVer ? BCBackend.postsVer() : 0;
+    BCBackend.on('data', () => {
+      if (!BCBackend.postsVer || BCBackend.postsVer() === postsSeen) return;
+      postsSeen = BCBackend.postsVer();
+      if (here && here.key === '404' && routed && view.classList.contains('on')) routeTo(routed);
+    });
   }
+  /* 共感（♡。config.js の ctxHeart のときだけ COMMENTS の行に出る）。ログインしていなければ端末に覚え、ログインしたときに送る */
+  document.addEventListener('click', ev => {
+    const b = ev.target.closest && ev.target.closest('[data-like]');
+    if (!b) return;
+    const r = S.react(b.dataset.like), e = S.byId(b.dataset.like);
+    b.classList.toggle('on', r.liked);
+    b.setAttribute('aria-pressed', String(r.liked));
+    const n = b.querySelector('span'); if (n) n.textContent = r.count;
+    if (r.liked) track('react', { context: e ? e.context.slug : '' });
+  });
 
   document.addEventListener('submit', ev => {
     const f = ev.target;
