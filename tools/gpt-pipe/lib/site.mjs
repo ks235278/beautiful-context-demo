@@ -217,7 +217,8 @@ export function applyDraft(site, d, { now = new Date(), editor = null } = {}) {
 
 /* index / editor / manage の ?v= を一つ上げる（同じ版の CSS・JS を取り直させる） */
 export function bumpVersion(repo) {
-  const files = ['index.html', 'editor.html', 'manage.html'].map((f) => path.join(repo, 'docs', f));
+  // preview.html も（editor.html の中の見本。上げ忘れると、手元に残った古い seed.js を読み続ける）
+  const files = ['index.html', 'editor.html', 'manage.html', 'preview.html'].map((f) => path.join(repo, 'docs', f));
   let v = 0;
   for (const f of files) for (const m of fs.readFileSync(f, 'utf8').matchAll(/\?v=(\d+)/g)) v = Math.max(v, Number(m[1]));
   if (!v) throw new Error('?v= が見つかりません');
