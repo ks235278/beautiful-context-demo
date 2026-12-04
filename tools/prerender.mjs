@@ -101,6 +101,9 @@ const routes = await run(`
   S.works().forEach(h => out.push({ kind: 'w', slug: h.slug,
     updated: h.contexts.map(c => c.entry.updatedAt).sort().pop() || '' }));
   S.editors().forEach(ed => out.push({ kind: 'e', slug: ed.id, updated: S.byEditor(ed.id).map(e => e.updatedAt).sort().pop() || '' }));
+  /* まだ一本も無い編集者（seed.js の BC_EDITORS に先に載せた AI 編集者など）も、ページを書き出す */
+  const listed = new Set(out.filter(r => r.kind === 'e').map(r => r.slug));
+  (window.BC_EDITORS || []).filter(ed => !listed.has(ed.id)).forEach(ed => out.push({ kind: 'e', slug: ed.id, updated: '' }));
   return out;`);
 console.log(`ページ ${routes.length} 枚（c ${routes.filter((r) => r.kind === 'c').length} / w ${routes.filter((r) => r.kind === 'w').length} / e ${routes.filter((r) => r.kind === 'e').length}）  サイト ${SITE}`);
 

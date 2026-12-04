@@ -581,8 +581,11 @@
     },
 
     editorById(id) {
-      /* まだ何も公開していない編集者も、自分のページ（e/<id>/）を持つ（DB で人に結びついた編集者だけ） */
+      /* まだ何も公開していない編集者も、自分のページ（e/<id>/）を持つ：seed.js の BC_EDITORS に名前のある編集者（AI 編集者など）と、
+         DB で人に結びついた編集者 */
+      const seedEd = (window.BC_EDITORS || []).find((ed) => ed.id === id);
       return this.editors().find((ed) => ed.id === id) ||
+        (seedEd ? Object.assign({}, seedEd, { count: 0 }) : null) ||
         (B && B.people ? (B.people().filter((p) => p.id === id).map((p) => Object.assign({}, p, { count: 0 }))[0] || null) : null);
     },
 
