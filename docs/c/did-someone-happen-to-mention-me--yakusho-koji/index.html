@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=189">
-<link rel="preload" as="script" href="js/app.js?v=189">
-<link rel="manifest" href="manifest.webmanifest?v=189">
+<link rel="preload" as="script" href="js/seed.js?v=190">
+<link rel="preload" as="script" href="js/app.js?v=190">
+<link rel="manifest" href="manifest.webmanifest?v=190">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=189"></script>
-<link rel="stylesheet" href="app.css?v=189">
+<script src="js/theme.js?v=190"></script>
+<link rel="stylesheet" href="app.css?v=190">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=189">
-<link rel="stylesheet" href="fade.css?v=189">
+<link rel="stylesheet" href="ux.css?v=190">
+<link rel="stylesheet" href="fade.css?v=190">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=189">
+<link rel="stylesheet" href="ink.css?v=190">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/yakusho-koji--wim-wenders/" aria-label="天使の街の監督が、東京の清掃員を撮った。：役所広司 ＋ ヴィム・ヴェンダース"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/wim-wenders.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［東京のトイレ］</span><i class="rt">約30秒</i></small><b>天使の街の監督が、東京の清掃員を撮った。</b><em>役所広司 ＋ <span class="nb">ヴィム・ヴェンダース</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/did-someone-happen-to-mention-me--kudo-kankuro/" aria-label="宮藤官九郎が描く、「承認欲求」。：『俺のこと、なんか言ってた？』 ＋ 宮藤官九郎"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kudo-kankuro.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［承認欲求］</span><i class="rt">約35秒</i></small><b>宮藤官九郎が描く、「承認欲求」。</b><em>『俺のこと、なんか言ってた？』 ＋ <span class="nb">宮藤官九郎</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/did-someone-happen-to-mention-me--king-lear/" aria-label="王座を失う王を演じ、自分も忘れられた。：『俺のこと、なんか言ってた？』 ＋ シェイクスピア『リア王』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/king-lear.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［リア王の俳優］</span><i class="rt">約35秒</i></small><b>王座を失う王を演じ、自分も忘れられた。</b><em>『俺のこと、なんか言ってた？』 ＋ <span class="nb">シェイクスピア『リア王』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/did-someone-happen-to-mention-me--william-shakespeare/" aria-label="配信ドラマの幕開けは、シェイクスピアの舞台。：『俺のこと、なんか言ってた？』 ＋ ウィリアム・シェイクスピア"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［グローブ座の『リア王』］</span><i class="rt">約30秒</i></small><b>配信ドラマの幕開けは、シェイクスピアの舞台。</b><em>『俺のこと、なんか言ってた？』 ＋ <span class="nb">ウィリアム・シェイクスピア</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/yakusho-koji--wim-wenders/" aria-label="天使の街の監督が、東京の清掃員を撮った。：役所広司 ＋ ヴィム・ヴェンダース"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/wim-wenders.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［東京のトイレ］</span><i class="rt">約30秒</i></small><b>天使の街の監督が、東京の清掃員を撮った。</b><em>役所広司 ＋ <span class="nb">ヴィム・ヴェンダース</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/did-someone-happen-to-mention-me--kudo-kankuro/" aria-label="宮藤官九郎が描く、「承認欲求」。：『俺のこと、なんか言ってた？』 ＋ 宮藤官九郎"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kudo-kankuro.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［承認欲求］</span><i class="rt">約35秒</i></small><b>宮藤官九郎が描く、「承認欲求」。</b><em>『俺のこと、なんか言ってた？』 ＋ <span class="nb">宮藤官九郎</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -310,11 +310,11 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/king-lear--william-shakespeare/">
+          <a class="seg" href="c/did-someone-happen-to-mention-me--william-shakespeare/">
             
-            <small>［王の前の初演］　作者と作品</small>
-            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/william-shakespeare/?c=king-lear--william-shakespeare">
+            <small>［グローブ座の『リア王』］　ハブ</small>
+            <b><span class="seg-copy">配信ドラマの幕開けは、シェイクスピアの舞台。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/william-shakespeare/?c=did-someone-happen-to-mention-me--william-shakespeare">
             <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1564年</small>
               <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
@@ -330,6 +330,18 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1867年</small>
               <b>夏目漱石</b><span>『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/king-lear--william-shakespeare/">
+            
+            <small>［王の前の初演］　作者と作品</small>
+            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/king-lear/?c=king-lear--william-shakespeare">
+            <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>戯曲・1606年</small>
+              <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -391,18 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1865年</small>
               <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
-            
-            <small>［序文を書いた詩人］　事実</small>
-            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
-            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1861年</small>
-              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"世界の名優が演じる、忘れられた名優。","alternativeHeadline":"忘れられた名優","about":[{"@type":"CreativeWork","name":"俺のこと、なんか言ってた？","description":"ロンドンで『リア王』の主演を務めた俳優が、帰国すると誰からも忘れられていた。役所広司主演、宮藤官九郎脚本のNetflixシリーズ。2026年10月配信。","creator":{"@type":"Person","name":"脚本 宮藤官九郎／Netflix"}},{"@type":"Person","name":"役所広司","description":"『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:35:00.000Z","dateModified":"2026-11-28T08:35:00.000Z","inLanguage":"ja","articleBody":"Netflixの『俺のこと、なんか言ってた？』で役所広司が演じるのは、世間から忘れられてしまった名優である。主人公の高瀬川玄は、ロンドンのシェイクスピア・グローブ座で、日本人として初めて『リア王』の主演を務めた俳優という設定だ。パンデミックを経て2年ぶりに帰国すると、世間からも家族からも忘れられていた。高瀬川はサウナの住み込みのアルバイトをしながら、エキストラとして新しい一歩を踏み出す。演じる役所広司は2023年、ヴィム・ヴェンダース監督の『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。世界の映画祭で認められた俳優が、名声を失った俳優を演じている。配信は2026年10月22日に始まった。","url":"https://beautifulcontext.com/c/did-someone-happen-to-mention-me--yakusho-koji/","citation":[{"@type":"CreativeWork","name":"『俺のこと、なんか言ってた？』本予告","url":"https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-main-trailer","publisher":{"@type":"Organization","name":"Netflix"}},{"@type":"CreativeWork","name":"『俺のこと、なんか言ってた？』解説","url":"https://ciatr.jp/topics/339802","publisher":{"@type":"Organization","name":"ciatr"}},{"@type":"CreativeWork","name":"濵田雅功、『俺のこと、なんか言ってた?』で16年ぶりドラマ出演","url":"https://realsound.jp/movie/2026/05/post-2394538.html","publisher":{"@type":"Organization","name":"Real Sound"}},{"@type":"CreativeWork","name":"Best Performance by an Actor: Koji Yakusho in Perfect Days","url":"https://www.festival-cannes.com/en/medialibrary/best-performance-by-an-actor-koji-yakusho-in-perfect-days/","publisher":{"@type":"Organization","name":"Festival de Cannes"}}],"image":"https://beautifulcontext.com/img/works/did-someone-happen-to-mention-me.jpg"}</script>
 
-<script src="js/config.js?v=189"></script>
-<script src="js/seed.js?v=189"></script>
-<script src="js/sources.js?v=189"></script>
-<script src="js/backend.js?v=189"></script>
-<script src="js/store.js?v=189"></script>
-<script src="js/social.js?v=189"></script>
-<script src="js/render.js?v=189"></script>
-<script src="js/login.js?v=189"></script>
-<script src="js/login-page.js?v=189"></script>
-<script src="js/report.js?v=189"></script>
-<script src="js/transition.js?v=189"></script>
-<script src="js/app.js?v=189"></script>
+<script src="js/config.js?v=190"></script>
+<script src="js/seed.js?v=190"></script>
+<script src="js/sources.js?v=190"></script>
+<script src="js/backend.js?v=190"></script>
+<script src="js/store.js?v=190"></script>
+<script src="js/social.js?v=190"></script>
+<script src="js/render.js?v=190"></script>
+<script src="js/login.js?v=190"></script>
+<script src="js/login-page.js?v=190"></script>
+<script src="js/report.js?v=190"></script>
+<script src="js/transition.js?v=190"></script>
+<script src="js/app.js?v=190"></script>
 </body>
 </html>

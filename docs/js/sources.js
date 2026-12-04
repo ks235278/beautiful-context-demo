@@ -5414,5 +5414,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%AD%90%E3%83%BBF%E3%83%BB%E4%B8%8D%E4%BA%8C%E9%9B%84",
    "primary": false
   }
+ ],
+ "did-someone-happen-to-mention-me--william-shakespeare": [
+  {
+   "title": "Koji Yakusho Transforms in Teaser Trailer for Did Someone Happen to Mention Me?, Premiering October 22",
+   "site": "About Netflix",
+   "url": "https://about.netflix.com/en/news/did-someone-happen-to-mention-me-teaser",
+   "primary": true
+  },
+  {
+   "title": "俺のこと、なんか言ってた？",
+   "site": "Netflix",
+   "url": "https://www.netflix.com/jp/title/81915623",
+   "primary": true
+  }
  ]
 };

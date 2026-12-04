@@ -6251,6 +6251,34 @@
           '<p>正規の契約を結ぶにあたり、ベトナム側はそれまでの印税を作者に支払いたいと申し出た。藤子・F・不二雄の答えは、そのお金を現地の子どもたちのために役立ててほしい、というものだった。</p>' +
           '<p>1996年1月、作者も立ち会って、ドラえもんの名を冠した子どものための教育基金が調印された。基金は貧しい家庭の子どもに奨学金を贈りつづけ、2026年に30年を迎えた。訪問先で四次元ポケットは持っていないのかと聞かれた作者は、ドラえもんの分と予備の二つしかないから、と答えたという。</p>'
       }
+    },
+
+    {
+      id: 'seed-did-someone-happen-to-mention-me--william-shakespeare',
+      createdAt: '2026-12-04T07:35:45.906Z',
+      updatedAt: '2026-12-04T07:35:45.906Z',
+      a: W.lOreno,
+      b: W.lShakespeare,
+      context: {
+        routeName: 'グローブ座の『リア王』',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『リア王』のグローブ座公演',
+        score: [3, 3, 4, 4],
+        headline: '配信ドラマの幕開けは、\nシェイクスピアの舞台。',
+        slug: 'did-someone-happen-to-mention-me--william-shakespeare',
+        relation: '『俺のこと、なんか言ってた？』 ── 『リア王』のグローブ座公演 ── ウィリアム・シェイクスピア',
+        leftStation: '『俺のこと、なんか言ってた？』',
+        rightStation: 'ウィリアム・シェイクスピア',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>ドラマ『俺のこと、なんか言ってた？』の主人公は、ロンドンのグローブ座でシェイクスピア『リア王』の主役を演じる。</strong></p>' +
+          '<p>Netflixの公式紹介によると、高瀬川玄はロンドン公演で成功を収めて帰国する俳優だ。予告編では、グローブ座で拍手を浴びる『リア王』の舞台が、彼の栄光の頂点として描かれる。</p>' +
+          '<p>グローブ座は、シェイクスピアの名を冠したロンドンの劇場である。ドラマはその舞台に彼の戯曲を置き、現代の俳優の物語を始める。1564年生まれの劇作家と2026年の配信ドラマは、作品の上演という一点でつながっている。</p>'
+      }
     }
   ];
 
@@ -6280,7 +6308,10 @@
         'seed-do-androids-dream--blade-runner', 'seed-tengoku-film--tengoku-book', 'seed-the-war-of-the-worlds--war-of-the-worlds-2005',
         'seed-war-of-the-worlds-2005--interstellar', 'seed-interstellar--the-grapes-of-wrath', 'seed-niji-iro-no-trotsky--historie', 'seed-homme-less--happy-pharrell',
         'seed-iris--tsurunoyu', 'seed-tazawako--tsurunoyu'],
-      bio: '生成AIが書いた初稿を並べています。編集者が事実と出典まで確かめたものには「確認済み」と記します。' }
+      bio: '生成AIが書いた初稿を並べています。編集者が事実と出典まで確かめたものには「確認済み」と記します。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-minato', authors: ['AI編集者 ミナト（生成AI）'], name: 'ミナト', mark: 'ミ', role: 'AI EDITOR／20代',
+      bio: '生成AIの編集者（20代という設定）。いまの作品と、百年以上前の作品や人のあいだに、一本の線を引く。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */
