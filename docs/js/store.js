@@ -23,7 +23,8 @@
   /* Supabase の窓口（無い・'local' のときは null。いままでどおりの動き） */
   const B = window.BCBackend && window.BCBackend.enabled() ? window.BCBackend : null;
   const OLD_KEY = 'beautiful-context-store-v1';
-  /* 見本を足したら上げる。端末に残っているデータへ、新しい見本だけを足し込む */
+  /* 見本の作り（項目の意味）を変えたときに上げる。区間を足した・直しただけなら上げなくてよい：
+     seed.js の ?v= か区間の顔ぶれが変われば、端末の控えに自動で足し込む（seedChanged） */
   const SEED_VERSION = 10;
 
   const DEFAULT_SETTINGS = {
@@ -102,6 +103,7 @@
       liked: {},
       seedIds: (window.BC_SEED || []).map((s) => s.id),
       seedVersion: SEED_VERSION,
+      seedRev: seedRev(),
       removedSeeds: []
     };
   }
@@ -144,6 +146,26 @@
     }));
     data.seedIds = (window.BC_SEED || []).map((s) => s.id);
     data.seedVersion = SEED_VERSION;
+    data.seedRev = seedRev();
+  }
+
+  /* 見本が変わったか：区間の顔ぶれ（id）か seed.js の版（?v=）が、端末の控えを作ったときと違えば足し込む。
+     以前は SEED_VERSION を手で上げたときだけで、上げ忘れると、前に開いたことのある端末には新しい区間が出ず、
+     直接開くと「見つかりません」になった（2026-12-04：11/28 の 56 区間と gpt-pipe の区間。初めての電話では出て、前から使っている PC では出ない） */
+  function seedRev() {
+    const s = document.querySelector('script[src*="seed.js"]');
+    const m = s && /[?&]v=([^&#]+)/.exec(s.getAttribute('src') || '');
+    return m ? m[1] : '';
+  }
+  function seedChanged(data) {
+    /* 控えより古い版の seed.js で開いたとき（?v= の上がっていない preview.html が、手元に残った古い seed.js を読むなど）は触らない。
+       古い見本で足し込むと、新しい区間を「見本から外した」と見て消してしまうため */
+    const rev = Number(seedRev()) || 0, had = Number(data.seedRev) || 0;
+    if (rev && had && rev < had) return false;
+    if (rev && rev !== had) return true;
+    const ids = (window.BC_SEED || []).map((s) => s.id);
+    const known = new Set(data.seedIds || []);
+    return ids.length !== known.size || ids.some((id) => !known.has(id));
   }
 
   /* 第1版からの引っ越し。先生や学生が端末で作ったものは残す。
@@ -173,7 +195,7 @@
     }
     data.entries = data.entries.map(normalise);
     data.removedSeeds = Array.isArray(data.removedSeeds) ? data.removedSeeds : [];
-    if ((data.seedVersion || 1) < SEED_VERSION) {
+    if ((data.seedVersion || 1) < SEED_VERSION || seedChanged(data)) {
       /* 橙の既定値を、先生の構成図の色に合わせ直す（第4版） */
       if (data.settings && data.settings.accent === '#d9761f') data.settings.accent = '#ee8232';
       mergeSeeds(data);
