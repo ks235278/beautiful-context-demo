@@ -140,12 +140,19 @@ async function rpc(name, body) {
   return text ? JSON.parse(text) : null;
 }
 const finish = (id, status, result, message) => rpc('pipe_finish', { p_token: cfg.requests.token, p_id: id, p_status: status, p_result: result ?? null, p_message: String(message || '').slice(0, 4000) });
-let lastRpcError = '';
+/* エラーは同じものを一度だけ書く。つながったとき（動き始めて最初と、エラーのあと）も一行書く。
+   書かないと、直ったあとも古いエラーの行が記録の最後に残り、まだ壊れていると読まれてしまう */
+let lastRpcError = '', rpcOk = false;
 async function serveRequest() {
   const R = cfg.requests || {};
   if (!R.enabled || !R.token) return false;
   let req;
-  try { req = await rpc('pipe_claim', { p_token: R.token }); lastRpcError = ''; }
+  try {
+    req = await rpc('pipe_claim', { p_token: R.token });
+    if (lastRpcError) log('編集者の依頼：また BC につながった（上のエラーは直った）');
+    else if (!rpcOk) log('編集者の依頼：BC につながった（合言葉が通った）');
+    lastRpcError = ''; rpcOk = true;
+  }
   catch (e) { if (e.message !== lastRpcError) log(`編集者の依頼を見られません：${e.message}`); lastRpcError = e.message; return false; }
   if (!req) return false;
   const lg = loginStatus(cfg);
