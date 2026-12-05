@@ -5448,5 +5448,19 @@ window.BC_SOURCES = {
    "url": "https://www.encyclopedia-titanica.org/titanic-survivor/masabumi-hosono.html",
    "primary": false
   }
+ ],
+ "tengoku-book--harada-tomoyo": [
+  {
+   "title": "作品情報 | 天国にいちばん近い島",
+   "site": "角川シネマコレクション",
+   "url": "https://cinemakadokawa.jp/product/entry-4837.html",
+   "primary": true
+  },
+  {
+   "title": "CiNii Books 著者 - 森村, 桂",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/author/DA03231688",
+   "primary": false
+  }
  ]
 };
