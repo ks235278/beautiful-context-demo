@@ -12,14 +12,14 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>細野正文｜Beautiful Context</title>
-<meta name="description" content="細野正文（人物・1870年）。タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。 つながる作品：エンサイクロペディア・タイタニカ、細野晴臣">
+<meta name="description" content="細野正文（人物・1870年）。タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。 つながる作品：タイタニック号、エンサイクロペディア・タイタニカ、細野晴臣">
 <meta name="theme-color" content="#071a30">
 <link rel="canonical" href="https://beautifulcontext.com/w/hosono-masabumi/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://beautifulcontext.com/w/hosono-masabumi/">
 <meta property="og:site_name" content="Beautiful Context">
 <meta property="og:title" content="細野正文｜Beautiful Context">
-<meta property="og:description" content="細野正文（人物・1870年）。タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。 つながる作品：エンサイクロペディア・タイタニカ、細野晴臣">
+<meta property="og:description" content="細野正文（人物・1870年）。タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。 つながる作品：タイタニック号、エンサイクロペディア・タイタニカ、細野晴臣">
 <meta property="og:image" content="https://beautifulcontext.com/img/works/hosono-masabumi.jpg">
 <meta name="twitter:card" content="summary">
 <!-- ホーム画面から開くとき、読み込みのあいだに出る起動画面。表紙の最初の一コマ（墨の山の絵とロゴ）と同じ絵
@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=192">
-<link rel="preload" as="script" href="js/app.js?v=192">
-<link rel="manifest" href="manifest.webmanifest?v=192">
+<link rel="preload" as="script" href="js/seed.js?v=193">
+<link rel="preload" as="script" href="js/app.js?v=193">
+<link rel="manifest" href="manifest.webmanifest?v=193">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=192"></script>
-<link rel="stylesheet" href="app.css?v=192">
+<script src="js/theme.js?v=193"></script>
+<link rel="stylesheet" href="app.css?v=193">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=192">
-<link rel="stylesheet" href="fade.css?v=192">
+<link rel="stylesheet" href="ux.css?v=193">
+<link rel="stylesheet" href="fade.css?v=193">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=192">
+<link rel="stylesheet" href="ink.css?v=193">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page wpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><div class="art"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" decoding="async" fetchpriority="low"></div><a class="duo-add" href="editor.html?from=hosono-masabumi" aria-label="細野正文から、新しいつながりを創る" title="この作品から、新しいつながりを創る（ReMixIt!・編集者向け）"><span aria-hidden="true">＋</span><small>つながりを創る</small></a></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：名簿のなかに、日本人が一人。">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><div class="art"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" decoding="async" fetchpriority="low"></div><a class="duo-add" href="editor.html?from=hosono-masabumi" aria-label="細野正文から、新しいつながりを創る" title="この作品から、新しいつながりを創る（ReMixIt!・編集者向け）"><span aria-hidden="true">＋</span><small>つながりを創る</small></a></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：沈む船から届いた便箋の記録">›</button></div>
         <div class="content w-lead">
           <p class="meta">人物・1870年　CURRENT STATION</p>
           <h2>細野正文</h2>
@@ -205,11 +205,11 @@ document.addEventListener('click', function (e) {
         <section class="journey w-journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">この作品から、たどる道</p>
-          <ol class="jr"><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><b>いまここ</b><span class="jr-art"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>人物・1870</small><strong>細野正文</strong><em>鉄道院副参事（1870–1939）</em></span></span></li><li><a class="jr-row" href="c/encyclopedia-titanica--hosono-masabumi/"><i class="jr-dot"></i><b>つぎへ</b><span class="jr-art"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［二等船室の日本人］</small><strong>名簿のなかに、日本人が一人。</strong><em>エンサイクロペディア・タイタニカ ＋ 細野正文</em></span></a></li><li><a class="jr-row" href="c/rms-titanic--encyclopedia-titanica/"><i class="jr-dot"></i><b>さらに</b><span class="jr-art"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［全員にページを］</small><strong>乗っていた全員に、一人一ページ。</strong><em>タイタニック号 ＋ エンサイクロペディア・タイタニカ</em></span></a></li><li><a class="jr-row" href="c/titanic-1997--rms-titanic/"><i class="jr-dot"></i><b>その先へ</b><span class="jr-art"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［本物の船を撮る］</small><strong>冒頭の沈没船は、海の底で撮った。</strong><em>ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号</em></span></a></li></ol>
+          <ol class="jr"><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><b>いまここ</b><span class="jr-art"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>人物・1870</small><strong>細野正文</strong><em>鉄道院副参事（1870–1939）</em></span></span></li><li><a class="jr-row" href="c/rms-titanic--hosono-masabumi/"><i class="jr-dot"></i><b>つぎへ</b><span class="jr-art"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［遭難手記の航路］</small><strong>沈む船から届いた便箋の記録</strong><em>タイタニック号 ＋ 細野正文</em></span></a></li><li><a class="jr-row" href="c/titanic-1997--rms-titanic/"><i class="jr-dot"></i><b>さらに</b><span class="jr-art"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［本物の船を撮る］</small><strong>冒頭の沈没船は、海の底で撮った。</strong><em>ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号</em></span></a></li><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><b>その先へ</b><span class="jr-art"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［最後の曲］</small><strong>楽団の最後の曲は、どちらだったのか。</strong><em>ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』</em></span></a></li></ol>
         </section>
         <div class="content w-lines">
-          <p class="meta more-label">この作品から延びるつながり　2本</p>
-          <div class="ctx-cards"><button type="button" class="ctx-card is-next" data-step="1" aria-label="つぎへ：名簿のなかに、日本人が一人。：エンサイクロペディア・タイタニカ ＋ 細野正文"><span class="cc-tag">つぎへ</span><span class="cc-pics" aria-hidden="true"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［二等船室の日本人］</span><i class="rt">約35秒</i></small><b>名簿のなかに、日本人が一人。</b><em>エンサイクロペディア・タイタニカ ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></button><a class="ctx-card" href="c/hosono-masabumi--hosono-haruomi/" aria-label="祖父の便箋が、家の名を晴らした。：細野正文 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［祖父の手紙］</span><i class="rt">約30秒</i></small><b>祖父の便箋が、家の名を晴らした。</b><em>細野正文 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">この作品から延びるつながり　3本</p>
+          <div class="ctx-cards"><button type="button" class="ctx-card is-next" data-step="1" aria-label="つぎへ：沈む船から届いた便箋の記録：タイタニック号 ＋ 細野正文"><span class="cc-tag">つぎへ</span><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［遭難手記の航路］</span><i class="rt">約25秒</i></small><b>沈む船から届いた便箋の記録</b><em>タイタニック号 ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></button><a class="ctx-card" href="c/encyclopedia-titanica--hosono-masabumi/" aria-label="名簿のなかに、日本人が一人。：エンサイクロペディア・タイタニカ ＋ 細野正文"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［二等船室の日本人］</span><i class="rt">約35秒</i></small><b>名簿のなかに、日本人が一人。</b><em>エンサイクロペディア・タイタニカ ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-masabumi--hosono-haruomi/" aria-label="祖父の便箋が、家の名を晴らした。：細野正文 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［祖父の手紙］</span><i class="rt">約30秒</i></small><b>祖父の便箋が、家の名を晴らした。</b><em>細野正文 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           <p class="img-credit">画像：細野正文がタイタニック号の便箋に書いた手記（1912）／Public domain／Wikimedia Commons　<a href="https://commons.wikimedia.org/wiki/File:Masabumi_Hosono_titanic_diary.jpg" target="_blank" rel="noopener nofollow">出典</a></p>
         </div>
       </article><!--/bc-body--></div>
@@ -218,19 +218,19 @@ document.addEventListener('click', function (e) {
 <div class="edge-back" id="edgeBack" aria-hidden="true"></div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Person","name":"細野正文","description":"タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。","url":"https://beautifulcontext.com/w/hosono-masabumi/","image":"https://beautifulcontext.com/img/works/hosono-masabumi.jpg","subjectOf":[{"@type":"Article","headline":"名簿のなかに、日本人が一人。","url":"https://beautifulcontext.com/c/encyclopedia-titanica--hosono-masabumi/"},{"@type":"Article","headline":"祖父の便箋が、家の名を晴らした。","url":"https://beautifulcontext.com/c/hosono-masabumi--hosono-haruomi/"}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Person","name":"細野正文","description":"タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。","url":"https://beautifulcontext.com/w/hosono-masabumi/","image":"https://beautifulcontext.com/img/works/hosono-masabumi.jpg","subjectOf":[{"@type":"Article","headline":"沈む船から届いた便箋の記録","url":"https://beautifulcontext.com/c/rms-titanic--hosono-masabumi/"},{"@type":"Article","headline":"名簿のなかに、日本人が一人。","url":"https://beautifulcontext.com/c/encyclopedia-titanica--hosono-masabumi/"},{"@type":"Article","headline":"祖父の便箋が、家の名を晴らした。","url":"https://beautifulcontext.com/c/hosono-masabumi--hosono-haruomi/"}]}</script>
 
-<script src="js/config.js?v=192"></script>
-<script src="js/seed.js?v=192"></script>
-<script src="js/sources.js?v=192"></script>
-<script src="js/backend.js?v=192"></script>
-<script src="js/store.js?v=192"></script>
-<script src="js/social.js?v=192"></script>
-<script src="js/render.js?v=192"></script>
-<script src="js/login.js?v=192"></script>
-<script src="js/login-page.js?v=192"></script>
-<script src="js/report.js?v=192"></script>
-<script src="js/transition.js?v=192"></script>
-<script src="js/app.js?v=192"></script>
+<script src="js/config.js?v=193"></script>
+<script src="js/seed.js?v=193"></script>
+<script src="js/sources.js?v=193"></script>
+<script src="js/backend.js?v=193"></script>
+<script src="js/store.js?v=193"></script>
+<script src="js/social.js?v=193"></script>
+<script src="js/render.js?v=193"></script>
+<script src="js/login.js?v=193"></script>
+<script src="js/login-page.js?v=193"></script>
+<script src="js/report.js?v=193"></script>
+<script src="js/transition.js?v=193"></script>
+<script src="js/app.js?v=193"></script>
 </body>
 </html>

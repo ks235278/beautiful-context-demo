@@ -5428,5 +5428,25 @@ window.BC_SOURCES = {
    "url": "https://www.netflix.com/jp/title/81915623",
    "primary": true
   }
+ ],
+ "rms-titanic--hosono-masabumi": [
+  {
+   "title": "「タイタニック日本人生存者の手記」",
+   "site": "横浜みなと博物館",
+   "url": "https://www.waterfront.or.jp/portmuseum/topics/view/307",
+   "primary": true
+  },
+  {
+   "title": "1912年（明治45年）に沈没した客船「タイタニック号」には日本人が乗っていたそうですが、そのことを裏づける記録はありますか。",
+   "site": "レファレンス協同データベース（外務省外交史料館提供）",
+   "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000075599&page=ref_view",
+   "primary": true
+  },
+  {
+   "title": "Masabumi Hosono (1870–1939) : Titanic Survivor",
+   "site": "Encyclopedia Titanica",
+   "url": "https://www.encyclopedia-titanica.org/titanic-survivor/masabumi-hosono.html",
+   "primary": false
+  }
  ]
 };
