@@ -5462,5 +5462,25 @@ window.BC_SOURCES = {
    "url": "https://ci.nii.ac.jp/author/DA03231688",
    "primary": false
   }
+ ],
+ "johnny-depp--the-zero-theorem": [
+  {
+   "title": "The Zero Theorem — Production Notes",
+   "site": "Voltage Pictures／映画製作資料",
+   "url": "https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/images%2Ffiles%2F71%2F7116f9e4-d7e6-446d-8e1e-da9e2a91fa91.pdf",
+   "primary": true
+  },
+  {
+   "title": "Press Kit for Tideland",
+   "site": "Recorded Picture Company／映画プレスキット",
+   "url": "https://www.martinellifilms.com/wp-content/uploads/2013/07/tideland/tideland-presskit.pdf",
+   "primary": true
+  },
+  {
+   "title": "Terry Gilliam calculates “The Zero Theorem”",
+   "site": "CBS News",
+   "url": "https://www.cbsnews.com/news/terry-gilliam-calculates-the-zero-theorem/",
+   "primary": false
+  }
  ]
 };
