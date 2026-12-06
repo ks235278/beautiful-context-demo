@@ -5502,5 +5502,19 @@ window.BC_SOURCES = {
    "url": "https://bcjjl.org/upload/pdf/bcjjlls-19-1-43.pdf#page=11",
    "primary": false
   }
+ ],
+ "the-war-of-the-worlds--h-g-wells": [
+  {
+   "title": "Wells, H G",
+   "site": "The Encyclopedia of Science Fiction",
+   "url": "https://sf-encyclopedia.com/entry/wells_h_g",
+   "primary": false
+  },
+  {
+   "title": "The War of the Worlds first edition",
+   "site": "Google Arts & Culture（シドニー大学図書館所蔵資料）",
+   "url": "https://artsandculture.google.com/asset/the-war-of-the-worlds-first-edition-h-g-wells/AAGNjWoSGRGQhw?hl=en",
+   "primary": true
+  }
  ]
 };
