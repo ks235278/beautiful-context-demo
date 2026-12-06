@@ -5516,5 +5516,25 @@ window.BC_SOURCES = {
    "url": "https://artsandculture.google.com/asset/the-war-of-the-worlds-first-edition-h-g-wells/AAGNjWoSGRGQhw?hl=en",
    "primary": true
   }
+ ],
+ "gyoza-sakaba-kachidoki--zhou-tokyo-diary": [
+  {
+   "title": "餃子酒場 勝どき店〖公式〗",
+   "site": "ホットペッパーグルメ",
+   "url": "https://gyozasakabakachidokiten.owst.jp/",
+   "primary": true
+  },
+  {
+   "title": "周恩来が愛した中華料理店 １世紀超えた〝漢陽楼〟の昔と今",
+   "site": "日本中国友好協会本部公式サイト（日中友好新聞）",
+   "url": "https://www.jcfa-net.gr.jp/yk-shinbun/legacy/2014/141005.html",
+   "primary": true
+  },
+  {
+   "title": "周恩来が愛した獅子頭――激動の日本と中国の裏にあった笑顔の源",
+   "site": "Wedge ONLINE",
+   "url": "https://wedge.ismedia.jp/articles/-/12041?layout=b",
+   "primary": false
+  }
  ]
 };
