@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=195">
-<link rel="preload" as="script" href="js/app.js?v=195">
-<link rel="manifest" href="manifest.webmanifest?v=195">
+<link rel="preload" as="script" href="js/seed.js?v=196">
+<link rel="preload" as="script" href="js/app.js?v=196">
+<link rel="manifest" href="manifest.webmanifest?v=196">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=195"></script>
-<link rel="stylesheet" href="app.css?v=195">
+<script src="js/theme.js?v=196"></script>
+<link rel="stylesheet" href="app.css?v=196">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=195">
-<link rel="stylesheet" href="fade.css?v=195">
+<link rel="stylesheet" href="ux.css?v=196">
+<link rel="stylesheet" href="fade.css?v=196">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=195">
+<link rel="stylesheet" href="ink.css?v=196">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/romain-rolland--thomas-mann/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ロランの非難に、マンは一冊で答えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>一通の手紙が、東西の友をつくった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/happy-end--lost-in-translation/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>東京に迷う二人に、はっぴいえんどの歌。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/lost-in-translation--francis-ford-coppola/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>父と黒澤のCMが、娘の映画の設定に。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/francis-ford-coppola--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>コッポラとルーカスが、黒澤の映画を支えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/romain-rolland--thomas-mann/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ロランの非難に、マンは一冊で答えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>一通の手紙が、東西の友をつくった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/happy-end--lost-in-translation/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>東京に迷う二人に、はっぴいえんどの歌。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/happy-end--lost-in-translation/" aria-label="東京に迷う二人に、はっぴいえんどの歌。：はっぴいえんど ＋ ソフィア・コッポラ『ロスト・イン・トランスレーション』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［東京の夜の歌］</span><i class="rt">約30秒</i></small><b>東京に迷う二人に、はっぴいえんどの歌。</b><em>はっぴいえんど ＋ <span class="nb">ソフィア・コッポラ『ロスト・イン・トランスレーション』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/thomas-mann--der-zauberberg/" aria-label="受賞理由に、『魔の山』はなかった。：トーマス・マン ＋ トーマス・マン『魔の山』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［名前の出なかった傑作］</span><i class="rt">約35秒</i></small><b>受賞理由に、『魔の山』はなかった。</b><em>トーマス・マン ＋ <span class="nb">トーマス・マン『魔の山』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,6 +266,30 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
+          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
+            
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/happy-end--lost-in-translation/">
+            
+            <small>［東京の夜の歌］　事実</small>
+            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/lost-in-translation/?c=happy-end--lost-in-translation">
             <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>映画・2003年</small>
@@ -379,30 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>書籍・1936年</small>
               <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
-            
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
-            
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"一通の手紙が、東西の友をつくった。","alternativeHeadline":"一通の手紙から","about":[{"@type":"Person","name":"ラビンドラナート・タゴール","description":"ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。"},{"@type":"Person","name":"ロマン・ロラン","description":"フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:40:00.000Z","dateModified":"2026-11-28T08:40:00.000Z","inLanguage":"ja","articleBody":"ロマン・ロランとタゴールの友情は、一通の署名の依頼から始まった。1919年4月10日、スイスのヴィルヌーヴにいたロランは、タゴールに初めて手紙を書き、ロランが呼びかけていた「精神の独立宣言」への署名を求めた。第一次世界大戦が終わった翌年のことである。改まったやりとりはすぐ親しい友情に変わり、二人は1940年まで手紙と電報を交わした。1921年に初めて会い、1926年6月から7月には、タゴールがヴィルヌーヴのロランのもとに滞在している。1913年の受賞者と1915年の受賞者。アジアとヨーロッパの二人の作家が、戦争のあとの一通の手紙でつながった。","url":"https://beautifulcontext.com/c/rabindranath-tagore--romain-rolland/","citation":[{"@type":"CreativeWork","name":"Tagore's letters to French writer Romain Rolland","url":"https://www.ifcci.org.in/news/n/news/tagores-letters-to-french-writer-romain-rolland.html","publisher":{"@type":"Organization","name":"IFCCI"}},{"@type":"CreativeWork","name":"Questioning the Frontiers: Rabindranath Tagore and Romain Rolland","url":"https://sabrangindia.in/questioning-frontiers-rabindranath-tagore-and-romain-rolland/","publisher":{"@type":"Organization","name":"SabrangIndia"}},{"@type":"CreativeWork","name":"Bridging East and West","url":"https://www.india.oup.com/product/bridging-east-and-west-9780199489046","publisher":{"@type":"Organization","name":"Oxford University Press India"}}],"image":"https://beautifulcontext.com/img/works/rabindranath-tagore.jpg"}</script>
 
-<script src="js/config.js?v=195"></script>
-<script src="js/seed.js?v=195"></script>
-<script src="js/sources.js?v=195"></script>
-<script src="js/backend.js?v=195"></script>
-<script src="js/store.js?v=195"></script>
-<script src="js/social.js?v=195"></script>
-<script src="js/render.js?v=195"></script>
-<script src="js/login.js?v=195"></script>
-<script src="js/login-page.js?v=195"></script>
-<script src="js/report.js?v=195"></script>
-<script src="js/transition.js?v=195"></script>
-<script src="js/app.js?v=195"></script>
+<script src="js/config.js?v=196"></script>
+<script src="js/seed.js?v=196"></script>
+<script src="js/sources.js?v=196"></script>
+<script src="js/backend.js?v=196"></script>
+<script src="js/store.js?v=196"></script>
+<script src="js/social.js?v=196"></script>
+<script src="js/render.js?v=196"></script>
+<script src="js/login.js?v=196"></script>
+<script src="js/login-page.js?v=196"></script>
+<script src="js/report.js?v=196"></script>
+<script src="js/transition.js?v=196"></script>
+<script src="js/app.js?v=196"></script>
 </body>
 </html>

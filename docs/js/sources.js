@@ -5482,5 +5482,25 @@ window.BC_SOURCES = {
    "url": "https://www.cbsnews.com/news/terry-gilliam-calculates-the-zero-theorem/",
    "primary": false
   }
+ ],
+ "the-wind-rises--thomas-mann": [
+  {
+   "title": "ジブリ映画「風立ちぬ」を深く理解するための新潮文庫4作品",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/bunko/blog/2013/08/20.html",
+   "primary": true
+  },
+  {
+   "title": "宮崎駿監督最新作をもっと楽しもう！『風立ちぬ』徹底解剖！",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/page/A0003770",
+   "primary": false
+  },
+  {
+   "title": "宮崎駿の『風立ちぬ』への聴衆反応とストリテリング戦略",
+   "site": "BC Japanese Language and Literature",
+   "url": "https://bcjjl.org/upload/pdf/bcjjlls-19-1-43.pdf#page=11",
+   "primary": false
+  }
  ]
 };
