@@ -5550,5 +5550,19 @@ window.BC_SOURCES = {
    "url": "https://www.abc.net.au/news/2026-10-10/nobel-winner-john-galsworthy-met-joseph-conrad-at-port-adelaide/107241272",
    "primary": false
   }
+ ],
+ "parasyte--historie": [
+  {
+   "title": "岩明均",
+   "site": "アフタヌーン公式サイト（講談社）",
+   "url": "https://afternoon.kodansha.co.jp/a/iwaakihitoshi.html",
+   "primary": true
+  },
+  {
+   "title": "ヒストリエ",
+   "site": "文化庁メディア芸術祭",
+   "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/historie/index.html",
+   "primary": true
+  }
  ]
 };

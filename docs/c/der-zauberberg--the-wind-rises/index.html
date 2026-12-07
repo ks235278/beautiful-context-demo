@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=199">
-<link rel="preload" as="script" href="js/app.js?v=199">
-<link rel="manifest" href="manifest.webmanifest?v=199">
+<link rel="preload" as="script" href="js/seed.js?v=200">
+<link rel="preload" as="script" href="js/app.js?v=200">
+<link rel="manifest" href="manifest.webmanifest?v=200">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=199"></script>
-<link rel="stylesheet" href="app.css?v=199">
+<script src="js/theme.js?v=200"></script>
+<link rel="stylesheet" href="app.css?v=200">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=199">
-<link rel="stylesheet" href="fade.css?v=199">
+<link rel="stylesheet" href="ux.css?v=200">
+<link rel="stylesheet" href="fade.css?v=200">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=199">
+<link rel="stylesheet" href="ink.css?v=200">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/niji-iro-no-trotsky--historie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>どちらの民族にも、属しきれない主人公。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/niji-iro-no-trotsky.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/parasyte--historie/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>現代の寄生生物から、古代の歴史を描く。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/iwaaki-hitoshi--parasyte/" aria-label="右手に寄生した生き物が人間を問い直す。：岩明均 ＋ 岩明均『寄生獣』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［作者と代表作］</span><i class="rt">約35秒</i></small><b>右手に寄生した生き物が人間を問い直す。</b><em>岩明均 ＋ <span class="nb">岩明均『寄生獣』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/parasyte--historie/" aria-label="現代の寄生生物から、古代の歴史を描く。：岩明均『寄生獣』 ＋ 岩明均『ヒストリエ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［岩明均の二作］</span><i class="rt">約40秒</i></small><b>現代の寄生生物から、古代の歴史を描く。</b><em>岩明均『寄生獣』 ＋ <span class="nb">岩明均『ヒストリエ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,10 +266,10 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--parasyte">
-            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1960年</small>
-              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
+          <a class="fstop" href="w/historie/?c=parasyte--historie">
+            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2003年</small>
+              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -278,10 +278,22 @@ document.addEventListener('click', function (e) {
             
             <small>［古代を描く］　作者と作品</small>
             <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/historie/?c=iwaaki-hitoshi--historie">
-            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2003年</small>
-              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
+          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--historie">
+            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1960年</small>
+              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
+            
+            <small>［作者と代表作］　作者と作品</small>
+            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/parasyte/?c=iwaaki-hitoshi--parasyte">
+            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1989年</small>
+              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -391,18 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>料理</small>
               <b>ロシア「そばの実（グレーチカ）」</b><span>ロシアで粥（カーシャ）にして食べられる、そばの実。ロシア語ではグレーチカと呼ぶ。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/lorenzos-oil--adrenoleukodystrophy/">
-            
-            <small>［実話の病］　事実</small>
-            <b><span class="seg-copy">息子を救う方法を、両親は自ら探した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/adrenoleukodystrophy/?c=lorenzos-oil--adrenoleukodystrophy">
-            <span class="st-img"><img src="img/works/adrenoleukodystrophy.jpg" alt="副腎白質ジストロフィー（ALD）" data-k="adrenoleukodystrophy" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>病気</small>
-              <b>副腎白質ジストロフィー（ALD）</b><span>脳の白質と副腎が侵される遺伝性の病気。主に男の子に発症する。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"二郎が軽井沢で会ったカストルプという男。","alternativeHeadline":"軽井沢の魔の山","about":[{"@type":"Book","name":"魔の山","description":"スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。","creator":{"@type":"Person","name":"トーマス・マン"}},{"@type":"Movie","name":"風立ちぬ","description":"航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。","creator":{"@type":"Person","name":"宮崎駿"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:58:00.000Z","dateModified":"2026-11-28T10:58:00.000Z","inLanguage":"ja","articleBody":"宮崎駿『風立ちぬ』（2013年）で、堀越二郎は避暑地・軽井沢のホテルで、カストルプと呼ばれるドイツ人に出会う。トーマス・マン『魔の山』の主人公の名も、ハンス・カストルプである。『魔の山』は、スイスの高原の結核療養所で七年を過ごす青年の物語だ。映画の菜穂子もまた、結核を患っている。宮崎は療養の地・軽井沢を『魔の山』の舞台に重ねたとされる。ナチスに批判的なカストルプは、やがて国家に追われる人物として描かれる。","url":"https://beautifulcontext.com/c/der-zauberberg--the-wind-rises/","citation":[{"@type":"CreativeWork","name":"The Wind Rises","url":"https://en.wikipedia.org/wiki/The_Wind_Rises","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"The Magic Mountain","url":"https://en.wikipedia.org/wiki/The_Magic_Mountain","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/der-zauberberg.jpg"}</script>
 
-<script src="js/config.js?v=199"></script>
-<script src="js/seed.js?v=199"></script>
-<script src="js/sources.js?v=199"></script>
-<script src="js/backend.js?v=199"></script>
-<script src="js/store.js?v=199"></script>
-<script src="js/social.js?v=199"></script>
-<script src="js/render.js?v=199"></script>
-<script src="js/login.js?v=199"></script>
-<script src="js/login-page.js?v=199"></script>
-<script src="js/report.js?v=199"></script>
-<script src="js/transition.js?v=199"></script>
-<script src="js/app.js?v=199"></script>
+<script src="js/config.js?v=200"></script>
+<script src="js/seed.js?v=200"></script>
+<script src="js/sources.js?v=200"></script>
+<script src="js/backend.js?v=200"></script>
+<script src="js/store.js?v=200"></script>
+<script src="js/social.js?v=200"></script>
+<script src="js/render.js?v=200"></script>
+<script src="js/login.js?v=200"></script>
+<script src="js/login-page.js?v=200"></script>
+<script src="js/report.js?v=200"></script>
+<script src="js/transition.js?v=200"></script>
+<script src="js/app.js?v=200"></script>
 </body>
 </html>

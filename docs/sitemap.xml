@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/parasyte--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/heart-of-darkness--john-galsworthy/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--h-g-wells/</loc><lastmod>2026-12-07</lastmod></url>
@@ -114,7 +115,7 @@
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--look-back/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--look-back/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--chainsaw-man/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/chainsaw-man--parasyte/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/chainsaw-man--parasyte/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--nobody-knows/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--shoplifters/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/nobody-knows--shoplifters/</loc><lastmod>2026-12-05</lastmod></url>
@@ -132,7 +133,7 @@
   <url><loc>https://beautifulcontext.com/c/tazawako--tsurunoyu/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/iris--tazawako/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tsurunoyu--nakoikan/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/pluribus--parasyte/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/pluribus--parasyte/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--reacher/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--pluribus/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner--blade-runner-2049/</loc><lastmod>2026-11-04</lastmod></url>
@@ -143,7 +144,7 @@
   <url><loc>https://beautifulcontext.com/c/w-eugene-smith--minamata/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/w-eugene-smith--kono-sekai-no-katasumi-ni/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/iwaaki-hitoshi--parasyte/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/iwaaki-hitoshi--historie/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/iwaaki-hitoshi--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kill-your-friends--frida-sundemo/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/homme-less--happy-pharrell/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-planets--the-war-of-the-worlds/</loc><lastmod>2026-12-07</lastmod></url>
@@ -194,8 +195,10 @@
   <url><loc>https://beautifulcontext.com/c/the-outsider--k-pax/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--gundam-the-origin/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/parasyte/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/heart-of-darkness/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/john-galsworthy/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gyoza-sakaba-kachidoki/</loc><lastmod>2026-12-06</lastmod></url>
@@ -310,7 +313,6 @@
   <url><loc>https://beautifulcontext.com/w/look-back/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujimoto-tatsuki/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/chainsaw-man/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/parasyte/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/koreeda-hirokazu/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nobody-knows/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/daiyame/</loc><lastmod>2026-11-04</lastmod></url>
@@ -328,8 +330,7 @@
   <url><loc>https://beautifulcontext.com/w/brazil/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minamata/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/w-eugene-smith/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/iwaaki-hitoshi/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/historie/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/iwaaki-hitoshi/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kill-your-friends/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/frida-sundemo/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/homme-less/</loc><lastmod>2026-11-28</lastmod></url>
@@ -371,9 +372,9 @@
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
