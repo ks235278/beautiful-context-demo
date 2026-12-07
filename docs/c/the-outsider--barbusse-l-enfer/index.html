@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/crime-and-punishment--fyodor-dostoevsky/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>理屈で殺した青年を、罪の意識が追いつめる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/crime-and-punishment.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/fyodor-dostoevsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>壁の穴から、世界を覗いた男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/barbusse-l-enfer.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-outsider--h-g-wells/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>第1章の題は、ウェルズの短編から。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/h-g-wells.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-war-of-the-worlds--h-g-wells/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>火星人を描いた作者、初版の余白にも。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-war-of-the-worlds.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/h-g-wells.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-war-of-the-worlds--war-of-the-worlds-2005/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>異星人の侵略は、父と子の逃避行になる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-war-of-the-worlds.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/war-of-the-worlds-2005.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/crime-and-punishment--fyodor-dostoevsky/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>理屈で殺した青年を、罪の意識が追いつめる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/crime-and-punishment.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/fyodor-dostoevsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>壁の穴から、世界を覗いた男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/barbusse-l-enfer.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-outsider--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>英訳の題も、アウトサイダー。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/la-nausee--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>互いの小説を、書評しあった二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--vaslav-nijinsky/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>いちばん不快な記録と呼ばれた手記。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-outsider--h-g-wells/" aria-label="第1章の題は、ウェルズの短編から。：コリン・ウィルソン『アウトサイダー』 ＋ H・G・ウェルズ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/h-g-wells.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［盲人の国］</span><i class="rt">約35秒</i></small><b>第1章の題は、ウェルズの短編から。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">H・G・ウェルズ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/the-outsider--l-etranger/" aria-label="英訳の題も、アウトサイダー。：コリン・ウィルソン『アウトサイダー』 ＋ カミュ『異邦人』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［同じ英題］</span><i class="rt">約40秒</i></small><b>英訳の題も、アウトサイダー。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">カミュ『異邦人』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,78 +266,6 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/h-g-wells/?c=the-outsider--h-g-wells">
-            <span class="st-img"><img src="img/works/h-g-wells.jpg" alt="H・G・ウェルズ" data-k="h-g-wells" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1866年</small>
-              <b>H・G・ウェルズ</b><span>『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-war-of-the-worlds--h-g-wells/">
-            
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">火星人を描いた作者、初版の余白にも。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-war-of-the-worlds/?c=the-war-of-the-worlds--h-g-wells">
-            <span class="st-img"><img src="img/works/the-war-of-the-worlds.jpg" alt="H・G・ウェルズ『宇宙戦争』" data-k="the-war-of-the-worlds" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1898年</small>
-              <b>H・G・ウェルズ『宇宙戦争』</b><span>火星人がロンドン近郊に降り立ち、当時最大の植民地帝国だった英国に襲いかかる。侵略SFの古典。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-war-of-the-worlds--war-of-the-worlds-2005/">
-            
-            <small>［小説から映画へ］　事実</small>
-            <b><span class="seg-copy">異星人の侵略は、父と子の逃避行になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/war-of-the-worlds-2005/?c=the-war-of-the-worlds--war-of-the-worlds-2005">
-            <span class="st-img"><img src="img/works/war-of-the-worlds-2005.jpg" alt="スピルバーグ『宇宙戦争』" data-k="war-of-the-worlds-2005" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2005年</small>
-              <b>スピルバーグ『宇宙戦争』</b><span>ウェルズの小説を現代のアメリカに移し、別れた妻のもとで暮らす子どもたちを連れて逃げる父親をトム・クルーズが演じた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/war-of-the-worlds-2005--reacher/">
-            
-            <small>［クルーズを経由して］　ハブ</small>
-            <b><span class="seg-copy">『宇宙戦争』の主演は、リーチャーも演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/reacher/?c=war-of-the-worlds-2005--reacher">
-            <span class="st-img"><img src="img/works/reacher.jpg" alt="『リーチャー 正義のアウトロー』" data-k="reacher" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2022年</small>
-              <b>『リーチャー 正義のアウトロー』</b><span>リー・チャイルドの小説シリーズを原作にしたドラマ。元軍人のジャック・リーチャーが、各地の事件に立ち向かう。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/war-of-the-worlds-2005--interstellar/">
-            
-            <small>［スピルバーグを経由して］　ハブ</small>
-            <b><span class="seg-copy">守る父を撮った監督は、旅立つ父の企画にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=war-of-the-worlds-2005--interstellar">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-planets--the-war-of-the-worlds/">
-            
-            <small>［火星、戦争をもたらす者］　似ている</small>
-            <b><span class="seg-copy">組曲の最初の星は、戦争の神だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-planets/?c=the-planets--the-war-of-the-worlds">
-            <span class="st-img"><img src="img/works/the-planets.jpg" alt="ホルスト『惑星』" data-k="the-planets" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1918年</small>
-              <b>ホルスト『惑星』</b><span>火星・金星・水星・木星・土星・天王星・海王星の七つの楽章からなる管弦楽組曲。「木星」の旋律は、のちに英国の愛国歌「我は汝に誓う、我が祖国よ」になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--l-etranger/">
-            
-            <small>［同じ英題］　事実</small>
-            <b><span class="seg-copy">英訳の題も、アウトサイダー。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/l-etranger/?c=the-outsider--l-etranger">
             <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>書籍・1942年</small>
@@ -394,14 +322,86 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/think-different--uniqlock/">
+          <a class="seg" href="c/the-outsider--t-e-lawrence/">
             
-            <small>［時代を刻んだ広告］　似ている</small>
-            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
-            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>CM・2007年</small>
-              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
+            <small>［名前を捨てた英雄］　事実</small>
+            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
+            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1888年</small>
+              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-e-lawrence--lawrence-of-arabia/">
+            
+            <small>［本人が止めた映画］　事実</small>
+            <b><span class="seg-copy">本人が生前に、止めていた映画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lawrence-of-arabia/?c=t-e-lawrence--lawrence-of-arabia">
+            <span class="st-img"><img src="img/works/lawrence-of-arabia.jpg" alt="デヴィッド・リーン『アラビアのロレンス』" data-k="lawrence-of-arabia" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1962年</small>
+              <b>デヴィッド・リーン『アラビアのロレンス』</b><span>T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+            
+            <small>［借りた名前］　事実</small>
+            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=t-e-lawrence--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+            
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--ezra-pound/">
+            
+            <small>［石の家の冬］　事実</small>
+            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
+            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/ezra-pound--the-waste-land/">
+            
+            <small>［削った友人］　事実</small>
+            <b><span class="seg-copy">友人の赤ペンが、『荒地』を形にした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-waste-land/?c=ezra-pound--the-waste-land">
+            <span class="st-img"><img src="img/works/the-waste-land.jpg" alt="長編詩『荒地』The Waste Land" data-k="the-waste-land" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1922年</small>
+              <b>長編詩『荒地』The Waste Land</b><span>「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-s-eliot--the-waste-land/">
+            
+            <small>［詩人と作品］　作者と作品</small>
+            <b><span class="seg-copy">四月は、いちばん残酷な月。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-s-eliot/?c=t-s-eliot--the-waste-land">
+            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"壁の穴から、世界を覗いた男。","alternativeHeadline":"壁の穴から","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Book","name":"地獄","description":"パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。","creator":{"@type":"Person","name":"アンリ・バルビュス"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:52:00.000Z","dateModified":"2026-11-28T08:52:00.000Z","inLanguage":"ja","articleBody":"コリン・ウィルソンの『アウトサイダー』の第1章には、壁の穴から隣の部屋を覗く男が登場する。アンリ・バルビュスの小説『地獄』の主人公である。1908年に出た『地獄』の主人公は、パリの下宿に部屋を借りた独り身の男だ。壁に小さな穴を見つけた彼は、隣の部屋で起きる誕生や死、密会を覗き続け、やがてその穴の前から離れられなくなる。1956年、24歳のウィルソンは第1章「盲人の国」でこの小説を取り上げ、続けてウェルズやサルトルを読んでいく。社会の中に住みながら、壁一枚へだてた場所から人間を見ている男。ウィルソンがアウトサイダーと呼んだ人々の姿が、この覗き穴にすでに表れている。","url":"https://beautifulcontext.com/c/the-outsider--barbusse-l-enfer/","citation":[{"@type":"CreativeWork","name":"Works discussed in Colin Wilson’s The Outsider","url":"https://murrayewing.co.uk/outsider/index.php","publisher":{"@type":"Organization","name":"Murray Ewing"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

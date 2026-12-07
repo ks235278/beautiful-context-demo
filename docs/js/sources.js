@@ -5536,5 +5536,19 @@ window.BC_SOURCES = {
    "url": "https://wedge.ismedia.jp/articles/-/12041?layout=b",
    "primary": false
   }
+ ],
+ "heart-of-darkness--john-galsworthy": [
+  {
+   "title": "The Collected Letters of Joseph Conrad",
+   "site": "Cambridge University Press",
+   "url": "https://assets.cambridge.org/052156/1957/sample/0521561957ws.pdf#page=20",
+   "primary": true
+  },
+  {
+   "title": "Literary giants Joseph Conrad and John Galsworthy owed their friendship to Port Adelaide",
+   "site": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-10-10/nobel-winner-john-galsworthy-met-joseph-conrad-at-port-adelaide/107241272",
+   "primary": false
+  }
  ]
 };

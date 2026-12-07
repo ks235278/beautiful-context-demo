@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>イェイツが頼み、そして断った戯曲。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/george-bernard-shaw--bob-dylan/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ノーベル賞とオスカー、両方を持つ二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -274,134 +274,134 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
             
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
             
-            <small>［二つの賞］　ハブ</small>
-            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
-            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1941年</small>
-              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/elmer-gantry--nobel-literature-laureates/">
+          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
             
-            <small>［1930年の受賞］　ハブ</small>
-            <b><span class="seg-copy">伝道者を皮肉る作家は、アメリカ初の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/elmer-gantry/?c=elmer-gantry--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/elmer-gantry.jpg" alt="映画「エルマー・ガントリー」" data-k="elmer-gantry" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1960年</small>
-              <b>映画「エルマー・ガントリー」</b><span>シンクレア・ルイスの小説をもとに、口のうまい男が信仰復興運動の伝道者として成り上がっていく姿を描いた映画。</span></span>
+            <small>［作者と代表作］　作者と作品</small>
+            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--parasyte">
+            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1960年</small>
+              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/elmer-gantry--anti-intellectualism-in-american-life/">
+          <a class="seg" href="c/iwaaki-hitoshi--historie/">
             
-            <small>［信仰復興運動］　似ている</small>
-            <b><span class="seg-copy">熱狂させる伝道者を、映画も歴史書も描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anti-intellectualism-in-american-life/?c=elmer-gantry--anti-intellectualism-in-american-life">
-            <span class="st-img"><img src="img/works/anti-intellectualism-in-american-life.jpg" alt="アメリカの反知性主義" data-k="anti-intellectualism-in-american-life" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1963年</small>
-              <b>アメリカの反知性主義</b><span>アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。</span></span>
+            <small>［古代を描く］　作者と作品</small>
+            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/historie/?c=iwaaki-hitoshi--historie">
+            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2003年</small>
+              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/anti-intellectualism--anti-intellectualism-in-american-life/">
+          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
             
-            <small>［言葉と本］　事実</small>
-            <b><span class="seg-copy">ひとつの言葉を、一冊の本が論じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anti-intellectualism/?c=anti-intellectualism--anti-intellectualism-in-american-life">
-            <span class="st-img"><img src="img/works/anti-intellectualism.jpg" alt="反知性主義" data-k="anti-intellectualism" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>言葉</small>
-              <b>反知性主義</b><span>知性や知識人への反発・不信を表す言葉。ホーフスタッター『アメリカの反知性主義』（1963）は、この言葉をテーマにアメリカ社会の歴史を論じた。</span></span>
+            <small>［二つの民族のあいだで］　似ている</small>
+            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
+            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1990年</small>
+              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/anti-intellectualism-in-american-life--richard-hofstadter/">
-            
-            <small>［著者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ピュリッツァー賞を二度受けた歴史家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/richard-hofstadter/?c=anti-intellectualism-in-american-life--richard-hofstadter">
-            <span class="st-img"><img src="img/works/richard-hofstadter.jpg" alt="リチャード・ホーフスタッター" data-k="richard-hofstadter" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>リチャード・ホーフスタッター</b><span>アメリカの歴史家。コロンビア大学で教え、『アメリカの反知性主義』などで二度ピュリッツァー賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/la-nausee--nobel-literature-laureates/">
-            
-            <small>［辞退した作家］　事実</small>
-            <b><span class="seg-copy">『嘔吐』の作家は、ノーベル賞を断った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/la-nausee/?c=la-nausee--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1938年</small>
-              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--la-nausee/">
-            
-            <small>［吐き気］　事実</small>
-            <b><span class="seg-copy">世界がただ在ることに、吐き気がした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--la-nausee">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--colin-wilson/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
             
             <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">24歳の作家は、図書館で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/colin-wilson/?c=the-outsider--colin-wilson">
-            <span class="st-img"><img src="img/works/colin-wilson.jpg" alt="コリン・ウィルソン" data-k="colin-wilson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1931年</small>
-              <b>コリン・ウィルソン</b><span>英国の作家・評論家。『アウトサイダー』でデビューし、犯罪やオカルトまで、幅広い主題を書いた。</span></span>
+            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
+            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--k-pax/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
             
-            <small>［外から来た者］　似ている</small>
-            <b><span class="seg-copy">彼は、遠い星から来たと言う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/k-pax/?c=the-outsider--k-pax">
-            <span class="st-img"><img src="img/works/k-pax.jpg" alt="『光の旅人 K-PAX』" data-k="k-pax" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2001年</small>
-              <b>『光の旅人 K-PAX』</b><span>「K-PAX という星から来た」と語る男プロートと、彼を診る精神科医の物語。ケヴィン・スペイシーとジェフ・ブリッジスが演じた。</span></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
+            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2001年</small>
+              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
+            
+            <small>［争奪戦の新人バンド］　事実</small>
+            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
+            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽</small>
+              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tengoku-film--tengoku-book/">
+            
+            <small>［原作から映画へ］　事実</small>
+            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
+            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1966年</small>
+              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--fyodor-dostoevsky/">
+          <a class="seg" href="c/tengoku-book--rebellion-ordre-et-morale/">
             
-            <small>［アウトサイダーの系譜］　事実</small>
-            <b><span class="seg-copy">着想の日の回想に、ラスコーリニコフの名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fyodor-dostoevsky/?c=the-outsider--fyodor-dostoevsky">
-            <span class="st-img"><img src="img/works/fyodor-dostoevsky.jpg" alt="ドストエフスキー" data-k="fyodor-dostoevsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ドストエフスキー</b><span>ロシアの作家。『罪と罰』『カラマーゾフの兄弟』などで、人間の内面と信仰を深く描いた。</span></span>
+            <small>［天国の島の裏側］　ハブ</small>
+            <b><span class="seg-copy">天国にいちばん近い島は人質事件の島でもある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rebellion-ordre-et-morale/?c=tengoku-book--rebellion-ordre-et-morale">
+            <span class="st-img"><img src="img/works/rebellion-ordre-et-morale.jpg" alt="映画『裏切りの戦場 葬られた誓い』" data-k="rebellion-ordre-et-morale" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2011年</small>
+              <b>映画『裏切りの戦場 葬られた誓い』</b><span>1988年、フランス領ニューカレドニアのウベア島で起きた人質事件を、交渉にあたった国家憲兵隊の特殊部隊の隊長の視点から描いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/tengoku-book--harada-tomoyo/">
+            
+            <small>［原作から映画へ］　ハブ</small>
+            <b><span class="seg-copy">小説の島へ、原田知世が旅立つ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/harada-tomoyo/?c=tengoku-book--harada-tomoyo">
+            <span class="st-img"><img src="img/works/harada-tomoyo.jpg" alt="原田知世" data-k="harada-tomoyo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1967年</small>
+              <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"帝国の詩の裏側を、ビルマの警官が書いた。","alternativeHeadline":"帝国の内側","about":[{"@type":"CreativeWork","name":"キップリング「白人の責務」","description":"1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。","creator":{"@type":"Person","name":"ラドヤード・キップリング"}},{"@type":"Book","name":"象を撃つ","description":"英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。","creator":{"@type":"Person","name":"ジョージ・オーウェル"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:53:00.000Z","dateModified":"2026-11-28T10:53:00.000Z","inLanguage":"ja","articleBody":"キップリングは1899年、詩「白人の責務」で、植民地を治めることを白人の重い務めとうたった。ジョージ・オーウェルは1920年代、英領ビルマで警察官をしていた。その経験から書いたとされる『象を撃つ』（1936年）で、語り手は見物する群衆の期待に押され、撃ちたくない象を撃つ。白人が暴君になるとき、失うのは自分自身の自由だ、と作中にある。のちにオーウェルはエリオットが編んだキップリングの詩選を論じ、キップリングを好戦的な帝国主義者と呼んだ。そのうえで、なぜその詩が今も生き残るのかを問いつづけた。","url":"https://beautifulcontext.com/c/the-white-mans-burden--shooting-an-elephant/","citation":[{"@type":"CreativeWork","name":"Shooting an Elephant","url":"https://en.wikipedia.org/wiki/Shooting_an_Elephant","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Rudyard Kipling（George Orwell）","url":"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/rudyard-kipling/","publisher":{"@type":"Organization","name":"The Orwell Foundation"}}],"image":"https://beautifulcontext.com/img/works/the-white-mans-burden.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/lumumba--heart-of-darkness/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>植民地の奥地と、独立の叫び。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>作家は自分で、コンゴ川を遡っていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/john-galsworthy--joseph-conrad/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>船の一等航海士は、まだ作家ではなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/george-bernard-shaw--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>同じ劇場から、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/t-e-lawrence--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>アラビアのロレンスは、ショーを名乗った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/lumumba--heart-of-darkness/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>植民地の奥地と、独立の叫び。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>作家は自分で、コンゴ川を遡っていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/john-galsworthy--joseph-conrad/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>船の一等航海士は、まだ作家ではなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/heart-of-darkness--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>船上の出会いが友情と文学を結ぶ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/heart-of-darkness--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>コンゴの川は、ベトナムの川になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/john-galsworthy--joseph-conrad/" aria-label="船の一等航海士は、まだ作家ではなかった。：ジョン・ゴールズワージー ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トレンズ号の航海士］</span><i class="rt">約30秒</i></small><b>船の一等航海士は、まだ作家ではなかった。</b><em>ジョン・ゴールズワージー ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-hollow-men--heart-of-darkness/" aria-label="詩の冒頭に、小説の一行がある。：『うつろな人々』The Hollow Men ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［題辞］</span><i class="rt">約20秒</i></small><b>詩の冒頭に、小説の一行がある。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/lumumba--heart-of-darkness/" aria-label="植民地の奥地と、独立の叫び。：ラウル・ペック『ルムンバの叫び』 ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［コンゴという土地］</span><i class="rt">約30秒</i></small><b>植民地の奥地と、独立の叫び。</b><em>ラウル・ペック『ルムンバの叫び』 ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/heart-of-darkness--john-galsworthy/" aria-label="船上の出会いが友情と文学を結ぶ：ジョセフ・コンラッド『闇の奥』 ＋ ジョン・ゴールズワージー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トーレンス号の縁］</span><i class="rt">約40秒</i></small><b>船上の出会いが友情と文学を結ぶ</b><em>ジョセフ・コンラッド『闇の奥』 ＋ <span class="nb">ジョン・ゴールズワージー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/john-galsworthy--joseph-conrad/" aria-label="船の一等航海士は、まだ作家ではなかった。：ジョン・ゴールズワージー ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トレンズ号の航海士］</span><i class="rt">約30秒</i></small><b>船の一等航海士は、まだ作家ではなかった。</b><em>ジョン・ゴールズワージー ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-hollow-men--heart-of-darkness/" aria-label="詩の冒頭に、小説の一行がある。：『うつろな人々』The Hollow Men ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［題辞］</span><i class="rt">約20秒</i></small><b>詩の冒頭に、小説の一行がある。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -274,134 +274,134 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+          <a class="seg" href="c/heart-of-darkness--john-galsworthy/">
             
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［トーレンス号の縁］　事実</small>
+            <b><span class="seg-copy">船上の出会いが友情と文学を結ぶ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/heart-of-darkness/?c=heart-of-darkness--john-galsworthy">
+            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1899年</small>
+              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+          <a class="seg" href="c/heart-of-darkness--apocalypse-now/">
             
-            <small>［借りた名前］　事実</small>
-            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=t-e-lawrence--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+            <small>［川を遡る物語］　事実</small>
+            <b><span class="seg-copy">コンゴの川は、ベトナムの川になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=heart-of-darkness--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
+          <a class="seg" href="c/shoplifters--apocalypse-now/">
             
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+            <small>［パルム・ドールの系譜］　ハブ</small>
+            <b><span class="seg-copy">ジャングルの奥の戦争と東京の片隅の家族。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=shoplifters--apocalypse-now">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--tanaka-isson/">
+          <a class="seg" href="c/koreeda-hirokazu--shoplifters/">
             
-            <small>［中央から離れて］　似ている</small>
-            <b><span class="seg-copy">画壇の外で、描き続けた画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tanaka-isson/?c=the-outsider--tanaka-isson">
-            <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1908年</small>
-              <b>田中一村</b><span>50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。</span></span>
+            <small>［家族とは何か］　作者と作品</small>
+            <b><span class="seg-copy">日本映画が21年ぶりにパルム・ドールを得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/koreeda-hirokazu/?c=koreeda-hirokazu--shoplifters">
+            <span class="st-img"><img src="img/works/koreeda-hirokazu.jpg" alt="是枝裕和" data-k="koreeda-hirokazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>是枝裕和</b><span>テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/tanaka-isson--kusamakura/">
+          <a class="seg" href="c/koreeda-hirokazu--nobody-knows/">
             
-            <small>［世を離れて描く］　似ている</small>
-            <b><span class="seg-copy">小説の画工を、生きたかのような画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kusamakura/?c=tanaka-isson--kusamakura">
-            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1906年</small>
-              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
+            <small>［見過ごされた子どもたち］　作者と作品</small>
+            <b><span class="seg-copy">14歳が、カンヌで最年少の男優賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobody-knows/?c=koreeda-hirokazu--nobody-knows">
+            <span class="st-img"><img src="img/works/nobody-knows.jpg" alt="是枝裕和『誰も知らない』" data-k="nobody-knows" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2004年</small>
+              <b>是枝裕和『誰も知らない』</b><span>母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/glenn-gould--kusamakura/">
+          <a class="seg" href="c/nobody-knows--shoplifters/">
             
-            <small>［非人情という共通言語］　事実</small>
-            <b><span class="seg-copy">枕元にあった二冊は、聖書と『草枕』だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/glenn-gould/?c=glenn-gould--kusamakura">
-            <span class="st-img"><img src="img/gould.jpg" alt="グレン・グールド" data-k="glenn-gould" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1932年</small>
-              <b>グレン・グールド</b><span>バッハ演奏で知られ、クラシック音楽における「演奏とは何か」という考え方そのものを変えた20世紀を代表するピアニスト。</span></span>
+            <small>［誰にも見えない家］　似ている</small>
+            <b><span class="seg-copy">社会の外側で、子どもたちは暮らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=nobody-knows--shoplifters">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/glenn-gould--goldberg-variations/">
+          <a class="seg" href="c/hosono-haruomi--shoplifters/">
             
-            <small>［デビューと再録音］　事実</small>
-            <b><span class="seg-copy">デビュー盤と同じ曲を、死の前年に録り直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/goldberg-variations/?c=glenn-gould--goldberg-variations">
-            <span class="st-img"><img src="img/works/goldberg-variations.jpg" alt="バッハ『ゴールドベルク変奏曲』" data-k="goldberg-variations" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1741年</small>
-              <b>バッハ『ゴールドベルク変奏曲』</b><span>アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。</span></span>
+            <small>［家族の音］　事実</small>
+            <b><span class="seg-copy">万引き家族の音楽は、細野晴臣だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--shoplifters">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/goldberg-variations--brad-mehldau/">
+          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
-            <small>［バッハを経由して］　ハブ</small>
-            <b><span class="seg-copy">ゴールドベルクの主題にジャズ奏者が応えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/brad-mehldau/?c=goldberg-variations--brad-mehldau">
-            <span class="st-img"><img src="img/works/brad-mehldau.jpg" alt="ブラッド・メルドー" data-k="brad-mehldau" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1970年</small>
-              <b>ブラッド・メルドー</b><span>アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。</span></span>
+            <small>［祖父の手紙］　事実</small>
+            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kusamakura--natsume-soseki/">
+          <a class="seg" href="c/rms-titanic--hosono-masabumi/">
             
-            <small>［旅が生んだ『草枕』］　作者と作品</small>
-            <b><span class="seg-copy">「非人情」の小説には、漱石の芸術論が表れた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/natsume-soseki/?c=kusamakura--natsume-soseki">
-            <span class="st-img"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1867年</small>
-              <b>夏目漱石</b><span>『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。</span></span>
+            <small>［遭難手記の航路］　事実</small>
+            <b><span class="seg-copy">沈む船から届いた便箋の記録</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-masabumi">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/natsume-soseki--zhou-tokyo-diary/">
+          <a class="seg" href="c/titanic-1997--rms-titanic/">
             
-            <small>［異国の都の記録］　似ている</small>
-            <b><span class="seg-copy">漱石はロンドンで、周恩来は東京で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-tokyo-diary/?c=natsume-soseki--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1918年</small>
-              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+            <small>［本物の船を撮る］　事実</small>
+            <b><span class="seg-copy">冒頭の沈没船は、海の底で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--rms-titanic">
+            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1997年</small>
+              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--zhou-tokyo-diary/">
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
             
-            <small>［若き日の東京］　事実</small>
-            <b><span class="seg-copy">百年前の留学生は、神田の街を歩いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kanyoro/?c=kanyoro--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店・1911年</small>
-              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"作家は自分で、コンゴ川を遡っていた。","alternativeHeadline":"船乗りが見た川","about":[{"@type":"Person","name":"ジョセフ・コンラッド","description":"ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。"},{"@type":"Book","name":"闇の奥","description":"象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。","creator":{"@type":"Person","name":"ジョセフ・コンラッド"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T05:00:00.000Z","dateModified":"2026-09-15T05:00:00.000Z","inLanguage":"ja","articleBody":"小説の背後には、作者自身の旅がある。船乗りだったコンラッドは1890年、ベルギーの会社に雇われてコンゴに渡り、川を遡る蒸気船に乗った。そこで見たものと、体を壊して帰ってきた経験が、のちの『闇の奥』の土台になった。語り手マーロウの旅は、作者の旅と重なりながら、一人の人間が文明の外側で壊れていく姿へと深まっていく。","url":"https://beautifulcontext.com/c/joseph-conrad--heart-of-darkness/","citation":[{"@type":"CreativeWork","name":"『闇の奥』 ジョゼフ・コンラッド、高見浩／訳 | 新潮社","url":"https://www.shinchosha.co.jp/book/240241/","publisher":{"@type":"Organization","name":"新潮社"}},{"@type":"CreativeWork","name":"Joseph Conrad - Wikipedia","url":"https://en.wikipedia.org/wiki/Joseph_Conrad","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"ジョゼフ・コンラッド - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%82%BC%E3%83%95%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%A9%E3%83%83%E3%83%89","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"The life and deaths of Joseph Conrad","url":"https://engelsbergideas.com/?p=11107","publisher":{"@type":"Organization","name":"Engelsberg Ideas"}}],"image":"https://beautifulcontext.com/img/works/joseph-conrad.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

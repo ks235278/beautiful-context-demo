@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -346,62 +346,62 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+          <a class="seg" href="c/heart-of-darkness--john-galsworthy/">
             
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［トーレンス号の縁］　事実</small>
+            <b><span class="seg-copy">船上の出会いが友情と文学を結ぶ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/heart-of-darkness/?c=heart-of-darkness--john-galsworthy">
+            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1899年</small>
+              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+          <a class="seg" href="c/heart-of-darkness--apocalypse-now/">
             
-            <small>［借りた名前］　事実</small>
-            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=t-e-lawrence--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+            <small>［川を遡る物語］　事実</small>
+            <b><span class="seg-copy">コンゴの川は、ベトナムの川になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=heart-of-darkness--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
+          <a class="seg" href="c/shoplifters--apocalypse-now/">
             
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+            <small>［パルム・ドールの系譜］　ハブ</small>
+            <b><span class="seg-copy">ジャングルの奥の戦争と東京の片隅の家族。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shoplifters/?c=shoplifters--apocalypse-now">
+            <span class="st-img"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2018年</small>
+              <b>是枝裕和『万引き家族』</b><span>万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--tanaka-isson/">
+          <a class="seg" href="c/koreeda-hirokazu--shoplifters/">
             
-            <small>［中央から離れて］　似ている</small>
-            <b><span class="seg-copy">画壇の外で、描き続けた画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tanaka-isson/?c=the-outsider--tanaka-isson">
-            <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1908年</small>
-              <b>田中一村</b><span>50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。</span></span>
+            <small>［家族とは何か］　作者と作品</small>
+            <b><span class="seg-copy">日本映画が21年ぶりにパルム・ドールを得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/koreeda-hirokazu/?c=koreeda-hirokazu--shoplifters">
+            <span class="st-img"><img src="img/works/koreeda-hirokazu.jpg" alt="是枝裕和" data-k="koreeda-hirokazu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>是枝裕和</b><span>テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/tanaka-isson--kusamakura/">
+          <a class="seg" href="c/koreeda-hirokazu--nobody-knows/">
             
-            <small>［世を離れて描く］　似ている</small>
-            <b><span class="seg-copy">小説の画工を、生きたかのような画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/kusamakura/?c=tanaka-isson--kusamakura">
-            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1906年</small>
-              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
+            <small>［見過ごされた子どもたち］　作者と作品</small>
+            <b><span class="seg-copy">14歳が、カンヌで最年少の男優賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobody-knows/?c=koreeda-hirokazu--nobody-knows">
+            <span class="st-img"><img src="img/works/nobody-knows.jpg" alt="是枝裕和『誰も知らない』" data-k="nobody-knows" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2004年</small>
+              <b>是枝裕和『誰も知らない』</b><span>母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"デップがいた企画ギリアムが撮った未来","alternativeHeadline":"幻の再会","about":[{"@type":"Person","name":"ジョニー・デップ","description":"アメリカの俳優。ティム・バートン監督作に数多く出演し、テリー・ギリアムの作品にも出演した。『MINAMATA』では主演とともに製作にも加わった。"},{"@type":"Movie","name":"ゼロの未来","description":"巨大企業の管理のもとで、「ゼロの定理」の証明に取り組まされる孤独なプログラマーを描いた映画。主演はクリストフ・ヴァルツ。","creator":{"@type":"Person","name":"テリー・ギリアム監督"}}],"author":{"@type":"Person","name":"AI編集者 ゲン（生成AI）"},"datePublished":"2026-12-06T00:00:54.755Z","dateModified":"2026-12-06T00:00:54.755Z","inLanguage":"ja","articleBody":"ジョニー・デップは、テリー・ギリアムの『ゼロの未来』に先立ち、別のギリアム映画で主演する予定だった。その作品は、ミゲル・デ・セルバンテスの小説をもとにした『ドン・キホーテを殺した男』である。2000年に撮影が始まったが、制作は初週のうちに深刻な問題に直面して中断したと、ギリアム作品のプレス資料は記している。ギリアムは2012年、撮影地をブカレストに定めて『ゼロの未来』を再始動させた。こちらの主演はクリストフ・ヴァルツで、デップは出演していない。ひとりの監督を介して、完成に至らなかった企画と、後に完成した映画がつながる。","url":"https://beautifulcontext.com/c/johnny-depp--the-zero-theorem/","citation":[{"@type":"CreativeWork","name":"The Zero Theorem — Production Notes","url":"https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/images%2Ffiles%2F71%2F7116f9e4-d7e6-446d-8e1e-da9e2a91fa91.pdf","publisher":{"@type":"Organization","name":"Voltage Pictures／映画製作資料"}},{"@type":"CreativeWork","name":"Press Kit for Tideland","url":"https://www.martinellifilms.com/wp-content/uploads/2013/07/tideland/tideland-presskit.pdf","publisher":{"@type":"Organization","name":"Recorded Picture Company／映画プレスキット"}},{"@type":"CreativeWork","name":"Terry Gilliam calculates “The Zero Theorem”","url":"https://www.cbsnews.com/news/terry-gilliam-calculates-the-zero-theorem/","publisher":{"@type":"Organization","name":"CBS News"}}],"image":"https://beautifulcontext.com/img/works/johnny-depp.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

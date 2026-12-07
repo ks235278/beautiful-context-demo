@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -205,7 +205,7 @@ document.addEventListener('click', function (e) {
         <section class="journey w-journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">この作品から、たどる道</p>
-          <ol class="jr"><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><b>いまここ</b><span class="jr-art"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>書籍・1936</small><strong>ジョージ・オーウェル『象を撃つ』</strong><em>ジョージ・オーウェル</em></span></span></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><b>つぎへ</b><span class="jr-art"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［帝国の内側］</small><strong>帝国の詩の裏側を、ビルマの警官が書いた。</strong><em>キップリング「白人の責務」 ＋ ジョージ・オーウェル『象を撃つ』</em></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><b>さらに</b><span class="jr-art"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［アジアで育つ］</small><strong>アジアで育った、二人の受賞者。</strong><em>ラドヤード・キップリング ＋ パール・S・バック</em></span></a></li><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><b>その先へ</b><span class="jr-art"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［断られた戯曲］</small><strong>イェイツが頼み、そして断った戯曲。</strong><em>W・B・イェイツ ＋ ジョージ・バーナード・ショー</em></span></a></li></ol>
+          <ol class="jr"><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><b>いまここ</b><span class="jr-art"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>書籍・1936</small><strong>ジョージ・オーウェル『象を撃つ』</strong><em>ジョージ・オーウェル</em></span></span></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><b>つぎへ</b><span class="jr-art"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［帝国の内側］</small><strong>帝国の詩の裏側を、ビルマの警官が書いた。</strong><em>キップリング「白人の責務」 ＋ ジョージ・オーウェル『象を撃つ』</em></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><b>さらに</b><span class="jr-art"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［アジアで育つ］</small><strong>アジアで育った、二人の受賞者。</strong><em>ラドヤード・キップリング ＋ パール・S・バック</em></span></a></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><b>その先へ</b><span class="jr-art"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span><span class="jr-t"><small>［名前の出なかった傑作］</small><strong>受賞理由に、『魔の山』はなかった。</strong><em>トーマス・マン ＋ トーマス・マン『魔の山』</em></span></a></li></ol>
         </section>
         <div class="content w-lines">
           <p class="meta more-label">この作品から延びるつながり　3本</p>
@@ -220,17 +220,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Book","name":"象を撃つ","description":"英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。","creator":{"@type":"Person","name":"ジョージ・オーウェル"},"url":"https://beautifulcontext.com/w/shooting-an-elephant/","image":"https://beautifulcontext.com/img/works/shooting-an-elephant.jpg","subjectOf":[{"@type":"Article","headline":"帝国の詩の裏側を、ビルマの警官が書いた。","url":"https://beautifulcontext.com/c/the-white-mans-burden--shooting-an-elephant/"},{"@type":"Article","headline":"『象を撃つ』の作者は、後に監視国家を書いた。","url":"https://beautifulcontext.com/c/shooting-an-elephant--nineteen-eighty-four/"},{"@type":"Article","headline":"植民地を統べる者の心の奥。","url":"https://beautifulcontext.com/c/shooting-an-elephant--heart-of-darkness/"}]}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

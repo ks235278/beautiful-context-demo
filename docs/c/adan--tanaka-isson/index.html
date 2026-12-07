@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/iris--tsurunoyu/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>主役二人の温泉デートは秋田の湯宿で撮られた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iris.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>アダンの海辺は、一村の「閻魔大王への土産」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/adan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/t-e-lawrence--lawrence-of-arabia/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>本人が生前に、止めていた映画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lawrence-of-arabia.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/iris--tsurunoyu/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>主役二人の温泉デートは秋田の湯宿で撮られた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iris.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>アダンの海辺は、一村の「閻魔大王への土産」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/adan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/t-e-lawrence--lawrence-of-arabia/" aria-label="本人が生前に、止めていた映画。：T・E・ロレンス ＋ デヴィッド・リーン『アラビアのロレンス』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lawrence-of-arabia.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本人が止めた映画］</span><i class="rt">約40秒</i></small><b>本人が生前に、止めていた映画。</b><em>T・E・ロレンス ＋ <span class="nb">デヴィッド・リーン『アラビアのロレンス』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/rudyard-kipling--the-white-mans-burden/" aria-label="英国の詩人が、米国に呼びかけた。：ラドヤード・キップリング ＋ キップリング「白人の責務」"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［米国への呼びかけ］</span><i class="rt">約30秒</i></small><b>英国の詩人が、米国に呼びかけた。</b><em>ラドヤード・キップリング ＋ <span class="nb">キップリング「白人の責務」</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,10 +266,58 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/lawrence-of-arabia/?c=t-e-lawrence--lawrence-of-arabia">
-            <span class="st-img"><img src="img/works/lawrence-of-arabia.jpg" alt="デヴィッド・リーン『アラビアのロレンス』" data-k="lawrence-of-arabia" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1962年</small>
-              <b>デヴィッド・リーン『アラビアのロレンス』</b><span>T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。</span></span>
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
+            
+            <small>［帝国の内側］　ハブ</small>
+            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
+            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1936年</small>
+              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
+            
+            <small>［アジアで育つ］　似ている</small>
+            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
+            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1892年</small>
+              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
+            
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
+            
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>書籍・1966年</small>
               <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tengoku-book--rebellion-ordre-et-morale/">
-            
-            <small>［天国の島の裏側］　ハブ</small>
-            <b><span class="seg-copy">天国にいちばん近い島は人質事件の島でもある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rebellion-ordre-et-morale/?c=tengoku-book--rebellion-ordre-et-morale">
-            <span class="st-img"><img src="img/works/rebellion-ordre-et-morale.jpg" alt="映画『裏切りの戦場 葬られた誓い』" data-k="rebellion-ordre-et-morale" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2011年</small>
-              <b>映画『裏切りの戦場 葬られた誓い』</b><span>1988年、フランス領ニューカレドニアのウベア島で起きた人質事件を、交渉にあたった国家憲兵隊の特殊部隊の隊長の視点から描いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tengoku-book--harada-tomoyo/">
-            
-            <small>［原作から映画へ］　ハブ</small>
-            <b><span class="seg-copy">小説の島へ、原田知世が旅立つ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/harada-tomoyo/?c=tengoku-book--harada-tomoyo">
-            <span class="st-img"><img src="img/works/harada-tomoyo.jpg" alt="原田知世" data-k="harada-tomoyo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1967年</small>
-              <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tengoku-film--harada-tomoyo/">
-            
-            <small>［主演］　作者と作品</small>
-            <b><span class="seg-copy">亡き父の言葉を頼りに、少女は南の島へ向かう。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-film/?c=tengoku-film--harada-tomoyo">
-            <span class="st-img"><img src="img/works/tengoku-film.jpg" alt="大林宣彦『天国にいちばん近い島』" data-k="tengoku-film" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1984年</small>
-              <b>大林宣彦『天国にいちばん近い島』</b><span>亡き父から聞いた「天国にいちばん近い島」を探して、ニューカレドニアへ旅立つ少女の物語。主演は原田知世。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/sobagome-jiru--grechka/">
-            
-            <small>［そばの実］　ハブ</small>
-            <b><span class="seg-copy">麺にしないそばを、祖谷もロシアも食べる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/grechka/?c=sobagome-jiru--grechka">
-            <span class="st-img"><img src="img/works/grechka.jpg" alt="ロシア「そばの実（グレーチカ）」" data-k="grechka" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>料理</small>
-              <b>ロシア「そばの実（グレーチカ）」</b><span>ロシアで粥（カーシャ）にして食べられる、そばの実。ロシア語ではグレーチカと呼ぶ。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"アダンの海辺は、一村の「閻魔大王への土産」。","alternativeHeadline":"奄美の海辺","about":[{"@type":"CreativeWork","name":"アダン","description":"奄美や沖縄の海辺に生えるタコノキ科の木。パイナップルに似た実をつける。田中一村が「アダンの海辺」に描いた。","creator":{"@type":"Person","name":"奄美・沖縄の海辺の木"}},{"@type":"Person","name":"田中一村","description":"50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T04:20:00.000Z","dateModified":"2026-09-15T04:20:00.000Z","inLanguage":"ja","articleBody":"奄美の海辺の木が、一枚の絵の主役になった。アダンは、奄美や沖縄などの海辺に生えるタコノキ科の木で、パイナップルに似た実をつける。50歳で奄美大島へ移り住んだ田中一村は、1969年の「アダンの海辺」で、この木を画面の正面に据え、浜辺の砂礫まで描き込んだ。一村は手紙にこの絵を「閻魔大王への土産」と記し、生涯手放さなかったという。ありふれた海辺の木が、画家のまなざしによって、最高傑作の一つとされる絵の主役になった。","url":"https://beautifulcontext.com/c/adan--tanaka-isson/","citation":[{"@type":"CreativeWork","name":"田中一村「アダンの海辺」公開のお知らせ｜お知らせ｜岡田美術館","url":"https://www.okada-museum.com/information/archives/33.html","publisher":{"@type":"Organization","name":"岡田美術館"}},{"@type":"CreativeWork","name":"亜熱帯を描いた日本画家・田中一村を見るならいま。国内外4つの展覧会をチェック","url":"https://bijutsutecho.com/magazine/insight/18228","publisher":{"@type":"Organization","name":"美術手帖"}},{"@type":"CreativeWork","name":"「田中一村展 奄美の光 魂の絵画」（東京都美術館）開幕レポート。「不屈の情熱の軌跡」をたどる","url":"https://bijutsutecho.com/magazine/news/report/29549?page=4","publisher":{"@type":"Organization","name":"美術手帖"}},{"@type":"CreativeWork","name":"アダンとは？ 意味や使い方 - コトバンク","url":"https://kotobank.jp/word/アダン-24","publisher":{"@type":"Organization","name":"コトバンク（百科事典マイペディア）"}},{"@type":"CreativeWork","name":"アダン","url":"https://ja.wikipedia.org/wiki/アダン","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/adan.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=198">
-<link rel="preload" as="script" href="js/app.js?v=198">
-<link rel="manifest" href="manifest.webmanifest?v=198">
+<link rel="preload" as="script" href="js/seed.js?v=199">
+<link rel="preload" as="script" href="js/app.js?v=199">
+<link rel="manifest" href="manifest.webmanifest?v=199">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=198"></script>
-<link rel="stylesheet" href="app.css?v=198">
+<script src="js/theme.js?v=199"></script>
+<link rel="stylesheet" href="app.css?v=199">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=198">
-<link rel="stylesheet" href="fade.css?v=198">
+<link rel="stylesheet" href="ux.css?v=199">
+<link rel="stylesheet" href="fade.css?v=199">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=198">
+<link rel="stylesheet" href="ink.css?v=199">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コッポラ『地獄の黙示録』の作品ページへ"><div class="art"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="フランシス・フォード・コッポラの作品ページへ"><div class="art"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：コッポラ『地獄の黙示録』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コッポラ『地獄の黙示録』の作品ページへ"><div class="art"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="フランシス・フォード・コッポラの作品ページへ"><div class="art"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：フランシス・フォード・コッポラ">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/francis-ford-coppola--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>コッポラとルーカスが、黒澤の映画を支えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>映画の撮影そのものが、地獄の行軍になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-hollow-men--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ジャングルの奥で、カーツ大佐が詩を読む。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/t-s-eliot--henri-bergson/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>若いエリオットは、ベルクソンを聴いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/henri-bergson--marcel-proust/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ベルクソンの結婚式に、若いプルーストがいた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/the-hollow-men--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ジャングルの奥で、カーツ大佐が詩を読む。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>映画の撮影そのものが、地獄の行軍になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/francis-ford-coppola--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>コッポラとルーカスが、黒澤の映画を支えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/lost-in-translation--francis-ford-coppola/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>父と黒澤のCMが、娘の映画の設定に。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/happy-end--lost-in-translation/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>東京に迷う二人に、はっぴいえんどの歌。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-hollow-men--apocalypse-now/" aria-label="ジャングルの奥で、カーツ大佐が詩を読む。：『うつろな人々』The Hollow Men ＋ コッポラ『地獄の黙示録』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カーツ大佐の朗読］</span><i class="rt">約25秒</i></small><b>ジャングルの奥で、カーツ大佐が詩を読む。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">コッポラ『地獄の黙示録』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/francis-ford-coppola--high-and-low/" aria-label="コッポラとルーカスが、黒澤の映画を支えた。：フランシス・フォード・コッポラ ＋ 黒澤明『天国と地獄』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［黒澤明を経由して］</span><i class="rt">約35秒</i></small><b>コッポラとルーカスが、黒澤の映画を支えた。</b><em>フランシス・フォード・コッポラ ＋ <span class="nb">黒澤明『天国と地獄』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,10 +266,34 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/the-hollow-men/?c=the-hollow-men--apocalypse-now">
-            <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1925年</small>
-              <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
+            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1963年</small>
+              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/lost-in-translation--francis-ford-coppola/">
+            
+            <small>［ウイスキーの広告］　事実</small>
+            <b><span class="seg-copy">父と黒澤のCMが、娘の映画の設定に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lost-in-translation/?c=lost-in-translation--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2003年</small>
+              <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/happy-end--lost-in-translation/">
+            
+            <small>［東京の夜の歌］　事実</small>
+            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=happy-end--lost-in-translation">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -310,50 +334,26 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
             
-            <small>［米国への呼びかけ］　作者と作品</small>
-            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
-            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1899年</small>
-              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
             
-            <small>［帝国の内側］　ハブ</small>
-            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
-            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1936年</small>
-              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
-            
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
-            
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -370,38 +370,38 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/elmer-gantry--nobel-literature-laureates/">
+          <a class="seg" href="c/kusamakura--nakoikan/">
             
-            <small>［1930年の受賞］　ハブ</small>
-            <b><span class="seg-copy">伝道者を皮肉る作家は、アメリカ初の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/elmer-gantry/?c=elmer-gantry--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/elmer-gantry.jpg" alt="映画「エルマー・ガントリー」" data-k="elmer-gantry" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1960年</small>
-              <b>映画「エルマー・ガントリー」</b><span>シンクレア・ルイスの小説をもとに、口のうまい男が信仰復興運動の伝道者として成り上がっていく姿を描いた映画。</span></span>
+            <small>［小説の舞台を訪ねる］　事実</small>
+            <b><span class="seg-copy">「那古井」は、地図の上にもあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nakoikan/?c=kusamakura--nakoikan">
+            <span class="st-img"><img src="img/nakoikan.jpg" alt="小天温泉『那古井館』" data-k="nakoikan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿・1868年</small>
+              <b>小天温泉『那古井館』</b><span>明治元年創業を掲げる、熊本・小天温泉の宿。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/elmer-gantry--anti-intellectualism-in-american-life/">
+          <a class="seg" href="c/tsurunoyu--nakoikan/">
             
-            <small>［信仰復興運動］　似ている</small>
-            <b><span class="seg-copy">熱狂させる伝道者を、映画も歴史書も描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anti-intellectualism-in-american-life/?c=elmer-gantry--anti-intellectualism-in-american-life">
-            <span class="st-img"><img src="img/works/anti-intellectualism-in-american-life.jpg" alt="アメリカの反知性主義" data-k="anti-intellectualism-in-american-life" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1963年</small>
-              <b>アメリカの反知性主義</b><span>アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。</span></span>
+            <small>［湯宿と物語］　似ている</small>
+            <b><span class="seg-copy">小説に描かれた湯と、山奥に守られた湯。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tsurunoyu/?c=tsurunoyu--nakoikan">
+            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿</small>
+              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/anti-intellectualism--anti-intellectualism-in-american-life/">
+          <a class="seg" href="c/tazawako--tsurunoyu/">
             
-            <small>［言葉と本］　事実</small>
-            <b><span class="seg-copy">ひとつの言葉を、一冊の本が論じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anti-intellectualism/?c=anti-intellectualism--anti-intellectualism-in-american-life">
-            <span class="st-img"><img src="img/works/anti-intellectualism.jpg" alt="反知性主義" data-k="anti-intellectualism" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>言葉</small>
-              <b>反知性主義</b><span>知性や知識人への反発・不信を表す言葉。ホーフスタッター『アメリカの反知性主義』（1963）は、この言葉をテーマにアメリカ社会の歴史を論じた。</span></span>
+            <small>［仙北の湖と秘湯］　ハブ</small>
+            <b><span class="seg-copy">日本一深い湖から、山の奥の湯宿へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tazawako/?c=tazawako--tsurunoyu">
+            <span class="st-img"><img src="img/works/tazawako.jpg" alt="田沢湖" data-k="tazawako" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>場所</small>
+              <b>田沢湖</b><span>秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"映画の撮影そのものが、地獄の行軍になった。","alternativeHeadline":"監督も奥地へ","about":[{"@type":"Movie","name":"地獄の黙示録","description":"ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。","creator":{"@type":"Person","name":"フランシス・フォード・コッポラ監督"}},{"@type":"Person","name":"フランシス・フォード・コッポラ","description":"『ゴッドファーザー』『地獄の黙示録』の映画監督。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T04:40:00.000Z","dateModified":"2026-09-15T04:40:00.000Z","inLanguage":"ja","articleBody":"作品の裏に、もう一つの物語がある。コッポラはフィリピンで『地獄の黙示録』を撮影した。台風でセットが壊れ、主演のマーティン・シーンが撮影中に心臓発作で倒れ、撮影は予定を大きく超えて続いた。その混乱は、妻エレノア・コッポラが現場で撮った映像をもとにしたドキュメンタリー『ハート・オブ・ダークネス コッポラの黙示録』（1991）に残されている。題名の Hearts of Darkness は、『地獄の黙示録』が着想を得たコンラッドの小説『闇の奥』（Heart of Darkness）に由来する。","url":"https://beautifulcontext.com/c/apocalypse-now--francis-ford-coppola/","citation":[{"@type":"CreativeWork","name":"Hearts of darkness: a filmmaker's apocalypse","url":"https://www.acmi.net.au/works/85025--hearts-of-darkness-a-filmmakers-apocalypse/","publisher":{"@type":"Organization","name":"ACMI（オーストラリア映像センター、メルボルン）"}},{"@type":"CreativeWork","name":"地獄の黙示録","url":"https://ja.wikipedia.org/wiki/地獄の黙示録","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Apocalypse Now","url":"https://en.wikipedia.org/wiki/Apocalypse_Now","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Hearts of Darkness: A Filmmaker's Apocalypse","url":"https://en.wikipedia.org/wiki/Hearts_of_Darkness:_A_Filmmaker%27s_Apocalypse","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"ハート・オブ・ダークネス コッポラの黙示録","url":"https://eiga.com/movie/47735/","publisher":{"@type":"Organization","name":"映画.com"}}],"image":"https://beautifulcontext.com/img/works/apocalypse-now.jpg"}</script>
 
-<script src="js/config.js?v=198"></script>
-<script src="js/seed.js?v=198"></script>
-<script src="js/sources.js?v=198"></script>
-<script src="js/backend.js?v=198"></script>
-<script src="js/store.js?v=198"></script>
-<script src="js/social.js?v=198"></script>
-<script src="js/render.js?v=198"></script>
-<script src="js/login.js?v=198"></script>
-<script src="js/login-page.js?v=198"></script>
-<script src="js/report.js?v=198"></script>
-<script src="js/transition.js?v=198"></script>
-<script src="js/app.js?v=198"></script>
+<script src="js/config.js?v=199"></script>
+<script src="js/seed.js?v=199"></script>
+<script src="js/sources.js?v=199"></script>
+<script src="js/backend.js?v=199"></script>
+<script src="js/store.js?v=199"></script>
+<script src="js/social.js?v=199"></script>
+<script src="js/render.js?v=199"></script>
+<script src="js/login.js?v=199"></script>
+<script src="js/login-page.js?v=199"></script>
+<script src="js/report.js?v=199"></script>
+<script src="js/transition.js?v=199"></script>
+<script src="js/app.js?v=199"></script>
 </body>
 </html>
