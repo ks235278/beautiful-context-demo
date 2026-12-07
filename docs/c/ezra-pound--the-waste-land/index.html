@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=200">
-<link rel="preload" as="script" href="js/app.js?v=200">
-<link rel="manifest" href="manifest.webmanifest?v=200">
+<link rel="preload" as="script" href="js/seed.js?v=201">
+<link rel="preload" as="script" href="js/app.js?v=201">
+<link rel="manifest" href="manifest.webmanifest?v=201">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=200"></script>
-<link rel="stylesheet" href="app.css?v=200">
+<script src="js/theme.js?v=201"></script>
+<link rel="stylesheet" href="app.css?v=201">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=200">
-<link rel="stylesheet" href="fade.css?v=200">
+<link rel="stylesheet" href="ux.css?v=201">
+<link rel="stylesheet" href="fade.css?v=201">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=200">
+<link rel="stylesheet" href="ink.css?v=201">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -310,6 +310,54 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
+          <a class="seg" href="c/heart-of-darkness--john-galsworthy/">
+            
+            <small>［トーレンス号の縁］　事実</small>
+            <b><span class="seg-copy">船上の出会いが友情と文学を結ぶ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=heart-of-darkness--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
+            
+            <small>［トレンズ号の航海士］　事実</small>
+            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1857年</small>
+              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+            
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
+            
+            <small>［二つの賞］　ハブ</small>
+            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
+            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1941年</small>
+              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
           <a class="seg" href="c/the-hollow-men--apocalypse-now/">
             
             <small>［カーツ大佐の朗読］　事実</small>
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>映画・2003年</small>
               <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/happy-end--lost-in-translation/">
-            
-            <small>［東京の夜の歌］　事実</small>
-            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/happy-end/?c=happy-end--lost-in-translation">
-            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1969年</small>
-              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/t-s-eliot--henri-bergson/">
-            
-            <small>［パリの聴講生］　事実</small>
-            <b><span class="seg-copy">若いエリオットは、ベルクソンを聴いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/henri-bergson/?c=t-s-eliot--henri-bergson">
-            <span class="st-img"><img src="img/works/henri-bergson.jpg" alt="アンリ・ベルクソン" data-k="henri-bergson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1859年</small>
-              <b>アンリ・ベルクソン</b><span>時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/henri-bergson--marcel-proust/">
-            
-            <small>［結婚式の付添人］　事実</small>
-            <b><span class="seg-copy">ベルクソンの結婚式に、若いプルーストがいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/marcel-proust/?c=henri-bergson--marcel-proust">
-            <span class="st-img"><img src="img/works/marcel-proust.jpg" alt="マルセル・プルースト" data-k="marcel-proust" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1871年</small>
-              <b>マルセル・プルースト</b><span>長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/anatole-france--marcel-proust/">
-            
-            <small>［最初の本の序文］　事実</small>
-            <b><span class="seg-copy">最初の本の序文は、アナトール・フランス。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anatole-france/?c=anatole-france--marcel-proust">
-            <span class="st-img"><img src="img/works/anatole-france.jpg" alt="アナトール・フランス" data-k="anatole-france" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1844年</small>
-              <b>アナトール・フランス</b><span>書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"友人の赤ペンが、『荒地』を形にした。","alternativeHeadline":"削った友人","about":[{"@type":"Person","name":"エズラ・パウンド","description":"アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。"},{"@type":"CreativeWork","name":"荒地","description":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:20:00.000Z","dateModified":"2026-09-30T06:20:00.000Z","inLanguage":"ja","articleBody":"『荒地』は、もっと長い詩だった。エリオットは『荒地』の草稿を、友人の詩人エズラ・パウンドに見せた。パウンドは大胆に手を入れ、詩はおよそ半分の長さになった。1925年の再刊で、エリオットはこの詩をパウンドに捧げ、「より優れた匠」（il miglior fabbro）という献辞を添えた。ダンテ『神曲』煉獄篇に由来する言葉だ。一篇の詩の後ろには、もう一人の詩人の手がある。","url":"https://beautifulcontext.com/c/ezra-pound--the-waste-land/","citation":[{"@type":"CreativeWork","name":"The Waste Land by T. S. Eliot","url":"https://poets.org/poem/waste-land","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Waste Land","url":"https://en.wikipedia.org/wiki/The_Waste_Land","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Ezra Pound","url":"https://en.wikipedia.org/wiki/Ezra_Pound","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/ezra-pound.jpg"}</script>
 
-<script src="js/config.js?v=200"></script>
-<script src="js/seed.js?v=200"></script>
-<script src="js/sources.js?v=200"></script>
-<script src="js/backend.js?v=200"></script>
-<script src="js/store.js?v=200"></script>
-<script src="js/social.js?v=200"></script>
-<script src="js/render.js?v=200"></script>
-<script src="js/login.js?v=200"></script>
-<script src="js/login-page.js?v=200"></script>
-<script src="js/report.js?v=200"></script>
-<script src="js/transition.js?v=200"></script>
-<script src="js/app.js?v=200"></script>
+<script src="js/config.js?v=201"></script>
+<script src="js/seed.js?v=201"></script>
+<script src="js/sources.js?v=201"></script>
+<script src="js/backend.js?v=201"></script>
+<script src="js/store.js?v=201"></script>
+<script src="js/social.js?v=201"></script>
+<script src="js/render.js?v=201"></script>
+<script src="js/login.js?v=201"></script>
+<script src="js/login-page.js?v=201"></script>
+<script src="js/report.js?v=201"></script>
+<script src="js/transition.js?v=201"></script>
+<script src="js/app.js?v=201"></script>
 </body>
 </html>

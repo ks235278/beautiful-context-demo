@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=200">
-<link rel="preload" as="script" href="js/app.js?v=200">
-<link rel="manifest" href="manifest.webmanifest?v=200">
+<link rel="preload" as="script" href="js/seed.js?v=201">
+<link rel="preload" as="script" href="js/app.js?v=201">
+<link rel="manifest" href="manifest.webmanifest?v=201">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=200"></script>
-<link rel="stylesheet" href="app.css?v=200">
+<script src="js/theme.js?v=201"></script>
+<link rel="stylesheet" href="app.css?v=201">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=200">
-<link rel="stylesheet" href="fade.css?v=200">
+<link rel="stylesheet" href="ux.css?v=201">
+<link rel="stylesheet" href="fade.css?v=201">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=200">
+<link rel="stylesheet" href="ink.css?v=201">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/t-s-eliot--the-hollow-men/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>詩の冒頭に、小説の一行がある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-hollow-men--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ジャングルの奥で、カーツ大佐が詩を読む。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/apocalypse-now--francis-ford-coppola/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>映画の撮影そのものが、地獄の行軍になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/francis-ford-coppola--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>コッポラとルーカスが、黒澤の映画を支えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/t-s-eliot--the-hollow-men/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>詩の冒頭に、小説の一行がある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/heart-of-darkness--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>船上の出会いが友情と文学を結ぶ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/john-galsworthy--joseph-conrad/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>船の一等航海士は、まだ作家ではなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/george-bernard-shaw--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>同じ劇場から、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-hollow-men--apocalypse-now/" aria-label="ジャングルの奥で、カーツ大佐が詩を読む。：『うつろな人々』The Hollow Men ＋ コッポラ『地獄の黙示録』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カーツ大佐の朗読］</span><i class="rt">約25秒</i></small><b>ジャングルの奥で、カーツ大佐が詩を読む。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">コッポラ『地獄の黙示録』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/heart-of-darkness--john-galsworthy/" aria-label="船上の出会いが友情と文学を結ぶ：ジョセフ・コンラッド『闇の奥』 ＋ ジョン・ゴールズワージー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トーレンス号の縁］</span><i class="rt">約40秒</i></small><b>船上の出会いが友情と文学を結ぶ</b><em>ジョセフ・コンラッド『闇の奥』 ＋ <span class="nb">ジョン・ゴールズワージー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,6 +266,54 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
+          <a class="fstop" href="w/john-galsworthy/?c=heart-of-darkness--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
+            
+            <small>［トレンズ号の航海士］　事実</small>
+            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1857年</small>
+              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+            
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
+            
+            <small>［二つの賞］　ハブ</small>
+            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
+            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1941年</small>
+              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+            
+            <small>［カーツ大佐の朗読］　事実</small>
+            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/apocalypse-now/?c=the-hollow-men--apocalypse-now">
             <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>映画・1979年</small>
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1844年</small>
               <b>アナトール・フランス</b><span>書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
-            
-            <small>［序文を書いた詩人］　事実</small>
-            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
-            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1861年</small>
-              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
-            
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1867年</small>
-              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
-            
-            <small>［二つの賞］　ハブ</small>
-            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
-            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1941年</small>
-              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kusamakura--nakoikan/">
-            
-            <small>［小説の舞台を訪ねる］　事実</small>
-            <b><span class="seg-copy">「那古井」は、地図の上にもあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nakoikan/?c=kusamakura--nakoikan">
-            <span class="st-img"><img src="img/nakoikan.jpg" alt="小天温泉『那古井館』" data-k="nakoikan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>宿・1868年</small>
-              <b>小天温泉『那古井館』</b><span>明治元年創業を掲げる、熊本・小天温泉の宿。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"詩の冒頭に、小説の一行がある。","alternativeHeadline":"題辞","about":[{"@type":"CreativeWork","name":"うつろな人々","description":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。","creator":{"@type":"Person","name":"T・S・エリオット"}},{"@type":"Book","name":"闇の奥","description":"象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。","creator":{"@type":"Person","name":"ジョセフ・コンラッド"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:50:00.000Z","dateModified":"2026-09-30T05:50:00.000Z","inLanguage":"ja","articleBody":"同じ「カーツ」が、小説から詩へ、そして映画へ渡っていく。エリオットは『うつろな人々』の冒頭に、「Mistah Kurtz—he dead（カーツの旦那—死んだよ）」という一行を掲げた。コンラッド『闇の奥』で、カーツの死を告げる言葉だ。『闇の奥』は『地獄の黙示録』の下敷きになった小説でもある。小説、詩、映画が、カーツという一人の人物でつながっている。","url":"https://beautifulcontext.com/c/the-hollow-men--heart-of-darkness/","citation":[{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikisource.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikisource"}},{"@type":"CreativeWork","name":"Heart of Darkness","url":"https://www.gutenberg.org/files/219/219-h/219-h.htm","publisher":{"@type":"Organization","name":"Project Gutenberg"}},{"@type":"CreativeWork","name":"Heart of Darkness","url":"https://en.wikipedia.org/wiki/Heart_of_Darkness","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Apocalypse Now","url":"https://en.wikipedia.org/wiki/Apocalypse_Now","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/the-hollow-men.jpg"}</script>
 
-<script src="js/config.js?v=200"></script>
-<script src="js/seed.js?v=200"></script>
-<script src="js/sources.js?v=200"></script>
-<script src="js/backend.js?v=200"></script>
-<script src="js/store.js?v=200"></script>
-<script src="js/social.js?v=200"></script>
-<script src="js/render.js?v=200"></script>
-<script src="js/login.js?v=200"></script>
-<script src="js/login-page.js?v=200"></script>
-<script src="js/report.js?v=200"></script>
-<script src="js/transition.js?v=200"></script>
-<script src="js/app.js?v=200"></script>
+<script src="js/config.js?v=201"></script>
+<script src="js/seed.js?v=201"></script>
+<script src="js/sources.js?v=201"></script>
+<script src="js/backend.js?v=201"></script>
+<script src="js/store.js?v=201"></script>
+<script src="js/social.js?v=201"></script>
+<script src="js/render.js?v=201"></script>
+<script src="js/login.js?v=201"></script>
+<script src="js/login-page.js?v=201"></script>
+<script src="js/report.js?v=201"></script>
+<script src="js/transition.js?v=201"></script>
+<script src="js/app.js?v=201"></script>
 </body>
 </html>

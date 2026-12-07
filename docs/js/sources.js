@@ -5564,5 +5564,25 @@ window.BC_SOURCES = {
    "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/historie/index.html",
    "primary": true
   }
+ ],
+ "lumumba--joseph-conrad": [
+  {
+   "title": "LUMUMBA: Background",
+   "site": "Zeitgeist Films",
+   "url": "https://zeitgeistfilms.com/userFiles/uploads/films/5/presskit.pdf#page=5",
+   "primary": true
+  },
+  {
+   "title": "Lumumba",
+   "site": "International Film Festival Rotterdam",
+   "url": "https://iffr.com/en/iffr/2018/films/lumumba",
+   "primary": false
+  },
+  {
+   "title": "Raoul Peck’s Lumumba: History or Hagiography",
+   "site": "University of the Witwatersrand seminar paper",
+   "url": "https://phambo.wiser.org.za/files/seminars/Moore2006.pdf#page=15",
+   "primary": false
+  }
  ]
 };
