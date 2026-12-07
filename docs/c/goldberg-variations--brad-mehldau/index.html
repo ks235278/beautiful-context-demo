@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=201">
-<link rel="preload" as="script" href="js/app.js?v=201">
-<link rel="manifest" href="manifest.webmanifest?v=201">
+<link rel="preload" as="script" href="js/seed.js?v=202">
+<link rel="preload" as="script" href="js/app.js?v=202">
+<link rel="manifest" href="manifest.webmanifest?v=202">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=201"></script>
-<link rel="stylesheet" href="app.css?v=201">
+<script src="js/theme.js?v=202"></script>
+<link rel="stylesheet" href="app.css?v=202">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=201">
-<link rel="stylesheet" href="fade.css?v=201">
+<link rel="stylesheet" href="ux.css?v=202">
+<link rel="stylesheet" href="fade.css?v=202">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=201">
+<link rel="stylesheet" href="ink.css?v=202">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -298,26 +298,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+          <a class="seg" href="c/kanyoro--zhou-enlai/">
             
-            <small>［勝鬨と留学生］　ハブ</small>
-            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
-            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
-            
-            <small>［神田の食卓］　ハブ</small>
-            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-tokyo-diary/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1918年</small>
-              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+            <small>［日記に残る店］　事実</small>
+            <b><span class="seg-copy">留学生の日記に、店の名が刻まれた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-enlai/?c=kanyoro--zhou-enlai">
+            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1898年</small>
+              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -326,10 +314,46 @@ document.addEventListener('click', function (e) {
             
             <small>［書き手と日記］　作者と作品</small>
             <b><span class="seg-copy">のちの総理は、十九歳で東京にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-enlai/?c=zhou-enlai--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1898年</small>
-              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=zhou-enlai--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
+            
+            <small>［神田の食卓］　ハブ</small>
+            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+            
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--nurungji/">
+            
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -370,18 +394,6 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--nurungji/">
-            
-            <small>［東京の中の隣国］　似ている</small>
-            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
-            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/minakata-kumagusu--natsume-soseki/">
             
             <small>［ロンドンの入れ違い］　事実</small>
@@ -390,18 +402,6 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/minakata-kumagusu.jpg" alt="南方熊楠" data-k="minakata-kumagusu" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1867年</small>
               <b>南方熊楠</b><span>和歌山生まれの博物学者。粘菌の研究で知られ、若い頃はロンドンの大英博物館に通って学んだ。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/minakata-kumagusu--minakata-mandala/">
-            
-            <small>［書き手と図］　作者と作品</small>
-            <b><span class="seg-copy">世界のつながりを、一枚の図に描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minakata-mandala/?c=minakata-kumagusu--minakata-mandala">
-            <span class="st-img"><img src="img/works/minakata-mandala.jpg" alt="南方曼荼羅" data-k="minakata-mandala" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>思想・1903年</small>
-              <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ゴールドベルクの主題にジャズ奏者が応えた。","alternativeHeadline":"バッハを経由して","about":[{"@type":"MusicRecording","name":"ゴールドベルク変奏曲","description":"アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。","creator":{"@type":"Person","name":"ヨハン・ゼバスティアン・バッハ"}},{"@type":"MusicRecording","name":"ブラッド・メルドー","description":"アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。","creator":{"@type":"Person","name":"ジャズ・ピアニスト"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T08:40:00.000Z","dateModified":"2026-09-15T08:40:00.000Z","inLanguage":"ja","articleBody":"ハブはバッハ。ジャズのピアニストが、バッハの曲に自作の曲で応えた。ブラッド・メルドーは2018年のアルバム『After Bach』で、バッハの『平均律クラヴィーア曲集』から前奏曲とフーガを弾き、そのあとに、その曲に触発されて自分で書いた曲を続けて並べた。ライナーを書いたティモ・アンドレスは、このアルバムを、バッハとメルドーが鍵盤奏者・即興演奏家・作曲家として共有する地平を見渡すものだと記している。2024年の『After Bach II』には、メルドーが作曲した「Variations on Bach’s Goldberg Theme」が収められている。アリア風の曲と6つの変奏からなる全7曲で、第4変奏は「Breakbeat」、第5変奏は「Jazz」と題されている。ゴールドベルクの主題は、約280年を経て、ジャズのピアニストの手でもう一度変奏された。","url":"https://beautifulcontext.com/c/goldberg-variations--brad-mehldau/","citation":[{"@type":"CreativeWork","name":"After Bach","url":"https://nonesuch.com/albums/after-bach","publisher":{"@type":"Organization","name":"Nonesuch Records"}},{"@type":"CreativeWork","name":"After Bach II","url":"https://nonesuch.com/albums/after-bach-ii","publisher":{"@type":"Organization","name":"Nonesuch Records"}},{"@type":"CreativeWork","name":"Goldberg Variations","url":"https://en.wikipedia.org/wiki/Goldberg_Variations","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/goldberg-variations.jpg"}</script>
 
-<script src="js/config.js?v=201"></script>
-<script src="js/seed.js?v=201"></script>
-<script src="js/sources.js?v=201"></script>
-<script src="js/backend.js?v=201"></script>
-<script src="js/store.js?v=201"></script>
-<script src="js/social.js?v=201"></script>
-<script src="js/render.js?v=201"></script>
-<script src="js/login.js?v=201"></script>
-<script src="js/login-page.js?v=201"></script>
-<script src="js/report.js?v=201"></script>
-<script src="js/transition.js?v=201"></script>
-<script src="js/app.js?v=201"></script>
+<script src="js/config.js?v=202"></script>
+<script src="js/seed.js?v=202"></script>
+<script src="js/sources.js?v=202"></script>
+<script src="js/backend.js?v=202"></script>
+<script src="js/store.js?v=202"></script>
+<script src="js/social.js?v=202"></script>
+<script src="js/render.js?v=202"></script>
+<script src="js/login.js?v=202"></script>
+<script src="js/login-page.js?v=202"></script>
+<script src="js/report.js?v=202"></script>
+<script src="js/transition.js?v=202"></script>
+<script src="js/app.js?v=202"></script>
 </body>
 </html>

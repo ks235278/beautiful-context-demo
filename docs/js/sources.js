@@ -5584,5 +5584,25 @@ window.BC_SOURCES = {
    "url": "https://phambo.wiser.org.za/files/seminars/Moore2006.pdf#page=15",
    "primary": false
   }
+ ],
+ "kanyoro--zhou-enlai": [
+  {
+   "title": "周恩来が愛した中華料理店 １世紀超えた〝漢陽楼〟の昔と今",
+   "site": "日本中国友好協会（日中友好新聞）",
+   "url": "https://www.jcfa-net.gr.jp/yk-shinbun/legacy/2014/141005.html",
+   "primary": true
+  },
+  {
+   "title": "周恩来が愛した獅子頭――激動の日本と中国の裏にあった笑顔の源",
+   "site": "Wedge ONLINE",
+   "url": "https://wedge.ismedia.jp/articles/-/12041?layout=b",
+   "primary": false
+  },
+  {
+   "title": "周恩来との縁・漢陽楼ギャラリー",
+   "site": "中国名菜 漢陽楼",
+   "url": "https://kanyoro.com/zhou-enlai.html",
+   "primary": true
+  }
  ]
 };

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=201">
-<link rel="preload" as="script" href="js/app.js?v=201">
-<link rel="manifest" href="manifest.webmanifest?v=201">
+<link rel="preload" as="script" href="js/seed.js?v=202">
+<link rel="preload" as="script" href="js/app.js?v=202">
+<link rel="manifest" href="manifest.webmanifest?v=202">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=201"></script>
-<link rel="stylesheet" href="app.css?v=201">
+<script src="js/theme.js?v=202"></script>
+<link rel="stylesheet" href="app.css?v=202">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=201">
-<link rel="stylesheet" href="fade.css?v=201">
+<link rel="stylesheet" href="ux.css?v=202">
+<link rel="stylesheet" href="fade.css?v=202">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=201">
+<link rel="stylesheet" href="ink.css?v=202">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -334,26 +334,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+          <a class="seg" href="c/kanyoro--zhou-enlai/">
             
-            <small>［勝鬨と留学生］　ハブ</small>
-            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
-            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
-            
-            <small>［神田の食卓］　ハブ</small>
-            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-tokyo-diary/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1918年</small>
-              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+            <small>［日記に残る店］　事実</small>
+            <b><span class="seg-copy">留学生の日記に、店の名が刻まれた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-enlai/?c=kanyoro--zhou-enlai">
+            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1898年</small>
+              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -362,10 +350,46 @@ document.addEventListener('click', function (e) {
             
             <small>［書き手と日記］　作者と作品</small>
             <b><span class="seg-copy">のちの総理は、十九歳で東京にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-enlai/?c=zhou-enlai--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1898年</small>
-              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=zhou-enlai--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
+            
+            <small>［神田の食卓］　ハブ</small>
+            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+            
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--nurungji/">
+            
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -378,30 +402,6 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/daiyame.jpg" alt="芋焼酎『だいやめ DAIYAME』" data-k="daiyame" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>酒</small>
               <b>芋焼酎『だいやめ DAIYAME』</b><span>鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/daiyame--domaine-tetta/">
-            
-            <small>［名前が語る産地］　似ている</small>
-            <b><span class="seg-copy">焼酎の名は晩酌の言葉、ワイナリーの名は地名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/domaine-tetta/?c=daiyame--domaine-tetta">
-            <span class="st-img"><img src="img/works/domaine-tetta.jpg" alt="ドメーヌ・テッタ" data-k="domaine-tetta" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ワイナリー</small>
-              <b>ドメーヌ・テッタ</b><span>岡山県新見市哲多町でぶどうを育て、ワインを造るワイナリー。名前は土地の名から。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/daiyame--tanqueray-no-ten/">
-            
-            <small>［香りで選ぶ蒸留酒］　似ている</small>
-            <b><span class="seg-copy">ライチのような芋焼酎と生の柑橘のジン。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tanqueray-no-ten/?c=daiyame--tanqueray-no-ten">
-            <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>酒</small>
-              <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"小説の画工を、生きたかのような画家。","alternativeHeadline":"世を離れて描く","about":[{"@type":"Person","name":"田中一村","description":"50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。"},{"@type":"Book","name":"草枕","description":"「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。","creator":{"@type":"Person","name":"夏目漱石"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T08:00:00.000Z","dateModified":"2026-09-15T08:00:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。事実のつながりではない。『草枕』の画工は、人の世のわずらわしさから離れ、世界を絵として眺めたいと願って山の温泉場へ旅をする。田中一村は50歳で奄美大島に移り住み、紬工場の染色工として働きながら、亜熱帯の植物と鳥を描き続けた。中央の画壇と一線を画し、ひとり描くことを選んだ生き方は、小説の画工の願いを現実に生きたようにも見える。二人を結ぶのは史実ではなく、「世を離れて描く」という態度そのものである。","url":"https://beautifulcontext.com/c/tanaka-isson--kusamakura/","citation":[{"@type":"CreativeWork","name":"田中一村記念美術館","url":"https://amamipark.com/isson/","publisher":{"@type":"Organization","name":"鹿児島県奄美パーク 田中一村記念美術館"}},{"@type":"CreativeWork","name":"夏目漱石 草枕","url":"https://www.aozora.gr.jp/cards/000148/files/776_14941.html","publisher":{"@type":"Organization","name":"青空文庫"}},{"@type":"CreativeWork","name":"没後に人気沸騰、田中一村展の決定版 ― 東京都美術館（レポート） | レポート | アイエム［インターネットミュージアム］","url":"https://www.museum.or.jp/report/118374","publisher":{"@type":"Organization","name":"アイエム［インターネットミュージアム］"}},{"@type":"CreativeWork","name":"「田中一村展 奄美の光 魂の絵画」（東京都美術館）レポート。死後に評価が高まった不撓不屈の画家、過去最大規模の個展の見どころとは（文：浦島茂世）｜Tokyo Art Beat","url":"https://www.tokyoartbeat.com/articles/-/isson-tanaka-report-202409","publisher":{"@type":"Organization","name":"Tokyo Art Beat"}}],"image":"https://beautifulcontext.com/img/works/tanaka-isson.jpg"}</script>
 
-<script src="js/config.js?v=201"></script>
-<script src="js/seed.js?v=201"></script>
-<script src="js/sources.js?v=201"></script>
-<script src="js/backend.js?v=201"></script>
-<script src="js/store.js?v=201"></script>
-<script src="js/social.js?v=201"></script>
-<script src="js/render.js?v=201"></script>
-<script src="js/login.js?v=201"></script>
-<script src="js/login-page.js?v=201"></script>
-<script src="js/report.js?v=201"></script>
-<script src="js/transition.js?v=201"></script>
-<script src="js/app.js?v=201"></script>
+<script src="js/config.js?v=202"></script>
+<script src="js/seed.js?v=202"></script>
+<script src="js/sources.js?v=202"></script>
+<script src="js/backend.js?v=202"></script>
+<script src="js/store.js?v=202"></script>
+<script src="js/social.js?v=202"></script>
+<script src="js/render.js?v=202"></script>
+<script src="js/login.js?v=202"></script>
+<script src="js/login-page.js?v=202"></script>
+<script src="js/report.js?v=202"></script>
+<script src="js/transition.js?v=202"></script>
+<script src="js/app.js?v=202"></script>
 </body>
 </html>

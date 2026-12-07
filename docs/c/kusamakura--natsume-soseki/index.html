@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=201">
-<link rel="preload" as="script" href="js/app.js?v=201">
-<link rel="manifest" href="manifest.webmanifest?v=201">
+<link rel="preload" as="script" href="js/seed.js?v=202">
+<link rel="preload" as="script" href="js/app.js?v=202">
+<link rel="manifest" href="manifest.webmanifest?v=202">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=201"></script>
-<link rel="stylesheet" href="app.css?v=201">
+<script src="js/theme.js?v=202"></script>
+<link rel="stylesheet" href="app.css?v=202">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=201">
-<link rel="stylesheet" href="fade.css?v=201">
+<link rel="stylesheet" href="ux.css?v=202">
+<link rel="stylesheet" href="fade.css?v=202">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=201">
+<link rel="stylesheet" href="ink.css?v=202">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/goldberg-variations--brad-mehldau/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ゴールドベルクの主題にジャズ奏者が応えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/goldberg-variations.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/brad-mehldau.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>「非人情」の小説には、漱石の芸術論が表れた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/natsume-soseki--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>漱石はロンドンで、周恩来は東京で書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>百年前の留学生は、神田の街を歩いていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--gyoza-sakaba-kachidoki/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>勝どきの名も、漢陽楼も日露戦争とつながる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/goldberg-variations--brad-mehldau/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ゴールドベルクの主題にジャズ奏者が応えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/goldberg-variations.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/brad-mehldau.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>「非人情」の小説には、漱石の芸術論が表れた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/natsume-soseki--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>漱石はロンドンで、周恩来は東京で書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>百年前の留学生は、神田の街を歩いていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-enlai/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>留学生の日記に、店の名が刻まれた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-enlai.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -286,26 +286,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+          <a class="seg" href="c/kanyoro--zhou-enlai/">
             
-            <small>［勝鬨と留学生］　ハブ</small>
-            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=kanyoro--gyoza-sakaba-kachidoki">
-            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
-            
-            <small>［神田の食卓］　ハブ</small>
-            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-tokyo-diary/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1918年</small>
-              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+            <small>［日記に残る店］　事実</small>
+            <b><span class="seg-copy">留学生の日記に、店の名が刻まれた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-enlai/?c=kanyoro--zhou-enlai">
+            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1898年</small>
+              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -314,10 +302,46 @@ document.addEventListener('click', function (e) {
             
             <small>［書き手と日記］　作者と作品</small>
             <b><span class="seg-copy">のちの総理は、十九歳で東京にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/zhou-enlai/?c=zhou-enlai--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1898年</small>
-              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=zhou-enlai--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
+            
+            <small>［神田の食卓］　ハブ</small>
+            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
+            
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--nurungji/">
+            
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -358,18 +382,6 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kanyoro--nurungji/">
-            
-            <small>［東京の中の隣国］　似ている</small>
-            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
-            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/minakata-kumagusu--natsume-soseki/">
             
             <small>［ロンドンの入れ違い］　事実</small>
@@ -391,18 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>思想・1903年</small>
               <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/minakata-mandala--minakata-toki-letters/">
-            
-            <small>［手紙の中の曼荼羅］　事実</small>
-            <b><span class="seg-copy">その図は、手紙に描かれていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minakata-toki-letters/?c=minakata-mandala--minakata-toki-letters">
-            <span class="st-img"><img src="img/works/minakata-toki-letters.jpg" alt="『南方熊楠 土宜法竜 往復書簡』" data-k="minakata-toki-letters" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1990年</small>
-              <b>『南方熊楠 土宜法竜 往復書簡』</b><span>ロンドンで出会った南方熊楠と、真言宗の僧・土宜法龍が交わした手紙をまとめたもの。二人は仏教と科学をめぐって長い議論を交わした。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"「非人情」の小説には、漱石の芸術論が表れた。","alternativeHeadline":"旅が生んだ『草枕』","about":[{"@type":"Book","name":"草枕","description":"「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。","creator":{"@type":"Person","name":"夏目漱石"}},{"@type":"Person","name":"夏目漱石","description":"『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T08:30:00.000Z","dateModified":"2026-09-15T08:30:00.000Z","inLanguage":"ja","articleBody":"『草枕』には、漱石自身の旅と芸術論が刻まれている。『草枕』は1906年（明治39年）9月、雑誌『新小説』に発表された。冒頭は「智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ。」。一切の人間の事象を無私の目で見つめる「非人情」の美学をもとに書かれ、漱石自身の芸術論が色濃くあらわれた作品と紹介されている。漱石は1896年4月に熊本の第五高等学校の講師となり、1897年の年末から年明けにかけて、同僚と小天温泉を旅した。宿は土地の名士、前田案山子の別邸である。この旅で出会った案山子と娘の卓が、小説の登場人物のモデルになったと、玉名市は紹介している。作家の暮らしと小説のあいだにも、一本の区間がある。","url":"https://beautifulcontext.com/c/kusamakura--natsume-soseki/","citation":[{"@type":"CreativeWork","name":"図書カード：草枕","url":"https://www.aozora.gr.jp/cards/000148/card776.html","publisher":{"@type":"Organization","name":"青空文庫"}},{"@type":"CreativeWork","name":"「草枕・二百十日」夏目漱石 [角川文庫]","url":"https://www.kadokawa.co.jp/product/199999100104/","publisher":{"@type":"Organization","name":"KADOKAWA"}},{"@type":"CreativeWork","name":"漱石と、玉名｜玉名市","url":"https://www.city.tamana.lg.jp/q/aview/398/12886.html","publisher":{"@type":"Organization","name":"玉名市"}},{"@type":"CreativeWork","name":"夏目漱石 草枕","url":"https://www.aozora.gr.jp/cards/000148/files/776_14941.html","publisher":{"@type":"Organization","name":"青空文庫"}}],"image":"https://beautifulcontext.com/img/kusamakura.jpg"}</script>
 
-<script src="js/config.js?v=201"></script>
-<script src="js/seed.js?v=201"></script>
-<script src="js/sources.js?v=201"></script>
-<script src="js/backend.js?v=201"></script>
-<script src="js/store.js?v=201"></script>
-<script src="js/social.js?v=201"></script>
-<script src="js/render.js?v=201"></script>
-<script src="js/login.js?v=201"></script>
-<script src="js/login-page.js?v=201"></script>
-<script src="js/report.js?v=201"></script>
-<script src="js/transition.js?v=201"></script>
-<script src="js/app.js?v=201"></script>
+<script src="js/config.js?v=202"></script>
+<script src="js/seed.js?v=202"></script>
+<script src="js/sources.js?v=202"></script>
+<script src="js/backend.js?v=202"></script>
+<script src="js/store.js?v=202"></script>
+<script src="js/social.js?v=202"></script>
+<script src="js/render.js?v=202"></script>
+<script src="js/login.js?v=202"></script>
+<script src="js/login-page.js?v=202"></script>
+<script src="js/report.js?v=202"></script>
+<script src="js/transition.js?v=202"></script>
+<script src="js/app.js?v=202"></script>
 </body>
 </html>

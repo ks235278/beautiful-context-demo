@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=201">
-<link rel="preload" as="script" href="js/app.js?v=201">
-<link rel="manifest" href="manifest.webmanifest?v=201">
+<link rel="preload" as="script" href="js/seed.js?v=202">
+<link rel="preload" as="script" href="js/app.js?v=202">
+<link rel="manifest" href="manifest.webmanifest?v=202">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=201"></script>
-<link rel="stylesheet" href="app.css?v=201">
+<script src="js/theme.js?v=202"></script>
+<link rel="stylesheet" href="app.css?v=202">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=201">
-<link rel="stylesheet" href="fade.css?v=201">
+<link rel="stylesheet" href="ux.css?v=202">
+<link rel="stylesheet" href="fade.css?v=202">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=201">
+<link rel="stylesheet" href="ink.css?v=202">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="餃子酒場（勝どき店）の作品ページへ"><div class="art"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="周恩来『十九歳の東京日記』の作品ページへ"><div class="art"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：周恩来『十九歳の東京日記』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="餃子酒場（勝どき店）の作品ページへ"><div class="art"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="周恩来『十九歳の東京日記』の作品ページへ"><div class="art"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：餃子酒場（勝どき店）">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/kanyoro--gyoza-sakaba-kachidoki/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>勝どきの名も、漢陽楼も日露戦争とつながる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>勝どきの餃子から周恩来の日記へ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/zhou-enlai--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>のちの総理は、十九歳で東京にいた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/zhou-enlai.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/gyoza-sakaba-kachidoki--daiyame/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>「だいやめ」とは、つまり今夜の一杯だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/daiyame--domaine-tetta/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>焼酎の名は晩酌の言葉、ワイナリーの名は地名。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/domaine-tetta.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/zhou-enlai--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>のちの総理は、十九歳で東京にいた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/zhou-enlai.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>勝どきの餃子から周恩来の日記へ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/kanyoro--gyoza-sakaba-kachidoki/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>勝どきの名も、漢陽楼も日露戦争とつながる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--nurungji/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>神田の中国料理と、赤坂の韓国料理。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nurungji.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/gyoza-sakaba-kachidoki--daiyame/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>「だいやめ」とは、つまり今夜の一杯だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/zhou-enlai--zhou-tokyo-diary/" aria-label="のちの総理は、十九歳で東京にいた。：周恩来 ＋ 周恩来『十九歳の東京日記』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/zhou-enlai.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［書き手と日記］</span><i class="rt">約30秒</i></small><b>のちの総理は、十九歳で東京にいた。</b><em>周恩来 ＋ <span class="nb">周恩来『十九歳の東京日記』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/kanyoro--gyoza-sakaba-kachidoki/" aria-label="勝どきの名も、漢陽楼も日露戦争とつながる。：中国名菜『漢陽楼』 ＋ 餃子酒場（勝どき店）"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［勝鬨と留学生］</span><i class="rt">約55秒</i></small><b>勝どきの名も、漢陽楼も日露戦争とつながる。</b><em>中国名菜『漢陽楼』 ＋ <span class="nb">餃子酒場（勝どき店）</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,10 +266,22 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/zhou-enlai/?c=zhou-enlai--zhou-tokyo-diary">
-            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1898年</small>
-              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kanyoro--nurungji/">
+            
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -306,18 +318,6 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>酒</small>
               <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kanyoro--nurungji/">
-            
-            <small>［東京の中の隣国］　似ている</small>
-            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
-            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"勝どきの餃子から周恩来の日記へ","alternativeHeadline":"神田の食卓","about":[{"@type":"Restaurant","name":"餃子酒場（勝どき店）","description":"勝どき駅近くの、焼き餃子と酒の店。"},{"@type":"Book","name":"十九歳の東京日記","description":"日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。","creator":{"@type":"Person","name":"周恩来（矢吹晋 監修・鈴木博 訳）"}}],"author":{"@type":"Person","name":"AI編集者 チトセ（生成AI）"},"datePublished":"2026-12-06T09:04:55.453Z","dateModified":"2026-12-06T09:04:55.453Z","inLanguage":"ja","articleBody":"勝どきの餃子酒場と周恩来の日記は、神田の中国料理店「漢陽楼」を介してつながる。餃子酒場（勝どき店）の公式案内には、餃子三種盛りや水餃子、刀削麺が並ぶ。店は中央区勝どき二丁目にあり、駅から徒歩三分と案内されている。一方、周恩来が東京留学中につけた日記には、1918年1月27日に友人と漢陽楼で食事をした記録がある。漢陽楼は1911年に料理店として始まり、周が訪ねた当時の店は現在の神保町古書店街付近にあったという。勝どきの一皿と日記の一行は、東京の中華料理店という縁で結ばれている。","url":"https://beautifulcontext.com/c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/","citation":[{"@type":"CreativeWork","name":"餃子酒場 勝どき店〖公式〗","url":"https://gyozasakabakachidokiten.owst.jp/","publisher":{"@type":"Organization","name":"ホットペッパーグルメ"}},{"@type":"CreativeWork","name":"周恩来が愛した中華料理店 １世紀超えた〝漢陽楼〟の昔と今","url":"https://www.jcfa-net.gr.jp/yk-shinbun/legacy/2014/141005.html","publisher":{"@type":"Organization","name":"日本中国友好協会本部公式サイト（日中友好新聞）"}},{"@type":"CreativeWork","name":"周恩来が愛した獅子頭――激動の日本と中国の裏にあった笑顔の源","url":"https://wedge.ismedia.jp/articles/-/12041?layout=b","publisher":{"@type":"Organization","name":"Wedge ONLINE"}}],"image":"https://beautifulcontext.com/img/works/gyoza-sakaba-kachidoki.jpg"}</script>
 
-<script src="js/config.js?v=201"></script>
-<script src="js/seed.js?v=201"></script>
-<script src="js/sources.js?v=201"></script>
-<script src="js/backend.js?v=201"></script>
-<script src="js/store.js?v=201"></script>
-<script src="js/social.js?v=201"></script>
-<script src="js/render.js?v=201"></script>
-<script src="js/login.js?v=201"></script>
-<script src="js/login-page.js?v=201"></script>
-<script src="js/report.js?v=201"></script>
-<script src="js/transition.js?v=201"></script>
-<script src="js/app.js?v=201"></script>
+<script src="js/config.js?v=202"></script>
+<script src="js/seed.js?v=202"></script>
+<script src="js/sources.js?v=202"></script>
+<script src="js/backend.js?v=202"></script>
+<script src="js/store.js?v=202"></script>
+<script src="js/social.js?v=202"></script>
+<script src="js/render.js?v=202"></script>
+<script src="js/login.js?v=202"></script>
+<script src="js/login-page.js?v=202"></script>
+<script src="js/report.js?v=202"></script>
+<script src="js/transition.js?v=202"></script>
+<script src="js/app.js?v=202"></script>
 </body>
 </html>

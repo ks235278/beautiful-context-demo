@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=201">
-<link rel="preload" as="script" href="js/app.js?v=201">
-<link rel="manifest" href="manifest.webmanifest?v=201">
+<link rel="preload" as="script" href="js/seed.js?v=202">
+<link rel="preload" as="script" href="js/app.js?v=202">
+<link rel="manifest" href="manifest.webmanifest?v=202">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=201"></script>
-<link rel="stylesheet" href="app.css?v=201">
+<script src="js/theme.js?v=202"></script>
+<link rel="stylesheet" href="app.css?v=202">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=201">
-<link rel="stylesheet" href="fade.css?v=201">
+<link rel="stylesheet" href="ux.css?v=202">
+<link rel="stylesheet" href="fade.css?v=202">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=201">
+<link rel="stylesheet" href="ink.css?v=202">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/gyoza-sakaba-kachidoki--daiyame/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>「だいやめ」とは、つまり今夜の一杯だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>焼酎の名は晩酌の言葉、ワイナリーの名は地名。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/domaine-tetta.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/daiyame--tanqueray-no-ten/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ライチのような芋焼酎と生の柑橘のジン。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanqueray-no-ten.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--nurungji/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>神田の中国料理と、赤坂の韓国料理。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nurungji.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/minakata-kumagusu--natsume-soseki/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>同じ年生まれの二人は、ロンドンで入れ違った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/minakata-kumagusu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/gyoza-sakaba-kachidoki--daiyame/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>「だいやめ」とは、つまり今夜の一杯だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/gyoza-sakaba-kachidoki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>焼酎の名は晩酌の言葉、ワイナリーの名は地名。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/domaine-tetta.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/daiyame--tanqueray-no-ten/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ライチのような芋焼酎と生の柑橘のジン。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/daiyame.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanqueray-no-ten.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/minakata-kumagusu--natsume-soseki/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>同じ年生まれの二人は、ロンドンで入れ違った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/minakata-kumagusu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/minakata-kumagusu--minakata-mandala/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>世界のつながりを、一枚の図に描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/minakata-kumagusu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minakata-mandala.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -270,18 +270,6 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>酒</small>
               <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/kanyoro--nurungji/">
-            
-            <small>［東京の中の隣国］　似ている</small>
-            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
-            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>店</small>
-              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -403,6 +391,18 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>映画・2014年</small>
               <b>映画『ホームレス ニューヨークと寝た男』</b><span>ファッション写真家で元モデルのマーク・レイは、マンハッタンのアパートの屋上で寝袋にくるまって暮らしていた。その日々を追ったドキュメンタリー。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/homme-less--happy-pharrell/">
+            
+            <small>［屋根のない部屋］　似ている</small>
+            <b><span class="seg-copy">屋根のない部屋でも、手を叩ける。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-pharrell/?c=homme-less--happy-pharrell">
+            <span class="st-img"><img src="img/works/happy-pharrell.jpg" alt="ファレル・ウィリアムス「HAPPY」" data-k="happy-pharrell" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・2013年</small>
+              <b>ファレル・ウィリアムス「HAPPY」</b><span>映画『怪盗グルーのミニオン危機一発』のために書かれた曲。24時間ぶんのミュージックビデオがロサンゼルスで撮影され、のちに世界各地で人々が踊る動画が投稿された。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"焼酎の名は晩酌の言葉、ワイナリーの名は地名。","alternativeHeadline":"名前が語る産地","about":[{"@type":"CreativeWork","name":"だいやめ DAIYAME","description":"鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。","creator":{"@type":"Person","name":"濵田酒造（鹿児島）"}},{"@type":"CreativeWork","name":"ドメーヌ・テッタ","description":"岡山県新見市哲多町でぶどうを育て、ワインを造るワイナリー。名前は土地の名から。","creator":{"@type":"Person","name":"岡山県新見市"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T05:50:00.000Z","dateModified":"2026-09-15T05:50:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。芋焼酎『だいやめ DAIYAME』の名は、晩酌して疲れを癒やすことを表す鹿児島の言葉から取られている。ドメーヌ・テッタの「テッタ」は、ぶどう畑のある岡山県新見市哲多町の名である。ひとつは暮らしの言葉から、ひとつは土地の名から。どちらも、名前をたどると生まれた場所に行き着く。南九州の蒸留酒と岡山のワインという遠い二本を、名前が結んでいる。","url":"https://beautifulcontext.com/c/daiyame--domaine-tetta/","citation":[{"@type":"CreativeWork","name":"だいやめ～DAIYAME～特設サイト | 濵田酒造","url":"https://www.hamadasyuzou.co.jp/daiyame_brand/","publisher":{"@type":"Organization","name":"濵田酒造"}},{"@type":"CreativeWork","name":"domaine tetta／高橋竜太さん｜岡山観光WEB【公式】- 岡山県の観光・旅行情報ならココ！","url":"https://www.okayama-kanko.jp/feature/kourousya/04","publisher":{"@type":"Organization","name":"岡山県観光連盟"}},{"@type":"CreativeWork","name":"\"Domaine tetta\" produces terroir-inspired wines from abandoned farmland / Niimi, Okayama Prefecture","url":"https://nihonmono.jp/en/?p=53301","publisher":{"@type":"Organization","name":"NIHONMONO"}},{"@type":"CreativeWork","name":"新見市 - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E6%96%B0%E8%A6%8B%E5%B8%82","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/daiyame.jpg"}</script>
 
-<script src="js/config.js?v=201"></script>
-<script src="js/seed.js?v=201"></script>
-<script src="js/sources.js?v=201"></script>
-<script src="js/backend.js?v=201"></script>
-<script src="js/store.js?v=201"></script>
-<script src="js/social.js?v=201"></script>
-<script src="js/render.js?v=201"></script>
-<script src="js/login.js?v=201"></script>
-<script src="js/login-page.js?v=201"></script>
-<script src="js/report.js?v=201"></script>
-<script src="js/transition.js?v=201"></script>
-<script src="js/app.js?v=201"></script>
+<script src="js/config.js?v=202"></script>
+<script src="js/seed.js?v=202"></script>
+<script src="js/sources.js?v=202"></script>
+<script src="js/backend.js?v=202"></script>
+<script src="js/store.js?v=202"></script>
+<script src="js/social.js?v=202"></script>
+<script src="js/render.js?v=202"></script>
+<script src="js/login.js?v=202"></script>
+<script src="js/login-page.js?v=202"></script>
+<script src="js/report.js?v=202"></script>
+<script src="js/transition.js?v=202"></script>
+<script src="js/app.js?v=202"></script>
 </body>
 </html>
