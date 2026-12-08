@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=204">
-<link rel="preload" as="script" href="js/app.js?v=204">
-<link rel="manifest" href="manifest.webmanifest?v=204">
+<link rel="preload" as="script" href="js/seed.js?v=205">
+<link rel="preload" as="script" href="js/app.js?v=205">
+<link rel="manifest" href="manifest.webmanifest?v=205">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=204"></script>
-<link rel="stylesheet" href="app.css?v=204">
+<script src="js/theme.js?v=205"></script>
+<link rel="stylesheet" href="app.css?v=205">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=204">
-<link rel="stylesheet" href="fade.css?v=204">
+<link rel="stylesheet" href="ux.css?v=205">
+<link rel="stylesheet" href="fade.css?v=205">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=204">
+<link rel="stylesheet" href="ink.css?v=205">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -310,6 +310,42 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
+          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
+            
+            <small>［運命の映画音楽］　事実</small>
+            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=hosono-haruomi--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1934年</small>
+              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
+            
+            <small>［氷山の客船］　ハブ</small>
+            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
+            
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
           <a class="seg" href="c/parasyte--historie/">
             
             <small>［岩明均の二作］　作者と作品</small>
@@ -367,42 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1947年</small>
               <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
-            
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
-            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2001年</small>
-              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
-            
-            <small>［争奪戦の新人バンド］　事実</small>
-            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
-            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/tengoku-film--tengoku-book/">
-            
-            <small>［原作から映画へ］　事実</small>
-            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
-            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1966年</small>
-              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"帝国の詩の裏側を、ビルマの警官が書いた。","alternativeHeadline":"帝国の内側","about":[{"@type":"CreativeWork","name":"キップリング「白人の責務」","description":"1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。","creator":{"@type":"Person","name":"ラドヤード・キップリング"}},{"@type":"Book","name":"象を撃つ","description":"英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。","creator":{"@type":"Person","name":"ジョージ・オーウェル"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:53:00.000Z","dateModified":"2026-11-28T10:53:00.000Z","inLanguage":"ja","articleBody":"キップリングは1899年、詩「白人の責務」で、植民地を治めることを白人の重い務めとうたった。ジョージ・オーウェルは1920年代、英領ビルマで警察官をしていた。その経験から書いたとされる『象を撃つ』（1936年）で、語り手は見物する群衆の期待に押され、撃ちたくない象を撃つ。白人が暴君になるとき、失うのは自分自身の自由だ、と作中にある。のちにオーウェルはエリオットが編んだキップリングの詩選を論じ、キップリングを好戦的な帝国主義者と呼んだ。そのうえで、なぜその詩が今も生き残るのかを問いつづけた。","url":"https://beautifulcontext.com/c/the-white-mans-burden--shooting-an-elephant/","citation":[{"@type":"CreativeWork","name":"Shooting an Elephant","url":"https://en.wikipedia.org/wiki/Shooting_an_Elephant","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Rudyard Kipling（George Orwell）","url":"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/rudyard-kipling/","publisher":{"@type":"Organization","name":"The Orwell Foundation"}}],"image":"https://beautifulcontext.com/img/works/the-white-mans-burden.jpg"}</script>
 
-<script src="js/config.js?v=204"></script>
-<script src="js/seed.js?v=204"></script>
-<script src="js/sources.js?v=204"></script>
-<script src="js/backend.js?v=204"></script>
-<script src="js/store.js?v=204"></script>
-<script src="js/social.js?v=204"></script>
-<script src="js/render.js?v=204"></script>
-<script src="js/login.js?v=204"></script>
-<script src="js/login-page.js?v=204"></script>
-<script src="js/report.js?v=204"></script>
-<script src="js/transition.js?v=204"></script>
-<script src="js/app.js?v=204"></script>
+<script src="js/config.js?v=205"></script>
+<script src="js/seed.js?v=205"></script>
+<script src="js/sources.js?v=205"></script>
+<script src="js/backend.js?v=205"></script>
+<script src="js/store.js?v=205"></script>
+<script src="js/social.js?v=205"></script>
+<script src="js/render.js?v=205"></script>
+<script src="js/login.js?v=205"></script>
+<script src="js/login-page.js?v=205"></script>
+<script src="js/report.js?v=205"></script>
+<script src="js/transition.js?v=205"></script>
+<script src="js/app.js?v=205"></script>
 </body>
 </html>

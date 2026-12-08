@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=204">
-<link rel="preload" as="script" href="js/app.js?v=204">
-<link rel="manifest" href="manifest.webmanifest?v=204">
+<link rel="preload" as="script" href="js/seed.js?v=205">
+<link rel="preload" as="script" href="js/app.js?v=205">
+<link rel="manifest" href="manifest.webmanifest?v=205">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=204"></script>
-<link rel="stylesheet" href="app.css?v=204">
+<script src="js/theme.js?v=205"></script>
+<link rel="stylesheet" href="app.css?v=205">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=204">
-<link rel="stylesheet" href="fade.css?v=204">
+<link rel="stylesheet" href="ux.css?v=205">
+<link rel="stylesheet" href="fade.css?v=205">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=204">
+<link rel="stylesheet" href="ink.css?v=205">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/titanic-1997--rms-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>冒頭の沈没船は、海の底で撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rms-titanic--encyclopedia-titanica/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>乗っていた全員に、一人一ページ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/encyclopedia-titanica--hosono-masabumi/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>名簿のなかに、日本人が一人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rms-titanic--hosono-masabumi/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>沈む船から届いた便箋の記録</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/rms-titanic--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>銀河鉄道に乗ってきた、沈んだ船の姉弟。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/parasyte--historie/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>現代の寄生生物から、古代の歴史を描く。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--parasyte/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>右手に寄生した生き物が人間を問い直す。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/titanic-1997--rms-titanic/" aria-label="冒頭の沈没船は、海の底で撮った。：ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本物の船を撮る］</span><i class="rt">約35秒</i></small><b>冒頭の沈没船は、海の底で撮った。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">タイタニック号</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/hosono-masabumi--titanic-1997/" aria-label="映画が呼び戻した、生存者の手紙。：細野正文 ＋ ジェームズ・キャメロン『タイタニック』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還の再注目］</span><i class="rt">約30秒</i></small><b>映画が呼び戻した、生存者の手紙。</b><em>細野正文 ＋ <span class="nb">ジェームズ・キャメロン『タイタニック』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/titanic-1997--rms-titanic/" aria-label="冒頭の沈没船は、海の底で撮った。：ジェームズ・キャメロン『タイタニック』 ＋ タイタニック号"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［本物の船を撮る］</span><i class="rt">約35秒</i></small><b>冒頭の沈没船は、海の底で撮った。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">タイタニック号</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/rms-titanic--encyclopedia-titanica/" aria-label="乗っていた全員に、一人一ページ。：タイタニック号 ＋ エンサイクロペディア・タイタニカ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/encyclopedia-titanica.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［全員にページを］</span><i class="rt">約40秒</i></small><b>乗っていた全員に、一人一ページ。</b><em>タイタニック号 ＋ <span class="nb">エンサイクロペディア・タイタニカ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/parasyte--historie/" aria-label="現代の寄生生物から、古代の歴史を描く。：岩明均『寄生獣』 ＋ 岩明均『ヒストリエ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［岩明均の二作］</span><i class="rt">約40秒</i></small><b>現代の寄生生物から、古代の歴史を描く。</b><em>岩明均『寄生獣』 ＋ <span class="nb">岩明均『ヒストリエ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/encyclopedia-titanica/?c=rms-titanic--encyclopedia-titanica">
-            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ウェブサイト・1996年</small>
-              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
+          <a class="fstop" href="w/historie/?c=parasyte--historie">
+            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2003年</small>
+              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
+          <a class="seg" href="c/iwaaki-hitoshi--historie/">
             
-            <small>［二等船室の日本人］　事実</small>
-            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=encyclopedia-titanica--hosono-masabumi">
-            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1870年</small>
-              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
+            <small>［古代を描く］　作者と作品</small>
+            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--historie">
+            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1960年</small>
+              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rms-titanic--hosono-masabumi/">
+          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
             
-            <small>［遭難手記の航路］　事実</small>
-            <b><span class="seg-copy">沈む船から届いた便箋の記録</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-masabumi">
-            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>船・1912年</small>
-              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
+            <small>［作者と代表作］　作者と作品</small>
+            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/parasyte/?c=iwaaki-hitoshi--parasyte">
+            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1989年</small>
+              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
+          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
             
-            <small>［氷山の客船］　ハブ</small>
-            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=rms-titanic--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1934年</small>
-              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
+            <small>［二つの民族のあいだで］　似ている</small>
+            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
+            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1990年</small>
+              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
             
-            <small>［運命の映画音楽］　事実</small>
-            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
+            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1947年</small>
-              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
+              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
+          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
             
-            <small>［祖父の手紙］　事実</small>
-            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
-            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1870年</small>
-              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
+            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2001年</small>
+              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
+            
+            <small>［争奪戦の新人バンド］　事実</small>
+            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
+            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽</small>
+              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/tengoku-film--tengoku-book/">
+            
+            <small>［原作から映画へ］　事実</small>
+            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
+            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1966年</small>
+              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hosono-haruomi--yellow-magic-orchestra/">
+          <a class="seg" href="c/tengoku-book--rebellion-ordre-et-morale/">
             
-            <small>［ファイアークラッカー］　事実</small>
-            <b><span class="seg-copy">始まりは、一曲のカバー計画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yellow-magic-orchestra/?c=hosono-haruomi--yellow-magic-orchestra">
-            <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1978年</small>
-              <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
+            <small>［天国の島の裏側］　ハブ</small>
+            <b><span class="seg-copy">天国にいちばん近い島は人質事件の島でもある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rebellion-ordre-et-morale/?c=tengoku-book--rebellion-ordre-et-morale">
+            <span class="st-img"><img src="img/works/rebellion-ordre-et-morale.jpg" alt="映画『裏切りの戦場 葬られた誓い』" data-k="rebellion-ordre-et-morale" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2011年</small>
+              <b>映画『裏切りの戦場 葬られた誓い』</b><span>1988年、フランス領ニューカレドニアのウベア島で起きた人質事件を、交渉にあたった国家憲兵隊の特殊部隊の隊長の視点から描いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/">
+          <a class="seg" href="c/tengoku-book--harada-tomoyo/">
             
-            <small>［ヨノイ大尉］　事実</small>
-            <b><span class="seg-copy">YMOの坂本龍一が、収容所の大尉になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/merry-christmas-mr-lawrence/?c=yellow-magic-orchestra--merry-christmas-mr-lawrence">
-            <span class="st-img"><img src="img/works/merry-christmas-mr-lawrence.jpg" alt="大島渚『戦場のメリークリスマス』" data-k="merry-christmas-mr-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1983年</small>
-              <b>大島渚『戦場のメリークリスマス』</b><span>1942年、ジャワの日本軍捕虜収容所。デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティが演じた。音楽は坂本龍一。</span></span>
+            <small>［原作から映画へ］　ハブ</small>
+            <b><span class="seg-copy">小説の島へ、原田知世が旅立つ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/harada-tomoyo/?c=tengoku-book--harada-tomoyo">
+            <span class="st-img"><img src="img/works/harada-tomoyo.jpg" alt="原田知世" data-k="harada-tomoyo" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1967年</small>
+              <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/merry-christmas-mr-lawrence--minamata/">
+          <a class="seg" href="c/tengoku-film--harada-tomoyo/">
             
-            <small>［坂本龍一を経由して］　ハブ</small>
-            <b><span class="seg-copy">37年を隔てて、音楽は同じ作曲家だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minamata/?c=merry-christmas-mr-lawrence--minamata">
-            <span class="st-img"><img src="img/works/minamata.jpg" alt="『MINAMATA』" data-k="minamata" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2020年</small>
-              <b>『MINAMATA』</b><span>水俣病を世界に伝えた写真家W・ユージン・スミスと、アイリーン・美緒子・スミスの水俣での日々を描いた映画。音楽は坂本龍一。</span></span>
+            <small>［主演］　作者と作品</small>
+            <b><span class="seg-copy">亡き父の言葉を頼りに、少女は南の島へ向かう。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tengoku-film/?c=tengoku-film--harada-tomoyo">
+            <span class="st-img"><img src="img/works/tengoku-film.jpg" alt="大林宣彦『天国にいちばん近い島』" data-k="tengoku-film" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1984年</small>
+              <b>大林宣彦『天国にいちばん近い島』</b><span>亡き父から聞いた「天国にいちばん近い島」を探して、ニューカレドニアへ旅立つ少女の物語。主演は原田知世。</span></span>
           </a>
         </li>
         <li class="stop">
-          
-          <a class="seg" href="c/david-bowie--merry-christmas-mr-lawrence/">
+          <p class="transfer"><span>別の路線へ</span></p>
+          <a class="seg" href="c/sobagome-jiru--grechka/">
             
-            <small>［出演］　作者と作品</small>
-            <b><span class="seg-copy">ロックスターは、捕虜の少佐になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/david-bowie/?c=david-bowie--merry-christmas-mr-lawrence">
-            <span class="st-img"><img src="img/works/david-bowie.jpg" alt="デヴィッド・ボウイ" data-k="david-bowie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>デヴィッド・ボウイ</b><span>「スペイス・オディティ」「ヒーローズ」の音楽家。俳優としても、大島渚監督『戦場のメリークリスマス』でセリアズ少佐を演じた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/peter-gabriel--david-bowie/">
-            
-            <small>［「ヒーローズ」］　事実</small>
-            <b><span class="seg-copy">ボウイ「ヒーローズ」をガブリエルが歌い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/peter-gabriel/?c=peter-gabriel--david-bowie">
-            <span class="st-img"><img src="img/works/peter-gabriel.jpg" alt="ピーター・ガブリエル" data-k="peter-gabriel" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1950年</small>
-              <b>ピーター・ガブリエル</b><span>ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/youssou-ndour--peter-gabriel/">
-            
-            <small>［「イン・ユア・アイズ」］　事実</small>
-            <b><span class="seg-copy">セネガルの声が、英国の曲の最後を歌う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/youssou-ndour/?c=youssou-ndour--peter-gabriel">
-            <span class="st-img"><img src="img/works/youssou-ndour.jpg" alt="ユッスー・ンドゥール" data-k="youssou-ndour" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1959年</small>
-              <b>ユッスー・ンドゥール</b><span>セネガルの歌手。ンバラと呼ばれる音楽を世界に広めた。ピーター・ガブリエルとの共演でも知られる。</span></span>
+            <small>［そばの実］　ハブ</small>
+            <b><span class="seg-copy">麺にしないそばを、祖谷もロシアも食べる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/grechka/?c=sobagome-jiru--grechka">
+            <span class="st-img"><img src="img/works/grechka.jpg" alt="ロシア「そばの実（グレーチカ）」" data-k="grechka" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>料理</small>
+              <b>ロシア「そばの実（グレーチカ）」</b><span>ロシアで粥（カーシャ）にして食べられる、そばの実。ロシア語ではグレーチカと呼ぶ。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"楽団の最後の曲は、どちらだったのか。","alternativeHeadline":"最後の曲","about":[{"@type":"Movie","name":"タイタニック","description":"沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。","creator":{"@type":"Person","name":"ジェームズ・キャメロン監督"}},{"@type":"MusicRecording","name":"タイタニック号の沈没","description":"沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。","creator":{"@type":"Person","name":"ギャビン・ブライヤーズ作曲"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:53:00.000Z","dateModified":"2026-11-28T08:53:00.000Z","inLanguage":"ja","articleBody":"沈みゆくタイタニック号で、楽団は最後に何を弾いたのか。映画『タイタニック』とギャビン・ブライヤーズの曲は、別々の答えを選んでいる。1997年の映画では、楽団長ウォレス・ハートリーが仲間と「主よ御許に近づかん」を弾く。広く知られた言い伝えに沿った場面である。一方、無線通信士のハロルド・ブライドは1912年、ニューヨーク・タイムズに、そのとき彼らは「オータム」を弾いていたと語った。ブライヤーズは『タイタニック号の沈没』で、この賛美歌「オータム」を曲の土台にした。楽団の音が海の中でどう響き続けたかを想像した曲で、1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。最後の曲は今も確かめられていない。映画は言い伝えを、作曲家は証言を選んだ。","url":"https://beautifulcontext.com/c/titanic-1997--the-sinking-of-the-titanic/","citation":[{"@type":"CreativeWork","name":"Musicians of the Titanic","url":"https://en.wikipedia.org/wiki/Musicians_of_the_Titanic","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/titanic-1997.jpg"}</script>
 
-<script src="js/config.js?v=204"></script>
-<script src="js/seed.js?v=204"></script>
-<script src="js/sources.js?v=204"></script>
-<script src="js/backend.js?v=204"></script>
-<script src="js/store.js?v=204"></script>
-<script src="js/social.js?v=204"></script>
-<script src="js/render.js?v=204"></script>
-<script src="js/login.js?v=204"></script>
-<script src="js/login-page.js?v=204"></script>
-<script src="js/report.js?v=204"></script>
-<script src="js/transition.js?v=204"></script>
-<script src="js/app.js?v=204"></script>
+<script src="js/config.js?v=205"></script>
+<script src="js/seed.js?v=205"></script>
+<script src="js/sources.js?v=205"></script>
+<script src="js/backend.js?v=205"></script>
+<script src="js/store.js?v=205"></script>
+<script src="js/social.js?v=205"></script>
+<script src="js/render.js?v=205"></script>
+<script src="js/login.js?v=205"></script>
+<script src="js/login-page.js?v=205"></script>
+<script src="js/report.js?v=205"></script>
+<script src="js/transition.js?v=205"></script>
+<script src="js/app.js?v=205"></script>
 </body>
 </html>

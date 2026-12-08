@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=204">
-<link rel="preload" as="script" href="js/app.js?v=204">
-<link rel="manifest" href="manifest.webmanifest?v=204">
+<link rel="preload" as="script" href="js/seed.js?v=205">
+<link rel="preload" as="script" href="js/app.js?v=205">
+<link rel="manifest" href="manifest.webmanifest?v=205">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=204"></script>
-<link rel="stylesheet" href="app.css?v=204">
+<script src="js/theme.js?v=205"></script>
+<link rel="stylesheet" href="app.css?v=205">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=204">
-<link rel="stylesheet" href="fade.css?v=204">
+<link rel="stylesheet" href="ux.css?v=205">
+<link rel="stylesheet" href="fade.css?v=205">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=204">
+<link rel="stylesheet" href="ink.css?v=205">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -310,14 +310,26 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
+          <a class="seg" href="c/hosono-masabumi--titanic-1997/">
             
-            <small>［最後の曲］　ハブ</small>
-            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
-            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1969年</small>
-              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
+            <small>［生還の再注目］　事実</small>
+            <b><span class="seg-copy">映画が呼び戻した、生存者の手紙。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--titanic-1997">
+            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1870年</small>
+              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rms-titanic--hosono-masabumi/">
+            
+            <small>［遭難手記の航路］　事実</small>
+            <b><span class="seg-copy">沈む船から届いた便箋の記録</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-masabumi">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -346,50 +358,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rms-titanic--hosono-masabumi/">
-            
-            <small>［遭難手記の航路］　事実</small>
-            <b><span class="seg-copy">沈む船から届いた便箋の記録</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-masabumi">
-            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>船・1912年</small>
-              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
-            
-            <small>［氷山の客船］　ハブ</small>
-            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=rms-titanic--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1934年</small>
-              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
-            
-            <small>［運命の映画音楽］　事実</small>
-            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-haruomi/?c=hosono-haruomi--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
             
             <small>［祖父の手紙］　事実</small>
             <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
-            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1870年</small>
-              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
+          <a class="fstop" href="w/hosono-haruomi/?c=hosono-masabumi--hosono-haruomi">
+            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1947年</small>
+              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -402,6 +378,30 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/yellow-magic-orchestra.jpg" alt="イエロー・マジック・オーケストラ" data-k="yellow-magic-orchestra" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>音楽・1978年</small>
               <b>イエロー・マジック・オーケストラ</b><span>1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/">
+            
+            <small>［ヨノイ大尉］　事実</small>
+            <b><span class="seg-copy">YMOの坂本龍一が、収容所の大尉になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/merry-christmas-mr-lawrence/?c=yellow-magic-orchestra--merry-christmas-mr-lawrence">
+            <span class="st-img"><img src="img/works/merry-christmas-mr-lawrence.jpg" alt="大島渚『戦場のメリークリスマス』" data-k="merry-christmas-mr-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1983年</small>
+              <b>大島渚『戦場のメリークリスマス』</b><span>1942年、ジャワの日本軍捕虜収容所。デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティが演じた。音楽は坂本龍一。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--minamata/">
+            
+            <small>［坂本龍一を経由して］　ハブ</small>
+            <b><span class="seg-copy">37年を隔てて、音楽は同じ作曲家だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minamata/?c=merry-christmas-mr-lawrence--minamata">
+            <span class="st-img"><img src="img/works/minamata.jpg" alt="『MINAMATA』" data-k="minamata" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2020年</small>
+              <b>『MINAMATA』</b><span>水俣病を世界に伝えた写真家W・ユージン・スミスと、アイリーン・美緒子・スミスの水俣での日々を描いた映画。音楽は坂本龍一。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"14歳が、カンヌで最年少の男優賞を得た。","alternativeHeadline":"見過ごされた子どもたち","about":[{"@type":"Person","name":"是枝裕和","description":"テレビのドキュメンタリー演出から映画監督になった。『誰も知らない』『万引き家族』『海街diary』などを撮っている。"},{"@type":"Movie","name":"誰も知らない","description":"母親に置き去りにされた四人のきょうだいの暮らしを描いた映画。長男を演じた柳楽優弥がカンヌ国際映画祭で最優秀男優賞を受けた。","creator":{"@type":"Person","name":"是枝裕和監督"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T06:30:00.000Z","dateModified":"2026-09-15T06:30:00.000Z","inLanguage":"ja","articleBody":"実際の出来事から着想した映画。『誰も知らない』は、1988年に東京で起きた子ども置き去り事件に着想を得て、是枝裕和が長い時間をかけて形にした作品である。母親に置いていかれた四人のきょうだいが、誰にも気づかれないまま暮らしていく。長男・明を演じた柳楽優弥は、2004年のカンヌ国際映画祭で、史上最年少の最優秀男優賞を受けた。","url":"https://beautifulcontext.com/c/koreeda-hirokazu--nobody-knows/","citation":[{"@type":"CreativeWork","name":"Watch Nobody Knows online - BFI Player","url":"https://player.bfi.org.uk/subscription/film/watch-nobody-knows-2003-online","publisher":{"@type":"Organization","name":"BFI（英国映画協会）"}},{"@type":"CreativeWork","name":"Monday, May. 31, 2004 - Quotes of the Day - TIME.com","url":"https://content.time.com/time/quotes/0,26174,644237,00.html","publisher":{"@type":"Organization","name":"TIME"}},{"@type":"CreativeWork","name":"誰も知らない - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E8%AA%B0%E3%82%82%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"柳楽優弥 - Wikipedia","url":"https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%A5%BD%E5%84%AA%E5%BC%A5","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/koreeda-hirokazu.jpg"}</script>
 
-<script src="js/config.js?v=204"></script>
-<script src="js/seed.js?v=204"></script>
-<script src="js/sources.js?v=204"></script>
-<script src="js/backend.js?v=204"></script>
-<script src="js/store.js?v=204"></script>
-<script src="js/social.js?v=204"></script>
-<script src="js/render.js?v=204"></script>
-<script src="js/login.js?v=204"></script>
-<script src="js/login-page.js?v=204"></script>
-<script src="js/report.js?v=204"></script>
-<script src="js/transition.js?v=204"></script>
-<script src="js/app.js?v=204"></script>
+<script src="js/config.js?v=205"></script>
+<script src="js/seed.js?v=205"></script>
+<script src="js/sources.js?v=205"></script>
+<script src="js/backend.js?v=205"></script>
+<script src="js/store.js?v=205"></script>
+<script src="js/social.js?v=205"></script>
+<script src="js/render.js?v=205"></script>
+<script src="js/login.js?v=205"></script>
+<script src="js/login-page.js?v=205"></script>
+<script src="js/report.js?v=205"></script>
+<script src="js/transition.js?v=205"></script>
+<script src="js/app.js?v=205"></script>
 </body>
 </html>

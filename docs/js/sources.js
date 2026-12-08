@@ -5632,5 +5632,25 @@ window.BC_SOURCES = {
    "url": "https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86",
    "primary": false
   }
+ ],
+ "hosono-masabumi--titanic-1997": [
+  {
+   "title": "Masabumi Hosono survived the Titanic, but not the public’s scorn",
+   "site": "The A.V. Club",
+   "url": "https://www.avclub.com/masabumi-hosono-survived-the-titanic-but-not-the-publi-1798263355",
+   "primary": false
+  },
+  {
+   "title": "Masabumi Hosono",
+   "site": "Encyclopedia Titanica",
+   "url": "https://www.encyclopedia-titanica.org/titanic-survivor/masabumi-hosono.html",
+   "primary": false
+  },
+  {
+   "title": "タイタニック（1997） : 作品情報・キャスト・あらすじ",
+   "site": "映画.com",
+   "url": "https://eiga.com/movie/46423/",
+   "primary": false
+  }
  ]
 };
