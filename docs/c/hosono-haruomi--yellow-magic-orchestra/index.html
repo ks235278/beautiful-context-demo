@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=202">
-<link rel="preload" as="script" href="js/app.js?v=202">
-<link rel="manifest" href="manifest.webmanifest?v=202">
+<link rel="preload" as="script" href="js/seed.js?v=203">
+<link rel="preload" as="script" href="js/app.js?v=203">
+<link rel="manifest" href="manifest.webmanifest?v=203">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=202"></script>
-<link rel="stylesheet" href="app.css?v=202">
+<script src="js/theme.js?v=203"></script>
+<link rel="stylesheet" href="app.css?v=203">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=202">
-<link rel="stylesheet" href="fade.css?v=202">
+<link rel="stylesheet" href="ux.css?v=203">
+<link rel="stylesheet" href="fade.css?v=203">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=202">
+<link rel="stylesheet" href="ink.css?v=203">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>始まりは、一曲のカバー計画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>YMOの坂本龍一が、収容所の大尉になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--minamata/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>37年を隔てて、音楽は同じ作曲家だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minamata.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/david-bowie--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ロックスターは、捕虜の少佐になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/hosono-masabumi--hosono-haruomi/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>祖父の便箋が、家の名を晴らした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>始まりは、一曲のカバー計画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>YMOの坂本龍一が、収容所の大尉になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--minamata/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>37年を隔てて、音楽は同じ作曲家だ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minamata.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/david-bowie--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ロックスターは、捕虜の少佐になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/david-bowie.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--shoplifters/" aria-label="万引き家族の音楽は、細野晴臣だった。：細野晴臣 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［家族の音］</span><i class="rt">約20秒</i></small><b>万引き家族の音楽は、細野晴臣だった。</b><em>細野晴臣 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/" aria-label="YMOの坂本龍一が、収容所の大尉になった。：イエロー・マジック・オーケストラ ＋ 大島渚『戦場のメリークリスマス』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［ヨノイ大尉］</span><i class="rt">約20秒</i></small><b>YMOの坂本龍一が、収容所の大尉になった。</b><em>イエロー・マジック・オーケストラ ＋ <span class="nb">大島渚『戦場のメリークリスマス』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--shoplifters/" aria-label="万引き家族の音楽は、細野晴臣だった。：細野晴臣 ＋ 是枝裕和『万引き家族』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［家族の音］</span><i class="rt">約20秒</i></small><b>万引き家族の音楽は、細野晴臣だった。</b><em>細野晴臣 ＋ <span class="nb">是枝裕和『万引き家族』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"始まりは、一曲のカバー計画。","alternativeHeadline":"ファイアークラッカー","about":[{"@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},{"@type":"MusicRecording","name":"イエロー・マジック・オーケストラ","description":"1978年に結成された3人組。シンセサイザーとコンピューターを使った音楽で、海外でも聴かれた。","creator":{"@type":"Person","name":"細野晴臣・坂本龍一・高橋幸宏"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:56:00.000Z","dateModified":"2026-11-28T08:56:00.000Z","inLanguage":"ja","articleBody":"イエロー・マジック・オーケストラの出発点には、細野晴臣が温めていた一曲のカバーの構想があった。細野は、マーティン・デニーの「ファイアークラッカー」を新しい形で演奏する計画を考えていた。林立夫や佐藤博と組む案は実を結ばなかったが、この曲がYMO結成の直接のヒントになったことはよく知られている。YMOは1978年2月、細野晴臣、坂本龍一、高橋幸宏の3人で結成された。デニーの曲は、のちに「Firecracker」としてYMOのアルバムに収められている。南洋の異国趣味の音楽を、シンセサイザーとコンピューターで鳴らす。一曲のカバー案から始まった発想が、3人のバンドの形になった。","url":"https://beautifulcontext.com/c/hosono-haruomi--yellow-magic-orchestra/","citation":[{"@type":"CreativeWork","name":"YMO 特集 イントロダクション","url":"https://www.sony.jp/music-unlimited/special/ymo/introduction/","publisher":{"@type":"Organization","name":"Sony Music Unlimited"}},{"@type":"CreativeWork","name":"イエロー・マジック・オーケストラ","url":"https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E3%83%BB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/hosono-haruomi.jpg"}</script>
 
-<script src="js/config.js?v=202"></script>
-<script src="js/seed.js?v=202"></script>
-<script src="js/sources.js?v=202"></script>
-<script src="js/backend.js?v=202"></script>
-<script src="js/store.js?v=202"></script>
-<script src="js/social.js?v=202"></script>
-<script src="js/render.js?v=202"></script>
-<script src="js/login.js?v=202"></script>
-<script src="js/login-page.js?v=202"></script>
-<script src="js/report.js?v=202"></script>
-<script src="js/transition.js?v=202"></script>
-<script src="js/app.js?v=202"></script>
+<script src="js/config.js?v=203"></script>
+<script src="js/seed.js?v=203"></script>
+<script src="js/sources.js?v=203"></script>
+<script src="js/backend.js?v=203"></script>
+<script src="js/store.js?v=203"></script>
+<script src="js/social.js?v=203"></script>
+<script src="js/render.js?v=203"></script>
+<script src="js/login.js?v=203"></script>
+<script src="js/login-page.js?v=203"></script>
+<script src="js/report.js?v=203"></script>
+<script src="js/transition.js?v=203"></script>
+<script src="js/app.js?v=203"></script>
 </body>
 </html>

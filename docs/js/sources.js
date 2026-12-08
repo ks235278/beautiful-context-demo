@@ -5604,5 +5604,19 @@ window.BC_SOURCES = {
    "url": "https://kanyoro.com/zhou-enlai.html",
    "primary": true
   }
+ ],
+ "rms-titanic--hosono-haruomi": [
+  {
+   "title": "音の旅人、細野晴臣 インタビュー",
+   "site": "PAPERSKY",
+   "url": "https://papersky.jp/archive/haruomi-hosono/",
+   "primary": true
+  },
+  {
+   "title": "「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/45331?page=4",
+   "primary": false
+  }
  ]
 };
