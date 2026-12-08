@@ -5618,5 +5618,19 @@ window.BC_SOURCES = {
    "url": "https://bunshun.jp/articles/-/45331?page=4",
    "primary": false
   }
+ ],
+ "der-zauberberg--romain-rolland": [
+  {
+   "title": "Mann, Thomas",
+   "site": "Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/sfz57778.html",
+   "primary": true
+  },
+  {
+   "title": "Romain Rolland and German Criticism 1910–1945",
+   "site": "University of Edinburgh Research Archive",
+   "url": "https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86",
+   "primary": false
+  }
  ]
 };
