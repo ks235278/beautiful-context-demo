@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=205">
-<link rel="preload" as="script" href="js/app.js?v=205">
-<link rel="manifest" href="manifest.webmanifest?v=205">
+<link rel="preload" as="script" href="js/seed.js?v=206">
+<link rel="preload" as="script" href="js/app.js?v=206">
+<link rel="manifest" href="manifest.webmanifest?v=206">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=205"></script>
-<link rel="stylesheet" href="app.css?v=205">
+<script src="js/theme.js?v=206"></script>
+<link rel="stylesheet" href="app.css?v=206">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=205">
-<link rel="stylesheet" href="fade.css?v=205">
+<link rel="stylesheet" href="ux.css?v=206">
+<link rel="stylesheet" href="fade.css?v=206">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=205">
+<link rel="stylesheet" href="ink.css?v=206">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/martin-heidegger--hannah-arendt/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>哲学者と、その学生だった哲学者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/martin-heidegger.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hannah-arendt.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>〈わたし〉と国家のあいだに立つ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/jidai-no-kishimi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hannah-arendt.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/washida-kiyokazu--jidai-no-kishimi/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>時代を拒むほど、時代に絡めとられる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/washida-kiyokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/jidai-no-kishimi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/washida-kiyokazu--homme-less/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>哲学者は、服を着ることを考えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/washida-kiyokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/homme-less.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/homme-less--happy-pharrell/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>屋根のない部屋でも、手を叩ける。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/homme-less.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/happy-pharrell.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/hannah-arendt--nineteen-eighty-four/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>人を丸ごと呑み込む国家のしくみ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hannah-arendt.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nineteen-eighty-four.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>〈わたし〉と国家のあいだに立つ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/jidai-no-kishimi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hannah-arendt.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/washida-kiyokazu--jidai-no-kishimi/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>時代を拒むほど、時代に絡めとられる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/washida-kiyokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/jidai-no-kishimi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/washida-kiyokazu--homme-less/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>哲学者は、服を着ることを考えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/washida-kiyokazu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/homme-less.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/homme-less--happy-pharrell/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>屋根のない部屋でも、手を叩ける。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/homme-less.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/happy-pharrell.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -298,110 +298,110 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hannah-arendt--nineteen-eighty-four/">
+          <a class="seg" href="c/martin-heidegger--hannah-arendt/">
             
-            <small>［全体主義］　似ている</small>
-            <b><span class="seg-copy">人を丸ごと呑み込む国家のしくみ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nineteen-eighty-four/?c=hannah-arendt--nineteen-eighty-four">
-            <span class="st-img"><img src="img/works/nineteen-eighty-four.jpg" alt="ジョージ・オーウェル『1984年』" data-k="nineteen-eighty-four" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1949年</small>
-              <b>ジョージ・オーウェル『1984年』</b><span>「ビッグ・ブラザー」がすべてを監視する全体主義国家オセアニアで、真理省に勤めるウィンストンが体制に疑いを抱く。</span></span>
+            <small>［師と弟子］　事実</small>
+            <b><span class="seg-copy">哲学者と、その学生だった哲学者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/martin-heidegger/?c=martin-heidegger--hannah-arendt">
+            <span class="st-img"><img src="img/works/martin-heidegger.jpg" alt="マルティン・ハイデッガー" data-k="martin-heidegger" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1889年</small>
+              <b>マルティン・ハイデッガー</b><span>ドイツの哲学者。『存在と時間』で、人間を、世界の中にすでに投げ込まれて生きている存在として捉え直した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/nineteen-eighty-four--think-different/">
+          <a class="seg" href="c/affordance--martin-heidegger/">
             
-            <small>［1984年は『1984年』のようにはならない］　ハブ</small>
-            <b><span class="seg-copy">ビッグ・ブラザーを、ハンマーが打ち砕いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/think-different/?c=nineteen-eighty-four--think-different">
-            <span class="st-img"><img src="img/works/think-different.jpg" alt="アップル「Think Different」" data-k="think-different" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>広告・1997年</small>
-              <b>アップル「Think Different」</b><span>1997年にアップルが始めた広告キャンペーン。アインシュタイン、ガンディー、ピカソら、世界を変えた「クレイジーな人たち」への賛辞を掲げた。</span></span>
+            <small>［道具の哲学］　似ている</small>
+            <b><span class="seg-copy">金槌は、使うときにだけ現れる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/affordance/?c=affordance--martin-heidegger">
+            <span class="st-img"><img src="img/works/affordance.jpg" alt="アフォーダンス" data-k="affordance" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>思想・1979年</small>
+              <b>アフォーダンス</b><span>環境が動物に与える、行為の可能性。椅子は「座る」ことを、取っ手は「つかむ」ことをアフォードする。ギブソンの造語。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/buckminster-fuller--think-different/">
+          <a class="seg" href="c/affordance--minakata-mandala/">
             
-            <small>［クレイジーな人たち］　事実</small>
-            <b><span class="seg-copy">世界を変えられると本気で信じる一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/buckminster-fuller/?c=buckminster-fuller--think-different">
-            <span class="st-img"><img src="img/works/buckminster-fuller.jpg" alt="バックミンスター・フラー" data-k="buckminster-fuller" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1895年</small>
-              <b>バックミンスター・フラー</b><span>ジオデシック・ドームで知られるアメリカの思想家・建築家。「宇宙船地球号」という言葉を広めた。</span></span>
+            <small>［見て、飲む］　似ている</small>
+            <b><span class="seg-copy">物との関わりを、二人は「飲む」を例に書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-mandala/?c=affordance--minakata-mandala">
+            <span class="st-img"><img src="img/works/minakata-mandala.jpg" alt="南方曼荼羅" data-k="minakata-mandala" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>思想・1903年</small>
+              <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/buckminster-fuller--spaceship-earth/">
+          <a class="seg" href="c/minakata-kumagusu--minakata-mandala/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">地球には、操縦マニュアルがない。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/spaceship-earth/?c=buckminster-fuller--spaceship-earth">
-            <span class="st-img"><img src="img/works/spaceship-earth.jpg" alt="バックミンスター・フラー『宇宙船地球号 操縦マニュアル』" data-k="spaceship-earth" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1969年</small>
-              <b>バックミンスター・フラー『宇宙船地球号 操縦マニュアル』</b><span>地球を、限られた資源で航行する一隻の宇宙船にたとえ、人類はその操縦のしかたを学ばねばならないと説いた。</span></span>
+            <small>［書き手と図］　作者と作品</small>
+            <b><span class="seg-copy">世界のつながりを、一枚の図に描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-kumagusu/?c=minakata-kumagusu--minakata-mandala">
+            <span class="st-img"><img src="img/works/minakata-kumagusu.jpg" alt="南方熊楠" data-k="minakata-kumagusu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>南方熊楠</b><span>和歌山生まれの博物学者。粘菌の研究で知られ、若い頃はロンドンの大英博物館に通って学んだ。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--spaceship-earth/">
+          <a class="seg" href="c/minakata-kumagusu--natsume-soseki/">
             
-            <small>［地球という船］　似ている</small>
-            <b><span class="seg-copy">人類は、船を乗り換えられるか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=interstellar--spaceship-earth">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
+            <small>［ロンドンの入れ違い］　事実</small>
+            <b><span class="seg-copy">同じ年生まれの二人は、ロンドンで入れ違った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/natsume-soseki/?c=minakata-kumagusu--natsume-soseki">
+            <span class="st-img"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>夏目漱石</b><span>『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/think-different--uniqlock/">
+          <a class="seg" href="c/kusamakura--natsume-soseki/">
             
-            <small>［時代を刻んだ広告］　似ている</small>
-            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
-            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>CM・2007年</small>
-              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
+            <small>［旅が生んだ『草枕』］　作者と作品</small>
+            <b><span class="seg-copy">「非人情」の小説には、漱石の芸術論が表れた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kusamakura/?c=kusamakura--natsume-soseki">
+            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1906年</small>
+              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/william-shakespeare--natsume-soseki/">
+          <a class="seg" href="c/glenn-gould--kusamakura/">
             
-            <small>［クレイグ先生］　事実</small>
-            <b><span class="seg-copy">漱石の個人教授は、シェイクスピア学者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/william-shakespeare/?c=william-shakespeare--natsume-soseki">
-            <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1564年</small>
-              <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
+            <small>［非人情という共通言語］　事実</small>
+            <b><span class="seg-copy">枕元にあった二冊は、聖書と『草枕』だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/glenn-gould/?c=glenn-gould--kusamakura">
+            <span class="st-img"><img src="img/gould.jpg" alt="グレン・グールド" data-k="glenn-gould" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1932年</small>
+              <b>グレン・グールド</b><span>バッハ演奏で知られ、クラシック音楽における「演奏とは何か」という考え方そのものを変えた20世紀を代表するピアニスト。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--william-shakespeare/">
+          <a class="seg" href="c/glenn-gould--goldberg-variations/">
             
-            <small>［グローブ座の『リア王』］　ハブ</small>
-            <b><span class="seg-copy">配信ドラマの幕開けは、シェイクスピアの舞台。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/did-someone-happen-to-mention-me/?c=did-someone-happen-to-mention-me--william-shakespeare">
-            <span class="st-img"><img src="img/works/did-someone-happen-to-mention-me.jpg" alt="『俺のこと、なんか言ってた？』" data-k="did-someone-happen-to-mention-me" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2026年</small>
-              <b>『俺のこと、なんか言ってた？』</b><span>ロンドンで『リア王』の主演を務めた俳優が、帰国すると誰からも忘れられていた。役所広司主演、宮藤官九郎脚本のNetflixシリーズ。2026年10月配信。</span></span>
+            <small>［デビューと再録音］　事実</small>
+            <b><span class="seg-copy">デビュー盤と同じ曲を、死の前年に録り直した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/goldberg-variations/?c=glenn-gould--goldberg-variations">
+            <span class="st-img"><img src="img/works/goldberg-variations.jpg" alt="バッハ『ゴールドベルク変奏曲』" data-k="goldberg-variations" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1741年</small>
+              <b>バッハ『ゴールドベルク変奏曲』</b><span>アリアと30の変奏からなる鍵盤作品。1741年ごろに出版された。グレン・グールドの1955年の録音によって、20世紀に広く聴かれる曲になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
+          <a class="seg" href="c/goldberg-variations--brad-mehldau/">
             
-            <small>［忘れられた名優］　事実</small>
-            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
-            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1956年</small>
-              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+            <small>［バッハを経由して］　ハブ</small>
+            <b><span class="seg-copy">ゴールドベルクの主題にジャズ奏者が応えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/brad-mehldau/?c=goldberg-variations--brad-mehldau">
+            <span class="st-img"><img src="img/works/brad-mehldau.jpg" alt="ブラッド・メルドー" data-k="brad-mehldau" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1970年</small>
+              <b>ブラッド・メルドー</b><span>アメリカのジャズ・ピアニスト。ピアノ・トリオでの演奏のほか、バッハやロックの曲を独自に解釈した録音でも知られる。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"〈わたし〉と国家のあいだに立つ。","alternativeHeadline":"個人と国家","about":[{"@type":"Book","name":"時代のきしみ——〈わたし〉と国家のあいだ","description":"法律や制度、習俗や縁といった「生の背景」が、個人の存在をどう編み上げているのかを考える哲学エッセイ集。","creator":{"@type":"Person","name":"鷲田清一"}},{"@type":"Person","name":"ハンナ・アーレント","description":"ドイツ生まれの政治哲学者。ナチスを逃れて米国に渡り、『全体主義の起原』『人間の条件』、アイヒマン裁判の報告で「悪の凡庸さ」を論じた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T05:40:00.000Z","dateModified":"2026-09-14T05:40:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。ハンナ・アーレントは『全体主義の起原』で、全体主義が個人の生活のあらゆる面を支配しようとするしくみを分析し、アイヒマン裁判の報告では、自分の頭で考えることをやめた凡庸な人間が、巨大な悪に加担しうることを論じた。鷲田清一の『時代のきしみ』は、副題に〈わたし〉と国家のあいだを掲げる。前田先生が note に書き写した一節も、出典を『＜わたし＞と国家のあいだ』としている。鷲田はその一節で、時代を拒もうとするほど「より緻密に時代に絡みとられてゆく」と書き、システムをかわそうとする「抵抗のスタイル」さえ、存在を編む意味の糸が規定している、と述べる。個人は国家の外に立てるのか。二人の思想家は、半世紀ほどを隔てて、どちらも〈わたし〉と国家のあいだで考えた、とも言える。","url":"https://beautifulcontext.com/c/jidai-no-kishimi--hannah-arendt/","citation":[{"@type":"CreativeWork","name":"About the Hannah Arendt Center","url":"https://hac.bard.edu/about/hannah-arendt","publisher":{"@type":"Organization","name":"Hannah Arendt Center for Politics and Humanities, Bard College"}},{"@type":"CreativeWork","name":"時代のきしみ : \u003cわたし>と国家のあいだ","url":"https://ndlsearch.ndl.go.jp/books/R100000002-I000003678639","publisher":{"@type":"Organization","name":"国立国会図書館サーチ"}},{"@type":"CreativeWork","name":"『＜わたし＞と国家のあいだ』 鷲田清一","url":"https://note.com/mdkh/n/n237fee5ec4bd","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"Hannah Arendt","url":"https://plato.stanford.edu/entries/arendt/","publisher":{"@type":"Organization","name":"Stanford Encyclopedia of Philosophy"}},{"@type":"CreativeWork","name":"The Origins of Totalitarianism","url":"https://en.wikipedia.org/wiki/The_Origins_of_Totalitarianism","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Eichmann in Jerusalem","url":"https://en.wikipedia.org/wiki/Eichmann_in_Jerusalem","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/jidai-no-kishimi.jpg"}</script>
 
-<script src="js/config.js?v=205"></script>
-<script src="js/seed.js?v=205"></script>
-<script src="js/sources.js?v=205"></script>
-<script src="js/backend.js?v=205"></script>
-<script src="js/store.js?v=205"></script>
-<script src="js/social.js?v=205"></script>
-<script src="js/render.js?v=205"></script>
-<script src="js/login.js?v=205"></script>
-<script src="js/login-page.js?v=205"></script>
-<script src="js/report.js?v=205"></script>
-<script src="js/transition.js?v=205"></script>
-<script src="js/app.js?v=205"></script>
+<script src="js/config.js?v=206"></script>
+<script src="js/seed.js?v=206"></script>
+<script src="js/sources.js?v=206"></script>
+<script src="js/backend.js?v=206"></script>
+<script src="js/store.js?v=206"></script>
+<script src="js/social.js?v=206"></script>
+<script src="js/render.js?v=206"></script>
+<script src="js/login.js?v=206"></script>
+<script src="js/login-page.js?v=206"></script>
+<script src="js/report.js?v=206"></script>
+<script src="js/transition.js?v=206"></script>
+<script src="js/app.js?v=206"></script>
 </body>
 </html>

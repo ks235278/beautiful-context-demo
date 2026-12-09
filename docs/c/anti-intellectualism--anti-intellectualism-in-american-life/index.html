@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=205">
-<link rel="preload" as="script" href="js/app.js?v=205">
-<link rel="manifest" href="manifest.webmanifest?v=205">
+<link rel="preload" as="script" href="js/seed.js?v=206">
+<link rel="preload" as="script" href="js/app.js?v=206">
+<link rel="manifest" href="manifest.webmanifest?v=206">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=205"></script>
-<link rel="stylesheet" href="app.css?v=205">
+<script src="js/theme.js?v=206"></script>
+<link rel="stylesheet" href="app.css?v=206">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=205">
-<link rel="stylesheet" href="fade.css?v=205">
+<link rel="stylesheet" href="ux.css?v=206">
+<link rel="stylesheet" href="fade.css?v=206">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=205">
+<link rel="stylesheet" href="ink.css?v=206">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/elmer-gantry--anti-intellectualism-in-american-life/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>熱狂させる伝道者を、映画も歴史書も描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/elmer-gantry.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ひとつの言葉を、一冊の本が論じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/anti-intellectualism-in-american-life--richard-hofstadter/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ピュリッツァー賞を二度受けた歴史家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/richard-hofstadter.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/la-nausee--nobel-literature-laureates/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『嘔吐』の作家は、ノーベル賞を断った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--la-nausee/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>世界がただ在ることに、吐き気がした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/elmer-gantry--anti-intellectualism-in-american-life/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>熱狂させる伝道者を、映画も歴史書も描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/elmer-gantry.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ひとつの言葉を、一冊の本が論じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/anti-intellectualism-in-american-life--richard-hofstadter/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ピュリッツァー賞を二度受けた歴史家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/richard-hofstadter.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/la-nausee--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>互いの小説を、書評しあった二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>英訳の題も、アウトサイダー。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -274,86 +274,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/la-nausee--nobel-literature-laureates/">
+          <a class="seg" href="c/la-nausee--l-etranger/">
             
-            <small>［辞退した作家］　事実</small>
-            <b><span class="seg-copy">『嘔吐』の作家は、ノーベル賞を断った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/la-nausee/?c=la-nausee--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1938年</small>
-              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--la-nausee/">
-            
-            <small>［吐き気］　事実</small>
-            <b><span class="seg-copy">世界がただ在ることに、吐き気がした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--la-nausee">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--colin-wilson/">
-            
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">24歳の作家は、図書館で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/colin-wilson/?c=the-outsider--colin-wilson">
-            <span class="st-img"><img src="img/works/colin-wilson.jpg" alt="コリン・ウィルソン" data-k="colin-wilson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1931年</small>
-              <b>コリン・ウィルソン</b><span>英国の作家・評論家。『アウトサイダー』でデビューし、犯罪やオカルトまで、幅広い主題を書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--k-pax/">
-            
-            <small>［外から来た者］　似ている</small>
-            <b><span class="seg-copy">彼は、遠い星から来たと言う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/k-pax/?c=the-outsider--k-pax">
-            <span class="st-img"><img src="img/works/k-pax.jpg" alt="『光の旅人 K-PAX』" data-k="k-pax" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2001年</small>
-              <b>『光の旅人 K-PAX』</b><span>「K-PAX という星から来た」と語る男プロートと、彼を診る精神科医の物語。ケヴィン・スペイシーとジェフ・ブリッジスが演じた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--fyodor-dostoevsky/">
-            
-            <small>［アウトサイダーの系譜］　事実</small>
-            <b><span class="seg-copy">着想の日の回想に、ラスコーリニコフの名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/fyodor-dostoevsky/?c=the-outsider--fyodor-dostoevsky">
-            <span class="st-img"><img src="img/works/fyodor-dostoevsky.jpg" alt="ドストエフスキー" data-k="fyodor-dostoevsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ドストエフスキー</b><span>ロシアの作家。『罪と罰』『カラマーゾフの兄弟』などで、人間の内面と信仰を深く描いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/crime-and-punishment--fyodor-dostoevsky/">
-            
-            <small>［作家と作品］　作者と作品</small>
-            <b><span class="seg-copy">理屈で殺した青年を、罪の意識が追いつめる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/crime-and-punishment/?c=crime-and-punishment--fyodor-dostoevsky">
-            <span class="st-img"><img src="img/works/crime-and-punishment.jpg" alt="罪と罰" data-k="crime-and-punishment" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1866年</small>
-              <b>罪と罰</b><span>貧しい元学生ラスコーリニコフが、自分の理屈で老婆を殺し、罪の意識に追いつめられていく長編小説。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--barbusse-l-enfer/">
-            
-            <small>［壁の穴から］　事実</small>
-            <b><span class="seg-copy">壁の穴から、世界を覗いた男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/barbusse-l-enfer/?c=the-outsider--barbusse-l-enfer">
-            <span class="st-img"><img src="img/works/barbusse-l-enfer.jpg" alt="アンリ・バルビュス『地獄』" data-k="barbusse-l-enfer" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1908年</small>
-              <b>アンリ・バルビュス『地獄』</b><span>パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。</span></span>
+            <small>［書評の往復］　事実</small>
+            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/l-etranger/?c=la-nausee--l-etranger">
+            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1942年</small>
+              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -362,22 +290,10 @@ document.addEventListener('click', function (e) {
             
             <small>［同じ英題］　事実</small>
             <b><span class="seg-copy">英訳の題も、アウトサイダー。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/l-etranger/?c=the-outsider--l-etranger">
-            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1942年</small>
-              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/la-nausee--l-etranger/">
-            
-            <small>［書評の往復］　事実</small>
-            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/la-nausee/?c=la-nausee--l-etranger">
-            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1938年</small>
-              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--l-etranger">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -403,6 +319,90 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1853年</small>
               <b>フィンセント・ファン・ゴッホ</b><span>オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/vincent-van-gogh--akira-kurosawas-dreams/">
+            
+            <small>［鴉］　事実</small>
+            <b><span class="seg-copy">黒澤の夢のゴッホを、スコセッシが演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/akira-kurosawas-dreams/?c=vincent-van-gogh--akira-kurosawas-dreams">
+            <span class="st-img"><img src="img/works/akira-kurosawas-dreams.jpg" alt="黒澤明『夢』" data-k="akira-kurosawas-dreams" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1990年</small>
+              <b>黒澤明『夢』</b><span>黒澤明が実際に繰り返し見た夢をもとにした、八つの短い話からなる映画。寺尾聰が全編の「私」を演じた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--t-e-lawrence/">
+            
+            <small>［名前を捨てた英雄］　事実</small>
+            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
+            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1888年</small>
+              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-e-lawrence--lawrence-of-arabia/">
+            
+            <small>［本人が止めた映画］　事実</small>
+            <b><span class="seg-copy">本人が生前に、止めていた映画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lawrence-of-arabia/?c=t-e-lawrence--lawrence-of-arabia">
+            <span class="st-img"><img src="img/works/lawrence-of-arabia.jpg" alt="デヴィッド・リーン『アラビアのロレンス』" data-k="lawrence-of-arabia" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1962年</small>
+              <b>デヴィッド・リーン『アラビアのロレンス』</b><span>T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+            
+            <small>［借りた名前］　事実</small>
+            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=t-e-lawrence--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+            
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--ezra-pound/">
+            
+            <small>［石の家の冬］　事実</small>
+            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
+            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/ezra-pound--the-waste-land/">
+            
+            <small>［削った友人］　事実</small>
+            <b><span class="seg-copy">友人の赤ペンが、『荒地』を形にした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-waste-land/?c=ezra-pound--the-waste-land">
+            <span class="st-img"><img src="img/works/the-waste-land.jpg" alt="長編詩『荒地』The Waste Land" data-k="the-waste-land" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1922年</small>
+              <b>長編詩『荒地』The Waste Land</b><span>「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ひとつの言葉を、一冊の本が論じた。","alternativeHeadline":"言葉と本","about":[{"@type":"CreativeWork","name":"反知性主義","description":"知性や知識人への反発・不信を表す言葉。ホーフスタッター『アメリカの反知性主義』（1963）は、この言葉をテーマにアメリカ社会の歴史を論じた。","creator":{"@type":"Person","name":"言葉"}},{"@type":"Book","name":"アメリカの反知性主義","description":"アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。","creator":{"@type":"Person","name":"リチャード・ホーフスタッター（田村哲夫 訳）"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:20:00.000Z","dateModified":"2026-09-30T05:20:00.000Z","inLanguage":"ja","articleBody":"「反知性主義」という言葉を、そのまま題名に掲げた歴史書がある。「反知性主義」は、知性や知識人に対する反発や不信を表す言葉だ。その歴史書が、リチャード・ホーフスタッター『アメリカの反知性主義』（1963）である。この言葉をテーマに、アメリカ社会の歴史を一冊で論じ、ピュリッツァー賞を受けた。ホーフスタッターは、反知性主義を知的生活への憤りと言い表している。日本では2015年に、論壇などでこの言葉が盛んに使われ、一種の流行語になった。ただ、単に知性のない者を批判する言葉として使われることも多いとされる。この言葉がもともとどんな議論のなかで語られていたのか。それを確かめる手がかりの一つが、この本である。","url":"https://beautifulcontext.com/c/anti-intellectualism--anti-intellectualism-in-american-life/","citation":[{"@type":"CreativeWork","name":"Richard Hofstadter","url":"https://c250.columbia.edu/c250_celebrates/remarkable_columbians/richard_hofstadter.html","publisher":{"@type":"Organization","name":"Columbia University (Columbia 250)"}},{"@type":"CreativeWork","name":"反知性主義","url":"https://ja.wikipedia.org/wiki/%E5%8F%8D%E7%9F%A5%E6%80%A7%E4%B8%BB%E7%BE%A9","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Anti-Intellectualism in American Life","url":"https://en.wikipedia.org/wiki/Anti-Intellectualism_in_American_Life","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Anti-intellectualism","url":"https://en.wikipedia.org/wiki/Anti-intellectualism","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/anti-intellectualism.jpg"}</script>
 
-<script src="js/config.js?v=205"></script>
-<script src="js/seed.js?v=205"></script>
-<script src="js/sources.js?v=205"></script>
-<script src="js/backend.js?v=205"></script>
-<script src="js/store.js?v=205"></script>
-<script src="js/social.js?v=205"></script>
-<script src="js/render.js?v=205"></script>
-<script src="js/login.js?v=205"></script>
-<script src="js/login-page.js?v=205"></script>
-<script src="js/report.js?v=205"></script>
-<script src="js/transition.js?v=205"></script>
-<script src="js/app.js?v=205"></script>
+<script src="js/config.js?v=206"></script>
+<script src="js/seed.js?v=206"></script>
+<script src="js/sources.js?v=206"></script>
+<script src="js/backend.js?v=206"></script>
+<script src="js/store.js?v=206"></script>
+<script src="js/social.js?v=206"></script>
+<script src="js/render.js?v=206"></script>
+<script src="js/login.js?v=206"></script>
+<script src="js/login-page.js?v=206"></script>
+<script src="js/report.js?v=206"></script>
+<script src="js/transition.js?v=206"></script>
+<script src="js/app.js?v=206"></script>
 </body>
 </html>

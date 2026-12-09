@@ -5652,5 +5652,25 @@ window.BC_SOURCES = {
    "url": "https://eiga.com/movie/46423/",
    "primary": false
   }
+ ],
+ "war-of-the-worlds-2005--christopher-nolan": [
+  {
+   "title": "Christopher Nolan Gets Candid on the State of Movies, Rise of TV and Spielberg’s Influence",
+   "site": "Yahoo Entertainment（Variety転載）",
+   "url": "https://www.yahoo.com/entertainment/christopher-nolan-gets-candid-state-140009307.html",
+   "primary": false
+  },
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "Christopher Nolan: a showman’s odyssey",
+   "site": "BFI Sight and Sound",
+   "url": "https://www.bfi.org.uk/sight-and-sound/interviews/christopher-nolan-showmans-odyssey-oppenheimer",
+   "primary": false
+  }
  ]
 };

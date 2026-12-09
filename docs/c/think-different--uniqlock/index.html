@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=205">
-<link rel="preload" as="script" href="js/app.js?v=205">
-<link rel="manifest" href="manifest.webmanifest?v=205">
+<link rel="preload" as="script" href="js/seed.js?v=206">
+<link rel="preload" as="script" href="js/app.js?v=206">
+<link rel="manifest" href="manifest.webmanifest?v=206">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=205"></script>
-<link rel="stylesheet" href="app.css?v=205">
+<script src="js/theme.js?v=206"></script>
+<link rel="stylesheet" href="app.css?v=206">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=205">
-<link rel="stylesheet" href="fade.css?v=205">
+<link rel="stylesheet" href="ux.css?v=206">
+<link rel="stylesheet" href="fade.css?v=206">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=205">
+<link rel="stylesheet" href="ink.css?v=206">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/interstellar--spaceship-earth/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>人類は、船を乗り換えられるか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/interstellar.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/spaceship-earth.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>商品の説明をせず、ブランドを語った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/uniqlock.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/william-shakespeare--natsume-soseki/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>漱石の個人教授は、シェイクスピア学者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/did-someone-happen-to-mention-me--william-shakespeare/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>配信ドラマの幕開けは、シェイクスピアの舞台。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/did-someone-happen-to-mention-me--yakusho-koji/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>世界の名優が演じる、忘れられた名優。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/james-j-gibson--affordance/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>椅子は「座る」ことを差し出している。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/james-j-gibson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>商品の説明をせず、ブランドを語った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/uniqlock.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/william-shakespeare--natsume-soseki/" aria-label="漱石の個人教授は、シェイクスピア学者。：ウィリアム・シェイクスピア ＋ 夏目漱石"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［クレイグ先生］</span><i class="rt">約30秒</i></small><b>漱石の個人教授は、シェイクスピア学者。</b><em>ウィリアム・シェイクスピア ＋ <span class="nb">夏目漱石</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/rudyard-kipling--the-white-mans-burden/" aria-label="英国の詩人が、米国に呼びかけた。：ラドヤード・キップリング ＋ キップリング「白人の責務」"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［米国への呼びかけ］</span><i class="rt">約30秒</i></small><b>英国の詩人が、米国に呼びかけた。</b><em>ラドヤード・キップリング ＋ <span class="nb">キップリング「白人の責務」</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/william-shakespeare/?c=william-shakespeare--natsume-soseki">
-            <span class="st-img"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1564年</small>
-              <b>ウィリアム・シェイクスピア</b><span>イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。</span></span>
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--william-shakespeare/">
+          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
             
-            <small>［グローブ座の『リア王』］　ハブ</small>
-            <b><span class="seg-copy">配信ドラマの幕開けは、シェイクスピアの舞台。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/did-someone-happen-to-mention-me/?c=did-someone-happen-to-mention-me--william-shakespeare">
-            <span class="st-img"><img src="img/works/did-someone-happen-to-mention-me.jpg" alt="『俺のこと、なんか言ってた？』" data-k="did-someone-happen-to-mention-me" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2026年</small>
-              <b>『俺のこと、なんか言ってた？』</b><span>ロンドンで『リア王』の主演を務めた俳優が、帰国すると誰からも忘れられていた。役所広司主演、宮藤官九郎脚本のNetflixシリーズ。2026年10月配信。</span></span>
+            <small>［帝国の内側］　ハブ</small>
+            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
+            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1936年</small>
+              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
+          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
             
-            <small>［忘れられた名優］　事実</small>
-            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
-            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1956年</small>
-              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+            <small>［アジアで育つ］　似ている</small>
+            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
+            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1892年</small>
+              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yakusho-koji--wim-wenders/">
+          <a class="seg" href="c/der-zauberberg--romain-rolland/">
             
-            <small>［東京のトイレ］　事実</small>
-            <b><span class="seg-copy">天使の街の監督が、東京の清掃員を撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/wim-wenders/?c=yakusho-koji--wim-wenders">
-            <span class="st-img"><img src="img/works/wim-wenders.jpg" alt="ヴィム・ヴェンダース" data-k="wim-wenders" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ヴィム・ヴェンダース</b><span>ドイツの映画監督。『パリ、テキサス』『ベルリン・天使の詩』のほか、東京を舞台にした『PERFECT DAYS』も撮った。</span></span>
+            <small>［戦時の論争］　ハブ</small>
+            <b><span class="seg-copy">戦時論争の余波が『魔の山』へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--romain-rolland">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/wings-of-desire--wim-wenders/">
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">壁のあった街を、天使の目で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/wings-of-desire/?c=wings-of-desire--wim-wenders">
-            <span class="st-img"><img src="img/works/wings-of-desire.jpg" alt="映画『ベルリン・天使の詩』" data-k="wings-of-desire" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1987年</small>
-              <b>映画『ベルリン・天使の詩』</b><span>壁のあった時代のベルリンで、人々の心の声を聞き続けてきた天使が、人間になることを選ぶ物語。</span></span>
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/bruno-ganz--wings-of-desire/">
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
             
-            <small>［天使ダミエル］　作者と作品</small>
-            <b><span class="seg-copy">人の心の声を聞く天使はやがて人間になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/bruno-ganz/?c=bruno-ganz--wings-of-desire">
-            <span class="st-img"><img src="img/works/bruno-ganz.jpg" alt="ブルーノ・ガンツ" data-k="bruno-ganz" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ブルーノ・ガンツ</b><span>スイス出身の俳優。『ベルリン・天使の詩』の天使ダミエル、『ヒトラー〜最期の12日間〜』のヒトラーを演じた。</span></span>
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/downfall--bruno-ganz/">
+          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
             
-            <small>［ヒトラーを演じた人］　作者と作品</small>
-            <b><span class="seg-copy">天使を演じた俳優が、独裁者を演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/downfall/?c=downfall--bruno-ganz">
-            <span class="st-img"><img src="img/works/downfall.jpg" alt="映画『ヒトラー〜最期の12日間〜』" data-k="downfall" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・2004年</small>
-              <b>映画『ヒトラー〜最期の12日間〜』</b><span>ベルリン陥落直前、総統地下壕で過ごしたヒトラーの最期の日々を、秘書の証言などをもとに描いたドイツ映画。</span></span>
+            <small>［運命の映画音楽］　事実</small>
+            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=hosono-haruomi--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1934年</small>
+              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-bunker--downfall/">
+          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
             
-            <small>［同じ地下壕］　ハブ</small>
-            <b><span class="seg-copy">地下壕の最後の日々を、二本の映画が描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-bunker-1981/?c=the-bunker--downfall">
-            <span class="st-img"><img src="img/works/the-bunker-1981.jpg" alt="テレビ映画『ザ・バンカー』" data-k="the-bunker-1981" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1981年</small>
-              <b>テレビ映画『ザ・バンカー』</b><span>ベルリンの総統地下壕で過ごしたヒトラーの最後の日々を、ジェームズ・P・オドネルの著書をもとに描いたアメリカのテレビ映画。アンソニー・ホプキンスがヒトラーを演じ、エミー賞（主演男優賞）を受けた。</span></span>
+            <small>［氷山の客船］　ハブ</small>
+            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--night-on-the-galactic-railroad">
+            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>船・1912年</small>
+              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/anthony-hopkins--the-bunker/">
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
             
-            <small>［ヒトラーとレクター］　作者と作品</small>
-            <b><span class="seg-copy">レクター博士も、ヒトラーを演じていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anthony-hopkins/?c=anthony-hopkins--the-bunker">
-            <span class="st-img"><img src="img/works/anthony-hopkins.jpg" alt="アンソニー・ホプキンス" data-k="anthony-hopkins" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>アンソニー・ホプキンス</b><span>英国ウェールズ出身の俳優。『羊たちの沈黙』のハンニバル・レクター役でアカデミー主演男優賞を受賞した。</span></span>
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--anthony-hopkins/">
+          <a class="seg" href="c/parasyte--historie/">
             
-            <small>［レクター博士］　作者と作品</small>
-            <b><span class="seg-copy">16分ほどの出演で、主演男優賞をとった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-silence-of-the-lambs/?c=the-silence-of-the-lambs--anthony-hopkins">
-            <span class="st-img"><img src="img/works/the-silence-of-the-lambs.jpg" alt="映画『羊たちの沈黙』" data-k="the-silence-of-the-lambs" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1991年</small>
-              <b>映画『羊たちの沈黙』</b><span>FBI訓練生クラリスが、収監中の精神科医ハンニバル・レクターの助言を得て連続殺人犯を追うサスペンス。アカデミー賞の主要5部門を受賞した。</span></span>
+            <small>［岩明均の二作］　作者と作品</small>
+            <b><span class="seg-copy">現代の寄生生物から、古代の歴史を描く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/historie/?c=parasyte--historie">
+            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・2003年</small>
+              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--jonathan-demme/">
+          <a class="seg" href="c/iwaaki-hitoshi--historie/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">ライブ映画の監督が、サスペンスを撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/jonathan-demme/?c=the-silence-of-the-lambs--jonathan-demme">
-            <span class="st-img"><img src="img/works/jonathan-demme.jpg" alt="ジョナサン・デミ" data-k="jonathan-demme" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ジョナサン・デミ</b><span>アメリカの映画監督。『羊たちの沈黙』でアカデミー監督賞。『フィラデルフィア』や、トーキング・ヘッズのライブ映画『ストップ・メイキング・センス』も手がけた。</span></span>
+            <small>［古代を描く］　作者と作品</small>
+            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--historie">
+            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1960年</small>
+              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--jodie-foster/">
+          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
             
-            <small>［クラリス・スターリング］　作者と作品</small>
-            <b><span class="seg-copy">怪物と向き合ったのは、一人の訓練生だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/jodie-foster/?c=the-silence-of-the-lambs--jodie-foster">
-            <span class="st-img"><img src="img/works/jodie-foster.jpg" alt="ジョディ・フォスター" data-k="jodie-foster" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ジョディ・フォスター</b><span>アメリカの俳優・映画監督。子役から活躍し、『羊たちの沈黙』のクラリス役で二度目のアカデミー主演女優賞を受賞した。</span></span>
+            <small>［作者と代表作］　作者と作品</small>
+            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/parasyte/?c=iwaaki-hitoshi--parasyte">
+            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>漫画・1989年</small>
+              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"商品の説明をせず、ブランドを語った。","alternativeHeadline":"時代を刻んだ広告","about":[{"@type":"CreativeWork","name":"アップル「Think Different」","description":"1997年にアップルが始めた広告キャンペーン。アインシュタイン、ガンディー、ピカソら、世界を変えた「クレイジーな人たち」への賛辞を掲げた。","creator":{"@type":"Person","name":"アップル"}},{"@type":"CreativeWork","name":"UNIQLOCK","description":"ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。","creator":{"@type":"Person","name":"ユニクロ"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T09:00:00.000Z","dateModified":"2026-09-30T09:00:00.000Z","inLanguage":"ja","articleBody":"商品の説明をせずに、世界観で記憶に残る。1997年のアップル「Think Different」の60秒版は、白黒の映像に、アインシュタインやガンディーら20世紀を象徴する17人の姿を並べた。人物のポートレートを使った印刷広告には、アップルの製品への言及がなかった。2007年6月、ポロシャツのキャンペーンの一環として登場したユニクロ「UNIQLOCK」は、服の説明はせず、ユニクロの服を着たダンサーの踊りと音楽で時刻を刻み続けた。ブログに貼れる時計として世界各国に広まり、2008年にはカンヌ国際広告祭のチタニウム部門とサイバー部門でグランプリを受けた。二つの広告に共通するのは、ブランドの世界観を発信しようとしたことだ。","url":"https://beautifulcontext.com/c/think-different--uniqlock/","citation":[{"@type":"CreativeWork","name":"『UNIQLOCK』 世界三大広告賞を連続受賞！\"カンヌ国際広告祭\" でグランプリを獲得","url":"https://www.fastretailing.com/jp/group/news/0806231600.html","publisher":{"@type":"Organization","name":"ファーストリテイリング"}},{"@type":"CreativeWork","name":"『UNIQLOCK』が、世界三大広告賞の一つ\"One Show\"のインタラクティブ部門でグランプリを受賞！","url":"https://www.fastretailing.com/jp/group/news/0805121600.html","publisher":{"@type":"Organization","name":"ファーストリテイリング"}},{"@type":"CreativeWork","name":"Think different","url":"https://en.wikipedia.org/wiki/Think_different","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"The history of the Apple Think Different slogan","url":"https://www.creativereview.co.uk/apple-think-different-slogan/","publisher":{"@type":"Organization","name":"Creative Review"}}],"image":"https://beautifulcontext.com/img/works/think-different.jpg"}</script>
 
-<script src="js/config.js?v=205"></script>
-<script src="js/seed.js?v=205"></script>
-<script src="js/sources.js?v=205"></script>
-<script src="js/backend.js?v=205"></script>
-<script src="js/store.js?v=205"></script>
-<script src="js/social.js?v=205"></script>
-<script src="js/render.js?v=205"></script>
-<script src="js/login.js?v=205"></script>
-<script src="js/login-page.js?v=205"></script>
-<script src="js/report.js?v=205"></script>
-<script src="js/transition.js?v=205"></script>
-<script src="js/app.js?v=205"></script>
+<script src="js/config.js?v=206"></script>
+<script src="js/seed.js?v=206"></script>
+<script src="js/sources.js?v=206"></script>
+<script src="js/backend.js?v=206"></script>
+<script src="js/store.js?v=206"></script>
+<script src="js/social.js?v=206"></script>
+<script src="js/render.js?v=206"></script>
+<script src="js/login.js?v=206"></script>
+<script src="js/login-page.js?v=206"></script>
+<script src="js/report.js?v=206"></script>
+<script src="js/transition.js?v=206"></script>
+<script src="js/app.js?v=206"></script>
 </body>
 </html>

@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=205">
-<link rel="preload" as="script" href="js/app.js?v=205">
-<link rel="manifest" href="manifest.webmanifest?v=205">
+<link rel="preload" as="script" href="js/seed.js?v=206">
+<link rel="preload" as="script" href="js/app.js?v=206">
+<link rel="manifest" href="manifest.webmanifest?v=206">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=205"></script>
-<link rel="stylesheet" href="app.css?v=205">
+<script src="js/theme.js?v=206"></script>
+<link rel="stylesheet" href="app.css?v=206">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=205">
-<link rel="stylesheet" href="fade.css?v=205">
+<link rel="stylesheet" href="ux.css?v=206">
+<link rel="stylesheet" href="fade.css?v=206">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=205">
+<link rel="stylesheet" href="ink.css?v=206">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ウィリアム・シェイクスピアの作品ページへ"><div class="art"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="夏目漱石の作品ページへ"><div class="art"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ウィリアム・シェイクスピア">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ウィリアム・シェイクスピアの作品ページへ"><div class="art"><img src="img/works/william-shakespeare.jpg" alt="ウィリアム・シェイクスピア" data-k="william-shakespeare" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="夏目漱石の作品ページへ"><div class="art"><img src="img/works/natsume-soseki.jpg" alt="夏目漱石" data-k="natsume-soseki" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：夏目漱石">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/think-different--uniqlock/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>商品の説明をせず、ブランドを語った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/uniqlock.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>漱石の個人教授は、シェイクスピア学者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/did-someone-happen-to-mention-me--william-shakespeare/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>配信ドラマの幕開けは、シェイクスピアの舞台。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/did-someone-happen-to-mention-me--yakusho-koji/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>世界の名優が演じる、忘れられた名優。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/yakusho-koji--wim-wenders/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>天使の街の監督が、東京の清掃員を撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/wim-wenders.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/did-someone-happen-to-mention-me--william-shakespeare/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>配信ドラマの幕開けは、シェイクスピアの舞台。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>漱石の個人教授は、シェイクスピア学者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/natsume-soseki--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>漱石はロンドンで、周恩来は東京で書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-tokyo-diary/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>百年前の留学生は、神田の街を歩いていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kanyoro--zhou-enlai/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>留学生の日記に、店の名が刻まれた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kanyoro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-enlai.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/did-someone-happen-to-mention-me--william-shakespeare/" aria-label="配信ドラマの幕開けは、シェイクスピアの舞台。：『俺のこと、なんか言ってた？』 ＋ ウィリアム・シェイクスピア"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［グローブ座の『リア王』］</span><i class="rt">約30秒</i></small><b>配信ドラマの幕開けは、シェイクスピアの舞台。</b><em>『俺のこと、なんか言ってた？』 ＋ <span class="nb">ウィリアム・シェイクスピア</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/natsume-soseki--zhou-tokyo-diary/" aria-label="漱石はロンドンで、周恩来は東京で書いた。：夏目漱石 ＋ 周恩来『十九歳の東京日記』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/zhou-diary.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［異国の都の記録］</span><i class="rt">約40秒</i></small><b>漱石はロンドンで、周恩来は東京で書いた。</b><em>夏目漱石 ＋ <span class="nb">周恩来『十九歳の東京日記』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/did-someone-happen-to-mention-me/?c=did-someone-happen-to-mention-me--william-shakespeare">
-            <span class="st-img"><img src="img/works/did-someone-happen-to-mention-me.jpg" alt="『俺のこと、なんか言ってた？』" data-k="did-someone-happen-to-mention-me" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2026年</small>
-              <b>『俺のこと、なんか言ってた？』</b><span>ロンドンで『リア王』の主演を務めた俳優が、帰国すると誰からも忘れられていた。役所広司主演、宮藤官九郎脚本のNetflixシリーズ。2026年10月配信。</span></span>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=natsume-soseki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/did-someone-happen-to-mention-me--yakusho-koji/">
+          <a class="seg" href="c/kanyoro--zhou-tokyo-diary/">
             
-            <small>［忘れられた名優］　事実</small>
-            <b><span class="seg-copy">世界の名優が演じる、忘れられた名優。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yakusho-koji/?c=did-someone-happen-to-mention-me--yakusho-koji">
-            <span class="st-img"><img src="img/works/yakusho-koji.jpg" alt="役所広司" data-k="yakusho-koji" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1956年</small>
-              <b>役所広司</b><span>『Shall we ダンス？』『CURE』などに出演。2023年、ヴィム・ヴェンダース監督『PERFECT DAYS』でカンヌ国際映画祭の男優賞を受けた。</span></span>
+            <small>［若き日の東京］　事実</small>
+            <b><span class="seg-copy">百年前の留学生は、神田の街を歩いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yakusho-koji--wim-wenders/">
+          <a class="seg" href="c/kanyoro--zhou-enlai/">
             
-            <small>［東京のトイレ］　事実</small>
-            <b><span class="seg-copy">天使の街の監督が、東京の清掃員を撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/wim-wenders/?c=yakusho-koji--wim-wenders">
-            <span class="st-img"><img src="img/works/wim-wenders.jpg" alt="ヴィム・ヴェンダース" data-k="wim-wenders" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ヴィム・ヴェンダース</b><span>ドイツの映画監督。『パリ、テキサス』『ベルリン・天使の詩』のほか、東京を舞台にした『PERFECT DAYS』も撮った。</span></span>
+            <small>［日記に残る店］　事実</small>
+            <b><span class="seg-copy">留学生の日記に、店の名が刻まれた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-enlai/?c=kanyoro--zhou-enlai">
+            <span class="st-img"><img src="img/works/zhou-enlai.jpg" alt="周恩来" data-k="zhou-enlai" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1898年</small>
+              <b>周恩来</b><span>1917年から1919年まで日本に留学し、帰国後は革命運動に加わった。1949年の建国から亡くなるまで、政務院総理、のち国務院総理を務めた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/wings-of-desire--wim-wenders/">
+          <a class="seg" href="c/zhou-enlai--zhou-tokyo-diary/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">壁のあった街を、天使の目で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/wings-of-desire/?c=wings-of-desire--wim-wenders">
-            <span class="st-img"><img src="img/works/wings-of-desire.jpg" alt="映画『ベルリン・天使の詩』" data-k="wings-of-desire" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1987年</small>
-              <b>映画『ベルリン・天使の詩』</b><span>壁のあった時代のベルリンで、人々の心の声を聞き続けてきた天使が、人間になることを選ぶ物語。</span></span>
+            <small>［書き手と日記］　作者と作品</small>
+            <b><span class="seg-copy">のちの総理は、十九歳で東京にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/zhou-tokyo-diary/?c=zhou-enlai--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/zhou-diary.jpg" alt="周恩来『十九歳の東京日記』" data-k="zhou-tokyo-diary" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1918年</small>
+              <b>周恩来『十九歳の東京日記』</b><span>日本に留学していた周恩来が、1918年の東京で書いた日記。日比谷公園、靖国神社、浅草など、19歳の青年が見て回った百年前の東京が記されている。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/bruno-ganz--wings-of-desire/">
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/">
             
-            <small>［天使ダミエル］　作者と作品</small>
-            <b><span class="seg-copy">人の心の声を聞く天使はやがて人間になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/bruno-ganz/?c=bruno-ganz--wings-of-desire">
-            <span class="st-img"><img src="img/works/bruno-ganz.jpg" alt="ブルーノ・ガンツ" data-k="bruno-ganz" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ブルーノ・ガンツ</b><span>スイス出身の俳優。『ベルリン・天使の詩』の天使ダミエル、『ヒトラー〜最期の12日間〜』のヒトラーを演じた。</span></span>
+            <small>［神田の食卓］　ハブ</small>
+            <b><span class="seg-copy">勝どきの餃子から周恩来の日記へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/gyoza-sakaba-kachidoki/?c=gyoza-sakaba-kachidoki--zhou-tokyo-diary">
+            <span class="st-img"><img src="img/works/gyoza-sakaba-kachidoki.jpg" alt="餃子酒場（勝どき店）" data-k="gyoza-sakaba-kachidoki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>餃子酒場（勝どき店）</b><span>勝どき駅近くの、焼き餃子と酒の店。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/downfall--bruno-ganz/">
+          <a class="seg" href="c/kanyoro--gyoza-sakaba-kachidoki/">
             
-            <small>［ヒトラーを演じた人］　作者と作品</small>
-            <b><span class="seg-copy">天使を演じた俳優が、独裁者を演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/downfall/?c=downfall--bruno-ganz">
-            <span class="st-img"><img src="img/works/downfall.jpg" alt="映画『ヒトラー〜最期の12日間〜』" data-k="downfall" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・2004年</small>
-              <b>映画『ヒトラー〜最期の12日間〜』</b><span>ベルリン陥落直前、総統地下壕で過ごしたヒトラーの最期の日々を、秘書の証言などをもとに描いたドイツ映画。</span></span>
+            <small>［勝鬨と留学生］　ハブ</small>
+            <b><span class="seg-copy">勝どきの名も、漢陽楼も日露戦争とつながる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kanyoro/?c=kanyoro--gyoza-sakaba-kachidoki">
+            <span class="st-img"><img src="img/kanyoro.jpg" alt="中国名菜『漢陽楼』" data-k="kanyoro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店・1911年</small>
+              <b>中国名菜『漢陽楼』</b><span>明治四十四年創業を掲げる、東京・神田の中国料理店。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-bunker--downfall/">
+          <a class="seg" href="c/kanyoro--nurungji/">
             
-            <small>［同じ地下壕］　ハブ</small>
-            <b><span class="seg-copy">地下壕の最後の日々を、二本の映画が描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-bunker-1981/?c=the-bunker--downfall">
-            <span class="st-img"><img src="img/works/the-bunker-1981.jpg" alt="テレビ映画『ザ・バンカー』" data-k="the-bunker-1981" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1981年</small>
-              <b>テレビ映画『ザ・バンカー』</b><span>ベルリンの総統地下壕で過ごしたヒトラーの最後の日々を、ジェームズ・P・オドネルの著書をもとに描いたアメリカのテレビ映画。アンソニー・ホプキンスがヒトラーを演じ、エミー賞（主演男優賞）を受けた。</span></span>
+            <small>［東京の中の隣国］　似ている</small>
+            <b><span class="seg-copy">神田の中国料理と、赤坂の韓国料理。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nurungji/?c=kanyoro--nurungji">
+            <span class="st-img"><img src="img/works/nurungji.jpg" alt="ヌルンジ（赤坂）" data-k="nurungji" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>店</small>
+              <b>ヌルンジ（赤坂）</b><span>東京・赤坂の韓国料理店。店名の「ヌルンジ」は韓国語で、釜の底にできるおこげのこと。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/anthony-hopkins--the-bunker/">
+          <a class="seg" href="c/gyoza-sakaba-kachidoki--daiyame/">
             
-            <small>［ヒトラーとレクター］　作者と作品</small>
-            <b><span class="seg-copy">レクター博士も、ヒトラーを演じていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/anthony-hopkins/?c=anthony-hopkins--the-bunker">
-            <span class="st-img"><img src="img/works/anthony-hopkins.jpg" alt="アンソニー・ホプキンス" data-k="anthony-hopkins" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>アンソニー・ホプキンス</b><span>英国ウェールズ出身の俳優。『羊たちの沈黙』のハンニバル・レクター役でアカデミー主演男優賞を受賞した。</span></span>
+            <small>［今夜のだいやめ］　似ている</small>
+            <b><span class="seg-copy">「だいやめ」とは、つまり今夜の一杯だ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/daiyame/?c=gyoza-sakaba-kachidoki--daiyame">
+            <span class="st-img"><img src="img/works/daiyame.jpg" alt="芋焼酎『だいやめ DAIYAME』" data-k="daiyame" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>酒</small>
+              <b>芋焼酎『だいやめ DAIYAME』</b><span>鹿児島の芋焼酎。ライチを思わせる香りで知られる。名前は、一日の疲れを癒やす晩酌を表す鹿児島の言葉から。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--anthony-hopkins/">
+          <a class="seg" href="c/daiyame--domaine-tetta/">
             
-            <small>［レクター博士］　作者と作品</small>
-            <b><span class="seg-copy">16分ほどの出演で、主演男優賞をとった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-silence-of-the-lambs/?c=the-silence-of-the-lambs--anthony-hopkins">
-            <span class="st-img"><img src="img/works/the-silence-of-the-lambs.jpg" alt="映画『羊たちの沈黙』" data-k="the-silence-of-the-lambs" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・ドラマ・1991年</small>
-              <b>映画『羊たちの沈黙』</b><span>FBI訓練生クラリスが、収監中の精神科医ハンニバル・レクターの助言を得て連続殺人犯を追うサスペンス。アカデミー賞の主要5部門を受賞した。</span></span>
+            <small>［名前が語る産地］　似ている</small>
+            <b><span class="seg-copy">焼酎の名は晩酌の言葉、ワイナリーの名は地名。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/domaine-tetta/?c=daiyame--domaine-tetta">
+            <span class="st-img"><img src="img/works/domaine-tetta.jpg" alt="ドメーヌ・テッタ" data-k="domaine-tetta" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ワイナリー</small>
+              <b>ドメーヌ・テッタ</b><span>岡山県新見市哲多町でぶどうを育て、ワインを造るワイナリー。名前は土地の名から。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--jonathan-demme/">
+          <a class="seg" href="c/daiyame--tanqueray-no-ten/">
             
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">ライブ映画の監督が、サスペンスを撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/jonathan-demme/?c=the-silence-of-the-lambs--jonathan-demme">
-            <span class="st-img"><img src="img/works/jonathan-demme.jpg" alt="ジョナサン・デミ" data-k="jonathan-demme" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ジョナサン・デミ</b><span>アメリカの映画監督。『羊たちの沈黙』でアカデミー監督賞。『フィラデルフィア』や、トーキング・ヘッズのライブ映画『ストップ・メイキング・センス』も手がけた。</span></span>
+            <small>［香りで選ぶ蒸留酒］　似ている</small>
+            <b><span class="seg-copy">ライチのような芋焼酎と生の柑橘のジン。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tanqueray-no-ten/?c=daiyame--tanqueray-no-ten">
+            <span class="st-img"><img src="img/works/tanqueray-no-ten.jpg" alt="タンカレー No.10" data-k="tanqueray-no-ten" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>酒</small>
+              <b>タンカレー No.10</b><span>英国のジン、タンカレーの上位銘柄。生の柑橘を使って蒸留されることで知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-silence-of-the-lambs--jodie-foster/">
+          <a class="seg" href="c/king-lear--william-shakespeare/">
             
-            <small>［クラリス・スターリング］　作者と作品</small>
-            <b><span class="seg-copy">怪物と向き合ったのは、一人の訓練生だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/jodie-foster/?c=the-silence-of-the-lambs--jodie-foster">
-            <span class="st-img"><img src="img/works/jodie-foster.jpg" alt="ジョディ・フォスター" data-k="jodie-foster" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>ジョディ・フォスター</b><span>アメリカの俳優・映画監督。子役から活躍し、『羊たちの沈黙』のクラリス役で二度目のアカデミー主演女優賞を受賞した。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/king-lear--anthony-hopkins/">
-            
-            <small>［八十歳の王］　事実</small>
-            <b><span class="seg-copy">レクター博士は、八十歳でリアになった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/king-lear/?c=king-lear--anthony-hopkins">
+            <small>［王の前の初演］　作者と作品</small>
+            <b><span class="seg-copy">記録に残る初演は、王の前だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/king-lear/?c=king-lear--william-shakespeare">
             <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>戯曲・1606年</small>
               <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/elmer-gantry--nobel-literature-laureates/">
+            
+            <small>［1930年の受賞］　ハブ</small>
+            <b><span class="seg-copy">伝道者を皮肉る作家は、アメリカ初の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/elmer-gantry/?c=elmer-gantry--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/elmer-gantry.jpg" alt="映画「エルマー・ガントリー」" data-k="elmer-gantry" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1960年</small>
+              <b>映画「エルマー・ガントリー」</b><span>シンクレア・ルイスの小説をもとに、口のうまい男が信仰復興運動の伝道者として成り上がっていく姿を描いた映画。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"漱石の個人教授は、シェイクスピア学者。","alternativeHeadline":"クレイグ先生","about":[{"@type":"Person","name":"ウィリアム・シェイクスピア","description":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"},{"@type":"Person","name":"夏目漱石","description":"『吾輩は猫である』『坊っちゃん』『草枕』『こころ』の作家。熊本の第五高等学校で教えたのち、1900年から英国に留学した。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:48:00.000Z","dateModified":"2026-11-28T10:48:00.000Z","inLanguage":"ja","articleBody":"ロンドンに留学した夏目漱石は、大学の講義をやめて、シェイクスピア研究家ウィリアム・クレイグの個人教授を受けた。漱石は『永日小品』の「クレイグ先生」で、この老学者を描いている。先生は燕のように建物の四階に住み、青表紙の手帳十冊ほどに、シェイクスピアの字引をこつこつ書きためていた。帰国して二年ほどたったころ、漱石は文芸雑誌でクレイグの死を知る。記事にはシェイクスピアの専門学者だったと二、三行あるだけだった。漱石は、あの字引は完成されずに反故になってしまったのかと考えた。","url":"https://beautifulcontext.com/c/william-shakespeare--natsume-soseki/","citation":[{"@type":"CreativeWork","name":"夏目漱石","url":"https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"永日小品（夏目漱石）","url":"https://www.aozora.gr.jp/cards/000148/files/758_14936.html","publisher":{"@type":"Organization","name":"青空文庫"}}],"image":"https://beautifulcontext.com/img/works/william-shakespeare.jpg"}</script>
 
-<script src="js/config.js?v=205"></script>
-<script src="js/seed.js?v=205"></script>
-<script src="js/sources.js?v=205"></script>
-<script src="js/backend.js?v=205"></script>
-<script src="js/store.js?v=205"></script>
-<script src="js/social.js?v=205"></script>
-<script src="js/render.js?v=205"></script>
-<script src="js/login.js?v=205"></script>
-<script src="js/login-page.js?v=205"></script>
-<script src="js/report.js?v=205"></script>
-<script src="js/transition.js?v=205"></script>
-<script src="js/app.js?v=205"></script>
+<script src="js/config.js?v=206"></script>
+<script src="js/seed.js?v=206"></script>
+<script src="js/sources.js?v=206"></script>
+<script src="js/backend.js?v=206"></script>
+<script src="js/store.js?v=206"></script>
+<script src="js/social.js?v=206"></script>
+<script src="js/render.js?v=206"></script>
+<script src="js/login.js?v=206"></script>
+<script src="js/login-page.js?v=206"></script>
+<script src="js/report.js?v=206"></script>
+<script src="js/transition.js?v=206"></script>
+<script src="js/app.js?v=206"></script>
 </body>
 </html>
