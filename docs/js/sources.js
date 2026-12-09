@@ -5672,5 +5672,25 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/christopher-nolan-showmans-odyssey-oppenheimer",
    "primary": false
   }
+ ],
+ "minakata-toki-letters--minakata-kumagusu": [
+  {
+   "title": "CiNii 図書 - 南方熊楠土宜法竜往復書簡",
+   "site": "CiNii Research",
+   "url": "https://ci.nii.ac.jp/ncid/BN05564927",
+   "primary": false
+  },
+  {
+   "title": "土宜法龍宛書簡（南方マンダラほか）",
+   "site": "南方熊楠顕彰館",
+   "url": "https://www.minakata.org/facility/collections/minakatamandala/",
+   "primary": true
+  },
+  {
+   "title": "土宜法龍宛･封書",
+   "site": "南方熊楠顕彰館 資料データベース",
+   "url": "https://db.minakata.org/cnts/?c=sho1771",
+   "primary": true
+  }
  ]
 };
