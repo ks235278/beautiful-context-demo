@@ -5692,5 +5692,25 @@ window.BC_SOURCES = {
    "url": "https://db.minakata.org/cnts/?c=sho1771",
    "primary": true
   }
+ ],
+ "kono-sekai-no-katasumi-ni--kotringo": [
+  {
+   "title": "プロダクションノート｜コトリンゴさんの「悲しくてやりきれない」",
+   "site": "『この世界の片隅に』公式サイト",
+   "url": "https://konosekai.jp/production-note/",
+   "primary": true
+  },
+  {
+   "title": "映画『この世界の片隅に』公開記念　音楽担当・コトリンゴ　インタビュー",
+   "site": "リスアニ！",
+   "url": "https://www.lisani.jp/0000035673/?show_more=1",
+   "primary": false
+  },
+  {
+   "title": "この世界の片隅に",
+   "site": "『この世界の片隅に』公式サイト",
+   "url": "https://konosekai.jp/",
+   "primary": true
+  }
  ]
 };
