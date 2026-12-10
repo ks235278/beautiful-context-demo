@@ -97,6 +97,12 @@ begin
   begin insert into public.comments (context_id, body) values (ca, '11 件目'); raise exception 'BC_TEST_NG 9：送りすぎが止まらない';
   exception when program_limit_exceeded then ok := ok + 1; end;
 
+  -- 9b. 編集者には掛からない（15 件続けて書ける）
+  perform set_config('request.jwt.claims', json_build_object('sub', ua, 'role', 'authenticated')::text, true);
+  for i in 1..15 loop insert into public.comments (context_id, body) values (ca, '編集者の返事 ' || i); end loop;
+  select count(*) into n from public.comments m where m.user_id = ua and m.status = 'approved';
+  if n <> 15 then raise exception 'BC_TEST_NG 9b：編集者が止められた（%）', n; end if; ok := ok + 1;
+
   -- 10. 運営者が隠したコンテクストは、書き手が自分で公開に戻せない
   perform set_config('request.jwt.claims', json_build_object('sub', op, 'role', 'authenticated')::text, true);
   perform public.review_context(ca, 'hidden', null, '試し');

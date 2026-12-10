@@ -10,7 +10,7 @@
 --   ・コメント … 本人が消す。運営者と、そのコンテクストの書き手が hidden にする。読者は「…」から知らせる・表示しない（12・13）
 --   ・コンテクスト … 運営者が hidden にする（書き手は自分で公開に戻せない）
 --   ・編集者 … editors.status = 'suspended' で、書いたものごと見えなくなり、書けなくなる
---   コメントの「ログイン・表示名・利用停止でない・1時間に10件まで」はそのまま。
+--   コメントの「ログイン・表示名・利用停止でない」はそのまま。「1時間に10件まで」は読者だけ（招いた編集者と運営者には掛けない）。
 
 -- ---------- 1. 編集者は、そのまま公開できる ----------
 create or replace function private.can_publish()
@@ -40,10 +40,13 @@ begin
   new.moderated_by  := null;
   new.moderated_at  := null;
   new.created_at    := now();
-  select count(*) into v_recent from public.comments c
-   where c.user_id = new.user_id and c.created_at > now() - interval '1 hour';
-  if v_recent >= 10 then
-    raise exception '短い時間にたくさん送られています。しばらくしてから送ってください' using errcode = '54000';
+  -- 送りすぎ止めは、だれでも作れる読者のアカウントだけ（審査がないので、荒らしを自動で止めるのはここだけ）
+  if private.my_editor_id() is null and not private.is_operator() then
+    select count(*) into v_recent from public.comments c
+     where c.user_id = new.user_id and c.created_at > now() - interval '1 hour';
+    if v_recent >= 10 then
+      raise exception '短い時間にたくさん送られています。しばらくしてから送ってください' using errcode = '54000';
+    end if;
   end if;
   return new;
 end $$;
