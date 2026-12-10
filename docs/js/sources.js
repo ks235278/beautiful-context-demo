@@ -5712,5 +5712,25 @@ window.BC_SOURCES = {
    "url": "https://konosekai.jp/",
    "primary": true
   }
+ ],
+ "la-nausee--colin-wilson": [
+  {
+   "title": "Beyond the Outsider: an Interview with Colin Wilson",
+   "site": "Rain Taxi",
+   "url": "https://raintaxi.com/beyond-the-outsider-an-interview-with-colin-wilson/",
+   "primary": false
+  },
+  {
+   "title": "Essays",
+   "site": "The Phenomenology of Excess",
+   "url": "https://colinwilsononline.com/cw-essays/",
+   "primary": true
+  },
+  {
+   "title": "Colin Wilson",
+   "site": "Philosophy Now",
+   "url": "https://philosophynow.org/issues/49/Colin_Wilson",
+   "primary": false
+  }
  ]
 };

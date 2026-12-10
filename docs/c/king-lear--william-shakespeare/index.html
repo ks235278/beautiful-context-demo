@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=210">
-<link rel="preload" as="script" href="js/app.js?v=210">
-<link rel="manifest" href="manifest.webmanifest?v=210">
+<link rel="preload" as="script" href="js/seed.js?v=211">
+<link rel="preload" as="script" href="js/app.js?v=211">
+<link rel="manifest" href="manifest.webmanifest?v=211">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=210"></script>
-<link rel="stylesheet" href="app.css?v=210">
+<script src="js/theme.js?v=211"></script>
+<link rel="stylesheet" href="app.css?v=211">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=210">
-<link rel="stylesheet" href="fade.css?v=210">
+<link rel="stylesheet" href="ux.css?v=211">
+<link rel="stylesheet" href="fade.css?v=211">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=210">
+<link rel="stylesheet" href="ink.css?v=211">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -310,30 +310,6 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/la-nausee--l-etranger/">
-            
-            <small>［書評の往復］　事実</small>
-            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/l-etranger/?c=la-nausee--l-etranger">
-            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1942年</small>
-              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--l-etranger/">
-            
-            <small>［同じ英題］　事実</small>
-            <b><span class="seg-copy">英訳の題も、アウトサイダー。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-outsider/?c=the-outsider--l-etranger">
-            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1956年</small>
-              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/the-outsider--vaslav-nijinsky/">
             
             <small>［最も不快な記録］　事実</small>
@@ -403,6 +379,30 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1856年</small>
               <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+            
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1865年</small>
+              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--ezra-pound/">
+            
+            <small>［石の家の冬］　事実</small>
+            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
+            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"記録に残る初演は、王の前だった。","alternativeHeadline":"王の前の初演","about":[{"@type":"CreativeWork","name":"リア王","description":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。","creator":{"@type":"Person","name":"ウィリアム・シェイクスピア"}},{"@type":"Person","name":"ウィリアム・シェイクスピア","description":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:32:00.000Z","dateModified":"2026-11-28T08:32:00.000Z","inLanguage":"ja","articleBody":"シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。","url":"https://beautifulcontext.com/c/king-lear--william-shakespeare/","citation":[{"@type":"CreativeWork","name":"King Lear","url":"https://en.wikipedia.org/wiki/King_Lear","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"『俺のこと、なんか言ってた？』解説","url":"https://ciatr.jp/topics/339802","publisher":{"@type":"Organization","name":"ciatr"}}],"image":"https://beautifulcontext.com/img/works/king-lear.jpg"}</script>
 
-<script src="js/config.js?v=210"></script>
-<script src="js/seed.js?v=210"></script>
-<script src="js/sources.js?v=210"></script>
-<script src="js/backend.js?v=210"></script>
-<script src="js/store.js?v=210"></script>
-<script src="js/social.js?v=210"></script>
-<script src="js/render.js?v=210"></script>
-<script src="js/login.js?v=210"></script>
-<script src="js/login-page.js?v=210"></script>
-<script src="js/report.js?v=210"></script>
-<script src="js/my-page.js?v=210"></script>
-<script src="js/transition.js?v=210"></script>
-<script src="js/app.js?v=210"></script>
+<script src="js/config.js?v=211"></script>
+<script src="js/seed.js?v=211"></script>
+<script src="js/sources.js?v=211"></script>
+<script src="js/backend.js?v=211"></script>
+<script src="js/store.js?v=211"></script>
+<script src="js/social.js?v=211"></script>
+<script src="js/render.js?v=211"></script>
+<script src="js/login.js?v=211"></script>
+<script src="js/login-page.js?v=211"></script>
+<script src="js/report.js?v=211"></script>
+<script src="js/my-page.js?v=211"></script>
+<script src="js/transition.js?v=211"></script>
+<script src="js/app.js?v=211"></script>
 </body>
 </html>

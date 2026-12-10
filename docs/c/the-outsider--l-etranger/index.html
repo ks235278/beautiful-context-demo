@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=210">
-<link rel="preload" as="script" href="js/app.js?v=210">
-<link rel="manifest" href="manifest.webmanifest?v=210">
+<link rel="preload" as="script" href="js/seed.js?v=211">
+<link rel="preload" as="script" href="js/app.js?v=211">
+<link rel="manifest" href="manifest.webmanifest?v=211">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=210"></script>
-<link rel="stylesheet" href="app.css?v=210">
+<script src="js/theme.js?v=211"></script>
+<link rel="stylesheet" href="app.css?v=211">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=210">
-<link rel="stylesheet" href="fade.css?v=210">
+<link rel="stylesheet" href="ux.css?v=211">
+<link rel="stylesheet" href="fade.css?v=211">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=210">
+<link rel="stylesheet" href="ink.css?v=211">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コリン・ウィルソン『アウトサイダー』の作品ページへ"><div class="art"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="カミュ『異邦人』の作品ページへ"><div class="art"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：コリン・ウィルソン『アウトサイダー』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="コリン・ウィルソン『アウトサイダー』の作品ページへ"><div class="art"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="カミュ『異邦人』の作品ページへ"><div class="art"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：カミュ『異邦人』">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/la-nausee--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>互いの小説を、書評しあった二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>英訳の題も、アウトサイダー。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-outsider--vaslav-nijinsky/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>いちばん不快な記録と呼ばれた手記。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--vincent-van-gogh/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『星月夜』と、最後の言葉のあいだ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vincent-van-gogh.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/vincent-van-gogh--akira-kurosawas-dreams/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>黒澤の夢のゴッホを、スコセッシが演じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/vincent-van-gogh.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/akira-kurosawas-dreams.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/the-planets--the-war-of-the-worlds/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>組曲の最初の星は、戦争の神だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-planets.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-war-of-the-worlds.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>英訳の題も、アウトサイダー。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/la-nausee--l-etranger/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>互いの小説を、書評しあった二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/la-nausee--nobel-literature-laureates/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『嘔吐』の作家は、ノーベル賞を断った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/peter-handke--nobel-literature-laureates/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>『天使の詩』の脚本家がノーベル文学賞を得た。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/peter-handke.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nobel-literature-laureates.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-outsider--vaslav-nijinsky/" aria-label="いちばん不快な記録と呼ばれた手記。：コリン・ウィルソン『アウトサイダー』 ＋ ヴァーツラフ・ニジンスキー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最も不快な記録］</span><i class="rt">約35秒</i></small><b>いちばん不快な記録と呼ばれた手記。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">ヴァーツラフ・ニジンスキー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/la-nausee--l-etranger/" aria-label="互いの小説を、書評しあった二人。：サルトル『嘔吐』 ＋ カミュ『異邦人』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/l-etranger.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［書評の往復］</span><i class="rt">約35秒</i></small><b>互いの小説を、書評しあった二人。</b><em>サルトル『嘔吐』 ＋ <span class="nb">カミュ『異邦人』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/vaslav-nijinsky/?c=the-outsider--vaslav-nijinsky">
-            <span class="st-img"><img src="img/works/vaslav-nijinsky.jpg" alt="ヴァーツラフ・ニジンスキー" data-k="vaslav-nijinsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1889年</small>
-              <b>ヴァーツラフ・ニジンスキー</b><span>バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。</span></span>
+          <a class="fstop" href="w/la-nausee/?c=la-nausee--l-etranger">
+            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1938年</small>
+              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--vincent-van-gogh/">
+          <a class="seg" href="c/la-nausee--nobel-literature-laureates/">
             
-            <small>［星月夜と最後の言葉］　事実</small>
-            <b><span class="seg-copy">『星月夜』と、最後の言葉のあいだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/vincent-van-gogh/?c=the-outsider--vincent-van-gogh">
-            <span class="st-img"><img src="img/works/vincent-van-gogh.jpg" alt="フィンセント・ファン・ゴッホ" data-k="vincent-van-gogh" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1853年</small>
-              <b>フィンセント・ファン・ゴッホ</b><span>オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。</span></span>
+            <small>［辞退した作家］　事実</small>
+            <b><span class="seg-copy">『嘔吐』の作家は、ノーベル賞を断った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobel-literature-laureates/?c=la-nausee--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/nobel-literature-laureates.jpg" alt="ノーベル文学賞受賞者" data-k="nobel-literature-laureates" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1901–年</small>
+              <b>ノーベル文学賞受賞者</b><span>1901年から続くノーベル文学賞を受けた作家たち。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/vincent-van-gogh--akira-kurosawas-dreams/">
+          <a class="seg" href="c/peter-handke--nobel-literature-laureates/">
             
-            <small>［鴉］　事実</small>
-            <b><span class="seg-copy">黒澤の夢のゴッホを、スコセッシが演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/akira-kurosawas-dreams/?c=vincent-van-gogh--akira-kurosawas-dreams">
-            <span class="st-img"><img src="img/works/akira-kurosawas-dreams.jpg" alt="黒澤明『夢』" data-k="akira-kurosawas-dreams" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1990年</small>
-              <b>黒澤明『夢』</b><span>黒澤明が実際に繰り返し見た夢をもとにした、八つの短い話からなる映画。寺尾聰が全編の「私」を演じた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
-            
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/t-e-lawrence--lawrence-of-arabia/">
-            
-            <small>［本人が止めた映画］　事実</small>
-            <b><span class="seg-copy">本人が生前に、止めていた映画。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/lawrence-of-arabia/?c=t-e-lawrence--lawrence-of-arabia">
-            <span class="st-img"><img src="img/works/lawrence-of-arabia.jpg" alt="デヴィッド・リーン『アラビアのロレンス』" data-k="lawrence-of-arabia" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1962年</small>
-              <b>デヴィッド・リーン『アラビアのロレンス』</b><span>T・E・ロレンスを描いた映画。ピーター・オトゥールが主演し、アカデミー賞7部門を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
-            
-            <small>［借りた名前］　事実</small>
-            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=t-e-lawrence--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
-            
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/w-b-yeats--ezra-pound/">
-            
-            <small>［石の家の冬］　事実</small>
-            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
-            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
+            <small>［2019年の受賞］　事実</small>
+            <b><span class="seg-copy">『天使の詩』の脚本家がノーベル文学賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/peter-handke/?c=peter-handke--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/peter-handke.jpg" alt="ペーター・ハントケ" data-k="peter-handke" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物</small>
-              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+              <b>ペーター・ハントケ</b><span>オーストリアの作家・劇作家。『ベルリン・天使の詩』の脚本に加わり、2019年にノーベル文学賞を受賞した。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/ezra-pound--the-waste-land/">
+          <a class="seg" href="c/wings-of-desire--peter-handke/">
             
-            <small>［削った友人］　事実</small>
-            <b><span class="seg-copy">友人の赤ペンが、『荒地』を形にした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-waste-land/?c=ezra-pound--the-waste-land">
-            <span class="st-img"><img src="img/works/the-waste-land.jpg" alt="長編詩『荒地』The Waste Land" data-k="the-waste-land" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1922年</small>
-              <b>長編詩『荒地』The Waste Land</b><span>「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。</span></span>
+            <small>［天使の言葉］　事実</small>
+            <b><span class="seg-copy">劇中の詩を書いたのはのちのノーベル賞作家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/wings-of-desire/?c=wings-of-desire--peter-handke">
+            <span class="st-img"><img src="img/works/wings-of-desire.jpg" alt="映画『ベルリン・天使の詩』" data-k="wings-of-desire" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1987年</small>
+              <b>映画『ベルリン・天使の詩』</b><span>壁のあった時代のベルリンで、人々の心の声を聞き続けてきた天使が、人間になることを選ぶ物語。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--the-waste-land/">
+          <a class="seg" href="c/bruno-ganz--wings-of-desire/">
             
-            <small>［詩人と作品］　作者と作品</small>
-            <b><span class="seg-copy">四月は、いちばん残酷な月。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-s-eliot/?c=t-s-eliot--the-waste-land">
-            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
+            <small>［天使ダミエル］　作者と作品</small>
+            <b><span class="seg-copy">人の心の声を聞く天使はやがて人間になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/bruno-ganz/?c=bruno-ganz--wings-of-desire">
+            <span class="st-img"><img src="img/works/bruno-ganz.jpg" alt="ブルーノ・ガンツ" data-k="bruno-ganz" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物</small>
-              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
+              <b>ブルーノ・ガンツ</b><span>スイス出身の俳優。『ベルリン・天使の詩』の天使ダミエル、『ヒトラー〜最期の12日間〜』のヒトラーを演じた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/cats--t-s-eliot/">
+          <a class="seg" href="c/downfall--bruno-ganz/">
             
-            <small>［猫の詩集］　事実</small>
-            <b><span class="seg-copy">『荒地』の詩人が、猫の詩も書いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/cats/?c=cats--t-s-eliot">
-            <span class="st-img"><img src="img/works/cats.jpg" alt="ミュージカル『キャッツ』" data-k="cats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ミュージカル・1981年</small>
-              <b>ミュージカル『キャッツ』</b><span>T・S・エリオットの詩集『Old Possum’s Book of Practical Cats』（1939）をもとにしたミュージカル。1981年にロンドンで初演された。</span></span>
+            <small>［ヒトラーを演じた人］　作者と作品</small>
+            <b><span class="seg-copy">天使を演じた俳優が、独裁者を演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/downfall/?c=downfall--bruno-ganz">
+            <span class="st-img"><img src="img/works/downfall.jpg" alt="映画『ヒトラー〜最期の12日間〜』" data-k="downfall" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・2004年</small>
+              <b>映画『ヒトラー〜最期の12日間〜』</b><span>ベルリン陥落直前、総統地下壕で過ごしたヒトラーの最期の日々を、秘書の証言などをもとに描いたドイツ映画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--the-hollow-men/">
+          <a class="seg" href="c/the-bunker--downfall/">
             
-            <small>［詩人と作品］　作者と作品</small>
-            <b><span class="seg-copy">爆発ではなく、すすり泣きで。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-hollow-men/?c=t-s-eliot--the-hollow-men">
-            <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1925年</small>
-              <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+            <small>［同じ地下壕］　ハブ</small>
+            <b><span class="seg-copy">地下壕の最後の日々を、二本の映画が描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-bunker-1981/?c=the-bunker--downfall">
+            <span class="st-img"><img src="img/works/the-bunker-1981.jpg" alt="テレビ映画『ザ・バンカー』" data-k="the-bunker-1981" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1981年</small>
+              <b>テレビ映画『ザ・バンカー』</b><span>ベルリンの総統地下壕で過ごしたヒトラーの最後の日々を、ジェームズ・P・オドネルの著書をもとに描いたアメリカのテレビ映画。アンソニー・ホプキンスがヒトラーを演じ、エミー賞（主演男優賞）を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anthony-hopkins--the-bunker/">
+            
+            <small>［ヒトラーとレクター］　作者と作品</small>
+            <b><span class="seg-copy">レクター博士も、ヒトラーを演じていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anthony-hopkins/?c=anthony-hopkins--the-bunker">
+            <span class="st-img"><img src="img/works/anthony-hopkins.jpg" alt="アンソニー・ホプキンス" data-k="anthony-hopkins" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>アンソニー・ホプキンス</b><span>英国ウェールズ出身の俳優。『羊たちの沈黙』のハンニバル・レクター役でアカデミー主演男優賞を受賞した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-silence-of-the-lambs--anthony-hopkins/">
+            
+            <small>［レクター博士］　作者と作品</small>
+            <b><span class="seg-copy">16分ほどの出演で、主演男優賞をとった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-silence-of-the-lambs/?c=the-silence-of-the-lambs--anthony-hopkins">
+            <span class="st-img"><img src="img/works/the-silence-of-the-lambs.jpg" alt="映画『羊たちの沈黙』" data-k="the-silence-of-the-lambs" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1991年</small>
+              <b>映画『羊たちの沈黙』</b><span>FBI訓練生クラリスが、収監中の精神科医ハンニバル・レクターの助言を得て連続殺人犯を追うサスペンス。アカデミー賞の主要5部門を受賞した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-silence-of-the-lambs--jonathan-demme/">
+            
+            <small>［監督と作品］　作者と作品</small>
+            <b><span class="seg-copy">ライブ映画の監督が、サスペンスを撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/jonathan-demme/?c=the-silence-of-the-lambs--jonathan-demme">
+            <span class="st-img"><img src="img/works/jonathan-demme.jpg" alt="ジョナサン・デミ" data-k="jonathan-demme" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>ジョナサン・デミ</b><span>アメリカの映画監督。『羊たちの沈黙』でアカデミー監督賞。『フィラデルフィア』や、トーキング・ヘッズのライブ映画『ストップ・メイキング・センス』も手がけた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-silence-of-the-lambs--jodie-foster/">
+            
+            <small>［クラリス・スターリング］　作者と作品</small>
+            <b><span class="seg-copy">怪物と向き合ったのは、一人の訓練生だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/jodie-foster/?c=the-silence-of-the-lambs--jodie-foster">
+            <span class="st-img"><img src="img/works/jodie-foster.jpg" alt="ジョディ・フォスター" data-k="jodie-foster" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>ジョディ・フォスター</b><span>アメリカの俳優・映画監督。子役から活躍し、『羊たちの沈黙』のクラリス役で二度目のアカデミー主演女優賞を受賞した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/king-lear--anthony-hopkins/">
+            
+            <small>［八十歳の王］　事実</small>
+            <b><span class="seg-copy">レクター博士は、八十歳でリアになった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/king-lear/?c=king-lear--anthony-hopkins">
+            <span class="st-img"><img src="img/works/king-lear.jpg" alt="シェイクスピア『リア王』" data-k="king-lear" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>戯曲・1606年</small>
+              <b>シェイクスピア『リア王』</b><span>老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"英訳の題も、アウトサイダー。","alternativeHeadline":"同じ英題","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Book","name":"異邦人","description":"母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。","creator":{"@type":"Person","name":"アルベール・カミュ"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:49:00.000Z","dateModified":"2026-11-28T08:49:00.000Z","inLanguage":"ja","articleBody":"カミュの『異邦人』は、英国では『The Outsider』の題で訳された。コリン・ウィルソンの本と同じ題である。1942年に出た『異邦人』の主人公ムルソーは、母の葬儀でも涙を見せない。その後、浜辺でアラブ人を撃ち、裁判では殺人そのものより、葬儀での態度を責められていく。1946年、スチュアート・ギルバートの英訳は、英国では『The Outsider』、米国では『The Stranger』の題で出た。10年後の1956年、ウィルソンは同じ『The Outsider』を題にした本を出し、第2章「価値のない世界」でカミュのこの小説を取り上げている。一つの英語の題が、フランスの小説と英国の評論を結んでいる。","url":"https://beautifulcontext.com/c/the-outsider--l-etranger/","citation":[{"@type":"CreativeWork","name":"Works discussed in Colin Wilson’s The Outsider","url":"https://murrayewing.co.uk/outsider/index.php","publisher":{"@type":"Organization","name":"Murray Ewing"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
-<script src="js/config.js?v=210"></script>
-<script src="js/seed.js?v=210"></script>
-<script src="js/sources.js?v=210"></script>
-<script src="js/backend.js?v=210"></script>
-<script src="js/store.js?v=210"></script>
-<script src="js/social.js?v=210"></script>
-<script src="js/render.js?v=210"></script>
-<script src="js/login.js?v=210"></script>
-<script src="js/login-page.js?v=210"></script>
-<script src="js/report.js?v=210"></script>
-<script src="js/my-page.js?v=210"></script>
-<script src="js/transition.js?v=210"></script>
-<script src="js/app.js?v=210"></script>
+<script src="js/config.js?v=211"></script>
+<script src="js/seed.js?v=211"></script>
+<script src="js/sources.js?v=211"></script>
+<script src="js/backend.js?v=211"></script>
+<script src="js/store.js?v=211"></script>
+<script src="js/social.js?v=211"></script>
+<script src="js/render.js?v=211"></script>
+<script src="js/login.js?v=211"></script>
+<script src="js/login-page.js?v=211"></script>
+<script src="js/report.js?v=211"></script>
+<script src="js/my-page.js?v=211"></script>
+<script src="js/transition.js?v=211"></script>
+<script src="js/app.js?v=211"></script>
 </body>
 </html>
