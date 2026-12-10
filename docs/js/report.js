@@ -76,7 +76,7 @@
       return el;
     },
 
-    /* 自分のコメント：いつでも消せる（公開中のものも・確認待ちのものも）。消したら元に戻せない */
+    /* 自分のコメント：いつでも消せる。消したら元に戻せない */
     own(ui, c) {
       const Social = window.BCSocial, R = window.BCRender;
       const el = ui.sheet(`

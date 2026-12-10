@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=208">
-<link rel="preload" as="script" href="js/app.js?v=208">
-<link rel="manifest" href="manifest.webmanifest?v=208">
+<link rel="preload" as="script" href="js/seed.js?v=209">
+<link rel="preload" as="script" href="js/app.js?v=209">
+<link rel="manifest" href="manifest.webmanifest?v=209">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=208"></script>
-<link rel="stylesheet" href="app.css?v=208">
+<script src="js/theme.js?v=209"></script>
+<link rel="stylesheet" href="app.css?v=209">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=208">
-<link rel="stylesheet" href="fade.css?v=208">
+<link rel="stylesheet" href="ux.css?v=209">
+<link rel="stylesheet" href="fade.css?v=209">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=208">
+<link rel="stylesheet" href="ink.css?v=209">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -242,7 +242,7 @@ document.addEventListener('click', function (e) {
           <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
           <button type="submit">送る</button>
         </form>
-        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
           <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/war-of-the-worlds-2005--christopher-nolan/" aria-label="宇宙侵略を撮った監督が戦争映画の調査を助言：スピルバーグ『宇宙戦争』 ＋ クリストファー・ノーラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/war-of-the-worlds-2005.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/christopher-nolan.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［助言のバトン］</span><i class="rt">約35秒</i></small><b>宇宙侵略を撮った監督が戦争映画の調査を助言</b><em>スピルバーグ『宇宙戦争』 ＋ <span class="nb">クリストファー・ノーラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/the-war-of-the-worlds--h-g-wells/" aria-label="火星人を描いた作者、初版の余白にも。：H・G・ウェルズ『宇宙戦争』 ＋ H・G・ウェルズ"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-war-of-the-worlds.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/h-g-wells.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［作者と作品］</span><i class="rt">約30秒</i></small><b>火星人を描いた作者、初版の余白にも。</b><em>H・G・ウェルズ『宇宙戦争』 ＋ <span class="nb">H・G・ウェルズ</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/war-of-the-worlds-2005--reacher/" aria-label="『宇宙戦争』の主演は、リーチャーも演じた。：スピルバーグ『宇宙戦争』 ＋ 『リーチャー 正義のアウトロー』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/war-of-the-worlds-2005.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/reacher.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［クルーズを経由して］</span><i class="rt">約1分</i></small><b>『宇宙戦争』の主演は、リーチャーも演じた。</b><em>スピルバーグ『宇宙戦争』 ＋ <span class="nb">『リーチャー 正義のアウトロー』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"異星人の侵略は、父と子の逃避行になる。","alternativeHeadline":"小説から映画へ","about":[{"@type":"Book","name":"宇宙戦争","description":"火星人がロンドン近郊に降り立ち、当時最大の植民地帝国だった英国に襲いかかる。侵略SFの古典。","creator":{"@type":"Person","name":"H・G・ウェルズ"}},{"@type":"Movie","name":"宇宙戦争","description":"ウェルズの小説を現代のアメリカに移し、別れた妻のもとで暮らす子どもたちを連れて逃げる父親をトム・クルーズが演じた。","creator":{"@type":"Person","name":"スティーヴン・スピルバーグ監督"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T06:20:00.000Z","dateModified":"2026-09-14T06:20:00.000Z","inLanguage":"ja","articleBody":"同じ侵略、違う問い。ウェルズの『宇宙戦争』は、火星人の襲来でロンドンの秩序がたちまち崩れ、人々が逃げ惑うさまを、思索する語り手の目で描いた。前田先生はこれを、人類が地球という閉じた空間での覇権を簡単に失いうることを示した警句として読み直している。スピルバーグの映画は、舞台を現代のアメリカに移し、原作にない父と子の物語を加えた。離婚した父親レイが、二人の子どもを連れて逃げる。映画が重心を置くのは、家族を一つにつなぎとめることだ。前田先生は、原作のような深い思索までは表現し切れていないとしつつ、この逃避行に「危機の中で突然芽生えた父親としての使命感」を見る。圧倒的な相手を前に、人間は「どう生きて、戦うべきか」。映画はそれを考えさせてくれる、と書いている。同じ侵略を描きながら、原作は人類の覇権の行方を、映画は一つの家族の行方を見つめている、と読める。","url":"https://beautifulcontext.com/c/the-war-of-the-worlds--war-of-the-worlds-2005/","citation":[{"@type":"CreativeWork","name":"「市場の倫理」と「統治の倫理」の哲学的内戦","url":"https://note.com/mdkh/n/neece827b39cc","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"The War of the Worlds","url":"https://www.gutenberg.org/cache/epub/36/pg36.txt","publisher":{"@type":"Organization","name":"Project Gutenberg"}},{"@type":"CreativeWork","name":"The War of the Worlds","url":"https://en.wikipedia.org/wiki/The_War_of_the_Worlds","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/the-war-of-the-worlds.jpg"}</script>
 
-<script src="js/config.js?v=208"></script>
-<script src="js/seed.js?v=208"></script>
-<script src="js/sources.js?v=208"></script>
-<script src="js/backend.js?v=208"></script>
-<script src="js/store.js?v=208"></script>
-<script src="js/social.js?v=208"></script>
-<script src="js/render.js?v=208"></script>
-<script src="js/login.js?v=208"></script>
-<script src="js/login-page.js?v=208"></script>
-<script src="js/report.js?v=208"></script>
-<script src="js/transition.js?v=208"></script>
-<script src="js/app.js?v=208"></script>
+<script src="js/config.js?v=209"></script>
+<script src="js/seed.js?v=209"></script>
+<script src="js/sources.js?v=209"></script>
+<script src="js/backend.js?v=209"></script>
+<script src="js/store.js?v=209"></script>
+<script src="js/social.js?v=209"></script>
+<script src="js/render.js?v=209"></script>
+<script src="js/login.js?v=209"></script>
+<script src="js/login-page.js?v=209"></script>
+<script src="js/report.js?v=209"></script>
+<script src="js/transition.js?v=209"></script>
+<script src="js/app.js?v=209"></script>
 </body>
 </html>

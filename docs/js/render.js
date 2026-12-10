@@ -294,8 +294,8 @@
     ? `<button type="button" class="login-chip me" data-account aria-label="アカウント：${attr(me.name)}">${avatar(me.name)}</button>`
     : `<button type="button" class="login-chip" data-login>Login</button>`;
 
-  /* コメント欄。つながりの下に、読んだ人が思ったことを置く。編集者が確かめたものだけが並び、
-     書いた本人には確認待ちのものも見える */
+  /* コメント欄。つながりの下に、読んだ人が思ったことを置く。送ったらすぐ、だれにでも見える（CTO 2026-12-10）。
+     mine は、まだ届いていない自分のもの（「送信中」） */
   /* 共感（♡）。先生の見本（flow0921-2 / demo-1）のコンテクストページには描かれていないので、config.js の ctxHeart が true のときだけ、
      COMMENTS の行の右端に出す（flow.html の ♡ と同じ数・同じ控え：S.react） */
   const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.6 13a4.4 4.4 0 0 1 6.2-6.2L12 8l1.2-1.2a4.4 4.4 0 0 1 6.2 6.2Z"/></svg>';
@@ -307,7 +307,7 @@
   function comments(e, list, mine, me){
     const day = (iso) => { try { return new Date(iso).toLocaleDateString('ja-JP'); } catch (x) { return ''; } };
     /* 「…」：サーバーのコメント（id が uuid）にだけ。ほかの人のもの → 運営に知らせる・この人のコメントを表示しない（App Store 1.2）、
-       自分のもの（確認待ちも）→ 削除する */
+       自分のもの → 削除する */
     const remote = !!(window.BCSocial && BCSocial.remote && BCSocial.remote());
     const more = (c) => {
       if (!remote || !c.uid || !/^[0-9a-f-]{36}$/i.test(c.id || '')) return '';
@@ -316,7 +316,7 @@
     };
     const li = (c, wait) => `
       <li class="cm${wait ? ' pending' : ''}" data-cm-id="${attr(c.id || '')}" data-cm-uid="${attr(c.uid || '')}">${avatar(c.name)}<div>
-        <p class="cm-h"><b>${esc(c.name)}</b><time>${esc(day(c.at))}</time>${wait ? '<span class="cm-wait">確認中・あなたにだけ表示</span>' : ''}${more(c)}</p>
+        <p class="cm-h"><b>${esc(c.name)}</b><time>${esc(day(c.at))}</time>${wait ? '<span class="cm-wait">送信中</span>' : ''}${more(c)}</p>
         <p class="cm-t">${esc(c.text)}</p></div></li>`;
     const items = list.map(c => li(c)).join('') + (mine || []).map(c => li(c, true)).join('');
     const muted = S.mutedComments ? S.mutedComments(e) : 0;
@@ -329,7 +329,7 @@
           <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
           <button type="submit">送る</button>
         </form>
-        <p class="cm-note">${me ? `${esc(me.name)} として書きます。` : '送るときに、名前を一つ作ります。'}コメントは編集者が確かめてから表示されます。</p>
+        <p class="cm-note">${me ? `${esc(me.name)} として書きます。` : '送るときに、名前を一つ作ります。'}送ると、すぐにだれにでも見えます。</p>
       </section>`;
   }
 
@@ -734,11 +734,11 @@
       <p>送信される情報の扱いは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のポリシー</a> をご覧ください。送信を止めたい場合は <a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a> を使えます。</p>
       <h3 id="tm-3"><small>03</small>ログインとコメント（外部送信）</h3>
       <p>ログイン・フォロー・コメントのために、Supabase Inc. の「Supabase」を使っています。送信するのは、ログインに使うメールアドレス（確かめのコードやパスワードの再設定を届けるため）とパスワード（Supabase が復元できない形（ハッシュ）にして保存し、運営も見られません）、コメントに出す表示名、フォローした編集者、共感したコンテクスト、書いたコメントです。データは Supabase の東京リージョン（日本国内のサーバー）に保存されます。</p>
-      <p>メールアドレスはログインのためだけに使い、ほかの読者には見えません。コメントは編集者が確かめてから、表示名とともに公開されます。ログインしないで読むときも、公開中のコメントやフォロワーの数を読むために Supabase へ接続します（このとき送られるのは通信に伴う IP アドレスやブラウザの種類などで、名前やメールアドレスは送りません）。扱いは <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase のプライバシーポリシー</a> をご覧ください。</p>
+      <p>メールアドレスはログインのためだけに使い、ほかの読者には見えません。コメントは、送るとすぐに表示名とともに公開されます。ログインしないで読むときも、公開中のコメントやフォロワーの数を読むために Supabase へ接続します（このとき送られるのは通信に伴う IP アドレスやブラウザの種類などで、名前やメールアドレスは送りません）。扱いは <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase のプライバシーポリシー</a> をご覧ください。</p>
       <h3 id="tm-4"><small>04</small>Google・Apple でのログイン（外部送信）</h3>
       <p>「Google で続ける」「Apple で続ける」を選ぶと、Google LLC または Apple Inc. のログインの画面に移ります。そこから、メールアドレスと、アカウントの名前・プロフィール画像のアドレス（Apple では名前だけ。メールアドレスを隠す設定にすると、Apple の転送用のアドレス）を受け取り、上の Supabase に保存します。サイトに出すのは、ログインのあとで決めた表示名だけで、Google や Apple の名前・画像は表示しません。アカウントを削除すると、これらも消えます。どのアカウントでログインしたかは Google・Apple にも記録されます。扱いは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>・<a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a> をご覧ください。</p>
       <h3 id="tm-5"><small>05</small>コメントの通報と「表示しない」</h3>
-      <p>コメントは編集者が確かめてから表示します。表示されたコメントに問題があれば、コメントの「…」から運営に知らせてください（ログインしていなくても送れます）。運営が確かめ、この規約に反するものは表示を止めます。「…」から「表示しない」を選ぶと、その人のコメントがあなたの画面に出なくなります（相手には知らされません。コメント欄からいつでも戻せます）。自分のコメントは、同じ「…」からいつでも削除できます。</p>
+      <p>コメントは、送るとすぐにだれにでも見えます。問題のあるコメントがあれば、コメントの「…」から運営に知らせてください（ログインしていなくても送れます）。運営が確かめ、この規約に反するものは表示を止めます。「…」から「表示しない」を選ぶと、その人のコメントがあなたの画面に出なくなります（相手には知らされません。コメント欄からいつでも戻せます）。自分のコメントは、同じ「…」からいつでも削除できます。</p>
       <h3 id="tm-6"><small>06</small>アカウントの削除</h3>
       <p>アカウントは、メニューの「アカウント」からいつでも削除できます。削除すると、メールアドレス・表示名・フォロー・共感と、書いたコメント（公開中のものも）がすぐに消え、元には戻せません。お送りいただいた通報・削除の依頼は、対応の記録として内容だけを残し、送った方との結びつき（アカウント・お名前・メールアドレス）を外します。</p>
       <h3 id="tm-7"><small>07</small>画像と文章</h3>

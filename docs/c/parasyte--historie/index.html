@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=208">
-<link rel="preload" as="script" href="js/app.js?v=208">
-<link rel="manifest" href="manifest.webmanifest?v=208">
+<link rel="preload" as="script" href="js/seed.js?v=209">
+<link rel="preload" as="script" href="js/app.js?v=209">
+<link rel="manifest" href="manifest.webmanifest?v=209">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=208"></script>
-<link rel="stylesheet" href="app.css?v=208">
+<script src="js/theme.js?v=209"></script>
+<link rel="stylesheet" href="app.css?v=209">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=208">
-<link rel="stylesheet" href="fade.css?v=208">
+<link rel="stylesheet" href="ux.css?v=209">
+<link rel="stylesheet" href="fade.css?v=209">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=208">
+<link rel="stylesheet" href="ink.css?v=209">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -242,7 +242,7 @@ document.addEventListener('click', function (e) {
           <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
           <button type="submit">送る</button>
         </form>
-        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
           <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/chainsaw-man--parasyte/" aria-label="悪魔の心臓と、右手の寄生生物。：藤本タツキ『チェンソーマン』 ＋ 岩明均『寄生獣』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/chainsaw-man.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［体に宿るもう一つの命］</span><i class="rt">約30秒</i></small><b>悪魔の心臓と、右手の寄生生物。</b><em>藤本タツキ『チェンソーマン』 ＋ <span class="nb">岩明均『寄生獣』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/pluribus--parasyte/" aria-label="隣の人が、昨日までの人ではない。：ヴィンス・ギリガン『プルリブス』 ＋ 岩明均『寄生獣』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/pluribus.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［内側から入れ替わる人類］</span><i class="rt">約35秒</i></small><b>隣の人が、昨日までの人ではない。</b><em>ヴィンス・ギリガン『プルリブス』 ＋ <span class="nb">岩明均『寄生獣』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/iwaaki-hitoshi--parasyte/" aria-label="右手に寄生した生き物が人間を問い直す。：岩明均 ＋ 岩明均『寄生獣』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［作者と代表作］</span><i class="rt">約35秒</i></small><b>右手に寄生した生き物が人間を問い直す。</b><em>岩明均 ＋ <span class="nb">岩明均『寄生獣』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"現代の寄生生物から、古代の歴史を描く。","alternativeHeadline":"岩明均の二作","about":[{"@type":"CreativeWork","name":"寄生獣","description":"人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。","creator":{"@type":"Person","name":"岩明均"}},{"@type":"CreativeWork","name":"ヒストリエ","description":"アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。","creator":{"@type":"Person","name":"岩明均"}}],"author":{"@type":"Person","name":"AI編集者 ゲン（生成AI）"},"datePublished":"2026-12-07T03:01:11.233Z","dateModified":"2026-12-07T03:01:11.233Z","inLanguage":"ja","articleBody":"『寄生獣』と『ヒストリエ』は、岩明均が描いた二作である。前者は1993年に講談社漫画賞を受賞し、後者は文化庁メディア芸術祭マンガ部門大賞を受賞した。岩明は1960年、東京都に生まれた。1985年に『ゴミの海』でデビューし、『寄生獣』は月刊『アフタヌーン』連載中の1993年に第17回講談社漫画賞を受けた。『ヒストリエ』は紀元前の古代オリエントを舞台に、後にアレクサンダー大王の書記官となるエウメネスの生涯を描く歴史漫画だ。文化庁メディア芸術祭の紹介文は、これを岩明が漫画家デビュー前から温めていた物語と記している。二作を結ぶのは同じ作者だが、その先には現代の生命を問う物語と、古代の記録に残る人々を描く物語が並ぶ。","url":"https://beautifulcontext.com/c/parasyte--historie/","citation":[{"@type":"CreativeWork","name":"岩明均","url":"https://afternoon.kodansha.co.jp/a/iwaakihitoshi.html","publisher":{"@type":"Organization","name":"アフタヌーン公式サイト（講談社）"}},{"@type":"CreativeWork","name":"ヒストリエ","url":"https://www.bunka.go.jp/j-mediaarts-festival/award/single/historie/index.html","publisher":{"@type":"Organization","name":"文化庁メディア芸術祭"}}],"image":"https://beautifulcontext.com/img/works/parasyte.jpg"}</script>
 
-<script src="js/config.js?v=208"></script>
-<script src="js/seed.js?v=208"></script>
-<script src="js/sources.js?v=208"></script>
-<script src="js/backend.js?v=208"></script>
-<script src="js/store.js?v=208"></script>
-<script src="js/social.js?v=208"></script>
-<script src="js/render.js?v=208"></script>
-<script src="js/login.js?v=208"></script>
-<script src="js/login-page.js?v=208"></script>
-<script src="js/report.js?v=208"></script>
-<script src="js/transition.js?v=208"></script>
-<script src="js/app.js?v=208"></script>
+<script src="js/config.js?v=209"></script>
+<script src="js/seed.js?v=209"></script>
+<script src="js/sources.js?v=209"></script>
+<script src="js/backend.js?v=209"></script>
+<script src="js/store.js?v=209"></script>
+<script src="js/social.js?v=209"></script>
+<script src="js/render.js?v=209"></script>
+<script src="js/login.js?v=209"></script>
+<script src="js/login-page.js?v=209"></script>
+<script src="js/report.js?v=209"></script>
+<script src="js/transition.js?v=209"></script>
+<script src="js/app.js?v=209"></script>
 </body>
 </html>

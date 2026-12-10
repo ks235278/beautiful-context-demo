@@ -1,5 +1,6 @@
 -- 15_editor_wall の確かめ。何も残さない：最後の行がわざと例外を投げ、全体を取り消す（12〜14 と同じ流し方）。
 --   node tools/sql-test.mjs 14 15   → SQL Editor / execute_sql（15 は 14 の合言葉の表を使う）
+--   2026-12-10：8・10・11 を、審査と確認待ちをなくした 16_no_review のあとの決まりに合わせた
 do $$
 declare
   ua  uuid := gen_random_uuid();   -- 編集者 A になる人（もうアカウントがある）
@@ -41,7 +42,7 @@ begin
   select count(*) into n from public.editors e join public.profiles p on p.id = e.user_id
    where e.id = 'bct15-a' and e.user_id = ua and e.can_publish and p.role = 'editor';
   if s <> 'linked' or n <> 1 then raise exception 'BC_TEST_NG 2：結びつかない（%・%）', s, n; end if; ok := ok + 1;
-  -- 3. まだアカウントの無い人：招待だけ。作って確かめたら結びつく（公開は審査のあと）
+  -- 3. まだアカウントの無い人：招待だけ。作って確かめたら結びつく
   s := public.invite_editor('bc-test-15-b@example.invalid', 'bct15-b', '試し編集者B');
   if s <> 'invited' then raise exception 'BC_TEST_NG 3：invited でない（%）', s; end if;
   -- 4. 同じ id・同じ人をもう一度は断る
@@ -55,7 +56,7 @@ begin
   perform set_config('role', 'none', true);
   perform set_config('request.jwt.claims', '', true);
   insert into auth.users (id, email, email_confirmed_at) values (ub, 'bc-test-15-b@example.invalid', now());
-  select count(*) into n from public.editors e where e.id = 'bct15-b' and e.user_id = ub and not e.can_publish;
+  select count(*) into n from public.editors e where e.id = 'bct15-b' and e.user_id = ub;
   if n <> 1 then raise exception 'BC_TEST_NG 3b：作ったアカウントが結びつかない'; end if; ok := ok + 1;
 
   -- 6. 編集者 A が作品とコンテクストを書いて、そのまま公開する。書き手名は「編集部」を名乗っても A の名前になる
@@ -72,20 +73,15 @@ begin
   select count(*) into n from public.contexts c where c.id = ca and c.author_name = '試し編集者A';
   if n <> 1 then raise exception 'BC_TEST_NG 7：書き手名を書き換えられた'; end if; ok := ok + 1;
 
-  -- 8. 編集者 B（公開は審査のあと）：公開は断られ、審査に出すことはできる。A のものは直せない
+  -- 8. 編集者 B：下書きを置ける。A のものは直せない
   perform set_config('request.jwt.claims', json_build_object('sub', ub, 'role', 'authenticated')::text, true);
-  begin
-    insert into public.contexts (slug, work_a_id, work_b_id, route_name, headline, editor_id, status)
-    values ('bct15-b-pub', wa, wb, 'B', 'B', 'bct15-b', 'public');
-    raise exception 'BC_TEST_NG 8：審査なしで公開できた';
-  exception when insufficient_privilege then ok := ok + 1; end;
   insert into public.contexts (slug, work_a_id, work_b_id, route_name, headline, editor_id, status)
-  values ('bct15-b-sub', wa, wb, 'B の路線', 'B の見出し', 'bct15-b', 'submitted') returning id into cb;
+  values ('bct15-b-sub', wa, wb, 'B の路線', 'B の見出し', 'bct15-b', 'private') returning id into cb;
   update public.contexts set headline = '書き換え' where id = ca;
   get diagnostics n = row_count;
   if n <> 0 then raise exception 'BC_TEST_NG 8b：A のものを直せた'; end if; ok := ok + 1;
 
-  -- 9. 未ログインの読者：A の公開したものと作品は読める。B の審査待ちは読めない
+  -- 9. 未ログインの読者：A の公開したものと作品は読める。B の下書きは読めない
   perform set_config('role', 'anon', true);
   perform set_config('request.jwt.claims', '', true);
   select count(*) into n from public.contexts c where c.id in (ca, cb);
@@ -96,7 +92,7 @@ begin
    where c.id = ca and a.title = 'A の作品一' and e.name = '試し編集者A';
   if n <> 1 then raise exception 'BC_TEST_NG 9b：作品・編集者が読めない'; end if; ok := ok + 1;
 
-  -- 10. ログインした読者は、A のものに共感とコメントができる（コメントは確認待ち）。数が増える
+  -- 10. ログインした読者は、A のものに共感とコメントができる（コメントはすぐ出る）。数が増える
   perform set_config('role', 'authenticated', true);
   perform set_config('request.jwt.claims', json_build_object('sub', rd, 'role', 'authenticated')::text, true);
   update public.profiles set display_name = '試し読者' where id = rd;
@@ -104,15 +100,15 @@ begin
   insert into public.comments (context_id, body) values (ca, 'いいつながり');
   select count(*) into n from public.context_stats s where s.context_id = ca and s.reactions = 1;
   if n <> 1 then raise exception 'BC_TEST_NG 10：共感の数が増えない'; end if;
-  select count(*) into n from public.comments m where m.context_id = ca and m.status = 'pending' and m.user_id = rd;
-  if n <> 1 then raise exception 'BC_TEST_NG 10b：コメントが確認待ちで入らない'; end if; ok := ok + 1;
-  -- 11. A は自分のものに付いたコメントを通せる（schema.sql の決まり）。通すと、だれにでも見える
+  select count(*) into n from public.comments m where m.context_id = ca and m.status = 'approved' and m.user_id = rd;
+  if n <> 1 then raise exception 'BC_TEST_NG 10b：コメントがすぐ出ない'; end if; ok := ok + 1;
+  -- 11. A は自分のものに付いたコメントを隠せる（schema.sql の決まり）。隠すと、だれにも見えない
   perform set_config('request.jwt.claims', json_build_object('sub', ua, 'role', 'authenticated')::text, true);
-  update public.comments set status = 'approved' where context_id = ca;
+  update public.comments set status = 'hidden' where context_id = ca;
   perform set_config('role', 'anon', true);
   perform set_config('request.jwt.claims', '', true);
   select count(*) into n from public.comments m where m.context_id = ca;
-  if n <> 1 then raise exception 'BC_TEST_NG 11：通したコメントが見えない'; end if; ok := ok + 1;
+  if n <> 0 then raise exception 'BC_TEST_NG 11：隠したコメントが見える'; end if; ok := ok + 1;
 
   -- 12. A が名前を変えると、書いたものの名前も揃う
   perform set_config('role', 'authenticated', true);

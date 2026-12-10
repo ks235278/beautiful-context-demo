@@ -5,7 +5,7 @@
                  メールに届く 6桁のコード（signInWithOtp → verifyOtp）。Google・Apple は config.js で開けたときだけ（methods()）
      表示名 …… profiles.display_name（コメントに出る名前。Google の本名は使わない）
      フォロー・共感 …… follows・reactions（本人の行だけ書ける。数はトリガーが editor_stats・context_stats に足す）
-     コメント …… comments（トリガーで必ず pending＝確認待ちで入る。読めるのは公開されたものと、自分の分）
+     コメント …… comments（送ったらすぐ、だれにでも見える。隠されたものは、書いた本人と運営にだけ返る）
    約束：
      ・最初の一コマを待たせない。supabase-js（約 218KB）は、ページを描き終えて手が空いてから読み込む
      ・Supabase が止まっていても、読むことはすべてできる。数とコメントは、この端末の控え（bc-cache-v3）で出す
@@ -95,7 +95,7 @@
 
   /* ---------- outbox：送れなかった書き込み ----------
      { kind: 'follow' | 'react', key, on, uid }   同じ相手への古い操作は消し、最後のものだけ残す
-     { kind: 'comment', key, slug, uid, item }    確認待ちの印のまま、本人にだけ見せておく */
+     { kind: 'comment', key, slug, uid, item }    届くまでは「送信中」の印で、本人にだけ見せておく */
   let outbox = read(K.outbox, []);
   if (!Array.isArray(outbox)) outbox = [];
   const keep = () => write(K.outbox, outbox.length ? outbox : null);
@@ -331,8 +331,7 @@
   const COLS = 'id, user_id, display_name, body, status, created_at';
   /* GPT への依頼（connection_requests）で画面が読む列 */
   const GPT_COLS = 'id, a_title, b_title, note, status, result, message, created_at, started_at, finished_at';
-  const toComment = (r) => ({ id: r.id, uid: r.user_id || '', name: r.display_name, text: r.body, at: r.created_at,
-    pending: r.status === 'pending', hidden: r.status === 'hidden' || r.status === 'rejected' });
+  const toComment = (r) => ({ id: r.id, uid: r.user_id || '', name: r.display_name, text: r.body, at: r.created_at, hidden: r.status !== 'approved' });
   async function send(c, op) {
     if (op.kind === 'follow') {
       const q = op.on
@@ -379,7 +378,7 @@
       return 'react';
     }
     if (op.kind === 'comment') {
-      /* 表示名・書いた人・確認待ちは、サーバーのトリガーが入れる。送るのは本文だけ */
+      /* 表示名・書いた人・状態は、サーバーのトリガーが入れる。送るのは本文だけ */
       const { data, error, status } = await c.from('comments').insert({ context_id: id, body: op.item.text }).select(COLS).single();
       if (error) throw Object.assign(error, { status });
       const hit = cache.comments[op.key] || (cache.comments[op.key] = { at: Date.now(), list: [] });
@@ -461,7 +460,7 @@
       await flush();
       try { await loadMine(); known = true; } catch (e) { mineFailed(); }
       quiet(loadCounts());
-      cache.comments = {};   // 自分の確認待ちのコメントを読み直す
+      cache.comments = {};   // 「…」（自分のものは消せる）を合わせるため、読み直す
       save();
     } finally { logging = false; }
     /* 読めなかったときは、名前が無いとは言えない（聞いてしまうと、公開中の名前を上書きしてしまう） */
@@ -587,7 +586,7 @@
   function addComment(e, text) {
     if (!me || !e) return null;
     const item = { id: 'tmp-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), uid: me.uid, name: me.name || 'あなた',
-      text: String(text).slice(0, 600), at: new Date().toISOString(), pending: true, hidden: false };
+      text: String(text).slice(0, 600), at: new Date().toISOString(), hidden: false };
     queue({ kind: 'comment', key: e.id, slug: e.context.slug, uid: me.uid, item });
     quiet(flush());
     return item;
@@ -600,7 +599,7 @@
   const POST_COLS = 'id, slug, route_name, label, kind, hub, basis, score, headline, relation, left_station, right_station, body, ' +
     'author_name, editor_id, ai_url, line, status, review, approved_at, created_at, updated_at, published_at, ' +
     `a:works!contexts_work_a_id_fkey(${WORK_COLS}), b:works!contexts_work_b_id_fkey(${WORK_COLS}), context_stats(reactions, comments)`;
-  const PEOPLE_COLS = 'id, name, mark, role_label, photo, note, bio, sort_order, can_publish';
+  const PEOPLE_COLS = 'id, name, mark, role_label, photo, note, bio, sort_order';
   const toWork = (w) => {
     const o = { title: w.title, type: w.type, year: w.year, creator: w.creator, slug: w.slug, image: w.image || '', summary: w.summary };
     if (w.credit) { o.credit = w.credit; o.creditUrl = w.credit_url || ''; }
@@ -616,7 +615,7 @@
       review: x.review || undefined, approvedAt: x.approved_at || undefined }
   });
   const toPerson = (e) => ({ id: e.id, name: e.name, mark: e.mark || undefined, role: e.role_label || 'EDITOR', photo: e.photo || undefined,
-    note: e.note || undefined, bio: e.bio || '', authors: [], remote: true, canPublish: !!e.can_publish });
+    note: e.note || undefined, bio: e.bio || '', authors: [], remote: true });
   cache.posts = Array.isArray(cache.posts) ? cache.posts : [];     // 公開中の、人が書いたもの（toEntry の形）
   cache.people = Array.isArray(cache.people) ? cache.people : [];   // 人に結びついた編集者（書いたものが無くても、自分のページを持つ）
   let postsVer = 0, postsLoading = null;
@@ -645,7 +644,7 @@
     return postsLoading;
   }
 
-  /* 自分が編集者なら、その行（{ id, name, canPublish, … }）。読者なら null。ログインしていなければ null */
+  /* 自分が編集者なら、その行（{ id, name, … }）。読者なら null。ログインしていなければ null */
   let mine_ = null;   // { uid, editor }
   async function myEditor(fresh) {
     if (!me) return null;
@@ -706,7 +705,7 @@
     return ins.data.id;
   }
 
-  /* 書いたものを DB に。status：'public'（公開してよい編集者なら公開、ほかは審査に出す）・'private'（下書き）。
+  /* 書いたものを DB に。status：'public'（その場で公開）・'private'（下書き）。
      id が DB の uuid なら直す（自分のもの）、無ければ新しく。返り値：{ entry, status }（status は DB に入った状態） */
   async function publish({ id, a, b, context, status }) {
     if (!me) throw fail('session_not_found');
@@ -717,14 +716,13 @@
     if (wa === wb) throw fail('bc_same_work');
     const R = window.BCRender;
     const ctx = context || {};
-    const want = status === 'private' ? 'private' : ed.canPublish ? 'public' : 'submitted';
     const row = {
       work_a_id: wa, work_b_id: wb, route_name: clip(ctx.routeName, 40), label: clip(ctx.label, 20) || 'CONTEXT',
       headline: clip(ctx.headline, 80), relation: clip(ctx.relation, 220), left_station: clip(ctx.leftStation, 60), right_station: clip(ctx.rightStation, 60),
       body: R && R.clean ? R.clean(ctx.body || '') : String(ctx.body || ''), ai_url: /^https?:\/\//i.test(ctx.aiUrl || '') ? clip(ctx.aiUrl, 500) : '',
       line: ctx.line && typeof ctx.line === 'object' ? { shape: Number.isInteger(ctx.line.shape) ? ctx.line.shape : undefined,
         color: /^#[0-9a-f]{6}$/i.test(ctx.line.color || '') ? ctx.line.color : undefined } : {},
-      status: want
+      status: status === 'private' ? 'private' : 'public'
     };
     let res;
     const isDb = /^[0-9a-f-]{36}$/i.test(id || '');
@@ -747,7 +745,7 @@
     bumpPosts(); save(); changed();
     return { entry, status: entry.status };
   }
-  /* 自分が書いたもの（下書き・審査待ち・差し戻しも）。editor.html で開き直すため */
+  /* 自分が書いたもの（下書きも）。editor.html で開き直すため */
   async function myPosts() {
     const ed = await myEditor();
     if (!ed) return [];
@@ -1030,8 +1028,8 @@
       outbox.forEach((o) => { if (o.kind === 'mute' && o.uid === me.uid) { if (o.on) s.add(o.key); else s.delete(o.key); } });
       return [...s];
     },
-    /* 自分のコメントを消す（公開中のものも・確認待ちのものも。RLS の comments_delete：本人か運営者）。
-       消えたら控えからも外し、公開中だったなら数も読み直す */
+    /* 自分のコメントを消す（RLS の comments_delete：本人か運営者）。
+       消えたら控えからも外し、数も読み直す */
     async deleteComment(e, id) {
       if (!me || !e) { const x = new Error('ログインしていません'); x.code = '42501'; throw x; }
       const c = await load();
@@ -1052,17 +1050,17 @@
       if (error) throw error;
     },
 
-    /* 運営者メニュー：確認待ちのコメント（RLS で、運営者にはすべて、書き手には自分のコンテクストの分だけが返る） */
-    async pendingForReview() {
+    /* 運営者メニュー：読者のコメント（隠したものも。新しい順） */
+    async recentComments() {
       await ready();
       const c = await load();
       const { data, error } = await c.from('comments')
         .select(COLS + ', context:contexts(id, legacy_id, slug, route_name)')
-        .eq('status', 'pending').order('created_at', { ascending: false });
+        .order('created_at', { ascending: false }).limit(200);
       if (error) throw error;
       return data.map((r) => Object.assign(toComment(r), { context: r.context }));
     },
-    /* 通す（approved）・表示しない（hidden）。変えられるのは status と reject_reason だけ（列の権限） */
+    /* 表示しない（hidden）・表示に戻す（approved）。変えられるのは status と reject_reason だけ（列の権限） */
     async moderate(id, status) {
       const c = await load();
       const { data, error } = await c.from('comments').update({ status }).eq('id', id).select('id');
@@ -1139,15 +1137,15 @@
     myEditor, publish, myPosts,
 
     /* 運営者：編集者を招く（invite_editor）。登録済みの人ならすぐ結びつき 'linked'、まだなら 'invited'（登録して確かめたときに結びつく） */
-    async inviteEditor({ email, id, name, canPublish } = {}) {
+    async inviteEditor({ email, id, name } = {}) {
       const c = await loadNow();
       const { data, error } = await c.rpc('invite_editor', { p_email: String(email || '').trim(), p_id: String(id || '').trim().toLowerCase(),
-        p_name: String(name || '').trim().slice(0, 40), p_can_publish: !!canPublish });
+        p_name: String(name || '').trim().slice(0, 40) });
       if (error) throw error;
       quiet(loadPosts());
       return data;
     },
-    /* 運営者：編集者の一覧（招待中のアドレスを添える）。can_publish・status を変えるのは setEditor */
+    /* 運営者：編集者の一覧（招待中のアドレスを添える） */
     async editorList() {
       await ready();
       const c = await load();
@@ -1160,26 +1158,7 @@
       if (!i.error) i.data.forEach((x) => { (inv[x.editor_id] = inv[x.editor_id] || []).push(x); });
       return e.data.map((x) => Object.assign(toPerson(x), { status: x.status, ai: x.is_ai_desk, linked: !!x.user_id, createdAt: x.created_at, invites: inv[x.id] || [] }));
     },
-    async setEditor(id, patch) {
-      const c = await load();
-      const row = {};
-      if (patch && 'canPublish' in patch) row.can_publish = !!patch.canPublish;
-      if (patch && /^(active|suspended)$/.test(patch.status || '')) row.status = patch.status;
-      const { data, error } = await c.from('editors').update(row).eq('id', id).select('id');
-      if (error) throw error;
-      if (!data || !data.length) { const e = new Error('権限がありません'); e.code = '42501'; throw e; }
-      quiet(loadPosts());
-    },
-    /* 運営者：審査待ち（審査に出された、人が書いたもの。古い順） */
-    async reviewQueue() {
-      await ready();
-      const c = await load();
-      const { data, error } = await c.from('contexts').select(POST_COLS).eq('status', 'submitted').is('deleted_at', null)
-        .order('updated_at', { ascending: true }).limit(200);
-      if (error) throw error;
-      return data.filter((x) => x.a && x.b).map(toEntry);
-    },
-    /* 審査：'public'（公開する）・'changes_requested'（差し戻す。note に理由） */
+    /* 運営者：編集者の書いたものの状態を変える（'public'・'private'・'hidden'。note は運営の記録に残る） */
     async review(id, status, note) {
       const c = await load();
       const { error } = await c.rpc('review_context', { p_context: id, p_status: status, p_note: String(note || '').slice(0, 1000) });

@@ -105,7 +105,7 @@ flowchart LR
 | `context_revisions` | 本文を直す前の控え（荒らし・書き損じから戻す） | なし | 2 |
 | `follows` | フォロー（本人の行だけ見える） | `social.js` の `follows` | 1 |
 | `reactions` | 共感（本人の行だけ見える） | `store.js` の `liked` | 1 |
-| `comments` | コメント。`pending` で入り、確かめてから `approved` | `entry.comments` | 1 |
+| `comments` | コメント。送ったらすぐ見える（`approved` で入る。migration 16）。止めたものは `hidden` | `entry.comments` | 1 |
 | `reports` | 通報と削除の依頼。ログインしていない権利者も送れる | なし | 3（コメントへの通報は 2026-10-25 に画面へ） |
 | `user_mutes` | コメントを表示しない相手（1.2 のブロック。本人の画面だけで隠す）。migration 13・dev に適用済み（2026-10-25） | `social.js` の `mutes` | 2 |
 | `notifications` | お知らせ（差し戻し・公開・コメント公開・依頼の対応） | なし | 3 |
@@ -158,9 +158,9 @@ JS は camelCase、DB は snake_case。`store.js` の `normalise()` が受け取
 |---|---|---|---|---|
 | 公開中のコンテクスト・作品・編集者を読む | ○ | ○ | ○ | ○ |
 | 非公開・審査待ち・一時非表示・削除したものを読む | × | × | △ 自分のもの、担当の初稿、まだ誰も引き受けていない初稿 | ○（削除したものも） |
-| コンテクストを書く | × | × | △ 自分の名前で、下書きか審査待ち（`can_publish` なら公開も） | ○ |
-| コンテクストを直す | × | × | △ 自分のもの。公開中は `can_publish` のときだけ（ほかは取り下げて出し直す）。公開済みの slug は変えない | ○ |
-| 公開・一時非表示・差し戻し | × | × | △ 公開は `can_publish` のときだけ。一時非表示・差し戻しは × | ○ |
+| コンテクストを書く | × | × | △ 自分の名前で、下書きか公開 | ○ |
+| コンテクストを直す | × | × | △ 自分のもの（公開中のままでも）。公開済みの slug は変えない | ○ |
+| 公開・一時非表示・差し戻し | × | × | △ 自分のものの公開・取り下げ。一時非表示・差し戻しは × | ○ |
 | 初稿を引き受ける・「確認済み」にする | × | × | △ 引き受けた初稿だけ | ○ |
 | コンテクストを消す | × | × | △ 一度も公開していない自分の下書きだけ | ○（30日は戻せる） |
 | 作品を足す | × | × | ○ | ○ |
@@ -169,8 +169,8 @@ JS は camelCase、DB は snake_case。`store.js` の `normalise()` が受け取
 | フォロワー数・共感の数を読む | ○ | ○ | ○ | ○ |
 | 誰がフォローしているかを読む | × | △ 自分の分 | △ 自分の分 | ○ |
 | 公開されたコメントを読む | ○ | ○ | ○ | ○ |
-| コメントを書く | × | △ 表示名があり、利用停止でなく、1時間に10件まで。必ず確認待ちで入る | ○（同じ条件） | ○ |
-| 確認待ちのコメントを読む・通す・隠す | × | △ 自分が書いたものを読むだけ | △ 自分のコンテクストに付いたもの（変えられるのは状態と理由だけ） | ○ |
+| コメントを書く | × | △ 表示名があり、利用停止でなく、1時間に10件まで。送ったらすぐ、だれにでも見える | ○（同じ条件） | ○ |
+| コメントを隠す・表示に戻す（隠したものを読む） | × | △ 自分が書いたものを読むだけ | △ 自分のコンテクストに付いたもの（変えられるのは状態と理由だけ） | ○ |
 | 自分のコメントを消す | × | ○ | ○ | ○（誰のものでも） |
 | 通報・削除の依頼を送る | △ 送信元（cf-connecting-ip）が分かるときだけ。同じ IP から1時間20件まで（混み合うと後回し） | ○（1時間5件まで。新しい／未確認のアカウントは後回し） | ○ | ○ |
 | 通報・削除の依頼を読む・扱う | × | △ 自分が送ったものを読むだけ | △ 同じ | ○ |
@@ -233,45 +233,40 @@ RLS（どの**行**か）と別に、BEFORE トリガー（`*_guard`）が「ど
 
 「Today's Editor's Choice」はフォロー中の編集者ごとに `todayPick()` で端末が決める（いまと同じ）。サーバーに毎日の表は要らない。
 
-### 4.3 コメントと確認
+### 4.3 コメント
 
 ```
 読者が送る ──▶ comments に insert
-               └ トリガー：user_id を本人に、表示名を profiles から写す、status を pending に固定、1時間10件まで
-               ▶ 本人にだけ「確認待ち」で見える（myPendingComments）
-運営者（または、そのコンテクストの書き手）が確かめる
- ├ 通す   ：status = approved ──▶ だれでも読める。context_stats.comments +1。書いた人にお知らせ
- ├ 隠す   ：status = hidden
- └ 載せない：status = rejected（理由を reject_reason に）
+               └ トリガー：user_id を本人に、表示名を profiles から写す、status を approved に固定、1時間10件まで
+               ▶ すぐに、だれでも読める。context_stats.comments +1
+問題があるとき
+ ├ 読者：「…」から運営に知らせる（reports）・この人を表示しない（user_mutes）
+ └ 運営者（または、そのコンテクストの書き手）：status = hidden ──▶ だれにも見えない。数も -1。approved に戻せる
 読者は自分のコメントをいつでも消せる
 ```
 
-確かめる人が変えられるのは `status` と `reject_reason` だけ（列の権限）。本文は誰も書き換えない。
+2026-12-10 まで（migration 16 の前）は `pending` で入り、運営者が通すまで見えなかった。
+変えられるのは `status` と `reject_reason` だけ（列の権限）。本文は誰も書き換えない。
 
-### 4.4 編集者の投稿と審査（第2段階）
+### 4.4 編集者の投稿（第2段階）
 
 ```
-運営者が招く：editors に行を作り、editor_invites にメールを入れる
-             → Edge Function invite-editor が招待メールを送る
+運営者が招く：manage.html「編集者」→ invite_editor(メール, id, 名前)
 編集者がそのメールで入る → トリガーが editors.user_id を結び、profiles.role = editor
          │
          ▼
 editor.html（ReMixIt!）で A ＋ B ＋ 物語を書く
  ├ 作品：slug で探し、無ければ works に足す。絵は Storage の works/<自分の uid>/ に置く
- ├ 「下書き」 ：contexts.status = private
- └ 「審査に出す」：status = submitted（review_context でメモも残せる）
+ ├ 「下書き」  ：contexts.status = private（本人と運営者だけ）
+ └ 「公開する」：status = public ──▶ published_at が付き、e/<id>/ と読む画面に並ぶ
          │
          ▼
-manage.html「審査待ち」（status = submitted の古い順）
- ├ 公開      ：review_context(id, 'public', null, 'メモ')  → published_at が付く。書き手にお知らせ
- ├ 差し戻し  ：review_context(id, 'changes_requested', null, '直してほしいところ') → 書き手にお知らせ
- └ 一時非表示：review_context(id, 'hidden', …)
-         │
-         ▼
-公開・非公開が変わる → Database Webhook → trigger-build → GitHub Actions が静的ページを作り直す
+問題があるとき（運営者）
+ ├ 一本を止める：review_context(id, 'hidden', null, 'メモ')。書き手は自分で公開に戻せない
+ └ 人を止める  ：editors.status = 'suspended'。書いたものごと見えなくなり、書けなくなる
 ```
 
-- 信頼できる編集者には `editors.can_publish = true` を付ける。審査を通さず公開でき、公開中のものも直せる。1,500 人を運営二人で見るので、**実績のある人から順に `can_publish` を広げる**のが現実的。
+- 審査はしない（2026-12-10、migration 16）。`editors.can_publish` は使っていない。状態の `submitted`・`changes_requested` も、画面からは使わない。
 - 公開中の本文を直すと、直す前が `context_revisions` に残る。荒らされても戻せる。
 - 一度公開した slug（URL）は変えられない（運営者だけが変えられる）。
 
@@ -285,11 +280,11 @@ manage.html「審査待ち」（status = submitted の古い順）
  ▼
 claim_ai_draft(id) で引き受ける（assigned_editor_id = 自分。早い者勝ち）
  ▼
-事実と出典を確かめ、本文を直す（公開中の初稿を直すには can_publish が要る。無ければ運営に頼む）
+事実と出典を確かめ、本文を直す（公開中のままでも直せる）
  ▼
 review = 'approved' にする → approved_by_editor・approved_at が付き、ページの印が「確認済み」に変わる
  ▼
-非公開の初稿なら、そのあと審査（4.4）か、can_publish の編集者・運営者が公開
+非公開の初稿なら、そのあと公開
 ```
 
 運営者は担当の付け替え（`assigned_editor_id`）と、誰の初稿でも「確認済み」にできる（いまの `Store.approve()` と同じ）。
@@ -444,7 +439,7 @@ review = 'approved' にする → approved_by_editor・approved_at が付き、�
 | `docs/js/backend.js` | `window.BCBackend`。supabase-js は**一コマ目を描き終えてから**読み込む（load → 次の描画 → 手が空いたとき）。PKCE、セッションは `bc-auth`、控えは `bc-cache-v3`・`bc-me`、送れなかった書き込みは `bc-outbox` |
 | `docs/js/login.js` | ログインのシート：メールアドレス →「コードを送る」→ 6桁のコード →「ログイン」→ 表示名。Google のボタンは `googleEnabled` のときだけ |
 | `docs/js/social.js`・`store.js` | 関数の名前はそのまま。`BCBackend` があれば Supabase に、無ければ今までどおり端末の中だけ |
-| `docs/js/manage.js` | 「コメントの確認」：運営者（`profiles.role = 'operator'`）なら Supabase の確認待ちを出し、「表示する」「表示しない」を送る |
+| `docs/js/manage.js` | 「コメント」：運営者（`profiles.role = 'operator'`）なら Supabase のコメントを新しい順に出し、「表示しない」「表示に戻す」を送る |
 | `tools/export-published.mjs` | anon キーで公開中のものを読み、`seed.js` と同じ形の `snapshot.js` を書く。`--check` で `seed.js` と突き合わせる（130 本・編集者・広告枠とも差 0。配列の並びだけ違う）。**まだ prerender につないでいない**（7 章「決めること」） |
 | `docs/js/report.js` | コメントの「…」のシート（2026-10-25）。ほかの人のコメント →「運営に知らせる」（理由とひとことを `reports` へ。未ログインでも送れる）・「○○ さんのコメントを表示しない」。自分のコメント →「このコメントを削除する」 |
 | `tools/sql-test.mjs` | `node tools/sql-test.mjs 12 13`：migration と確かめを一つの SQL にして出す（最後の例外で全部取り消す）。`--applied` は確かめだけ。schema.sql と migrations/ の文が食い違っていたら止まる |
@@ -453,7 +448,7 @@ review = 'approved' にする → approved_by_editor・approved_at が付き、�
 
 - **未ログイン**：読む・フォロー・共感はその場で効く（端末にだけある。数には入らない）。公開中のコメントとフォロワー数は Supabase から読む
 - **ログイン**：その時点で、端末のフォロー・共感を `follows`・`reactions` に送る（数が 1 増える）。以後の切り替えは裏で送り、送れなければ outbox に積んで、ログイン・`online`・画面に戻ったときに送り直す
-- **コメント**：`comments` に入れる（トリガーで必ず `pending`）。書いた本人にだけ「確認中・あなたにだけ表示」で見える。運営者が通すと、だれにでも見える
+- **コメント**：`comments` に入れる（トリガーで必ず `approved`。migration 16）。送ったらすぐ、だれにでも見える。届くまでは、本人の画面に「送信中」
 - **ログアウト**：この端末だけ（`scope: 'local'`）。サーバーから読んだフォロー・共感は端末に残さない
 - **GA**：ログインの画面で入ったときだけ `sign_up`（はじめて）か `login`、`method: 'email' | 'google'`
 - **利用規約・プライバシー**（`#/terms`）：外部送信に Supabase（何を送るか・東京に保存）を書いた。2026-10-25 に「コメントの通報と『表示しない』」「アカウントの削除」を足した
@@ -464,7 +459,7 @@ review = 'approved' にする → approved_by_editor・approved_at が付き、�
 - **表示しない**（2026-10-25・migration 13 が要る）：「…」→「○○ さんのコメントを表示しない」→ その人のコメントをこの画面から外す（`store.visibleComments`）。
   コメント欄に「表示しないことにした人のコメントが N 件あります。すべて表示する」。ログインしていれば `user_mutes` にも送り（ほかの端末でも隠れる）、
   していなければ端末だけ（ログインしたときに送る。ログアウトで端末から消す）。**migration 13 を流す前は端末だけで動き、エラーは出さない**
-- **自分のコメントの削除**（2026-10-25・migration は要らない）：自分のコメント（確認待ちも）の「…」→「このコメントを削除する」。RLS の `comments_delete` はもとからある
+- **自分のコメントの削除**（2026-10-25・migration は要らない）：自分のコメントの「…」→「このコメントを削除する」。RLS の `comments_delete` はもとからある
 
 通しの確かめ（2026-10-24、dev、`@example.invalid` の使い捨てユーザーを SQL で作り、終わったら消して残り 0）：
 未ログインでフォロー・共感 → パスワードでログイン（テストだけ）→ `follows`・`reactions` に入り `editor_stats.followers`・`context_stats.reactions` が 1 ／
@@ -650,7 +645,7 @@ Supabase への通信をすべて落として読み直す → コンテクスト
 | 消したページが Git の履歴に残る | 削除の依頼に応えきれない | 第2段階で、作ったページはコミットせず Actions から配る |
 | iPhone のホーム画面からのログイン | Google のログインから BC に戻れない | 実機で測ってから出す。メールの 6桁のコードを用意しておく |
 | メールが届かない | ログインできない・招待が届かない | 自分の SMTP、送信ドメインの SPF・DKIM・DMARC。招待は少しずつ |
-| コメント・通報の荒らし | 確認の手が回らない／正当な依頼が埋もれる | 確認待ちで入る（もともとの設計）。通報は、一つの送り元の洪水だけを断り、ほかは断らずに後回し（4.6「送りすぎ止めの決まり」）。だから権利者の依頼は、荒らしがいても止まらない。利用停止。増えたら CAPTCHA |
+| コメント・通報の荒らし | 確認の手が回らない／正当な依頼が埋もれる | コメントはログインが要り、1時間に10件まで。出たあとで、運営者が隠す・読者が知らせる（migration 16）。通報は、一つの送り元の洪水だけを断り、ほかは断らずに後回し（4.6「送りすぎ止めの決まり」）。だから権利者の依頼は、荒らしがいても止まらない。利用停止。増えたら CAPTCHA |
 | ユーザーを消せない | 退会で止まる | Storage に置いたものを先に消す（`delete-account` の中で） |
 | supabase-js を CDN から読む | CDN が止まると書けない。オフラインで読めない | 版を固定して `docs/js/vendor/` に置き、`?v=` を付ける（`sw.js` が控える） |
 | 日本語の全文検索 | Postgres の標準の全文検索は日本語を分けられない | 1,250 本は端末で検索する（いまと同じ）。増えたら pgroonga（Supabase で使える拡張）を試す |
@@ -680,7 +675,7 @@ Supabase への通信をすべて落として読み直す → コンテクスト
   set local role authenticated;
   set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-000000000000","role":"authenticated"}';
   update profiles set role = 'operator' where id = auth.uid();   -- エラー（役割は変えられない）
-  insert into comments (context_id, display_name, body) values ('<公開中の id>', 'x', 'test');  -- 確認待ちで入る
+  insert into comments (context_id, display_name, body) values ('<公開中の id>', 'x', 'test');  -- approved で入る
   update comments set status = 'approved';              -- 0 行（確かめる人ではない）
   rollback;
   ```

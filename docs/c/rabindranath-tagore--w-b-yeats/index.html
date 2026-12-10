@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=208">
-<link rel="preload" as="script" href="js/app.js?v=208">
-<link rel="manifest" href="manifest.webmanifest?v=208">
+<link rel="preload" as="script" href="js/seed.js?v=209">
+<link rel="preload" as="script" href="js/app.js?v=209">
+<link rel="manifest" href="manifest.webmanifest?v=209">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=208"></script>
-<link rel="stylesheet" href="app.css?v=208">
+<script src="js/theme.js?v=209"></script>
+<link rel="stylesheet" href="app.css?v=209">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=208">
-<link rel="stylesheet" href="fade.css?v=208">
+<link rel="stylesheet" href="ux.css?v=209">
+<link rel="stylesheet" href="fade.css?v=209">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=208">
+<link rel="stylesheet" href="ink.css?v=209">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -242,7 +242,7 @@ document.addEventListener('click', function (e) {
           <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
           <button type="submit">送る</button>
         </form>
-        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
           <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/w-b-yeats--ezra-pound/" aria-label="秘書の若い詩人が、能の遺稿を持っていた。：W・B・イェイツ ＋ エズラ・パウンド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/ezra-pound.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［石の家の冬］</span><i class="rt">約30秒</i></small><b>秘書の若い詩人が、能の遺稿を持っていた。</b><em>W・B・イェイツ ＋ <span class="nb">エズラ・パウンド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rudyard-kipling--rabindranath-tagore/" aria-label="インドから生まれた、二つの「初めて」。：ラドヤード・キップリング ＋ ラビンドラナート・タゴール"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［インドの二人］</span><i class="rt">約30秒</i></small><b>インドから生まれた、二つの「初めて」。</b><em>ラドヤード・キップリング ＋ <span class="nb">ラビンドラナート・タゴール</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rabindranath-tagore--romain-rolland/" aria-label="一通の手紙が、東西の友をつくった。：ラビンドラナート・タゴール ＋ ロマン・ロラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［一通の手紙から］</span><i class="rt">約35秒</i></small><b>一通の手紙が、東西の友をつくった。</b><em>ラビンドラナート・タゴール ＋ <span class="nb">ロマン・ロラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"受賞作の序文は、イェイツが書いた。","alternativeHeadline":"序文を書いた詩人","about":[{"@type":"Person","name":"ラビンドラナート・タゴール","description":"ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。"},{"@type":"Person","name":"W・B・イェイツ","description":"ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:41:00.000Z","dateModified":"2026-11-28T08:41:00.000Z","inLanguage":"ja","articleBody":"タゴールのノーベル賞につながった英訳詩集『ギーターンジャリ』には、アイルランドの詩人イェイツが序文を寄せている。1912年6月、タゴールはロンドンで、自ら英語に訳した詩を文学者たちに読み聞かせた。イェイツはこの6月に初めてタゴールに会い、詩集の序文を書いた。詩集は1912年、ロンドンのインド協会から750部限定で出て売り切れ、翌1913年3月にマクミラン社から再刊された。同じ年の11月、タゴールはヨーロッパ以外で初めてのノーベル文学賞受賞者となる。序文を書いたイェイツ自身が受賞したのは、その10年後の1923年だった。","url":"https://beautifulcontext.com/c/rabindranath-tagore--w-b-yeats/","citation":[{"@type":"CreativeWork","name":"Gitanjali","url":"https://en.wikipedia.org/wiki/Gitanjali","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Gitanjali","url":"https://www.britannica.com/topic/Gitanjali","publisher":{"@type":"Organization","name":"Encyclopaedia Britannica"}},{"@type":"CreativeWork","name":"The Nobel Prize in Literature 1923","url":"https://www.nobelprize.org/prizes/literature/1923/summary/","publisher":{"@type":"Organization","name":"Nobel Prize"}}],"image":"https://beautifulcontext.com/img/works/rabindranath-tagore.jpg"}</script>
 
-<script src="js/config.js?v=208"></script>
-<script src="js/seed.js?v=208"></script>
-<script src="js/sources.js?v=208"></script>
-<script src="js/backend.js?v=208"></script>
-<script src="js/store.js?v=208"></script>
-<script src="js/social.js?v=208"></script>
-<script src="js/render.js?v=208"></script>
-<script src="js/login.js?v=208"></script>
-<script src="js/login-page.js?v=208"></script>
-<script src="js/report.js?v=208"></script>
-<script src="js/transition.js?v=208"></script>
-<script src="js/app.js?v=208"></script>
+<script src="js/config.js?v=209"></script>
+<script src="js/seed.js?v=209"></script>
+<script src="js/sources.js?v=209"></script>
+<script src="js/backend.js?v=209"></script>
+<script src="js/store.js?v=209"></script>
+<script src="js/social.js?v=209"></script>
+<script src="js/render.js?v=209"></script>
+<script src="js/login.js?v=209"></script>
+<script src="js/login-page.js?v=209"></script>
+<script src="js/report.js?v=209"></script>
+<script src="js/transition.js?v=209"></script>
+<script src="js/app.js?v=209"></script>
 </body>
 </html>

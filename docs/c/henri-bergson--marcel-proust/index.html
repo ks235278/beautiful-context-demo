@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=208">
-<link rel="preload" as="script" href="js/app.js?v=208">
-<link rel="manifest" href="manifest.webmanifest?v=208">
+<link rel="preload" as="script" href="js/seed.js?v=209">
+<link rel="preload" as="script" href="js/app.js?v=209">
+<link rel="manifest" href="manifest.webmanifest?v=209">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=208"></script>
-<link rel="stylesheet" href="app.css?v=208">
+<script src="js/theme.js?v=209"></script>
+<link rel="stylesheet" href="app.css?v=209">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=208">
-<link rel="stylesheet" href="fade.css?v=208">
+<link rel="stylesheet" href="ux.css?v=209">
+<link rel="stylesheet" href="fade.css?v=209">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=208">
+<link rel="stylesheet" href="ink.css?v=209">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -242,7 +242,7 @@ document.addEventListener('click', function (e) {
           <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
           <button type="submit">送る</button>
         </form>
-        <p class="cm-note">送るときに、名前を一つ作ります。コメントは編集者が確かめてから表示されます。</p>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
           <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/t-s-eliot--henri-bergson/" aria-label="若いエリオットは、ベルクソンを聴いた。：T・S・エリオット ＋ アンリ・ベルクソン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［パリの聴講生］</span><i class="rt">約25秒</i></small><b>若いエリオットは、ベルクソンを聴いた。</b><em>T・S・エリオット ＋ <span class="nb">アンリ・ベルクソン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/anatole-france--marcel-proust/" aria-label="最初の本の序文は、アナトール・フランス。：アナトール・フランス ＋ マルセル・プルースト"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/anatole-france.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最初の本の序文］</span><i class="rt">約25秒</i></small><b>最初の本の序文は、アナトール・フランス。</b><em>アナトール・フランス ＋ <span class="nb">マルセル・プルースト</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
@@ -417,17 +417,17 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ベルクソンの結婚式に、若いプルーストがいた。","alternativeHeadline":"結婚式の付添人","about":[{"@type":"Person","name":"アンリ・ベルクソン","description":"時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。"},{"@type":"Person","name":"マルセル・プルースト","description":"長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:44:00.000Z","dateModified":"2026-11-28T10:44:00.000Z","inLanguage":"ja","articleBody":"哲学者アンリ・ベルクソンが結婚した相手ルイーズ・ヌーベルジェは、マルセル・プルーストのいとこだった。結婚式で付添人を務めたのは、そのプルーストである。プルーストはまだ二十歳ほど。のちに『失われた時を求めて』で、ふとした味や匂いからよみがえる記憶と時間を書きつくす作家になる。ベルクソンは、時計で測る時間とは異なる、意識の内側で流れる時間を「持続」と呼んだ。二人の時間の考え方はしばしば並べて語られてきたが、どこまで影響があったのかは研究者の間でも意見が分かれている。","url":"https://beautifulcontext.com/c/henri-bergson--marcel-proust/","citation":[{"@type":"CreativeWork","name":"Henri Bergson","url":"https://en.wikipedia.org/wiki/Henri_Bergson","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Henri Bergson","url":"https://fr.wikipedia.org/wiki/Henri_Bergson","publisher":{"@type":"Organization","name":"Wikipedia（フランス語版）"}}],"image":"https://beautifulcontext.com/img/works/henri-bergson.jpg"}</script>
 
-<script src="js/config.js?v=208"></script>
-<script src="js/seed.js?v=208"></script>
-<script src="js/sources.js?v=208"></script>
-<script src="js/backend.js?v=208"></script>
-<script src="js/store.js?v=208"></script>
-<script src="js/social.js?v=208"></script>
-<script src="js/render.js?v=208"></script>
-<script src="js/login.js?v=208"></script>
-<script src="js/login-page.js?v=208"></script>
-<script src="js/report.js?v=208"></script>
-<script src="js/transition.js?v=208"></script>
-<script src="js/app.js?v=208"></script>
+<script src="js/config.js?v=209"></script>
+<script src="js/seed.js?v=209"></script>
+<script src="js/sources.js?v=209"></script>
+<script src="js/backend.js?v=209"></script>
+<script src="js/store.js?v=209"></script>
+<script src="js/social.js?v=209"></script>
+<script src="js/render.js?v=209"></script>
+<script src="js/login.js?v=209"></script>
+<script src="js/login-page.js?v=209"></script>
+<script src="js/report.js?v=209"></script>
+<script src="js/transition.js?v=209"></script>
+<script src="js/app.js?v=209"></script>
 </body>
 </html>

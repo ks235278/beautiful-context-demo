@@ -16,7 +16,7 @@
 
    config.js の backend が 'supabase' のときは、人ごとのものだけを Supabase に送る（js/backend.js 経由）：
      共感 …… ログインしていれば reactions に。数は context_stats（サーバーの数に、まだ数に入っていない自分の分を足し引き）
-     コメント …… ログインしていれば comments に（確認待ちで入る）。読めるのは公開されたものと、自分の確認待ち
+     コメント …… ログインしていれば comments に（送ったらすぐ、だれにでも見える）
    ログインしていない・Supabase が止まっているときは、いままでどおりこの端末の中だけで動く（読むことはすべてできる）。 */
 (() => {
   const KEY = 'beautiful-context-store-v2';
@@ -475,12 +475,12 @@
       return { liked: !!data.liked[id], count: this.reactionCount(e) };
     },
 
-    /* 読者に見えるコメント：確認を通ったもの（pending でない）で、隠されていないもの。
+    /* 読者に見えるコメント：隠されていないもの。
        Supabase では、サーバーの公開中のコメントを足す（控えを同期で返し、古ければ裏で読み直す） */
     visibleComments(e) {
-      const here = (e && e.comments ? e.comments : []).filter((c) => !c.hidden && !c.pending);
+      const here = (e && e.comments ? e.comments : []).filter((c) => !c.hidden);
       const srv = B && e ? B.comments(e) : null;
-      const all = srv ? here.concat(srv.filter((c) => !c.hidden && !c.pending)) : here;
+      const all = srv ? here.concat(srv.filter((c) => !c.hidden)) : here;
       /* 読者が「表示しない」にした人のコメントは外す（js/social.js。その人の画面だけ） */
       const So = window.BCSocial;
       return So && So.mutedCount && So.mutedCount() ? all.filter((c) => !So.isMuted(c.uid)) : all;
@@ -490,25 +490,22 @@
       const So = window.BCSocial;
       if (!So || !So.mutedCount || !So.mutedCount() || !e) return 0;
       const srv = B ? B.comments(e) || [] : [];
-      return (e.comments || []).concat(srv).filter((c) => !c.hidden && !c.pending && So.isMuted(c.uid)).length;
+      return (e.comments || []).concat(srv).filter((c) => !c.hidden && So.isMuted(c.uid)).length;
     },
 
-    /* 書いた本人にだけ見せる、確認待ちのコメント（まだ送れていないものも、同じ「確認中」で見せる） */
+    /* 書いた本人にだけ見せる、まだサーバーに届いていないコメント（「送信中」） */
     myPendingComments(e, uid) {
-      const here = uid ? (e && e.comments ? e.comments : []).filter((c) => c.pending && !c.hidden && c.uid === uid) : [];
-      if (!B || !uid || !e) return here;
-      const srv = (B.comments(e) || []).filter((c) => c.pending && !c.hidden && c.uid === uid);
-      return here.concat(srv, B.outComments(e));
+      return B && uid && e ? B.outComments(e) : [];
     },
 
-    /* 確認待ちのコメント（運営者メニュー） */
-    pendingComments() {
+    /* この端末にあるコメントをすべて、新しい順に（運営者メニュー） */
+    allComments() {
       const out = [];
-      ensure().entries.forEach((e) => e.comments.forEach((c) => { if (c.pending && !c.hidden) out.push({ entry: e, comment: c }); }));
+      ensure().entries.forEach((e) => e.comments.forEach((c) => out.push({ entry: e, comment: c })));
       return out.sort((x, y) => (x.comment.at < y.comment.at ? 1 : -1));
     },
 
-    /* コメントは、編集者が確かめてから表示する（真善美を約束する場なので、先に確認する） */
+    /* 送ったら、すぐに表示する。問題のあるものは、あとから setCommentHidden で止める */
     addComment(id, c) {
       const e = this.byId(id);
       const text = (c.text || '').trim();
@@ -521,20 +518,11 @@
         name: (c.name || '').trim().slice(0, 30) || '匿名',
         text: text.slice(0, 600),
         at: new Date().toISOString(),
-        hidden: false,
-        pending: true
+        hidden: false
       };
       e.comments.push(item);
       commit();
       return item;
-    },
-
-    approveComment(id, cid) {
-      const e = this.byId(id);
-      const c = e && e.comments.find((x) => x.id === cid);
-      if (!c) return;
-      c.pending = false;
-      commit();
     },
 
     setCommentHidden(id, cid, hidden) {

@@ -16,12 +16,11 @@
   const main = $('main'), tabs = $('tabs');
   /* この端末で運営者メニューを開いた印（運営者の端末を見分けるため。アクセス解析から外すときなどに使う） */
   try { localStorage.setItem('bc-operator', '1'); } catch (e) {}
-  /* Supabase の窓口。運営者（profiles.role = 'operator'）でログインしていれば、読者のコメントをここで確かめる */
+  /* Supabase の窓口。運営者（profiles.role = 'operator'）でログインしていれば、読者のコメントと通報をここで扱う */
   const B = window.BCBackend && window.BCBackend.enabled() ? window.BCBackend : null;
-  let remote = null;            // Supabase の確認待ちのコメント（運営者のときだけ）
+  let remote = null;            // Supabase のコメント（運営者のときだけ）
   let remoteState = B ? 'loading' : 'off';   // 'loading' | 'ok' | 'no'（運営者でない） | 'error' | 'off'
   let reports = null;           // Supabase の、まだ片づいていない通報・削除の依頼（運営者のときだけ）
-  let queue = null;             // 編集者が審査に出したもの（backend/migrations/15。運営者のときだけ）
   let people = null;            // 編集者の一覧（招待中のアドレスつき。運営者のときだけ）
 
   function toast(msg){
@@ -43,12 +42,11 @@
   /* ---------- 見出し（左の列） ---------- */
   const TABS = [
     { id: 'contexts', label: 'コンテクスト', count: () => S.all().length },
-    { id: 'comments', label: 'コメントの確認', count: () => (remote ? remote.length : S.pendingComments().length) },
+    { id: 'comments', label: 'コメント', count: () => (remote ? remote : S.allComments()).length },
     /* 通報（App Store 1.2：知らせを受けて、すぐに対応する）。Supabase のときだけ */
     ...(B ? [{ id: 'reports', label: '通報', count: () => (reports ? reports.filter((r) => r.status === 'open').length : 0) }] : []),
-    /* 編集者の公開（migration 15）：審査に出されたものを公開・差し戻し。編集者を招く */
-    ...(B ? [{ id: 'review', label: '審査待ち', count: () => (queue ? queue.length : 0) },
-             { id: 'editors', label: '編集者', count: () => (people ? people.length : 0) }] : []),
+    /* 編集者を招く（migration 15） */
+    ...(B ? [{ id: 'editors', label: '編集者', count: () => (people ? people.length : 0) }] : []),
     { id: 'ads', label: '広告枠', count: () => S.ads().length },
     { id: 'authors', label: '書き手', count: () => S.authors().length },
     null,
@@ -130,65 +128,44 @@
       </div></section>`;
   }
 
-  /* ---------- コメントの確認 ----------
-     読者のコメントは、編集者が確かめてから表示する（真善美を約束する場なので、先に確認する）。
-     本番では、生成AIが先に明らかな迷惑・攻撃を除き、各コンテクストの編集者が通す。最後の判断は編集長 */
+  /* ---------- コメント ----------
+     読者のコメントは、送られたらすぐ、だれにでも見える（CTO 2026-12-10）。ここには新しい順に並べ、問題のあるものを止める。
+     運営者でログインしていれば Supabase のもの、そうでなければ、この端末で書かれたもの。「表示しない」にしてもデータは残る */
   function commentsPanel(){
-    if (remote) return remotePanel();
-    const rows = S.pendingComments().map(({ entry: e, comment: c }) => `
-      <div class="item" data-cm="${esc(c.id)}" data-cm-ctx="${esc(e.id)}">
+    const list = remote ? remote.map((c) => {
+      const x = c.context || {}, e = S.byId(x.legacy_id) || S.byId(x.id) || S.byContextSlug(x.slug);
+      return { c, slug: x.slug, title: e ? `${e.a.title} ＋ ${e.b.title}` : (x.route_name || x.slug || ''), at: `data-cm-remote="${esc(c.id)}"` };
+    }) : S.allComments().map(({ entry: e, comment: c }) => (
+      { c, slug: e.context.slug, title: `${e.a.title} ＋ ${e.b.title}`, at: `data-cm="${esc(c.id)}" data-cm-ctx="${esc(e.id)}"` }));
+    const rows = list.map(({ c, slug, title, at }) => `
+      <div class="item${c.hidden ? ' dim' : ''}" ${at}>
         <div class="thumbs"><span style="border-radius:50%;width:44px;height:44px">${esc((c.name || '?').charAt(0))}</span></div>
         <div class="info">
           <b>${esc(c.name)}</b>
           <span class="sub" style="white-space:pre-wrap">${esc(c.text)}</span>
-          <span class="meta"><span>${esc(e.a.title)} ＋ ${esc(e.b.title)}</span><span>${esc(day(c.at))}</span></span>
+          <span class="meta"><span>${esc(title)}</span><span>${esc(day(c.at))}</span>${c.hidden ? '<span>表示していない</span>' : ''}</span>
         </div>
         <div class="ops">
-          <button type="button" data-cm-ok title="読者に表示する">表示する</button>
-          <a href="index.html#/c/${encodeURIComponent(e.context.slug)}">ページ</a>
-          <button type="button" class="warn" data-cm-hide title="表示しない（データは残る）">表示しない</button>
+          ${slug ? `<a href="index.html#/c/${encodeURIComponent(slug)}">ページ</a>` : ''}
+          ${c.hidden ? '<button type="button" data-cm-ok title="読者に表示する">表示に戻す</button>'
+            : '<button type="button" class="warn" data-cm-hide title="表示しない（データは残る）">表示しない</button>'}
         </div>
       </div>`).join('');
     const where = {
       loading: 'Supabase を確かめています…',
-      no: '読者のコメント（Supabase）は、運営者のアカウントでログインすると、ここで確かめられます。サイトの右上の Login からログインしてから、このページを開き直してください。いまは、この端末で書かれたコメントだけを出しています。',
+      no: '読者のコメント（Supabase）は、運営者のアカウントでログインすると、ここに並びます。サイトの右上の Login からログインしてから、このページを開き直してください。いまは、この端末で書かれたコメントだけを出しています。',
       error: 'Supabase につながりません。いまは、この端末で書かれたコメントだけを出しています。'
     }[remoteState];
-    return `<section class="panel">${head('2.4 コメントの確認', 'コメントの確認',
-      '読者のコメントは、ここで確かめてから表示します。書いた本人には「確認中」として見えています。本番では、生成AIが明らかな迷惑・攻撃を先に除き、各コンテクストの編集者が通します。' +
+    return `<section class="panel">${head('2.4 コメント', 'コメント',
+      '読者のコメントは、送られるとすぐに、だれにでも見えます。問題のあるものは「表示しない」で止められます（データは残り、いつでも戻せます）。読者からの知らせは「通報」に届きます。' +
       (where ? '<br>' + esc(where) : ''))}
-      <div class="body"><div class="list">${rows || '<p class="empty">確認待ちのコメントはありません。</p>'}</div></div></section>`;
-  }
-  /* 運営者：Supabase の確認待ち。通す（approved）と、だれにでも見える。表示しない（hidden）は、データは残る */
-  function remotePanel(){
-    const rows = remote.map((c) => {
-      const ctx = c.context || {};
-      const e = S.byId(ctx.legacy_id) || S.byId(ctx.id) || S.byContextSlug(ctx.slug);
-      const title = e ? `${e.a.title} ＋ ${e.b.title}` : (ctx.route_name || ctx.slug || '');
-      return `
-      <div class="item" data-cm-remote="${esc(c.id)}">
-        <div class="thumbs"><span style="border-radius:50%;width:44px;height:44px">${esc((c.name || '?').charAt(0))}</span></div>
-        <div class="info">
-          <b>${esc(c.name)}</b>
-          <span class="sub" style="white-space:pre-wrap">${esc(c.text)}</span>
-          <span class="meta"><span>${esc(title)}</span><span>${esc(day(c.at))}</span></span>
-        </div>
-        <div class="ops">
-          <button type="button" data-cm-ok title="読者に表示する">表示する</button>
-          ${ctx.slug ? `<a href="index.html#/c/${encodeURIComponent(ctx.slug)}">ページ</a>` : ''}
-          <button type="button" class="warn" data-cm-hide title="表示しない（データは残る）">表示しない</button>
-        </div>
-      </div>`;
-    }).join('');
-    return `<section class="panel">${head('2.4 コメントの確認', 'コメントの確認',
-      '読者のコメント（Supabase）です。運営者のアカウントで確かめています。「表示する」で、だれにでも見えるようになります。書いた本人には、それまで「確認中」として見えています。')}
-      <div class="body"><div class="list">${rows || '<p class="empty">確認待ちのコメントはありません。</p>'}</div></div></section>`;
+      <div class="body"><div class="list">${rows || '<p class="empty">コメントはまだありません。</p>'}</div></div></section>`;
   }
   async function loadRemote(){
     try {
       await B.ready();
       if (!B.isOperator()){ remote = null; remoteState = 'no'; }
-      else { remote = await B.pendingForReview(); remoteState = 'ok'; }
+      else { remote = await B.recentComments(); remoteState = 'ok'; }
     } catch (e) { remote = null; remoteState = 'error'; }
     /* ほかの見出しで書きかけのものは消さない（数だけ直す） */
     if (tabId() === 'comments') draw(); else drawTabs();
@@ -241,47 +218,12 @@
     if (tabId() === 'reports') draw(); else drawTabs();
   }
 
-  /* ---------- 審査待ち（編集者が「審査に出す」で送ったもの。backend/migrations/15） ----------
-     公開してよい編集者（can_publish）でない人の書いたものは、ここで運営が読んでから公開する。差し戻すと、編集者の下書きに戻る */
   const needOp = (what) => ({
     loading: 'Supabase を確かめています…',
     no: what + 'は、運営者のアカウントでログインすると、ここで見られます。サイトの右上の Login からログインしてから、このページを開き直してください。',
     error: 'Supabase につながりません。'
   }[remoteState]);
-  function reviewPanel(){
-    const where = needOp('審査待ち');
-    const rows = (queue || []).map((e) => {
-      const c = e.context;
-      return `
-      <div class="item" data-rv="${esc(e.id)}">
-        <div class="thumbs">${thumb(e.a)}${thumb(e.b)}</div>
-        <div class="info">
-          <b>${esc(e.a.title)} ＋ ${esc(e.b.title)}</b>
-          <span class="sub">【${esc(c.routeName)}】${esc((c.headline || '').replace(/\n/g, ''))}</span>
-          <span class="meta"><span>${esc(c.author)}</span><span>更新 ${esc(day(e.updatedAt))}</span></span>
-          <details class="rv-body"><summary>本文を読む</summary><p>${esc(c.relation || '')}</p>${R.clean(c.body || '')}</details>
-        </div>
-        <div class="ops">
-          <button type="button" data-rv-ok title="読者に公開する（書いた編集者のページにも並ぶ）">公開する</button>
-          <button type="button" class="warn" data-rv-back title="編集者の下書きに戻す">差し戻す</button>
-        </div>
-        <div class="noteline"><input data-rv-note maxlength="400" placeholder="差し戻す理由（運営の記録に残ります）"></div>
-      </div>`;
-    }).join('');
-    return `<section class="panel">${head('2.6 編集者の公開（審査）', '審査待ち',
-      '編集者が「審査に出す」で送ったものです。読んで、事実と出典・画像の権利を確かめてから「公開する」。直してほしいときは理由を書いて「差し戻す」（編集者の下書きに戻ります）。審査なしで公開してよい編集者は「編集者」の見出しで選べます。' +
-      (where ? '<br>' + esc(where) : ''))}
-      <div class="body"><div class="list">${rows || (queue ? '<p class="empty">審査待ちはありません。</p>' : '')}</div></div></section>`;
-  }
-  async function loadQueue(){
-    try {
-      await B.ready();
-      queue = B.isOperator() ? await B.reviewQueue() : null;
-    } catch (e) { queue = null; }
-    if (tabId() === 'review') draw(); else drawTabs();
-  }
-
-  /* ---------- 編集者（招く・審査なしで公開してよいか） ----------
+  /* ---------- 編集者（招く） ----------
      招いたアドレスの人がアカウントを作る（すでに作っていれば、その場で）と、その人が編集者になり、e/<id>/ が自分のページになる */
   function editorsPanel(){
     const where = needOp('編集者の一覧');
@@ -294,16 +236,15 @@
         <div class="info">
           <b>${esc(p.name)} ${kind}${p.ai ? ' <span class="tag prod">AI編集部</span>' : ''}</b>
           <span class="sub">e/${esc(p.id)}/${mails ? '　' + esc(mails) : ''}</span>
-          <span class="meta"><span>${p.canPublish ? '審査なしで公開' : '審査のあとで公開'}</span>${p.status === 'suspended' ? '<span>停止中</span>' : ''}</span>
+          ${p.status === 'suspended' ? '<span class="meta"><span>停止中</span></span>' : ''}
         </div>
         <div class="ops">
-          <label class="toggle"><input type="checkbox" data-ed-publish${p.canPublish ? ' checked' : ''}> 審査なしで公開</label>
           <a href="index.html#/e/${encodeURIComponent(p.id)}">ページ</a>
         </div>
       </div>`;
     }).join('');
     return `<section class="panel">${head('2.7 編集者アカウント', '編集者',
-      'メールアドレスで編集者を招きます。その人がアカウントを作ると（作ってあれば、すぐに）編集者になり、editor.html の「公開する」が Supabase に届き、自分のページ（e/ID/）に並びます。はじめは審査のあとで公開、信頼できる人は「審査なしで公開」に。' +
+      'メールアドレスで編集者を招きます。その人がアカウントを作ると（作ってあれば、すぐに）編集者になり、editor.html の「公開する」が Supabase に届き、その場で自分のページ（e/ID/）に並びます。' +
       (where ? '<br>' + esc(where) : ''))}
       <div class="body">
         ${people ? `<form class="invite" data-invite>
@@ -311,7 +252,6 @@
             <div class="field"><label>メールアドレス</label><input name="email" type="email" required maxlength="200" autocomplete="off"></div>
             <div class="field"><label>表示名</label><input name="name" required maxlength="40" placeholder="例：前田邦宏"></div>
             <div class="field"><label>ページの ID（英小文字・数字・-）</label><input name="id" required pattern="[a-z0-9][a-z0-9-]{1,39}" maxlength="40" placeholder="例：maeda"><small>e/ID/ になります。あとから変えられません</small></div>
-            <div class="field"><label>&nbsp;</label><label class="toggle"><input type="checkbox" name="canPublish"> 審査なしで公開してよい</label></div>
           </div>
           <button type="submit" class="btn primary">招く</button>
         </form>` : ''}
@@ -484,7 +424,7 @@
     ['—', 'AGM：生成AIが初稿を書き、編集者が確かめて通す', OK, '運営者メニューの「承認」。ページには「確認前／確認済み」と出る'],
     ['—', '四軸評価（意外性・共感度・コンテンツ性・世界観近似性）', PART, '区間ごとに採点を表示。採点そのものの自動化は本番'],
     ['—', 'ReMixIt!：生成AIが接続の候補を示し、四軸で採点して下書きを作る', PROD, '事業計画書の中核。いまは初稿をまとめて作って載せている'],
-    ['2.5', 'コメント投稿（リアクション）', PART, 'つながりの下のコメント欄。編集者の確認を通ったものだけ表示（運営者メニュー「コメントの確認」）。ログインした読者のコメントは Supabase に入る。コメントの「…」から運営に知らせる・その人を表示しない（運営者メニュー「通報」）'],
+    ['2.5', 'コメント投稿（リアクション）', PART, 'つながりの下のコメント欄。送るとすぐに、だれにでも見える。問題のあるものは運営者メニュー「コメント」で止める。ログインした読者のコメントは Supabase に入る。コメントの「…」から運営に知らせる・その人を表示しない（運営者メニュー「通報」）'],
     ['2.7–2.8', '友達招待・招待状況確認', PROD, 'メール送信とアカウントが必要'],
     ['グループ', 'アカウント'],
     ['1.1–1.4', 'サインアップ・ログイン・パスワード再設定', PART, '中身を見せてから、フォロー・コメントのときに名前を作る流れはデモで動作。本番は Google ログイン（Firebase Authentication）'],
@@ -519,7 +459,7 @@
   }
 
   /* ---------- 描く ---------- */
-  const PANELS = { contexts, comments: commentsPanel, reports: reportsPanel, review: reviewPanel, editors: editorsPanel, ads, authors, custom, data, features };
+  const PANELS = { contexts, comments: commentsPanel, reports: reportsPanel, editors: editorsPanel, ads, authors, custom, data, features };
   function draw(keepFocus){
     const f = keepFocus && document.activeElement && document.activeElement.matches('[data-query]');
     const pos = f ? document.activeElement.selectionStart : 0;
@@ -585,12 +525,6 @@
       B.review(row.dataset.id, t.value, '運営が状態を変えた')
         .then(() => { toast(`「${STATUS[t.value]}」にしました`); setTimeout(draw, 600); })
         .catch((err) => { toast(B.message(err)); t.disabled = false; });
-    } else if (t.matches('[data-ed-publish]') && B){
-      const id = t.closest('[data-ed]').dataset.ed;
-      t.disabled = true;
-      B.setEditor(id, { canPublish: t.checked })
-        .then(() => { toast(t.checked ? '審査なしで公開できるようにしました' : '審査のあとで公開にしました'); return loadPeople(); })
-        .catch((err) => { toast(B.message(err)); t.checked = !t.checked; t.disabled = false; });
     } else if (t.matches('[data-status]') && row){
       S.setStatus(row.dataset.id, t.value);
       toast(`「${STATUS[t.value]}」にしました`);
@@ -664,18 +598,8 @@
         .catch((err) => { toast(B.message(err)); t.disabled = false; });
       return;
     }
-    const rv = t.closest('[data-rv]');
-    if (rv && B && (t.matches('[data-rv-ok]') || t.matches('[data-rv-back]'))){
-      const ok = t.matches('[data-rv-ok]'), note = rv.querySelector('[data-rv-note]').value.trim();
-      if (!ok && !note){ toast('差し戻す理由を書いてください'); rv.querySelector('[data-rv-note]').focus(); return; }
-      t.disabled = true;
-      B.review(rv.dataset.rv, ok ? 'public' : 'changes_requested', note)
-        .then(() => { toast(ok ? '公開しました' : '差し戻しました'); return loadQueue(); })
-        .catch((err) => { toast(B.message(err)); t.disabled = false; });
-      return;
-    }
     const cm = t.closest('[data-cm]');
-    if (cm && t.matches('[data-cm-ok]')){ S.approveComment(cm.dataset.cmCtx, cm.dataset.cm); toast('コメントを表示しました'); draw(); return; }
+    if (cm && t.matches('[data-cm-ok]')){ S.setCommentHidden(cm.dataset.cmCtx, cm.dataset.cm, false); toast('コメントを表示しました'); draw(); return; }
     if (cm && t.matches('[data-cm-hide]')){ S.setCommentHidden(cm.dataset.cmCtx, cm.dataset.cm, true); toast('表示しないことにしました'); draw(); return; }
     if (t.matches('[data-remove]') && row){
       const e = S.byId(row.dataset.id);
@@ -726,7 +650,7 @@
       ev.preventDefault();
       const f = ev.target, btn = f.querySelector('[type=submit]');
       btn.disabled = true;
-      B.inviteEditor({ email: f.elements.email.value, id: f.elements.id.value, name: f.elements.name.value, canPublish: f.elements.canPublish.checked })
+      B.inviteEditor({ email: f.elements.email.value, id: f.elements.id.value, name: f.elements.name.value })
         .then((r) => { toast(r === 'linked' ? 'このアドレスの人は登録済みでした。いまから編集者です' : '招きました。この人がアカウントを作ると編集者になります'); return loadPeople(); })
         .catch((err) => { toast(B.message(err)); btn.disabled = false; });
       return;
@@ -763,5 +687,5 @@
   }
 
   draw();
-  if (B){ loadRemote(); loadReports(); loadQueue(); loadPeople(); }
+  if (B){ loadRemote(); loadReports(); loadPeople(); }
 })();

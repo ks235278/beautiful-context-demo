@@ -1748,7 +1748,7 @@
         f.elements.text.value = '';
         const box = viewIn.querySelector('#comments textarea'); if (box) box.value = '';   // ログインのあとでフォームが描き直されていても、残さない（もう一度押して二重に送らないように）
         redrawComments();
-        toast('送りました。編集者が確かめてから表示されます');
+        toast('コメントを送りました');
       };
       const me = Social.me();
       if (me && me.named !== false) post(me); else openLogin('コメントに出す名前を作りましょう', post);
