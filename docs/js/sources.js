@@ -5732,5 +5732,19 @@ window.BC_SOURCES = {
    "url": "https://philosophynow.org/issues/49/Colin_Wilson",
    "primary": false
   }
+ ],
+ "rms-titanic--the-sinking-of-the-titanic": [
+  {
+   "title": "Sinking Of The Titanic",
+   "site": "Gavin Bryars（Bandcamp公式アカウント）",
+   "url": "https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic",
+   "primary": true
+  },
+  {
+   "title": "The Sinking of the Titanic",
+   "site": "Forma",
+   "url": "https://forma.org.uk/projects/the-sinking-of-the-titanic",
+   "primary": false
+  }
  ]
 };

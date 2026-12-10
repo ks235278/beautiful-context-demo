@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=211">
-<link rel="preload" as="script" href="js/app.js?v=211">
-<link rel="manifest" href="manifest.webmanifest?v=211">
+<link rel="preload" as="script" href="js/seed.js?v=212">
+<link rel="preload" as="script" href="js/app.js?v=212">
+<link rel="manifest" href="manifest.webmanifest?v=212">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=211"></script>
-<link rel="stylesheet" href="app.css?v=211">
+<script src="js/theme.js?v=212"></script>
+<link rel="stylesheet" href="app.css?v=212">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=211">
-<link rel="stylesheet" href="fade.css?v=211">
+<link rel="stylesheet" href="ux.css?v=212">
+<link rel="stylesheet" href="fade.css?v=212">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=211">
+<link rel="stylesheet" href="ink.css?v=212">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>銀河鉄道に乗ってきた、沈んだ船の姉弟。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/parasyte--historie/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>現代の寄生生物から、古代の歴史を描く。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iwaaki-hitoshi--historie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>『寄生獣』の作者は、古代ギリシアを描いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iwaaki-hitoshi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>銀河鉄道に乗ってきた、沈んだ船の姉弟。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rms-titanic--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>沈む船の上で旋律は続いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/titanic-1997--the-sinking-of-the-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>楽団の最後の曲は、どちらだったのか。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/parasyte--historie/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>現代の寄生生物から、古代の歴史を描く。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/parasyte.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/historie.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--hosono-masabumi/" aria-label="沈む船から届いた便箋の記録：タイタニック号 ＋ 細野正文"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［遭難手記の航路］</span><i class="rt">約25秒</i></small><b>沈む船から届いた便箋の記録</b><em>タイタニック号 ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--the-sinking-of-the-titanic/" aria-label="沈む船の上で旋律は続いた。：タイタニック号 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［沈没の旋律］</span><i class="rt">約40秒</i></small><b>沈む船の上で旋律は続いた。</b><em>タイタニック号 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--hosono-masabumi/" aria-label="沈む船から届いた便箋の記録：タイタニック号 ＋ 細野正文"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［遭難手記の航路］</span><i class="rt">約25秒</i></small><b>沈む船から届いた便箋の記録</b><em>タイタニック号 ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/titanic-1997--the-sinking-of-the-titanic/" aria-label="楽団の最後の曲は、どちらだったのか。：ジェームズ・キャメロン『タイタニック』 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最後の曲］</span><i class="rt">約40秒</i></small><b>楽団の最後の曲は、どちらだったのか。</b><em>ジェームズ・キャメロン『タイタニック』 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/rms-titanic--the-sinking-of-the-titanic/" aria-label="沈む船の上で旋律は続いた。：タイタニック号 ＋ ギャビン・ブライヤーズ『タイタニック号の沈没』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-sinking-of-the-titanic.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［沈没の旋律］</span><i class="rt">約40秒</i></small><b>沈む船の上で旋律は続いた。</b><em>タイタニック号 ＋ <span class="nb">ギャビン・ブライヤーズ『タイタニック号の沈没』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,10 +266,22 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=titanic-1997--the-sinking-of-the-titanic">
+          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=rms-titanic--the-sinking-of-the-titanic">
             <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>音楽・1969年</small>
               <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
+            
+            <small>［最後の曲］　ハブ</small>
+            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--the-sinking-of-the-titanic">
+            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1997年</small>
+              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -391,18 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1967年</small>
               <b>原田知世</b><span>1983年、大林宣彦監督『時をかける少女』で映画に主演。大林監督の『天国にいちばん近い島』にも主演し、歌手としても活動を続けている。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tengoku-film--harada-tomoyo/">
-            
-            <small>［主演］　作者と作品</small>
-            <b><span class="seg-copy">亡き父の言葉を頼りに、少女は南の島へ向かう。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-film/?c=tengoku-film--harada-tomoyo">
-            <span class="st-img"><img src="img/works/tengoku-film.jpg" alt="大林宣彦『天国にいちばん近い島』" data-k="tengoku-film" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1984年</small>
-              <b>大林宣彦『天国にいちばん近い島』</b><span>亡き父から聞いた「天国にいちばん近い島」を探して、ニューカレドニアへ旅立つ少女の物語。主演は原田知世。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"銀河鉄道に乗ってきた、沈んだ船の姉弟。","alternativeHeadline":"氷山の客船","about":[{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}},{"@type":"Book","name":"銀河鉄道の夜","description":"孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。","creator":{"@type":"Person","name":"宮沢賢治"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T11:00:00.000Z","dateModified":"2026-11-28T11:00:00.000Z","inLanguage":"ja","articleBody":"宮沢賢治『銀河鉄道の夜』で、列車の途中から乗りこんでくる青年と幼い姉弟は、氷山にぶつかって沈んだ客船の乗客だった。青年は姉弟の家庭教師で、気がつくと三人でこの鉄道に乗っていたという。タイタニック号の沈没をモチーフにした場面とされる。草稿の一つには、賛美歌「主よみもとに近づかん」の歌詞が書かれていた。1912年、沈みゆくタイタニック号の上で楽団が演奏したと伝えられる曲である。物語は1924年ごろに書きはじめられ、賢治の死後、1934年に初めて刊行された。","url":"https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/","citation":[{"@type":"CreativeWork","name":"銀河鉄道の夜","url":"https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"Nearer, My God, to Thee","url":"https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/rms-titanic.jpg"}</script>
 
-<script src="js/config.js?v=211"></script>
-<script src="js/seed.js?v=211"></script>
-<script src="js/sources.js?v=211"></script>
-<script src="js/backend.js?v=211"></script>
-<script src="js/store.js?v=211"></script>
-<script src="js/social.js?v=211"></script>
-<script src="js/render.js?v=211"></script>
-<script src="js/login.js?v=211"></script>
-<script src="js/login-page.js?v=211"></script>
-<script src="js/report.js?v=211"></script>
-<script src="js/my-page.js?v=211"></script>
-<script src="js/transition.js?v=211"></script>
-<script src="js/app.js?v=211"></script>
+<script src="js/config.js?v=212"></script>
+<script src="js/seed.js?v=212"></script>
+<script src="js/sources.js?v=212"></script>
+<script src="js/backend.js?v=212"></script>
+<script src="js/store.js?v=212"></script>
+<script src="js/social.js?v=212"></script>
+<script src="js/render.js?v=212"></script>
+<script src="js/login.js?v=212"></script>
+<script src="js/login-page.js?v=212"></script>
+<script src="js/report.js?v=212"></script>
+<script src="js/my-page.js?v=212"></script>
+<script src="js/transition.js?v=212"></script>
+<script src="js/app.js?v=212"></script>
 </body>
 </html>
