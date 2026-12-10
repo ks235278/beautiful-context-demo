@@ -2643,7 +2643,7 @@ revoke all on function public.pipe_sync(text, jsonb, jsonb, jsonb, boolean, bool
 grant execute on function public.pipe_sync(text, jsonb, jsonb, jsonb, boolean, boolean) to anon, authenticated, service_role;
 
 -- @migration 16_no_review
--- （2026-12-10 に書いた。まだ流していない。確かめ：tools/sql-test.mjs 16）
+-- （2026-12-10 に書き、同じ日に dev に流した。確かめ：tools/sql-test.mjs --applied 16 で全項目通過）
 --
 -- 審査と確認待ちをやめる（CTO 2026-12-10）。書いた人が「公開する」「送る」を押したら、その場でだれにでも見える。
 --   1. 編集者：招かれて active なら、だれでもそのまま公開でき、公開中のものも直せる（editors.can_publish は見ない）。

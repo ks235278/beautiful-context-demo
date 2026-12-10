@@ -24,6 +24,7 @@ begin
     (ua, 'bc-test-16-a@example.invalid', now()), (rd, 'bc-test-16-rd@example.invalid', now()),
     (r2, 'bc-test-16-r2@example.invalid', now()), (op, 'bc-test-16-op@example.invalid', now());
   update public.profiles set role = 'operator' where id = op;
+  update public.profiles set display_name = '試し編集者' where id = ua;
   update public.profiles set display_name = '試し読者' where id = rd;
   update public.profiles set display_name = 'ほかの読者' where id = r2;
 
