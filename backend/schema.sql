@@ -2701,7 +2701,7 @@ create policy comments_insert on public.comments for insert to authenticated
 update public.comments set status = 'approved' where status = 'pending';
 
 -- @migration 17_editor_notes
--- （2026-12-10 に書いた。まだ流していない。確かめ：tools/sql-test.mjs 17）
+-- （2026-12-10 に書き、同じ日に dev に流した。確かめ：tools/sql-test.mjs --applied 17 で全項目通過）
 --
 -- 編集者の「自分のページ（e/<id>/）」に、その人が短い文（ひとこと）を置けるようにする（CTO 2026-12-10）。
 -- note の記事のアドレスを貼れば、画面でリンクになる（前田先生 2026-10-20「これに note をつなげて My page に」）。
