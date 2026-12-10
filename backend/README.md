@@ -108,6 +108,7 @@ flowchart LR
 | `comments` | コメント。送ったらすぐ見える（`approved` で入る。migration 16）。止めたものは `hidden` | `entry.comments` | 1 |
 | `reports` | 通報と削除の依頼。ログインしていない権利者も送れる | なし | 3（コメントへの通報は 2026-10-25 に画面へ） |
 | `user_mutes` | コメントを表示しない相手（1.2 のブロック。本人の画面だけで隠す）。migration 13・dev に適用済み（2026-10-25） | `social.js` の `mutes` | 2 |
+| `editor_notes` | 編集者が自分のページ（`e/<id>/`）に書くひとこと。書けるのは active な編集者が自分のページにだけ（送るのは本文だけ）。本人が消し、運営者が隠す。migration 17（まだ流していない） | `backend.js` の `notes` | 2 |
 | `notifications` | お知らせ（差し戻し・公開・コメント公開・依頼の対応） | なし | 3 |
 | `ads` | 広告枠。記事単位の枠（`context_id`）も持てる | `store.js` の `ads` | 1 |
 | `site_settings` | サービス名・キャッチ・地・アクセント色・広告の間隔（一行だけ） | `store.js` の `settings` | 1 |

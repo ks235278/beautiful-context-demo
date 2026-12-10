@@ -76,6 +76,46 @@
       return el;
     },
 
+    /* 編集者のページのひとこと。n：{ id, text, hidden, name, editorId, mine, op }
+       自分のもの → 削除する。人のもの → 運営に知らせる（通報の対象は編集者。id にひとことの uuid）。運営者 → 表示しない・表示に戻す */
+    note(ui, n) {
+      const B = window.BCBackend, R = window.BCRender;
+      const el = ui.sheet(`
+        <p class="meta">ひとこと</p>
+        <h2>${n.mine ? 'あなたのひとこと' : 'このひとことについて'}</h2>
+        <p class="sheet-note">${n.mine ? '' : R.esc(n.name)}「${R.esc(cut(n.text, 80))}」</p>
+        ${n.mine ? '<button type="button" class="sheet-go sheet-danger" data-nt-delete>このひとことを削除する</button>' : n.op
+          ? `<button type="button" class="sheet-go" data-nt-hide>${n.hidden ? '表示に戻す' : '表示しない（運営）'}</button>`
+          : `<form data-nt-form>
+          <label>理由<select name="reason" required>${REASONS.map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></label>
+          <label>どこが問題か<textarea name="detail" rows="3" maxlength="2000" required placeholder="例：同じ宣伝が何度も書かれている"></textarea></label>
+          <button type="submit" class="sheet-go">運営に知らせる</button></form>`}
+        <button type="button" class="sheet-later" data-sheet-close>閉じる</button>
+        <p class="sheet-demo" data-report-msg role="status" aria-live="polite">${n.mine ? '削除すると、ほかの人からも見えなくなり、元には戻せません。' : n.op
+          ? 'データは残ります。書いた本人には「運営が表示を止めています」と出ます。' : 'ログインしていなくても送れます。書いた内容は運営だけが読みます。'}</p>`);
+      el.setAttribute('aria-label', n.mine ? 'あなたのひとこと' : 'このひとことについて');
+      const run = async (b, busy, fn, done) => {
+        const was = b.textContent;
+        b.disabled = true; b.textContent = busy;
+        try { await fn(); ui.closeSheet(); ui.toast(done); }
+        catch (err) { el.querySelector('[data-report-msg]').textContent = B.message(err); b.disabled = false; b.textContent = was; }
+      };
+      const del = el.querySelector('[data-nt-delete]'), hide = el.querySelector('[data-nt-hide]'), form = el.querySelector('[data-nt-form]');
+      if (del) del.addEventListener('click', () => run(del, '削除しています…', () => B.deleteNote(n.id), 'ひとことを削除しました'));
+      if (hide) hide.addEventListener('click', () => run(hide, '変えています…', () => B.hideNote(n.id, !n.hidden), n.hidden ? '表示に戻しました' : '表示を止めました'));
+      if (form) form.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const detail = form.elements.detail.value.trim(), reason = form.elements.reason.value;
+        if (!detail) { form.elements.detail.focus(); return; }
+        run(form.querySelector('button[type=submit]'), '送っています…', async () => {
+          await B.report({ kind: 'report', target_type: 'editor', target_id: n.id, reason, detail: detail.slice(0, 2000),
+            target_url: `${location.origin}${new URL('./', document.baseURI).pathname}e/${encodeURIComponent(n.editorId)}/` });
+          if (ui.track) ui.track('report_submit', { target_type: 'editor_note', reason });
+        }, '運営に知らせました。確かめて対応します');
+      });
+      return el;
+    },
+
     /* 自分のコメント：いつでも消せる。消したら元に戻せない */
     own(ui, c) {
       const Social = window.BCSocial, R = window.BCRender;

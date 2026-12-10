@@ -467,7 +467,41 @@
   /* ---------- 編集者のページ ----------
      名前・ひとこと・フォロー。その人が選んだコンテクストの一覧 */
   const mini = (w) => { const s = thumb(safeImg(w.image)); return s ? `<img src="${attr(s)}" alt="" loading="lazy" decoding="async">` : `<span class="ph">${esc(initial(w))}</span>`; };
-  function editorPage(ed, list, on){
+  /* ひとことの中のアドレス（https のものだけ）をリンクにする。長いアドレスは、頭だけ見せる */
+  const linkify = (t) => String(t || '').split(/(https:\/\/[^\s<>"'「」『』（）、。]+)/).map((p, i) => {
+    if (!(i % 2)) return esc(p);
+    let u; try { u = new URL(p); } catch (x) { return esc(p); }
+    let show = u.host.replace(/^www\./, '') + u.pathname.replace(/\/$/, '');
+    try { show = decodeURI(show); } catch (x) {}
+    return `<a href="${attr(u.href)}" target="_blank" rel="noopener nofollow ugc">${esc(show.length > 44 ? show.slice(0, 43) + '…' : show)}</a>`;
+  }).join('');
+  const NOTES_FIRST = 3;   // はじめに見せる数。残りは「ほか n 件」で開く
+  /* ひとこと（編集者が自分のページに置く短い文）。o：{ mine: 自分のページか, notes, all: すべて見せるか } */
+  function edNotes(ed, o){
+    const list = o.notes || [];
+    if (!o.mine && !list.length) return '';
+    const day = (iso) => { try { return new Date(iso).toLocaleDateString('ja-JP'); } catch (x) { return ''; } };
+    const li = (n) => `
+            <li class="cm${n.wait ? ' pending' : ''}" data-note-id="${attr(n.id)}"><div>
+              <p class="cm-h"><time>${esc(day(n.at))}</time>${n.wait ? '<span class="cm-wait">送信中</span>' : n.hidden ? '<span class="cm-wait">運営が表示を止めています</span>' : ''}${n.wait ? ''
+                : `<button type="button" class="cm-more" data-note-more aria-label="${o.mine ? 'このひとことを削除する' : 'このひとことについて（運営に知らせる）'}">…</button>`}</p>
+              <p class="cm-t">${linkify(n.text)}</p></div></li>`;
+    const shown = o.all ? list : list.slice(0, NOTES_FIRST), rest = list.length - shown.length;
+    return `
+          <section class="ed-notes" aria-label="ひとこと">
+            <h3 class="ed-chose">ひとこと</h3>
+            ${o.mine ? `<form class="cm-form" data-ed-note>
+              <textarea name="text" rows="2" maxlength="600" placeholder="いま気になっていること、note の記事のアドレスなど" aria-label="ひとこと"></textarea>
+              <button type="submit">書く</button>
+            </form>
+            <p class="cm-note">書くと、すぐにだれにでも見えます。</p>` : ''}
+            ${shown.length ? `<ul class="cm-list">${shown.map(li).join('')}</ul>` : ''}
+            ${rest > 0 ? `<button type="button" class="ed-notes-all" data-notes-all>ほか ${rest} 件を見る</button>` : ''}
+          </section>`;
+  }
+  /* o（自分のページのとき・ひとことがあるとき）：app.js の editorHtml が渡す。渡さなければ、いままでの形 */
+  function editorPage(ed, list, on, o){
+    o = o || {};
     const items = list.map(e => `
       <a class="ed-item" href="${attr(pathOf('c', e.context.slug))}">
         <span class="ed-thumbs">${mini(e.a)}${mini(e.b)}</span>
@@ -489,9 +523,11 @@
             <p class="meta">${esc(ed.role || 'EDITOR')}</p>
             ${ed.bio ? `<p class="ed-bio">${esc(ed.bio)}</p>` : ''}
             <dl class="ed-stats"><div><dt>つながり</dt><dd>${list.length}</dd></div><div data-follow-count="${attr(ed.id)}"><dt>フォロワー</dt><dd><b>${followerNum(ed, on)}</b></dd></div></dl>
-            <div class="ed-acts">${followBtn(ed, on)}${note
+            <div class="ed-acts">${o.mine
+              ? '<button type="button" class="follow ed-edit" data-profile-edit>プロフィールを直す</button><a class="follow ed-edit" href="editor.html">つながりを創る</a>'
+              : followBtn(ed, on)}${note
               ? `<a class="note-link" href="https://note.com/${attr(note)}" target="_blank" rel="noopener"><b>note</b><span>note.com/${esc(note)}</span></a>` : ''}</div>
-          </div>
+          </div>${edNotes(ed, o)}
           <h3 class="ed-chose">${esc(ed.name)}が選んだつながり</h3>
           <div class="ed-list">${items || '<p>まだありません。</p>'}</div>
         </div>
@@ -738,7 +774,7 @@
       <h3 id="tm-4"><small>04</small>Google・Apple でのログイン（外部送信）</h3>
       <p>「Google で続ける」「Apple で続ける」を選ぶと、Google LLC または Apple Inc. のログインの画面に移ります。そこから、メールアドレスと、アカウントの名前・プロフィール画像のアドレス（Apple では名前だけ。メールアドレスを隠す設定にすると、Apple の転送用のアドレス）を受け取り、上の Supabase に保存します。サイトに出すのは、ログインのあとで決めた表示名だけで、Google や Apple の名前・画像は表示しません。アカウントを削除すると、これらも消えます。どのアカウントでログインしたかは Google・Apple にも記録されます。扱いは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>・<a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a> をご覧ください。</p>
       <h3 id="tm-5"><small>05</small>コメントの通報と「表示しない」</h3>
-      <p>コメントは、送るとすぐにだれにでも見えます。問題のあるコメントがあれば、コメントの「…」から運営に知らせてください（ログインしていなくても送れます）。運営が確かめ、この規約に反するものは表示を止めます。「…」から「表示しない」を選ぶと、その人のコメントがあなたの画面に出なくなります（相手には知らされません。コメント欄からいつでも戻せます）。自分のコメントは、同じ「…」からいつでも削除できます。</p>
+      <p>コメントと、編集者のページの「ひとこと」は、送るとすぐにだれにでも見えます。問題のあるコメントがあれば、コメントの「…」から運営に知らせてください（ログインしていなくても送れます）。運営が確かめ、この規約に反するものは表示を止めます。「…」から「表示しない」を選ぶと、その人のコメントがあなたの画面に出なくなります（相手には知らされません。コメント欄からいつでも戻せます）。自分のコメントは、同じ「…」からいつでも削除できます。</p>
       <h3 id="tm-6"><small>06</small>アカウントの削除</h3>
       <p>アカウントは、メニューの「アカウント」からいつでも削除できます。削除すると、メールアドレス・表示名・フォロー・共感と、書いたコメント（公開中のものも）がすぐに消え、元には戻せません。お送りいただいた通報・削除の依頼は、対応の記録として内容だけを残し、送った方との結びつき（アカウント・お名前・メールアドレス）を外します。</p>
       <h3 id="tm-7"><small>07</small>画像と文章</h3>

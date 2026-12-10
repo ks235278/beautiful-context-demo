@@ -78,6 +78,8 @@
   cache.stats = cache.stats || {};         // contexts.id → { r: 共感の数, c: 公開中のコメントの数 }
   cache.followers = cache.followers || {}; // 編集者の id → フォロワー数（editor_stats）
   cache.comments = cache.comments || {};   // seed の id → { at, list }（開いたコンテクストのコメント）
+  cache.notes = cache.notes || {};         // 編集者の id → { at, list }（その人のページのひとこと）
+  cache.ed = cache.ed || null;             // { uid, editor }  自分が編集者なら、その行（自分のページの印を一コマ目から出す）
   cache.mine = cache.mine || null;         // { uid, follows: [編集者の id], liked: [contexts.id] }  サーバーにある自分の分
   const save = () => {
     /* コメントの控えは、新しく読んだ 40 本分だけ持つ（端末の localStorage を食わない） */
@@ -310,6 +312,9 @@
     write(K.me, me);
     cache.mine = { uid, follows: f.data.map((x) => x.editor_id), liked: r.data.map((x) => x.context_id), mutes, at: Date.now() };
     save(); changed();
+    /* 編集者なら、自分の行も（自分のページに「直す」「書く」を出す。メニューの名前から自分のページへ行ける） */
+    if (me.role === 'editor' || me.role === 'operator') quiet(myEditor(true).then(changed));
+    else if (cache.ed) { cache.ed = null; save(); }
   }
   async function loadCounts() {
     const c = await load();
@@ -479,7 +484,7 @@
     const was = !!me || dropped;
     dropped = false;
     me = null; write(K.me, null);
-    cache.mine = null; cache.comments = {}; save();
+    cache.mine = null; cache.comments = {}; cache.notes = {}; cache.ed = null; save();
     outbox = []; keep();
     if (was) emit('auth', { event: 'out' });
   }
@@ -551,6 +556,7 @@
       await loadCounts();
       await loadPosts();
       Object.keys(cache.comments).forEach((k) => { cache.comments[k].at = 0; });
+      Object.keys(cache.notes).forEach((k) => { cache.notes[k].at = 0; });
       changed();
     })());
   }
@@ -653,7 +659,110 @@
     const { data, error } = await c.from('editors').select(PEOPLE_COLS + ', status').eq('user_id', me.uid).maybeSingle();
     if (error) throw error;
     mine_ = { uid: me.uid, editor: data && data.status !== 'suspended' ? toPerson(data) : null };
+    cache.ed = mine_; save();
     return mine_.editor;
+  }
+
+  /* ---------- 自分のページ：ひとこと（editor_notes。backend/migrations/17）とプロフィール ---------- */
+  const NOTE_COLS = 'id, editor_id, body, hidden, created_at';
+  const toNote = (r) => ({ id: r.id, text: r.body, at: r.created_at, hidden: !!r.hidden });
+  const notesBusy = new Set();
+  /* その編集者のひとこと（同期。控えから）。人に結びついた編集者だけ（見本の編集者・AI 編集者は書かない）。古ければ裏で読み直す */
+  function notes(id) {
+    if (!ON || !id || !(cache.people.some((p) => p.id === id) || (me && cache.ed && cache.ed.editor && cache.ed.editor.id === id))) return null;
+    const hit = cache.notes[id];
+    if ((!hit || Date.now() - hit.at > COMMENT_TTL) && !notesBusy.has(id) && !(Date.now() - (failed.get('note:' + id) || 0) < COMMENT_TTL)) idle(() => quiet(loadNotes(id)));
+    return hit ? hit.list : null;
+  }
+  async function loadNotes(id) {
+    if (notesBusy.has(id)) return;
+    notesBusy.add(id);
+    try {
+      await ready();
+      const c = await load();
+      const { data, error } = await c.from('editor_notes').select(NOTE_COLS).eq('editor_id', id).order('created_at', { ascending: false }).limit(200);
+      if (error) throw error;
+      const wait = ((cache.notes[id] || {}).list || []).filter((x) => x.wait && sending.has(x.id));   // いま送っている途中のものは残す
+      cache.notes[id] = { at: Date.now(), list: wait.concat(data.map(toNote)) };
+      const keys = Object.keys(cache.notes);
+      if (keys.length > 20) keys.sort((a, b) => cache.notes[b].at - cache.notes[a].at).slice(20).forEach((k) => delete cache.notes[k]);
+      failed.delete('note:' + id);
+      save(); changed();
+    } catch (err) {
+      failed.set('note:' + id, Date.now());
+    } finally { notesBusy.delete(id); }
+  }
+  /* 書く：押したその場で「送信中」で出し、届いたら置き換える。届かなければ外して、呼んだ側に返す（書いた文は欄に戻す） */
+  const sending = new Set();
+  async function addNote(text) {
+    const body = String(text || '').trim().slice(0, 600), ed = cache.ed && me && cache.ed.uid === me.uid ? cache.ed.editor : null;
+    if (!body) return null;
+    if (!ed) throw Object.assign(new Error('ひとことを書けるのは編集者だけです'), { code: '42501' });
+    const tmp = { id: 'tmp-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text: body, at: new Date().toISOString(), hidden: false, wait: true };
+    const box = () => cache.notes[ed.id] || (cache.notes[ed.id] = { at: 0, list: [] });
+    sending.add(tmp.id);
+    box().list = [tmp].concat(box().list);
+    changed();
+    try {
+      const c = await loadNow();
+      /* だれの・いつのは、サーバーのトリガーが入れる。送るのは本文だけ */
+      const { data, error } = await c.from('editor_notes').insert({ body }).select(NOTE_COLS).single();
+      if (error) throw error;
+      box().list = [toNote(data)].concat(box().list.filter((x) => x.id !== tmp.id && x.id !== data.id));
+      return data.id;
+    } catch (err) {
+      box().list = box().list.filter((x) => x.id !== tmp.id);
+      throw err;
+    } finally { sending.delete(tmp.id); save(); changed(); }
+  }
+  async function deleteNote(id) {
+    const c = await loadNow();
+    const { data, error } = await c.from('editor_notes').delete().eq('id', id).select('id');
+    if (error) throw error;
+    if (!data || !data.length) throw Object.assign(new Error('権限がありません'), { code: '42501' });
+    Object.keys(cache.notes).forEach((k) => { cache.notes[k].list = cache.notes[k].list.filter((x) => x.id !== id); });
+    save(); changed();
+  }
+  /* 運営者：表示しない（データは残る。書いた本人には見える） */
+  async function hideNote(id, hidden) {
+    const c = await loadNow();
+    const { data, error } = await c.from('editor_notes').update({ hidden: hidden !== false }).eq('id', id).select('id');
+    if (error) throw error;
+    if (!data || !data.length) throw Object.assign(new Error('権限がありません'), { code: '42501' });
+    Object.keys(cache.notes).forEach((k) => { cache.notes[k].list.forEach((x) => { if (x.id === id) x.hidden = hidden !== false; }); });
+    save(); changed();
+  }
+  /* 自分のプロフィール。photo：Blob なら置き換え、null なら外す、渡さなければそのまま。写真は Storage の editors/<自分の uid>/ に置く */
+  async function saveProfile({ name, bio, note, photo }) {
+    if (!me) throw fail('session_not_found');
+    const ed = await myEditor(true);
+    if (!ed) throw Object.assign(new Error('編集者だけが直せます'), { code: '42501' });
+    const c = await loadNow();
+    const row = { name: String(name || '').trim().slice(0, 30) || ed.name, bio: String(bio || '').trim().slice(0, 400) || null, note: note || null };
+    let path = '';
+    if (photo === null) row.photo = null;
+    else if (photo) {
+      if (photo.size > 2 * 1024 * 1024) throw fail('bc_image_big');
+      path = `${me.uid}/photo-${Date.now().toString(36)}.${photo.type === 'image/webp' ? 'webp' : 'jpg'}`;
+      const up = await c.storage.from('editors').upload(path, photo, { contentType: photo.type, cacheControl: '31536000', upsert: false });
+      if (up.error) throw up.error;
+      row.photo = c.storage.from('editors').getPublicUrl(path).data.publicUrl;
+    }
+    const { data, error } = await c.from('editors').update(row).eq('id', ed.id).select(PEOPLE_COLS).maybeSingle();
+    if (error || !data) {
+      if (path) quiet(c.storage.from('editors').remove([path]));
+      throw error || Object.assign(new Error('権限がありません'), { code: '42501' });
+    }
+    /* 前の写真（自分のフォルダのもの）は残さない */
+    const old = row.photo !== undefined && ed.photo ? ed.photo.split('/object/public/editors/')[1] || '' : '';
+    if (old.startsWith(me.uid + '/')) quiet(c.storage.from('editors').remove([decodeURIComponent(old)]));
+    const p = toPerson(data);
+    mine_ = cache.ed = { uid: me.uid, editor: p };
+    const i = cache.people.findIndex((x) => x.id === p.id);
+    if (i >= 0) cache.people[i] = p; else cache.people.push(p);
+    cache.posts.forEach((x) => { if (x.context.editorId === p.id) x.context.author = p.name; });   // サーバーでは editors_rename_contexts が揃える
+    bumpPosts(); save(); changed();
+    return p;
   }
 
   /* 絵：editor.html は data:（WebP）で持っている。DB には data: を入れられないので、Storage の works/<自分の uid>/ に置いて URL にする */
@@ -1080,7 +1189,13 @@
         const q = await c.from('comments').select(COLS + ', context:contexts(id, legacy_id, slug, route_name)').in('id', [...new Set(ids)]);
         if (!q.error) q.data.forEach((x) => { cm[x.id] = Object.assign(toComment(x), { status: x.status, context: x.context }); });
       }
-      return data.map((r) => Object.assign({}, r, { comment: cm[r.target_id] || null }));
+      /* 編集者のページのひとことへの通報（target_type 'editor' で、id が uuid） */
+      const nt = {}, nids = data.filter((r) => r.target_type === 'editor' && /^[0-9a-f-]{36}$/i.test(r.target_id)).map((r) => r.target_id);
+      if (nids.length) {
+        const q = await c.from('editor_notes').select(NOTE_COLS).in('id', [...new Set(nids)]);
+        if (!q.error) q.data.forEach((x) => { nt[x.id] = Object.assign(toNote(x), { editorId: x.editor_id }); });
+      }
+      return data.map((r) => Object.assign({}, r, { comment: cm[r.target_id] || null, note: nt[r.target_id] || null }));
     },
     /* 通報を片づける：in_progress（確かめ中）・resolved（対応した）・rejected（対応しない）。resolution は運営の記録 */
     async setReport(id, status, resolution) {
@@ -1135,6 +1250,9 @@
     /* 編集者としてログインしているか（同期。profiles.role。細かい決まりは DB） */
     isEditor: () => !!(me && (me.role === 'editor' || me.role === 'operator') && me.status !== 'suspended'),
     myEditor, publish, myPosts,
+    /* 自分が編集者なら、その行（同期。控えから）。読者・ログインしていなければ null */
+    mine: () => (ON && me && cache.ed && cache.ed.uid === me.uid ? cache.ed.editor : null),
+    notes, addNote, deleteNote, hideNote, saveProfile,
 
     /* 運営者：編集者を招く（invite_editor）。登録済みの人ならすぐ結びつき 'linked'、まだなら 'invited'（登録して確かめたときに結びつく） */
     async inviteEditor({ email, id, name } = {}) {

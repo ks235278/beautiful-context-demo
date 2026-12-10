@@ -183,9 +183,10 @@
       error: 'Supabase につながりません。'
     }[remoteState];
     const rows = (reports || []).map((r) => {
-      const cm = r.comment, ctx = (cm && cm.context) || {};
+      const cm = r.comment, nt = r.note, ctx = (cm && cm.context) || {};
       const target = r.target_type === 'comment'
         ? (cm ? `${cm.name}「${cm.text.length > 80 ? cm.text.slice(0, 79) + '…' : cm.text}」${cm.status === 'hidden' ? '（いまは表示していない）' : ''}` : '（もう無いコメント）')
+        : nt ? `ひとこと「${nt.text.length > 80 ? nt.text.slice(0, 79) + '…' : nt.text}」${nt.hidden ? '（いまは表示していない）' : ''}`
         : (r.target_url || r.target_id || '');
       return `
       <div class="item" data-rp="${esc(r.id)}"${cm ? ` data-rp-cm="${esc(cm.id)}"` : ''}>
@@ -198,6 +199,8 @@
         </div>
         <div class="ops">
           ${cm && cm.status !== 'hidden' ? '<button type="button" class="warn" data-rp-hide title="このコメントを読者に表示しない（データは残る）">コメントを表示しない</button>' : ''}
+          ${nt && !nt.hidden ? `<button type="button" class="warn" data-rp-note="${esc(nt.id)}" title="このひとことを読者に表示しない（データは残る）">ひとことを表示しない</button>` : ''}
+          ${nt ? `<a href="index.html#/e/${encodeURIComponent(nt.editorId)}">ページ</a>` : ''}
           ${ctx.slug ? `<a href="index.html#/c/${encodeURIComponent(ctx.slug)}">ページ</a>` : ''}
           ${r.status === 'open' ? '<button type="button" data-rp-status="in_progress">確かめ中にする</button>' : ''}
           <button type="button" data-rp-status="resolved" title="対応を終えた">対応した</button>
@@ -587,14 +590,14 @@
       return;
     }
     const rp = t.closest('[data-rp]');
-    if (rp && B && (t.matches('[data-rp-hide]') || t.matches('[data-rp-status]'))){
+    if (rp && B && t.matches('[data-rp-hide],[data-rp-note],[data-rp-status]')){
       t.disabled = true;
-      const hide = t.matches('[data-rp-hide]');
-      const status = hide ? 'resolved' : t.dataset.rpStatus;
-      const note = hide ? 'コメントを表示しないことにした' : { in_progress: '', resolved: '対応した', rejected: '対応しない' }[status];
-      (hide ? B.moderate(rp.dataset.rpCm, 'hidden') : Promise.resolve())
+      const hide = t.matches('[data-rp-hide]'), hideNote = t.dataset.rpNote || '';
+      const status = hide || hideNote ? 'resolved' : t.dataset.rpStatus;
+      const note = hide ? 'コメントを表示しないことにした' : hideNote ? 'ひとことを表示しないことにした' : { in_progress: '', resolved: '対応した', rejected: '対応しない' }[status];
+      (hide ? B.moderate(rp.dataset.rpCm, 'hidden') : hideNote ? B.hideNote(hideNote) : Promise.resolve())
         .then(() => B.setReport(rp.dataset.rp, status, note))
-        .then(() => { toast(hide ? 'コメントを表示しないことにし、通報を片づけました' : status === 'in_progress' ? '確かめ中にしました' : '通報を片づけました'); return loadReports(); })
+        .then(() => { toast(hide ? 'コメントを表示しないことにし、通報を片づけました' : hideNote ? 'ひとことを表示しないことにし、通報を片づけました' : status === 'in_progress' ? '確かめ中にしました' : '通報を片づけました'); return loadReports(); })
         .catch((err) => { toast(B.message(err)); t.disabled = false; });
       return;
     }

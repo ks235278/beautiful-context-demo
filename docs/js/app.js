@@ -418,8 +418,10 @@
       return showToday(parseInt(q.get('i'), 10) || 0, motion);
     } else if (name === 'e' && arg){
       const ed = S.editorById(arg);
-      if (ed) return show({ key: 'e:' + ed.id, kind: 'page', editorId: ed.id },
-        R.editorPage(ed, S.byEditor(ed.id), Social.isFollowing(ed.id)), motion, ed.name);
+      if (ed){
+        const html = editorHtml(ed);
+        return show({ key: 'e:' + ed.id, kind: 'page', editorId: ed.id, html }, html, motion, ed.name);
+      }
     } else if (name === 'c' && arg){
       const e = S.byContextSlug(arg);
       if (e){
@@ -1494,6 +1496,17 @@
     }
     if (t.closest('[data-unmute]')){ const n = Social.unmuteAll(); if (n) toast('表示しないことにした人のコメントを、すべて表示します'); return; }
 
+    /* 自分のページ（js/my-page.js）：プロフィールを直す・ひとことの「…」（自分のものは削除、人のものは運営に知らせる） */
+    if (t.closest('[data-profile-edit]') && window.BCMyPage){ ev.preventDefault(); BCMyPage.edit({ sheet, closeSheet, toast, track }); return; }
+    if (t.closest('[data-notes-all]') && here && here.editorId){ notesAll.add(here.editorId); redrawEditor(); return; }
+    const nm = t.closest('[data-note-more]');
+    if (nm && window.BCReport && here && here.editorId){
+      const ed = S.editorById(here.editorId), own = BCBackend.mine(), id = nm.closest('[data-note-id]').dataset.noteId;
+      const n = ed && (BCBackend.notes(ed.id) || []).find(x => x.id === id);
+      if (n) BCReport.note({ sheet, closeSheet, toast, track }, { id, text: n.text, hidden: n.hidden, name: ed.name, editorId: ed.id, mine: !!(own && own.id === ed.id), op: BCBackend.isOperator() });
+      return;
+    }
+
     const step = t.closest('[data-step]');
     if (step && here && here.entry){ goStep(+step.dataset.step, rectOf(step)); return; }
 
@@ -1598,15 +1611,17 @@
   function openAccount(){
     const me = Social.me();
     if (!me || me.named === false){ openLogin(); return; }
-    const n = Social.following().length;
+    const n = Social.following().length, own = window.BCBackend && BCBackend.mine ? BCBackend.mine() : null;
     const el = sheet(`
       <p class="meta">ACCOUNT</p>
       <h2>${R.esc(me.name)}</h2>
       <p class="sheet-note">フォロー中の編集者 ${n} 人</p>
-      <button type="button" class="sheet-go" data-signout>ログアウト</button>
+      ${own ? '<button type="button" class="sheet-go" data-my-page>自分のページを開く</button>' : ''}
+      <button type="button" class="${own ? 'sheet-later' : 'sheet-go'}" data-signout>ログアウト</button>
       <button type="button" class="sheet-later" data-sheet-close>閉じる</button>
       ${Social.remote() && window.BCLogin ? '<button type="button" class="sheet-del" data-delete-account>アカウントを削除する</button>' : ''}`);
     el.setAttribute('aria-label', 'アカウント');
+    if (own) el.querySelector('[data-my-page]').addEventListener('click', () => { closeSheet(); how('menu'); go('#/e/' + encodeURIComponent(own.id)); });
     el.querySelector('[data-signout]').addEventListener('click', () => { Social.signOut(); closeSheet(); toast('ログアウトしました'); });
     /* 退会（App Store 5.1.1(v)）。確かめのシートは js/login.js */
     const del = el.querySelector('[data-delete-account]');
@@ -1635,6 +1650,36 @@
       Social.markNudged();
       nudge(`${name} をフォローしました`, 'アカウントを作ると、ほかの端末でも同じ Today\'s Choice が届きます。');
     } else toast(`${name} をフォローしました。Today's Choice に加わります`);
+  }
+  /* 編集者のページ。自分のページなら「プロフィールを直す」「つながりを創る」と、ひとことを書く欄が付く */
+  const notesAll = new Set();   // ひとことを全部開いた編集者
+  function editorHtml(ed){
+    const B = window.BCBackend, own = B && B.mine ? B.mine() : null;
+    return R.editorPage(ed, S.byEditor(ed.id), Social.isFollowing(ed.id),
+      { mine: !!(own && own.id === ed.id), notes: (B && B.notes && B.notes(ed.id)) || [], all: notesAll.has(ed.id) });
+  }
+  /* ログイン・ひとこと・プロフィールが変わったら、変わったところだけを入れ替える（読んでいる位置と、書きかけの文は動かさない） */
+  function redrawEditor(){
+    if (!here || !here.editorId || !view.classList.contains('on')) return;
+    const ed = S.editorById(here.editorId), page = viewIn.querySelector('.editor-page');
+    if (!ed || !page) return;
+    const html = editorHtml(ed);
+    if (html === here.html) return;
+    const dom = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d; };
+    const was = dom(here.html), now = dom(html);
+    here.html = html;
+    ['.ed-cover', '.ed-head', '.ed-notes', '.content>.ed-chose', '.ed-list'].forEach(sel => {
+      const a = was.querySelector(sel), b = now.querySelector(sel), n = page.querySelector(sel);
+      if ((a ? a.outerHTML : '') === (b ? b.outerHTML : '')) return;
+      const ta = sel === '.ed-notes' && n && n.querySelector('textarea');
+      const text = ta ? ta.value : '', at = ta && document.activeElement === ta ? [ta.selectionStart, ta.selectionEnd] : null;
+      if (!b){ if (n) n.remove(); }
+      else if (n) n.replaceWith(b);
+      else { const head = page.querySelector('.ed-head'); if (head) head.after(b); }
+      const nt = (text || at) && b && b.querySelector('textarea');
+      if (nt){ nt.value = text; if (at){ nt.focus({ preventScroll: true }); nt.setSelectionRange(at[0], at[1]); } }
+    });
+    document.title = ed.name + '｜' + brand;
   }
   /* 書いたコメントの欄だけを描き直す（読んでいる位置は動かさない） */
   function redrawComments(){
@@ -1671,6 +1716,7 @@
     /* data-stay：パスワードを決め直している途中（コードを確かめた時点でログインになるが、保存し終えるまで離れない） */
     if (me && me.named !== false && here && here.key === 'login' && !viewIn.querySelector('.login-page.signed, .login-page[data-stay]') && !(me.nameUnknown && viewIn.querySelector('.login-page.naming'))) setTimeout(leaveLogin, 0);
     redrawComments();
+    redrawEditor();
     syncToday();
   }
   /* フォローが変わると今日の並びが変わる。読んでいる記事はそのまま、並びの位置・点・この先の案内だけを合わせる。
@@ -1720,6 +1766,7 @@
     BCBackend.on('data', () => {
       if (!BCBackend.postsVer || BCBackend.postsVer() === postsSeen) return;
       postsSeen = BCBackend.postsVer();
+      redrawEditor();
       if (here && here.key === '404' && routed && view.classList.contains('on')) routeTo(routed);
     });
   }
@@ -1752,6 +1799,21 @@
       };
       const me = Social.me();
       if (me && me.named !== false) post(me); else openLogin('コメントに出す名前を作りましょう', post);
+      return;
+    }
+    /* 自分のページのひとこと。押したその場で出し、届かなければ欄に戻す */
+    if (f.matches('[data-ed-note]')){
+      ev.preventDefault();
+      const ta = f.elements.text, text = (ta.value || '').trim();
+      if (!text){ ta.focus(); return; }
+      ta.value = '';
+      track('editor_note_submit');
+      BCBackend.addNote(text).catch(err => {
+        const box = viewIn.querySelector('[data-ed-note] textarea');
+        if (box && !box.value) box.value = text;
+        toast('ひとことを送れませんでした：' + BCBackend.message(err));
+      });
+      redrawEditor();
       return;
     }
     /* 一覧の中で探す欄は、打つそばから絞っている。送ったら鍵盤を閉じるだけ */
