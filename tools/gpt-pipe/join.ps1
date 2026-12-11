@@ -12,6 +12,20 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
 }
 $repo = 'https://github.com/ks235278/beautiful-context-demo.git'
 
+# This account may already run the first version from C:\BC-GPT (task "BC-GPT-pipe"). Two copies would write at the same time,
+# so in that case only bring that copy up to date, restart it, and stop here. Logins and settings stay as they are.
+$oldApp = 'C:\BC-GPT\app'
+$oldTask = Get-ScheduledTask -TaskName 'BC-GPT-pipe' -ErrorAction SilentlyContinue
+$me = @($env:USERNAME, [Security.Principal.WindowsIdentity]::GetCurrent().User.Value)
+if ($oldTask -and (Test-Path (Join-Path $oldApp '.git')) -and ($me -contains (([string]$oldTask.Principal.UserId) -split '\\')[-1])) {
+  git -C $oldApp pull -q --ff-only origin main
+  if ($LASTEXITCODE -ne 0) { throw 'Could not update the program. Please send this whole window to the CTO.' }
+  Stop-ScheduledTask -TaskName 'BC-GPT-pipe'
+  Start-ScheduledTask -TaskName 'BC-GPT-pipe'
+  Write-Host 'OK. The BC program is up to date and running again. You can close this window.' -ForegroundColor Green
+  return
+}
+
 # The program lives inside this account's own folder, so no other account on this PC can change the code it runs.
 $base = Join-Path $env:USERPROFILE 'BC-GPT'
 New-Item -ItemType Directory -Force $base | Out-Null

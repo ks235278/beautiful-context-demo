@@ -1,6 +1,7 @@
 // 検索エンジン・生成AI のための静的なページを作る（docs/c/…/、docs/w/…/、docs/e/…/、docs/about/、sitemap.xml、robots.txt）。
 //
-//   node tools/prerender.mjs
+//   node tools/prerender.mjs            … すべてのページ（CSS・JS を変えたら必ずこちら）
+//   node tools/prerender.mjs --light    … ?v= しか違わないページは書かない（gpt-pipe が一本足すとき。一本ごとに全ページを書き換えると、履歴が一日で何十 MB も太る）
 //
 // アプリそのもの（docs/index.html と js）をヘッドレスの Chrome で開き、ページを一つずつ描かせて、その HTML を
 // index.html の形に流し込んで書き出す。中身はアプリと同じものになる（描き方を二通り持たない）。
@@ -301,8 +302,13 @@ const noThumb = new Set();
 for (const [, html] of writes) for (const m of html.matchAll(/img\/thumb\/[^"'\s)]+/g)) if (!fs.existsSync(path.join(DOCS, m[0]))) noThumb.add(m[0]);
 if (noThumb.size) throw new Error(`絵の控えがありません（py tools/make-thumbs.py を走らせてください）：${[...noThumb].slice(0, 5).join(' ')}`);
 
-/* ページと、移ったアドレスのページを書く */
+/* ページと、移ったアドレスのページを書く。--light のとき、?v= しか違わないページは前のまま残す
+   （前の ?v= のまま開いても、サーバーにあるのは一つだけなので同じ CSS・JS・seed.js が届く。store.js は、控えより古い ?v= では控えを書き換えない） */
+const LIGHT = process.argv.includes('--light');
+const bare = (h) => h.replace(/\r\n/g, '\n').replace(/\?v=\d+/g, '');
+let kept = 0;
 for (const [file, html] of [...writes, ...redirects]) {
+  if (LIGHT && fs.existsSync(file) && bare(fs.readFileSync(file, 'utf8')) === bare(html)) { kept++; continue; }
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
 }
@@ -316,6 +322,6 @@ for (const kind of ['c', 'w', 'e']) {
   for (const name of fs.readdirSync(d)) if (!keep.has(name)) fs.rmSync(path.join(d, name), { recursive: true, force: true });
 }
 
-console.log(`書き出しました：${done.length} 枚 + about/ + sitemap.xml（${urls.length} 件、今日変わった ${urls.filter((u) => u.lastmod === TODAY).length} 件）+ 移ったアドレス ${redirects.length} 件`);
+console.log(`書き出しました：${done.length} 枚 + about/ + sitemap.xml（${urls.length} 件、今日変わった ${urls.filter((u) => u.lastmod === TODAY).length} 件）+ 移ったアドレス ${redirects.length} 件${LIGHT ? `（書き換えたのは ${writes.length + redirects.length - kept} 枚）` : ''}`);
 if (errors.length) console.log('ページのエラー：', errors.slice(0, 5));
 ws.close(); server.close(); await closeChrome();

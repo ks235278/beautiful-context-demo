@@ -44,10 +44,10 @@ const DEFAULTS = {
   repoUrl: 'https://github.com/ks235278/beautiful-context-demo.git',
   branch: 'main',
   publish: true,
-  maxPerDay: 20,
+  maxPerDay: 50,
   fixRounds: 1,
   verify: false,
-  schedule: { everyMinutes: 60, fromHour: 6, toHour: 24 },
+  schedule: { everyMinutes: 25, fromHour: 0, toHour: 24 },
   /* 控えの AI 編集者が一人ずつ加わる間隔。everyDays を 0 にすると、自動では増えない */
   hire: { everyDays: 7, minEach: 3, max: 20 },
   autoUpdate: true,
@@ -272,11 +272,10 @@ if (!process.env.BC_GPT_CHILD) {
 }
 process.on('disconnect', () => process.exit(0));   // 見張り役がいなくなったら、子も終わる
 
-/* この 24 時間に利用枠に達していれば、間隔を倍に。続けて失敗しているとき（GitHub に入れないなど）は、GPT の枠をむだにしないよう 6 時間あける */
+/* 続けて失敗しているとき（GitHub に入れないなど）は、GPT の枠をむだにしないよう 6 時間あける。利用枠が尽きたときは writers が休むので、間隔は変えない */
 function gapMinutes() {
   const h = history().filter((j) => !j.requestId);
-  const day = h.filter((j) => Date.now() - new Date(j.startedAt).getTime() < 86400000);
-  const base = ctl.rules().everyMinutes * (day.some((j) => j.code === 'LIMIT') ? 2 : 1);
+  const base = ctl.rules().everyMinutes;
   const broken = h.length >= 3 && h.slice(0, 3).every((j) => j.status === 'failed' && !SOFT.includes(j.code));
   return broken ? Math.max(base, 360) : base;
 }

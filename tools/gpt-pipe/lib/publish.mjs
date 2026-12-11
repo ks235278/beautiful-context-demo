@@ -52,7 +52,7 @@ export function buildSite(cfg, siteDir, onEvent = () => {}) {
     if (r.status !== 0) throw new Error(`${f} の文法が壊れています：${(r.stderr || '').slice(-400)}`);
   }
   onEvent('build', '静的ページを書き出し中（数分かかります）');
-  r = spawnSync(process.execPath, [path.join('tools', 'prerender.mjs')], { cwd: siteDir, encoding: 'utf8', timeout: 1800000, windowsHide: true, env: { ...process.env, ...(cfg.chrome ? { CHROME: cfg.chrome } : {}) } });
+  r = spawnSync(process.execPath, [path.join('tools', 'prerender.mjs'), '--light'], { cwd: siteDir, encoding: 'utf8', timeout: 1800000, windowsHide: true, env: { ...process.env, ...(cfg.chrome ? { CHROME: cfg.chrome } : {}) } });
   if (r.status !== 0) throw new Error(`静的ページの書き出しに失敗：${(r.stderr || r.stdout || '').trim().slice(-600)}`);
   const last = (r.stdout || '').trim().split(/\r?\n/).filter(Boolean).slice(-1)[0] || '';
   onEvent('build', `静的ページ：${last}`);
