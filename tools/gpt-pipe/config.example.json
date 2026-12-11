@@ -1,9 +1,11 @@
 {
-  "gitUser": { "name": "先生の GitHub ユーザー名", "email": "GitHub のメールアドレス" },
+  "gitUser": {"name": "先生の GitHub ユーザー名", "email": "GitHub のメールアドレス"},
   "publish": true,
-  "maxPerDay": 10,
-  "schedule": { "everyHours": 3, "fromHour": 9, "toHour": 21 },
-  "codex": { "model": "gpt-6-luna", "effort": "low", "webSearch": "cached", "fastMode": false, "timeoutMin": 15 },
+  "maxPerDay": 20,
+  "schedule": {"everyMinutes": 60, "fromHour": 6, "toHour": 24},
+  "codex": {"model": "gpt-6-luna", "effort": "low", "webSearch": "cached", "fastMode": false, "timeoutMin": 15},
   "fixRounds": 1,
-  "verify": false
+  "verify": false,
+  "hire": {"everyDays": 7, "minEach": 3, "max": 20},
+  "autoUpdate": true
 }

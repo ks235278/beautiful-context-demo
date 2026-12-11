@@ -8,6 +8,9 @@
 //   books-and-people シオリ  本と人             本と人。受賞歴がありながら BC ではまだつながりの少ない人を高く
 //   two-hops         ゲン    友だちの友だち     同じ相手につながっているのに、二つのあいだにはまだ線がない組
 //
+// 上の五つは BC の中だけを見る。BC の外（ウィキペディア）へ出る選び方は scout.mjs。どの編集者も、まず BC の中に手がかりのある組
+// （名前が出てくる・共通の相手が二つ以上）があればそれを、無ければ外へ出る。
+//
 // 選んだ組は、点の高い五つから一つを、日付と編集者で決まる乱数で選ぶ（毎回同じにならず、あとから同じ結果を再現できる）。
 // 一度試した組（書けた・書けなかった・保留）は、二度と選ばない。
 import { pairKey } from './site.mjs';
@@ -18,6 +21,12 @@ export const ALGORITHMS = {
   'from-the-street': '街から',
   'books-and-people': '本と人',
   'two-hops': '友だちの友だち',
+  trending: '話題',
+  'on-this-day': 'きょうの日付',
+  'from-the-sound': '音から',
+  'across-the-sea': '海の向こう',
+  'handed-down': '受け継ぐ',
+  theme: '自分の分野',
   any: 'まだ線のない組'
 };
 
@@ -192,7 +201,7 @@ export const PICKERS = {
 };
 
 /* 決まった種から決まった乱数（mulberry32） */
-function rng(seedText) {
+export function rng(seedText) {
   let h = 1779033703 ^ seedText.length;
   for (let i = 0; i < seedText.length; i++) { h = Math.imul(h ^ seedText.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); }
   let t = h >>> 0;
@@ -200,15 +209,17 @@ function rng(seedText) {
 }
 
 /* 一組を選ぶ。自分の選び方で無ければ、友だちの友だち → 何でも、の順に借りる。
+   strong：手がかりのある組（名前が出てくる・共通の相手が二つ以上）だけ。ほかの選び方は借りない。
    返すのは { a, b（作品）, score, why, algorithm, key }、どれも無ければ null */
-export function pickPair({ site, algorithm, tried = new Set(), recent = new Set(), seed = '', top = 5, g = analyze(site) }) {
-  for (const name of [...new Set([algorithm, 'two-hops', 'any'])]) {
+export function pickPair({ site, algorithm, tried = new Set(), recent = new Set(), seed = '', top = 5, strong = false, g = analyze(site) }) {
+  for (const name of strong ? [algorithm] : [...new Set([algorithm, 'two-hops', 'any'])]) {
     const fn = PICKERS[name];
     if (!fn) continue;
     const seen = new Set();
     const list = fn(g).filter((c) => {
       const k = pairKey(c.a.slug, c.b.slug);
       if (tried.has(k) || seen.has(k)) return false;
+      if (strong && !g.signal(c.a, c.b) && g.common(c.a, c.b).length < 2) return false;
       seen.add(k);
       return true;
     }).sort((x, y) => y.score - x.score || x.a.slug.localeCompare(y.a.slug) || x.b.slug.localeCompare(y.b.slug));

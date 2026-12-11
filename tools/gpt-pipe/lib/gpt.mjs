@@ -6,6 +6,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 export class GptError extends Error {
   constructor(code, message) { super(message); this.code = code; }
@@ -133,12 +134,13 @@ export async function runGpt({ cfg, prompt, schemaPath, onEvent = () => {}, sign
   });
 }
 
-/* 試験用：本物の GPT を呼ばず、決まった答えを返す（config の codex.mock にファイルを指定） */
+/* 試験用：本物の GPT を呼ばず、決まった答えを返す（config の codex.mock にファイルを指定。.mjs なら、頼んだ文を渡して答えを作らせる） */
 async function runMock({ cfg, onEvent, prompt }) {
   if (cfg.codex.mockSavePrompt) fs.appendFileSync(cfg.codex.mockSavePrompt, `\n===== prompt =====\n${prompt}`);   // 試験：GPT に渡した文を見る
   const files = [].concat(cfg.codex.mock);
   cfg._mockIndex = (cfg._mockIndex || 0);
   const f = files[Math.min(cfg._mockIndex++, files.length - 1)];
   for (const [s, t] of [['search', '検索：（試験）'], ['think', '考え：（試験）'], ['write', '書き上げた']]) { onEvent(s, t); await new Promise((r) => setTimeout(r, 150)); }
+  if (/\.mjs$/.test(f)) return { answer: (await import(pathToFileURL(f).href)).default(prompt), usage: null };
   return { answer: JSON.parse(fs.readFileSync(f, 'utf8')), usage: null };
 }

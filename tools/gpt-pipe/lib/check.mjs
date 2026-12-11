@@ -87,6 +87,7 @@ export function normalizeDraft(raw, site) {
   const desu = [ctx.lead, ...ctx.paragraphs].join('\n').replace(/「[^」]*」|『[^』]*』/g, '').match(DESU);
   if (desu) errors.push(`文体は「だ・である」にしてください（「${desu[0]}」がある）`);
   if (/<[a-z/][^>]*>/i.test(all)) errors.push('本文に HTML のタグを入れないでください');
+  if (/https?:\/\/|www\./i.test([all, ctx.relation, ctx.hub, a.summary, b.summary, a.title, b.title].join('\n'))) errors.push('本文・題・紹介文に URL を入れないでください（URL は sources だけに）');
 
   /* 出典 */
   const seen = new Set();
