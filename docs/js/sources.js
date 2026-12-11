@@ -5746,5 +5746,19 @@ window.BC_SOURCES = {
    "url": "https://forma.org.uk/projects/the-sinking-of-the-titanic",
    "primary": false
   }
+ ],
+ "john-galsworthy--lumumba": [
+  {
+   "title": "Literary giants Joseph Conrad and John Galsworthy owed their friendship to Port Adelaide",
+   "site": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-10-10/nobel-winner-john-galsworthy-met-joseph-conrad-at-port-adelaide/107241272",
+   "primary": false
+  },
+  {
+   "title": "Lumumba (2000)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/4521e625-fa51-53ac-bb71-a5ffadbaf353/lumumba",
+   "primary": true
+  }
  ]
 };

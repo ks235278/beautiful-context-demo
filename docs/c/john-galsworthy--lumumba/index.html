@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<!-- 表紙のロゴは「画面」の真ん中に置く（ページの枠ではなく）。iOS 26 のホーム画面から開くと、ページの枠が
+     画面より下で短くなり、枠の真ん中では起動画面のマークより上にずれる。画面の高さを最初の一コマより前に渡す -->
+<script>
+document.documentElement.style.setProperty('--sh', (screen.height || innerHeight) + 'px');
+/* 見えないところで読み直したあと（新しい版への入れ替え）は、離れたときの画面のまま。灯る演出はしない */
+try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classList.add('resume'); } catch (e) {}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>ジョン・ゴールズワージー ＋ ラウル・ペック『ルムンバの叫び』｜Beautiful Context</title>
+<meta name="description" content="豪州の船上で出会う百年後、映画へ続く ジョン・ゴールズワージー と ラウル・ペック『ルムンバの叫び』。1893年、豪州アデレードでジョン・ゴールズワージーは船員ジョセフ・コンラッドと出会い、そのコンゴ体験は後にラウル・ペックの映画『ルムンバの叫び』へつながる。ゴールズワージーはクリッパー船トレンス…">
+<meta name="theme-color" content="#071a30">
+<link rel="canonical" href="https://beautifulcontext.com/c/john-galsworthy--lumumba/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beautifulcontext.com/c/john-galsworthy--lumumba/">
+<meta property="og:site_name" content="Beautiful Context">
+<meta property="og:title" content="ジョン・ゴールズワージー ＋ ラウル・ペック『ルムンバの叫び』｜Beautiful Context">
+<meta property="og:description" content="豪州の船上で出会う百年後、映画へ続く ジョン・ゴールズワージー と ラウル・ペック『ルムンバの叫び』。1893年、豪州アデレードでジョン・ゴールズワージーは船員ジョセフ・コンラッドと出会い、そのコンゴ体験は後にラウル・ペックの映画『ルムンバの叫び』へつながる。ゴールズワージーはクリッパー船トレンス…">
+<meta property="og:image" content="https://beautifulcontext.com/img/works/john-galsworthy.jpg">
+<meta name="twitter:card" content="summary">
+<!-- ホーム画面から開くとき、読み込みのあいだに出る起動画面。表紙の最初の一コマ（墨の山の絵とロゴ）と同じ絵
+     （端末ごとの大きさ。iOS は PNG を求める。表紙をその大きさで写したもの。≡ は写さない：表紙では少しあとに出る） -->
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/440x956@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/402x874@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/430x932@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/393x852@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/420x912@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/428x926@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/390x844@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/375x812@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/414x896@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/414x896@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/375x667@2.png">
+<!-- 表紙に最初から出すもの（墨の山の絵とロゴ）は先に読む。描くときに待たせない。
+     絵は携帯（縦長に切り出した絵）とタブレット・パソコン（横長の絵）で別。app.css の 760px の境と同じ -->
+<link rel="preload" as="image" href="img/ink-navy.jpg" media="(max-width:759.98px)">
+<link rel="preload" as="image" href="img/ink-navy-wide.jpg" media="(min-width:760px)">
+<link rel="preload" as="image" href="img/logo-layer-mark.png">
+<link rel="preload" as="image" href="img/logo-layer-words.png">
+<!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
+     src と同じアドレス（?v= まで）でないと、二度取りに行く -->
+<link rel="preload" as="script" href="js/seed.js?v=213">
+<link rel="preload" as="script" href="js/app.js?v=213">
+<link rel="manifest" href="manifest.webmanifest?v=213">
+<link rel="apple-touch-icon" href="icon-180.png">
+<!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
+     そのとき初めて Dynamic Island の裏までページが描ける。 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Beautiful Context">
+<!-- 表紙の BEAUTIFUL CONTEXT は、先生の構成図と同じ Bebas Neue -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- フォントは最初の一コマを待たせない（表紙のロゴは絵。Lato は UniverseIt! が出るまでに届く） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap"></noscript>
+<!-- ログインの画面の題（見本の太い明朝）。使う字だけを取る（text=。題の言葉を変えたら、ここの字も足す） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;800;900&display=swap&text=Geglo%E3%80%81%E3%80%82%E3%80%8C%E3%80%8D%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%8F%E3%81%91%E3%81%93%E3%81%97%E3%81%99%E3%81%9B%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AC%E3%81%AE%E3%81%AF%E3%81%B8%E3%81%B9%E3%81%BE%E3%81%BF%E3%82%82%E3%82%86%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8C%E3%82%92%E3%82%93%E3%82%A2%E3%82%A4%E3%82%A6%E3%82%AB%E3%82%AF%E3%82%B0%E3%82%B3%E3%82%B7%E3%82%B8%E3%82%B9%E3%82%BB%E3%82%BF%E3%83%86%E3%83%87%E3%83%88%E3%83%89%E3%83%90%E3%83%96%E3%83%97%E3%83%9A%E3%83%9E%E3%83%A1%E3%83%A9%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%BC%E4%B8%80%E4%B8%96%E4%BC%9A%E4%BD%9C%E4%BE%A1%E4%BF%9D%E4%BF%A1%E5%80%A4%E5%83%8F%E5%85%88%E5%85%B8%E5%87%BA%E5%88%A9%E5%89%8A%E5%8A%9B%E5%8C%96%E5%93%81%E5%A0%B1%E5%A4%96%E5%AD%98%E5%AE%B6%E6%80%9D%E6%8E%A2%E6%96%87%E6%96%B0%E6%96%B9%E6%98%A0%E6%9E%90%E6%9E%9C%E6%A4%9C%E6%B7%B1%E7%82%B9%E7%89%A9%E7%94%9F%E7%94%A8%E7%94%BB%E7%95%8C%E7%99%BD%E7%9F%A5%E7%A4%BA%E7%AB%A0%E7%B4%84%E7%B4%A2%E7%B5%90%E8%84%88%E8%91%89%E8%A1%A8%E8%A6%8B%E8%A6%8F%E8%A6%96%E8%A7%A3%E8%A8%80%E8%AA%9E%E8%AA%AD%E8%AA%B0%E8%B1%8A%E9%80%81%E9%80%9A%E9%83%A8%E9%99%A4%E9%9D%A2%EF%BC%88%EF%BC%89" onload="this.onload=null;this.rel='stylesheet'">
+<!-- アクセス解析（Google アナリティクス 4）。表示を待たせないよう非同期で読む。何を送るかは 利用規約・プライバシー に書いた。
+     本番のアドレスで開いたときだけ数える（静的なページの書き出しや、手元での確かめは数えない）。
+     ページの表示は app.js が画面の替わるたびに送る（ここで送ると、表紙と # の先の道が数えられない） -->
+<script>
+if (location.hostname === 'beautifulcontext.com'){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', 'G-Z955G7G1ZG', { send_page_view: false });
+  var ga = document.createElement('script'); ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z955G7G1ZG';
+  document.head.appendChild(ga);
+}
+</script>
+<script src="js/theme.js?v=213"></script>
+<link rel="stylesheet" href="app.css?v=213">
+<!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
+<link rel="stylesheet" href="ux.css?v=213">
+<link rel="stylesheet" href="fade.css?v=213">
+<!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
+<link rel="stylesheet" href="ink.css?v=213">
+<!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
+     app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
+<style>
+body:not(.app-ready) .back-close,body:not(.app-ready) #uniBtn,body:not(.app-ready) .ctx-nav{animation:bc-dim .2s ease .3s both}
+@keyframes bc-dim{to{opacity:.55}}
+body:not(.app-ready) .dock::before{content:"";position:absolute;z-index:3;left:0;top:0;width:28%;height:2px;border-radius:1px;background:#a97717;
+  animation:bc-show .2s ease .3s both,bc-load 1.1s ease-in-out .3s infinite alternate}
+@keyframes bc-show{from{opacity:0}}
+@keyframes bc-load{from{transform:translateX(0)}to{transform:translateX(257%)}}
+</style>
+</head>
+<body class="stage-uni viewing has-route route" data-route="#/c/john-galsworthy--lumumba">
+<!-- 台本が届く前に触れた一回を覚えておく（つながりを辿る・‹・絵の横の ‹ ›）。app.js が起き上がったら、その一回を行う。
+     遅い回線で「押したのに何も起きない」を無くす -->
+<script>
+document.addEventListener('click', function (e) {
+  if (document.body.classList.contains('app-ready')) return;
+  var t = e.target && e.target.closest ? e.target.closest('#uniBtn,.back-close,[data-ctx-go]') : null;
+  if (!t) return;
+  e.preventDefault();
+  if (!window.__early) window.__early = t.id === 'uniBtn' ? 'uni' : t.hasAttribute('data-ctx-go') ? (+t.getAttribute('data-ctx-go') > 0 ? 'next' : 'prev') : 'close';
+}, true);
+</script>
+
+<!-- 背景は墨の山（炭）と和紙（白）の絵（以前は先生の構成図 flow0921-2 の画像）。
+     表紙では原寸の濃さ、UniverseIt! からは少しだけ落とす（文字が読める分だけ）。 -->
+<!-- 二つの画面が左右に並ぶ：左 ReMixIt!（A / WHITE）、右 UniverseIt!（B / CHARCOAL）。左右にスライドして入れ替わる -->
+<div id="bg" aria-hidden="true"><div class="pcb pcb-c"></div><div class="pcb pcb-w"></div><div class="veil"></div></div>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+
+<section class="intro" id="intro" aria-label="表紙">
+  <!-- 白（和紙の地）のときは紺のロゴ二枚（words-n・markl-n）に替える。炭のときは読み込まない -->
+  <h1 class="wordmark" id="wordmark" aria-label="BEAUTIFUL CONTEXT"><span class="lockup"><img class="words" src="img/logo-layer-words.png" alt="" decoding="sync"><img class="markl" src="img/logo-layer-mark.png" alt="" decoding="sync"><img class="words-n" src="img/logo-words-navy.png" alt="" loading="lazy"><img class="markl-n" src="img/logo-layer-mark-navy.png" alt="" loading="lazy"></span></h1>
+</section>
+
+<main class="uni" id="uni" aria-label="UniverseIt!">
+  <div class="uni-frame" aria-hidden="true"><i class="fr fr-c"></i><i class="fr fr-w"></i></div>
+  <header class="uni-head" id="uniHead">
+    <h1 class="uni-title"><span class="tt tt-u">UniverseIt!</span><span class="tt tt-r" aria-hidden="true">ReMixIt!</span></h1>
+    <p class="uni-sub"><span class="tt tt-u" id="tagline">言葉から、つながりを辿る。</span><span class="tt tt-r" aria-hidden="true">言葉から、つながりを創る。</span></p>
+    <a class="to-today" href="#/today" data-home>TODAY'S EDITOR'S CHOICE ›</a>
+  </header>
+  <div class="uni-list" id="tags" aria-label="言葉"></div>
+</main>
+
+<div class="dock" id="dock">
+  <div class="map" id="map"></div>
+  <p class="sel-hint" id="selHint" aria-live="polite"></p>
+  <!-- 携帯：つながりを辿るの行き先を一行で（パソコンは次の札 next-peek） -->
+  <p class="dock-next" id="dockNext"></p>
+  <p class="dock-brand" id="dockBrand">BEAUTIFUL CONTEXT</p>
+  <!-- 読む画面（Today・コンテクスト・作品）では NEXT UNIVERSE だけ。戻るのは左の端から右へ払う（iPhone と同じ）か、上の ‹。
+       ReMixIt!（つながりを創る）は編集の側の道具なので、UniverseIt! の画面とメニューに置く -->
+  <!-- パソコン：つながりを辿るの行き先を、絵と題で先に見せる（次のエピソードのように）。触れても同じく次へ -->
+  <button type="button" class="next-peek" id="nextPeek" hidden><span class="np-imgs"></span><span class="np-txt"><small></small><b></b><span></span></span></button>
+  <p class="next-hint" id="nextHint" hidden>→ キーか「つながりを辿る」で、次のつながりへ</p>
+  <div class="actions">
+    <a class="act remix" id="remix" href="editor.html?new=1">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="8.5"/><circle cx="20" cy="16" r="8.5"/></svg>
+      <span><b>つながりを創る</b><small>ReMixIt!</small></span>
+    </a>
+    <!-- 次のつながりへ。BEAUTIFUL CONTEXT のマークと「つながりを辿る - Next Context -」（前田先生 2026.10.22） -->
+    <button class="act uni-btn" id="uniBtn" type="button">
+      <img class="act-mark" src="img/logo-mark.png" alt="" aria-hidden="true">
+      <span><b>つながりを辿る</b><small>NEXT CONTEXT</small><small id="uniLabel" hidden></small></span>
+      <i class="act-go" aria-hidden="true">→</i>
+    </button>
+  </div>
+</div>
+
+<nav class="menu" id="menu" aria-label="メニュー" hidden>
+  <!-- パソコンでは、メニューは左にいつも出ている列。その一番上に名前（触れると一覧へ）。携帯の紙のメニューでは紺の名前を ✕ の右に -->
+  <a class="menu-logo" href="#/list" data-top aria-label="BEAUTIFUL CONTEXT（つながりの一覧へ）"><img src="img/logo.png" alt=""><img class="on-paper" src="img/logo-navy.png" alt=""></a>
+  <form class="seek" role="search" data-seek>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+    <input type="search" name="q" placeholder="言葉で辿る" enterkeyhint="search" aria-label="言葉で辿る">
+  </form>
+  <a href="#/today" data-home>Today's Editor's Choice<small>今日のつながり</small></a>
+  <!-- About：このメディアが何か（開発会議 2026.10.23 で最優先に） -->
+  <a href="#/about">Beautiful Context とは<small>このメディアについて</small></a>
+  <a href="#/list">つながりの一覧<small>辿る順に、すべてのつながり</small></a>
+  <!-- 一画面に一つのつながり。上へ払うと次へ（先生の道筋とは別の入口） -->
+  <a href="flow.html">縦スクロールで観る<small>一枚ずつ、上へ払って辿る</small></a>
+  <a href="#/" data-uni>UniverseIt!<small>すべての言葉から辿る</small></a>
+  <!-- 編集者向け。ログインしていない読者には、エディターへ移る前に app.js が一度たずねる（data-remix） -->
+  <a href="editor.html?new=1" data-remix>ReMixIt!<small>つながりを創る</small></a>
+  <button type="button" class="menu-account" id="menuAccount" data-login>ログイン<small>アカウントを作る</small></button>
+  <!-- 案内と運営の入口。パソコンでは列の下に小さくまとめる（辿る道の邪魔をしない） -->
+  <div class="menu-foot">
+    <a href="#/mission">Our Mission</a>
+    <a href="#/ad">広告枠のご案内</a>
+    <a href="#/credits">画像の出典</a>
+    <a href="#/terms">利用規約・プライバシー</a>
+    <!-- 運営者メニューは、運営の画面を一度でも開いた端末（localStorage の bc-operator）にだけ。app.js が hidden を外す -->
+    <a href="manage.html" data-operator hidden>運営者メニュー</a>
+    <!-- 地の切り替え。何を切り替えるのかがわかる名前に（A / WHITE・B / CHARCOAL の白と炭） -->
+    <div class="theme-pick" role="group" aria-label="地">
+      <button type="button" data-theme-set="white">画面：ReMixIt!（白）</button>
+      <button type="button" data-theme-set="charcoal">画面：UniverseIt!（炭）</button>
+    </div>
+  </div>
+</nav>
+
+<!-- パソコン：右の余白に、いまの前後の路線図（区間と駅を、つながりを辿ると同じ順に） -->
+<nav class="route-mini" id="routeMini" aria-label="路線図"></nav>
+
+<div class="view on" id="view" role="dialog" aria-modal="true" aria-label="ジョン・ゴールズワージー ＋ ラウル・ペック『ルムンバの叫び』">
+  <div class="view-in" id="viewIn"><!--bc-body-->
+      <article class="page cpage">
+        <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="ジョン・ゴールズワージーの作品ページへ"><div class="art"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ラウル・ペック『ルムンバの叫び』の作品ページへ"><div class="art"><img src="img/works/lumumba.jpg" alt="ラウル・ペック『ルムンバの叫び』" data-k="lumumba" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ラウル・ペック『ルムンバの叫び』">›</button></div>
+        <section class="context-lead">
+          
+          <div class="ed-row">
+      <a class="ed-link" href="e/ai-gen/"><span class="ava" aria-hidden="true">ゲ</span><span><b>ゲン</b><small>AI EDITOR／60代</small></span></a>
+      <button type="button" class="follow" data-follow="ai-gen" aria-pressed="false">フォロー</button></div>
+          <p class="route-label">CONTEXT　［コンラッド経由］</p>
+          <h2>豪州の船上で出会う<br>百年後、映画へ続く</h2>
+          <div class="pair"><span>ジョン・ゴールズワージー</span><span>ジョセフ・コンラッド</span><span>ラウル・ペック『ルムンバの叫び』</span></div>
+          <button type="button" class="read" data-read="">このつながりを読む<small>約45秒</small><span aria-hidden="true">↓</span></button>
+          <i class="story-cue" aria-hidden="true"></i>
+        </section>
+        
+        <section class="src-cards" aria-label="つながる二つの作品">
+          <p class="meta">SOURCE CONNECTION</p>
+          <div class="src-row"><button type="button" class="src" data-step="0" aria-label="ジョン・ゴールズワージーの作品ページへ"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>人物・1867</small><b>ジョン・ゴールズワージー</b><em>作家・劇作家（1867–1933）</em><span class="src-s">英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span><i aria-hidden="true">作品ページへ　→</i></span></button><span class="src-link" aria-hidden="true">↔</span><button type="button" class="src" data-step="2" aria-label="ラウル・ペック『ルムンバの叫び』の作品ページへ"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>映画・2000</small><b>ラウル・ペック『ルムンバの叫び』</b><em>ラウル・ペック監督</em><span class="src-s">コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。</span><i aria-hidden="true">作品ページへ　→</i></span></button></div>
+        </section>
+        
+        <section class="journey" aria-label="CONTEXT JOURNEY">
+          <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
+          <p class="jr-sub">このつながりから、たどる道</p>
+          <ol class="jr"><li><a class="jr-row" href="c/heart-of-darkness--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>船上の出会いが友情と文学を結ぶ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>豪州の船上で出会う百年後、映画へ続く</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/john-galsworthy--joseph-conrad/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>船の一等航海士は、まだ作家ではなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/george-bernard-shaw--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>同じ劇場から、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/george-bernard-shaw--bob-dylan/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ノーベル賞とオスカー、両方を持つ二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+        </section>
+        <article class="context-body" id="story">
+          <p class="meta">CONTEXT STORY</p>
+          <h2>1893年、豪州アデレードでジョン・ゴールズワージーは船員ジョセフ・コンラッドと出会い、そのコンゴ体験は後にラウル・ペックの映画『ルムンバの叫び』へつながる。</h2><p>ゴールズワージーはクリッパー船トレンス号でコンラッドと数週間を過ごした。コンラッドは当時、すでに小説を書き始めていたが、二人ともまだ小説家として世に出る前だった。ゴールズワージーは後年、コンラッドが自分の文学修業を支えてくれたと記している。</p><p>コンラッドは船員としてコンゴ川をさかのぼった経験を持ち、その経験をもとに小説『闇の奥』を書いた。約百年後、ハイチ出身の映画監督ラウル・ペックは、1960年のコンゴ独立とパトリス・ルムンバを描く映画を監督した。二人を結ぶのは、同じ人物との友情と、コンラッドが記録したコンゴの記憶である。</p>
+          
+      <section class="axes" aria-label="このつながりの型と評価">
+        <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
+        <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>ジョセフ・コンラッド</b></span></p>
+        <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
+      </section>
+          
+          
+          <section class="refs" aria-label="参考・出典">
+            <p class="meta">参考・出典</p>
+            <ol><li><a href="https://www.abc.net.au/news/2026-10-10/nobel-winner-john-galsworthy-met-joseph-conrad-at-port-adelaide/107241272" target="_blank" rel="noopener">Literary giants Joseph Conrad and John Galsworthy owed their friendship to Port Adelaide</a><small>ABC News</small></li><li><a href="https://www.bfi.org.uk/film/4521e625-fa51-53ac-bb71-a5ffadbaf353/lumumba" target="_blank" rel="noopener">Lumumba (2000)</a><small>British Film Institute</small></li></ol>
+          </section>
+          <p class="byline">ゲン　·　2026/12/11</p>
+          
+      <section class="comments" id="comments" data-ctx="seed-john-galsworthy--lumumba">
+        <p class="meta">COMMENTS<span class="cm-n">0</span></p>
+        <p class="cm-empty">まだコメントはありません。このつながりについて、最初のひとことを。</p>
+        
+        <form class="cm-form" data-comment="seed-john-galsworthy--lumumba">
+          <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
+          <button type="submit">送る</button>
+        </form>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
+      </section>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/lumumba--joseph-conrad/" aria-label="小説から映画へコンゴを描く：ラウル・ペック『ルムンバの叫び』 ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［コンゴ表象］</span><i class="rt">約40秒</i></small><b>小説から映画へコンゴを描く</b><em>ラウル・ペック『ルムンバの叫び』 ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/heart-of-darkness--john-galsworthy/" aria-label="船上の出会いが友情と文学を結ぶ：ジョセフ・コンラッド『闇の奥』 ＋ ジョン・ゴールズワージー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トーレンス号の縁］</span><i class="rt">約40秒</i></small><b>船上の出会いが友情と文学を結ぶ</b><em>ジョセフ・コンラッド『闇の奥』 ＋ <span class="nb">ジョン・ゴールズワージー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/john-galsworthy--joseph-conrad/" aria-label="船の一等航海士は、まだ作家ではなかった。：ジョン・ゴールズワージー ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トレンズ号の航海士］</span><i class="rt">約30秒</i></small><b>船の一等航海士は、まだ作家ではなかった。</b><em>ジョン・ゴールズワージー ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          
+      <aside class="c-ad" aria-label="広告">
+        <a href="#/ad">
+          <img class="c-ad-img" src="img/ad-hands.jpg" alt="" loading="lazy" decoding="async">
+          <span class="ad-mark">AD</span>
+          <span class="ad-copy"><b>この場所に、作品の広告を。</b><small>映画・音楽・書籍・イベント ── 広告枠のご案内</small></span>
+        </a>
+      </aside>
+          <p class="img-credit">画像：1929年（オリーヴ・エディスのオートクローム）／Public domain／Wikimedia Commons</p><p class="img-credit">画像：© 権利者／出典 映画.com　<a href="https://eiga.com/movie/51466/" target="_blank" rel="noopener nofollow">出典</a></p>
+          
+          <section class="next-ctx" aria-label="次に読むつながり">
+            <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
+            <a class="ctx-card" href="c/john-galsworthy--joseph-conrad/" aria-label="船の一等航海士は、まだ作家ではなかった。：ジョン・ゴールズワージー ＋ ジョセフ・コンラッド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/joseph-conrad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［トレンズ号の航海士］</span><i class="rt">約30秒</i></small><b>船の一等航海士は、まだ作家ではなかった。</b><em>ジョン・ゴールズワージー ＋ <span class="nb">ジョセフ・コンラッド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+          </section>
+          
+          <section class="ctx-rail" aria-label="この先のつながり">
+            <p class="meta more-label">この先のつながり</p>
+            <ol class="rail" id="rail">
+        <li class="stop first">
+          
+          
+          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1857年</small>
+              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
+            
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
+            
+            <small>［二つの賞］　ハブ</small>
+            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
+            <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1941年</small>
+              <b>ボブ・ディラン</b><span>アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+            
+            <small>［カーツ大佐の朗読］　事実</small>
+            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=the-hollow-men--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
+            
+            <small>［監督も奥地へ］　作者と作品</small>
+            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1939年</small>
+              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
+            
+            <small>［黒澤明を経由して］　ハブ</small>
+            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
+            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1963年</small>
+              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/lost-in-translation--francis-ford-coppola/">
+            
+            <small>［ウイスキーの広告］　事実</small>
+            <b><span class="seg-copy">父と黒澤のCMが、娘の映画の設定に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lost-in-translation/?c=lost-in-translation--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2003年</small>
+              <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/happy-end--lost-in-translation/">
+            
+            <small>［東京の夜の歌］　事実</small>
+            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=happy-end--lost-in-translation">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-s-eliot--henri-bergson/">
+            
+            <small>［パリの聴講生］　事実</small>
+            <b><span class="seg-copy">若いエリオットは、ベルクソンを聴いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/henri-bergson/?c=t-s-eliot--henri-bergson">
+            <span class="st-img"><img src="img/works/henri-bergson.jpg" alt="アンリ・ベルクソン" data-k="henri-bergson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1859年</small>
+              <b>アンリ・ベルクソン</b><span>時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/henri-bergson--marcel-proust/">
+            
+            <small>［結婚式の付添人］　事実</small>
+            <b><span class="seg-copy">ベルクソンの結婚式に、若いプルーストがいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/marcel-proust/?c=henri-bergson--marcel-proust">
+            <span class="st-img"><img src="img/works/marcel-proust.jpg" alt="マルセル・プルースト" data-k="marcel-proust" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1871年</small>
+              <b>マルセル・プルースト</b><span>長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anatole-france--marcel-proust/">
+            
+            <small>［最初の本の序文］　事実</small>
+            <b><span class="seg-copy">最初の本の序文は、アナトール・フランス。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anatole-france/?c=anatole-france--marcel-proust">
+            <span class="st-img"><img src="img/works/anatole-france.jpg" alt="アナトール・フランス" data-k="anatole-france" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1844年</small>
+              <b>アナトール・フランス</b><span>書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
+            
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li></ol>
+            <div class="rail-more" id="railMore" aria-hidden="true"></div>
+          </section>
+          
+          <nav class="c-foot" aria-label="Beautiful Context の案内"><span><a href="about/">Beautiful Context とは</a> ·</span> <span><a href="#/today" data-home="">Today's Editor's Choice</a> ·</span> <span><a href="#/list">つながりの一覧</a> ·</span> <span><a href="#/search">言葉で辿る</a></span></nav>
+        </article>
+      </article><!--/bc-body--></div>
+</div>
+<!-- 左の端：ここから右へ払うと、ひとつ前の画面へ戻る（指に付いてページが動く） -->
+<div class="edge-back" id="edgeBack" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"豪州の船上で出会う百年後、映画へ続く","alternativeHeadline":"コンラッド経由","about":[{"@type":"Person","name":"ジョン・ゴールズワージー","description":"英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。"},{"@type":"Movie","name":"ルムンバの叫び","description":"コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。","creator":{"@type":"Person","name":"ラウル・ペック監督"}}],"author":{"@type":"Person","name":"AI編集者 ゲン（生成AI）"},"datePublished":"2026-12-11T03:02:26.703Z","dateModified":"2026-12-11T03:02:26.703Z","inLanguage":"ja","articleBody":"1893年、豪州アデレードでジョン・ゴールズワージーは船員ジョセフ・コンラッドと出会い、そのコンゴ体験は後にラウル・ペックの映画『ルムンバの叫び』へつながる。ゴールズワージーはクリッパー船トレンス号でコンラッドと数週間を過ごした。コンラッドは当時、すでに小説を書き始めていたが、二人ともまだ小説家として世に出る前だった。ゴールズワージーは後年、コンラッドが自分の文学修業を支えてくれたと記している。コンラッドは船員としてコンゴ川をさかのぼった経験を持ち、その経験をもとに小説『闇の奥』を書いた。約百年後、ハイチ出身の映画監督ラウル・ペックは、1960年のコンゴ独立とパトリス・ルムンバを描く映画を監督した。二人を結ぶのは、同じ人物との友情と、コンラッドが記録したコンゴの記憶である。","url":"https://beautifulcontext.com/c/john-galsworthy--lumumba/","citation":[{"@type":"CreativeWork","name":"Literary giants Joseph Conrad and John Galsworthy owed their friendship to Port Adelaide","url":"https://www.abc.net.au/news/2026-10-10/nobel-winner-john-galsworthy-met-joseph-conrad-at-port-adelaide/107241272","publisher":{"@type":"Organization","name":"ABC News"}},{"@type":"CreativeWork","name":"Lumumba (2000)","url":"https://www.bfi.org.uk/film/4521e625-fa51-53ac-bb71-a5ffadbaf353/lumumba","publisher":{"@type":"Organization","name":"British Film Institute"}}],"image":"https://beautifulcontext.com/img/works/john-galsworthy.jpg"}</script>
+
+<script src="js/config.js?v=213"></script>
+<script src="js/seed.js?v=213"></script>
+<script src="js/sources.js?v=213"></script>
+<script src="js/backend.js?v=213"></script>
+<script src="js/store.js?v=213"></script>
+<script src="js/social.js?v=213"></script>
+<script src="js/render.js?v=213"></script>
+<script src="js/login.js?v=213"></script>
+<script src="js/login-page.js?v=213"></script>
+<script src="js/report.js?v=213"></script>
+<script src="js/my-page.js?v=213"></script>
+<script src="js/transition.js?v=213"></script>
+<script src="js/app.js?v=213"></script>
+</body>
+</html>
