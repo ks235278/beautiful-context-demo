@@ -4,6 +4,7 @@
   "maxPerDay": 20,
   "schedule": {"everyMinutes": 60, "fromHour": 6, "toHour": 24},
   "codex": {"model": "gpt-6-luna", "effort": "low", "webSearch": "cached", "fastMode": false, "timeoutMin": 15},
+  "claude": {"enabled": true, "model": "sonnet", "effort": "low", "timeoutMin": 15, "maxPerDay": 10},
   "fixRounds": 1,
   "verify": false,
   "hire": {"everyDays": 7, "minEach": 3, "max": 20},

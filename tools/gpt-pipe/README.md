@@ -1,6 +1,6 @@
-# gpt-pipe ── GPT がつながりを作り、そのまま BC に載せる
+# gpt-pipe ── AI がつながりを作り、そのまま BC に載せる
 
-先生のパソコンで動く小さなプログラム。画面はありません。結果は BC（https://beautifulcontext.com）の上で見ます。
+先生のパソコンで動く小さなプログラム。画面はありません。結果は BC（https://beautifulcontext.com）の上で、様子と指示は BC の運営者メニュー（manage.html の「AI の書き手」）で見ます。
 
 ## 何をするか
 1. 6〜24時のあいだ一時間に一本、**AI 編集者**が順番に書く。はじめは10人。**一週間ごとに、控えの10人から一人ずつ自動で加わる**（`editors.json` の `bench`、`lib/roster.mjs`。加わるのは、いちばん新しい人の最初の一本から7日たち、全員が3本以上書いたとき）。
@@ -33,12 +33,29 @@
 5. 通ったものを BC に足して、**先生の GitHub アカウントで push**。1〜2分で BC に出る。新しい作品の絵は Wikimedia Commons の自由に使える絵だけを使う。
 6. BC では書き手が「AI編集者 ○○（生成AI）」と出て、「生成AIの初稿」の印が付く。事実は人が確かめていない。
 
-一日20本まで。ChatGPT の利用枠に達したら1時間休み、そのあと一日は間隔を倍にする。三回続けて失敗したら（GitHub に入れないなど）6時間あける。本数を変えるなら `config.json` に `"maxPerDay"` と `"schedule": { "everyMinutes": 60, "fromHour": 6, "toHour": 24 }`、人を自動で増やさないなら `"hire": { "everyDays": 0 }`。
+一日20本まで。ChatGPT の利用枠に達したら、その一本から Claude が代わりに書く（下の「ChatGPT の枠が尽きたら」）。どちらも書けないときは、1時間ごとにまた試す。三回続けて失敗したら（GitHub に入れないなど）6時間あける。本数を変えるなら `config.json` に `"maxPerDay"` と `"schedule": { "everyMinutes": 60, "fromHour": 6, "toHour": 24 }`、人を自動で増やさないなら `"hire": { "everyDays": 0 }`。
+
+## ChatGPT の枠が尽きたら、Claude が書く
+書き手は二つ：いつもは ChatGPT（Codex CLI）、書けないとき（利用枠・ログイン切れ・入っていない）は Claude（Claude Code の `claude -p`）。どちらで書いたかは、コミットの文と運営者メニューに出る（`lib/writers.mjs`・`lib/claude.mjs`）。
+- **同じ依頼をそのまま渡す。** 途中で枠が尽きても、その一本は Claude が初めから書き直す。ChatGPT は1時間ごとにまた試し、書けるようになったら戻る。
+- 使うのは **このパソコンを使う本人の Claude の有料プラン（Pro など）だけ**。ほかの人のログインは借りない（Claude の利用規約で禁じられている）。API の鍵では動かさない。
+- **余分なお金はかからない**：プランの枠を超えた分の追加料金（usage credits）に入りかけたら、その場で止める。
+- 当番（自動の分）で Claude が書くのは一日10本まで。編集者（人）の依頼は数えない。変えるなら運営者メニューの「うち Claude（本）」か、`config.json` の `"claude": { "maxPerDay": 10 }`。使わないなら `"claude": { "enabled": false }`。
+- Claude に渡す道具は、ウェブの検索と閲覧だけ。パソコンの中のファイルは読めず、命令も動かせない。
+- 用意：下の「入れ方」の一行をもう一度貼り、「Claude」のところで y。Claude が無くても、これまでどおり ChatGPT だけで動く。
+
+## 運営者メニューから見る・指示する（backend/migrations/18）
+このパソコンは1分ごとに、様子（いま書いているもの・今日の本数・書き手の枠・記録の最後40行）を Supabase に知らせ、運営者の指示を受け取る。運営者は manage.html の「AI の書き手」で見て、押すだけ。チャットも、このパソコンを触ることも要らない。
+- 指示は決まったものだけ：この組を書かせる・いますぐ一本・止める・また始める・本数と時間・AI 編集者を休ませる・新しい版を見に行く・動かし直す。**好きな命令を動かす道は無い**（DB と `lib/control.mjs` の両方で確かめる）。
+- 変えた中身は `state\control.json` に残り、`config.json` より先に効く。元に戻すにはこのファイルを消して動かし直す。
+- 「止める」は AI 編集者の当番だけを止める。編集者（人）の依頼には答える。
+- 15分知らせが無いと、運営者メニューに「知らせが途絶えています」と出る（電源・ネット・ログオフ）。
 
 ## BC の編集者（人）が頼んだ初稿
-BC の編集者は editor.html の「GPT に初稿を頼む」から、作品を二つ（一つでもよい）とメモを送れる。このパソコンは1分ごとに頼まれた分を見に行き、何より先に（時間帯を問わず）書いて、**BC には出さず、頼んだ人のところへ初稿を返す**。その人が確かめ、手を入れてから自分の名前で公開する。
+BC の編集者は editor.html の「AI に初稿を頼む」から、作品を二つ（一つでもよい）とメモを送れる。このパソコンは1分ごとに頼まれた分を見に行き、何より先に（時間帯を問わず）書いて、**BC には出さず、頼んだ人のところへ初稿を返す**。その人が確かめ、手を入れてから「公開する」を押すと、自分の名前ですぐ公開される（運営者が編集者を兼ねるときは migration 19 が要る）。
+- 枠が尽きているときは「待っています」のまま、わけが出る。枠が空いたら、頼んだ順に書く。
 - このパソコンは Supabase にログインしない。`config.json` の `requests.token`（合言葉。setup.ps1 が作る）で、依頼を受け取る・返す二つの関数だけを呼ぶ。
-- BC 側の準備（運営）：`backend/migrations/14_connection_requests.sql` を流し、setup.ps1 が出した一行（合言葉の指紋）を SQL Editor で入れ、`docs/js/config.js` の `gptDrafts` を `true` にする。
+- BC 側の準備（運営）：`backend/migrations/14_connection_requests.sql` を流し、setup.ps1 が出した一行（合言葉の指紋）を SQL Editor で入れる。画面の出し入れは `docs/js/config.js` の `gptDrafts`。
 - 頼めるのは編集者と運営者だけ。待っている依頼は一人3本まで、24時間で10本まで。
 
 ## Supabase に写す（backend/migrations/15）
@@ -71,8 +88,9 @@ irm https://raw.githubusercontent.com/ks235278/beautiful-context-demo/main/tools
 
 ## 見るところ
 - BC の上：AI 編集者のページ（/e/ai-minato/ など）と、新しいつながり
-- このパソコン：`state\log\年-月.txt`（一本ごとの記録）、`state\jobs\`（GPT の答えそのもの）
+- 運営者メニューの「AI の書き手」：いまの様子・最近の結果・記録
+- このパソコン：`state\log\年-月.txt`（一本ごとの記録）、`state\jobs\`（AI の答えそのもの）
 - 一本だけ試す：`node run.mjs --once`（二つを決めるなら `--a 細野晴臣 --b 銀河鉄道の夜`）
 
 ## 止めたいとき
-タスクスケジューラの「BC-GPT-pipe (アカウント名)」を無効にする（無ければ、スタートアップの BC-GPT-pipe を消す）。載せずに下書きだけにするなら `config.json` の `"publish": false`。人の編集者の依頼だけ止めるなら `"requests": { "enabled": false }`。
+運営者メニューの「止める」で、AI 編集者の当番が止まる。このパソコンのプログラムごと止めるなら：タスクスケジューラの「BC-GPT-pipe (アカウント名)」を無効にする（無ければ、スタートアップの BC-GPT-pipe を消す）。載せずに下書きだけにするなら `config.json` の `"publish": false`。人の編集者の依頼だけ止めるなら `"requests": { "enabled": false }`。

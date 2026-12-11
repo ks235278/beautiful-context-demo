@@ -35,7 +35,7 @@ export function loginStatus(cfg) {
   return { ok: r.status === 0, text: text || (r.status === 0 ? 'ログイン済み' : 'ログインしていません') };
 }
 
-const killTree = (child) => {
+export const killTree = (child) => {
   if (!child.pid) return;
   if (process.platform === 'win32') spawnSync('taskkill', ['/pid', String(child.pid), '/T', '/F']);
   else child.kill('SIGKILL');
@@ -67,23 +67,24 @@ function describe(ev) {
   return null;
 }
 
-const classify = (msg) => {
-  if (/usage limit|rate.?limit|too many requests|\b429\b|quota|limit reached|上限/i.test(msg)) return 'LIMIT';
-  if (/401|unauthori[sz]ed|not logged in|log ?in|sign ?in|token.*expired/i.test(msg)) return 'LOGIN';
+/* ChatGPT と Claude の、断りの文を見分ける */
+export const classify = (msg) => {
+  if (/usage limit|rate.?limit|too many requests|\b429\b|quota|limit reached|(?:hit|reached) your [\w\s-]*limit|(?:session|weekly|monthly|spend) limit|out of (?:extra )?usage|上限/i.test(msg)) return 'LIMIT';
+  if (/401|unauthori[sz]ed|authenticat|not logged in|log ?in|sign ?in|token.*expired|session expired/i.test(msg)) return 'LOGIN';
   return 'FAIL';
 };
 
-function parseAnswer(text) {
+export function parseAnswer(text) {
   const t = String(text || '').trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
   try { return JSON.parse(t); } catch {}
   const i = t.indexOf('{'), j = t.lastIndexOf('}');
   if (i >= 0 && j > i) try { return JSON.parse(t.slice(i, j + 1)); } catch {}
-  throw new GptError('FAIL', 'GPT の答えを JSON として読めませんでした');
+  throw new GptError('FAIL', '答えを JSON として読めませんでした');
 }
 
 /* 一回呼ぶ。onEvent(step, text) で途中経過を流す。答え（オブジェクト）と使った量を返す */
 export async function runGpt({ cfg, prompt, schemaPath, onEvent = () => {}, signal }) {
-  if (cfg.codex?.mock) return runMock({ cfg, onEvent, prompt });
+  if (cfg.codex?.mock) return runMock({ k: cfg.codex, onEvent, prompt });
   const c = resolveCodex(cfg);
   if (!c) throw new GptError('SETUP', 'Codex CLI が見つかりません（npm install -g @openai/codex）');
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'bc-gpt-'));
@@ -134,12 +135,12 @@ export async function runGpt({ cfg, prompt, schemaPath, onEvent = () => {}, sign
   });
 }
 
-/* 試験用：本物の GPT を呼ばず、決まった答えを返す（config の codex.mock にファイルを指定。.mjs なら、頼んだ文を渡して答えを作らせる） */
-async function runMock({ cfg, onEvent, prompt }) {
-  if (cfg.codex.mockSavePrompt) fs.appendFileSync(cfg.codex.mockSavePrompt, `\n===== prompt =====\n${prompt}`);   // 試験：GPT に渡した文を見る
-  const files = [].concat(cfg.codex.mock);
-  cfg._mockIndex = (cfg._mockIndex || 0);
-  const f = files[Math.min(cfg._mockIndex++, files.length - 1)];
+/* 試験用：本物を呼ばず、決まった答えを返す（config の codex.mock・claude.mock にファイルを指定。.mjs なら、頼んだ文を渡して答えを作らせる） */
+export async function runMock({ k, onEvent, prompt }) {
+  if (k.mockSavePrompt) fs.appendFileSync(k.mockSavePrompt, `\n===== prompt =====\n${prompt}`);   // 試験：GPT に渡した文を見る
+  const files = [].concat(k.mock);
+  k._mockIndex = (k._mockIndex || 0);
+  const f = files[Math.min(k._mockIndex++, files.length - 1)];
   for (const [s, t] of [['search', '検索：（試験）'], ['think', '考え：（試験）'], ['write', '書き上げた']]) { onEvent(s, t); await new Promise((r) => setTimeout(r, 150)); }
   if (/\.mjs$/.test(f)) return { answer: (await import(pathToFileURL(f).href)).default(prompt), usage: null };
   return { answer: JSON.parse(fs.readFileSync(f, 'utf8')), usage: null };

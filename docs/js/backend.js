@@ -1205,7 +1205,7 @@
       if (!data || !data.length) { const e = new Error('権限がありません'); e.code = '42501'; throw e; }
     },
 
-    /* GPT に初稿を頼む（backend/migrations/14。書くのは先生のパソコンの gpt-pipe）。
+    /* AI に初稿を頼む（backend/migrations/14。書くのは先生のパソコンの gpt-pipe：ChatGPT、利用枠が尽きたら Claude）。
        頼めるのは編集者・運営者（最後に決めるのは DB）。config.js の gptDrafts が true のときだけ出す */
     canAskGpt: () => !!(ON && C.gptDrafts && me && (me.role === 'editor' || me.role === 'operator') && me.status !== 'suspended'),
     /* 自分の依頼（新しい順）。できあがったものは result に初稿 { a, b, context, sources, … } */
@@ -1275,6 +1275,37 @@
       const inv = {};
       if (!i.error) i.data.forEach((x) => { (inv[x.editor_id] = inv[x.editor_id] || []).push(x); });
       return e.data.map((x) => Object.assign(toPerson(x), { status: x.status, ai: x.is_ai_desk, linked: !!x.user_id, createdAt: x.created_at, invites: inv[x.id] || [] }));
+    },
+    /* 運営者：先生のパソコンで動く gpt-pipe の様子と、指示（backend/migrations/18）。パソコンは一分ごとに様子を書き、指示を受け取る。
+       指示できる種類と中身の決まりは DB が確かめる（private.pipe_command_error） */
+    pipe: {
+      /* いちばん新しく知らせてきた一台。まだ無ければ null */
+      async status() {
+        await ready();
+        const c = await load();
+        const { data, error } = await c.from('pipe_status').select('label, state, reported_at').order('reported_at', { ascending: false }).limit(1);
+        if (error) throw error;
+        return data && data[0] ? { label: data[0].label, at: data[0].reported_at, state: data[0].state || {} } : null;
+      },
+      async commands(limit = 8) {
+        await ready();
+        const c = await load();
+        const { data, error } = await c.from('pipe_commands').select('id, kind, args, status, message, created_at, finished_at').order('created_at', { ascending: false }).limit(limit);
+        if (error) throw error;
+        return data;
+      },
+      async send(kind, args = {}) {
+        const c = await load();
+        const { data, error } = await c.from('pipe_commands').insert({ kind, args }).select('id').single();
+        if (error) throw error;
+        return data.id;
+      },
+      async cancel(id) {
+        const c = await load();
+        const { data, error } = await c.from('pipe_commands').update({ status: 'canceled' }).eq('id', id).in('status', ['queued', 'running']).select('id');
+        if (error) throw error;
+        if (!data || !data.length) { const e = new Error('もう終わっています'); e.code = '42501'; throw e; }
+      }
     },
     /* 運営者：編集者の書いたものの状態を変える（'public'・'private'・'hidden'。note は運営の記録に残る） */
     async review(id, status, note) {

@@ -1,7 +1,7 @@
 ﻿# gpt-pipe を、いまの Windows アカウントで動くようにする。何度走らせてもよい（済んでいるところは飛ばす）。管理者でなくてよい。
 #   はじめてのアカウントでは、PowerShell に次の一行を貼る（プログラムを新しくしてから、このファイルを走らせる）：
 #   irm https://raw.githubusercontent.com/ks235278/beautiful-context-demo/main/tools/gpt-pipe/join.ps1 | iex
-# やること：必要なソフト → ChatGPT（Codex）にログイン → GitHub にログイン（先生のアカウント） → 合言葉
+# やること：必要なソフト → ChatGPT（Codex）にログイン →（お持ちなら）Claude にログイン → GitHub にログイン（先生のアカウント） → 合言葉
 #          → ログオンしたら自動で動くように登録 → 動き出したか確かめる
 # ログイン（ChatGPT・GitHub）と自動で動かす登録は、Windows のアカウントごとに要る。
 # プログラムは、そのアカウントのフォルダ（%USERPROFILE%\BC-GPT）に入る。前のアカウントのフォルダ（C:\BC-GPT）からは、
@@ -52,6 +52,30 @@ if (-not (Test-Run { & $codex login status })) {
   if (-not (Test-Run { & $codex login status })) { Write-Host 'ChatGPT のログインが終わっていません。もう一度同じ一行を貼ると、ここから続けられます。' -ForegroundColor Red; exit 1 }
 }
 Write-Host 'ChatGPT：ログインできています' -ForegroundColor Green
+
+Step '2の2. Claude（ChatGPT の利用枠が尽きたときの代わり。なくてもよい）'
+# 使うのは、このパソコンを使う本人の Claude の契約だけ（ログインの貸し借りは、Claude の利用規約で禁じられている）。API の鍵は使わない（lib/claude.mjs）
+$claude = Join-Path $env:USERPROFILE '.local\bin\claude.exe'
+if (-not (Test-Path $claude)) { $c = Get-Command claude.exe -ErrorAction SilentlyContinue; if ($c) { $claude = $c.Source } }
+if ((Test-Path $claude) -and (Test-Run { & $claude auth status })) { Write-Host 'Claude：ログインできています' -ForegroundColor Green }
+else {
+  Write-Host 'ChatGPT の枠が尽きたとき、先生ご自身の Claude の有料プラン（Pro など）に代わりに書かせることができます。' -ForegroundColor Yellow
+  $yes = Read-Host 'いま用意しますか？（用意する = y ／ しない = そのまま Enter。あとから同じ一行を貼っても用意できます）'
+  if ($yes -match '^[yYｙＹ]') {
+    if (-not (Test-Path $claude)) {
+      powershell -NoProfile -ExecutionPolicy Bypass -Command 'irm https://claude.ai/install.ps1 | iex'
+      $claude = Join-Path $env:USERPROFILE '.local\bin\claude.exe'
+    }
+    if (Test-Path $claude) {
+      Write-Host 'ブラウザが開きます。先生ご自身の Claude のアカウントでログインしてください。' -ForegroundColor Yellow
+      $old = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+      & $claude auth login
+      $ErrorActionPreference = $old
+    }
+    if ((Test-Path $claude) -and (Test-Run { & $claude auth status })) { Write-Host 'Claude：ログインできています' -ForegroundColor Green }
+    else { Write-Host 'Claude の用意はできませんでした。ChatGPT だけで続けます（あとからでも用意できます）。' -ForegroundColor Yellow }
+  } else { Write-Host 'ChatGPT だけで続けます。' }
+}
 
 # 前のアカウントからの引き継ぎ（まだ無いときだけ）。ほかのアカウントも書き換えられる場所なので、ファイルごとは写さない。
 # 要る三つ（コミットの名前・メール・合言葉）だけを、形を確かめてから取り出す。プログラムの場所などの設定は読まない

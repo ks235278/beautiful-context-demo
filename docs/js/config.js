@@ -18,9 +18,9 @@ window.BC_CONFIG = {
      iPhone のホーム画面の BC で戻ってこられないと分かったら false に戻す */
   googleEnabled: false,
   appleEnabled: false,
-  /* editor.html の「GPT に初稿を頼む」。backend/migrations/14 を流し、先生のパソコンの gpt-pipe に合言葉を入れてから true にする
-     （tools/gpt-pipe/README.md）。false のあいだは何も出ない */
-  gptDrafts: false,
+  /* editor.html の「AI に初稿を頼む」（編集者・運営者だけに出る）。書くのは先生のパソコンの gpt-pipe（ChatGPT、利用枠が尽きたら Claude）。
+     パソコンを長く止めるときは false に（何も出なくなる） */
+  gptDrafts: true,
   /* コンテクストページの COMMENTS の行に ♡（共感）を出す。先生の見本（flow0921-2 / demo-1）には描かれていないので、決まるまで false
      （agent-notes/editor-wall-20261203.md「意見が割れた」） */
   ctxHeart: false,

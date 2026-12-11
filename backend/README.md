@@ -109,6 +109,7 @@ flowchart LR
 | `reports` | 通報と削除の依頼。ログインしていない権利者も送れる | なし | 3（コメントへの通報は 2026-10-25 に画面へ） |
 | `user_mutes` | コメントを表示しない相手（1.2 のブロック。本人の画面だけで隠す）。migration 13・dev に適用済み（2026-10-25） | `social.js` の `mutes` | 2 |
 | `editor_notes` | 編集者が自分のページ（`e/<id>/`）に書くひとこと。書けるのは active な編集者が自分のページにだけ（送るのは本文だけ）。本人が消し、運営者が隠す。migration 17・dev に適用済み（2026-12-10） | `backend.js` の `notes` | 2 |
+| `pipe_status`・`pipe_commands` | 先生のパソコンの gpt-pipe の、いまの様子（一分ごと。ChatGPT と Claude のどちらで書いているかも）と、運営からの指示（書く・止める・本数・休み・更新。種類は決まったものだけ）。読み書きは運営者だけ。パソコンは合言葉で `pipe_report`・`pipe_command_done` を呼ぶ。migration 18 | `backend.js` の `pipe` | 2 |
 | `notifications` | お知らせ（差し戻し・公開・コメント公開・依頼の対応） | なし | 3 |
 | `ads` | 広告枠。記事単位の枠（`context_id`）も持てる | `store.js` の `ads` | 1 |
 | `site_settings` | サービス名・キャッチ・地・アクセント色・広告の間隔（一行だけ） | `store.js` の `settings` | 1 |
@@ -267,6 +268,7 @@ editor.html（ReMixIt!）で A ＋ B ＋ 物語を書く
  └ 人を止める  ：editors.status = 'suspended'。書いたものごと見えなくなり、書けなくなる
 ```
 
+- 運営者が編集者を兼ねているとき（編集長・CTO）、editor.html で書いたものは、その編集者の名前で出る（migration 19 の `contexts_author()`。前は「編集部」になっていた）。ほかの編集者の分を直したときは、もとの名前のまま。
 - 審査はしない（2026-12-10、migration 16）。`editors.can_publish` は使っていない。状態の `submitted`・`changes_requested` も、画面からは使わない。
 - 公開中の本文を直すと、直す前が `context_revisions` に残る。荒らされても戻せる。
 - 一度公開した slug（URL）は変えられない（運営者だけが変えられる）。

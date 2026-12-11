@@ -212,7 +212,7 @@
     .shape-pick button.on{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy)}
     .shape-pick svg{width:100%;height:100%;display:block}
     .shape-pick path{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-    /* GPT に初稿を頼む（config.js の gptDrafts、編集者・運営者だけ）。閉じた一行が既定。地は from-note と同じ */
+    /* AI に初稿を頼む（config.js の gptDrafts、編集者・運営者だけ）。閉じた一行が既定。地は from-note と同じ */
     .gpt-ask{margin:0 0 14px;border:1px solid var(--rule-gold-soft);border-radius:var(--radius);background:#fbf4e4;color:#5f4b27}
     .gpt-ask>summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 14px;cursor:pointer;font-size:.8rem;list-style:none}
     .gpt-ask>summary::-webkit-details-marker{display:none}
@@ -255,15 +255,15 @@
       <section class="editor-column" aria-label="入力エディター">
         <div class="from-note wall-note" id="wallNote" hidden></div>
         <details class="gpt-ask" id="gptAsk" hidden>
-          <summary><b>GPT に初稿を頼む</b><span class="gpt-badge" id="gptBadge"></span></summary>
+          <summary><b>AI に初稿を頼む</b><span class="gpt-badge" id="gptBadge"></span></summary>
           <div class="gpt-body">
-            <p>作品を二つ（一つだけでもよい）書いて頼むと、GPT がつながりの初稿を書き、ここに届きます（数分から一時間ほど）。初稿が見えるのは自分だけです。事実と出典を確かめ、手を入れてから公開してください。</p>
+            <p>作品を二つ（一つだけでもよい）書いて頼むと、AI がつながりの初稿を書き、ここに届きます（数分から一時間ほど）。初稿が見えるのは自分だけです。事実と出典を確かめ、手を入れてから公開してください。</p>
             <div class="grid">
               <div class="field"><label class="req" for="gptA">作品A</label><input id="gptA" type="text" maxlength="120" placeholder="例：銀河鉄道の夜"></div>
-              <div class="field"><label for="gptB">作品B</label><input id="gptB" type="text" maxlength="120" placeholder="空なら GPT が相手を探す"></div>
+              <div class="field"><label for="gptB">作品B</label><input id="gptB" type="text" maxlength="120" placeholder="空なら AI が相手を探す"></div>
               <div class="field full"><label for="gptNote">メモ</label><input id="gptNote" type="text" maxlength="400" placeholder="切り口・入れてほしい事実など（任意）"></div>
             </div>
-            <div class="gpt-actions"><button class="btn primary" id="gptSend" type="button">GPT に頼む</button></div>
+            <div class="gpt-actions"><button class="btn primary" id="gptSend" type="button">AI に頼む</button></div>
             <ul class="gpt-list" id="gptList" hidden></ul>
           </div>
         </details>
@@ -295,7 +295,7 @@
               <div class="section-title"><h3><span class="section-index">1</span>作品情報</h3><span class="required-note">作品単体の情報だけを入力</span></div>
               <div class="grid three">
                 <div class="field"><label class="req" for="workTitle">作品名</label><input id="workTitle" type="text"></div>
-                <div class="field"><label for="workType">種別</label><select id="workType"><option>映画</option><option>書籍</option><option>音楽</option><option>舞台</option><option>その他</option></select></div>
+                <div class="field"><label for="workType">種別</label><select id="workType"><option>映画</option><option>人物</option><option>書籍</option><option>音楽</option><option>舞台</option><option>その他</option></select></div>
                 <div class="field"><label for="workYear">公開年</label><input id="workYear" type="number" min="1000" max="2200"></div>
                 <div class="field full"><label for="workCreator">作者・監督など</label><input id="workCreator" type="text" placeholder="例：スパイク・リー監督"></div>
                 <div class="field full"><label for="workSlug">ページURL</label><div class="route-slug"><span>/content/</span><input id="workSlug" type="text"></div></div>
@@ -498,7 +498,7 @@
       document.querySelectorAll('.preview-tab').forEach(btn=>btn.addEventListener('click',()=>switchPage(btn.dataset.preview)));
       $('saveBtn').addEventListener('click',save);
       $('nextStep').addEventListener('click',()=>{ switchPage(active==='a'?'b':'context'); document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'}); });
-      document.querySelectorAll('input[name="status"]').forEach(r=>r.addEventListener('change',()=>{ if(r.checked){ status=r.value; markDirty(); } }));
+      document.querySelectorAll('input[name="status"]').forEach(r=>r.addEventListener('change',()=>{ if(r.checked){ status=r.value; paintSave(); markDirty(); } }));
       $('linePick').addEventListener('click',e=>{ const b=e.target.closest('[data-color]'); if(!b) return; state.context.line=Object.assign({},state.context.line,{color:b.dataset.color}); markDirty(); renderLinePick(); renderPreview(); });
       $('shapePick').addEventListener('click',e=>{ const b=e.target.closest('[data-shape]'); if(!b) return; state.context.line=Object.assign({},state.context.line,{shape:+b.dataset.shape}); markDirty(); renderLinePick(); renderPreview(); });
       $('resetBtn').addEventListener('click',()=>{ if(!confirm('入力内容をサンプルへ戻しますか？')) return; state=JSON.parse(JSON.stringify(SAMPLE)); localStorage.removeItem('beautiful-context-editor-v1'); switchPage('a'); showToast('サンプルへ戻しました'); });
@@ -539,9 +539,13 @@
       $('panelTitle').textContent=isContext?'コンテクストページを編集':'作品ページを編集';
       $('nextStep').textContent=page==='a'?'CONTENT B へ進む →':'CONTEXT A–B へ進む →';
       if(isContext){
+        paintSave();
         $('routeName').value=state.context.routeName; $('contextLabel').value=state.context.label; $('contextHeadline').value=state.context.headline; $('contextSlug').value=state.context.slug; $('relationSummary').value=state.context.relation; $('leftStation').value=state.context.leftStation; $('rightStation').value=state.context.rightStation; $('contextBody').innerHTML=window.BCRender.clean(state.context.body); $('aiUrl').value=state.context.aiUrl || ''; $('author').value=state.context.author || ''; document.querySelectorAll('input[name="status"]').forEach(r=>r.checked=(r.value===(status==='private'?'private':'public'))); renderLinePick();
       } else {
-        const w=pageWork(); workFields.forEach(id=>$(id).value=w[fieldMap[id]] || ''); renderEditorImage();
+        const w=pageWork(), kind=$('workType');
+        /* 種別は決まった数ではない（漫画・場所・料理 …）。一覧に無い種別の作品を開いたら、その言葉を足して見せる */
+        if (w.type && ![...kind.options].some(o=>o.value===w.type)) kind.add(new Option(w.type, w.type));
+        workFields.forEach(id=>$(id).value=w[fieldMap[id]] || ''); renderEditorImage();
       }
       renderCards(); renderPreview(); updateCounters();
     }
@@ -584,6 +588,8 @@
       $('linePick').innerHTML = R.PALETTE.map(c => `<button type="button" data-color="${c}" class="${c===color?'on':''}" style="background:${c}" aria-label="線の色 ${c}"></button>`).join('');
       $('shapePick').innerHTML = Array.from({length:R.SHAPE_COUNT},(_,i)=>`<button type="button" data-shape="${i}" class="${i===shape?'on':''}" aria-label="線の形 ${i+1}"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="${R.linePath(i)}" style="stroke:${color}"/></svg></button>`).join('');
     }
+    /* 上のボタンは、押すと起きることを書く */
+    function paintSave(){ $('saveBtn').textContent = status === 'private' ? '下書きを保存' : '公開する'; }
     function save(){
       if (!state.context.routeName.trim()){ showToast('路線名を入力してください'); return; }
       if (!state.a.title.trim() || !state.b.title.trim()){ showToast('作品Aと作品Bの作品名を入力してください'); return; }
@@ -609,25 +615,15 @@
       switchPage(both ? 'context' : 'b');   /* A と B が決まっていれば、コンテクストから */
     }
 
-    /* ---------- GPT に初稿を頼む（config.js の gptDrafts。編集者・運営者だけ。書くのは先生のパソコンの gpt-pipe） ----------
+    /* ---------- AI に初稿を頼む（config.js の gptDrafts。編集者・運営者だけ。書くのは先生のパソコンの gpt-pipe：ChatGPT、利用枠が尽きたら Claude） ----------
        頼む → connection_requests に一行（backend/migrations/14）→ できたら result に初稿。
-       「この初稿を開く」で、作品A・B・コンテクストに入れる（公開の状態は非公開から。人が確かめてから公開する） */
+       「この初稿を開く」で、作品A・B・コンテクストに入れる（入れただけでは、どこにも出ない。人が確かめてから「公開する」を押す） */
     const BB = window.BCBackend;
-    const GPT_STATE = { queued:'待っています', running:'GPT が書いています', done:'できました', no_connection:'つながりが見つかりませんでした', held:'機械チェックを通りませんでした', failed:'書けませんでした', canceled:'取り消しました' };
-    const TYPES = ['映画','書籍','音楽','舞台','その他'];
+    const GPT_STATE = { queued:'待っています', running:'AI が書いています', done:'できました', no_connection:'つながりが見つかりませんでした', held:'機械チェックを通りませんでした', failed:'書けませんでした', canceled:'取り消しました' };
     let gptRows = [], gptSeen = null, gptTimer = 0, gptBusy = false;
-    const gptPair = (r) => `${r.a_title} × ${r.b_title || '（GPT が探す）'}`;
-    function gptType(t){
-      t = String(t || '');
-      if (TYPES.includes(t)) return t;
-      if (/映画|ドラマ|アニメ|番組/.test(t)) return '映画';
-      if (/舞台|演劇|ミュージカル|オペラ|バレエ|歌舞伎|能/.test(t)) return '舞台';
-      if (/音楽|曲|アルバム|歌/.test(t)) return '音楽';
-      if (/本|書|小説|漫画|マンガ|詩|絵本/.test(t)) return '書籍';
-      return 'その他';
-    }
+    const gptPair = (r) => `${r.a_title} × ${r.b_title || '（AI が探す）'}`;
     function gptWork(w){
-      const o = { title:w.title || '', type:gptType(w.type), year:w.year ? String(w.year) : '', creator:w.creator || '', slug:w.slug || '', image:w.image || '', summary:w.summary || '' };
+      const o = { title:w.title || '', type:String(w.type || '').slice(0, 20) || 'その他', year:w.year ? String(w.year) : '', creator:w.creator || '', slug:w.slug || '', image:w.image || '', summary:w.summary || '' };
       if (o.image && w.credit){ o.credit = w.credit; o.creditUrl = w.creditUrl || ''; }
       return o;
     }
@@ -640,13 +636,13 @@
     function gptOpen(req){
       const r = req && req.result;
       if (!r || !r.a || !r.b || !r.context){ showToast('初稿が読めませんでした'); return; }
-      if ($('saveState').textContent === '編集中' && !confirm('いまの入力を、GPT の初稿で置き換えますか？')) return;
+      if ($('saveState').textContent === '編集中' && !confirm('いまの入力を、AI の初稿で置き換えますか？')) return;
       const c = r.context, me = BB.me();
       state = { a:gptWork(r.a), b:gptWork(r.b), context:{ routeName:c.routeName || '', label:'CONTEXT', headline:c.headline || '', slug:c.slug || '', relation:c.relation || '', leftStation:c.leftStation || '', rightStation:c.rightStation || '', body:gptBody(c, r.sources), aiUrl:'', author:r.editorName || (me && me.name) || '', line:{} } };
-      currentId = null; status = 'private';
+      currentId = null; status = 'public';   /* ここではまだどこにも出ない。「公開する」を押したときに出る */
       $('saveState').textContent = '未保存'; $('saveState').classList.remove('saved');
       const note = $('fromNote');
-      note.textContent = `GPT の初稿「${gptPair(req)}」を入れました。公開の状態は「非公開（下書き）」です。事実と出典を確かめ、手を入れてから公開してください。`;
+      note.textContent = `AI の初稿「${gptPair(req)}」を入れました。まだ公開していません。事実と出典を確かめ、手を入れてから、上の「公開する」を押してください。`;
       note.hidden = false;
       $('gptAsk').open = false;
       switchPage('context');
@@ -658,18 +654,18 @@
       clearTimeout(gptTimer);
       try { gptRows = await BB.gptRequests(); } catch (e) { gptTimer = setTimeout(gptTick, 60000); return; }
       /* 開いているあいだに書き上がったら、一言 */
-      if (gptSeen && gptRows.some(r => r.status === 'done' && gptSeen[r.id] && gptSeen[r.id] !== 'done')) showToast('GPT の初稿ができました');
+      if (gptSeen && gptRows.some(r => r.status === 'done' && gptSeen[r.id] && gptSeen[r.id] !== 'done')) showToast('AI の初稿ができました');
       gptSeen = Object.fromEntries(gptRows.map(r => [r.id, r.status]));
       const list = $('gptList');
       list.hidden = !gptRows.length;
       list.innerHTML = gptRows.map(r => {
         const act = r.status === 'done' ? `<button class="btn gpt-act" type="button" data-gpt-open="${r.id}">この初稿を開く</button>`
           : r.status === 'queued' ? `<button class="btn gpt-act" type="button" data-gpt-cancel="${r.id}">取り消す</button>` : '';
-        const why = r.message && !['done','queued','canceled'].includes(r.status) ? `<p class="why">${safeText(String(r.message).split('\n')[0].slice(0, 200))}</p>` : '';
+        const why = r.message && !['done','canceled'].includes(r.status) ? `<p class="why">${safeText(String(r.message).split('\n')[0].slice(0, 200))}</p>` : '';
         return `<li><span class="pair">${safeText(gptPair(r))}</span><span class="st ${r.status}">${GPT_STATE[r.status] || ''}</span>${act}${why}</li>`;
       }).join('');
       const waiting = gptRows.some(r => r.status === 'queued' || r.status === 'running');
-      $('gptBadge').textContent = waiting ? 'GPT が書いています' : '';
+      $('gptBadge').textContent = gptRows.some(r => r.status === 'running') ? 'AI が書いています' : waiting ? '順番を待っています' : '';
       if (waiting) gptTimer = setTimeout(gptTick, 30000);
     }
     async function gptSend(){
@@ -677,7 +673,7 @@
       const a = $('gptA').value.trim(), b = $('gptB').value.trim(), note = $('gptNote').value.trim();
       if (!a){ showToast('作品Aを入れてください'); $('gptA').focus(); return; }
       gptBusy = true; $('gptSend').disabled = true;
-      try { await BB.askGpt({ a, b, note }); $('gptB').value = ''; $('gptNote').value = ''; showToast('頼みました。できたら、ここに届きます'); await gptRefresh(); }
+      try { await BB.askGpt({ a, b, note }); $('gptA').value = ''; $('gptB').value = ''; $('gptNote').value = ''; showToast('頼みました。できたら、ここに届きます'); await gptRefresh(); }
       catch (e) { showToast(BB.message(e)); }
       finally { gptBusy = false; $('gptSend').disabled = false; }
     }

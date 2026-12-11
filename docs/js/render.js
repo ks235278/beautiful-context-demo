@@ -524,7 +524,7 @@
             ${ed.bio ? `<p class="ed-bio">${esc(ed.bio)}</p>` : ''}
             <dl class="ed-stats"><div><dt>つながり</dt><dd>${list.length}</dd></div><div data-follow-count="${attr(ed.id)}"><dt>フォロワー</dt><dd><b>${followerNum(ed, on)}</b></dd></div></dl>
             <div class="ed-acts">${o.mine
-              ? '<button type="button" class="follow ed-edit" data-profile-edit>プロフィールを直す</button><a class="follow ed-edit" href="editor.html">つながりを創る</a>'
+              ? '<button type="button" class="follow ed-edit" data-profile-edit>プロフィールを直す</button><a class="follow ed-edit" href="editor.html?new=1">つながりを創る</a>'
               : followBtn(ed, on)}${note
               ? `<a class="note-link" href="https://note.com/${attr(note)}" target="_blank" rel="noopener"><b>note</b><span>note.com/${esc(note)}</span></a>` : ''}</div>
           </div>${edNotes(ed, o)}

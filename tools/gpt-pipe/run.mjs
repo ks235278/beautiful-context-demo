@@ -8,29 +8,33 @@
 //
 // 動き方
 //   ・AI 編集者は 10 人から（editors.json）。一週間ごとに、控えから一人ずつ自動で加わる（lib/roster.mjs）。
-//   ・決まった時間帯（既定 6〜24 時）に、一時間に一本、いちばん長く書いていない人の番。ChatGPT の利用枠に達したら 1 時間休み、
-//     そのあと一日は間隔を倍にする（枠の少ない日は、自分で本数を落とす）。
-//     何と何をつなぐかは、その人の選び方（lib/pickers.mjs・lib/scout.mjs。GPT を使わない計算）で決まる。GPT は書くだけ。
-//     GPT が「つながりは確かめられない」と言ったら、同じ人が次の組でもう一度だけ試す。一度試した組は二度と選ばない。
+//   ・決まった時間帯（既定 6〜24 時）に、一時間に一本、いちばん長く書いていない人の番。
+//   ・書くのは先生の ChatGPT。利用枠に達したら、その場で Claude（このパソコンの持ち主の契約。claude.ps1 でログイン）が代わりに書き、
+//     ChatGPT は一時間ごとに試し直す（lib/writers.mjs）。Claude も使えないときは休み、そのあと一日は間隔を倍にする。
+//   ・何と何をつなぐかは、AI 編集者それぞれの選び方（lib/pickers.mjs・lib/scout.mjs。AI を使わない計算）で決まる。AI は書くだけ。
+//     「つながりは確かめられない」という答えなら、同じ人が次の組でもう一度だけ試す。一度試した組は二度と選ばない。
 //   ・inbox に先生の一覧（.txt。＜…つながり＞ の見出しと項目）を置くと、そちらを先に作る。読んだ一覧は inbox/done へ。
 //   ・BC の人の編集者が editor.html から頼んだ初稿（Supabase の connection_requests）は、何より先に、時間帯を問わず書く。
 //     BC には出さず、頼んだ人のところへ初稿を返す（config.json の requests.token が要る。setup.ps1 が作る）。
-//   ・GPT が書き、機械チェックを通ったものだけを BC に出す（seed.js に足して push）。通らなければ出さずに記録だけ残す。
+//   ・AI が書き、機械チェックを通ったものだけを BC に出す（seed.js に足して push）。通らなければ出さずに記録だけ残す。
 //   ・一日の本数に上限（既定 20。人の編集者の依頼は数えない）。
 //   ・このプログラム自身も、BC のリポジトリの tools が変われば自分で新しくなる（lib/guard.mjs）。動かしているのは見張り役で、
 //     中身が落ちても、新しくなっても、見張り役がもう一度起こす。二つ動き出しても、書くのは一つだけ（札：state/lock.json）。
+//   ・一分ごとに、いまの様子を BC（Supabase の pipe_status）に知らせ、運営からの指示を受け取る（lib/control.mjs。manage.html の
+//     「AI の書き手」から：この組を書く・止める・本数・休み・新しい版）。合言葉は人の編集者の依頼と同じもの。
 //   ・記録：state/log/年-月.txt（一行ずつ）と state/jobs/<id>/（GPT の答えそのもの）。
 import fs from 'node:fs';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { runJob, loadEditors, choosePair } from './lib/pipe.mjs';
-import { loginStatus } from './lib/gpt.mjs';
+import { openWriters, LABEL } from './lib/writers.mjs';
 import { parseList } from './lib/list.mjs';
 import { loadSite } from './lib/site.mjs';
 import { pickPair, ALGORITHMS, analyze, PICKERS } from './lib/pickers.mjs';
 import { roster, rosterErrors } from './lib/roster.mjs';
 import { lock, selfUpdate } from './lib/guard.mjs';
+import { openControl, scrub } from './lib/control.mjs';
 
 const HERE = import.meta.dirname;
 const APP = path.resolve(HERE, '..', '..');            // このプログラムが入っている、BC のリポジトリの写し
@@ -48,6 +52,8 @@ const DEFAULTS = {
   hire: { everyDays: 7, minEach: 3, max: 20 },
   autoUpdate: true,
   codex: { model: 'gpt-6-luna', effort: 'low', webSearch: 'cached', fastMode: false, timeoutMin: 15 },
+  /* ChatGPT の利用枠が尽きたときの代わり。maxPerDay は、機械の当番で Claude に書かせる一日の本数（人が頼んだものは数えない。0 なら当番には使わない） */
+  claude: { enabled: true, model: 'sonnet', effort: 'low', timeoutMin: 15, maxPerDay: 10 },
   /* 人の編集者の依頼。supabaseUrl・anonKey が空なら、BC の写しの docs/js/config.js から読む */
   requests: { enabled: true, token: '', supabaseUrl: '', anonKey: '', everySec: 60 }
 };
@@ -75,6 +81,8 @@ function log(line) {
   console.log(s);
   fs.appendFileSync(path.join(STATE, 'log', `${now.toLocaleDateString('sv').slice(0, 7)}.txt`), s + '\n');
 }
+/* 運営からの指示で決まったこと（止めている・本数・休んでいる人・頼まれた組） */
+const ctl = openControl(path.join(STATE, 'control.json'), { cfg, editors: loadEditors, isTeam: (id) => teamNow().team.some((e) => e.id === id) || ctl.resting().includes(id) });
 const today = () => new Date().toLocaleDateString('sv');
 const history = () => readJson(HISTORY, []);
 const doneToday = () => history().filter((j) => ['published', 'committed'].includes(j.status) && j.finishedAt && new Date(j.finishedAt).toLocaleDateString('sv') === today()).length;
@@ -83,12 +91,18 @@ const SOFT = ['LIMIT', 'LOGIN', 'TIMEOUT'];
 const triedPairs = () => history().filter((j) => j.pairKey && !SOFT.includes(j.code)).map((j) => j.pairKey);
 const recentWorks = () => history().slice(0, 30).flatMap((j) => [j.aSlug, j.bSlug]).filter(Boolean);
 
+/* だれが書くか（ChatGPT → Claude） */
+const byHand = (j) => !!j.requestId || /^(運営の指示|手で)/.test(j.from || '');
+const writers = openWriters(cfg, { claudePerDay: () => ctl.rules().claudePerDay,
+  claudeToday: () => history().filter((j) => j.writer === 'claude' && !byHand(j) && new Date(j.startedAt).toLocaleDateString('sv') === today()).length });
+
 /* いまの顔ぶれ。BC の写しの中の区間から数える（写しがまだ無ければ、このプログラムの入っている写しで） */
 const siteRoot = () => (fs.existsSync(path.join(SITE, 'docs', 'js', 'seed.js')) ? SITE : APP);
 const hireOpt = () => ({ ...cfg.hire, everyDays: cfg.hire.everyDays > 0 ? cfg.hire.everyDays : Infinity });
 function teamNow() {
-  try { return roster(loadSite(siteRoot()), loadEditors(), hireOpt()); }
-  catch (e) { log(`顔ぶれを数えられない（${e.message}）。はじめの人たちだけで続ける`); return { team: loadEditors().filter((x) => x.active !== false && !x.bench), join: null }; }
+  const all = loadEditors().map((e) => (ctl.resting().includes(e.id) ? { ...e, active: false } : e));
+  try { return roster(loadSite(siteRoot()), all, hireOpt()); }
+  catch (e) { log(`顔ぶれを数えられない（${e.message}）。はじめの人たちだけで続ける`); return { team: all.filter((x) => x.active !== false && !x.bench), join: null, count: () => 0 }; }
 }
 let welcomed = '';
 /* 次の当番の AI 編集者：いちばん長く書いていない人 */
@@ -116,6 +130,7 @@ function takeInbox() {
   return q;
 }
 
+let doing = null;                                      // いま書いているもの { editor, pair, since }
 /* 一本。req：{ a, b, route, note, editor（id / 'auto' / ''）, from } と、人の編集者の依頼なら { mode: 'draft', … } */
 async function one(req, { mode = 'publish' } = {}) {
   const editor = req.editor === undefined || req.editor === 'auto' ? nextEditor() : req.editor;
@@ -124,16 +139,18 @@ async function one(req, { mode = 'publish' } = {}) {
   /* AI 編集者の当番で、組がまだ決まっていない：その人の選び方で選ぶ */
   if (mode === 'publish' && editor && !job.a && !job.b) Object.assign(job, { auto: true, tried: triedPairs(), recent: recentWorks(), seed: `${editor}|${today()}|${history().length}` });
   const who = mode === 'draft' ? `編集者 ${req.editorName || '（運営）'} の依頼` : loadEditors().find((e) => e.id === job.editor)?.name || 'BC 編集部';
+  doing = { editor: who, pair: [job.a, job.b].filter(Boolean).join(' × '), since: job.startedAt };
   log(`▶ ${who}：${job.a || job.b ? `${job.a || '？'} × ${job.b || '？'}` : '（選び方で選ぶ）'}`);
   const events = [];
-  const emit = (step, text) => { events.push({ at: new Date().toISOString(), step, text }); if (['done', 'error', 'apply', 'gpt', 'pick'].includes(step) || /^×/.test(text)) log(`  ${text}`); };
+  const emit = (step, text) => { events.push({ at: new Date().toISOString(), step, text }); doing = { ...doing, pair: [job.a, job.b].filter(Boolean).join(' × '), by: LABEL[job.writer] || '' }; if (['done', 'error', 'apply', 'gpt', 'pick'].includes(step) || /^×/.test(text)) log(`  ${text}`); };
   let r;
   try {
-    r = await runJob(job, { cfg, stateDir: STATE, emit, mode });
+    r = await runJob(job, { cfg, stateDir: STATE, emit, mode, writers, auto: !byHand(job) });
   } catch (e) {
     r = { status: 'failed', error: e.message, code: e.code };
     log(`  × 止まった：${e.message}`);
   }
+  doing = null;
   const { tried, recent, persona, ...keep } = job;   // 記録には要らないもの（長い）
   const { draft, ...rest } = r;
   const done = { ...keep, ...rest, finishedAt: new Date().toISOString() };
@@ -170,7 +187,7 @@ const finish = (id, status, result, message) => rpc('pipe_finish', { p_token: cf
 let lastRpcError = '', rpcOk = false;
 async function serveRequest() {
   const R = cfg.requests || {};
-  if (!R.enabled || !R.token) return false;
+  if (!R.enabled || !R.token || !writers.usable()) return false;   // いま書ける人がいなければ、依頼は待たせておく
   let req;
   try {
     req = await rpc('pipe_claim', { p_token: R.token });
@@ -180,12 +197,6 @@ async function serveRequest() {
   }
   catch (e) { if (e.message !== lastRpcError) log(`編集者の依頼を見られません：${e.message}`); lastRpcError = e.message; return false; }
   if (!req) return false;
-  const lg = loginStatus(cfg);
-  if (!lg.ok) {
-    await finish(req.id, 'queued', null, 'GPT（先生のパソコン）がいま使えません。あとで書きます').catch(() => {});
-    log(`ChatGPT にログインしていません（${lg.text}）。編集者の依頼は待ちに戻した`); restUntil = Date.now() + 30 * 60000;
-    return true;
-  }
   const r = await one({ a: req.a, b: req.b, note: req.note, noteLabel: '依頼した編集者のメモ', editor: '', editorName: req.editorName, requestId: req.id,
     persona: req.editorName ? `BC の編集者「${req.editorName}」に頼まれた初稿として書く（その人が確かめ、手を入れてから公開する）。` : 'BC の運営に頼まれた初稿として書く（人が確かめてから公開する）。',
     from: `編集者の依頼 ${req.id}` }, { mode: 'draft' });
@@ -194,8 +205,7 @@ async function serveRequest() {
     else if (r.status === 'no-connection') await finish(req.id, 'no_connection', null, r.reason || '');
     else if (r.status === 'held') await finish(req.id, 'held', null, (r.errors || []).join('\n'));
     else if (SOFT.includes(r.code)) {
-      await finish(req.id, 'queued', null, r.code === 'LIMIT' ? 'ChatGPT の利用枠に達しました。あとで書きます' : 'GPT がいま使えません。あとで書きます');
-      restUntil = Date.now() + (r.code === 'LIMIT' ? 60 : 30) * 60000;
+      await finish(req.id, 'queued', null, r.code === 'LIMIT' ? 'AI の利用枠に達しました。空いたら書きます' : 'AI がいま使えません。あとで書きます');
     } else await finish(req.id, 'failed', null, r.error || '書けませんでした');
     log(`  依頼 ${req.id}：${r.status}${r.code ? `（${r.code}）` : ''} を返した`);
   } catch (e) { log(`  × 依頼 ${req.id} の結果を返せませんでした：${e.message}（60 分たつと待ちに戻る）`); }
@@ -232,11 +242,10 @@ if (PICKS) {
 }
 
 /* ---------- 一本だけ ---------- */
-let busy = false, restUntil = 0;
+let busy = false;
 if (ONCE) {
-  const lg = loginStatus(cfg);
-  log(`ChatGPT：${lg.text}`);
-  if (!lg.ok) process.exit(2);
+  for (const w of writers.state()) log(`${w.name}：${w.text}`);
+  if (!writers.usable()) process.exit(2);
   const r = await one({ a: arg('a'), b: arg('b'), route: arg('route'), editor: arg('editor') ?? 'auto', from: '手で' });
   log(`結果：${r.status}${r.url ? ' ' + r.url : ''}${r.error ? ' ' + r.error : ''}${r.reason ? ' ' + r.reason : ''}`);
   process.exit(r.status === 'published' || r.status === 'committed' ? 0 : 1);
@@ -267,14 +276,96 @@ process.on('disconnect', () => process.exit(0));   // 見張り役がいなく�
 function gapMinutes() {
   const h = history().filter((j) => !j.requestId);
   const day = h.filter((j) => Date.now() - new Date(j.startedAt).getTime() < 86400000);
-  const base = cfg.schedule.everyMinutes * (day.some((j) => j.code === 'LIMIT') ? 2 : 1);
+  const base = ctl.rules().everyMinutes * (day.some((j) => j.code === 'LIMIT') ? 2 : 1);
   const broken = h.length >= 3 && h.slice(0, 3).every((j) => j.status === 'failed' && !SOFT.includes(j.code));
   return broken ? Math.max(base, 360) : base;
 }
 
 const held = lock(path.join(STATE, 'lock.json'));
 const FRESH = path.join(STATE, 'update.json');
-let lookedAt = 0, waiting = false;
+/* ---------- 運営とのやりとり（Supabase の pipe_report / pipe_command_done。backend/migrations/18） ---------- */
+const startedAt = new Date().toISOString();
+const version = (() => { const r = spawnSync('git', ['log', '-1', '--format=%h %cI', '--', 'tools'], { cwd: APP, encoding: 'utf8', windowsHide: true }); return (r.stdout || '').trim().split(' '); })();
+const logTail = () => {
+  try {
+    const f = path.join(STATE, 'log', `${today().slice(0, 7)}.txt`), size = fs.statSync(f).size, n = Math.min(size, 24000), buf = Buffer.alloc(n);
+    const h = fs.openSync(f, 'r'); fs.readSync(h, buf, 0, n, size - n); fs.closeSync(h);
+    return buf.toString('utf8').split('\n').slice(n < size ? 1 : 0).filter(Boolean).slice(-40).map((l) => scrub(l).slice(0, 220));
+  } catch { return []; }
+};
+let roll = { at: 0 };   // 顔ぶれは seed.js をまるごと読むので、五分に一度だけ数え直す
+function report() {
+  if (Date.now() - roll.at > 5 * 60000 || roll.rest !== ctl.resting().join()) {
+    const { team, next, days, count } = teamNow();
+    const all = loadEditors();
+    roll = { at: Date.now(), rest: ctl.resting().join(), next: next ? { name: next.name, how: next.themeLabel || '', days: Math.round(days * 10) / 10, everyDays: cfg.hire.everyDays } : null,
+      team: all.filter((e) => team.some((t) => t.id === e.id) || ctl.resting().includes(e.id)).map((e) => ({ id: e.id, name: e.name, how: e.themeLabel || ALGORITHMS[e.algorithm] || '', active: !ctl.resting().includes(e.id), count: count(e) })) };
+  }
+  const h = history(), R = ctl.rules(), day = h.filter((j) => j.finishedAt && new Date(j.finishedAt).toLocaleDateString('sv') === today());
+  const n = (...st) => day.filter((j) => !j.requestId && st.includes(j.status)).length;
+  const names = new Map(loadEditors().map((e) => [e.id, e.name]));
+  const last = h.find((j) => !j.requestId), ws = writers.state(), stuck = writers.stuck(true);
+  const s = {
+    startedAt, version: version[0] || '', versionAt: version[1] || '', doing, paused: ctl.paused(), rules: R,
+    rest: stuck ? { until: new Date(stuck.until).toISOString(), why: scrub(stuck.why).slice(0, 200) } : null,
+    writers: ws.map((w) => ({ ...w, text: scrub(w.text).slice(0, 120), rest: w.rest && { ...w.rest, why: scrub(w.rest.why).slice(0, 160) } })), now: writers.usable(true),
+    today: { published: n('published', 'committed'), noConnection: n('no-connection'), held: n('held'), failed: n('failed') },
+    limits24h: h.filter((j) => (j.code === 'LIMIT' || j.limited) && Date.now() - new Date(j.startedAt).getTime() < 86400000).length,
+    nextAt: last ? new Date(new Date(last.startedAt).getTime() + gapMinutes() * 60000).toISOString() : null,
+    team: roll.team, next: roll.next,
+    todo: ctl.todo().map((t) => ({ id: t.id, kind: t.kind, a: t.a || '', b: t.b || '', editor: names.get(t.editor) || '' })),
+    recent: h.slice(0, 10).map((j) => ({ editor: j.requestId ? '編集者の依頼' : names.get(j.editor) || 'BC 編集部', a: String(j.a || '').slice(0, 80), b: String(j.b || '').slice(0, 80), status: j.status, code: j.code || '', url: j.url || '', by: LABEL[j.writer] || '',
+      why: scrub(j.reason || j.error || (j.errors || []).join('／')).slice(0, 220), at: j.finishedAt })),
+    update: (() => { const u = readJson(FRESH, null); return u ? { at: u.at, why: scrub(u.why).slice(0, 220) } : null; })(),
+    log: logTail()
+  };
+  while (s.log.length && Buffer.byteLength(JSON.stringify(s)) > 34000) s.log.shift();
+  return s;
+}
+let talking = null, talkError = '', quietUntil = 0;
+const talk = () => (talking ||= speak().finally(() => { talking = null; }));
+async function speak() {
+  if (!cfg.requests?.token || cfg.control === false || Date.now() < quietUntil || !held.mine()) return;
+  try {
+    const p_token = cfg.requests.token;
+    const answer = async () => { for (const a of [...ctl.acks()]) { await rpc('pipe_command_done', { p_token, p_id: a.id, p_ok: a.ok, p_message: a.message }); ctl.acked(a.id); } };
+    for (let i = 0; i < 3; i++) {                      // 指示を受け取ったら、変わった様子をすぐ返す
+      await answer();
+      const r = await rpc('pipe_report', { p_token, p_state: report(), p_open: ctl.open() });
+      if (talkError) log('運営とのやりとり：またつながった');
+      talkError = '';
+      if (r.canceled?.length && ctl.drop(r.canceled)) log('運営が、頼んだ一本を取り消した');
+      for (const c of r.commands || []) { const t = ctl.take(c); if (t) log(`運営の指示：${t}`); }
+      if (!r.commands?.length) break;
+    }
+  } catch (e) {
+    /* まだ BC の側に受け口が無い（migration 18 の前）なら、一時間に一度だけ見る */
+    if (e.status === 404) quietUntil = Date.now() + 3600000;
+    const t = e.status === 404 ? '運営とやりとりする受け口が、BC にまだ無い' : `運営に様子を知らせられない：${e.message}`;
+    if (t !== talkError) log(t);
+    talkError = t;
+  }
+}
+/* 運営が頼んだ一本（時間帯・一日の本数・止めているかは問わない） */
+async function serveOrder() {
+  if (!ctl.todo().length || !writers.usable()) return false;
+  await talk();                                        // 書き始める前に、取り消されていないかを聞く（前の一本の書き出し中は聞けていない）
+  const t = ctl.begin();
+  if (!t) return false;
+  const editor = t.editor || nextEditor();
+  if (!editor && t.kind === 'now') { ctl.end(t.id, false, 'AI 編集者が全員休んでいます'); return true; }
+  let r;
+  for (let attempt = 0; attempt < (t.kind === 'now' ? 2 : 1); attempt++) {
+    r = await one({ a: t.a, b: t.b, note: t.note, noteLabel: '運営のメモ', editor, from: `運営の指示 ${t.id}` });
+    if (r.status !== 'no-connection') break;
+  }
+  if (SOFT.includes(r.code)) { ctl.later(t.id); return true; }
+  const ok = ['published', 'committed'].includes(r.status);
+  ctl.end(t.id, ok, ok ? `${r.a} × ${r.b}\n${r.url || ''}`.trim() : scrub(r.status === 'no-connection' ? `つながりを確かめられなかった：${r.reason || ''}` : r.status === 'held' ? `直しきれず、出さなかった：${(r.errors || []).join('／')}` : r.error || '書けなかった'));
+  return true;
+}
+
+let lookedAt = 0, waiting = false, stuckWhy = '';
 async function tick() {
   if (busy) return;
   busy = true;
@@ -288,31 +379,32 @@ async function tick() {
       waiting = false;
     }
     /* 新しい版があれば取り込んで、動かし直す */
-    if (cfg.autoUpdate && Date.now() - lookedAt > 20 * 60000) {
+    const want = ctl.want();
+    if (want?.what === 'restart') { ctl.wanted(true, '動かし直しました'); log('運営の指示で、動かし直す'); held.release(); process.exit(RESTART); }
+    if (want || (cfg.autoUpdate && Date.now() - lookedAt > 20 * 60000)) {
       lookedAt = Date.now();
       const r = selfUpdate({ app: APP, branch: cfg.branch, skipFile: FRESH, entry: path.join(HERE, 'run.mjs') });
+      if (want) ctl.wanted(['updated', 'same'].includes(r), r === 'updated' ? '新しい版にして、動かし直しました' : r === 'same' ? 'もう、いちばん新しい版です' : scrub(r));
       if (r === 'updated') { log('プログラムが新しくなった。動かし直す'); held.release(); process.exit(RESTART); }
       else if (r !== 'same') log(r);
     }
-    if (Date.now() < restUntil) return;
     /* 人の編集者の依頼が先。時間帯・一日の本数は問わない（数は DB が一人 24 時間 10 本までに抑える） */
     if (await serveRequest()) return;
-    const s = cfg.schedule;
+    if (await serveOrder()) return;
+    if (ctl.paused()) return;
+    const s = ctl.rules();
     const h = new Date().getHours();
     if (h < s.fromHour || h >= s.toHour) return;
-    if (doneToday() >= cfg.maxPerDay) return;
+    if (doneToday() >= s.maxPerDay) return;
     const q = takeInbox();
     const last = history().find((j) => !j.requestId);
     const fromList = q.length > 0;
     if (!fromList && last && Date.now() - new Date(last.startedAt).getTime() < gapMinutes() * 60000) return;
-    const lg = loginStatus(cfg);
-    if (!lg.ok) { log(`ChatGPT にログインしていません（${lg.text}）。30分後にまた見る`); restUntil = Date.now() + 30 * 60000; return; }
-    const soft = (r) => {
-      if (!SOFT.includes(r.code)) return false;
-      restUntil = Date.now() + (r.code === 'LIMIT' ? 60 : 30) * 60000;
-      if (r.code === 'LIMIT') log('ChatGPT の利用枠に達した。1時間休む');
-      return true;
-    };
+    /* ChatGPT も Claude も書けない：わけが変わったときだけ、一行書く */
+    const st = writers.stuck(true);
+    if ((st?.why || '') !== stuckWhy) { stuckWhy = st?.why || ''; log(st ? `休む：${st.why}。${new Date(st.until).toLocaleTimeString('sv').slice(0, 5)} ごろにまた見る` : `また書ける（${LABEL[writers.usable(true)]}）`); }
+    if (st) return;
+    const soft = (r) => SOFT.includes(r.code);
     if (fromList) {
       const r = await one({ ...q[0], editor: q[0].editor ?? 'auto' });
       if (soft(r)) return;
@@ -321,6 +413,7 @@ async function tick() {
     }
     /* AI 編集者の当番。つながりが確かめられなければ、同じ人が次の組でもう一度だけ */
     const editor = nextEditor();
+    if (!editor) return;                               // 全員が休み
     for (let attempt = 0; attempt < 2; attempt++) {
       const r = await one({ editor, from: '自動' });
       if (soft(r)) return;
@@ -329,6 +422,12 @@ async function tick() {
   } catch (e) { log(`思わぬところで止まった：${e.stack || e.message}`); }
   finally { busy = false; }
 }
-log(`gpt-pipe を始めた（${cfg.schedule.fromHour}〜${cfg.schedule.toHour}時、${cfg.schedule.everyMinutes}分ごと、一日 ${cfg.maxPerDay} 本まで、AI 編集者 ${teamNow().team.length} 人、公開 ${cfg.publish && !cfg.dryRun ? 'する' : 'しない'}、モデル ${cfg.codex.model}、編集者の依頼 ${cfg.requests?.enabled && cfg.requests.token ? '受ける' : '受けない'}）`);
-await tick();
-setInterval(tick, Math.max(30, Number(cfg.requests?.everySec) || 60) * 1000);
+const R0 = ctl.rules();
+log(`gpt-pipe を始めた（${R0.fromHour}〜${R0.toHour}時、${R0.everyMinutes}分ごと、一日 ${R0.maxPerDay} 本まで${ctl.paused() ? '、いまは止めている' : ''}、AI 編集者 ${teamNow().team.length} 人、公開 ${cfg.publish && !cfg.dryRun ? 'する' : 'しない'}、ChatGPT ${cfg.codex.model}、代わりの Claude ${cfg.claude.enabled === false ? 'なし' : `${cfg.claude.model}（当番は一日 ${R0.claudePerDay} 本まで）`}、編集者の依頼 ${cfg.requests?.enabled && cfg.requests.token ? '受ける' : '受けない'}）`);
+const EVERY = Math.max(30, Number(cfg.requests?.everySec) || 60) * 1000;
+/* 様子を知らせるのは、書いているあいだも続ける（静的ページの書き出し中だけは止まる）。指示を受け取ったら、次の当番を待たずに動く */
+const talkThenTick = async () => { await talk(); if (ctl.todo().length || ctl.want()) tick(); };
+setInterval(talkThenTick, EVERY);
+setInterval(tick, EVERY);
+tick().then(talk);
+setTimeout(talkThenTick, 3000);

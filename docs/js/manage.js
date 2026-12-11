@@ -6,6 +6,7 @@
      コンテクスト … 公開 / 非公開 / 一時非表示、編集、削除
      広告枠       … 画像・文言・リンク・表示の有無（コンテクストページの読み終わり）
      書き手       … 書き手ごとにまとめて止める
+     AI の書き手 … 先生のパソコンで動く gpt-pipe の様子を見て、指示する
      カスタマイズ … サービス名・キャッチ・地の明暗・アクセント色
      データ       … 書き出し / 読み込み / 見本に戻す
      機能一覧     … 構成図の番号ごとに、デモで動くものと本番で要るもの */
@@ -47,6 +48,8 @@
     ...(B ? [{ id: 'reports', label: '通報', count: () => (reports ? reports.filter((r) => r.status === 'open').length : 0) }] : []),
     /* 編集者を招く（migration 15） */
     ...(B ? [{ id: 'editors', label: '編集者', count: () => (people ? people.length : 0) }] : []),
+    /* 先生のパソコンの gpt-pipe（migration 18） */
+    ...(B ? [{ id: 'pipe', label: 'AI の書き手' }] : []),
     { id: 'ads', label: '広告枠', count: () => S.ads().length },
     { id: 'authors', label: '書き手', count: () => S.authors().length },
     null,
@@ -168,7 +171,7 @@
       else { remote = await B.recentComments(); remoteState = 'ok'; }
     } catch (e) { remote = null; remoteState = 'error'; }
     /* ほかの見出しで書きかけのものは消さない（数だけ直す） */
-    if (tabId() === 'comments') draw(); else drawTabs();
+    if (tabId() === 'comments' || tabId() === 'pipe') draw(); else drawTabs();
   }
 
   /* ---------- 通報（読者がコメントの「…」から送ったもの・削除の依頼） ----------
@@ -268,6 +271,154 @@
     } catch (e) { people = null; }
     if (tabId() === 'editors') draw(); else drawTabs();
   }
+
+  /* ---------- AI の書き手（先生のパソコンの gpt-pipe） ----------
+     パソコンは一分ごとに様子を知らせ、指示を受け取る（backend/migrations/18）。ここは読むのと、決まった指示を入れるだけ。
+     開いているあいだ十秒ごとに読み直す。書きかけの欄を消さないよう、読み直すのは data-pl の中だけ */
+  let pipe = null, pipeCmds = [], pipeState = 'loading';      // 'loading' | 'ok' | 'no'（運営者でない） | 'error'
+  const hm = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`; };
+  const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : (d.toDateString() === new Date().toDateString() ? '' : `${d.getMonth() + 1}/${d.getDate()} `) + hm(iso); };
+  const ago = (iso) => { const m = Math.floor((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? '' : m < 1 ? 'たったいま' : m < 60 ? `${m}分前` : m < 1440 ? `${Math.floor(m / 60)}時間前` : `${Math.floor(m / 1440)}日前`; };
+  const SILENT = 15 * 60000;   // 静的ページの書き出し中は数分だまるので、それより長く
+  const silent = () => !!pipe && Date.now() - new Date(pipe.at) > SILENT;
+  /* いまの様子を一言で。[色, 見出し, わけ] */
+  function pipeNow(){
+    if (!pipe) return ['off', 'まだ知らせがありません', '先生のパソコンで新しい版のプログラムが動き出すと、ここに様子が出ます。'];
+    const s = pipe.state, r = s.rules || {}, h = new Date().getHours(), next = s.nextAt && new Date(s.nextAt) > new Date() ? `次の一本は ${hm(s.nextAt)} ごろ` : 'まもなく次の一本';
+    if (silent()) return ['bad', '知らせが途絶えています', `最後の知らせは ${when(pipe.at)}（${ago(pipe.at)}）。パソコンの電源が切れているか、Windows にログインしていないか、プログラムが止まっています。`];
+    if (s.doing) return ['ok', `${s.doing.editor} が書いている`, `${s.doing.pair || '組を選んでいる'}（${hm(s.doing.since)} から${s.doing.by ? `、${s.doing.by}` : ''}）`];
+    if (s.rest) return [/ログインしていません/.test(s.rest.why) ? 'bad' : 'wait', '休んでいる', `${s.rest.why}。${hm(s.rest.until)} ごろにまた試す`];
+    if (s.paused) return ['wait', '止めてある', '「また始める」を押すまで、自動では書きません。'];
+    if ((s.today || {}).published >= r.maxPerDay) return ['ok', '今日の分は書き終えた', `一日 ${r.maxPerDay} 本まで`];
+    if (h < r.fromHour || h >= r.toHour) return ['ok', '時間外', `${r.fromHour} 時から書き始める`];
+    return ['ok', '待っている', next];
+  }
+  const KIND = {
+    write: (a) => `${a.a || ''}${a.b ? ` × ${a.b}` : ''} を書く`, now: (a) => `${nameOfAi(a.editor) || '次の当番'}に一本書かせる`,
+    pause: () => '自動で書くのを止める', resume: () => 'また始める', update: () => '新しい版を見に行かせる', restart: () => '動かし直す',
+    limit: (a) => [a.maxPerDay != null && `一日 ${a.maxPerDay} 本`, a.everyMinutes != null && `${a.everyMinutes} 分ごと`, a.fromHour != null && `${a.fromHour}〜${a.toHour} 時`, a.claudePerDay != null && `Claude は ${a.claudePerDay} 本まで`].filter(Boolean).join('・') + ' にする',
+    editor: (a) => `${nameOfAi(a.id)}を${a.active ? 'また書かせる' : '休ませる'}`
+  };
+  /* まだパソコンに届いていない指示（新しい順）。押したばかりのスイッチが、次の読み直しで元に戻って見えないように重ねる */
+  const sent = (f) => pipeCmds.find((c) => (c.status === 'queued' || c.status === 'running') && f(c));
+  const teamOf = () => (pipe && Array.isArray(pipe.state.team) ? pipe.state.team : []).map((e) => {
+    const c = sent((x) => x.kind === 'editor' && x.args.id === e.id);
+    return c ? Object.assign({}, e, { active: c.args.active }) : e;
+  });
+  const pausedSoon = () => { const c = sent((x) => x.kind === 'pause' || x.kind === 'resume'); return c ? c.kind === 'pause' : !!(pipe && pipe.state.paused); };
+  const nameOfAi = (id) => (teamOf().find((e) => e.id === id) || {}).name || id || '';
+  const CMD = { queued: ['part', '待っている'], running: ['part', '受け取った'], done: ['ok', 'できた'], failed: ['bad', 'できなかった'], canceled: ['prod', '取り消した'] };
+  const JOB = { published: ['ok', '出した'], committed: ['prod', '手元だけ'], drafted: ['ok', '初稿を返した'], 'no-connection': ['prod', '結べなかった'], held: ['part', '出さずに保留'], failed: ['bad', '止まった'] };
+  const tag = ([c, t]) => `<span class="tag ${c}">${t}</span>`;
+  const bcUrl = (u) => (/^https:\/\/beautifulcontext\.com\/[\w\/-]*$/.test(u || '') ? u : '');
+  const linked = (text) => esc(text).replace(/https:\/\/beautifulcontext\.com\/[\w\/-]*/g, (u) => `<a href="${u}">ページ</a>`).replace(/\n/g, '　');
+  const num = (v) => Number(v) || 0;   // パソコンから来た数は、数にしてから出す
+  /* だれが書くか：ChatGPT と、その代わりの Claude。[色, 一言] と、わけ */
+  const WRITER = (w, s) => w.missing ? ['prod', '入っていない'] : !w.ok ? ['bad', 'ログインが要る'] : w.rest ? ['part', '休み']
+    : w.id === 'claude' && num(w.today) >= num(w.perDay) ? ['part', '今日の分は終わり'] : s.now === w.id ? ['ok', 'いまの書き手'] : ['prod', '控え'];
+  const writerWhy = (w) => [w.model, w.rest ? `${w.rest.why}（${hm(w.rest.until)} ごろにまた試す）` : !w.ok ? w.text : '', w.id === 'claude' && w.ok ? `当番で書いたのは今日 ${num(w.today)} 本（${num(w.perDay)} 本まで）` : ''].filter(Boolean).join('・');
+  const pipeParts = {
+    top(){
+      const [c, t, why] = pipeNow(), s = pipe ? pipe.state : {}, d = s.today || {}, r = s.rules || {}, miss = num(d.noConnection) + num(d.held) + num(d.failed);
+      const team = teamOf(), on = team.filter((e) => e.active).length, wait = s.next ? Math.max(0, Math.ceil(num(s.next.everyDays) - num(s.next.days))) : 0;
+      const notes = [
+        num(s.limits24h) ? `この 24 時間に、ChatGPT の利用枠に ${num(s.limits24h)} 回達しました。` : '',
+        s.update ? `新しい版を入れられませんでした（${when(s.update.at)}）：${s.update.why}` : ''
+      ].filter(Boolean);
+      return `<div class="pl-now ${c}"><i></i><div><b>${esc(t)}</b><span>${esc(why)}</span></div>
+          ${pipe ? (pausedSoon() ? '<button type="button" class="btn primary" data-pipe="resume">また始める</button>' : '<button type="button" class="btn" data-pipe="pause">止める</button>') : ''}</div>
+        ${notes.map((n) => `<p class="pl-note">${esc(n)}</p>`).join('')}
+        ${pipe ? `<div class="stats">
+          <div class="stat"><small>今日 出した</small><b>${num(d.published)}</b><small>${r.maxPerDay != null ? `一日 ${num(r.maxPerDay)} 本まで` : ''}</small></div>
+          <div class="stat"><small>今日 書けなかった</small><b>${miss}</b><small>結べない・保留・失敗</small></div>
+          <div class="stat"><small>書いている人</small><b>${on}</b><small>${team.length > on ? `${team.length - on} 人は休み` : '全員'}</small></div>
+          ${s.next ? `<div class="stat"><small>次に加わる人</small><b>${esc(s.next.name)}</b><small>${s.next.everyDays > 0 ? (wait ? `早くて ${wait} 日後` : 'まもなく') : '自動では増やさない'}</small></div>` : ''}
+        </div>
+        ${Array.isArray(s.writers) ? `<ul class="pl-list pl-writers">${s.writers.map((w) => `<li><div><b>${esc(w.name)}</b><span>${esc(writerWhy(w))}</span></div>${tag(WRITER(w, s))}</li>`).join('')}</ul>` : ''}
+        <div class="row-tools">
+          <button type="button" class="btn primary" data-pipe="now">いますぐ一本書かせる</button>
+          <button type="button" class="btn" data-pipe="update">新しい版を見に行かせる</button>
+          <button type="button" class="btn" data-pipe="restart">動かし直す</button>
+        </div>` : ''}`;
+    },
+    cmds(){
+      if (!pipeCmds.length) return '';
+      return `<h3 class="pl-h">指示</h3><ul class="pl-list">${pipeCmds.map((c) => `<li>
+        <div><b>${esc((KIND[c.kind] || (() => c.kind))(c.args || {}))}</b><span>${linked(c.message || (c.status === 'queued' ? '一分ほどで受け取ります' : ''))}</span></div>
+        <small>${esc(when(c.created_at))}</small>${tag(CMD[c.status] || ['prod', esc(c.status)])}
+        ${c.status === 'queued' || (c.status === 'running' && (c.kind === 'write' || c.kind === 'now')) ? `<button type="button" class="btn warn" data-pipe-cancel="${esc(c.id)}">取り消す</button>` : ''}</li>`).join('')}</ul>`;
+    },
+    recent(){
+      const list = pipe && Array.isArray(pipe.state.recent) ? pipe.state.recent : [];
+      return list.length ? `<h3 class="pl-h">最近の仕事</h3><ul class="pl-list">${list.map((j) => `<li>
+        <div><b>${esc([j.a, j.b].filter(Boolean).join(' × ') || '（組を選べなかった）')}</b><span>${esc(j.editor)}${j.by ? `（${esc(j.by)}）` : ''}${j.status !== 'published' && j.why ? `　${esc(j.why)}` : ''}</span></div>
+        <small>${esc(when(j.at))}</small>${tag(JOB[j.status] || ['prod', esc(j.status)])}${bcUrl(j.url) ? `<a class="btn" href="${bcUrl(j.url)}">ページ</a>` : ''}</li>`).join('')}</ul>` : '';
+    },
+    team(){
+      const t = teamOf();
+      return t.length ? `<h3 class="pl-h">AI 編集者</h3><p class="pl-sub">外すと、その人は書くのを休みます。書いたものは消えません。</p><div class="pl-team">${t.map((e) => `
+        <label class="toggle"><input type="checkbox" data-pipe-editor="${esc(e.id)}"${e.active ? ' checked' : ''}><span><b>${esc(e.name)}</b>${esc(e.how)}・${+e.count || 0}本</span></label>`).join('')}</div>` : '';
+    },
+    log(){
+      const s = pipe ? pipe.state : {}, lines = Array.isArray(s.log) ? s.log : [];
+      return lines.length ? `<details class="pl-log"><summary>プログラムの記録（最後の ${lines.length} 行）</summary><pre>${esc(lines.join('\n'))}</pre></details>
+        <p class="pl-sub">${esc(pipe.label)}　版 ${esc(s.version)}（${esc(when(s.versionAt))}）　${esc(when(s.startedAt))} から動いている　最後の知らせ ${esc(ago(pipe.at))}</p>` : '';
+    }
+  };
+  const pl = (k) => `<div data-pl="${k}">${pipeParts[k]()}</div>`;
+  function pipePanel(){
+    const where = needOp('パソコンの様子') || (pipeState === 'loading' ? 'パソコンの様子を読んでいます…' : pipeState === 'error' ? 'パソコンの様子を読めませんでした。' : '');
+    const r = (pipe && pipe.state.rules) || {};
+    const opts = teamOf().map((e) => `<option value="${esc(e.id)}">${esc(e.name)}（${esc(e.how)}）</option>`).join('');
+    const hours = (from, to, cur) => Array.from({ length: to - from + 1 }, (_, i) => from + i).map((n) => `<option value="${n}"${n === cur ? ' selected' : ''}>${n}時</option>`).join('');
+    return `<section class="panel">${head('AI 編集者のパソコン', 'AI の書き手',
+      '先生のパソコンで動いているプログラムの様子です。一分ごとに知らせが届き、ここからの指示も一分ほどで届きます。' + (where ? '<br>' + esc(where) : ''))}
+      <div class="body">${pipeState !== 'ok' ? '' : pl('top') + (pipe ? `
+        <form data-pipe-write class="pl-form"><h3 class="pl-h">この組を書かせる</h3>
+          <div class="grid2">
+            <div class="field"><label for="plA">一つ目</label><input id="plA" name="a" required maxlength="120" placeholder="例：細野晴臣"></div>
+            <div class="field"><label for="plB">二つ目（空なら AI が探す）</label><input id="plB" name="b" maxlength="120" placeholder="例：銀河鉄道の夜"></div>
+            <div class="field"><label for="plN">メモ（なくてもよい）</label><input id="plN" name="note" maxlength="400"></div>
+            <div class="field"><label for="plE">書く人</label><select id="plE" name="editor"><option value="">次の当番</option>${opts}</select></div>
+          </div>
+          <button type="submit" class="btn primary">書かせる</button>　<small>機械の確かめに通ると、そのまま BC に出ます。</small>
+        </form>` + pl('cmds') + pl('recent') + pl('team') + `
+        <form data-pipe-limit class="pl-form"><h3 class="pl-h">本数と時間</h3>
+          <div class="pl-rules">
+            <div class="field"><label for="plM">一日の本数</label><input id="plM" name="maxPerDay" type="number" min="0" max="60" required value="${esc(r.maxPerDay)}"></div>
+            <div class="field"><label for="plG">間隔（分）</label><input id="plG" name="everyMinutes" type="number" min="15" max="1440" required value="${esc(r.everyMinutes)}"></div>
+            <div class="field"><label for="plF">はじめ</label><select id="plF" name="fromHour">${hours(0, 23, r.fromHour)}</select></div>
+            <div class="field"><label for="plT">おわり</label><select id="plT" name="toHour">${hours(1, 24, r.toHour)}</select></div>
+            <div class="field"><label for="plC">うち Claude（本）</label><input id="plC" name="claudePerDay" type="number" min="0" max="60" required value="${esc(r.claudePerDay)}"></div>
+          </div>
+          <button type="submit" class="btn">変える</button>
+        </form>` + pl('log') : '')}</div></section>`;
+  }
+  async function loadPipe(){
+    const first = pipeState !== 'ok', had = !!pipe, size = teamOf().length;
+    try {
+      await B.ready();
+      if (!B.isOperator()){ pipe = null; pipeCmds = []; pipeState = 'no'; }
+      else { [pipe, pipeCmds] = await Promise.all([B.pipe.status(), B.pipe.commands()]); pipeState = 'ok'; }
+    } catch (e) { if (first) pipeState = 'error'; else return; }       // 一度読めていれば、今のままにして次を待つ
+    if (tabId() !== 'pipe') return;
+    if (first || had !== !!pipe || (!size && teamOf().length)){ draw(); return; }
+    main.querySelectorAll('[data-pl]').forEach((box) => {
+      const open = box.querySelector('details[open]'), html = pipeParts[box.dataset.pl]();
+      if (box.contains(document.activeElement) && document.activeElement.matches('input')) return;
+      if (box._html === html) return;
+      const top = open ? open.querySelector('pre').scrollTop : 0;
+      box._html = html; box.innerHTML = html;
+      const d = box.querySelector('details');
+      if (open && d){ d.open = true; d.querySelector('pre').scrollTop = top; }
+    });
+  }
+  const order = (kind, args, btn) => {
+    if (btn) btn.disabled = true;
+    return B.pipe.send(kind, args).then(() => { toast('指示を送りました。一分ほどで届きます'); return loadPipe().then(() => true); })
+      .catch((err) => { toast(B.message(err)); return false; })
+      .then((ok) => { if (btn) btn.disabled = false; return ok; });
+  };
 
   /* ---------- 広告枠 ---------- */
   function ads(){
@@ -462,7 +613,7 @@
   }
 
   /* ---------- 描く ---------- */
-  const PANELS = { contexts, comments: commentsPanel, reports: reportsPanel, editors: editorsPanel, ads, authors, custom, data, features };
+  const PANELS = { contexts, comments: commentsPanel, reports: reportsPanel, editors: editorsPanel, pipe: pipePanel, ads, authors, custom, data, features };
   function draw(keepFocus){
     const f = keepFocus && document.activeElement && document.activeElement.matches('[data-query]');
     const pos = f ? document.activeElement.selectionStart : 0;
@@ -471,7 +622,8 @@
     main.innerHTML = PANELS[tabId()]();
     if (f){ const q = main.querySelector('[data-query]'); q.focus(); q.setSelectionRange(pos, pos); }
   }
-  window.addEventListener('hashchange', () => { draw(); window.scrollTo(0, 0); });
+  window.addEventListener('hashchange', () => { draw(); window.scrollTo(0, 0); if (B && tabId() === 'pipe') loadPipe(); });
+  if (B) setInterval(() => { if (tabId() === 'pipe' && document.visibilityState === 'visible' && remoteState === 'ok') loadPipe(); }, 10000);
   window.addEventListener('storage', (ev) => { if (ev.key === S.KEY) draw(); });
 
   /* ---------- つながり一覧（Excel で開ける CSV） ----------
@@ -535,6 +687,8 @@
     } else if (t.matches('[data-note]') && row){
       S.setStatus(row.dataset.id, 'hidden', t.value);
       toast('メモを保存しました');
+    } else if (t.matches('[data-pipe-editor]') && B){
+      order('editor', { id: t.dataset.pipeEditor, active: t.checked }, t);
     } else if (t.matches('[data-author-status]')){
       const name = t.closest('[data-author]').dataset.author;
       S.setAuthorStatus(name, t.value);
@@ -587,6 +741,16 @@
       B.moderate(rc.dataset.cmRemote, ok ? 'approved' : 'hidden')
         .then(() => { toast(ok ? 'コメントを表示しました' : '表示しないことにしました'); return loadRemote(); })
         .catch((err) => { toast(B.message(err)); t.disabled = false; });
+      return;
+    }
+    if (B && t.matches('[data-pipe]')){
+      const k = t.dataset.pipe;
+      if (k === 'restart' && !confirm('先生のパソコンのプログラムを動かし直します。書いている途中なら、書き終えてからになります。')) return;
+      order(k, {}, t); return;
+    }
+    if (B && t.matches('[data-pipe-cancel]')){
+      t.disabled = true;
+      B.pipe.cancel(t.dataset.pipeCancel).then(() => toast('取り消しました'), (err) => toast(B.message(err))).then(loadPipe);
       return;
     }
     const rp = t.closest('[data-rp]');
@@ -658,6 +822,20 @@
         .catch((err) => { toast(B.message(err)); btn.disabled = false; });
       return;
     }
+    if (ev.target.matches('[data-pipe-write],[data-pipe-limit]') && B){
+      ev.preventDefault();
+      const f = ev.target, v = (n) => f.elements[n].value.trim(), btn = f.querySelector('[type=submit]');
+      if (f.matches('[data-pipe-write]')){
+        const args = { a: v('a') };
+        ['b', 'note', 'editor'].forEach((n) => { if (v(n)) args[n] = v(n); });
+        order('write', args, btn).then((ok) => { if (ok) f.elements.a.value = f.elements.b.value = f.elements.note.value = ''; });
+        return;
+      }
+      const args = Object.fromEntries(['maxPerDay', 'everyMinutes', 'fromHour', 'toHour', 'claudePerDay'].map((n) => [n, parseInt(v(n), 10)]));
+      if (args.fromHour >= args.toHour){ toast('おわりは、はじめより後の時刻にしてください'); return; }
+      order('limit', args, btn);
+      return;
+    }
     if (!ev.target.matches('[data-custom]')) return;
     ev.preventDefault();
     const f = ev.target;
@@ -690,5 +868,5 @@
   }
 
   draw();
-  if (B){ loadRemote(); loadReports(); loadPeople(); }
+  if (B){ loadRemote(); loadReports(); loadPeople(); if (tabId() === 'pipe') loadPipe(); }
 })();

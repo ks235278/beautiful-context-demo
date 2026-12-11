@@ -127,7 +127,7 @@ begin
    where c.id = id2 and c.status = 'queued' and c.attempts = 0 and c.started_at is null and c.message = 'ChatGPT の利用枠';
   if n <> 1 then raise exception 'BC_TEST_NG 17b：待ちに戻っていない'; end if;
   select count(*) into n from public.notifications x
-   where x.user_id = ed and x.kind = 'system' and x.link = 'editor.html?req=' || id1 and x.title = 'GPT の初稿ができました';
+   where x.user_id = ed and x.kind = 'system' and x.link = 'editor.html?req=' || id1 and x.title like '%初稿ができました';
   if n <> 1 then raise exception 'BC_TEST_NG 17c：お知らせが無い'; end if; ok := ok + 1;
 
   -- 18. 60 分止まった依頼は、次の pipe_claim で待ちに戻ってまた受け取られる。3 回目で failed
