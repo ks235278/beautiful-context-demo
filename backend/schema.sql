@@ -2758,7 +2758,7 @@ grant update (hidden) on public.editor_notes to authenticated;   -- 運営者だ
 grant all on public.editor_notes to service_role;
 
 -- @migration 18_pipe_control
--- （2026-12-11 に書いた。まだ流していない）
+-- （dev に適用済み 2026-12-11）
 --
 -- 先生のパソコンで動く gpt-pipe と、運営が BC の上で直接やりとりする道（CTO 2026-12-11）。
 -- これまでは、様子を見るのも設定を変えるのも、先生に頼むか、そのパソコンの Claude に頼むしかなかった。
@@ -2949,7 +2949,7 @@ grant execute on function public.pipe_command_done(text, uuid, boolean, text) to
 -- 4. Database → Advisors（Security / Performance）で警告が無いことを確かめる
 
 -- @migration 19_human_writers
--- （2026-12-11 に書いた。まだ流していない）
+-- （dev に適用済み 2026-12-11）
 --
 -- 人の編集者（先生・CTO を含む）が、自分で AI に初稿を頼み、自分の名前で公開するための直し。表は増やさない。
 --   1. 書き手の名前：運営者が、自分の編集者として書いたものも、その編集者の名前にする。
