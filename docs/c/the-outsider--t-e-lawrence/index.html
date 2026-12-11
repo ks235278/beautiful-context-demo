@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=212">
-<link rel="preload" as="script" href="js/app.js?v=212">
-<link rel="manifest" href="manifest.webmanifest?v=212">
+<link rel="preload" as="script" href="js/seed.js?v=213">
+<link rel="preload" as="script" href="js/app.js?v=213">
+<link rel="manifest" href="manifest.webmanifest?v=213">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=212"></script>
-<link rel="stylesheet" href="app.css?v=212">
+<script src="js/theme.js?v=213"></script>
+<link rel="stylesheet" href="app.css?v=213">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=212">
-<link rel="stylesheet" href="fade.css?v=212">
+<link rel="stylesheet" href="ux.css?v=213">
+<link rel="stylesheet" href="fade.css?v=213">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=212">
+<link rel="stylesheet" href="ink.css?v=213">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -382,6 +382,18 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
+          <a class="seg" href="c/john-galsworthy--lumumba/">
+            
+            <small>［コンラッド経由］　ハブ</small>
+            <b><span class="seg-copy">豪州の船上で出会う百年後、映画へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lumumba/?c=john-galsworthy--lumumba">
+            <span class="st-img"><img src="img/works/lumumba.jpg" alt="ラウル・ペック『ルムンバの叫び』" data-k="lumumba" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2000年</small>
+              <b>ラウル・ペック『ルムンバの叫び』</b><span>コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
           <a class="seg" href="c/john-galsworthy--joseph-conrad/">
             
             <small>［トレンズ号の航海士］　事実</small>
@@ -390,18 +402,6 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1857年</small>
               <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
-            
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"英雄は、名前を捨てて兵卒に。","alternativeHeadline":"名前を捨てた英雄","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Person","name":"T・E・ロレンス","description":"第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:45:00.000Z","dateModified":"2026-11-28T08:45:00.000Z","inLanguage":"ja","articleBody":"「アラビアのロレンス」と呼ばれた英雄は、戦後、名前を変えて一兵卒として軍に入り直した。コリン・ウィルソンは『アウトサイダー』でそのロレンスを論じている。T・E・ロレンスは第一次世界大戦でアラブの反乱に加わり、その体験を『知恵の七柱』に書いた。名声を得たのち、1922年にジョン・ヒューム・ロスの名で空軍に入り、正体が知られると、今度はT・E・ショーの名で陸軍の戦車部隊に入った。1927年には正式にショーと改名している。ウィルソンは第4章「自己を制御する試み」で、『知恵の七柱』を手がかりに、ロレンスをゴッホやニジンスキーと並べた。英雄の名を自ら手放した男の振る舞いは、この本の主題にそのまま重なる。","url":"https://beautifulcontext.com/c/the-outsider--t-e-lawrence/","citation":[{"@type":"CreativeWork","name":"Works discussed in Colin Wilson’s The Outsider","url":"https://murrayewing.co.uk/outsider/index.php","publisher":{"@type":"Organization","name":"Murray Ewing"}},{"@type":"CreativeWork","name":"T. E. Lawrence","url":"https://en.wikipedia.org/wiki/T._E._Lawrence","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
-<script src="js/config.js?v=212"></script>
-<script src="js/seed.js?v=212"></script>
-<script src="js/sources.js?v=212"></script>
-<script src="js/backend.js?v=212"></script>
-<script src="js/store.js?v=212"></script>
-<script src="js/social.js?v=212"></script>
-<script src="js/render.js?v=212"></script>
-<script src="js/login.js?v=212"></script>
-<script src="js/login-page.js?v=212"></script>
-<script src="js/report.js?v=212"></script>
-<script src="js/my-page.js?v=212"></script>
-<script src="js/transition.js?v=212"></script>
-<script src="js/app.js?v=212"></script>
+<script src="js/config.js?v=213"></script>
+<script src="js/seed.js?v=213"></script>
+<script src="js/sources.js?v=213"></script>
+<script src="js/backend.js?v=213"></script>
+<script src="js/store.js?v=213"></script>
+<script src="js/social.js?v=213"></script>
+<script src="js/render.js?v=213"></script>
+<script src="js/login.js?v=213"></script>
+<script src="js/login-page.js?v=213"></script>
+<script src="js/report.js?v=213"></script>
+<script src="js/my-page.js?v=213"></script>
+<script src="js/transition.js?v=213"></script>
+<script src="js/app.js?v=213"></script>
 </body>
 </html>
