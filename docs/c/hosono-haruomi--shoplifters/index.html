@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=214">
-<link rel="preload" as="script" href="js/app.js?v=214">
-<link rel="manifest" href="manifest.webmanifest?v=214">
+<link rel="preload" as="script" href="js/seed.js?v=215">
+<link rel="preload" as="script" href="js/app.js?v=215">
+<link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=214"></script>
-<link rel="stylesheet" href="app.css?v=214">
+<script src="js/theme.js?v=215"></script>
+<link rel="stylesheet" href="app.css?v=215">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=214">
-<link rel="stylesheet" href="fade.css?v=214">
+<link rel="stylesheet" href="ux.css?v=215">
+<link rel="stylesheet" href="fade.css?v=215">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=214">
+<link rel="stylesheet" href="ink.css?v=215">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="細野晴臣の作品ページへ"><div class="art"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="是枝裕和『万引き家族』の作品ページへ"><div class="art"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：細野晴臣">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="細野晴臣の作品ページへ"><div class="art"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="是枝裕和『万引き家族』の作品ページへ"><div class="art"><img src="img/works/shoplifters.jpg" alt="是枝裕和『万引き家族』" data-k="shoplifters" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：是枝裕和『万引き家族』">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/nobody-knows--shoplifters/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>社会の外側で、子どもたちは暮らした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/nobody-knows.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>万引き家族の音楽は、細野晴臣だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rms-titanic--hosono-haruomi/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>沈没船の記憶は、孫の音楽へ渡った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/titanic-1997--rms-titanic/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>冒頭の沈没船は、海の底で撮った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-masabumi--titanic-1997/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>映画が呼び戻した、生存者の手紙。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/titanic-1997.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/rms-titanic--hosono-haruomi/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>沈没船の記憶は、孫の音楽へ渡った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>万引き家族の音楽は、細野晴臣だった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/hosono-masabumi--hosono-haruomi/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>祖父の便箋が、家の名を晴らした。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-haruomi--yellow-magic-orchestra/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>始まりは、一曲のカバー計画。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/yellow-magic-orchestra--merry-christmas-mr-lawrence/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>YMOの坂本龍一が、収容所の大尉になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yellow-magic-orchestra.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-masabumi--hosono-haruomi/" aria-label="祖父の便箋が、家の名を晴らした。：細野正文 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［祖父の手紙］</span><i class="rt">約30秒</i></small><b>祖父の便箋が、家の名を晴らした。</b><em>細野正文 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/shoplifters--hosono-masabumi/" aria-label="映画に流れる音楽、祖父はタイタニックに。：是枝裕和『万引き家族』 ＋ 細野正文"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［音楽と血縁］</span><i class="rt">約25秒</i></small><b>映画に流れる音楽、祖父はタイタニックに。</b><em>是枝裕和『万引き家族』 ＋ <span class="nb">細野正文</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/hosono-haruomi--night-on-the-galactic-railroad/" aria-label="生還者の孫が、銀河鉄道に音をつけた。：細野晴臣 ＋ 宮沢賢治『銀河鉄道の夜』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［運命の映画音楽］</span><i class="rt">約30秒</i></small><b>生還者の孫が、銀河鉄道に音をつけた。</b><em>細野晴臣 ＋ <span class="nb">宮沢賢治『銀河鉄道の夜』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/rms-titanic--hosono-haruomi/" aria-label="沈没船の記憶は、孫の音楽へ渡った。：タイタニック号 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rms-titanic.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［生還者の孫］</span><i class="rt">約35秒</i></small><b>沈没船の記憶は、孫の音楽へ渡った。</b><em>タイタニック号 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/hosono-masabumi--hosono-haruomi/" aria-label="祖父の便箋が、家の名を晴らした。：細野正文 ＋ 細野晴臣"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［祖父の手紙］</span><i class="rt">約30秒</i></small><b>祖父の便箋が、家の名を晴らした。</b><em>細野正文 ＋ <span class="nb">細野晴臣</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,82 +266,10 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-haruomi">
-            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>船・1912年</small>
-              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/titanic-1997--rms-titanic/">
-            
-            <small>［本物の船を撮る］　事実</small>
-            <b><span class="seg-copy">冒頭の沈没船は、海の底で撮った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--rms-titanic">
-            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1997年</small>
-              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/hosono-masabumi--titanic-1997/">
-            
-            <small>［生還の再注目］　事実</small>
-            <b><span class="seg-copy">映画が呼び戻した、生存者の手紙。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--titanic-1997">
+          <a class="fstop" href="w/hosono-masabumi/?c=hosono-masabumi--hosono-haruomi">
             <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1870年</small>
               <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rms-titanic--hosono-masabumi/">
-            
-            <small>［遭難手記の航路］　事実</small>
-            <b><span class="seg-copy">沈む船から届いた便箋の記録</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--hosono-masabumi">
-            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>船・1912年</small>
-              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rms-titanic--encyclopedia-titanica/">
-            
-            <small>［全員にページを］　事実</small>
-            <b><span class="seg-copy">乗っていた全員に、一人一ページ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/encyclopedia-titanica/?c=rms-titanic--encyclopedia-titanica">
-            <span class="st-img"><img src="img/works/encyclopedia-titanica.jpg" alt="エンサイクロペディア・タイタニカ" data-k="encyclopedia-titanica" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ウェブサイト・1996年</small>
-              <b>エンサイクロペディア・タイタニカ</b><span>タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/encyclopedia-titanica--hosono-masabumi/">
-            
-            <small>［二等船室の日本人］　事実</small>
-            <b><span class="seg-copy">名簿のなかに、日本人が一人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-masabumi/?c=encyclopedia-titanica--hosono-masabumi">
-            <span class="st-img"><img src="img/works/hosono-masabumi.jpg" alt="細野正文" data-k="hosono-masabumi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1870年</small>
-              <b>細野正文</b><span>タイタニック号に乗っていた日本人。ロシアの鉄道を視察した帰りに二等船室で乗り合わせ、10号ボートで生還した。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/hosono-masabumi--hosono-haruomi/">
-            
-            <small>［祖父の手紙］　事実</small>
-            <b><span class="seg-copy">祖父の便箋が、家の名を晴らした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/hosono-haruomi/?c=hosono-masabumi--hosono-haruomi">
-            <span class="st-img"><img src="img/works/hosono-haruomi.jpg" alt="細野晴臣" data-k="hosono-haruomi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>細野晴臣</b><span>はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -403,6 +331,78 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1950年</small>
               <b>ピーター・ガブリエル</b><span>ジェネシスのボーカルを経てソロへ。「スレッジハンマー」のほか、世界の音楽を紹介するレーベル「リアル・ワールド」と音楽祭 WOMAD を立ち上げた。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/youssou-ndour--peter-gabriel/">
+            
+            <small>［「イン・ユア・アイズ」］　事実</small>
+            <b><span class="seg-copy">セネガルの声が、英国の曲の最後を歌う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/youssou-ndour/?c=youssou-ndour--peter-gabriel">
+            <span class="st-img"><img src="img/works/youssou-ndour.jpg" alt="ユッスー・ンドゥール" data-k="youssou-ndour" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1959年</small>
+              <b>ユッスー・ンドゥール</b><span>セネガルの歌手。ンバラと呼ばれる音楽を世界に広めた。ピーター・ガブリエルとの共演でも知られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/">
+            
+            <small>［小説から映画へ］　事実</small>
+            <b><span class="seg-copy">捕虜の記憶が、一つの映画になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-seed-and-the-sower/?c=merry-christmas-mr-lawrence--the-seed-and-the-sower">
+            <span class="st-img"><img src="img/works/the-seed-and-the-sower.jpg" alt="ヴァン・デル・ポスト『影の獄にて』" data-k="the-seed-and-the-sower" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1963年</small>
+              <b>ヴァン・デル・ポスト『影の獄にて』</b><span>ジャワの日本軍捕虜収容所での体験をもとにした物語。映画『戦場のメリークリスマス』の原作。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/hosono-haruomi--happy-end/">
+            
+            <small>［日本語のロック］　作者と作品</small>
+            <b><span class="seg-copy">ロックを、日本語で歌った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=hosono-haruomi--happy-end">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/happy-end--matsuda-seiko/">
+            
+            <small>［ガラスの林檎］　事実</small>
+            <b><span class="seg-copy">アイドルの名曲を、元バンド仲間が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/matsuda-seiko/?c=happy-end--matsuda-seiko">
+            <span class="st-img"><img src="img/works/matsuda-seiko.jpg" alt="松田聖子" data-k="matsuda-seiko" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1962年</small>
+              <b>松田聖子</b><span>1980年に歌手デビュー。「青い珊瑚礁」などのヒットで、80年代を代表するアイドルとなった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/matsuda-seiko--the-wind-rises/">
+            
+            <small>［もう一つの風立ちぬ］　ハブ</small>
+            <b><span class="seg-copy">聖子とジブリが、同じ小説の題を借りた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=matsuda-seiko--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-wind-rises--thomas-mann/">
+            
+            <small>［カストルプの橋］　ハブ</small>
+            <b><span class="seg-copy">マンの主人公が、ジブリ映画に現れる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=the-wind-rises--thomas-mann">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"万引き家族の音楽は、細野晴臣だった。","alternativeHeadline":"家族の音","about":[{"@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},{"@type":"Movie","name":"万引き家族","description":"万引きで暮らしを補う一家と、彼らに拾われた少女を描いた映画。2018年のカンヌ国際映画祭でパルム・ドールを受けた。","creator":{"@type":"Person","name":"是枝裕和監督"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:47:00.000Z","dateModified":"2026-11-28T10:47:00.000Z","inLanguage":"ja","articleBody":"2018年にカンヌ国際映画祭でパルム・ドールを受けた是枝裕和監督の『万引き家族』。その音楽を手がけたのは細野晴臣だった。映画は、東京の下町で、年金と万引きで暮らしをつなぐ家族を描く。細野の音楽は日本アカデミー賞の最優秀音楽賞を受けた。はっぴいえんど、YMOを経た細野は、1985年のアニメ映画『銀河鉄道の夜』をはじめ、映画の音楽も数多く書いてきた。","url":"https://beautifulcontext.com/c/hosono-haruomi--shoplifters/","citation":[{"@type":"CreativeWork","name":"万引き家族","url":"https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BC%95%E3%81%8D%E5%AE%B6%E6%97%8F","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"細野晴臣","url":"https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/hosono-haruomi.jpg"}</script>
 
-<script src="js/config.js?v=214"></script>
-<script src="js/seed.js?v=214"></script>
-<script src="js/sources.js?v=214"></script>
-<script src="js/backend.js?v=214"></script>
-<script src="js/store.js?v=214"></script>
-<script src="js/social.js?v=214"></script>
-<script src="js/render.js?v=214"></script>
-<script src="js/login.js?v=214"></script>
-<script src="js/login-page.js?v=214"></script>
-<script src="js/report.js?v=214"></script>
-<script src="js/my-page.js?v=214"></script>
-<script src="js/transition.js?v=214"></script>
-<script src="js/app.js?v=214"></script>
+<script src="js/config.js?v=215"></script>
+<script src="js/seed.js?v=215"></script>
+<script src="js/sources.js?v=215"></script>
+<script src="js/backend.js?v=215"></script>
+<script src="js/store.js?v=215"></script>
+<script src="js/social.js?v=215"></script>
+<script src="js/render.js?v=215"></script>
+<script src="js/login.js?v=215"></script>
+<script src="js/login-page.js?v=215"></script>
+<script src="js/report.js?v=215"></script>
+<script src="js/my-page.js?v=215"></script>
+<script src="js/transition.js?v=215"></script>
+<script src="js/app.js?v=215"></script>
 </body>
 </html>

@@ -5760,5 +5760,31 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/film/4521e625-fa51-53ac-bb71-a5ffadbaf353/lumumba",
    "primary": true
   }
+ ],
+ "shoplifters--hosono-masabumi": [
+  {
+   "title": "是枝裕和監督 最新作『万引き家族』公式サイト（音楽）",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/staff/hosono.html",
+   "primary": true
+  },
+  {
+   "title": "ABOUT THE MOVIE",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/about.html",
+   "primary": true
+  },
+  {
+   "title": "「YMO」は時代の感性が一時的に追いついて生まれた　音楽の達人“秘話”・細野晴臣（3）",
+   "site": "おとなの週末Web／ライブドアニュース",
+   "url": "https://news.livedoor.com/article/detail/21355677/",
+   "primary": false
+  },
+  {
+   "title": "タイタニック号に乗った唯一の日本人は新潟県上越市出身だった！ 孫はYMOの細野晴臣さん",
+   "site": "にいがた経済新聞",
+   "url": "https://www.niikei.jp/725340/",
+   "primary": false
+  }
  ]
 };
