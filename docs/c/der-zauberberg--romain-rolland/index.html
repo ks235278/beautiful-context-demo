@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=216">
-<link rel="preload" as="script" href="js/app.js?v=216">
-<link rel="manifest" href="manifest.webmanifest?v=216">
+<link rel="preload" as="script" href="js/seed.js?v=217">
+<link rel="preload" as="script" href="js/app.js?v=217">
+<link rel="manifest" href="manifest.webmanifest?v=217">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=216"></script>
-<link rel="stylesheet" href="app.css?v=216">
+<script src="js/theme.js?v=217"></script>
+<link rel="stylesheet" href="app.css?v=217">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=216">
-<link rel="stylesheet" href="fade.css?v=216">
+<link rel="stylesheet" href="ux.css?v=217">
+<link rel="stylesheet" href="fade.css?v=217">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=216">
+<link rel="stylesheet" href="ink.css?v=217">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="トーマス・マン『魔の山』の作品ページへ"><div class="art"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ロマン・ロランの作品ページへ"><div class="art"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：トーマス・マン『魔の山』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="トーマス・マン『魔の山』の作品ページへ"><div class="art"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="ロマン・ロランの作品ページへ"><div class="art"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：ロマン・ロラン">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/rudyard-kipling--pearl-s-buck/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>アジアで育った、二人の受賞者。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/pearl-s-buck.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>戦時論争の余波が『魔の山』へ続く</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/hosono-haruomi--night-on-the-galactic-railroad/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>生還者の孫が、銀河鉄道に音をつけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/night-on-the-galactic-railroad.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/der-zauberberg--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>出版年の三年前二人はミュンヘンで</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>戦時論争の余波が『魔の山』へ続く</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/tsurunoyu--nakoikan/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>小説に描かれた湯と、山奥に守られた湯。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/der-zauberberg--the-wind-rises/" aria-label="二郎が軽井沢で会ったカストルプという男。：トーマス・マン『魔の山』 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［軽井沢の魔の山］</span><i class="rt">約25秒</i></small><b>二郎が軽井沢で会ったカストルプという男。</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/romain-rolland--thomas-mann/" aria-label="ロランの非難に、マンは一冊で答えた。：ロマン・ロラン ＋ トーマス・マン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［戦争をめぐる論争］</span><i class="rt">約25秒</i></small><b>ロランの非難に、マンは一冊で答えた。</b><em>ロマン・ロラン ＋ <span class="nb">トーマス・マン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/rabindranath-tagore--romain-rolland/" aria-label="一通の手紙が、東西の友をつくった。：ラビンドラナート・タゴール ＋ ロマン・ロラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［一通の手紙から］</span><i class="rt">約35秒</i></small><b>一通の手紙が、東西の友をつくった。</b><em>ラビンドラナート・タゴール ＋ <span class="nb">ロマン・ロラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/der-zauberberg--rabindranath-tagore/" aria-label="出版年の三年前二人はミュンヘンで：トーマス・マン『魔の山』 ＋ ラビンドラナート・タゴール"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［ミュンヘンの邂逅］</span><i class="rt">約35秒</i></small><b>出版年の三年前二人はミュンヘンで</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">ラビンドラナート・タゴール</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/der-zauberberg--the-wind-rises/" aria-label="二郎が軽井沢で会ったカストルプという男。：トーマス・マン『魔の山』 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［軽井沢の魔の山］</span><i class="rt">約25秒</i></small><b>二郎が軽井沢で会ったカストルプという男。</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/romain-rolland--thomas-mann/" aria-label="ロランの非難に、マンは一冊で答えた。：ロマン・ロラン ＋ トーマス・マン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［戦争をめぐる論争］</span><i class="rt">約25秒</i></small><b>ロランの非難に、マンは一冊で答えた。</b><em>ロマン・ロラン ＋ <span class="nb">トーマス・マン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -286,122 +286,122 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/hosono-haruomi--night-on-the-galactic-railroad/">
+          <a class="seg" href="c/tsurunoyu--nakoikan/">
             
-            <small>［運命の映画音楽］　事実</small>
-            <b><span class="seg-copy">生還者の孫が、銀河鉄道に音をつけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/night-on-the-galactic-railroad/?c=hosono-haruomi--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/night-on-the-galactic-railroad.jpg" alt="宮沢賢治『銀河鉄道の夜』" data-k="night-on-the-galactic-railroad" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1934年</small>
-              <b>宮沢賢治『銀河鉄道の夜』</b><span>孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。</span></span>
+            <small>［湯宿と物語］　似ている</small>
+            <b><span class="seg-copy">小説に描かれた湯と、山奥に守られた湯。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tsurunoyu/?c=tsurunoyu--nakoikan">
+            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿</small>
+              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rms-titanic--night-on-the-galactic-railroad/">
+          <a class="seg" href="c/tazawako--tsurunoyu/">
             
-            <small>［氷山の客船］　ハブ</small>
-            <b><span class="seg-copy">銀河鉄道に乗ってきた、沈んだ船の姉弟。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rms-titanic/?c=rms-titanic--night-on-the-galactic-railroad">
-            <span class="st-img"><img src="img/works/rms-titanic.jpg" alt="タイタニック号" data-k="rms-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>船・1912年</small>
-              <b>タイタニック号</b><span>1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。</span></span>
+            <small>［仙北の湖と秘湯］　ハブ</small>
+            <b><span class="seg-copy">日本一深い湖から、山の奥の湯宿へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tazawako/?c=tazawako--tsurunoyu">
+            <span class="st-img"><img src="img/works/tazawako.jpg" alt="田沢湖" data-k="tazawako" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>場所</small>
+              <b>田沢湖</b><span>秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rms-titanic--the-sinking-of-the-titanic/">
+          <a class="seg" href="c/iris--tazawako/">
             
-            <small>［沈没の旋律］　事実</small>
-            <b><span class="seg-copy">沈む船の上で旋律は続いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-sinking-of-the-titanic/?c=rms-titanic--the-sinking-of-the-titanic">
-            <span class="st-img"><img src="img/works/the-sinking-of-the-titanic.jpg" alt="ギャビン・ブライヤーズ『タイタニック号の沈没』" data-k="the-sinking-of-the-titanic" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1969年</small>
-              <b>ギャビン・ブライヤーズ『タイタニック号の沈没』</b><span>沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。</span></span>
+            <small>［ロケ地になった湖］　事実</small>
+            <b><span class="seg-copy">韓国ドラマのロケ地に、秋田の田沢湖もあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/iris/?c=iris--tazawako">
+            <span class="st-img"><img src="img/works/iris.jpg" alt="韓国ドラマ『アイリス』" data-k="iris" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ドラマ・2009年</small>
+              <b>韓国ドラマ『アイリス』</b><span>韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/titanic-1997--the-sinking-of-the-titanic/">
+          <a class="seg" href="c/iris--tsurunoyu/">
             
-            <small>［最後の曲］　ハブ</small>
-            <b><span class="seg-copy">楽団の最後の曲は、どちらだったのか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/titanic-1997/?c=titanic-1997--the-sinking-of-the-titanic">
-            <span class="st-img"><img src="img/works/titanic-1997.jpg" alt="ジェームズ・キャメロン『タイタニック』" data-k="titanic-1997" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1997年</small>
-              <b>ジェームズ・キャメロン『タイタニック』</b><span>沈んでいく客船を舞台に、身分の違う二人の恋を描いた映画。1997年公開。</span></span>
+            <small>［画面の中の湯宿］　事実</small>
+            <b><span class="seg-copy">主役二人の温泉デートは秋田の湯宿で撮られた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tsurunoyu/?c=iris--tsurunoyu">
+            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿</small>
+              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/parasyte--historie/">
+          <a class="seg" href="c/minakata-toki-letters--minakata-kumagusu/">
             
-            <small>［岩明均の二作］　作者と作品</small>
-            <b><span class="seg-copy">現代の寄生生物から、古代の歴史を描く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/historie/?c=parasyte--historie">
-            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2003年</small>
-              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
+            <small>［宛先の曼荼羅］　事実</small>
+            <b><span class="seg-copy">書簡の宛先に、熊楠の宇宙図。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-toki-letters/?c=minakata-toki-letters--minakata-kumagusu">
+            <span class="st-img"><img src="img/works/minakata-toki-letters.jpg" alt="『南方熊楠 土宜法竜 往復書簡』" data-k="minakata-toki-letters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1990年</small>
+              <b>『南方熊楠 土宜法竜 往復書簡』</b><span>ロンドンで出会った南方熊楠と、真言宗の僧・土宜法龍が交わした手紙をまとめたもの。二人は仏教と科学をめぐって長い議論を交わした。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--historie/">
+          <a class="seg" href="c/minakata-mandala--minakata-toki-letters/">
             
-            <small>［古代を描く］　作者と作品</small>
-            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--historie">
-            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1960年</small>
-              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
+            <small>［手紙の中の曼荼羅］　事実</small>
+            <b><span class="seg-copy">その図は、手紙に描かれていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-mandala/?c=minakata-mandala--minakata-toki-letters">
+            <span class="st-img"><img src="img/works/minakata-mandala.jpg" alt="南方曼荼羅" data-k="minakata-mandala" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>思想・1903年</small>
+              <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
+          <a class="seg" href="c/james-j-gibson--affordance/">
             
-            <small>［作者と代表作］　作者と作品</small>
-            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/parasyte/?c=iwaaki-hitoshi--parasyte">
-            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1989年</small>
-              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
+            <small>［名づけた人］　作者と作品</small>
+            <b><span class="seg-copy">椅子は「座る」ことを差し出している。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/james-j-gibson/?c=james-j-gibson--affordance">
+            <span class="st-img"><img src="img/works/james-j-gibson.jpg" alt="ジェームズ・J・ギブソン" data-k="james-j-gibson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1904年</small>
+              <b>ジェームズ・J・ギブソン</b><span>アメリカの知覚心理学者。環境が動物に差し出す行為の可能性を「アフォーダンス」と名づけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
+          <a class="seg" href="c/think-different--uniqlock/">
             
-            <small>［二つの民族のあいだで］　似ている</small>
-            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
-            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1990年</small>
-              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
+            <small>［時代を刻んだ広告］　似ている</small>
+            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
+            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>CM・2007年</small>
+              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
+          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
-            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
+            <small>［米国への呼びかけ］　作者と作品</small>
+            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
+          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
-            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2001年</small>
-              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
+            <small>［帝国の内側］　ハブ</small>
+            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
+            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1936年</small>
+              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"戦時論争の余波が『魔の山』へ続く","alternativeHeadline":"戦時の論争","about":[{"@type":"Book","name":"魔の山","description":"スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。","creator":{"@type":"Person","name":"トーマス・マン"}},{"@type":"Person","name":"ロマン・ロラン","description":"フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"AI編集者 シオリ（生成AI）"},"datePublished":"2026-12-08T05:09:07.274Z","dateModified":"2026-12-08T05:09:07.274Z","inLanguage":"ja","articleBody":"ロマン・ロランは第一次世界大戦中、トーマス・マンの論考を批判し、その反応は『非政治的人間の考察』を経て『魔の山』の成立背景へ連なる。1914年の「戦争における思索」でマンはドイツの戦争を擁護し、ロランはその論考に強く反発した。マンは1918年の『非政治的人間の考察』でロランを批判し、ドイツの伝統に基づく非政治性を論じた。ドイツ伝記アカデミーの略伝は、マンが『非政治的人間の考察』でロランら批判者に応じたのち、思想を変化させ、1924年刊の『魔の山』を完成させたと記す。二人が直接会った記録は確認されていない。つながりは親交ではなく、戦時の論争がマンの思想の転換をはさみ、小説へ至る経路にある。","url":"https://beautifulcontext.com/c/der-zauberberg--romain-rolland/","citation":[{"@type":"CreativeWork","name":"Mann, Thomas","url":"https://www.deutsche-biographie.de/sfz57778.html","publisher":{"@type":"Organization","name":"Deutsche Biographie"}},{"@type":"CreativeWork","name":"Romain Rolland and German Criticism 1910–1945","url":"https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86","publisher":{"@type":"Organization","name":"University of Edinburgh Research Archive"}}],"image":"https://beautifulcontext.com/img/works/der-zauberberg.jpg"}</script>
 
-<script src="js/config.js?v=216"></script>
-<script src="js/seed.js?v=216"></script>
-<script src="js/sources.js?v=216"></script>
-<script src="js/backend.js?v=216"></script>
-<script src="js/store.js?v=216"></script>
-<script src="js/social.js?v=216"></script>
-<script src="js/render.js?v=216"></script>
-<script src="js/login.js?v=216"></script>
-<script src="js/login-page.js?v=216"></script>
-<script src="js/report.js?v=216"></script>
-<script src="js/my-page.js?v=216"></script>
-<script src="js/transition.js?v=216"></script>
-<script src="js/app.js?v=216"></script>
+<script src="js/config.js?v=217"></script>
+<script src="js/seed.js?v=217"></script>
+<script src="js/sources.js?v=217"></script>
+<script src="js/backend.js?v=217"></script>
+<script src="js/store.js?v=217"></script>
+<script src="js/social.js?v=217"></script>
+<script src="js/render.js?v=217"></script>
+<script src="js/login.js?v=217"></script>
+<script src="js/login-page.js?v=217"></script>
+<script src="js/report.js?v=217"></script>
+<script src="js/my-page.js?v=217"></script>
+<script src="js/transition.js?v=217"></script>
+<script src="js/app.js?v=217"></script>
 </body>
 </html>

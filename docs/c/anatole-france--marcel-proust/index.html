@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=216">
-<link rel="preload" as="script" href="js/app.js?v=216">
-<link rel="manifest" href="manifest.webmanifest?v=216">
+<link rel="preload" as="script" href="js/seed.js?v=217">
+<link rel="preload" as="script" href="js/app.js?v=217">
+<link rel="manifest" href="manifest.webmanifest?v=217">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=216"></script>
-<link rel="stylesheet" href="app.css?v=216">
+<script src="js/theme.js?v=217"></script>
+<link rel="stylesheet" href="app.css?v=217">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=216">
-<link rel="stylesheet" href="fade.css?v=216">
+<link rel="stylesheet" href="ux.css?v=217">
+<link rel="stylesheet" href="fade.css?v=217">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=216">
+<link rel="stylesheet" href="ink.css?v=217">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/henri-bergson--marcel-proust/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ベルクソンの結婚式に、若いプルーストがいた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>最初の本の序文は、アナトール・フランス。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anatole-france.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rabindranath-tagore--w-b-yeats/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>受賞作の序文は、イェイツが書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/tsurunoyu--nakoikan/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>小説に描かれた湯と、山奥に守られた湯。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/tazawako--tsurunoyu/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>日本一深い湖から、山の奥の湯宿へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tazawako.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/henri-bergson--marcel-proust/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ベルクソンの結婚式に、若いプルーストがいた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/henri-bergson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>最初の本の序文は、アナトール・フランス。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anatole-france.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/marcel-proust.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/rabindranath-tagore--w-b-yeats/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>受賞作の序文は、イェイツが書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>出版年の三年前二人はミュンヘンで</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/der-zauberberg--romain-rolland/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>戦時論争の余波が『魔の山』へ続く</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -270,6 +270,54 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1861年</small>
               <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--rabindranath-tagore/">
+            
+            <small>［ミュンヘンの邂逅］　ハブ</small>
+            <b><span class="seg-copy">出版年の三年前二人はミュンヘンで</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--rabindranath-tagore">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--romain-rolland/">
+            
+            <small>［戦時の論争］　ハブ</small>
+            <b><span class="seg-copy">戦時論争の余波が『魔の山』へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/romain-rolland/?c=der-zauberberg--romain-rolland">
+            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/thomas-mann--der-zauberberg/">
+            
+            <small>［名前の出なかった傑作］　事実</small>
+            <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/der-zauberberg--the-wind-rises/">
+            
+            <small>［軽井沢の魔の山］　ハブ</small>
+            <b><span class="seg-copy">二郎が軽井沢で会ったカストルプという男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-wind-rises/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2013年</small>
+              <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -355,54 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物・1904年</small>
               <b>ジェームズ・J・ギブソン</b><span>アメリカの知覚心理学者。環境が動物に差し出す行為の可能性を「アフォーダンス」と名づけた。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/think-different--uniqlock/">
-            
-            <small>［時代を刻んだ広告］　似ている</small>
-            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
-            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>CM・2007年</small>
-              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
-            
-            <small>［米国への呼びかけ］　作者と作品</small>
-            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
-            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1899年</small>
-              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
-            
-            <small>［帝国の内側］　ハブ</small>
-            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
-            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1936年</small>
-              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
-            
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"最初の本の序文は、アナトール・フランス。","alternativeHeadline":"最初の本の序文","about":[{"@type":"Person","name":"アナトール・フランス","description":"書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。"},{"@type":"Person","name":"マルセル・プルースト","description":"長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:43:00.000Z","dateModified":"2026-11-28T10:43:00.000Z","inLanguage":"ja","articleBody":"1896年、マルセル・プルーストは初めての本『楽しみと日々』を出した。序文を書いたのは、すでに名の知られた作家アナトール・フランスだった。散文詩と短い小説を集めたこの本は、のちの大長編からはまだ遠い、若い書き手の最初の一冊である。やがて書かれる『失われた時を求めて』には、語り手が憧れる作家ベルゴットが登場する。そのモデルはアナトール・フランスだと広く考えられている。フランスは1921年にノーベル文学賞を受けた。","url":"https://beautifulcontext.com/c/anatole-france--marcel-proust/","citation":[{"@type":"CreativeWork","name":"Les Plaisirs et les Jours","url":"https://fr.wikipedia.org/wiki/Les_Plaisirs_et_les_Jours","publisher":{"@type":"Organization","name":"Wikipedia（フランス語版）"}},{"@type":"CreativeWork","name":"Anatole France","url":"https://en.wikipedia.org/wiki/Anatole_France","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/anatole-france.jpg"}</script>
 
-<script src="js/config.js?v=216"></script>
-<script src="js/seed.js?v=216"></script>
-<script src="js/sources.js?v=216"></script>
-<script src="js/backend.js?v=216"></script>
-<script src="js/store.js?v=216"></script>
-<script src="js/social.js?v=216"></script>
-<script src="js/render.js?v=216"></script>
-<script src="js/login.js?v=216"></script>
-<script src="js/login-page.js?v=216"></script>
-<script src="js/report.js?v=216"></script>
-<script src="js/my-page.js?v=216"></script>
-<script src="js/transition.js?v=216"></script>
-<script src="js/app.js?v=216"></script>
+<script src="js/config.js?v=217"></script>
+<script src="js/seed.js?v=217"></script>
+<script src="js/sources.js?v=217"></script>
+<script src="js/backend.js?v=217"></script>
+<script src="js/store.js?v=217"></script>
+<script src="js/social.js?v=217"></script>
+<script src="js/render.js?v=217"></script>
+<script src="js/login.js?v=217"></script>
+<script src="js/login-page.js?v=217"></script>
+<script src="js/report.js?v=217"></script>
+<script src="js/my-page.js?v=217"></script>
+<script src="js/transition.js?v=217"></script>
+<script src="js/app.js?v=217"></script>
 </body>
 </html>

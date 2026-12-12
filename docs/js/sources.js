@@ -5806,5 +5806,19 @@ window.BC_SOURCES = {
    "url": "https://www.let.kumamoto-u.ac.jp/soseki-yakumo/2019/03/19/post-386/",
    "primary": true
   }
+ ],
+ "der-zauberberg--rabindranath-tagore": [
+  {
+   "title": "Rabindranath Tagore: Nationalismus（試し読み・序文）",
+   "site": "Berenberg Verlag",
+   "url": "https://www2.berenberg-verlag.de/downloads/buecher-downloads/berenberg_book_0a5e4af3b8ab.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "Thomas Mann: Der Zauberberg",
+   "site": "ドイツ歴史博物館（Lebendiges Museum Online）",
+   "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/thomas-mann-der-zauberberg",
+   "primary": true
+  }
  ]
 };
