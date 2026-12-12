@@ -5786,5 +5786,25 @@ window.BC_SOURCES = {
    "url": "https://www.niikei.jp/725340/",
    "primary": false
   }
+ ],
+ "nakoikan--glenn-gould": [
+  {
+   "title": "周辺観光",
+   "site": "小天温泉 那古井館（公式）",
+   "url": "https://nakoikan.com/kankou/",
+   "primary": true
+  },
+  {
+   "title": "小説草枕発祥之地",
+   "site": "発祥の地コレクション",
+   "url": "https://840.gnpp.jp/shosetsukusamakura/",
+   "primary": false
+  },
+  {
+   "title": "漱石を読むグールド（１）",
+   "site": "熊本大学 漱石・八雲教育研究センター",
+   "url": "https://www.let.kumamoto-u.ac.jp/soseki-yakumo/2019/03/19/post-386/",
+   "primary": true
+  }
  ]
 };

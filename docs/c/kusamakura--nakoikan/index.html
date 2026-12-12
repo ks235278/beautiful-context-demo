@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/seed.js?v=216">
+<link rel="preload" as="script" href="js/app.js?v=216">
+<link rel="manifest" href="manifest.webmanifest?v=216">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=216"></script>
+<link rel="stylesheet" href="app.css?v=216">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=216">
+<link rel="stylesheet" href="fade.css?v=216">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=216">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -194,7 +194,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="夏目漱石『草枕』の作品ページへ"><div class="art"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="小天温泉『那古井館』の作品ページへ"><div class="art"><img src="img/nakoikan.jpg" alt="小天温泉『那古井館』" data-k="nakoikan" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：小天温泉『那古井館』">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="夏目漱石『草枕』の作品ページへ"><div class="art"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="小天温泉『那古井館』の作品ページへ"><div class="art"><img src="img/nakoikan.jpg" alt="小天温泉『那古井館』" data-k="nakoikan" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：夏目漱石『草枕』">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/goldberg-variations--brad-mehldau/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ゴールドベルクの主題にジャズ奏者が応えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/goldberg-variations.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/brad-mehldau.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>「那古井」は、地図の上にもあった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/tsurunoyu--nakoikan/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>小説に描かれた湯と、山奥に守られた湯。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/tazawako--tsurunoyu/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>日本一深い湖から、山の奥の湯宿へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tazawako.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/iris--tazawako/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>韓国ドラマのロケ地に、秋田の田沢湖もあった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/iris.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tazawako.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/nakoikan--glenn-gould/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>湯宿からカナダのピアニストへ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>「那古井」は、地図の上にもあった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/tanaka-isson--kusamakura/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>小説の画工を、生きたかのような画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/adan--tanaka-isson/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>アダンの海辺は、一村の「閻魔大王への土産」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/adan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--tanaka-isson/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>画壇の外で、描き続けた画家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/glenn-gould--kusamakura/" aria-label="枕元にあった二冊は、聖書と『草枕』だった。：グレン・グールド ＋ 夏目漱石『草枕』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［非人情という共通言語］</span><i class="rt">約1分</i></small><b>枕元にあった二冊は、聖書と『草枕』だった。</b><em>グレン・グールド ＋ <span class="nb">夏目漱石『草枕』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/kusamakura--natsume-soseki/" aria-label="「非人情」の小説には、漱石の芸術論が表れた。：夏目漱石『草枕』 ＋ 夏目漱石"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［旅が生んだ『草枕』］</span><i class="rt">約40秒</i></small><b>「非人情」の小説には、漱石の芸術論が表れた。</b><em>夏目漱石『草枕』 ＋ <span class="nb">夏目漱石</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/tanaka-isson--kusamakura/" aria-label="小説の画工を、生きたかのような画家。：田中一村 ＋ 夏目漱石『草枕』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［世を離れて描く］</span><i class="rt">約25秒</i></small><b>小説の画工を、生きたかのような画家。</b><em>田中一村 ＋ <span class="nb">夏目漱石『草枕』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/nakoikan--glenn-gould/" aria-label="湯宿からカナダのピアニストへ：小天温泉『那古井館』 ＋ グレン・グールド"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［草枕を読む道］</span><i class="rt">約35秒</i></small><b>湯宿からカナダのピアニストへ</b><em>小天温泉『那古井館』 ＋ <span class="nb">グレン・グールド</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/glenn-gould--kusamakura/" aria-label="枕元にあった二冊は、聖書と『草枕』だった。：グレン・グールド ＋ 夏目漱石『草枕』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/gould.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［非人情という共通言語］</span><i class="rt">約1分</i></small><b>枕元にあった二冊は、聖書と『草枕』だった。</b><em>グレン・グールド ＋ <span class="nb">夏目漱石『草枕』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/kusamakura--natsume-soseki/" aria-label="「非人情」の小説には、漱石の芸術論が表れた。：夏目漱石『草枕』 ＋ 夏目漱石"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/natsume-soseki.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［旅が生んだ『草枕』］</span><i class="rt">約40秒</i></small><b>「非人情」の小説には、漱石の芸術論が表れた。</b><em>夏目漱石『草枕』 ＋ <span class="nb">夏目漱石</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/tsurunoyu--nakoikan/" aria-label="小説に描かれた湯と、山奥に守られた湯。：乳頭温泉郷「鶴の湯」 ＋ 小天温泉『那古井館』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tsurunoyu.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/nakoikan.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［湯宿と物語］</span><i class="rt">約25秒</i></small><b>小説に描かれた湯と、山奥に守られた湯。</b><em>乳頭温泉郷「鶴の湯」 ＋ <span class="nb">小天温泉『那古井館』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/tanaka-isson--kusamakura/" aria-label="小説の画工を、生きたかのような画家。：田中一村 ＋ 夏目漱石『草枕』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tanaka-isson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kusamakura.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［世を離れて描く］</span><i class="rt">約25秒</i></small><b>小説の画工を、生きたかのような画家。</b><em>田中一村 ＋ <span class="nb">夏目漱石『草枕』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,54 +266,6 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/tsurunoyu/?c=tsurunoyu--nakoikan">
-            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>宿</small>
-              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tazawako--tsurunoyu/">
-            
-            <small>［仙北の湖と秘湯］　ハブ</small>
-            <b><span class="seg-copy">日本一深い湖から、山の奥の湯宿へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tazawako/?c=tazawako--tsurunoyu">
-            <span class="st-img"><img src="img/works/tazawako.jpg" alt="田沢湖" data-k="tazawako" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>場所</small>
-              <b>田沢湖</b><span>秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iris--tazawako/">
-            
-            <small>［ロケ地になった湖］　事実</small>
-            <b><span class="seg-copy">韓国ドラマのロケ地に、秋田の田沢湖もあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iris/?c=iris--tazawako">
-            <span class="st-img"><img src="img/works/iris.jpg" alt="韓国ドラマ『アイリス』" data-k="iris" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2009年</small>
-              <b>韓国ドラマ『アイリス』</b><span>韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iris--tsurunoyu/">
-            
-            <small>［画面の中の湯宿］　事実</small>
-            <b><span class="seg-copy">主役二人の温泉デートは秋田の湯宿で撮られた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tsurunoyu/?c=iris--tsurunoyu">
-            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>宿</small>
-              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tanaka-isson--kusamakura/">
-            
-            <small>［世を離れて描く］　似ている</small>
-            <b><span class="seg-copy">小説の画工を、生きたかのような画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/tanaka-isson/?c=tanaka-isson--kusamakura">
             <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1908年</small>
@@ -403,6 +355,54 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>人物</small>
               <b>ドストエフスキー</b><span>ロシアの作家。『罪と罰』『カラマーゾフの兄弟』などで、人間の内面と信仰を深く描いた。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/crime-and-punishment--fyodor-dostoevsky/">
+            
+            <small>［作家と作品］　作者と作品</small>
+            <b><span class="seg-copy">理屈で殺した青年を、罪の意識が追いつめる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/crime-and-punishment/?c=crime-and-punishment--fyodor-dostoevsky">
+            <span class="st-img"><img src="img/works/crime-and-punishment.jpg" alt="罪と罰" data-k="crime-and-punishment" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1866年</small>
+              <b>罪と罰</b><span>貧しい元学生ラスコーリニコフが、自分の理屈で老婆を殺し、罪の意識に追いつめられていく長編小説。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--barbusse-l-enfer/">
+            
+            <small>［壁の穴から］　事実</small>
+            <b><span class="seg-copy">壁の穴から、世界を覗いた男。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/barbusse-l-enfer/?c=the-outsider--barbusse-l-enfer">
+            <span class="st-img"><img src="img/works/barbusse-l-enfer.jpg" alt="アンリ・バルビュス『地獄』" data-k="barbusse-l-enfer" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1908年</small>
+              <b>アンリ・バルビュス『地獄』</b><span>パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--h-g-wells/">
+            
+            <small>［盲人の国］　事実</small>
+            <b><span class="seg-copy">第1章の題は、ウェルズの短編から。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/h-g-wells/?c=the-outsider--h-g-wells">
+            <span class="st-img"><img src="img/works/h-g-wells.jpg" alt="H・G・ウェルズ" data-k="h-g-wells" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>H・G・ウェルズ</b><span>『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-war-of-the-worlds--h-g-wells/">
+            
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">火星人を描いた作者、初版の余白にも。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-war-of-the-worlds/?c=the-war-of-the-worlds--h-g-wells">
+            <span class="st-img"><img src="img/works/the-war-of-the-worlds.jpg" alt="H・G・ウェルズ『宇宙戦争』" data-k="the-war-of-the-worlds" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1898年</small>
+              <b>H・G・ウェルズ『宇宙戦争』</b><span>火星人がロンドン近郊に降り立ち、当時最大の植民地帝国だった英国に襲いかかる。侵略SFの古典。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"「那古井」は、地図の上にもあった。","alternativeHeadline":"小説の舞台を訪ねる","about":[{"@type":"Book","name":"草枕","description":"「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。","creator":{"@type":"Person","name":"夏目漱石"}},{"@type":"LodgingBusiness","name":"那古井館","description":"明治元年創業を掲げる、熊本・小天温泉の宿。"}],"author":{"@type":"Person","name":"編集部（見本）"},"datePublished":"2026-09-16T09:00:00.000Z","dateModified":"2026-09-16T09:00:00.000Z","inLanguage":"ja","articleBody":"非人情の旅先には、モデルとされる土地がある。『草枕』の画工が逗留する山あいの温泉場「那古井」。そのモデルとされるのが、熊本の小天（おあま）温泉である。漱石の滞在熊本の第五高等学校で教えていた漱石は、明治30年の暮れから翌年の正月にかけて小天温泉を訪れ、この地の前田家の別邸に滞在したと伝えられる。そのときの見聞が、のちの『草枕』の温泉場に重ねられていった。名を受け継ぐ宿いま小天温泉には、小説の地名を名に掲げる宿「那古井館」がある。架空の温泉場の名が、現実の宿の看板になっているという往復が面白い。グールドが英訳で読み込んだ『草枕』の世界は、こうして九州の一つの温泉地へもつながっていく。","url":"https://beautifulcontext.com/c/kusamakura--nakoikan/","citation":[{"@type":"CreativeWork","name":"漱石と、玉名｜玉名市","url":"https://www.city.tamana.lg.jp/q/aview/398/12886.html","publisher":{"@type":"Organization","name":"玉名市"}},{"@type":"CreativeWork","name":"夏目漱石ゆかりの地 | 漱石散歩inくまもと","url":"https://kumamoto.guide/soseki-kumamoto/related/","publisher":{"@type":"Organization","name":"熊本県観光連盟（くまもっと。）"}},{"@type":"CreativeWork","name":"夏目漱石 草枕","url":"https://www.aozora.gr.jp/cards/000148/files/776_14941.html","publisher":{"@type":"Organization","name":"青空文庫"}},{"@type":"CreativeWork","name":"小天温泉","url":"https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%A4%A9%E6%B8%A9%E6%B3%89","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Glenn Gould and Natsume Soseki","url":"https://dajf.org.uk/?p=4600","publisher":{"@type":"Organization","name":"Daiwa Anglo-Japanese Foundation（大和日英基金）"}}],"image":"https://beautifulcontext.com/img/kusamakura.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/config.js?v=216"></script>
+<script src="js/seed.js?v=216"></script>
+<script src="js/sources.js?v=216"></script>
+<script src="js/backend.js?v=216"></script>
+<script src="js/store.js?v=216"></script>
+<script src="js/social.js?v=216"></script>
+<script src="js/render.js?v=216"></script>
+<script src="js/login.js?v=216"></script>
+<script src="js/login-page.js?v=216"></script>
+<script src="js/report.js?v=216"></script>
+<script src="js/my-page.js?v=216"></script>
+<script src="js/transition.js?v=216"></script>
+<script src="js/app.js?v=216"></script>
 </body>
 </html>

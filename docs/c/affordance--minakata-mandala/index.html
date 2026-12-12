@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/seed.js?v=216">
+<link rel="preload" as="script" href="js/app.js?v=216">
+<link rel="manifest" href="manifest.webmanifest?v=216">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=216"></script>
+<link rel="stylesheet" href="app.css?v=216">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=216">
+<link rel="stylesheet" href="fade.css?v=216">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=216">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -334,11 +334,11 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/kusamakura--nakoikan/">
+          <a class="seg" href="c/nakoikan--glenn-gould/">
             
-            <small>［小説の舞台を訪ねる］　事実</small>
-            <b><span class="seg-copy">「那古井」は、地図の上にもあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nakoikan/?c=kusamakura--nakoikan">
+            <small>［草枕を読む道］　ハブ</small>
+            <b><span class="seg-copy">湯宿からカナダのピアニストへ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nakoikan/?c=nakoikan--glenn-gould">
             <span class="st-img"><img src="img/nakoikan.jpg" alt="小天温泉『那古井館』" data-k="nakoikan" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>宿・1868年</small>
               <b>小天温泉『那古井館』</b><span>明治元年創業を掲げる、熊本・小天温泉の宿。</span></span>
@@ -346,50 +346,14 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/tsurunoyu--nakoikan/">
+          <a class="seg" href="c/kusamakura--nakoikan/">
             
-            <small>［湯宿と物語］　似ている</small>
-            <b><span class="seg-copy">小説に描かれた湯と、山奥に守られた湯。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tsurunoyu/?c=tsurunoyu--nakoikan">
-            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>宿</small>
-              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/tazawako--tsurunoyu/">
-            
-            <small>［仙北の湖と秘湯］　ハブ</small>
-            <b><span class="seg-copy">日本一深い湖から、山の奥の湯宿へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tazawako/?c=tazawako--tsurunoyu">
-            <span class="st-img"><img src="img/works/tazawako.jpg" alt="田沢湖" data-k="tazawako" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>場所</small>
-              <b>田沢湖</b><span>秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iris--tazawako/">
-            
-            <small>［ロケ地になった湖］　事実</small>
-            <b><span class="seg-copy">韓国ドラマのロケ地に、秋田の田沢湖もあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iris/?c=iris--tazawako">
-            <span class="st-img"><img src="img/works/iris.jpg" alt="韓国ドラマ『アイリス』" data-k="iris" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2009年</small>
-              <b>韓国ドラマ『アイリス』</b><span>韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/iris--tsurunoyu/">
-            
-            <small>［画面の中の湯宿］　事実</small>
-            <b><span class="seg-copy">主役二人の温泉デートは秋田の湯宿で撮られた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tsurunoyu/?c=iris--tsurunoyu">
-            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>宿</small>
-              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
+            <small>［小説の舞台を訪ねる］　事実</small>
+            <b><span class="seg-copy">「那古井」は、地図の上にもあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kusamakura/?c=kusamakura--nakoikan">
+            <span class="st-img"><img src="img/kusamakura.jpg" alt="夏目漱石『草枕』" data-k="kusamakura" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1906年</small>
+              <b>夏目漱石『草枕』</b><span>「智に働けば角が立つ。情に棹させば流される。」で始まる、画工が非人情の世界を求めて旅する小説。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -402,6 +366,42 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/tanaka-isson.jpg" alt="田中一村" data-k="tanaka-isson" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1908年</small>
               <b>田中一村</b><span>50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/adan--tanaka-isson/">
+            
+            <small>［奄美の海辺］　事実</small>
+            <b><span class="seg-copy">アダンの海辺は、一村の「閻魔大王への土産」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/adan/?c=adan--tanaka-isson">
+            <span class="st-img"><img src="img/works/adan.jpg" alt="アダン" data-k="adan" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>植物</small>
+              <b>アダン</b><span>奄美や沖縄の海辺に生えるタコノキ科の木。パイナップルに似た実をつける。田中一村が「アダンの海辺」に描いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--tanaka-isson/">
+            
+            <small>［中央から離れて］　似ている</small>
+            <b><span class="seg-copy">画壇の外で、描き続けた画家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--tanaka-isson">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--colin-wilson/">
+            
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">24歳の作家は、図書館で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/colin-wilson/?c=the-outsider--colin-wilson">
+            <span class="st-img"><img src="img/works/colin-wilson.jpg" alt="コリン・ウィルソン" data-k="colin-wilson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1931年</small>
+              <b>コリン・ウィルソン</b><span>英国の作家・評論家。『アウトサイダー』でデビューし、犯罪やオカルトまで、幅広い主題を書いた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"物との関わりを、二人は「飲む」を例に書いた。","alternativeHeadline":"見て、飲む","about":[{"@type":"CreativeWork","name":"アフォーダンス","description":"環境が動物に与える、行為の可能性。椅子は「座る」ことを、取っ手は「つかむ」ことをアフォードする。ギブソンの造語。","creator":{"@type":"Person","name":"ジェームズ・J・ギブソン"}},{"@type":"CreativeWork","name":"南方曼荼羅","description":"南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。","creator":{"@type":"Person","name":"南方熊楠"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T02:20:00.000Z","dateModified":"2026-09-14T02:20:00.000Z","inLanguage":"ja","articleBody":"ものとの関わりを説くのに、二つの文章は「飲む」を例にした。1903年8月8日、那智の南方熊楠は、真言宗の僧・土宜法龍に宛てた手紙で自分の曼荼羅を説いた。心と物が反応して事が生じる、という考えである。例に引いたのは酒だ。熊楠（心）が酒（物）を見る。酒のよさを人から聞いたことを思い出し、飲む。ジェームズ・J・ギブソンは、1979年の『生態学的視覚論』第8章で、アフォーダンスを「環境が動物に差し出すもの」と定義した。辞書にない自分の造語だと断り、動物と環境が補い合うことを含む、と書いた。同じ章でギブソンは、ゲシュタルト心理学者コフカ（1935年）の一節も引く。果物は「私を食べろ」と言い、水は「私を飲め」と言う。ここで結ぶのは影響関係ではなく、同じ「飲む」という例である。76年を隔てた二つの文章は、説明の道すじが違う。熊楠の例には、人から聞いた話を思い出す一段が入る。ギブソンは、ものの価値や意味は直接知覚できる、という仮説を立てた。","url":"https://beautifulcontext.com/c/affordance--minakata-mandala/","citation":[{"@type":"CreativeWork","name":"土宜法龍宛書簡（南方マンダラほか）","url":"https://www.minakata.org/facility/collections/minakatamandala/","publisher":{"@type":"Organization","name":"南方熊楠顕彰館（南方熊楠邸）"}},{"@type":"CreativeWork","name":"The Ecological Approach to Visual Perception: Classic Edition","url":"https://www.routledge.com/The-Ecological-Approach-to-Visual-Perception-Classic-Edition/Gibson/p/book/9781848725782","publisher":{"@type":"Organization","name":"Routledge / Psychology Press"}},{"@type":"CreativeWork","name":"南方熊楠略年譜","url":"https://www.minakata.org/minakatakumagusu/lifetime13/","publisher":{"@type":"Organization","name":"南方熊楠顕彰館（南方熊楠邸）"}},{"@type":"CreativeWork","name":"南方マンダラ","url":"https://ja.wikipedia.org/wiki/%E5%8D%97%E6%96%B9%E3%83%9E%E3%83%B3%E3%83%80%E3%83%A9","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"第二話 『南方熊楠・土宜法竜 往復書簡』 物／事／心／理と言葉","url":"https://uedanobutaka.com/minakata-kumagusu-and-toki-horyu-the-letters-of-exchange/","publisher":{"@type":"Organization","name":"植田信隆 公式サイト"}},{"@type":"CreativeWork","name":"アフォーダンス","url":"https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%95%E3%82%A9%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B9","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"In Defense of Introspective Affordances（David Miguel Gray）","url":"https://link.springer.com/article/10.1007/s13164-024-00734-z","publisher":{"@type":"Organization","name":"Review of Philosophy and Psychology（Springer, 2025／オープンアクセス）"}},{"@type":"CreativeWork","name":"Designing Smart Objects to Support Affording Situations: Exploiting Affordance Through an Understanding of Forms of Engagement（Chris Baber）","url":"https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00292/full","publisher":{"@type":"Organization","name":"Frontiers in Psychology（2018）"}},{"@type":"CreativeWork","name":"James J. Gibson’s Affordance Examples（Edward Baggs）","url":"https://www.ovid.com/journals/hipsy/fulltext/10.1037/hop0000295~james-j-gibsons-affordance-examples","publisher":{"@type":"Organization","name":"History of Psychology（APA, 29(2), 2026）"}}],"image":"https://beautifulcontext.com/img/works/affordance.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/config.js?v=216"></script>
+<script src="js/seed.js?v=216"></script>
+<script src="js/sources.js?v=216"></script>
+<script src="js/backend.js?v=216"></script>
+<script src="js/store.js?v=216"></script>
+<script src="js/social.js?v=216"></script>
+<script src="js/render.js?v=216"></script>
+<script src="js/login.js?v=216"></script>
+<script src="js/login-page.js?v=216"></script>
+<script src="js/report.js?v=216"></script>
+<script src="js/my-page.js?v=216"></script>
+<script src="js/transition.js?v=216"></script>
+<script src="js/app.js?v=216"></script>
 </body>
 </html>
