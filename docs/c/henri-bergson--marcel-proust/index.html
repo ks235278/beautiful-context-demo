@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=217">
-<link rel="preload" as="script" href="js/app.js?v=217">
-<link rel="manifest" href="manifest.webmanifest?v=217">
+<link rel="preload" as="script" href="js/seed.js?v=218">
+<link rel="preload" as="script" href="js/app.js?v=218">
+<link rel="manifest" href="manifest.webmanifest?v=218">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=217"></script>
-<link rel="stylesheet" href="app.css?v=217">
+<script src="js/theme.js?v=218"></script>
+<link rel="stylesheet" href="app.css?v=218">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=217">
-<link rel="stylesheet" href="fade.css?v=217">
+<link rel="stylesheet" href="ux.css?v=218">
+<link rel="stylesheet" href="fade.css?v=218">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=217">
+<link rel="stylesheet" href="ink.css?v=218">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -310,14 +310,26 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
+          <a class="seg" href="c/romain-rolland--thomas-mann/">
+            
+            <small>［戦争をめぐる論争］　事実</small>
+            <b><span class="seg-copy">ロランの非難に、マンは一冊で答えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=romain-rolland--thomas-mann">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
           <a class="seg" href="c/thomas-mann--der-zauberberg/">
             
             <small>［名前の出なかった傑作］　事実</small>
             <b><span class="seg-copy">受賞理由に、『魔の山』はなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/thomas-mann/?c=thomas-mann--der-zauberberg">
-            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1875年</small>
-              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
+          <a class="fstop" href="w/der-zauberberg/?c=thomas-mann--der-zauberberg">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -330,6 +342,18 @@ document.addEventListener('click', function (e) {
             <span class="st-img"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>映画・2013年</small>
               <b>宮崎駿『風立ちぬ』</b><span>航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-wind-rises--thomas-mann/">
+            
+            <small>［カストルプの橋］　ハブ</small>
+            <b><span class="seg-copy">マンの主人公が、ジブリ映画に現れる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=the-wind-rises--thomas-mann">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -379,30 +403,6 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>宿</small>
               <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
           </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/minakata-toki-letters--minakata-kumagusu/">
-            
-            <small>［宛先の曼荼羅］　事実</small>
-            <b><span class="seg-copy">書簡の宛先に、熊楠の宇宙図。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minakata-toki-letters/?c=minakata-toki-letters--minakata-kumagusu">
-            <span class="st-img"><img src="img/works/minakata-toki-letters.jpg" alt="『南方熊楠 土宜法竜 往復書簡』" data-k="minakata-toki-letters" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1990年</small>
-              <b>『南方熊楠 土宜法竜 往復書簡』</b><span>ロンドンで出会った南方熊楠と、真言宗の僧・土宜法龍が交わした手紙をまとめたもの。二人は仏教と科学をめぐって長い議論を交わした。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/minakata-mandala--minakata-toki-letters/">
-            
-            <small>［手紙の中の曼荼羅］　事実</small>
-            <b><span class="seg-copy">その図は、手紙に描かれていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/minakata-mandala/?c=minakata-mandala--minakata-toki-letters">
-            <span class="st-img"><img src="img/works/minakata-mandala.jpg" alt="南方曼荼羅" data-k="minakata-mandala" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>思想・1903年</small>
-              <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
-          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ベルクソンの結婚式に、若いプルーストがいた。","alternativeHeadline":"結婚式の付添人","about":[{"@type":"Person","name":"アンリ・ベルクソン","description":"時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。"},{"@type":"Person","name":"マルセル・プルースト","description":"長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:44:00.000Z","dateModified":"2026-11-28T10:44:00.000Z","inLanguage":"ja","articleBody":"哲学者アンリ・ベルクソンが結婚した相手ルイーズ・ヌーベルジェは、マルセル・プルーストのいとこだった。結婚式で付添人を務めたのは、そのプルーストである。プルーストはまだ二十歳ほど。のちに『失われた時を求めて』で、ふとした味や匂いからよみがえる記憶と時間を書きつくす作家になる。ベルクソンは、時計で測る時間とは異なる、意識の内側で流れる時間を「持続」と呼んだ。二人の時間の考え方はしばしば並べて語られてきたが、どこまで影響があったのかは研究者の間でも意見が分かれている。","url":"https://beautifulcontext.com/c/henri-bergson--marcel-proust/","citation":[{"@type":"CreativeWork","name":"Henri Bergson","url":"https://en.wikipedia.org/wiki/Henri_Bergson","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Henri Bergson","url":"https://fr.wikipedia.org/wiki/Henri_Bergson","publisher":{"@type":"Organization","name":"Wikipedia（フランス語版）"}}],"image":"https://beautifulcontext.com/img/works/henri-bergson.jpg"}</script>
 
-<script src="js/config.js?v=217"></script>
-<script src="js/seed.js?v=217"></script>
-<script src="js/sources.js?v=217"></script>
-<script src="js/backend.js?v=217"></script>
-<script src="js/store.js?v=217"></script>
-<script src="js/social.js?v=217"></script>
-<script src="js/render.js?v=217"></script>
-<script src="js/login.js?v=217"></script>
-<script src="js/login-page.js?v=217"></script>
-<script src="js/report.js?v=217"></script>
-<script src="js/my-page.js?v=217"></script>
-<script src="js/transition.js?v=217"></script>
-<script src="js/app.js?v=217"></script>
+<script src="js/config.js?v=218"></script>
+<script src="js/seed.js?v=218"></script>
+<script src="js/sources.js?v=218"></script>
+<script src="js/backend.js?v=218"></script>
+<script src="js/store.js?v=218"></script>
+<script src="js/social.js?v=218"></script>
+<script src="js/render.js?v=218"></script>
+<script src="js/login.js?v=218"></script>
+<script src="js/login-page.js?v=218"></script>
+<script src="js/report.js?v=218"></script>
+<script src="js/my-page.js?v=218"></script>
+<script src="js/transition.js?v=218"></script>
+<script src="js/app.js?v=218"></script>
 </body>
 </html>

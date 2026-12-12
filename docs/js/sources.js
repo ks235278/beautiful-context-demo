@@ -5820,5 +5820,25 @@ window.BC_SOURCES = {
    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/thomas-mann-der-zauberberg",
    "primary": true
   }
+ ],
+ "romain-rolland--the-wind-rises": [
+  {
+   "title": "ポール・クローデルと関大ゆかりの人びと",
+   "site": "関西大学年史紀要",
+   "url": "https://www.kansai-u.ac.jp/nenshi/issue/pdf/21-1.pdf#page=46",
+   "primary": false
+  },
+  {
+   "title": "JFDB - 風立ちぬ",
+   "site": "ユニジャパン（JFDB）",
+   "url": "https://jfdb.jp/title/3834",
+   "primary": true
+  },
+  {
+   "title": "風立ちぬ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  }
  ]
 };
