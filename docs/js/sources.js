@@ -5860,5 +5860,25 @@ window.BC_SOURCES = {
    "url": "https://ravn.press/books/the-war-of-the-worlds",
    "primary": true
   }
+ ],
+ "la-nausee--vaslav-nijinsky": [
+  {
+   "title": "National Historiographies",
+   "site": "Radical Philosophy Archive（Peter Osborne, Philosophy and Nations）",
+   "url": "https://www.radicalphilosophyarchive.com/anthology-files/Philosophy_and_Nations.pdf",
+   "primary": false
+  },
+  {
+   "title": "La nausée",
+   "site": "BnF（data.bnf.fr）",
+   "url": "https://data.bnf.fr/fr/ark%3A/12148/cb11958412x",
+   "primary": true
+  },
+  {
+   "title": "Colin Wilson",
+   "site": "Philosophy Now",
+   "url": "https://philosophynow.org/issues/49/Colin_Wilson",
+   "primary": false
+  }
  ]
 };
