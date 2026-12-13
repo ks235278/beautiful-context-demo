@@ -5840,5 +5840,25 @@ window.BC_SOURCES = {
    "url": "https://www.ghibli.jp/works/kazetachinu/",
    "primary": true
   }
+ ],
+ "war-of-the-worlds-2005--h-g-wells": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "War of the Worlds",
+   "site": "American Film Institute Catalog",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/67276",
+   "primary": false
+  },
+  {
+   "title": "The War of the Worlds — H. G. Wells",
+   "site": "Ravn Forlag",
+   "url": "https://ravn.press/books/the-war-of-the-worlds",
+   "primary": true
+  }
  ]
 };
