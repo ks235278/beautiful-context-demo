@@ -43,9 +43,9 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=221">
-<link rel="preload" as="script" href="js/app.js?v=221">
-<link rel="manifest" href="manifest.webmanifest?v=221">
+<link rel="preload" as="script" href="js/seed.js?v=222">
+<link rel="preload" as="script" href="js/app.js?v=222">
+<link rel="manifest" href="manifest.webmanifest?v=222">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -76,13 +76,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=221"></script>
-<link rel="stylesheet" href="app.css?v=221">
+<script src="js/theme.js?v=222"></script>
+<link rel="stylesheet" href="app.css?v=222">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=221">
-<link rel="stylesheet" href="fade.css?v=221">
+<link rel="stylesheet" href="ux.css?v=222">
+<link rel="stylesheet" href="fade.css?v=222">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=221">
+<link rel="stylesheet" href="ink.css?v=222">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/minakata-mandala--minakata-toki-letters/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>その図は、手紙に描かれていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/minakata-mandala.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minakata-toki-letters.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>椅子は「座る」ことを差し出している。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/james-j-gibson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/think-different--uniqlock/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>商品の説明をせず、ブランドを語った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/uniqlock.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--the-white-mans-burden/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>英国の詩人が、米国に呼びかけた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-white-mans-burden--shooting-an-elephant/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>帝国の詩の裏側を、ビルマの警官が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-white-mans-burden.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/shooting-an-elephant.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/affordance--bob-dylan/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>知覚の理論が、音楽の聴き方へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>椅子は「座る」ことを差し出している。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/james-j-gibson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-hollow-men--apocalypse-now/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ジャングルの奥で、カーツ大佐が詩を読む。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/apocalypse-now--francis-ford-coppola/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>映画の撮影そのものが、地獄の行軍になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/francis-ford-coppola--high-and-low/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>コッポラとルーカスが、黒澤の映画を支えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/francis-ford-coppola.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/highlow.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -244,7 +244,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/affordance--martin-heidegger/" aria-label="金槌は、使うときにだけ現れる。：アフォーダンス ＋ マルティン・ハイデッガー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/martin-heidegger.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［道具の哲学］</span><i class="rt">約50秒</i></small><b>金槌は、使うときにだけ現れる。</b><em>アフォーダンス ＋ <span class="nb">マルティン・ハイデッガー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/affordance--minakata-mandala/" aria-label="物との関わりを、二人は「飲む」を例に書いた。：アフォーダンス ＋ 南方曼荼羅"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minakata-mandala.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［見て、飲む］</span><i class="rt">約50秒</i></small><b>物との関わりを、二人は「飲む」を例に書いた。</b><em>アフォーダンス ＋ <span class="nb">南方曼荼羅</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/affordance--bob-dylan/" aria-label="知覚の理論が、音楽の聴き方へ。：アフォーダンス ＋ ボブ・ディラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［音楽の知覚］</span><i class="rt">約45秒</i></small><b>知覚の理論が、音楽の聴き方へ。</b><em>アフォーダンス ＋ <span class="nb">ボブ・ディラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/affordance--martin-heidegger/" aria-label="金槌は、使うときにだけ現れる。：アフォーダンス ＋ マルティン・ハイデッガー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/martin-heidegger.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［道具の哲学］</span><i class="rt">約50秒</i></small><b>金槌は、使うときにだけ現れる。</b><em>アフォーダンス ＋ <span class="nb">マルティン・ハイデッガー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/affordance--minakata-mandala/" aria-label="物との関わりを、二人は「飲む」を例に書いた。：アフォーダンス ＋ 南方曼荼羅"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/minakata-mandala.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［見て、飲む］</span><i class="rt">約50秒</i></small><b>物との関わりを、二人は「飲む」を例に書いた。</b><em>アフォーダンス ＋ <span class="nb">南方曼荼羅</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -257,7 +257,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/think-different--uniqlock/" aria-label="商品の説明をせず、ブランドを語った。：アップル「Think Different」 ＋ UNIQLOCK"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/think-different.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/uniqlock.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［時代を刻んだ広告］</span><i class="rt">約40秒</i></small><b>商品の説明をせず、ブランドを語った。</b><em>アップル「Think Different」 ＋ <span class="nb">UNIQLOCK</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/the-hollow-men--apocalypse-now/" aria-label="ジャングルの奥で、カーツ大佐が詩を読む。：『うつろな人々』The Hollow Men ＋ コッポラ『地獄の黙示録』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/apocalypse-now.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カーツ大佐の朗読］</span><i class="rt">約25秒</i></small><b>ジャングルの奥で、カーツ大佐が詩を読む。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">コッポラ『地獄の黙示録』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -266,142 +266,142 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
-            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>CM・2007年</small>
-              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
+          <a class="fstop" href="w/apocalypse-now/?c=the-hollow-men--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
+          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
             
-            <small>［米国への呼びかけ］　作者と作品</small>
-            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
-            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1899年</small>
-              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
+            <small>［監督も奥地へ］　作者と作品</small>
+            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1939年</small>
+              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
+          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
             
-            <small>［帝国の内側］　ハブ</small>
-            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
-            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1936年</small>
-              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
+            <small>［黒澤明を経由して］　ハブ</small>
+            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
+            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1963年</small>
+              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--pearl-s-buck/">
+          <a class="seg" href="c/lost-in-translation--francis-ford-coppola/">
             
-            <small>［アジアで育つ］　似ている</small>
-            <b><span class="seg-copy">アジアで育った、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/pearl-s-buck/?c=rudyard-kipling--pearl-s-buck">
-            <span class="st-img"><img src="img/works/pearl-s-buck.jpg" alt="パール・S・バック" data-k="pearl-s-buck" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1892年</small>
-              <b>パール・S・バック</b><span>米国の作家。宣教師の両親のもと中国で育ち、『大地』を書いた。1938年、米国の女性として初めてノーベル文学賞を受けた。</span></span>
+            <small>［ウイスキーの広告］　事実</small>
+            <b><span class="seg-copy">父と黒澤のCMが、娘の映画の設定に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lost-in-translation/?c=lost-in-translation--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2003年</small>
+              <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/parasyte--historie/">
+          <a class="seg" href="c/happy-end--lost-in-translation/">
             
-            <small>［岩明均の二作］　作者と作品</small>
-            <b><span class="seg-copy">現代の寄生生物から、古代の歴史を描く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/historie/?c=parasyte--historie">
-            <span class="st-img"><img src="img/works/historie.jpg" alt="岩明均『ヒストリエ』" data-k="historie" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2003年</small>
-              <b>岩明均『ヒストリエ』</b><span>アレクサンドロス大王の書記官エウメネスの生涯を描く歴史漫画。</span></span>
+            <small>［東京の夜の歌］　事実</small>
+            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/happy-end/?c=happy-end--lost-in-translation">
+            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1969年</small>
+              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--historie/">
+          <a class="seg" href="c/t-s-eliot--henri-bergson/">
             
-            <small>［古代を描く］　作者と作品</small>
-            <b><span class="seg-copy">『寄生獣』の作者は、古代ギリシアを描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/iwaaki-hitoshi/?c=iwaaki-hitoshi--historie">
-            <span class="st-img"><img src="img/works/iwaaki-hitoshi.jpg" alt="岩明均" data-k="iwaaki-hitoshi" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1960年</small>
-              <b>岩明均</b><span>『寄生獣』『ヒストリエ』の漫画家。</span></span>
+            <small>［パリの聴講生］　事実</small>
+            <b><span class="seg-copy">若いエリオットは、ベルクソンを聴いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/henri-bergson/?c=t-s-eliot--henri-bergson">
+            <span class="st-img"><img src="img/works/henri-bergson.jpg" alt="アンリ・ベルクソン" data-k="henri-bergson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1859年</small>
+              <b>アンリ・ベルクソン</b><span>時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/iwaaki-hitoshi--parasyte/">
+          <a class="seg" href="c/henri-bergson--marcel-proust/">
             
-            <small>［作者と代表作］　作者と作品</small>
-            <b><span class="seg-copy">右手に寄生した生き物が人間を問い直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/parasyte/?c=iwaaki-hitoshi--parasyte">
-            <span class="st-img"><img src="img/works/parasyte.jpg" alt="岩明均『寄生獣』" data-k="parasyte" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1989年</small>
-              <b>岩明均『寄生獣』</b><span>人間に寄生する生物が現れた世界で、右手に寄生された高校生・泉新一と「ミギー」の共生を描いた漫画。</span></span>
+            <small>［結婚式の付添人］　事実</small>
+            <b><span class="seg-copy">ベルクソンの結婚式に、若いプルーストがいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/marcel-proust/?c=henri-bergson--marcel-proust">
+            <span class="st-img"><img src="img/works/marcel-proust.jpg" alt="マルセル・プルースト" data-k="marcel-proust" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1871年</small>
+              <b>マルセル・プルースト</b><span>長編『失われた時を求めて』の作者。ふとした味や匂いからよみがえる記憶を、七篇にわたって書きつづけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/niji-iro-no-trotsky--historie/">
+          <a class="seg" href="c/anatole-france--marcel-proust/">
             
-            <small>［二つの民族のあいだで］　似ている</small>
-            <b><span class="seg-copy">どちらの民族にも、属しきれない主人公。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/niji-iro-no-trotsky/?c=niji-iro-no-trotsky--historie">
-            <span class="st-img"><img src="img/works/niji-iro-no-trotsky.jpg" alt="安彦良和『虹色のトロツキー』" data-k="niji-iro-no-trotsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・1990年</small>
-              <b>安彦良和『虹色のトロツキー』</b><span>1938年の満州。日本人とモンゴル人の血を引く青年ウムボルトが、建国大学に送り込まれ、トロツキーをめぐる謀略に巻き込まれていく。</span></span>
+            <small>［最初の本の序文］　事実</small>
+            <b><span class="seg-copy">最初の本の序文は、アナトール・フランス。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anatole-france/?c=anatole-france--marcel-proust">
+            <span class="st-img"><img src="img/works/anatole-france.jpg" alt="アナトール・フランス" data-k="anatole-france" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1844年</small>
+              <b>アナトール・フランス</b><span>書店の息子として本に囲まれて育ったフランスの作家。アカデミー・フランセーズ会員で、1921年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--niji-iro-no-trotsky/">
+          <a class="seg" href="c/rabindranath-tagore--w-b-yeats/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">満州の大学に、青年が送り込まれる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/yasuhiko-yoshikazu/?c=yasuhiko-yoshikazu--niji-iro-no-trotsky">
-            <span class="st-img"><img src="img/works/yasuhiko-yoshikazu.jpg" alt="安彦良和" data-k="yasuhiko-yoshikazu" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1947年</small>
-              <b>安彦良和</b><span>テレビアニメ『機動戦士ガンダム』のキャラクターデザインと作画監督をつとめた。漫画家として『虹色のトロツキー』など、歴史を題材にした作品を描く。</span></span>
+            <small>［序文を書いた詩人］　事実</small>
+            <b><span class="seg-copy">受賞作の序文は、イェイツが書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--w-b-yeats">
+            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1861年</small>
+              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/yasuhiko-yoshikazu--gundam-the-origin/">
+          <a class="seg" href="c/der-zauberberg--rabindranath-tagore/">
             
-            <small>［作者と作品］　作者と作品</small>
-            <b><span class="seg-copy">ガンダムを、自分の手で描き直す。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/gundam-the-origin/?c=yasuhiko-yoshikazu--gundam-the-origin">
-            <span class="st-img"><img src="img/works/gundam-the-origin.jpg" alt="安彦良和『機動戦士ガンダム THE ORIGIN』" data-k="gundam-the-origin" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>漫画・2001年</small>
-              <b>安彦良和『機動戦士ガンダム THE ORIGIN』</b><span>テレビアニメ『機動戦士ガンダム』の物語を、安彦良和が自らの手で描き直した漫画。シャアとセイラの少年時代も描かれる。</span></span>
+            <small>［ミュンヘンの邂逅］　ハブ</small>
+            <b><span class="seg-copy">出版年の三年前二人はミュンヘンで</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--rabindranath-tagore">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
           </a>
         </li>
         <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/kill-your-friends--frida-sundemo/">
+          
+          <a class="seg" href="c/der-zauberberg--romain-rolland/">
             
-            <small>［争奪戦の新人バンド］　事実</small>
-            <b><span class="seg-copy">新人バンドの契約を、野心家の男が狙う。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/frida-sundemo/?c=kill-your-friends--frida-sundemo">
-            <span class="st-img"><img src="img/works/frida-sundemo.jpg" alt="フリーダ・サンデモ" data-k="frida-sundemo" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽</small>
-              <b>フリーダ・サンデモ</b><span>スウェーデンのシンガーソングライター。オルタナティブ・ポップの歌い手として紹介され、映画『マッド・ドライヴ』で映画デビューを果たした。</span></span>
+            <small>［戦時の論争］　ハブ</small>
+            <b><span class="seg-copy">戦時論争の余波が『魔の山』へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/romain-rolland/?c=der-zauberberg--romain-rolland">
+            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
-          <p class="transfer"><span>別の路線へ</span></p>
-          <a class="seg" href="c/tengoku-film--tengoku-book/">
+          
+          <a class="seg" href="c/romain-rolland--thomas-mann/">
             
-            <small>［原作から映画へ］　事実</small>
-            <b><span class="seg-copy">父の語った島を探す旅は映画で別の物語になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/tengoku-book/?c=tengoku-film--tengoku-book">
-            <span class="st-img"><img src="img/works/tengoku-book.jpg" alt="森村桂『天国にいちばん近い島』" data-k="tengoku-book" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1966年</small>
-              <b>森村桂『天国にいちばん近い島』</b><span>1964年、ひとりでニューカレドニアへ旅立った著者の旅行記。ベストセラーになった。</span></span>
+            <small>［戦争をめぐる論争］　事実</small>
+            <b><span class="seg-copy">ロランの非難に、マンは一冊で答えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/thomas-mann/?c=romain-rolland--thomas-mann">
+            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1875年</small>
+              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -417,18 +417,18 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"椅子は「座る」ことを差し出している。","alternativeHeadline":"名づけた人","about":[{"@type":"Person","name":"ジェームズ・J・ギブソン","description":"アメリカの知覚心理学者。環境が動物に差し出す行為の可能性を「アフォーダンス」と名づけた。"},{"@type":"CreativeWork","name":"アフォーダンス","description":"環境が動物に与える、行為の可能性。椅子は「座る」ことを、取っ手は「つかむ」ことをアフォードする。ギブソンの造語。","creator":{"@type":"Person","name":"ジェームズ・J・ギブソン"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T02:40:00.000Z","dateModified":"2026-09-14T02:40:00.000Z","inLanguage":"ja","articleBody":"知覚の心理学に新しい見方をもたらした言葉。ギブソンは、知覚とは頭の中で情報を組み立てることではなく、環境にある情報を直接とらえることだと考えた。環境は動物に、行為の可能性を差し出している。たとえば椅子は「座る」ことを、取っ手は「つかむ」ことを差し出す。英語の afford から、その可能性を「アフォーダンス」と名づけた。この言葉は1988年、ドナルド・ノーマンがデザインの世界に紹介して広まった。ただしデザインでの使われ方は、ギブソン本来の意味とは異なる。ギブソンにとってアフォーダンスは環境と動物の関係であり、見えていなくても、知られていなくても存在する。ノーマン自身も、のちに「知覚されたアフォーダンス」と言うべきだったと述べている。","url":"https://beautifulcontext.com/c/james-j-gibson--affordance/","citation":[{"@type":"CreativeWork","name":"The Ecological Approach to Visual Perception: Classic Edition - 1st Ed","url":"https://www.routledge.com/The-Ecological-Approach-to-Visual-Perception-Classic-Edition/Gibson/p/book/9781848725782","publisher":{"@type":"Organization","name":"Routledge (Psychology Press)"}},{"@type":"CreativeWork","name":"Affordances and Design – Don Norman's JND.org","url":"https://jnd.org/affordances-and-design/","publisher":{"@type":"Organization","name":"Don Norman's JND.org"}},{"@type":"CreativeWork","name":"Affordance","url":"https://en.wikipedia.org/wiki/Affordance","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"アフォーダンス","url":"https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%95%E3%82%A9%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B9","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"What are Affordances?","url":"https://ixdf.org/literature/topics/affordances","publisher":{"@type":"Organization","name":"Interaction Design Foundation"}}],"image":"https://beautifulcontext.com/img/works/james-j-gibson.jpg"}</script>
 
-<script src="js/config.js?v=221"></script>
-<script src="js/seed.js?v=221"></script>
-<script src="js/sources.js?v=221"></script>
-<script src="js/backend.js?v=221"></script>
-<script src="js/store.js?v=221"></script>
-<script src="js/social.js?v=221"></script>
-<script src="js/render.js?v=221"></script>
-<script src="js/login.js?v=221"></script>
-<script src="js/login-page.js?v=221"></script>
-<script src="js/report.js?v=221"></script>
-<script src="js/my-page.js?v=221"></script>
-<script src="js/transition.js?v=221"></script>
-<script src="js/app.js?v=221"></script>
+<script src="js/config.js?v=222"></script>
+<script src="js/seed.js?v=222"></script>
+<script src="js/sources.js?v=222"></script>
+<script src="js/backend.js?v=222"></script>
+<script src="js/store.js?v=222"></script>
+<script src="js/social.js?v=222"></script>
+<script src="js/render.js?v=222"></script>
+<script src="js/login.js?v=222"></script>
+<script src="js/login-page.js?v=222"></script>
+<script src="js/report.js?v=222"></script>
+<script src="js/my-page.js?v=222"></script>
+<script src="js/transition.js?v=222"></script>
+<script src="js/app.js?v=222"></script>
 </body>
 </html>

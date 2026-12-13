@@ -5900,5 +5900,25 @@ window.BC_SOURCES = {
    "url": "https://www.pen-online.jp/article/017514.html",
    "primary": false
   }
+ ],
+ "affordance--bob-dylan": [
+  {
+   "title": "The ecological approach to visual perception",
+   "site": "WorldCat",
+   "url": "https://search.worldcat.org/title/ecological-approach-to-visual-perception/oclc/844940108",
+   "primary": false
+  },
+  {
+   "title": "Affordances and the musically extended mind",
+   "site": "Frontiers in Psychology",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.01003/full",
+   "primary": false
+  },
+  {
+   "title": "The Nobel Prize in Literature 2016",
+   "site": "The Nobel Prize",
+   "url": "https://www.nobelprize.org/uploads/2018/06/press-38.pdf",
+   "primary": true
+  }
  ]
 };
