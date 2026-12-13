@@ -5880,5 +5880,25 @@ window.BC_SOURCES = {
    "url": "https://philosophynow.org/issues/49/Colin_Wilson",
    "primary": false
   }
+ ],
+ "rms-titanic--shoplifters": [
+  {
+   "title": "Masabumi Hosono",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono",
+   "primary": false
+  },
+  {
+   "title": "是枝裕和監督 最新作『万引き家族』公式サイト",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/staff/hosono.html",
+   "primary": true
+  },
+  {
+   "title": "細野晴臣が手掛けた『万引き家族』の音楽。是枝裕和監督が語る細野音楽の”大人な感じ”とは？",
+   "site": "Pen Online",
+   "url": "https://www.pen-online.jp/article/017514.html",
+   "primary": false
+  }
  ]
 };
