@@ -5940,5 +5940,31 @@ window.BC_SOURCES = {
    "url": "https://www.focusfeatures.com/lost_in_translation",
    "primary": true
   }
+ ],
+ "look-back--w-eugene-smith": [
+  {
+   "title": "藤本タツキ『ルックバック』アニメ化に「自分の絵より上手い」と賛辞　構想も明かす公式インタビュー公開〖全文〗",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0143648",
+   "primary": true
+  },
+  {
+   "title": "藤本タツキ6,000字インタビューで明かされる漫画『ルックバック』を描いた経緯、そして映画化への思いとは（SWITCH 7月号）6月20日発売",
+   "site": "SWITCH ONLINE",
+   "url": "https://www.switch-pub.co.jp/lookback_switch/",
+   "primary": true
+  },
+  {
+   "title": "W. Eugene Smith",
+   "site": "International Center of Photography",
+   "url": "https://www.icp.org/browse/archive/constituents/w-eugene-smith?page=1",
+   "primary": false
+  },
+  {
+   "title": "Recent Acquisitions from the Aileen M. Smith Collection W. Eugene Smith: Photography",
+   "site": "京都国立近代美術館",
+   "url": "https://www.momak.go.jp/English/exhibitionArchive/2008/367.html",
+   "primary": false
+  }
  ]
 };
