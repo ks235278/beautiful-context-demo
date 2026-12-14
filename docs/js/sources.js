@@ -5920,5 +5920,25 @@ window.BC_SOURCES = {
    "url": "https://www.nobelprize.org/uploads/2018/06/press-38.pdf",
    "primary": true
   }
+ ],
+ "apocalypse-now--lost-in-translation": [
+  {
+   "title": "Apocalypse Now",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Apocalypse-Now",
+   "primary": false
+  },
+  {
+   "title": "Sofia Coppola: ‘I’m glad we weren’t kicked out of Tokyo making Lost in Translation’",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/oct/08/sofia-coppola-director-lost-in-translation-interview",
+   "primary": false
+  },
+  {
+   "title": "Lost in Translation",
+   "site": "Focus Features",
+   "url": "https://www.focusfeatures.com/lost_in_translation",
+   "primary": true
+  }
  ]
 };
