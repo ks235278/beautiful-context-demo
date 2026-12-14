@@ -5966,5 +5966,19 @@ window.BC_SOURCES = {
    "url": "https://www.momak.go.jp/English/exhibitionArchive/2008/367.html",
    "primary": false
   }
+ ],
+ "rabindranath-tagore--thomas-mann": [
+  {
+   "title": "Chronological representation of Rabindranath Tagore's biography",
+   "site": "Rabindra Tirtha",
+   "url": "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/event/VZlSXRlVONlUsRmeT1WNXJ1aKVVVB1TP",
+   "primary": true
+  },
+  {
+   "title": "Rabindranath Tagore in Germany",
+   "site": "Parabaas",
+   "url": "https://parabaas.com/article.php?id=7059",
+   "primary": false
+  }
  ]
 };
