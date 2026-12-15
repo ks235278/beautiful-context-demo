@@ -5786,5 +5786,227 @@ window.BC_SOURCES = {
    "url": "https://www.niikei.jp/725340/",
    "primary": false
   }
+ ],
+ "nakoikan--glenn-gould": [
+  {
+   "title": "周辺観光",
+   "site": "小天温泉 那古井館（公式）",
+   "url": "https://nakoikan.com/kankou/",
+   "primary": true
+  },
+  {
+   "title": "小説草枕発祥之地",
+   "site": "発祥の地コレクション",
+   "url": "https://840.gnpp.jp/shosetsukusamakura/",
+   "primary": false
+  },
+  {
+   "title": "漱石を読むグールド（１）",
+   "site": "熊本大学 漱石・八雲教育研究センター",
+   "url": "https://www.let.kumamoto-u.ac.jp/soseki-yakumo/2019/03/19/post-386/",
+   "primary": true
+  }
+ ],
+ "der-zauberberg--rabindranath-tagore": [
+  {
+   "title": "Rabindranath Tagore: Nationalismus（試し読み・序文）",
+   "site": "Berenberg Verlag",
+   "url": "https://www2.berenberg-verlag.de/downloads/buecher-downloads/berenberg_book_0a5e4af3b8ab.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "Thomas Mann: Der Zauberberg",
+   "site": "ドイツ歴史博物館（Lebendiges Museum Online）",
+   "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/thomas-mann-der-zauberberg",
+   "primary": true
+  }
+ ],
+ "romain-rolland--the-wind-rises": [
+  {
+   "title": "ポール・クローデルと関大ゆかりの人びと",
+   "site": "関西大学年史紀要",
+   "url": "https://www.kansai-u.ac.jp/nenshi/issue/pdf/21-1.pdf#page=46",
+   "primary": false
+  },
+  {
+   "title": "JFDB - 風立ちぬ",
+   "site": "ユニジャパン（JFDB）",
+   "url": "https://jfdb.jp/title/3834",
+   "primary": true
+  },
+  {
+   "title": "風立ちぬ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  }
+ ],
+ "war-of-the-worlds-2005--h-g-wells": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "War of the Worlds",
+   "site": "American Film Institute Catalog",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/67276",
+   "primary": false
+  },
+  {
+   "title": "The War of the Worlds — H. G. Wells",
+   "site": "Ravn Forlag",
+   "url": "https://ravn.press/books/the-war-of-the-worlds",
+   "primary": true
+  }
+ ],
+ "la-nausee--vaslav-nijinsky": [
+  {
+   "title": "National Historiographies",
+   "site": "Radical Philosophy Archive（Peter Osborne, Philosophy and Nations）",
+   "url": "https://www.radicalphilosophyarchive.com/anthology-files/Philosophy_and_Nations.pdf",
+   "primary": false
+  },
+  {
+   "title": "La nausée",
+   "site": "BnF（data.bnf.fr）",
+   "url": "https://data.bnf.fr/fr/ark%3A/12148/cb11958412x",
+   "primary": true
+  },
+  {
+   "title": "Colin Wilson",
+   "site": "Philosophy Now",
+   "url": "https://philosophynow.org/issues/49/Colin_Wilson",
+   "primary": false
+  }
+ ],
+ "rms-titanic--shoplifters": [
+  {
+   "title": "Masabumi Hosono",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono",
+   "primary": false
+  },
+  {
+   "title": "是枝裕和監督 最新作『万引き家族』公式サイト",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/staff/hosono.html",
+   "primary": true
+  },
+  {
+   "title": "細野晴臣が手掛けた『万引き家族』の音楽。是枝裕和監督が語る細野音楽の”大人な感じ”とは？",
+   "site": "Pen Online",
+   "url": "https://www.pen-online.jp/article/017514.html",
+   "primary": false
+  }
+ ],
+ "affordance--bob-dylan": [
+  {
+   "title": "The ecological approach to visual perception",
+   "site": "WorldCat",
+   "url": "https://search.worldcat.org/title/ecological-approach-to-visual-perception/oclc/844940108",
+   "primary": false
+  },
+  {
+   "title": "Affordances and the musically extended mind",
+   "site": "Frontiers in Psychology",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.01003/full",
+   "primary": false
+  },
+  {
+   "title": "The Nobel Prize in Literature 2016",
+   "site": "The Nobel Prize",
+   "url": "https://www.nobelprize.org/uploads/2018/06/press-38.pdf",
+   "primary": true
+  }
+ ],
+ "apocalypse-now--lost-in-translation": [
+  {
+   "title": "Apocalypse Now",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Apocalypse-Now",
+   "primary": false
+  },
+  {
+   "title": "Sofia Coppola: ‘I’m glad we weren’t kicked out of Tokyo making Lost in Translation’",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/oct/08/sofia-coppola-director-lost-in-translation-interview",
+   "primary": false
+  },
+  {
+   "title": "Lost in Translation",
+   "site": "Focus Features",
+   "url": "https://www.focusfeatures.com/lost_in_translation",
+   "primary": true
+  }
+ ],
+ "look-back--w-eugene-smith": [
+  {
+   "title": "藤本タツキ『ルックバック』アニメ化に「自分の絵より上手い」と賛辞　構想も明かす公式インタビュー公開〖全文〗",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0143648",
+   "primary": true
+  },
+  {
+   "title": "藤本タツキ6,000字インタビューで明かされる漫画『ルックバック』を描いた経緯、そして映画化への思いとは（SWITCH 7月号）6月20日発売",
+   "site": "SWITCH ONLINE",
+   "url": "https://www.switch-pub.co.jp/lookback_switch/",
+   "primary": true
+  },
+  {
+   "title": "W. Eugene Smith",
+   "site": "International Center of Photography",
+   "url": "https://www.icp.org/browse/archive/constituents/w-eugene-smith?page=1",
+   "primary": false
+  },
+  {
+   "title": "Recent Acquisitions from the Aileen M. Smith Collection W. Eugene Smith: Photography",
+   "site": "京都国立近代美術館",
+   "url": "https://www.momak.go.jp/English/exhibitionArchive/2008/367.html",
+   "primary": false
+  }
+ ],
+ "rabindranath-tagore--thomas-mann": [
+  {
+   "title": "Chronological representation of Rabindranath Tagore's biography",
+   "site": "Rabindra Tirtha",
+   "url": "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/event/VZlSXRlVONlUsRmeT1WNXJ1aKVVVB1TP",
+   "primary": true
+  },
+  {
+   "title": "Rabindranath Tagore in Germany",
+   "site": "Parabaas",
+   "url": "https://parabaas.com/article.php?id=7059",
+   "primary": false
+  }
+ ],
+ "barbusse-l-enfer--anatole-france": [
+  {
+   "title": "Le feu",
+   "site": "Pandor（ボルドー大学）",
+   "url": "https://pandor.ube.fr/pleade/functions/ead/detached/NC/NC_1960_08-09_n118.pdf#page=72",
+   "primary": false
+  },
+  {
+   "title": "L’Enfer (Barbusse)",
+   "site": "Wikisource",
+   "url": "https://fr.wikisource.org/wiki/L%E2%80%99Enfer_(Barbusse)",
+   "primary": true
+  }
+ ],
+ "night-on-the-galactic-railroad--shoplifters": [
+  {
+   "title": "『怪物』秘密基地は「銀河鉄道の夜」をイメージ！是枝監督の想像を超えた名シーン秘話",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0137333",
+   "primary": false
+  },
+  {
+   "title": "ABOUT THE MOVIE｜是枝裕和監督 最新作『万引き家族』公式サイト",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/about.html",
+   "primary": true
+  }
  ]
 };

@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -193,7 +193,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="宮崎駿『風立ちぬ』の作品ページへ"><div class="art"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="トーマス・マンの作品ページへ"><div class="art"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：トーマス・マン">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="宮崎駿『風立ちぬ』の作品ページへ"><div class="art"><img src="img/works/the-wind-rises.jpg" alt="宮崎駿『風立ちぬ』" data-k="the-wind-rises" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="トーマス・マンの作品ページへ"><div class="art"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：宮崎駿『風立ちぬ』">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -214,7 +214,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/matsuda-seiko--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>聖子とジブリが、同じ小説の題を借りた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>マンの主人公が、ジブリ映画に現れる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/romain-rolland--thomas-mann/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ロランの非難に、マンは一冊で答えた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rabindranath-tagore--romain-rolland/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>一通の手紙が、東西の友をつくった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/rudyard-kipling--rabindranath-tagore/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>インドから生まれた、二つの「初めて」。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/rudyard-kipling.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/thomas-mann--der-zauberberg/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>受賞理由に、『魔の山』はなかった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>マンの主人公が、ジブリ映画に現れる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/der-zauberberg--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>二郎が軽井沢で会ったカストルプという男。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/w-b-yeats--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>イェイツが頼み、そして断った戯曲。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/w-b-yeats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/t-e-lawrence--george-bernard-shaw/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>アラビアのロレンスは、ショーを名乗った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-e-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -240,7 +240,7 @@ document.addEventListener('click', function (e) {
         </form>
         <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
       </section>
-          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/der-zauberberg--the-wind-rises/" aria-label="二郎が軽井沢で会ったカストルプという男。：トーマス・マン『魔の山』 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［軽井沢の魔の山］</span><i class="rt">約25秒</i></small><b>二郎が軽井沢で会ったカストルプという男。</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/matsuda-seiko--the-wind-rises/" aria-label="聖子とジブリが、同じ小説の題を借りた。：松田聖子 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［もう一つの風立ちぬ］</span><i class="rt">約30秒</i></small><b>聖子とジブリが、同じ小説の題を借りた。</b><em>松田聖子 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/romain-rolland--thomas-mann/" aria-label="ロランの非難に、マンは一冊で答えた。：ロマン・ロラン ＋ トーマス・マン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［戦争をめぐる論争］</span><i class="rt">約25秒</i></small><b>ロランの非難に、マンは一冊で答えた。</b><em>ロマン・ロラン ＋ <span class="nb">トーマス・マン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/rabindranath-tagore--thomas-mann/" aria-label="朗読会に並んだ二人、マンは彼を見ていた。：ラビンドラナート・タゴール ＋ トーマス・マン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/rabindranath-tagore.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［ミュンヘンの朗読］</span><i class="rt">約30秒</i></small><b>朗読会に並んだ二人、マンは彼を見ていた。</b><em>ラビンドラナート・タゴール ＋ <span class="nb">トーマス・マン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/romain-rolland--the-wind-rises/" aria-label="ロランの余韻は、映画の原作へ続く。：ロマン・ロラン ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［反戦の余韻］</span><i class="rt">約40秒</i></small><b>ロランの余韻は、映画の原作へ続く。</b><em>ロマン・ロラン ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/der-zauberberg--the-wind-rises/" aria-label="二郎が軽井沢で会ったカストルプという男。：トーマス・マン『魔の山』 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［軽井沢の魔の山］</span><i class="rt">約25秒</i></small><b>二郎が軽井沢で会ったカストルプという男。</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
           
       <aside class="c-ad" aria-label="広告">
         <a href="#/ad">
@@ -253,7 +253,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/romain-rolland--thomas-mann/" aria-label="ロランの非難に、マンは一冊で答えた。：ロマン・ロラン ＋ トーマス・マン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［戦争をめぐる論争］</span><i class="rt">約25秒</i></small><b>ロランの非難に、マンは一冊で答えた。</b><em>ロマン・ロラン ＋ <span class="nb">トーマス・マン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/der-zauberberg--the-wind-rises/" aria-label="二郎が軽井沢で会ったカストルプという男。：トーマス・マン『魔の山』 ＋ 宮崎駿『風立ちぬ』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/der-zauberberg.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［軽井沢の魔の山］</span><i class="rt">約25秒</i></small><b>二郎が軽井沢で会ったカストルプという男。</b><em>トーマス・マン『魔の山』 ＋ <span class="nb">宮崎駿『風立ちぬ』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -262,103 +262,79 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/romain-rolland/?c=romain-rolland--thomas-mann">
-            <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
+          <a class="fstop" href="w/der-zauberberg/?c=der-zauberberg--the-wind-rises">
+            <span class="st-img"><img src="img/works/der-zauberberg.jpg" alt="トーマス・マン『魔の山』" data-k="der-zauberberg" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1924年</small>
+              <b>トーマス・マン『魔の山』</b><span>スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+            
+            <small>［断られた戯曲］　事実</small>
+            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/george-bernard-shaw/?c=w-b-yeats--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1856年</small>
+              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+            
+            <small>［借りた名前］　事実</small>
+            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/t-e-lawrence/?c=t-e-lawrence--george-bernard-shaw">
+            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1888年</small>
+              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--t-e-lawrence/">
+            
+            <small>［名前を捨てた英雄］　事実</small>
+            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--t-e-lawrence">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--h-g-wells/">
+            
+            <small>［盲人の国］　事実</small>
+            <b><span class="seg-copy">第1章の題は、ウェルズの短編から。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/h-g-wells/?c=the-outsider--h-g-wells">
+            <span class="st-img"><img src="img/works/h-g-wells.jpg" alt="H・G・ウェルズ" data-k="h-g-wells" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1866年</small>
-              <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
+              <b>H・G・ウェルズ</b><span>『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rabindranath-tagore--romain-rolland/">
+          <a class="seg" href="c/the-war-of-the-worlds--h-g-wells/">
             
-            <small>［一通の手紙から］　事実</small>
-            <b><span class="seg-copy">一通の手紙が、東西の友をつくった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rabindranath-tagore/?c=rabindranath-tagore--romain-rolland">
-            <span class="st-img"><img src="img/works/rabindranath-tagore.jpg" alt="ラビンドラナート・タゴール" data-k="rabindranath-tagore" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1861年</small>
-              <b>ラビンドラナート・タゴール</b><span>ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。</span></span>
+            <small>［作者と作品］　作者と作品</small>
+            <b><span class="seg-copy">火星人を描いた作者、初版の余白にも。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-war-of-the-worlds/?c=the-war-of-the-worlds--h-g-wells">
+            <span class="st-img"><img src="img/works/the-war-of-the-worlds.jpg" alt="H・G・ウェルズ『宇宙戦争』" data-k="the-war-of-the-worlds" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1898年</small>
+              <b>H・G・ウェルズ『宇宙戦争』</b><span>火星人がロンドン近郊に降り立ち、当時最大の植民地帝国だった英国に襲いかかる。侵略SFの古典。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/rudyard-kipling--rabindranath-tagore/">
+          <a class="seg" href="c/the-war-of-the-worlds--war-of-the-worlds-2005/">
             
-            <small>［インドの二人］　ハブ</small>
-            <b><span class="seg-copy">インドから生まれた、二つの「初めて」。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/rudyard-kipling/?c=rudyard-kipling--rabindranath-tagore">
-            <span class="st-img"><img src="img/works/rudyard-kipling.jpg" alt="ラドヤード・キップリング" data-k="rudyard-kipling" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>ラドヤード・キップリング</b><span>インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/rudyard-kipling--t-s-eliot/">
-            
-            <small>［詩人が選んだ詩］　事実</small>
-            <b><span class="seg-copy">荒地の詩人が、キップリングを選んだ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-s-eliot/?c=rudyard-kipling--t-s-eliot">
-            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/t-s-eliot--nobel-literature-laureates/">
-            
-            <small>［1948年の受賞］　事実</small>
-            <b><span class="seg-copy">『荒地』の詩人は、1948年に受賞した。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/nobel-literature-laureates/?c=t-s-eliot--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/nobel-literature-laureates.jpg" alt="ノーベル文学賞受賞者" data-k="nobel-literature-laureates" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1901–年</small>
-              <b>ノーベル文学賞受賞者</b><span>1901年から続くノーベル文学賞を受けた作家たち。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/the-grapes-of-wrath--nobel-literature-laureates/">
-            
-            <small>［1962年の受賞］　ハブ</small>
-            <b><span class="seg-copy">砂嵐の時代を描く作家はノーベル文学賞を得た。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-grapes-of-wrath/?c=the-grapes-of-wrath--nobel-literature-laureates">
-            <span class="st-img"><img src="img/works/the-grapes-of-wrath.jpg" alt="ジョン・スタインベック『怒りの葡萄』" data-k="the-grapes-of-wrath" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1939年</small>
-              <b>ジョン・スタインベック『怒りの葡萄』</b><span>干ばつと砂嵐、そして差し押さえで土地を追われたオクラホマの農民ジョード一家が、仕事を求めてカリフォルニアへ向かう。ピューリッツァー賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/interstellar--the-grapes-of-wrath/">
-            
-            <small>［ダストボウル］　事実</small>
-            <b><span class="seg-copy">砂嵐の農場から、星の海へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=interstellar--the-grapes-of-wrath">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/interstellar--christopher-nolan/">
-            
-            <small>［監督と作品］　作者と作品</small>
-            <b><span class="seg-copy">父と娘の時間のずれを、兄弟で書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/christopher-nolan/?c=interstellar--christopher-nolan">
-            <span class="st-img"><img src="img/works/christopher-nolan.jpg" alt="クリストファー・ノーラン" data-k="christopher-nolan" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1970年</small>
-              <b>クリストファー・ノーラン</b><span>ロンドン生まれの映画監督。『ダークナイト』『インセプション』『インターステラー』『ダンケルク』『オッペンハイマー』。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/war-of-the-worlds-2005--christopher-nolan/">
-            
-            <small>［助言のバトン］　事実</small>
-            <b><span class="seg-copy">宇宙侵略を撮った監督が戦争映画の調査を助言</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/war-of-the-worlds-2005/?c=war-of-the-worlds-2005--christopher-nolan">
+            <small>［小説から映画へ］　事実</small>
+            <b><span class="seg-copy">異星人の侵略は、父と子の逃避行になる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/war-of-the-worlds-2005/?c=the-war-of-the-worlds--war-of-the-worlds-2005">
             <span class="st-img"><img src="img/works/war-of-the-worlds-2005.jpg" alt="スピルバーグ『宇宙戦争』" data-k="war-of-the-worlds-2005" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>映画・2005年</small>
               <b>スピルバーグ『宇宙戦争』</b><span>ウェルズの小説を現代のアメリカに移し、別れた妻のもとで暮らす子どもたちを連れて逃げる父親をトム・クルーズが演じた。</span></span>
@@ -366,38 +342,62 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/war-of-the-worlds-2005--reacher/">
+          <a class="seg" href="c/war-of-the-worlds-2005--h-g-wells/">
             
-            <small>［クルーズを経由して］　ハブ</small>
-            <b><span class="seg-copy">『宇宙戦争』の主演は、リーチャーも演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/reacher/?c=war-of-the-worlds-2005--reacher">
-            <span class="st-img"><img src="img/works/reacher.jpg" alt="『リーチャー 正義のアウトロー』" data-k="reacher" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ドラマ・2022年</small>
-              <b>『リーチャー 正義のアウトロー』</b><span>リー・チャイルドの小説シリーズを原作にしたドラマ。元軍人のジャック・リーチャーが、各地の事件に立ち向かう。</span></span>
+            <small>［原作から映画へ］　作者と作品</small>
+            <b><span class="seg-copy">火星人襲来、ウェルズから映画へ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/h-g-wells/?c=war-of-the-worlds-2005--h-g-wells">
+            <span class="st-img"><img src="img/works/h-g-wells.jpg" alt="H・G・ウェルズ" data-k="h-g-wells" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1866年</small>
+              <b>H・G・ウェルズ</b><span>『タイム・マシン』『宇宙戦争』などで知られる英国の作家。短編「盲人の国」も書いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/war-of-the-worlds-2005--interstellar/">
+          <a class="seg" href="c/the-planets--the-war-of-the-worlds/">
             
-            <small>［スピルバーグを経由して］　ハブ</small>
-            <b><span class="seg-copy">守る父を撮った監督は、旅立つ父の企画にいた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/interstellar/?c=war-of-the-worlds-2005--interstellar">
-            <span class="st-img"><img src="img/works/interstellar.jpg" alt="クリストファー・ノーラン『インターステラー』" data-k="interstellar" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2014年</small>
-              <b>クリストファー・ノーラン『インターステラー』</b><span>砂嵐と作物の枯死に追い詰められた近未来の地球から、人類の移住先を探して宇宙へ向かう元宇宙飛行士と、地球に残された娘の物語。</span></span>
+            <small>［火星、戦争をもたらす者］　似ている</small>
+            <b><span class="seg-copy">組曲の最初の星は、戦争の神だった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-planets/?c=the-planets--the-war-of-the-worlds">
+            <span class="st-img"><img src="img/works/the-planets.jpg" alt="ホルスト『惑星』" data-k="the-planets" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>音楽・1918年</small>
+              <b>ホルスト『惑星』</b><span>火星・金星・水星・木星・土星・天王星・海王星の七つの楽章からなる管弦楽組曲。「木星」の旋律は、のちに英国の愛国歌「我は汝に誓う、我が祖国よ」になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/interstellar--spaceship-earth/">
+          <a class="seg" href="c/the-outsider--l-etranger/">
             
-            <small>［地球という船］　似ている</small>
-            <b><span class="seg-copy">人類は、船を乗り換えられるか。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/spaceship-earth/?c=interstellar--spaceship-earth">
-            <span class="st-img"><img src="img/works/spaceship-earth.jpg" alt="バックミンスター・フラー『宇宙船地球号 操縦マニュアル』" data-k="spaceship-earth" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1969年</small>
-              <b>バックミンスター・フラー『宇宙船地球号 操縦マニュアル』</b><span>地球を、限られた資源で航行する一隻の宇宙船にたとえ、人類はその操縦のしかたを学ばねばならないと説いた。</span></span>
+            <small>［同じ英題］　事実</small>
+            <b><span class="seg-copy">英訳の題も、アウトサイダー。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/l-etranger/?c=the-outsider--l-etranger">
+            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1942年</small>
+              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/la-nausee--l-etranger/">
+            
+            <small>［書評の往復］　事実</small>
+            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/la-nausee/?c=la-nausee--l-etranger">
+            <span class="st-img"><img src="img/works/la-nausee.jpg" alt="サルトル『嘔吐』" data-k="la-nausee" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1938年</small>
+              <b>サルトル『嘔吐』</b><span>港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/la-nausee--nobel-literature-laureates/">
+            
+            <small>［辞退した作家］　事実</small>
+            <b><span class="seg-copy">『嘔吐』の作家は、ノーベル賞を断った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/nobel-literature-laureates/?c=la-nausee--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/nobel-literature-laureates.jpg" alt="ノーベル文学賞受賞者" data-k="nobel-literature-laureates" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1901–年</small>
+              <b>ノーベル文学賞受賞者</b><span>1901年から続くノーベル文学賞を受けた作家たち。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"マンの主人公が、ジブリ映画に現れる。","alternativeHeadline":"カストルプの橋","about":[{"@type":"Movie","name":"風立ちぬ","description":"航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。","creator":{"@type":"Person","name":"宮崎駿"}},{"@type":"Person","name":"トーマス・マン","description":"ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"AI編集者 ミナト（生成AI）"},"datePublished":"2026-12-06T03:02:27.320Z","dateModified":"2026-12-06T03:02:27.320Z","inLanguage":"ja","articleBody":"『風立ちぬ』に現れるドイツ人カストルプは、トーマス・マンの小説『魔の山』の主人公と同じ名を持つ。映画では、カストルプが二郎に滞在先を「魔の山」と呼び、日本とドイツの行く末を語る。新潮社の記事も、人物名とこの台詞を『魔の山』への明確な手がかりとして紹介している。さらにシネマトゥデイが紹介する企画書には、二郎の人物像を「トーマス・マン（とヘッセ）を愛読」と記した箇所がある。マン本人が映画に関わったわけではないが、作品の中で主人公の名と小説の題がつながり、作者へ線が伸びている。","url":"https://beautifulcontext.com/c/the-wind-rises--thomas-mann/","citation":[{"@type":"CreativeWork","name":"ジブリ映画「風立ちぬ」を深く理解するための新潮文庫4作品","url":"https://www.shinchosha.co.jp/bunko/blog/2013/08/20.html","publisher":{"@type":"Organization","name":"新潮社"}},{"@type":"CreativeWork","name":"宮崎駿監督最新作をもっと楽しもう！『風立ちぬ』徹底解剖！","url":"https://www.cinematoday.jp/page/A0003770","publisher":{"@type":"Organization","name":"シネマトゥデイ"}},{"@type":"CreativeWork","name":"宮崎駿の『風立ちぬ』への聴衆反応とストリテリング戦略","url":"https://bcjjl.org/upload/pdf/bcjjlls-19-1-43.pdf#page=11","publisher":{"@type":"Organization","name":"BC Japanese Language and Literature"}}],"image":"https://beautifulcontext.com/img/works/the-wind-rises.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-the-wind-rises--thomas-mann","createdAt":"2026-12-06T03:02:27.320Z","updatedAt":"2026-12-06T03:02:27.320Z","a":{"title":"宮崎駿『風立ちぬ』","type":"映画","year":"2013","creator":"宮崎駿","slug":"the-wind-rises","order":159,"image":"img/works/the-wind-rises.jpg","credit":"『風立ちぬ』の場面写真／© 2013 Hayao Miyazaki/Studio Ghibli, NDHDMTK／出典 スタジオジブリ公式サイト","creditUrl":"https://www.ghibli.jp/works/kazetachinu/","summary":"航空技術者・堀越二郎の半生と、堀辰雄の小説『風立ちぬ』を重ねたスタジオジブリの長編アニメーション。キャッチコピーは「生きねば。」。"},"b":{"title":"トーマス・マン","type":"人物","year":"1875","creator":"作家（1875–1955）","slug":"thomas-mann","order":150,"image":"img/works/thomas-mann.jpg","credit":"1929年（ノーベル財団）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Thomas_Mann_1929.jpg","summary":"ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。"},"context":{"routeName":"カストルプの橋","label":"CONTEXT","kind":"ハブ","hub":"『魔の山』のハンス・カストルプ","score":[4,3,4,4],"headline":"マンの主人公が、\nジブリ映画に現れる。","slug":"the-wind-rises--thomas-mann","relation":"宮崎駿『風立ちぬ』 ── 『魔の山』のハンス・カストルプ ── トーマス・マン","leftStation":"風立ちぬ","rightStation":"トーマス・マン","author":"AI編集者 ミナト（生成AI）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#d42b2b"},"body":"\u003cp>\u003cstrong>『風立ちぬ』に現れるドイツ人カストルプは、トーマス・マンの小説『魔の山』の主人公と同じ名を持つ。\u003c/strong>\u003c/p>\u003cp>映画では、カストルプが二郎に滞在先を「魔の山」と呼び、日本とドイツの行く末を語る。新潮社の記事も、人物名とこの台詞を『魔の山』への明確な手がかりとして紹介している。\u003c/p>\u003cp>さらにシネマトゥデイが紹介する企画書には、二郎の人物像を「トーマス・マン（とヘッセ）を愛読」と記した箇所がある。マン本人が映画に関わったわけではないが、作品の中で主人公の名と小説の題がつながり、作者へ線が伸びている。\u003c/p>","sources":[{"title":"ジブリ映画「風立ちぬ」を深く理解するための新潮文庫4作品","site":"新潮社","url":"https://www.shinchosha.co.jp/bunko/blog/2013/08/20.html","primary":true},{"title":"宮崎駿監督最新作をもっと楽しもう！『風立ちぬ』徹底解剖！","site":"シネマトゥデイ","url":"https://www.cinematoday.jp/page/A0003770","primary":false},{"title":"宮崎駿の『風立ちぬ』への聴衆反応とストリテリング戦略","site":"BC Japanese Language and Literature","url":"https://bcjjl.org/upload/pdf/bcjjlls-19-1-43.pdf#page=11","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>

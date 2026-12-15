@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -306,14 +306,26 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
+          <a class="seg" href="c/la-nausee--vaslav-nijinsky/">
+            
+            <small>［アウトサイダー論］　ハブ</small>
+            <b><span class="seg-copy">小説の主人公と踊り手、一冊が結んだ二つの孤独</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/vaslav-nijinsky/?c=la-nausee--vaslav-nijinsky">
+            <span class="st-img"><img src="img/works/vaslav-nijinsky.jpg" alt="ヴァーツラフ・ニジンスキー" data-k="vaslav-nijinsky" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1889年</small>
+              <b>ヴァーツラフ・ニジンスキー</b><span>バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
           <a class="seg" href="c/the-outsider--vaslav-nijinsky/">
             
             <small>［最も不快な記録］　事実</small>
             <b><span class="seg-copy">いちばん不快な記録と呼ばれた手記。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/vaslav-nijinsky/?c=the-outsider--vaslav-nijinsky">
-            <span class="st-img"><img src="img/works/vaslav-nijinsky.jpg" alt="ヴァーツラフ・ニジンスキー" data-k="vaslav-nijinsky" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1889年</small>
-              <b>ヴァーツラフ・ニジンスキー</b><span>バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。</span></span>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--vaslav-nijinsky">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -342,18 +354,6 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
-            
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/t-e-lawrence--lawrence-of-arabia/">
             
             <small>［本人が止めた映画］　事実</small>
@@ -366,38 +366,38 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
             
-            <small>［借りた名前］　事実</small>
-            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=t-e-lawrence--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+          <a class="seg" href="c/john-galsworthy--lumumba/">
             
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+            <small>［コンラッド経由］　ハブ</small>
+            <b><span class="seg-copy">豪州の船上で出会う百年後、映画へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lumumba/?c=john-galsworthy--lumumba">
+            <span class="st-img"><img src="img/works/lumumba.jpg" alt="ラウル・ペック『ルムンバの叫び』" data-k="lumumba" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2000年</small>
+              <b>ラウル・ペック『ルムンバの叫び』</b><span>コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/w-b-yeats--ezra-pound/">
+          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
             
-            <small>［石の家の冬］　事実</small>
-            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
-            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+            <small>［トレンズ号の航海士］　事実</small>
+            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1857年</small>
+              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"記録に残る初演は、王の前だった。","alternativeHeadline":"王の前の初演","about":[{"@type":"CreativeWork","name":"リア王","description":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。","creator":{"@type":"Person","name":"ウィリアム・シェイクスピア"}},{"@type":"Person","name":"ウィリアム・シェイクスピア","description":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:32:00.000Z","dateModified":"2026-11-28T08:32:00.000Z","inLanguage":"ja","articleBody":"シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。","url":"https://beautifulcontext.com/c/king-lear--william-shakespeare/","citation":[{"@type":"CreativeWork","name":"King Lear","url":"https://en.wikipedia.org/wiki/King_Lear","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"『俺のこと、なんか言ってた？』解説","url":"https://ciatr.jp/topics/339802","publisher":{"@type":"Organization","name":"ciatr"}}],"image":"https://beautifulcontext.com/img/works/king-lear.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-king-lear--william-shakespeare","createdAt":"2026-11-28T08:32:00.000Z","updatedAt":"2026-11-28T08:32:00.000Z","a":{"title":"シェイクスピア『リア王』","type":"戯曲","year":"1606","creator":"ウィリアム・シェイクスピア","slug":"king-lear","order":156,"image":"img/works/king-lear.jpg","credit":"末娘コーディリア（アレクサンダー・ジョンストン画、1849）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Cordelia%2C_King_Lear%2C_Alexander_Johnston_(artist).jpg","summary":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。"},"b":{"title":"ウィリアム・シェイクスピア","type":"人物","year":"1564","creator":"劇作家（1564–1616）","slug":"william-shakespeare","order":157,"image":"img/works/william-shakespeare.jpg","credit":"チャンドス肖像画／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Shakespeare.jpg","summary":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"},"context":{"routeName":"王の前の初演","label":"CONTEXT","kind":"作者と作品","hub":"1606年の上演","score":[3,3,4,3],"headline":"記録に残る初演は、\n王の前だった。","slug":"king-lear--william-shakespeare","relation":"シェイクスピア『リア王』 ── 1606年の上演 ── ウィリアム・シェイクスピア","leftStation":"リア王","rightStation":"シェイクスピア","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#f2cf12"},"body":"\u003cp>\u003cstrong>シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。\u003c/strong>\u003c/p>\u003cp>書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。\u003c/p>\u003cp>作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。\u003c/p>\u003cp>それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。\u003c/p>","sources":[{"title":"King Lear","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/King_Lear","primary":false},{"title":"『俺のこと、なんか言ってた？』解説","site":"ciatr","url":"https://ciatr.jp/topics/339802","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>

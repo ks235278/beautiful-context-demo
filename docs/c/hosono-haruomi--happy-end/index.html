@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -214,7 +214,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>捕虜の記憶が、一つの映画になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-seed-and-the-sower.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ロックを、日本語で歌った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/happy-end--matsuda-seiko/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>アイドルの名曲を、元バンド仲間が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/matsuda-seiko--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>聖子とジブリが、同じ小説の題を借りた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-wind-rises--thomas-mann/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>マンの主人公が、ジブリ映画に現れる。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/thomas-mann.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/merry-christmas-mr-lawrence--the-seed-and-the-sower/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>捕虜の記憶が、一つの映画になった。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/merry-christmas-mr-lawrence.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-seed-and-the-sower.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ロックを、日本語で歌った。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/hosono-haruomi.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/happy-end--matsuda-seiko/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>アイドルの名曲を、元バンド仲間が書いた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/matsuda-seiko--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>聖子とジブリが、同じ小説の題を借りた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/matsuda-seiko.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/romain-rolland--the-wind-rises/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ロランの余韻は、映画の原作へ続く。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/romain-rolland.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-wind-rises.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -282,23 +282,11 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-wind-rises--thomas-mann/">
+          <a class="seg" href="c/romain-rolland--the-wind-rises/">
             
-            <small>［カストルプの橋］　ハブ</small>
-            <b><span class="seg-copy">マンの主人公が、ジブリ映画に現れる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/thomas-mann/?c=the-wind-rises--thomas-mann">
-            <span class="st-img"><img src="img/works/thomas-mann.jpg" alt="トーマス・マン" data-k="thomas-mann" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1875年</small>
-              <b>トーマス・マン</b><span>ドイツの作家。『ブッデンブローク家の人びと』『魔の山』を書き、1929年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/romain-rolland--thomas-mann/">
-            
-            <small>［戦争をめぐる論争］　事実</small>
-            <b><span class="seg-copy">ロランの非難に、マンは一冊で答えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/romain-rolland/?c=romain-rolland--thomas-mann">
+            <small>［反戦の余韻］　ハブ</small>
+            <b><span class="seg-copy">ロランの余韻は、映画の原作へ続く。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/romain-rolland/?c=romain-rolland--the-wind-rises">
             <span class="st-img"><img src="img/works/romain-rolland.jpg" alt="ロマン・ロラン" data-k="romain-rolland" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1866年</small>
               <b>ロマン・ロラン</b><span>フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。</span></span>
@@ -399,6 +387,18 @@ document.addEventListener('click', function (e) {
             <span class="st-txt"><small>映画・2005年</small>
               <b>スピルバーグ『宇宙戦争』</b><span>ウェルズの小説を現代のアメリカに移し、別れた妻のもとで暮らす子どもたちを連れて逃げる父親をトム・クルーズが演じた。</span></span>
           </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/war-of-the-worlds-2005--reacher/">
+            
+            <small>［クルーズを経由して］　ハブ</small>
+            <b><span class="seg-copy">『宇宙戦争』の主演は、リーチャーも演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/reacher/?c=war-of-the-worlds-2005--reacher">
+            <span class="st-img"><img src="img/works/reacher.jpg" alt="『リーチャー 正義のアウトロー』" data-k="reacher" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ドラマ・2022年</small>
+              <b>『リーチャー 正義のアウトロー』</b><span>リー・チャイルドの小説シリーズを原作にしたドラマ。元軍人のジャック・リーチャーが、各地の事件に立ち向かう。</span></span>
+          </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
           </section>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ロックを、日本語で歌った。","alternativeHeadline":"日本語のロック","about":[{"@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},{"@type":"MusicRecording","name":"はっぴいえんど","description":"1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。","creator":{"@type":"Person","name":"細野晴臣・大瀧詠一・松本隆・鈴木茂"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:55:00.000Z","dateModified":"2026-11-28T08:55:00.000Z","inLanguage":"ja","articleBody":"細野晴臣が最初に名を知られたのは、日本語でロックを歌ったバンド、はっぴいえんどのベーシストとしてである。はっぴいえんどは1969年、細野晴臣、大瀧詠一、松本隆、鈴木茂の4人で結成された。日本語で歌う最初のロックバンドといわれ、そのデビュー作は、ロックを日本語で歌うべきかをめぐる「日本語ロック論争」のきっかけになった。1971年の2作目『風街ろまん』は、日本語のロックが根づくことを示した作品とされ、のちに日本のロックの最高のアルバムに選ばれている。細野はその後、イエロー・マジック・オーケストラを結成する。日本語のロックから電子音楽へ。その道のりの最初の駅が、このバンドだった。","url":"https://beautifulcontext.com/c/hosono-haruomi--happy-end/","citation":[{"@type":"CreativeWork","name":"Kazemachi Roman","url":"https://en.wikipedia.org/wiki/Kazemachi_Roman","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/hosono-haruomi.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-hosono-haruomi--happy-end","createdAt":"2026-11-28T08:55:00.000Z","updatedAt":"2026-11-28T08:55:00.000Z","a":{"title":"細野晴臣","type":"人物","year":"1947","creator":"音楽家（1947–）","slug":"hosono-haruomi","order":130,"image":"img/works/hosono-haruomi.jpg","credit":"第32回東京国際映画祭（2019）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg","summary":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},"b":{"title":"はっぴいえんど","type":"音楽","year":"1969","creator":"細野晴臣・大瀧詠一・松本隆・鈴木茂","slug":"happy-end","order":132,"image":"img/works/happy-end.jpg","credit":"アルバム『風街ろまん』（1971）のジャケット／© 権利者／出典 Apple Music","creditUrl":"https://music.apple.com/jp/album/%E9%A2%A8%E8%A1%97%E3%82%8D%E3%81%BE%E3%82%93/1675259114","summary":"1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。"},"context":{"routeName":"日本語のロック","label":"CONTEXT","kind":"作者と作品","hub":"日本語ロック","score":[3,4,4,4],"headline":"ロックを、\n日本語で歌った。","slug":"hosono-haruomi--happy-end","relation":"細野晴臣 ── 日本語ロック ── はっぴいえんど","leftStation":"細野晴臣","rightStation":"はっぴいえんど","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#3447c9"},"body":"\u003cp>\u003cstrong>細野晴臣が最初に名を知られたのは、日本語でロックを歌ったバンド、はっぴいえんどのベーシストとしてである。\u003c/strong>\u003c/p>\u003cp>はっぴいえんどは1969年、細野晴臣、大瀧詠一、松本隆、鈴木茂の4人で結成された。日本語で歌う最初のロックバンドといわれ、そのデビュー作は、ロックを日本語で歌うべきかをめぐる「日本語ロック論争」のきっかけになった。\u003c/p>\u003cp>1971年の2作目『風街ろまん』は、日本語のロックが根づくことを示した作品とされ、のちに日本のロックの最高のアルバムに選ばれている。\u003c/p>\u003cp>細野はその後、イエロー・マジック・オーケストラを結成する。日本語のロックから電子音楽へ。その道のりの最初の駅が、このバンドだった。\u003c/p>","sources":[{"title":"Happy End (band)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Happy_End_(band)","primary":false},{"title":"Kazemachi Roman","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Kazemachi_Roman","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>

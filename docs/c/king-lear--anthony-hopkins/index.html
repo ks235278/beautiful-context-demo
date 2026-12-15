@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"レクター博士は、八十歳でリアになった。","alternativeHeadline":"八十歳の王","about":[{"@type":"CreativeWork","name":"リア王","description":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。","creator":{"@type":"Person","name":"ウィリアム・シェイクスピア"}},{"@type":"Person","name":"アンソニー・ホプキンス","description":"英国ウェールズ出身の俳優。『羊たちの沈黙』のハンニバル・レクター役でアカデミー主演男優賞を受賞した。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:49:00.000Z","dateModified":"2026-11-28T10:49:00.000Z","inLanguage":"ja","articleBody":"『羊たちの沈黙』のレクター博士で知られるアンソニー・ホプキンスは、2018年、80歳でリア王を演じた。リチャード・エアが監督したテレビ映画『リア王』は、物語を軍事色の濃い21世紀に移し、115分に縮めて、英国のBBC Twoで放送された。ホプキンスは若いころ、ローレンス・オリヴィエに誘われて英国の国立劇場に入った。そこで出演した舞台にも『リア王』がある。","url":"https://beautifulcontext.com/c/king-lear--anthony-hopkins/","citation":[{"@type":"CreativeWork","name":"Anthony Hopkins","url":"https://en.wikipedia.org/wiki/Anthony_Hopkins","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/king-lear.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-king-lear--anthony-hopkins","createdAt":"2026-11-28T10:49:00.000Z","updatedAt":"2026-11-28T10:49:00.000Z","a":{"title":"シェイクスピア『リア王』","type":"戯曲","year":"1606","creator":"ウィリアム・シェイクスピア","slug":"king-lear","order":156,"image":"img/works/king-lear.jpg","credit":"末娘コーディリア（アレクサンダー・ジョンストン画、1849）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Cordelia%2C_King_Lear%2C_Alexander_Johnston_(artist).jpg","summary":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。"},"b":{"title":"アンソニー・ホプキンス","type":"人物","year":"","creator":"俳優（1937–）","slug":"anthony-hopkins","order":106,"image":"img/works/anthony-hopkins.jpg","credit":"撮影 Elena Torre／CC BY-SA 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_cropped_2009.jpg","summary":"英国ウェールズ出身の俳優。『羊たちの沈黙』のハンニバル・レクター役でアカデミー主演男優賞を受賞した。"},"context":{"routeName":"八十歳の王","label":"CONTEXT","kind":"事実","hub":"2018年の『リア王』","score":[3,4,4,4],"headline":"レクター博士は、\n八十歳でリアになった。","slug":"king-lear--anthony-hopkins","relation":"シェイクスピア『リア王』 ── 2018年の『リア王』 ── アンソニー・ホプキンス","leftStation":"リア王","rightStation":"アンソニー・ホプキンス","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#d2691e"},"body":"\u003cp>\u003cstrong>『羊たちの沈黙』のレクター博士で知られるアンソニー・ホプキンスは、2018年、80歳でリア王を演じた。\u003c/strong>\u003c/p>\u003cp>リチャード・エアが監督したテレビ映画『リア王』は、物語を軍事色の濃い21世紀に移し、115分に縮めて、英国のBBC Twoで放送された。\u003c/p>\u003cp>ホプキンスは若いころ、ローレンス・オリヴィエに誘われて英国の国立劇場に入った。そこで出演した舞台にも『リア王』がある。\u003c/p>","sources":[{"title":"King Lear (2018 film)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/King_Lear_(2018_film)","primary":false},{"title":"Anthony Hopkins","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Anthony_Hopkins","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>

@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -193,7 +193,7 @@ document.addEventListener('click', function (e) {
   <div class="view-in" id="viewIn"><!--bc-body-->
       <article class="page cpage">
         <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
-        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="T・S・エリオットの作品ページへ"><div class="art"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="『うつろな人々』The Hollow Menの作品ページへ"><div class="art"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：『うつろな人々』The Hollow Men">›</button></div>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="T・S・エリオットの作品ページへ"><div class="art"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="『うつろな人々』The Hollow Menの作品ページへ"><div class="art"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：T・S・エリオット">›</button></div>
         <section class="context-lead">
           
           <div class="ed-row">
@@ -214,7 +214,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/cats--t-s-eliot/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>『荒地』の詩人が、猫の詩も書いていた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/cats.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-hollow-men--heart-of-darkness/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>詩の冒頭に、小説の一行がある。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/heart-of-darkness--john-galsworthy/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>船上の出会いが友情と文学を結ぶ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/john-galsworthy--lumumba/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>豪州の船上で出会う百年後、映画へ続く</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/john-galsworthy.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lumumba.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/happy-end--lost-in-translation/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>東京に迷う二人に、はっぴいえんどの歌。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/happy-end.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/lost-in-translation.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>爆発ではなく、すすり泣きで。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/t-s-eliot.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/george-bernard-shaw--bob-dylan/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>ノーベル賞とオスカー、両方を持つ二人。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/affordance--bob-dylan/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>知覚の理論が、音楽の聴き方へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/james-j-gibson--affordance/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>椅子は「座る」ことを差し出している。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/james-j-gibson.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/affordance.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -253,7 +253,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-hollow-men--heart-of-darkness/" aria-label="詩の冒頭に、小説の一行がある。：『うつろな人々』The Hollow Men ＋ ジョセフ・コンラッド『闇の奥』"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-hollow-men.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/heart-of-darkness.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［題辞］</span><i class="rt">約20秒</i></small><b>詩の冒頭に、小説の一行がある。</b><em>『うつろな人々』The Hollow Men ＋ <span class="nb">ジョセフ・コンラッド『闇の奥』</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/george-bernard-shaw--bob-dylan/" aria-label="ノーベル賞とオスカー、両方を持つ二人。：ジョージ・バーナード・ショー ＋ ボブ・ディラン"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/george-bernard-shaw.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/bob-dylan.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［二つの賞］</span><i class="rt">約30秒</i></small><b>ノーベル賞とオスカー、両方を持つ二人。</b><em>ジョージ・バーナード・ショー ＋ <span class="nb">ボブ・ディラン</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -262,66 +262,6 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/heart-of-darkness/?c=the-hollow-men--heart-of-darkness">
-            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>書籍・1899年</small>
-              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/heart-of-darkness--john-galsworthy/">
-            
-            <small>［トーレンス号の縁］　事実</small>
-            <b><span class="seg-copy">船上の出会いが友情と文学を結ぶ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/john-galsworthy/?c=heart-of-darkness--john-galsworthy">
-            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1867年</small>
-              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/john-galsworthy--lumumba/">
-            
-            <small>［コンラッド経由］　ハブ</small>
-            <b><span class="seg-copy">豪州の船上で出会う百年後、映画へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/lumumba/?c=john-galsworthy--lumumba">
-            <span class="st-img"><img src="img/works/lumumba.jpg" alt="ラウル・ペック『ルムンバの叫び』" data-k="lumumba" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2000年</small>
-              <b>ラウル・ペック『ルムンバの叫び』</b><span>コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
-            
-            <small>［トレンズ号の航海士］　事実</small>
-            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
-            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1857年</small>
-              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
-            
-            <small>［ロイヤル・コート］　ハブ</small>
-            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=george-bernard-shaw--john-galsworthy">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/george-bernard-shaw--bob-dylan/">
-            
-            <small>［二つの賞］　ハブ</small>
-            <b><span class="seg-copy">ノーベル賞とオスカー、両方を持つ二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
           <a class="fstop" href="w/bob-dylan/?c=george-bernard-shaw--bob-dylan">
             <span class="st-img"><img src="img/works/bob-dylan.jpg" alt="ボブ・ディラン" data-k="bob-dylan" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1941年</small>
@@ -330,74 +270,134 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+          <a class="seg" href="c/affordance--bob-dylan/">
             
-            <small>［カーツ大佐の朗読］　事実</small>
-            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/apocalypse-now/?c=the-hollow-men--apocalypse-now">
-            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1979年</small>
-              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+            <small>［音楽の知覚］　似ている</small>
+            <b><span class="seg-copy">知覚の理論が、音楽の聴き方へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/affordance/?c=affordance--bob-dylan">
+            <span class="st-img"><img src="img/works/affordance.jpg" alt="アフォーダンス" data-k="affordance" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>思想・1979年</small>
+              <b>アフォーダンス</b><span>環境が動物に与える、行為の可能性。椅子は「座る」ことを、取っ手は「つかむ」ことをアフォードする。ギブソンの造語。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
+          <a class="seg" href="c/james-j-gibson--affordance/">
             
-            <small>［監督も奥地へ］　作者と作品</small>
-            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
-            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1939年</small>
-              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
+            <small>［名づけた人］　作者と作品</small>
+            <b><span class="seg-copy">椅子は「座る」ことを差し出している。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/james-j-gibson/?c=james-j-gibson--affordance">
+            <span class="st-img"><img src="img/works/james-j-gibson.jpg" alt="ジェームズ・J・ギブソン" data-k="james-j-gibson" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1904年</small>
+              <b>ジェームズ・J・ギブソン</b><span>アメリカの知覚心理学者。環境が動物に差し出す行為の可能性を「アフォーダンス」と名づけた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/francis-ford-coppola--high-and-low/">
+          <a class="seg" href="c/tsurunoyu--nakoikan/">
             
-            <small>［黒澤明を経由して］　ハブ</small>
-            <b><span class="seg-copy">コッポラとルーカスが、黒澤の映画を支えた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/high-and-low/?c=francis-ford-coppola--high-and-low">
-            <span class="st-img"><img src="img/highlow.jpg" alt="黒澤明『天国と地獄』" data-k="high-and-low" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・1963年</small>
-              <b>黒澤明『天国と地獄』</b><span>エド・マクベインの小説『King’s Ransom』を原作に、誘拐事件を通じて企業家の倫理と社会の格差を描いた作品。</span></span>
+            <small>［湯宿と物語］　似ている</small>
+            <b><span class="seg-copy">小説に描かれた湯と、山奥に守られた湯。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tsurunoyu/?c=tsurunoyu--nakoikan">
+            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿</small>
+              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/lost-in-translation--francis-ford-coppola/">
+          <a class="seg" href="c/tazawako--tsurunoyu/">
             
-            <small>［ウイスキーの広告］　事実</small>
-            <b><span class="seg-copy">父と黒澤のCMが、娘の映画の設定に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/lost-in-translation/?c=lost-in-translation--francis-ford-coppola">
-            <span class="st-img"><img src="img/works/lost-in-translation.jpg" alt="ソフィア・コッポラ『ロスト・イン・トランスレーション』" data-k="lost-in-translation" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>映画・2003年</small>
-              <b>ソフィア・コッポラ『ロスト・イン・トランスレーション』</b><span>東京のホテルに滞在するアメリカ人の中年俳優と若い女性が、言葉の通じない街で心を通わせる物語。</span></span>
+            <small>［仙北の湖と秘湯］　ハブ</small>
+            <b><span class="seg-copy">日本一深い湖から、山の奥の湯宿へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tazawako/?c=tazawako--tsurunoyu">
+            <span class="st-img"><img src="img/works/tazawako.jpg" alt="田沢湖" data-k="tazawako" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>場所</small>
+              <b>田沢湖</b><span>秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/happy-end--lost-in-translation/">
+          <a class="seg" href="c/iris--tazawako/">
             
-            <small>［東京の夜の歌］　事実</small>
-            <b><span class="seg-copy">東京に迷う二人に、はっぴいえんどの歌。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/happy-end/?c=happy-end--lost-in-translation">
-            <span class="st-img"><img src="img/works/happy-end.jpg" alt="はっぴいえんど" data-k="happy-end" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>音楽・1969年</small>
-              <b>はっぴいえんど</b><span>1969年に結成されたロックバンド。日本語でロックを歌い、1971年の『風街ろまん』は日本のロックの名盤に挙げられる。</span></span>
+            <small>［ロケ地になった湖］　事実</small>
+            <b><span class="seg-copy">韓国ドラマのロケ地に、秋田の田沢湖もあった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/iris/?c=iris--tazawako">
+            <span class="st-img"><img src="img/works/iris.jpg" alt="韓国ドラマ『アイリス』" data-k="iris" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>ドラマ・2009年</small>
+              <b>韓国ドラマ『アイリス』</b><span>韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--henri-bergson/">
+          <a class="seg" href="c/iris--tsurunoyu/">
             
-            <small>［パリの聴講生］　事実</small>
-            <b><span class="seg-copy">若いエリオットは、ベルクソンを聴いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/henri-bergson/?c=t-s-eliot--henri-bergson">
-            <span class="st-img"><img src="img/works/henri-bergson.jpg" alt="アンリ・ベルクソン" data-k="henri-bergson" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1859年</small>
-              <b>アンリ・ベルクソン</b><span>時計で測る時間とは別の、意識の内側で流れる時間を「持続」と呼んだフランスの哲学者。1927年にノーベル文学賞を受けた。</span></span>
+            <small>［画面の中の湯宿］　事実</small>
+            <b><span class="seg-copy">主役二人の温泉デートは秋田の湯宿で撮られた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/tsurunoyu/?c=iris--tsurunoyu">
+            <span class="st-img"><img src="img/works/tsurunoyu.jpg" alt="乳頭温泉郷「鶴の湯」" data-k="tsurunoyu" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>宿</small>
+              <b>乳頭温泉郷「鶴の湯」</b><span>秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/minakata-toki-letters--minakata-kumagusu/">
+            
+            <small>［宛先の曼荼羅］　事実</small>
+            <b><span class="seg-copy">書簡の宛先に、熊楠の宇宙図。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-toki-letters/?c=minakata-toki-letters--minakata-kumagusu">
+            <span class="st-img"><img src="img/works/minakata-toki-letters.jpg" alt="『南方熊楠 土宜法竜 往復書簡』" data-k="minakata-toki-letters" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1990年</small>
+              <b>『南方熊楠 土宜法竜 往復書簡』</b><span>ロンドンで出会った南方熊楠と、真言宗の僧・土宜法龍が交わした手紙をまとめたもの。二人は仏教と科学をめぐって長い議論を交わした。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/minakata-mandala--minakata-toki-letters/">
+            
+            <small>［手紙の中の曼荼羅］　事実</small>
+            <b><span class="seg-copy">その図は、手紙に描かれていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/minakata-mandala/?c=minakata-mandala--minakata-toki-letters">
+            <span class="st-img"><img src="img/works/minakata-mandala.jpg" alt="南方曼荼羅" data-k="minakata-mandala" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>思想・1903年</small>
+              <b>南方曼荼羅</b><span>南方熊楠が、世界の因果関係が交錯し連鎖するさまを一枚の図に描いたもの。真言宗の僧・土宜法龍への手紙に記された。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/think-different--uniqlock/">
+            
+            <small>［時代を刻んだ広告］　似ている</small>
+            <b><span class="seg-copy">商品の説明をせず、ブランドを語った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/uniqlock/?c=think-different--uniqlock">
+            <span class="st-img"><img src="img/works/uniqlock.jpg" alt="UNIQLOCK" data-k="uniqlock" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>CM・2007年</small>
+              <b>UNIQLOCK</b><span>ユニクロのウェブ広告。音楽とダンスと時計を組み合わせ、時刻を刻み続けるブログパーツとして世界に広まった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/rudyard-kipling--the-white-mans-burden/">
+            
+            <small>［米国への呼びかけ］　作者と作品</small>
+            <b><span class="seg-copy">英国の詩人が、米国に呼びかけた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-white-mans-burden/?c=rudyard-kipling--the-white-mans-burden">
+            <span class="st-img"><img src="img/works/the-white-mans-burden.jpg" alt="キップリング「白人の責務」" data-k="the-white-mans-burden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>詩・1899年</small>
+              <b>キップリング「白人の責務」</b><span>1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-white-mans-burden--shooting-an-elephant/">
+            
+            <small>［帝国の内側］　ハブ</small>
+            <b><span class="seg-copy">帝国の詩の裏側を、ビルマの警官が書いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/shooting-an-elephant/?c=the-white-mans-burden--shooting-an-elephant">
+            <span class="st-img"><img src="img/works/shooting-an-elephant.jpg" alt="ジョージ・オーウェル『象を撃つ』" data-k="shooting-an-elephant" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1936年</small>
+              <b>ジョージ・オーウェル『象を撃つ』</b><span>英領ビルマの警官である語り手「私」が、暴れた象を、群衆の前で「撃たねばならなくなった」ことを書いたエッセイ。作者自身の体験に基づくとされる。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"爆発ではなく、すすり泣きで。","alternativeHeadline":"詩人と作品","about":[{"@type":"Person","name":"T・S・エリオット","description":"アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。"},{"@type":"CreativeWork","name":"うつろな人々","description":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:10:00.000Z","dateModified":"2026-09-30T06:10:00.000Z","inLanguage":"ja","articleBody":"世界は派手には終わらない、とこの詩は言う。『うつろな人々』（1925）は、「わたしたちはうつろな人間」と始まり、「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる。中身を失った人々の姿を描いたこの詩は、のちに映画『地獄の黙示録』（1979）や小説『Children of the Dust』（1985）でも引用された。","url":"https://beautifulcontext.com/c/t-s-eliot--the-hollow-men/","citation":[{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikisource.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikisource"}},{"@type":"CreativeWork","name":"The Hollow Men by T. S. Eliot","url":"https://poets.org/poem/hollow-men","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikipedia.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/t-s-eliot.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-t-s-eliot--the-hollow-men","createdAt":"2026-09-30T06:10:00.000Z","updatedAt":"2026-09-30T06:10:00.000Z","a":{"title":"T・S・エリオット","type":"人物","year":"","creator":"詩人・批評家（1888–1965）","slug":"t-s-eliot","order":114,"image":"img/works/t-s-eliot.jpg","credit":"1923年（撮影 Lady Ottoline Morrell）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:T.S._Eliot,_1923.JPG","summary":"アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。"},"b":{"title":"『うつろな人々』The Hollow Men","type":"詩","year":"1925","creator":"T・S・エリオット","slug":"the-hollow-men","order":117,"image":"img/works/the-hollow-men.jpg","credit":"題辞「A penny for the Old Guy」のガイ・フォークス人形（撮影 paddy patterson）／CC BY 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:PennyForTheGuy.jpg","summary":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。"},"context":{"routeName":"詩人と作品","label":"CONTEXT","kind":"作者と作品","hub":"詩","score":[3,4,4,5],"headline":"爆発ではなく、\nすすり泣きで。","slug":"t-s-eliot--the-hollow-men","relation":"T・S・エリオット ── 詩 ── 『うつろな人々』","leftStation":"T・S・エリオット","rightStation":"うつろな人々","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>世界は派手には終わらない、とこの詩は言う。\u003c/strong>\u003c/p>\u003cp>『うつろな人々』（1925）は、「わたしたちはうつろな人間」と始まり、「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる。\u003c/p>\u003cp>中身を失った人々の姿を描いたこの詩は、のちに映画『地獄の黙示録』（1979）や小説『Children of the Dust』（1985）でも引用された。\u003c/p>","sources":[{"title":"The Hollow Men","site":"Wikisource","url":"https://en.wikisource.org/wiki/The_Hollow_Men","primary":true},{"title":"The Hollow Men by T. S. Eliot","site":"Academy of American Poets","url":"https://poets.org/poem/hollow-men","primary":true},{"title":"The Hollow Men","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/The_Hollow_Men","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>

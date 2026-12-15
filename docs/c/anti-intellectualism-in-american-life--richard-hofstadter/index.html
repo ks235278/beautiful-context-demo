@@ -43,8 +43,8 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/app.js?v=215">
-<link rel="manifest" href="manifest.webmanifest?v=215">
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
 <link rel="apple-touch-icon" href="icon-180.png">
 <!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -75,13 +75,13 @@ if (location.hostname === 'beautifulcontext.com'){
   document.head.appendChild(ga);
 }
 </script>
-<script src="js/theme.js?v=215"></script>
-<link rel="stylesheet" href="app.css?v=215">
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
 <!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
-<link rel="stylesheet" href="ux.css?v=215">
-<link rel="stylesheet" href="fade.css?v=215">
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
 <!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
-<link rel="stylesheet" href="ink.css?v=215">
+<link rel="stylesheet" href="ink.css?v=228">
 <!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
      app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
 <style>
@@ -214,7 +214,7 @@ document.addEventListener('click', function (e) {
         <section class="journey" aria-label="CONTEXT JOURNEY">
           <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
           <p class="jr-sub">このつながりから、たどる道</p>
-          <ol class="jr"><li><a class="jr-row" href="c/anti-intellectualism--anti-intellectualism-in-american-life/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ひとつの言葉を、一冊の本が論じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ピュリッツァー賞を二度受けた歴史家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/richard-hofstadter.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/the-outsider--vaslav-nijinsky/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>いちばん不快な記録と呼ばれた手記。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--vincent-van-gogh/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>『星月夜』と、最後の言葉のあいだ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vincent-van-gogh.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/vincent-van-gogh--akira-kurosawas-dreams/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>黒澤の夢のゴッホを、スコセッシが演じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/vincent-van-gogh.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/akira-kurosawas-dreams.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+          <ol class="jr"><li><a class="jr-row" href="c/anti-intellectualism--anti-intellectualism-in-american-life/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>ひとつの言葉を、一冊の本が論じた。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>ピュリッツァー賞を二度受けた歴史家。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anti-intellectualism-in-american-life.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/richard-hofstadter.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/la-nausee--vaslav-nijinsky/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>小説の主人公と踊り手、一冊が結んだ二つの孤独</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--vaslav-nijinsky/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>いちばん不快な記録と呼ばれた手記。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/the-outsider--vincent-van-gogh/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>『星月夜』と、最後の言葉のあいだ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vincent-van-gogh.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
         </section>
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
@@ -253,7 +253,7 @@ document.addEventListener('click', function (e) {
           
           <section class="next-ctx" aria-label="次に読むつながり">
             <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
-            <a class="ctx-card" href="c/the-outsider--vaslav-nijinsky/" aria-label="いちばん不快な記録と呼ばれた手記。：コリン・ウィルソン『アウトサイダー』 ＋ ヴァーツラフ・ニジンスキー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/the-outsider.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［最も不快な記録］</span><i class="rt">約35秒</i></small><b>いちばん不快な記録と呼ばれた手記。</b><em>コリン・ウィルソン『アウトサイダー』 ＋ <span class="nb">ヴァーツラフ・ニジンスキー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+            <a class="ctx-card" href="c/la-nausee--vaslav-nijinsky/" aria-label="小説の主人公と踊り手、一冊が結んだ二つの孤独：サルトル『嘔吐』 ＋ ヴァーツラフ・ニジンスキー"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/la-nausee.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/vaslav-nijinsky.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［アウトサイダー論］</span><i class="rt">約40秒</i></small><b>小説の主人公と踊り手、一冊が結んだ二つの孤独</b><em>サルトル『嘔吐』 ＋ <span class="nb">ヴァーツラフ・ニジンスキー</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
           </section>
           
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -262,10 +262,22 @@ document.addEventListener('click', function (e) {
         <li class="stop first">
           
           
-          <a class="fstop" href="w/vaslav-nijinsky/?c=the-outsider--vaslav-nijinsky">
+          <a class="fstop" href="w/vaslav-nijinsky/?c=la-nausee--vaslav-nijinsky">
             <span class="st-img"><img src="img/works/vaslav-nijinsky.jpg" alt="ヴァーツラフ・ニジンスキー" data-k="vaslav-nijinsky" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>人物・1889年</small>
               <b>ヴァーツラフ・ニジンスキー</b><span>バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-outsider--vaslav-nijinsky/">
+            
+            <small>［最も不快な記録］　事実</small>
+            <b><span class="seg-copy">いちばん不快な記録と呼ばれた手記。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-outsider/?c=the-outsider--vaslav-nijinsky">
+            <span class="st-img"><img src="img/works/the-outsider.jpg" alt="コリン・ウィルソン『アウトサイダー』" data-k="the-outsider" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1956年</small>
+              <b>コリン・ウィルソン『アウトサイダー』</b><span>社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。</span></span>
           </a>
         </li>
         <li class="stop">
@@ -294,18 +306,6 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/the-outsider--t-e-lawrence/">
-            
-            <small>［名前を捨てた英雄］　事実</small>
-            <b><span class="seg-copy">英雄は、名前を捨てて兵卒に。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-e-lawrence/?c=the-outsider--t-e-lawrence">
-            <span class="st-img"><img src="img/works/t-e-lawrence.jpg" alt="T・E・ロレンス" data-k="t-e-lawrence" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1888年</small>
-              <b>T・E・ロレンス</b><span>第一次世界大戦でアラブの反乱に加わった英国の軍人。その体験を『知恵の七柱』に書いた。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
           <a class="seg" href="c/t-e-lawrence--lawrence-of-arabia/">
             
             <small>［本人が止めた映画］　事実</small>
@@ -318,86 +318,86 @@ document.addEventListener('click', function (e) {
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-e-lawrence--george-bernard-shaw/">
+          <a class="seg" href="c/george-bernard-shaw--john-galsworthy/">
             
-            <small>［借りた名前］　事実</small>
-            <b><span class="seg-copy">アラビアのロレンスは、ショーを名乗った。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/george-bernard-shaw/?c=t-e-lawrence--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/george-bernard-shaw.jpg" alt="ジョージ・バーナード・ショー" data-k="george-bernard-shaw" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1856年</small>
-              <b>ジョージ・バーナード・ショー</b><span>ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。</span></span>
+            <small>［ロイヤル・コート］　ハブ</small>
+            <b><span class="seg-copy">同じ劇場から、二人の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/john-galsworthy/?c=george-bernard-shaw--john-galsworthy">
+            <span class="st-img"><img src="img/works/john-galsworthy.jpg" alt="ジョン・ゴールズワージー" data-k="john-galsworthy" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1867年</small>
+              <b>ジョン・ゴールズワージー</b><span>英国の作家・劇作家。『フォーサイト家物語』で知られ、1932年にノーベル文学賞を受けた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/w-b-yeats--george-bernard-shaw/">
+          <a class="seg" href="c/john-galsworthy--lumumba/">
             
-            <small>［断られた戯曲］　事実</small>
-            <b><span class="seg-copy">イェイツが頼み、そして断った戯曲。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/w-b-yeats/?c=w-b-yeats--george-bernard-shaw">
-            <span class="st-img"><img src="img/works/w-b-yeats.jpg" alt="W・B・イェイツ" data-k="w-b-yeats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物・1865年</small>
-              <b>W・B・イェイツ</b><span>ダブリン生まれの詩人・劇作家。アイルランドの演劇運動を率い、1923年にノーベル文学賞を受けた。</span></span>
+            <small>［コンラッド経由］　ハブ</small>
+            <b><span class="seg-copy">豪州の船上で出会う百年後、映画へ続く</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/lumumba/?c=john-galsworthy--lumumba">
+            <span class="st-img"><img src="img/works/lumumba.jpg" alt="ラウル・ペック『ルムンバの叫び』" data-k="lumumba" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・2000年</small>
+              <b>ラウル・ペック『ルムンバの叫び』</b><span>コンゴ独立の指導者パトリス・ルムンバの、首相就任から殺害までを描いた映画。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/w-b-yeats--ezra-pound/">
+          <a class="seg" href="c/john-galsworthy--joseph-conrad/">
             
-            <small>［石の家の冬］　事実</small>
-            <b><span class="seg-copy">秘書の若い詩人が、能の遺稿を持っていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/ezra-pound/?c=w-b-yeats--ezra-pound">
-            <span class="st-img"><img src="img/works/ezra-pound.jpg" alt="エズラ・パウンド" data-k="ezra-pound" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>エズラ・パウンド</b><span>アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。</span></span>
+            <small>［トレンズ号の航海士］　事実</small>
+            <b><span class="seg-copy">船の一等航海士は、まだ作家ではなかった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/joseph-conrad/?c=john-galsworthy--joseph-conrad">
+            <span class="st-img"><img src="img/works/joseph-conrad.jpg" alt="ジョセフ・コンラッド" data-k="joseph-conrad" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1857年</small>
+              <b>ジョセフ・コンラッド</b><span>ポーランド生まれの英国の小説家。船乗りとして世界の海を渡ったのち、英語で『闇の奥』『ロード・ジム』などを書いた。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/ezra-pound--the-waste-land/">
+          <a class="seg" href="c/heart-of-darkness--john-galsworthy/">
             
-            <small>［削った友人］　事実</small>
-            <b><span class="seg-copy">友人の赤ペンが、『荒地』を形にした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-waste-land/?c=ezra-pound--the-waste-land">
-            <span class="st-img"><img src="img/works/the-waste-land.jpg" alt="長編詩『荒地』The Waste Land" data-k="the-waste-land" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>詩・1922年</small>
-              <b>長編詩『荒地』The Waste Land</b><span>「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。</span></span>
+            <small>［トーレンス号の縁］　事実</small>
+            <b><span class="seg-copy">船上の出会いが友情と文学を結ぶ</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/heart-of-darkness/?c=heart-of-darkness--john-galsworthy">
+            <span class="st-img"><img src="img/works/heart-of-darkness.jpg" alt="ジョセフ・コンラッド『闇の奥』" data-k="heart-of-darkness" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1899年</small>
+              <b>ジョセフ・コンラッド『闇の奥』</b><span>象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。</span></span>
           </a>
         </li>
         <li class="stop">
           
-          <a class="seg" href="c/t-s-eliot--the-waste-land/">
+          <a class="seg" href="c/the-hollow-men--heart-of-darkness/">
             
-            <small>［詩人と作品］　作者と作品</small>
-            <b><span class="seg-copy">四月は、いちばん残酷な月。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/t-s-eliot/?c=t-s-eliot--the-waste-land">
-            <span class="st-img"><img src="img/works/t-s-eliot.jpg" alt="T・S・エリオット" data-k="t-s-eliot" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>人物</small>
-              <b>T・S・エリオット</b><span>アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/cats--t-s-eliot/">
-            
-            <small>［猫の詩集］　事実</small>
-            <b><span class="seg-copy">『荒地』の詩人が、猫の詩も書いていた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/cats/?c=cats--t-s-eliot">
-            <span class="st-img"><img src="img/works/cats.jpg" alt="ミュージカル『キャッツ』" data-k="cats" loading="lazy" decoding="async"></span>
-            <span class="st-txt"><small>ミュージカル・1981年</small>
-              <b>ミュージカル『キャッツ』</b><span>T・S・エリオットの詩集『Old Possum’s Book of Practical Cats』（1939）をもとにしたミュージカル。1981年にロンドンで初演された。</span></span>
-          </a>
-        </li>
-        <li class="stop">
-          
-          <a class="seg" href="c/t-s-eliot--the-hollow-men/">
-            
-            <small>［詩人と作品］　作者と作品</small>
-            <b><span class="seg-copy">爆発ではなく、すすり泣きで。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
-          <a class="fstop" href="w/the-hollow-men/?c=t-s-eliot--the-hollow-men">
+            <small>［題辞］　事実</small>
+            <b><span class="seg-copy">詩の冒頭に、小説の一行がある。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/the-hollow-men/?c=the-hollow-men--heart-of-darkness">
             <span class="st-img"><img src="img/works/the-hollow-men.jpg" alt="『うつろな人々』The Hollow Men" data-k="the-hollow-men" loading="lazy" decoding="async"></span>
             <span class="st-txt"><small>詩・1925年</small>
               <b>『うつろな人々』The Hollow Men</b><span>「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/the-hollow-men--apocalypse-now/">
+            
+            <small>［カーツ大佐の朗読］　事実</small>
+            <b><span class="seg-copy">ジャングルの奥で、カーツ大佐が詩を読む。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/apocalypse-now/?c=the-hollow-men--apocalypse-now">
+            <span class="st-img"><img src="img/works/apocalypse-now.jpg" alt="コッポラ『地獄の黙示録』" data-k="apocalypse-now" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・1979年</small>
+              <b>コッポラ『地獄の黙示録』</b><span>ベトナム戦争のさなか、軍を離れて奥地に王国を築いたカーツ大佐の暗殺を命じられた大尉の旅。1979年のカンヌ国際映画祭でパルム・ドールを受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/apocalypse-now--francis-ford-coppola/">
+            
+            <small>［監督も奥地へ］　作者と作品</small>
+            <b><span class="seg-copy">映画の撮影そのものが、地獄の行軍になった。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/francis-ford-coppola/?c=apocalypse-now--francis-ford-coppola">
+            <span class="st-img"><img src="img/works/francis-ford-coppola.jpg" alt="フランシス・フォード・コッポラ" data-k="francis-ford-coppola" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1939年</small>
+              <b>フランシス・フォード・コッポラ</b><span>『ゴッドファーザー』『地獄の黙示録』の映画監督。</span></span>
           </a>
         </li></ol>
             <div class="rail-more" id="railMore" aria-hidden="true"></div>
@@ -413,20 +413,20 @@ document.addEventListener('click', function (e) {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ピュリッツァー賞を二度受けた歴史家。","alternativeHeadline":"著者と作品","about":[{"@type":"Book","name":"アメリカの反知性主義","description":"アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。","creator":{"@type":"Person","name":"リチャード・ホーフスタッター（田村哲夫 訳）"}},{"@type":"Person","name":"リチャード・ホーフスタッター","description":"アメリカの歴史家。コロンビア大学で教え、『アメリカの反知性主義』などで二度ピュリッツァー賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:10:00.000Z","dateModified":"2026-09-30T05:10:00.000Z","inLanguage":"ja","articleBody":"歴史家は、自分の国に根づく知性への不信を、歴史をさかのぼって論じた。リチャード・ホーフスタッターはコロンビア大学の歴史家。『改革の時代』と『アメリカの反知性主義』で、二度ピュリッツァー賞を受けた。ホーフスタッターによれば、「反知性主義」という言葉が急に使われはじめたのは1950年代。背景には、マッカーシズムと1952年の大統領選挙があった。1963年の『アメリカの反知性主義』で彼は、ニューイングランドの成立からのアメリカ史をたどり、この言葉が登場する前から反知性主義はアメリカにあったと論じた。","url":"https://beautifulcontext.com/c/anti-intellectualism-in-american-life--richard-hofstadter/","citation":[{"@type":"CreativeWork","name":"Richard Hofstadter","url":"https://c250.columbia.edu/c250_celebrates/remarkable_columbians/richard_hofstadter.html","publisher":{"@type":"Organization","name":"Columbia University (Columbia 250)"}},{"@type":"CreativeWork","name":"Richard Hofstadter","url":"https://en.wikipedia.org/wiki/Richard_Hofstadter","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"反知性主義","url":"https://ja.wikipedia.org/wiki/%E5%8F%8D%E7%9F%A5%E6%80%A7%E4%B8%BB%E7%BE%A9","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Pulitzer Prize for General Nonfiction","url":"https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/anti-intellectualism-in-american-life.jpg"}</script>
 
-<script src="js/config.js?v=215"></script>
+<script src="js/config.js?v=228"></script>
 <script type="application/json" id="bc-page">{"c":{"id":"seed-anti-intellectualism-in-american-life--richard-hofstadter","createdAt":"2026-09-30T05:10:00.000Z","updatedAt":"2026-09-30T05:10:00.000Z","a":{"title":"アメリカの反知性主義","type":"書籍","year":"1963","creator":"リチャード・ホーフスタッター（田村哲夫 訳）","slug":"anti-intellectualism-in-american-life","order":122,"image":"img/works/anti-intellectualism-in-american-life.jpg","credit":"みすず書房版の表紙／© みすず書房／出典 みすず書房","creditUrl":"https://www.msz.co.jp/book/detail/07066/","summary":"アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。"},"b":{"title":"リチャード・ホーフスタッター","type":"人物","year":"","creator":"歴史家（1916–1970）","slug":"richard-hofstadter","order":123,"image":"img/works/richard-hofstadter.jpg","credit":"ホーフスタッターが教えたコロンビア大学の「アルマ・マーテル」像／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Almamater.jpg","summary":"アメリカの歴史家。コロンビア大学で教え、『アメリカの反知性主義』などで二度ピュリッツァー賞を受けた。"},"context":{"routeName":"著者と作品","label":"CONTEXT","kind":"作者と作品","hub":"著者","score":[3,3,4,5],"headline":"ピュリッツァー賞を\n二度受けた歴史家。","slug":"anti-intellectualism-in-american-life--richard-hofstadter","relation":"リチャード・ホーフスタッター ── 著者 ── 『アメリカの反知性主義』","leftStation":"アメリカの反知性主義","rightStation":"ホーフスタッター","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>歴史家は、自分の国に根づく知性への不信を、歴史をさかのぼって論じた。\u003c/strong>\u003c/p>\u003cp>リチャード・ホーフスタッターはコロンビア大学の歴史家。『改革の時代』と『アメリカの反知性主義』で、二度ピュリッツァー賞を受けた。\u003c/p>\u003cp>ホーフスタッターによれば、「反知性主義」という言葉が急に使われはじめたのは1950年代。背景には、マッカーシズムと1952年の大統領選挙があった。1963年の『アメリカの反知性主義』で彼は、ニューイングランドの成立からのアメリカ史をたどり、この言葉が登場する前から反知性主義はアメリカにあったと論じた。\u003c/p>","sources":[{"title":"Richard Hofstadter","site":"Columbia University (Columbia 250)","url":"https://c250.columbia.edu/c250_celebrates/remarkable_columbians/richard_hofstadter.html","primary":true},{"title":"Richard Hofstadter","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/Richard_Hofstadter","primary":false},{"title":"反知性主義","site":"Wikipedia","url":"https://ja.wikipedia.org/wiki/%E5%8F%8D%E7%9F%A5%E6%80%A7%E4%B8%BB%E7%BE%A9","primary":false},{"title":"Pulitzer Prize for General Nonfiction","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction","primary":false}]}}}</script>
 <!--bc-list-->
-<script src="data/base.js?h=27a4c8fb"></script>
+<script src="data/base.js?h=76544cdb"></script>
 <!--/bc-list-->
-<script src="js/backend.js?v=215"></script>
-<script src="js/store.js?v=215"></script>
-<script src="js/social.js?v=215"></script>
-<script src="js/render.js?v=215"></script>
-<script src="js/login.js?v=215"></script>
-<script src="js/login-page.js?v=215"></script>
-<script src="js/report.js?v=215"></script>
-<script src="js/my-page.js?v=215"></script>
-<script src="js/transition.js?v=215"></script>
-<script src="js/app.js?v=215"></script>
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
 </body>
 </html>
