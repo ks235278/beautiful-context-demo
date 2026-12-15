@@ -5980,5 +5980,19 @@ window.BC_SOURCES = {
    "url": "https://parabaas.com/article.php?id=7059",
    "primary": false
   }
+ ],
+ "barbusse-l-enfer--anatole-france": [
+  {
+   "title": "Le feu",
+   "site": "Pandor（ボルドー大学）",
+   "url": "https://pandor.ube.fr/pleade/functions/ead/detached/NC/NC_1960_08-09_n118.pdf#page=72",
+   "primary": false
+  },
+  {
+   "title": "L’Enfer (Barbusse)",
+   "site": "Wikisource",
+   "url": "https://fr.wikisource.org/wiki/L%E2%80%99Enfer_(Barbusse)",
+   "primary": true
+  }
  ]
 };
