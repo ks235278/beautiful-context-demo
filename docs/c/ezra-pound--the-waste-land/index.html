@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>『荒地』は、もっと長い詩だった。</h2><p>エリオットは『荒地』の草稿を、友人の詩人エズラ・パウンドに見せた。パウンドは大胆に手を入れ、詩はおよそ半分の長さになった。</p><p>1925年の再刊で、エリオットはこの詩をパウンドに捧げ、「より優れた匠」（il miglior fabbro）という献辞を添えた。ダンテ『神曲』煉獄篇に由来する言葉だ。一篇の詩の後ろには、もう一人の詩人の手がある。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>草稿の編集</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://poets.org/poem/waste-land" target="_blank" rel="noopener">The Waste Land by T. S. Eliot</a><small>Academy of American Poets</small></li><li><a href="https://en.wikipedia.org/wiki/The_Waste_Land" target="_blank" rel="noopener">The Waste Land</a><small>Wikipedia</small></li><li><a href="https://en.wikipedia.org/wiki/Ezra_Pound" target="_blank" rel="noopener">Ezra Pound</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"友人の赤ペンが、『荒地』を形にした。","alternativeHeadline":"削った友人","about":[{"@type":"Person","name":"エズラ・パウンド","description":"アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。"},{"@type":"CreativeWork","name":"荒地","description":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:20:00.000Z","dateModified":"2026-09-30T06:20:00.000Z","inLanguage":"ja","articleBody":"『荒地』は、もっと長い詩だった。エリオットは『荒地』の草稿を、友人の詩人エズラ・パウンドに見せた。パウンドは大胆に手を入れ、詩はおよそ半分の長さになった。1925年の再刊で、エリオットはこの詩をパウンドに捧げ、「より優れた匠」（il miglior fabbro）という献辞を添えた。ダンテ『神曲』煉獄篇に由来する言葉だ。一篇の詩の後ろには、もう一人の詩人の手がある。","url":"https://beautifulcontext.com/c/ezra-pound--the-waste-land/","citation":[{"@type":"CreativeWork","name":"The Waste Land by T. S. Eliot","url":"https://poets.org/poem/waste-land","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Waste Land","url":"https://en.wikipedia.org/wiki/The_Waste_Land","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Ezra Pound","url":"https://en.wikipedia.org/wiki/Ezra_Pound","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/ezra-pound.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-ezra-pound--the-waste-land","createdAt":"2026-09-30T06:20:00.000Z","updatedAt":"2026-09-30T06:20:00.000Z","a":{"title":"エズラ・パウンド","type":"人物","year":"","creator":"詩人（1885–1972）","slug":"ezra-pound","order":115,"image":"img/works/ezra-pound.jpg","credit":"1913年（撮影 Alvin Langdon Coburn）／CC0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Ezra_Pound_by_Alvin_Langdon_Coburn,_1913,_collotype_photograph,_from_the_National_Portrait_Gallery_-_NPG-NPG_78_14Pound-000001.jpg","summary":"アメリカの詩人。モダニズムの詩を牽引し、エリオットの『荒地』の草稿に大胆に手を入れて仕上げを助けた。"},"b":{"title":"長編詩『荒地』The Waste Land","type":"詩","year":"1922","creator":"T・S・エリオット","slug":"the-waste-land","order":116,"image":"img/works/the-waste-land.jpg","credit":"『荒地』が初めて載った季刊誌「The Criterion」創刊号（1922年10月）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:THE_CRITERION_PORTADA.jpg","summary":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。"},"context":{"routeName":"削った友人","label":"CONTEXT","kind":"事実","hub":"草稿の編集","score":[5,4,4,5],"headline":"友人の赤ペンが、\n『荒地』を形にした。","slug":"ezra-pound--the-waste-land","relation":"エズラ・パウンド ── 草稿を削る ── 『荒地』","leftStation":"エズラ・パウンド","rightStation":"荒地","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#f2cf12"},"body":"\u003cp>\u003cstrong>『荒地』は、もっと長い詩だった。\u003c/strong>\u003c/p>\u003cp>エリオットは『荒地』の草稿を、友人の詩人エズラ・パウンドに見せた。パウンドは大胆に手を入れ、詩はおよそ半分の長さになった。\u003c/p>\u003cp>1925年の再刊で、エリオットはこの詩をパウンドに捧げ、「より優れた匠」（il miglior fabbro）という献辞を添えた。ダンテ『神曲』煉獄篇に由来する言葉だ。一篇の詩の後ろには、もう一人の詩人の手がある。\u003c/p>","sources":[{"title":"The Waste Land by T. S. Eliot","site":"Academy of American Poets","url":"https://poets.org/poem/waste-land","primary":true},{"title":"The Waste Land (Eliot, 1922)","site":"Wikisource","url":"https://en.wikisource.org/wiki/The_Waste_Land_(Eliot,_1922)","primary":true},{"title":"The Waste Land","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/The_Waste_Land","primary":false},{"title":"Ezra Pound","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/Ezra_Pound","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

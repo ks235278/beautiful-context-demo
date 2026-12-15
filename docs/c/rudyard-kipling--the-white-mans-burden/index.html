@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>キップリングの詩「白人の責務」は、英国ではなく米国に向けて書かれた。</h2><p>1899年2月に発表されたこの詩は、米西戦争ののち米国が手に入れたフィリピンを、米国自身が治めるよう促すものだった。</p><p>「白人の責務を担え」と繰り返す詩句は、文明を広めることを白人の使命とみなす考えを表し、のちに帝国主義を象徴する言葉として引かれるようになる。</p><p>8年後の1907年、キップリングは英語で書く作家として初めて、また41歳という史上最年少で、ノーベル文学賞を受けた。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>作者と作品</b></span><span>ハブ<b>「白人の責務」</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikipedia.org/wiki/The_White_Man%27s_Burden" target="_blank" rel="noopener">The White Man's Burden</a><small>Wikipedia（英語版）</small></li><li><a href="https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature" target="_blank" rel="noopener">1907 Nobel Prize in Literature</a><small>Wikipedia（英語版）</small></li><li><a href="https://guinnessworldrecords.com/world-records/youngest-recipient-of-the-nobel-prize-for-literature" target="_blank" rel="noopener">Youngest recipient of the Nobel Prize for literature</a><small>Guinness World Records</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"英国の詩人が、米国に呼びかけた。","alternativeHeadline":"米国への呼びかけ","about":[{"@type":"Person","name":"ラドヤード・キップリング","description":"インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。"},{"@type":"CreativeWork","name":"キップリング「白人の責務」","description":"1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。","creator":{"@type":"Person","name":"ラドヤード・キップリング"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:43:00.000Z","dateModified":"2026-11-28T08:43:00.000Z","inLanguage":"ja","articleBody":"キップリングの詩「白人の責務」は、英国ではなく米国に向けて書かれた。1899年2月に発表されたこの詩は、米西戦争ののち米国が手に入れたフィリピンを、米国自身が治めるよう促すものだった。「白人の責務を担え」と繰り返す詩句は、文明を広めることを白人の使命とみなす考えを表し、のちに帝国主義を象徴する言葉として引かれるようになる。8年後の1907年、キップリングは英語で書く作家として初めて、また41歳という史上最年少で、ノーベル文学賞を受けた。","url":"https://beautifulcontext.com/c/rudyard-kipling--the-white-mans-burden/","citation":[{"@type":"CreativeWork","name":"The White Man's Burden","url":"https://en.wikipedia.org/wiki/The_White_Man%27s_Burden","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"1907 Nobel Prize in Literature","url":"https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Youngest recipient of the Nobel Prize for literature","url":"https://guinnessworldrecords.com/world-records/youngest-recipient-of-the-nobel-prize-for-literature","publisher":{"@type":"Organization","name":"Guinness World Records"}}],"image":"https://beautifulcontext.com/img/works/rudyard-kipling.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-rudyard-kipling--the-white-mans-burden","createdAt":"2026-11-28T08:43:00.000Z","updatedAt":"2026-11-28T08:43:00.000Z","a":{"title":"ラドヤード・キップリング","type":"人物","year":"1865","creator":"作家（1865–1936）","slug":"rudyard-kipling","order":143,"image":"img/works/rudyard-kipling.jpg","credit":"1895年（撮影 Elliott & Fry）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg","summary":"インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。"},"b":{"title":"キップリング「白人の責務」","type":"詩","year":"1899","creator":"ラドヤード・キップリング","slug":"the-white-mans-burden","order":144,"image":"img/works/the-white-mans-burden.jpg","credit":"雑誌『ジャッジ』の風刺画（1899、ヴィクター・ギラム画）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:%22The_White_Man's_Burden%22_Judge_1899.png","summary":"1899年に発表された詩。米国にフィリピンの統治を担うよう呼びかけ、帝国主義を象徴する言葉になった。"},"context":{"routeName":"米国への呼びかけ","label":"CONTEXT","kind":"作者と作品","hub":"「白人の責務」","score":[3,3,4,4],"headline":"英国の詩人が、\n米国に呼びかけた。","slug":"rudyard-kipling--the-white-mans-burden","relation":"ラドヤード・キップリング ── 「白人の責務」 ── キップリング「白人の責務」","leftStation":"キップリング","rightStation":"白人の責務","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>キップリングの詩「白人の責務」は、英国ではなく米国に向けて書かれた。\u003c/strong>\u003c/p>\u003cp>1899年2月に発表されたこの詩は、米西戦争ののち米国が手に入れたフィリピンを、米国自身が治めるよう促すものだった。\u003c/p>\u003cp>「白人の責務を担え」と繰り返す詩句は、文明を広めることを白人の使命とみなす考えを表し、のちに帝国主義を象徴する言葉として引かれるようになる。\u003c/p>\u003cp>8年後の1907年、キップリングは英語で書く作家として初めて、また41歳という史上最年少で、ノーベル文学賞を受けた。\u003c/p>","sources":[{"title":"The White Man's Burden","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/The_White_Man%27s_Burden","primary":false},{"title":"1907 Nobel Prize in Literature","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature","primary":false},{"title":"Youngest recipient of the Nobel Prize for literature","site":"Guinness World Records","url":"https://guinnessworldrecords.com/world-records/youngest-recipient-of-the-nobel-prize-for-literature","primary":true}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

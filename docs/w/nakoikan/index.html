@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -221,8 +220,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"那古井館","description":"明治元年創業を掲げる、熊本・小天温泉の宿。","url":"https://beautifulcontext.com/w/nakoikan/","image":"https://beautifulcontext.com/img/nakoikan.jpg","subjectOf":[{"@type":"Article","headline":"「那古井」は、地図の上にもあった。","url":"https://beautifulcontext.com/c/kusamakura--nakoikan/"},{"@type":"Article","headline":"小説に描かれた湯と、山奥に守られた湯。","url":"https://beautifulcontext.com/c/tsurunoyu--nakoikan/"}]}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"w":[["nakoikan","",""]]}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

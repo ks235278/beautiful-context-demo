@@ -75,6 +75,9 @@
 
   /* ---------- コンテクスト ---------- */
   let filter = 'all', query = '';
+  /* 何千本になっても重くしないよう、並べるのは先頭から。下のボタンで足す（絞り込みを変えたら、また先頭から） */
+  const STEP = 200;
+  let shown = STEP;
   const isDraft = (e) => e.context.review === 'ai';
   /* 四軸 [意外性, 共感度, コンテンツ性, 世界観近似性] */
   const scoreOf = (c) => Array.isArray(c.score) && c.score.length === 4 ? c.score.map((v) => +v || 0) : null;
@@ -86,7 +89,7 @@
     const q = query.trim().toLowerCase();
     const list = all.filter((e) => (filter === 'all' || (filter === 'ai' ? isDraft(e) : e.status === filter)) &&
       (!q || [e.a.title, e.b.title, e.context.routeName, e.context.headline, e.context.author, e.context.hub, e.context.kind].join(' ').toLowerCase().includes(q)));
-    const rows = list.map((e) => {
+    const rows = list.slice(0, shown).map((e) => {
       const c = e.context, sc = scoreOf(c);
       return `
       <div class="item${e.status !== 'public' ? ' dim' : ''}" data-id="${esc(e.id)}"${e.remote ? ' data-remote' : ''}>
@@ -128,6 +131,7 @@
           <input class="search" type="search" data-query value="${esc(query)}" placeholder="作品名・路線名・書き手で探す" aria-label="絞り込み">
         </div>
         <div class="list">${rows || '<p class="empty">該当するコンテクストはありません。</p>'}</div>
+        ${list.length > shown ? `<p class="more-ctx"><button type="button" class="btn" data-more-ctx>さらに ${Math.min(STEP, list.length - shown)} 件を表示（残り ${list.length - shown} 件）</button></p>` : ''}
       </div></section>`;
   }
 
@@ -628,7 +632,7 @@
 
   /* ---------- つながり一覧（Excel で開ける CSV） ----------
      先生や編集者が表計算で確かめ、書き直せるように。BOM を付けて文字化けを防ぐ。 */
-  function downloadCSV(){
+  async function downloadCSV(){
     const cell = (v) => {
       const s = String(v == null ? '' : v);
       return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
@@ -636,6 +640,7 @@
     const head = ['作品A', '作品B', '路線名', '見出し', '型', 'ハブ', '意外性', '共感度', 'コンテンツ性', '世界観近似性', '合計',
       '状態', 'AGM', '書き手', '関係', '本文', 'ページ'];
     const base = location.href.replace(/manage\.html.*$/, 'index.html');
+    await S.loadAll();          /* 本文は、一覧には入っていない。書き出すときに全部を読む */
     const rows = S.all().map((e) => {
       const c = e.context, sc = scoreOf(c) || ['', '', '', ''];
       return [e.a.title, e.b.title, c.routeName, c.headline.replace(/\n/g, ''), c.kind || '', c.hub || '',
@@ -723,17 +728,23 @@
   });
 
   main.addEventListener('input', (ev) => {
-    if (ev.target.matches('[data-query]')){ query = ev.target.value; draw(true); }
+    if (ev.target.matches('[data-query]')){ query = ev.target.value; shown = STEP; draw(true); }
   });
 
   main.addEventListener('click', (ev) => {
     const t = ev.target;
     const row = t.closest('[data-id]');
-    if (t.closest('[data-filter]')){ filter = t.closest('[data-filter]').dataset.filter; draw(); return; }
+    if (t.closest('[data-filter]')){ filter = t.closest('[data-filter]').dataset.filter; shown = STEP; draw(); return; }
+    if (t.matches('[data-more-ctx]')){ shown += STEP; const y = window.scrollY; draw(); window.scrollTo(0, y); return; }
     if (t.matches('[data-approve]') && row){
       S.approve(row.dataset.id); toast('承認しました。ページの表示が「確認済み」になります'); draw(); return;
     }
-    if (t.matches('[data-csv]')){ downloadCSV(); toast('つながり一覧を書き出しました'); return; }
+    if (t.matches('[data-csv]')){
+      t.disabled = true; toast('書き出しています…');
+      downloadCSV().then(() => toast('つながり一覧を書き出しました'), () => toast('読み込めませんでした。通信を確かめてください'))
+        .then(() => { t.disabled = false; });
+      return;
+    }
     const rc = t.closest('[data-cm-remote]');
     if (rc && (t.matches('[data-cm-ok]') || t.matches('[data-cm-hide]'))){
       const ok = t.matches('[data-cm-ok]');

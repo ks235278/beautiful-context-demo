@@ -2,7 +2,7 @@
 // → 新しい作品の絵 → seed.js / sources.js に足す → 静的ページ → push（= BC に出る）
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadSite, findWork, applyDraft, bumpVersion, pairKey, normTitle } from './site.mjs';
+import { loadSite, findWork, applyDraft, pairKey, normTitle } from './site.mjs';
 import { normalizeDraft, checkUrls } from './check.mjs';
 import { GptError } from './gpt.mjs';
 import { LABEL } from './writers.mjs';
@@ -224,12 +224,13 @@ export async function runJob(job, { cfg, stateDir, emit, signal, mode = 'publish
       if (w.imageFile) fs.copyFileSync(w.imageFile, path.join(siteDir, 'docs', 'img', 'works', `${w.slug}.jpg`));
     }
     const applied = applyDraft(site, draft, { editor });
-    const v = bumpVersion(siteDir);
-    emit('apply', `seed.js に足した：${applied.slug}（新しい作品 ${applied.newWorks}、?v=${v}）`);
+    /* ?v= は上げない：つながりは docs/data/ の一覧と中身に入り、印（?h=）だけが変わる（prerender がはじめに作る）。
+       ?v= を上げると、読みに来た人の端末が一本ごとに CSS・JS をすべて取り直してしまう */
+    emit('apply', `seed.js に足した：${applied.slug}（新しい作品 ${applied.newWorks}）`);
     buildSite(cfg, siteDir, emit);
     const aT = draft.a.title, bT = draft.b.title;
     const okUrls = urls?.results.filter((u) => u.state === 'ok').length ?? 0;
-    const msg = `AI のつながり「${aT}」×「${bT}」を足す（?v=${v}）\n\n`
+    const msg = `AI のつながり「${aT}」×「${bT}」を足す\n\n`
       + `${draft.context.headline.replace(/\n/g, '')}\n${draft.context.relation}\n\n`
       + (editor ? `担当：${editor.author}。` : '')
       + (job.algorithm ? `組は選び方「${ALGORITHMS[job.algorithm]}」で機械が選んだ（${job.why}）。` : '')

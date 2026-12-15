@@ -1,6 +1,6 @@
 /* Beautiful Context — Supabase の窓口（window.BCBackend）。
 
-   読むもの（コンテクスト・作品・編集者）は、いままでどおり seed.js から読む。ここが受け持つのは「人ごとのもの」だけ：
+   読むもの（コンテクスト・作品・編集者）は、いままでどおりサイトのファイル（data/。元は seed.js）から読む。ここが受け持つのは「人ごとのもの」だけ：
      ログイン …… メールアドレスとパスワード（signUp・signInWithPassword。パスワードを忘れたら resetPasswordForEmail）、
                  メールに届く 6桁のコード（signInWithOtp → verifyOtp）。Google・Apple は config.js で開けたときだけ（methods()）
      表示名 …… profiles.display_name（コメントに出る名前。Google の本名は使わない）
@@ -73,7 +73,7 @@
      最後にサーバーから読んだ値。次に開いたとき、一コマ目から数とコメントを出す（ネットを待たない） */
   let cache = read(K.cache, null);
   if (!cache || typeof cache !== 'object') cache = {};
-  cache.ids = cache.ids || {};             // seed の id（legacy_id）・'slug:<slug>'・uuid → Supabase の contexts.id
+  cache.ids = cache.ids || {};             // seed の id（legacy_id）・'slug:<slug>'・uuid → Supabase の contexts.id（開いたもの・共感したものだけ）
   cache.rev = cache.rev || {};             // contexts.id → seed の id（legacy_id が無ければ uuid のまま）
   cache.stats = cache.stats || {};         // contexts.id → { r: 共感の数, c: 公開中のコメントの数 }
   cache.followers = cache.followers || {}; // 編集者の id → フォロワー数（editor_stats）
@@ -85,6 +85,14 @@
     /* コメントの控えは、新しく読んだ 40 本分だけ持つ（端末の localStorage を食わない） */
     const keys = Object.keys(cache.comments);
     if (keys.length > 40) keys.sort((a, b) => cache.comments[b].at - cache.comments[a].at).slice(40).forEach((k) => delete cache.comments[k]);
+    /* id と数の控えも、増えすぎたら古いものから捨てる（また聞けばよい）。共感したものは残す */
+    const known = Object.keys(cache.rev);
+    if (known.length > 600) {
+      const liked = new Set((cache.mine && cache.mine.liked) || []);
+      const old = new Set(known.filter((id) => !liked.has(id)).slice(0, known.length - 400));
+      old.forEach((id) => { delete cache.rev[id]; delete cache.stats[id]; });
+      Object.keys(cache.ids).forEach((k) => { if (old.has(cache.ids[k])) delete cache.ids[k]; });
+    }
     write(K.cache, cache);
   };
 
@@ -251,38 +259,31 @@
   }
 
   /* ---------- コンテクストの id（seed の id ⇄ Supabase の uuid） ----------
-     見本の 130 本は contexts.legacy_id に seed の id が入っている。のちの snapshot.js では id が uuid のまま来る */
-  let idsLoading = null, idsTried = 0;
-  function loadIds() {
-    if (idsLoading) return idsLoading;
-    idsTried = Date.now();
-    idsLoading = (async () => {
-      const c = await load();
-      const ids = {}, rev = {}, stats = {};
-      for (let from = 0; ; from += 1000) {
-        const { data, error, status } = await c.from('contexts').select('id, legacy_id, slug, context_stats(reactions, comments)')
-          .order('id').range(from, from + 999);
-        if (error) throw Object.assign(error, { status });
-        data.forEach((x) => {
-          ids[x.id] = x.id; ids['slug:' + x.slug] = x.id;
-          if (x.legacy_id) ids[x.legacy_id] = x.id;
-          rev[x.id] = x.legacy_id || x.id;
-          const s = Array.isArray(x.context_stats) ? x.context_stats[0] : x.context_stats;
-          if (s) stats[x.id] = { r: s.reactions, c: s.comments };
-        });
-        if (data.length < 1000) break;
-      }
-      cache.ids = ids; cache.rev = rev; cache.stats = stats; cache.idsAt = Date.now();
-      save(); changed();
-    })().finally(() => { idsLoading = null; });
-    return idsLoading;
+     見本は contexts.legacy_id に seed の id が入っている。開いた一本・共感したものだけを、そのつど聞いて控える。
+     以前は全部の id と数を読んでいたが、つながりが増えるほど重く、端末の控えもあふれる（3,000 本で約 140 万字。2026-12-11） */
+  const ID_COLS = 'id, legacy_id, slug, context_stats(reactions, comments)';
+  function learn(x) {
+    if (!x || !x.id) return null;
+    cache.ids[x.id] = x.id; cache.ids['slug:' + x.slug] = x.id;
+    if (x.legacy_id) cache.ids[x.legacy_id] = x.id;
+    cache.rev[x.id] = x.legacy_id || x.id;
+    const s = Array.isArray(x.context_stats) ? x.context_stats[0] : x.context_stats;
+    if (s) cache.stats[x.id] = { r: s.reactions, c: s.comments };
+    return x.id;
   }
   const sid = (e) => (e && ((e.remote && e.id) || cache.ids[e.id] || (e.context && cache.ids['slug:' + e.context.slug]))) || null;
-  /* id を知らないコンテクストに出会ったら読み直す（一日一回、知らないものがあれば 5 分に一回まで） */
+  const nowhere = new Map();   // サーバーに無かったもの（この端末で作っただけのもの・まだ写していない新しい区間）→ 聞いた時刻。5 分は聞き直さない
   async function idOf(e) {
-    let id = sid(e);
-    if (id) return id;
-    if (!cache.idsAt || Date.now() - cache.idsAt > 24 * 60 * MINUTE || Date.now() - idsTried > 5 * MINUTE) { await loadIds(); id = sid(e); }
+    const known = sid(e);
+    if (known || !e || Date.now() - (nowhere.get(e.id) || 0) < 5 * MINUTE) return known;
+    const c = await load(), slug = e.context && e.context.slug;
+    const ask = async (col, v) => {
+      const { data, error, status } = await c.from('contexts').select(ID_COLS).eq(col, v).limit(1);
+      if (error) throw Object.assign(error, { status });
+      return learn(data[0]);
+    };
+    const id = (await ask('legacy_id', e.id)) || (slug ? await ask('slug', slug) : null);
+    if (id) { save(); changed(); } else nowhere.set(e.id, Date.now());
     return id;
   }
 
@@ -290,13 +291,11 @@
   async function loadMine() {
     if (!me) return;
     const c = await load();
-    /* 作品の一覧（大きい）は待たない。遅いだけで名前を読めず、「名前がまだ」と間違えないように */
-    if (!cache.idsAt) quiet(loadIds().then(() => { if (me) emit('auth', { event: 'profile' }); }));   // 読めたら共感を id に直して揃え直す
     const uid = me.uid;
     const [p, f, r] = await Promise.all([
       c.from('profiles').select('display_name, role, status, created_at').eq('id', uid).maybeSingle(),
       c.from('follows').select('editor_id').eq('user_id', uid),
-      c.from('reactions').select('context_id').eq('user_id', uid)
+      c.from('reactions').select('context_id, context:contexts(id, legacy_id, slug)').eq('user_id', uid)
     ]);
     const err = p.error || f.error || r.error;
     if (err) throw err;
@@ -310,7 +309,8 @@
     if (p.data) { me.name = p.data.display_name || ''; me.role = p.data.role; me.status = p.data.status; }
     delete me.nameUnknown;
     write(K.me, me);
-    cache.mine = { uid, follows: f.data.map((x) => x.editor_id), liked: r.data.map((x) => x.context_id), mutes, at: Date.now() };
+    r.data.forEach((x) => learn(x.context));   // 共感したものの、この画面での id（いま公開していないものは来ない）
+    cache.mine = { uid, follows: f.data.map((x) => x.editor_id), liked: r.data.map((x) => x.context_id), named: true, mutes, at: Date.now() };
     save(); changed();
     /* 編集者なら、自分の行も（自分のページに「直す」「書く」を出す。メニューの名前から自分のページへ行ける） */
     if (me.role === 'editor' || me.role === 'operator') quiet(myEditor(true).then(changed));
@@ -577,8 +577,9 @@
     try {
       await ready();
       const c = await load();
-      const id = await idOf(e);
+      const knew = sid(e), id = knew || await idOf(e);
       if (!id) { local.add(e.id); return; }
+      if (knew) quiet(loadStat(id));   // 共感の数も新しくする（はじめて聞いたときは、id と一緒に来ている）
       const { data, error } = await c.from('comments').select(COLS).eq('context_id', id).order('created_at');
       if (error) throw error;
       cache.comments[e.id] = { at: Date.now(), list: data.map(toComment) };
@@ -1118,7 +1119,7 @@
     /* 共感 */
     react(e, on) { if (!me || !e) return; queue({ kind: 'react', key: e.id, slug: e.context.slug, on: !!on, uid: me.uid }); quiet(flush()); },
     myLiked() {
-      if (!mineOk() || !cache.idsAt) return null;   // 作品の一覧がまだ：サーバーの id のまま渡さない
+      if (!mineOk() || !(cache.mine.named || cache.idsAt)) return null;   // id の対応がまだ（idsAt は、全部を読んでいた前の版の控え）：サーバーの id のまま渡さない
       const s = new Set(cache.mine.liked.map((id) => cache.rev[id] || id));
       outbox.forEach((o) => { if (o.kind === 'react' && o.uid === me.uid) { if (o.on) s.add(o.key); else s.delete(o.key); } });
       return [...s];

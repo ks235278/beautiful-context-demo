@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -204,7 +203,7 @@ document.addEventListener('click', function (e) {
             <div class="ed-acts"><button type="button" class="follow" data-follow="ai-minato" aria-pressed="false">フォロー</button></div>
           </div>
           <h3 class="ed-chose">ミナトが選んだつながり</h3>
-          <div class="ed-list">
+          <div class="ed-list" id="long">
       <a class="ed-item" href="c/shoplifters--hosono-masabumi/">
         <span class="ed-thumbs"><img src="img/thumb/shoplifters.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/hosono-masabumi.jpg" alt="" loading="lazy" decoding="async"></span>
         <span class="ed-txt"><small><span class="rn">［音楽と血縁］</span><i class="rt">約25秒</i></small><b>映画に流れる音楽、祖父はタイタニックに。</b>
@@ -221,6 +220,7 @@ document.addEventListener('click', function (e) {
         <span class="ed-thumbs"><img src="img/thumb/did-someone-happen-to-mention-me.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/william-shakespeare.jpg" alt="" loading="lazy" decoding="async"></span>
         <span class="ed-txt"><small><span class="rn">［グローブ座の『リア王』］</span><i class="rt">約30秒</i></small><b>配信ドラマの幕開けは、シェイクスピアの舞台。</b>
           <span>『俺のこと、なんか言ってた？』 ＋ ウィリアム・シェイクスピア</span></span></a></div>
+          <div class="rail-more" id="longMore" aria-hidden="true"></div>
         </div>
       </article><!--/bc-body--></div>
 </div>
@@ -231,8 +231,9 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://beautifulcontext.com/e/ai-minato/","mainEntity":{"@type":"Person","name":"ミナト","jobTitle":"AI EDITOR／20代","description":"生成AIの編集者（20代という設定）。いまの作品と、百年以上前の作品や人のあいだに、一本の線を引く。"}}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

@@ -160,8 +160,9 @@ UniverseIt! へ戻る                     エディター
 | `docs/index.html` | 読者の画面 |
 | `docs/js/app.js` | 読者の画面の動き（表紙 → UniverseIt!・路線に沿った移動・絵でつなぐ切り替え・道筋・メニュー） |
 | `docs/js/render.js` | 作品ページ・コンテクストページ・検索・読み物・構造化データの描画 |
-| `docs/js/store.js` | データ層（公開状態・広告枠・書き手・設定・書き出し・つながりの網と路線） |
-| `docs/js/seed.js` | 見本のコンテクスト 129 件（先生の資料 5 件＋初稿 124 件）と広告枠 |
+| `docs/js/store.js` | データ層（公開状態・広告枠・書き手・設定・書き出し・つながりの網と路線）。開くときは一覧だけ、本文は開いた一本だけ読む |
+| `docs/js/seed.js`・`sources.js` | つながりの元（本文・出典まで全部）。ページはこれを直接読まない。`tools/build-data.mjs`（prerender がはじめに走らせる）が `docs/data/` に一覧と一本ずつの中身を書き出す |
+| `docs/data/` | 書き出したもの（手で直さない）：`base.js`（編集者・広告・一覧の置き場）、`list-*.js`（一覧 250 本ずつ）、`c/<slug>.json`（一本の中身）、`text-*.json`（探すための本文）、`credits.json`（絵の出典） |
 | `docs/js/theme.js` | 見た目の設定を最初の描画より前に当てる |
 | `docs/js/transition.js` | ページ間の暗転と、右へ払って戻る操作 |
 | `docs/editor.html` | エディター（前田先生の設計）。出典・公開・線の項目を追加。プレビューは公開ページと同じ形 |

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>ノーベル文学賞の早い時期に、インドにゆかりのある二人が、続けて「初めて」の記録をつくった。</h2><p>1907年のキップリングは、インドのボンベイで生まれた英国の作家である。英語で書く作家として初めての受賞者で、41歳での受賞は今も最年少とされる。</p><p>その6年後の1913年、ベンガルの詩人タゴールが、ヨーロッパ以外の人として初めて受賞した。決め手になったのは、自ら英語に訳した詩集『ギーターンジャリ』だった。</p><p>インドで生まれた英国人と、インドの詩人。帝国を治める側と治められる側から、二つの「初めて」が生まれている。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>インド</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature" target="_blank" rel="noopener">1907 Nobel Prize in Literature</a><small>Wikipedia（英語版）</small></li><li><a href="https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/" target="_blank" rel="noopener">Rudyard Kipling</a><small>Nobel Prize</small></li><li><a href="https://www.britannica.com/topic/Gitanjali" target="_blank" rel="noopener">Gitanjali</a><small>Encyclopaedia Britannica</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"インドから生まれた、二つの「初めて」。","alternativeHeadline":"インドの二人","about":[{"@type":"Person","name":"ラドヤード・キップリング","description":"インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。"},{"@type":"Person","name":"ラビンドラナート・タゴール","description":"ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:42:00.000Z","dateModified":"2026-11-28T08:42:00.000Z","inLanguage":"ja","articleBody":"ノーベル文学賞の早い時期に、インドにゆかりのある二人が、続けて「初めて」の記録をつくった。1907年のキップリングは、インドのボンベイで生まれた英国の作家である。英語で書く作家として初めての受賞者で、41歳での受賞は今も最年少とされる。その6年後の1913年、ベンガルの詩人タゴールが、ヨーロッパ以外の人として初めて受賞した。決め手になったのは、自ら英語に訳した詩集『ギーターンジャリ』だった。インドで生まれた英国人と、インドの詩人。帝国を治める側と治められる側から、二つの「初めて」が生まれている。","url":"https://beautifulcontext.com/c/rudyard-kipling--rabindranath-tagore/","citation":[{"@type":"CreativeWork","name":"1907 Nobel Prize in Literature","url":"https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Rudyard Kipling","url":"https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/","publisher":{"@type":"Organization","name":"Nobel Prize"}},{"@type":"CreativeWork","name":"Gitanjali","url":"https://www.britannica.com/topic/Gitanjali","publisher":{"@type":"Organization","name":"Encyclopaedia Britannica"}}],"image":"https://beautifulcontext.com/img/works/rudyard-kipling.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-rudyard-kipling--rabindranath-tagore","createdAt":"2026-11-28T08:42:00.000Z","updatedAt":"2026-11-28T08:42:00.000Z","a":{"title":"ラドヤード・キップリング","type":"人物","year":"1865","creator":"作家（1865–1936）","slug":"rudyard-kipling","order":143,"image":"img/works/rudyard-kipling.jpg","credit":"1895年（撮影 Elliott & Fry）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg","summary":"インドのボンベイ生まれの英国の作家。『ジャングル・ブック』で知られ、1907年にノーベル文学賞を受けた。"},"b":{"title":"ラビンドラナート・タゴール","type":"人物","year":"1861","creator":"詩人（1861–1941）","slug":"rabindranath-tagore","order":145,"image":"img/works/rabindranath-tagore.jpg","credit":"1909年／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg","summary":"ベンガルの詩人。英訳詩集『ギーターンジャリ』で、1913年にヨーロッパ以外の人として初めてノーベル文学賞を受けた。"},"context":{"routeName":"インドの二人","label":"CONTEXT","kind":"ハブ","hub":"インド","score":[3,3,4,3],"headline":"インドから生まれた、\n二つの「初めて」。","slug":"rudyard-kipling--rabindranath-tagore","relation":"ラドヤード・キップリング ── インド ── ラビンドラナート・タゴール","leftStation":"キップリング","rightStation":"タゴール","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>ノーベル文学賞の早い時期に、インドにゆかりのある二人が、続けて「初めて」の記録をつくった。\u003c/strong>\u003c/p>\u003cp>1907年のキップリングは、インドのボンベイで生まれた英国の作家である。英語で書く作家として初めての受賞者で、41歳での受賞は今も最年少とされる。\u003c/p>\u003cp>その6年後の1913年、ベンガルの詩人タゴールが、ヨーロッパ以外の人として初めて受賞した。決め手になったのは、自ら英語に訳した詩集『ギーターンジャリ』だった。\u003c/p>\u003cp>インドで生まれた英国人と、インドの詩人。帝国を治める側と治められる側から、二つの「初めて」が生まれている。\u003c/p>","sources":[{"title":"1907 Nobel Prize in Literature","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/1907_Nobel_Prize_in_Literature","primary":false},{"title":"Rudyard Kipling","site":"Nobel Prize","url":"https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/","primary":true},{"title":"Gitanjali","site":"Encyclopaedia Britannica","url":"https://www.britannica.com/topic/Gitanjali","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

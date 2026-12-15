@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -221,8 +220,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"},"url":"https://beautifulcontext.com/w/rms-titanic/","image":"https://beautifulcontext.com/img/works/rms-titanic.jpg","subjectOf":[{"@type":"Article","headline":"沈む船の上で旋律は続いた。","url":"https://beautifulcontext.com/c/rms-titanic--the-sinking-of-the-titanic/"},{"@type":"Article","headline":"沈没船の記憶は、孫の音楽へ渡った。","url":"https://beautifulcontext.com/c/rms-titanic--hosono-haruomi/"},{"@type":"Article","headline":"沈む船から届いた便箋の記録","url":"https://beautifulcontext.com/c/rms-titanic--hosono-masabumi/"},{"@type":"Article","headline":"銀河鉄道に乗ってきた、沈んだ船の姉弟。","url":"https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/"},{"@type":"Article","headline":"冒頭の沈没船は、海の底で撮った。","url":"https://beautifulcontext.com/c/titanic-1997--rms-titanic/"},{"@type":"Article","headline":"乗っていた全員に、一人一ページ。","url":"https://beautifulcontext.com/c/rms-titanic--encyclopedia-titanica/"}]}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"w":[["rms-titanic","サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons","https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg"]]}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

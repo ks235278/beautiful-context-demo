@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -221,8 +220,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"CreativeWork","name":"プルリブス","description":"『ブレイキング・バッド』のヴィンス・ギリガンが手がけた Apple TV のドラマ。人々の心がひとつに溶け合っていく世界で、その輪に加われない数少ない人間の一人である女性を描く。","creator":{"@type":"Person","name":"ヴィンス・ギリガン"},"url":"https://beautifulcontext.com/w/pluribus/","image":"https://beautifulcontext.com/img/works/pluribus.jpg","subjectOf":[{"@type":"Article","headline":"隣の人が、昨日までの人ではない。","url":"https://beautifulcontext.com/c/pluribus--parasyte/"},{"@type":"Article","headline":"誘拐劇とSFが、同じ画面から届く。","url":"https://beautifulcontext.com/c/highest-2-lowest--pluribus/"},{"@type":"Article","headline":"化学教師の物語の作者がのちに描く「私たち」。","url":"https://beautifulcontext.com/c/breaking-bad--pluribus/"},{"@type":"Article","headline":"13人の免疫者の一人をキム役の俳優が演じる。","url":"https://beautifulcontext.com/c/better-call-saul--pluribus/"},{"@type":"Article","headline":"銀河の帝国と、ひとつになった世界。","url":"https://beautifulcontext.com/c/foundation--pluribus/"}]}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"w":[["pluribus","© Apple／出典 Apple TV","https://tv.apple.com/jp/show/umc.cmc.37axgovs2yozlyh3c2cmwzlza"]]}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

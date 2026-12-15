@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>サルトルとカミュは、互いの最初の長編を書評で論じあっている。</h2><p>1938年10月20日、カミュはアルジェの新聞『アルジェ・レピュブリカン』で、サルトルの『嘔吐』を書評した。</p><p>4年後、カミュの『異邦人』が出ると、今度はサルトルが論じる番だった。1943年2月、雑誌『カイエ・デュ・シュッド』に載った「『異邦人』解説」は、ムルソーを善でも悪でもない「不条理な人間」として読み解き、カミュの名を広めるとともに、この小説の読まれ方を長く方向づけた。</p><p>のちに二人は激しく対立し、袂を分かつ。その前に、二つの小説は書評を通して向き合っていた。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>書評</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://www.cambridge.org/core/books/camus-the-stranger/why-and-how-we-read-the-stranger-a-guide-to-further-reading/9AEB7D412FC222FB5FC16429FF418E48" target="_blank" rel="noopener">Why and how we read The Stranger</a><small>Cambridge University Press</small></li><li><a href="https://en.wikipedia.org/wiki/Albert_Camus" target="_blank" rel="noopener">Albert Camus</a><small>Wikipedia（英語版）</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"互いの小説を、書評しあった二人。","alternativeHeadline":"書評の往復","about":[{"@type":"Book","name":"嘔吐","description":"港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。","creator":{"@type":"Person","name":"ジャン＝ポール・サルトル"}},{"@type":"Book","name":"異邦人","description":"母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。","creator":{"@type":"Person","name":"アルベール・カミュ"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:48:00.000Z","dateModified":"2026-11-28T08:48:00.000Z","inLanguage":"ja","articleBody":"サルトルとカミュは、互いの最初の長編を書評で論じあっている。1938年10月20日、カミュはアルジェの新聞『アルジェ・レピュブリカン』で、サルトルの『嘔吐』を書評した。4年後、カミュの『異邦人』が出ると、今度はサルトルが論じる番だった。1943年2月、雑誌『カイエ・デュ・シュッド』に載った「『異邦人』解説」は、ムルソーを善でも悪でもない「不条理な人間」として読み解き、カミュの名を広めるとともに、この小説の読まれ方を長く方向づけた。のちに二人は激しく対立し、袂を分かつ。その前に、二つの小説は書評を通して向き合っていた。","url":"https://beautifulcontext.com/c/la-nausee--l-etranger/","citation":[{"@type":"CreativeWork","name":"Why and how we read The Stranger","url":"https://www.cambridge.org/core/books/camus-the-stranger/why-and-how-we-read-the-stranger-a-guide-to-further-reading/9AEB7D412FC222FB5FC16429FF418E48","publisher":{"@type":"Organization","name":"Cambridge University Press"}},{"@type":"CreativeWork","name":"Albert Camus","url":"https://en.wikipedia.org/wiki/Albert_Camus","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}}],"image":"https://beautifulcontext.com/img/works/la-nausee.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-la-nausee--l-etranger","createdAt":"2026-11-28T08:48:00.000Z","updatedAt":"2026-11-28T08:48:00.000Z","a":{"title":"サルトル『嘔吐』","type":"書籍","year":"1938","creator":"ジャン＝ポール・サルトル","slug":"la-nausee","order":137,"image":"img/works/la-nausee.jpg","credit":"鈴木道彦訳『嘔吐 新訳』の表紙／© 人文書院／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784409130315","summary":"港町に住む男ロカンタンが、物がただそこに在ることに吐き気を覚えていく小説。1938年刊。"},"b":{"title":"カミュ『異邦人』","type":"書籍","year":"1942","creator":"アルベール・カミュ","slug":"l-etranger","order":138,"image":"img/works/l-etranger.jpg","credit":"ガリマール社版の表紙／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:L'%C3%89tranger_(Albert_Camus).jpg","summary":"母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。"},"context":{"routeName":"書評の往復","label":"CONTEXT","kind":"事実","hub":"書評","score":[4,3,4,4],"headline":"互いの小説を、\n書評しあった二人。","slug":"la-nausee--l-etranger","relation":"サルトル『嘔吐』 ── 書評 ── カミュ『異邦人』","leftStation":"嘔吐","rightStation":"異邦人","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#c43f9a"},"body":"\u003cp>\u003cstrong>サルトルとカミュは、互いの最初の長編を書評で論じあっている。\u003c/strong>\u003c/p>\u003cp>1938年10月20日、カミュはアルジェの新聞『アルジェ・レピュブリカン』で、サルトルの『嘔吐』を書評した。\u003c/p>\u003cp>4年後、カミュの『異邦人』が出ると、今度はサルトルが論じる番だった。1943年2月、雑誌『カイエ・デュ・シュッド』に載った「『異邦人』解説」は、ムルソーを善でも悪でもない「不条理な人間」として読み解き、カミュの名を広めるとともに、この小説の読まれ方を長く方向づけた。\u003c/p>\u003cp>のちに二人は激しく対立し、袂を分かつ。その前に、二つの小説は書評を通して向き合っていた。\u003c/p>","sources":[{"title":"Nausea (novel)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Nausea_(novel)","primary":false},{"title":"Why and how we read The Stranger","site":"Cambridge University Press","url":"https://www.cambridge.org/core/books/camus-the-stranger/why-and-how-we-read-the-stranger-a-guide-to-further-reading/9AEB7D412FC222FB5FC16429FF418E48","primary":false},{"title":"Albert Camus","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Albert_Camus","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

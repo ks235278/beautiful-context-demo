@@ -1,7 +1,13 @@
 // 検索エンジン・生成AI のための静的なページを作る（docs/c/…/、docs/w/…/、docs/e/…/、docs/about/、sitemap.xml、robots.txt）。
 //
 //   node tools/prerender.mjs            … すべてのページ（CSS・JS を変えたら必ずこちら）
-//   node tools/prerender.mjs --light    … ?v= しか違わないページは書かない（gpt-pipe が一本足すとき。一本ごとに全ページを書き換えると、履歴が一日で何十 MB も太る）
+//   node tools/prerender.mjs --light    … 足した・変えたつながりに関わるページだけ描き直す（gpt-pipe が一本足すとき）。
+//                                         一本ごとに全ページを書き換えると履歴が一日で何十 MB も太り、何千本になると描くだけで十分を超える。
+//                                         描き直すのは、中身の変わった区間・その二つの作品・同じ作品を持つ区間（「関連」に出る）・編集者・about/。
+//                                         それでも ?v= と一覧の印（?h=）しか違わないページは書かない
+//
+// はじめに tools/build-data.mjs で docs/data/（一覧と一本ずつの中身）を作り直す。書き出すページには、その一本の中身も入れる
+// （<script type="application/json" id="bc-page">。開いた人のアプリは、本文を取りに行かずにそのまま描ける）。
 //
 // アプリそのもの（docs/index.html と js）をヘッドレスの Chrome で開き、ページを一つずつ描かせて、その HTML を
 // index.html の形に流し込んで書き出す。中身はアプリと同じものになる（描き方を二通り持たない）。
@@ -17,8 +23,13 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { buildData } from './build-data.mjs';
 
 const DOCS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs');
+const LIGHT = process.argv.includes('--light');
+/* 一覧と中身（docs/data/）を先に作り直す。index.html などの一覧の読み込み（<!--bc-list-->）も、ここで合わせる */
+const data = buildData(DOCS);
+console.log(`data/：区間 ${data.n} 本・一覧 ${data.lists} つ（中身の変わった区間 ${data.changed.length}・消えた区間 ${data.removed}）`);
 const cname = fs.existsSync(path.join(DOCS, 'CNAME')) ? fs.readFileSync(path.join(DOCS, 'CNAME'), 'utf8').trim() : '';
 const SITE = (cname ? `https://${cname}` : 'https://ks235278.github.io/beautiful-context-demo').replace(/\/$/, '');
 const CHROME = process.env.CHROME || [
@@ -93,6 +104,8 @@ await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-m
 /* ?static=1：config.js が backend を 'snapshot' にする（Supabase に出ない。コメントや数をページに焼き込まない） */
 await send('Page.navigate', { url: `${ORIGIN}/index.html?static=1#/today` });
 await sleep(2500);
+/* 一覧のつながりには本文・出典が無い。ページに焼き込むので、全部を読む */
+await run(`await window.BCStore.loadAll(); return 1`);
 
 /* ---------- 書き出すページの一覧（公開中のものだけ） ---------- */
 const routes = await run(`
@@ -107,6 +120,20 @@ const routes = await run(`
   (window.BC_EDITORS || []).filter(ed => !listed.has(ed.id)).forEach(ed => out.push({ kind: 'e', slug: ed.id, updated: '' }));
   return out;`);
 console.log(`ページ ${routes.length} 枚（c ${routes.filter((r) => r.kind === 'c').length} / w ${routes.filter((r) => r.kind === 'w').length} / e ${routes.filter((r) => r.kind === 'e').length}）  サイト ${SITE}`);
+const fileOf = (r) => path.join(DOCS, r.kind, r.slug, 'index.html');
+/* --light：描き直すページ。中身の変わった区間、その二つの作品、同じ作品を持つ区間（ページの「関連」に出る）。
+   編集者のページは数が少ないので、いつも全部。まだ無いページも描く */
+const touched = LIGHT ? await run(`
+  const S = window.BCStore, ch = new Set(${JSON.stringify(data.changed)});
+  const works = new Set(${JSON.stringify(data.gone)}), cs = new Set();
+  S.all().forEach(e => { if (ch.has(e.context.slug)) { works.add(e.a.slug); works.add(e.b.slug); cs.add(e.context.slug); } });
+  S.visible().forEach(e => { if (works.has(e.a.slug) || works.has(e.b.slug)) cs.add(e.context.slug); });
+  return { c: [...cs], w: [...works] };`) : null;
+const want = (r) => !LIGHT || r.kind === 'e' || !fs.existsSync(fileOf(r)) || touched[r.kind].includes(r.slug);
+const draw = new Set(routes.filter(want));
+if (LIGHT) console.log(`描き直すページ ${draw.size} 枚`);
+/* 一本分の中身（data/c/…json と同じもの）。< は \u003c にして、script の中で閉じないように */
+const inline = (o) => `<script type="application/json" id="bc-page">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>\n`;
 
 /* git の autocrlf で CRLF になっていても、書き出すページは LF にそろえる（比べるときに枠の違いが出ないように） */
 const TEMPLATE = fs.readFileSync(path.join(DOCS, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
@@ -140,6 +167,8 @@ function page(s, got){
   h = h.replace(/<meta property="og:description" content="[^"]*">/, () => `<meta property="og:description" content="${esc(got.desc)}">`);
   if (got.image) h = h.replace(/<meta property="og:image" content="[^"]*">/, () => `<meta property="og:image" content="${esc(got.image)}">`);
   swap('<script type="application/ld+json" id="ld"></script>', `<script type="application/ld+json" id="ld">${got.ld.replace(/</g, '\\u003c')}</script>`);
+  /* その一本の中身を、一覧の読み込みの前に置く（store.js がはじめに読む） */
+  if (got.page) swap('<!--bc-list-->', inline(got.page) + '<!--bc-list-->');
   /* has-route：パソコンの右の列の席を最初から空けておく（台本が起きてから列が出ると、紙が横にずれた） */
   swap('<body class="stage-intro">', `<body class="stage-uni viewing has-route${s.body}" data-route="${s.route}">`);
   const VIEW = /<div class="view" id="view" role="dialog" aria-modal="true">\s*<div class="view-in" id="viewIn"><\/div>/;
@@ -158,6 +187,8 @@ const prevMod = new Map();
 if (fs.existsSync(path.join(DOCS, 'sitemap.xml'))) {
   for (const m of fs.readFileSync(path.join(DOCS, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) prevMod.set(m[1], m[2]);
 }
+/* 版と中身の印（?v=・?h=）。どちらも、ページが変わったうちに入れない */
+const VER = /\?(?:v=\d+|h=[0-9a-f]+)/g;
 /* 比べるのは、そのページだけのもの（題・説明・絵・構造化データ・本文）。枠（index.html のメニュー、CSS・JS の読み込み、?v=）が
    変わっても、変わったうちに入れない（Google は lastmod を「中身の大きな変更」の日として読む）。
    本文の印（<!--bc-body-->）のない古いページとは、コメント・script（構造化データ以外）・style・CSS/JS の link・?v=・空白を除いて比べる */
@@ -172,14 +203,14 @@ function sig(h) {
   if (b < 0 || e < b) return null;
   return [pick(/<title>([^<]*)<\/title>/, h), pick(/<meta name="description" content="([^"]*)">/, h),
     pick(/<meta property="og:image" content="([^"]*)">/, h), pick(/<script type="application\/ld\+json" id="ld">([\s\S]*?)<\/script>/, h),
-    bodySig(h.slice(b, e))].join('\n').replace(/\?v=\d+/g, '');
+    bodySig(h.slice(b, e))].join('\n').replace(VER, '');
 }
 const norm = (h) => h.replace(/\r\n/g, '\n')
   .replace(/<!--[\s\S]*?-->/g, '')
   .replace(/<script\b(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/g, '')
   .replace(/<style\b[^>]*>[\s\S]*?<\/style>/g, '')
   .replace(/<link\b[^>]*\bhref="[^"]*\.(?:css|js|webmanifest)(?:\?v=\d+)?"[^>]*>/g, '')
-  .replace(/\?v=\d+/g, '')
+  .replace(VER, '')
   .replace(/\s+/g, ' ');
 const same = (a, b) => { const x = sig(a), y = sig(b); return x !== null && y !== null ? x === y : norm(a) === norm(b); };
 /* ページはすぐには書かず、sitemap.xml を先に書いてから書く（途中で止まっても、次に走らせたとき「変わった」が消えないように） */
@@ -193,15 +224,35 @@ function writePage(file, loc, html, fallback) {
 /* ---------- 一枚ずつ描かせて、書き出す ---------- */
 const done = [];
 const meta = new Map();   // 区間の slug → 題・説明・絵（移ったアドレスのページに写す）
+/* 描かないページ（--light）：sitemap の日付は前のまま。名前の変わった区間のページに写す題などは、いまのページから */
+const unesc = (s) => s.replace(/&(amp|lt|gt|quot|#39);/g, (m, k) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" }[k]));
+const pickFile = (f) => { try { const h = fs.readFileSync(f, 'utf8');
+  return { title: unesc(pick(/<title>([^<]*)<\/title>/, h)), desc: unesc(pick(/<meta name="description" content="([^"]*)">/, h)), image: unesc(pick(/<meta property="og:image" content="([^"]*)">/, h)) }; } catch (e) { return null; } };
 for (const r of routes) {
+  if (draw.has(r)) continue;
+  const loc = `${SITE}/${spec(r).rel}`;
+  lastmod.set(loc, prevMod.get(loc) || day(r.updated));
+  if (r.kind === 'c') { const m = pickFile(fileOf(r)); if (m) meta.set(r.slug, m); }
+  done.push(r);
+}
+/* ハッシュを替えると、アプリがそのページを描く（hashchange）。描き終わるのを待つ */
+const goTo = (hash) => `
+    const there = ${JSON.stringify(hash)};
+    if (location.hash !== there) {
+      const moved = new Promise(res => addEventListener('hashchange', () => setTimeout(res, WAIT), { once: true }));
+      location.hash = there;
+      await moved;
+    }`;
+const WAIT = +process.env.BC_PRERENDER_WAIT || 0;
+for (const r of routes) {
+  if (!draw.has(r)) continue;
   const got = await run(`
-    const S = window.BCStore, R = window.BCRender;
-    location.hash = '#/${r.kind}/' + ${JSON.stringify(encodeURIComponent(r.slug))};
-    await new Promise(res => setTimeout(res, 60));
+    const S = window.BCStore, R = window.BCRender, WAIT = ${WAIT};
+    ${goTo('#/' + r.kind + '/' + encodeURIComponent(r.slug))}
     const plain = (t) => String(t || '').replace(/\\s+/g, ' ').trim();
     const cut = (t, n) => { t = plain(t); return t.length > n ? t.slice(0, n - 1) + '…' : t; };
     const viewIn = document.getElementById('viewIn');
-    let desc = '', label = document.getElementById('view').getAttribute('aria-label') || '', ld = '', image = '';
+    let desc = '', label = document.getElementById('view').getAttribute('aria-label') || '', ld = '', image = '', page = null;
     const abs = (u) => u ? new URL(u, document.baseURI).href : '';
     if (${JSON.stringify(r.kind)} === 'c'){
       const e = S.byContextSlug(${JSON.stringify(r.slug)});
@@ -217,26 +268,29 @@ for (const r of routes) {
       const pic = R.safeImg(w.image); if (pic) { o.image = abs(pic); image = o.image; }
       o.subjectOf = h.contexts.map(c => ({ '@type': 'Article', headline: c.entry.context.headline.replace(/\\n/g, ''), url: R.urlOf('c', c.entry.context.slug) }));
       ld = JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, o));
+      page = { w: [[h.slug, w.credit || '', w.creditUrl || '']] };
     } else {
       const ed = S.editorById(${JSON.stringify(r.slug)});
       desc = cut(ed.name + '（' + (ed.role || 'EDITOR') + '）。' + (ed.bio || '') + '　選んだつながり ' + S.byEditor(ed.id).length + ' 本', 150);
       ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: R.urlOf('e', ed.id),
         mainEntity: { '@type': 'Person', name: ed.name, jobTitle: ed.role, description: ed.bio || undefined } });
     }
-    return { html: viewIn.innerHTML, title: document.title, label, desc, ld, image };`);
+    return { html: viewIn.innerHTML, title: document.title, label, desc, ld, image, page };`);
   for (const k of ['html', 'ld', 'image']) got[k] = String(got[k] || '').replace(local, SITE + '/');
-  writePage(path.join(DOCS, r.kind, r.slug, 'index.html'), `${SITE}/${spec(r).rel}`, page(spec(r), got), day(r.updated));
+  if (r.kind === 'c') got.page = { c: JSON.parse(fs.readFileSync(path.join(DOCS, 'data', 'c', r.slug + '.json'), 'utf8')) };
+  writePage(fileOf(r), `${SITE}/${spec(r).rel}`, page(spec(r), got), day(r.updated));
   if (r.kind === 'c') meta.set(r.slug, { title: got.title, desc: got.desc, image: got.image });
   done.push(r);
 }
+/* sitemap は、いつも同じ並び（ページの一覧の順）で */
+{ const order = new Map(routes.map((r, i) => [r, i])); done.sort((x, y) => order.get(x) - order.get(y)); }
 
 /* 「Beautiful Context とは」（about/）。読み物も、アプリに描かせたものをそのまま書き出す
    （検索エンジンが JS を待たなくても、本文・AboutPage・Organization が HTML にある） */
 {
   const got = await run(`
-    const R = window.BCRender;
-    location.hash = '#/about';
-    await new Promise(res => setTimeout(res, 60));
+    const R = window.BCRender, WAIT = ${WAIT};
+    ${goTo('#/about')}
     return { html: document.getElementById('viewIn').innerHTML, title: document.title,
       label: document.getElementById('view').getAttribute('aria-label') || '',
       desc: R.ABOUT_DESC, ld: document.getElementById('ld').textContent, image: '' };`);
@@ -302,10 +356,9 @@ const noThumb = new Set();
 for (const [, html] of writes) for (const m of html.matchAll(/img\/thumb\/[^"'\s)]+/g)) if (!fs.existsSync(path.join(DOCS, m[0]))) noThumb.add(m[0]);
 if (noThumb.size) throw new Error(`絵の控えがありません（py tools/make-thumbs.py を走らせてください）：${[...noThumb].slice(0, 5).join(' ')}`);
 
-/* ページと、移ったアドレスのページを書く。--light のとき、?v= しか違わないページは前のまま残す
-   （前の ?v= のまま開いても、サーバーにあるのは一つだけなので同じ CSS・JS・seed.js が届く。store.js は、控えより古い ?v= では控えを書き換えない） */
-const LIGHT = process.argv.includes('--light');
-const bare = (h) => h.replace(/\r\n/g, '\n').replace(/\?v=\d+/g, '');
+/* ページと、移ったアドレスのページを書く。--light のとき、?v= と一覧の印（?h=）しか違わないページは前のまま残す
+   （前の ?v= のまま開いても、サーバーにあるのは一つだけなので同じ CSS・JS が届く。前の印の base.js?h= でも、届くのはいまの一覧） */
+const bare = (h) => h.replace(/\r\n/g, '\n').replace(VER, '');
 let kept = 0;
 for (const [file, html] of [...writes, ...redirects]) {
   if (LIGHT && fs.existsSync(file) && bare(fs.readFileSync(file, 'utf8')) === bare(html)) { kept++; continue; }

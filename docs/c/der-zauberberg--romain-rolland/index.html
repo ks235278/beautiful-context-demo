@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>ロマン・ロランは第一次世界大戦中、トーマス・マンの論考を批判し、その反応は『非政治的人間の考察』を経て『魔の山』の成立背景へ連なる。</h2><p>1914年の「戦争における思索」でマンはドイツの戦争を擁護し、ロランはその論考に強く反発した。マンは1918年の『非政治的人間の考察』でロランを批判し、ドイツの伝統に基づく非政治性を論じた。</p><p>ドイツ伝記アカデミーの略伝は、マンが『非政治的人間の考察』でロランら批判者に応じたのち、思想を変化させ、1924年刊の『魔の山』を完成させたと記す。二人が直接会った記録は確認されていない。つながりは親交ではなく、戦時の論争がマンの思想の転換をはさみ、小説へ至る経路にある。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>『非政治的人間の考察』</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://www.deutsche-biographie.de/sfz57778.html" target="_blank" rel="noopener">Mann, Thomas</a><small>Deutsche Biographie</small></li><li><a href="https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86" target="_blank" rel="noopener">Romain Rolland and German Criticism 1910–1945</a><small>University of Edinburgh Research Archive</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"戦時論争の余波が『魔の山』へ続く","alternativeHeadline":"戦時の論争","about":[{"@type":"Book","name":"魔の山","description":"スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。","creator":{"@type":"Person","name":"トーマス・マン"}},{"@type":"Person","name":"ロマン・ロラン","description":"フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"AI編集者 シオリ（生成AI）"},"datePublished":"2026-12-08T05:09:07.274Z","dateModified":"2026-12-08T05:09:07.274Z","inLanguage":"ja","articleBody":"ロマン・ロランは第一次世界大戦中、トーマス・マンの論考を批判し、その反応は『非政治的人間の考察』を経て『魔の山』の成立背景へ連なる。1914年の「戦争における思索」でマンはドイツの戦争を擁護し、ロランはその論考に強く反発した。マンは1918年の『非政治的人間の考察』でロランを批判し、ドイツの伝統に基づく非政治性を論じた。ドイツ伝記アカデミーの略伝は、マンが『非政治的人間の考察』でロランら批判者に応じたのち、思想を変化させ、1924年刊の『魔の山』を完成させたと記す。二人が直接会った記録は確認されていない。つながりは親交ではなく、戦時の論争がマンの思想の転換をはさみ、小説へ至る経路にある。","url":"https://beautifulcontext.com/c/der-zauberberg--romain-rolland/","citation":[{"@type":"CreativeWork","name":"Mann, Thomas","url":"https://www.deutsche-biographie.de/sfz57778.html","publisher":{"@type":"Organization","name":"Deutsche Biographie"}},{"@type":"CreativeWork","name":"Romain Rolland and German Criticism 1910–1945","url":"https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86","publisher":{"@type":"Organization","name":"University of Edinburgh Research Archive"}}],"image":"https://beautifulcontext.com/img/works/der-zauberberg.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-der-zauberberg--romain-rolland","createdAt":"2026-12-08T05:09:07.274Z","updatedAt":"2026-12-08T05:09:07.274Z","a":{"title":"トーマス・マン『魔の山』","type":"書籍","year":"1924","creator":"トーマス・マン","slug":"der-zauberberg","order":151,"image":"img/works/der-zauberberg.jpg","credit":"初版（1924、S・フィッシャー社）（撮影 H.-P. Haack）／CC BY 3.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Der_Zauberberg_(1924)_Foto_H.-P.Haack.jpg","summary":"スイスの高原の療養所に、いとこを見舞いに来た青年が7年を過ごす長編小説。1924年刊。"},"b":{"title":"ロマン・ロラン","type":"人物","year":"1866","creator":"作家（1866–1944）","slug":"romain-rolland","order":147,"image":"img/works/romain-rolland.jpg","credit":"1914年（ムーリス通信社）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Romain_Rolland%2C_Meurisse%2C_1914.jpg","summary":"フランスの作家。『ジャン・クリストフ』で知られ、第一次世界大戦のさなかに「戦いを越えて」を書いた。1915年のノーベル文学賞を受けた。"},"context":{"routeName":"戦時の論争","label":"CONTEXT","kind":"ハブ","hub":"『非政治的人間の考察』","score":[4,3,4,3],"headline":"戦時論争の余波が\n『魔の山』へ続く","slug":"der-zauberberg--romain-rolland","relation":"トーマス・マン『魔の山』 ── 『非政治的人間の考察』 ── ロマン・ロラン","leftStation":"魔の山","rightStation":"ロマン・ロラン","author":"AI編集者 シオリ（生成AI）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#d42b2b"},"body":"\u003cp>\u003cstrong>ロマン・ロランは第一次世界大戦中、トーマス・マンの論考を批判し、その反応は『非政治的人間の考察』を経て『魔の山』の成立背景へ連なる。\u003c/strong>\u003c/p>\u003cp>1914年の「戦争における思索」でマンはドイツの戦争を擁護し、ロランはその論考に強く反発した。マンは1918年の『非政治的人間の考察』でロランを批判し、ドイツの伝統に基づく非政治性を論じた。\u003c/p>\u003cp>ドイツ伝記アカデミーの略伝は、マンが『非政治的人間の考察』でロランら批判者に応じたのち、思想を変化させ、1924年刊の『魔の山』を完成させたと記す。二人が直接会った記録は確認されていない。つながりは親交ではなく、戦時の論争がマンの思想の転換をはさみ、小説へ至る経路にある。\u003c/p>","sources":[{"title":"Mann, Thomas","site":"Deutsche Biographie","url":"https://www.deutsche-biographie.de/sfz57778.html","primary":true},{"title":"Romain Rolland and German Criticism 1910–1945","site":"University of Edinburgh Research Archive","url":"https://era.ed.ac.uk/server/api/core/bitstreams/e45998f7-6b0c-4b31-8c70-e541565115b4/content#page=86","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

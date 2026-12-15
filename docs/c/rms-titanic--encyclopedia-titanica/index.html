@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>タイタニック号に乗っていた乗客と乗員の一人ひとりに、それぞれのページを設けたウェブサイトがある。</h2><p>1912年4月10日、タイタニック号はサウサンプトンを出てニューヨークへ向かった。4月15日未明に沈み、1,500人以上が亡くなった。</p><p>エンサイクロペディア・タイタニカは、フィリップ・ハインドがつくり、1996年9月1日に公開した。乗客と乗員の伝記、甲板の図面、歴史家や愛好家が寄せた記事を集めている。乗客と乗員にはそれぞれ独立したページがあり、名前から一人の人生へたどっていける。</p><p>訪問は2024年までに200万回を超えた。船の名前だけで語られがちな事故を、乗っていた人の数だけの物語として読み直す場所になっている。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>乗客名簿</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikipedia.org/wiki/Encyclopedia_Titanica" target="_blank" rel="noopener">Encyclopedia Titanica</a><small>Wikipedia（英語版）</small></li><li><a href="https://www.encyclopedia-titanica.org/" target="_blank" rel="noopener">Encyclopedia Titanica</a><small>Encyclopedia Titanica</small></li><li><a href="https://www.britannica.com/topic/Titanic" target="_blank" rel="noopener">Titanic</a><small>Encyclopaedia Britannica</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"乗っていた全員に、一人一ページ。","alternativeHeadline":"全員にページを","about":[{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}},{"@type":"CreativeWork","name":"エンサイクロペディア・タイタニカ","description":"タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。","creator":{"@type":"Person","name":"フィリップ・ハインド"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:59:00.000Z","dateModified":"2026-11-28T08:59:00.000Z","inLanguage":"ja","articleBody":"タイタニック号に乗っていた乗客と乗員の一人ひとりに、それぞれのページを設けたウェブサイトがある。1912年4月10日、タイタニック号はサウサンプトンを出てニューヨークへ向かった。4月15日未明に沈み、1,500人以上が亡くなった。エンサイクロペディア・タイタニカは、フィリップ・ハインドがつくり、1996年9月1日に公開した。乗客と乗員の伝記、甲板の図面、歴史家や愛好家が寄せた記事を集めている。乗客と乗員にはそれぞれ独立したページがあり、名前から一人の人生へたどっていける。訪問は2024年までに200万回を超えた。船の名前だけで語られがちな事故を、乗っていた人の数だけの物語として読み直す場所になっている。","url":"https://beautifulcontext.com/c/rms-titanic--encyclopedia-titanica/","citation":[{"@type":"CreativeWork","name":"Encyclopedia Titanica","url":"https://en.wikipedia.org/wiki/Encyclopedia_Titanica","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Encyclopedia Titanica","url":"https://www.encyclopedia-titanica.org/","publisher":{"@type":"Organization","name":"Encyclopedia Titanica"}},{"@type":"CreativeWork","name":"Titanic","url":"https://www.britannica.com/topic/Titanic","publisher":{"@type":"Organization","name":"Encyclopaedia Britannica"}}],"image":"https://beautifulcontext.com/img/works/rms-titanic.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-rms-titanic--encyclopedia-titanica","createdAt":"2026-11-28T08:59:00.000Z","updatedAt":"2026-11-28T08:59:00.000Z","a":{"title":"タイタニック号","type":"船","year":"1912","creator":"ホワイト・スター・ライン","slug":"rms-titanic","order":127,"image":"img/works/rms-titanic.jpg","credit":"サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg","summary":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。"},"b":{"title":"エンサイクロペディア・タイタニカ","type":"ウェブサイト","year":"1996","creator":"フィリップ・ハインド","slug":"encyclopedia-titanica","order":128,"image":"img/works/encyclopedia-titanica.jpg","credit":"タイタニック号の二等船客の名簿（撮影 トリー准将）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:List_of_2nd-class_passengers_on_TITANIC.jpg","summary":"タイタニック号の乗客と乗員の一人ひとりにページを設けたウェブサイト。1996年9月に公開された。"},"context":{"routeName":"全員にページを","label":"CONTEXT","kind":"事実","hub":"乗客名簿","score":[3,3,4,3],"headline":"乗っていた全員に、\n一人一ページ。","slug":"rms-titanic--encyclopedia-titanica","relation":"タイタニック号 ── 乗客名簿 ── エンサイクロペディア・タイタニカ","leftStation":"タイタニック号","rightStation":"タイタニカ","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#3447c9"},"body":"\u003cp>\u003cstrong>タイタニック号に乗っていた乗客と乗員の一人ひとりに、それぞれのページを設けたウェブサイトがある。\u003c/strong>\u003c/p>\u003cp>1912年4月10日、タイタニック号はサウサンプトンを出てニューヨークへ向かった。4月15日未明に沈み、1,500人以上が亡くなった。\u003c/p>\u003cp>エンサイクロペディア・タイタニカは、フィリップ・ハインドがつくり、1996年9月1日に公開した。乗客と乗員の伝記、甲板の図面、歴史家や愛好家が寄せた記事を集めている。乗客と乗員にはそれぞれ独立したページがあり、名前から一人の人生へたどっていける。\u003c/p>\u003cp>訪問は2024年までに200万回を超えた。船の名前だけで語られがちな事故を、乗っていた人の数だけの物語として読み直す場所になっている。\u003c/p>","sources":[{"title":"Encyclopedia Titanica","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Encyclopedia_Titanica","primary":false},{"title":"Encyclopedia Titanica","site":"Encyclopedia Titanica","url":"https://www.encyclopedia-titanica.org/","primary":true},{"title":"Titanic","site":"Encyclopaedia Britannica","url":"https://www.britannica.com/topic/Titanic","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

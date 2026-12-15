@@ -12,7 +12,7 @@
 /* 地の明暗と色（theme.js と同じ値）。theme.js はページを渡るときの幕の印（sessionStorage）を消すので、ここでは読まない */
 (function () {
   var s = {};
-  try { s = (JSON.parse(localStorage.getItem('beautiful-context-store-v2')) || {}).settings || {}; } catch (e) {}
+  try { s = (JSON.parse(localStorage.getItem('beautiful-context-store-v3') || localStorage.getItem('beautiful-context-store-v2')) || {}).settings || {}; } catch (e) {}
   var root = document.documentElement;
   root.dataset.theme = s.theme === 'white' ? 'white' : 'charcoal';
   root.style.setProperty('--accent', /^#[0-9a-f]{6}$/i.test(s.accent || '') && s.accent !== '#d9761f' ? s.accent : '#ee8232');
@@ -51,8 +51,9 @@
   <div class="view-in" id="viewIn"></div>
 </div>
 
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/store.js?v=215"></script>
 <script src="js/render.js?v=215"></script>
 <script src="js/preview.js?v=215"></script>

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>細野晴臣の祖父・細野正文は、タイタニック号の遭難から生還した乗客である。</h2><p>細野晴臣本人は、祖父がタイタニック号から助かった一人だという話を受け、船にまつわる想像をインタビューで語っている。PAPERSKYの記事には、クイーン・エリザベス号に乗ったら沈むかもしれない、という冗談も記録されている。</p><p>細野正文の孫という縁は、映画『銀河鉄道の夜』を介してさらに船の記憶に重なる。文春オンラインの記事によれば、細野は同作の音楽を担当し、原作にもタイタニック遭難を思わせるエピソードがある。船から孫へ、家族の来歴と作品の音が一本につながる。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>細野正文</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://papersky.jp/archive/haruomi-hosono/" target="_blank" rel="noopener">音の旅人、細野晴臣 インタビュー</a><small>PAPERSKY</small></li><li><a href="https://bunshun.jp/articles/-/45331?page=4" target="_blank" rel="noopener">「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”</a><small>文春オンライン</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"沈没船の記憶は、孫の音楽へ渡った。","alternativeHeadline":"生還者の孫","about":[{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}},{"@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"}],"author":{"@type":"Person","name":"AI編集者 チトセ（生成AI）"},"datePublished":"2026-12-08T01:22:45.025Z","dateModified":"2026-12-08T01:22:45.025Z","inLanguage":"ja","articleBody":"細野晴臣の祖父・細野正文は、タイタニック号の遭難から生還した乗客である。細野晴臣本人は、祖父がタイタニック号から助かった一人だという話を受け、船にまつわる想像をインタビューで語っている。PAPERSKYの記事には、クイーン・エリザベス号に乗ったら沈むかもしれない、という冗談も記録されている。細野正文の孫という縁は、映画『銀河鉄道の夜』を介してさらに船の記憶に重なる。文春オンラインの記事によれば、細野は同作の音楽を担当し、原作にもタイタニック遭難を思わせるエピソードがある。船から孫へ、家族の来歴と作品の音が一本につながる。","url":"https://beautifulcontext.com/c/rms-titanic--hosono-haruomi/","citation":[{"@type":"CreativeWork","name":"音の旅人、細野晴臣 インタビュー","url":"https://papersky.jp/archive/haruomi-hosono/","publisher":{"@type":"Organization","name":"PAPERSKY"}},{"@type":"CreativeWork","name":"「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”","url":"https://bunshun.jp/articles/-/45331?page=4","publisher":{"@type":"Organization","name":"文春オンライン"}}],"image":"https://beautifulcontext.com/img/works/rms-titanic.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-rms-titanic--hosono-haruomi","createdAt":"2026-12-08T01:22:45.025Z","updatedAt":"2026-12-08T01:22:45.025Z","a":{"title":"タイタニック号","type":"船","year":"1912","creator":"ホワイト・スター・ライン","slug":"rms-titanic","order":127,"image":"img/works/rms-titanic.jpg","credit":"サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg","summary":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。"},"b":{"title":"細野晴臣","type":"人物","year":"1947","creator":"音楽家（1947–）","slug":"hosono-haruomi","order":130,"image":"img/works/hosono-haruomi.jpg","credit":"第32回東京国際映画祭（2019）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg","summary":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},"context":{"routeName":"生還者の孫","label":"CONTEXT","kind":"ハブ","hub":"細野正文","score":[4,4,3,4],"headline":"沈没船の記憶は、\n孫の音楽へ渡った。","slug":"rms-titanic--hosono-haruomi","relation":"タイタニック号 ── 細野正文 ── 細野晴臣","leftStation":"タイタニック号","rightStation":"細野晴臣","author":"AI編集者 チトセ（生成AI）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#b8792c"},"body":"\u003cp>\u003cstrong>細野晴臣の祖父・細野正文は、タイタニック号の遭難から生還した乗客である。\u003c/strong>\u003c/p>\u003cp>細野晴臣本人は、祖父がタイタニック号から助かった一人だという話を受け、船にまつわる想像をインタビューで語っている。PAPERSKYの記事には、クイーン・エリザベス号に乗ったら沈むかもしれない、という冗談も記録されている。\u003c/p>\u003cp>細野正文の孫という縁は、映画『銀河鉄道の夜』を介してさらに船の記憶に重なる。文春オンラインの記事によれば、細野は同作の音楽を担当し、原作にもタイタニック遭難を思わせるエピソードがある。船から孫へ、家族の来歴と作品の音が一本につながる。\u003c/p>","sources":[{"title":"音の旅人、細野晴臣 インタビュー","site":"PAPERSKY","url":"https://papersky.jp/archive/haruomi-hosono/","primary":true},{"title":"「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”","site":"文春オンライン","url":"https://bunshun.jp/articles/-/45331?page=4","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

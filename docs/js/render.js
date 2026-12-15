@@ -135,13 +135,13 @@
 
   /* つながりの札（見本の絵入りの札）：二つの作品の小さな絵・路線の名・題・二つの作品。検索・作品（駅）・同じルーツで使う。
      step があれば data-step のボタン（作品ページから、いま来た区間へ）、なければそのつながりへのリンク */
-  /* 読む時間（見本の「約20秒で読む」）。札の路線の名の行の右に小さく。本文の長さから（readLabel） */
-  const rt = (c) => c && c.body ? `<i class="rt">${readLabel(c.body)}</i>` : '';
+  /* 読む時間（見本の「約20秒で読む」）。札の路線の名の行の右に小さく。本文の字数から（S.chars：本文をまだ読んでいなくてもわかる） */
+  const rt = (e) => { const n = S.chars(e); return n ? `<i class="rt">${readLabel(n)}</i>` : ''; };
   function ctxCard(x, step, href, tag){
     const h = String(x.context.headline || '').replace(/\n/g, '');
     const pic = (w) => { const u = thumb(safeImg(w.image)); return u ? `<img src="${attr(u)}" alt="" loading="lazy" decoding="async">` : `<i>${esc(initial(w))}</i>`; };
     const inner = (tag ? `<span class="cc-tag">${esc(tag)}</span>` : '') + `<span class="cc-pics" aria-hidden="true">${pic(x.a)}${pic(x.b)}</span>` +
-      `<span class="cc-t"><small><span class="rn">［${esc(x.context.routeName)}］</span>${rt(x.context)}</small><b>${esc(h)}</b><em>${esc(x.a.title)} ＋ ${nb(x.b.title)}</em></span>` +
+      `<span class="cc-t"><small><span class="rn">［${esc(x.context.routeName)}］</span>${rt(x)}</small><b>${esc(h)}</b><em>${esc(x.a.title)} ＋ ${nb(x.b.title)}</em></span>` +
       `<span class="cc-go" aria-hidden="true">›</span>`;
     const al = ` aria-label="${attr((tag ? tag + '：' : '') + h + '：' + x.a.title + ' ＋ ' + x.b.title)}"`;
     return step != null
@@ -175,9 +175,9 @@
       .map(s => `<span>${esc(s)}</span>`).join('');
   }
 
-  /* 読む時間。demo-1 は「約45秒」。1分に満たないものは秒で出す */
-  function readLabel(html){
-    const sec = S.plain(html).length / 8;
+  /* 読む時間。demo-1 は「約45秒」。1分に満たないものは秒で出す。渡すのは本文の字数（本文の HTML でもよい） */
+  function readLabel(v){
+    const sec = (typeof v === 'number' ? v : S.plain(v).length) / 8;
     return sec < 55 ? `約${Math.max(10, Math.round(sec / 5) * 5)}秒` : `約${Math.max(1, Math.round(sec / 60))}分`;
   }
 
@@ -228,7 +228,7 @@
         ${workJourney(o.journey)}
         <div class="content w-lines">
           ${lines}
-          ${credit(w)}
+          ${w.credit === undefined ? '<i data-credits hidden></i>' : credit(w)}
         </div>
       </article>`;
   }
@@ -338,9 +338,8 @@
      戻る印は出さない（ここが最初の画面）。
      rail があれば、読み終わりの下に「この先のつながり」の路線を続ける（下へ読み進めるほど、駅が足されていく） */
   /* 参考・出典（先生 2026.10.26・27：コンテクストの末尾に参考URL）。本文の事実を確かめた先の一覧。
-     見本の出典は sources.js（区間の slug ごと）。読み手が確かめに行けるよう、外への普通のリンクにする */
-  const refsOf = (c) => (Array.isArray(c.sources) && c.sources.length ? c.sources : ((window.BC_SOURCES || {})[c.slug] || []))
-    .filter(s => s && safeUrl(s.url));
+     読み手が確かめに行けるよう、外への普通のリンクにする */
+  const refsOf = (c) => (Array.isArray(c.sources) ? c.sources : []).filter(s => s && safeUrl(s.url));
   function refs(c){
     const list = refsOf(c);
     if (!list.length) return '';
@@ -350,16 +349,26 @@
             <ol>${list.map(s => `<li><a href="${attr(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>${s.site ? `<small>${esc(s.site)}</small>` : ''}</li>`).join('')}</ol>
           </section>`;
   }
+  /* 本文から出典まで。本文は、開いたときに一本だけ読む（S.load）。まだなら、字数ぶんの高さをあけて待つ席を置き、
+     読めたら app.js の fillStory が入れ替える（下の段を動かさない） */
+  function story(e){
+    const c = e.context, ai = safeUrl(c.aiUrl);
+    if (e.lite) return `<div class="story-wait" data-story style="--n:${+e.chars || 200}" aria-busy="true"><p>本文を読み込んでいます</p></div>`;
+    /* 本文の最初の太字の一文は、demo-1 の「同じ物語が、別の社会を走る。」の位置に */
+    return clean(c.body).replace(/^\s*<p><strong>([\s\S]*?)<\/strong><\/p>/, '<h2>$1</h2>') + axes(c) +
+      (ai ? `<p class="source">この解説は生成AIの出力をもとにしています<a href="${attr(ai)}" target="_blank" rel="noopener nofollow">${esc(ai)}</a></p>` : '') + refs(c);
+  }
+  /* 本文が読めなかったとき（電波の無い所など）。触れるともう一度 */
+  const storyFail = () => '<div class="story-wait fail" data-story><p>本文を読み込めませんでした。<button type="button" data-story-retry>もう一度読み込む</button></p></div>';
+  /* 二つの作品の絵の出典。これも一本の中身に入っている */
+  const credits = (e) => e.lite ? '<i data-credits hidden></i>' : credit(e.a) + credit(e.b);
   function contextPage(e, adItem, o){
     o = o || {};
     const c = e.context, td = o.today;
-    const t = readLabel(c.body);
-    const ai = safeUrl(c.aiUrl);
+    const t = readLabel(S.chars(e));
     const rel = S.related(e).slice(0, 3);
     const state = !S.isVisible(e)
       ? `<p class="back-state">${e.status === 'private' ? '非公開' : '一時非表示'}のコンテクストです。読者には表示されていません。</p>` : '';
-    /* 本文の最初の太字の一文は、demo-1 の「同じ物語が、別の社会を走る。」の位置に */
-    const story = clean(c.body).replace(/^\s*<p><strong>([\s\S]*?)<\/strong><\/p>/, '<h2>$1</h2>');
     /* ‹ › はどのコンテクストページにも（BC修正要望 2026.10.22）。› は NEXT と同じ、‹ は一つ前のつながりへ。
        最初の画面には戻る先がないので ‹ は出さない（body.at-root） */
     const nav = navArrows();
@@ -386,15 +395,12 @@
         ${journey(o.journey)}
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
-          ${story}
-          ${axes(c)}
-          ${ai ? `<p class="source">この解説は生成AIの出力をもとにしています<a href="${attr(ai)}" target="_blank" rel="noopener nofollow">${esc(ai)}</a></p>` : ''}
-          ${refs(c)}
+          ${story(e)}
           <p class="byline">${esc(o.editor ? o.editor.name : c.author)}　·　${esc(new Date(e.updatedAt).toLocaleDateString('ja-JP'))}</p>
           ${comments(e, o.comments || S.visibleComments(e), o.mine, o.me)}
           ${rel.length ? `<p class="meta more-label">同じ作品から出るつながり</p>${roots(e, rel)}` : ''}
           ${ad(adItem)}
-          ${credit(e.a)}${credit(e.b)}
+          ${credits(e)}
           ${nextCtx(o.journey)}
           ${o.rail && o.rail.length ? `
           <section class="ctx-rail" aria-label="この先のつながり">
@@ -500,13 +506,14 @@
           </section>`;
   }
   /* o（自分のページのとき・ひとことがあるとき）：app.js の editorHtml が渡す。渡さなければ、いままでの形 */
-  function editorPage(ed, list, on, o){
-    o = o || {};
-    const items = list.map(e => `
+  const editorRows = (list, from, to) => list.slice(from, to).map(e => `
       <a class="ed-item" href="${attr(pathOf('c', e.context.slug))}">
         <span class="ed-thumbs">${mini(e.a)}${mini(e.b)}</span>
-        <span class="ed-txt"><small><span class="rn">［${esc(e.context.routeName)}］</span>${rt(e.context)}</small><b>${esc(e.context.headline).replace(/\n/g, '')}</b>
+        <span class="ed-txt"><small><span class="rn">［${esc(e.context.routeName)}］</span>${rt(e)}</small><b>${esc(e.context.headline).replace(/\n/g, '')}</b>
           <span>${esc(e.a.title)} ＋ ${esc(e.b.title)}</span></span></a>`).join('');
+  function editorPage(ed, list, on, o){
+    o = o || {};
+    const items = editorRows(list, 0, o.to || LONG);
     /* マイページ（前田先生の MyBeautifulContext.pdf）：その人の写真を大きく、「〇〇の BEAUTIFUL CONTEXT」、
        フォローと note へのリンク、その人が選んだつながり。写真がなければ、頭文字の丸を黒地に置く */
     const pic = safeImg(ed.photo);
@@ -529,7 +536,8 @@
               ? `<a class="note-link" href="https://note.com/${attr(note)}" target="_blank" rel="noopener"><b>note</b><span>note.com/${esc(note)}</span></a>` : ''}</div>
           </div>${edNotes(ed, o)}
           <h3 class="ed-chose">${esc(ed.name)}が選んだつながり</h3>
-          <div class="ed-list">${items || '<p>まだありません。</p>'}</div>
+          <div class="ed-list" id="long">${items || '<p>まだありません。</p>'}</div>
+          ${more}
         </div>
       </article>`;
   }
@@ -539,25 +547,48 @@
      読んだものには印、最後に読んだところに「いまここ」。前に見たものを、位置と番号で探せるように。
      黒地。下の帯は、つながりを辿るの代わりに、作品の種類で分ける札と、言葉で絞る欄 */
   const kinds = (w) => String(w.type || '').split('・').map(s => s.trim()).filter(Boolean);
-  function listPage(items, o){
-    const tally = new Map();
-    items.forEach(({ entry: e }) => new Set([...kinds(e.a), ...kinds(e.b)]).forEach(k => tally.set(k, (tally.get(k) || 0) + 1)));
-    const cats = [...tally].filter(([, n]) => n >= 3).sort((x, y) => y[1] - x[1]).map(([k]) => k);
-    const read = items.filter(t => o.read.has(t.entry.id)).length;
-    const rows = items.map((t, i) => {
+  /* 長い一覧は、はじめにこの数だけ描き、下へ送るにつれて続きを足す（app.js の mountLong）。何千本になっても開くのが遅くならないように。
+     more：続きを足す合図の場所（一覧のすぐ下） */
+  const LONG = 60;
+  const more = '<div class="rail-more" id="longMore" aria-hidden="true"></div>';
+  /* items：道の順（S.trail）。n は道の上の番号。o：{ read, here, plain: 絞っているとき（路線の切れ目を出さない） } */
+  function listRows(items, from, to, o){
+    return items.slice(from, to).map((t) => {
       const e = t.entry, c = e.context, done = o.read.has(e.id), now = e.id === o.here;
       const from = t.from && (e.a.slug === t.from ? e.a : e.b);
-      const hay = [c.routeName, c.headline, e.a.title, e.a.creator, e.b.title, e.b.creator].join(' ').toLowerCase();
-      return `${t.jump ? '<li class="ls-sep"><span>別の路線へ</span></li>' : ''}
-        <li class="ls-row${done ? ' done' : ''}${now ? ' now' : ''}" data-kinds="${attr([...kinds(e.a), ...kinds(e.b)].join('|'))}" data-hay="${attr(hay)}">
+      return `${t.jump && !o.plain ? '<li class="ls-sep"><span>別の路線へ</span></li>' : ''}
+        <li class="ls-row${done ? ' done' : ''}${now ? ' now' : ''}">
           <a class="ls-item" href="${attr(pathOf('c', c.slug))}">
-            <span class="ls-no">${String(i + 1).padStart(3, '0')}</span>
+            <span class="ls-no">${String(t.n).padStart(3, '0')}</span>
             <span class="ed-thumbs">${mini(e.a)}${mini(e.b)}</span>
             <span class="ls-works only-pc">${[e.a, e.b].map(w => `<span class="ls-w">${mini(w)}<span><b>${esc(w.title)}</b>${w.creator ? `<small>${esc(w.creator)}</small>` : ''}</span></span>`).join('')}</span>
-            <span class="ed-txt"><small><span class="rn">［${esc(c.routeName)}］</span>${now ? '<i class="ls-mark now">いまここ</i>' : done ? '<i class="ls-mark">読んだ</i>' : ''}${rt(c)}</small>
+            <span class="ed-txt"><small><span class="rn">［${esc(c.routeName)}］</span>${now ? '<i class="ls-mark now">いまここ</i>' : done ? '<i class="ls-mark">読んだ</i>' : ''}${rt(e)}</small>
               <b>${esc(c.headline).replace(/\n/g, '')}</b>
               <span>${from ? `${esc(tagText(from))}から分岐　` : ''}${esc(e.a.title)} ＋ ${esc(e.b.title)}</span></span></a></li>`;
     }).join('');
+  }
+  /* 一覧を絞る：種類（または「読んだ」）と、打った言葉の両方に合うもの。番号は道の順のまま */
+  const hays = new WeakMap();
+  const hayOf = (e) => {
+    if (!hays.has(e)) hays.set(e, [e.context.routeName, e.context.headline, e.a.title, e.a.creator, e.b.title, e.b.creator].join(' ').toLowerCase());
+    return hays.get(e);
+  };
+  function listFilter(items, cat, words, read){
+    return items.filter(({ entry: e }) => {
+      if (cat && !(cat === ':read' ? read.has(e.id) : kinds(e.a).includes(cat) || kinds(e.b).includes(cat))) return false;
+      return words.every(w => hayOf(e).includes(w));
+    });
+  }
+  const listCount = (o, all, read) => `${o.plain ? o.items.length + ' / ' + all : all} のつながり　·　読んだ ${read}`;
+  const listNone = (o) => o.cat === ':read' && !o.q.trim() ? 'まだ読んだつながりはありません。' : '見つかりませんでした。別の言葉で探してみてください。';
+  /* all：すべてのつながり（道の順）。o：いま出すところ（app.js の listView）。items：絞ったあとの並び、from・to：そのうち描く所
+     （はじめは最後に読んだ「いまここ」のまわり）、cat・q：選んだ種類と打った言葉 */
+  function listPage(all, o){
+    const tally = new Map();
+    all.forEach(({ entry: e }) => new Set([...kinds(e.a), ...kinds(e.b)]).forEach(k => tally.set(k, (tally.get(k) || 0) + 1)));
+    const cats = [...tally].filter(([, n]) => n >= 3).sort((x, y) => y[1] - x[1]).map(([k]) => k);
+    const read = all.filter(t => o.read.has(t.entry.id)).length;
+    const tab = (k, t) => `<button type="button"${k === o.cat ? ' class="on"' : ''} data-cat="${attr(k)}" aria-pressed="${k === o.cat}">${esc(t)}</button>`;
     return `
       <article class="page list-page">
         ${backTop()}${topLogo('on-paper')}${topExtras('ALL CONTEXTS')}
@@ -570,18 +601,20 @@
           </header>
           <div class="ls-bar">
             <form class="seek ls-seek" role="search" data-ls-seek>
-              ${ICON.seek}<input type="search" name="q" placeholder="一覧から探す（作品・人・言葉）" enterkeyhint="search" aria-label="一覧から探す">
+              ${ICON.seek}<input type="search" name="q"${o.q ? ` value="${attr(o.q)}"` : ''} placeholder="一覧から探す（作品・人・言葉）" enterkeyhint="search" aria-label="一覧から探す">
               <button type="submit" class="seek-go only-pc" aria-label="一覧から探す"><span>検索</span><i aria-hidden="true">→</i></button>
             </form>
             <div class="ls-cats" role="group" aria-label="種類で分ける">
-              <button type="button" class="on" data-cat="" aria-pressed="true">すべて</button>
-              <button type="button" data-cat=":read" aria-pressed="false">読んだ</button>
-              ${cats.map(k => `<button type="button" data-cat="${attr(k)}" aria-pressed="false">${esc(k)}</button>`).join('')}
+              ${tab('', 'すべて')}
+              ${tab(':read', '読んだ')}
+              ${cats.map(k => tab(k, k)).join('')}
             </div>
           </div>
-          <p class="ls-count">${items.length} のつながり　·　読んだ ${read}</p>
-          <ol class="ls" id="ls">${rows}</ol>
-          <p class="ls-none" id="lsNone" hidden>見つかりませんでした。別の言葉で探してみてください。</p>
+          <p class="ls-count">${listCount(o, all.length, read)}</p>
+          <p class="ls-prev"${o.from ? '' : ' hidden'}><button type="button" class="more-btn" data-long-prev>前のつながりを見る</button><button type="button" class="more-btn" data-long-top>はじめから見る</button></p>
+          <ol class="ls" id="long">${listRows(o.items, o.from, o.to, o)}</ol>
+          ${more}
+          <p class="ls-none" id="lsNone"${o.items.length ? ' hidden' : ''}>${listNone(o)}</p>
         </div>
       </article>`;
   }
@@ -657,11 +690,21 @@
             <div class="dc-row">${list.slice(0, 10).map(card).join('')}</div>
           </section>`;
   }
-  function search(q, res){
-    const ctx = res.contexts.length ? `<div class="ctx-cards">${res.contexts.map(e => ctxCard(e)).join('')}</div>` : '';
-    const works = res.works.map(({ work: w }) =>
-      `<a class="chip" href="${attr(pathOf('w', w.slug))}"><span class="h">#</span>${esc(tagText(w))}</a>`).join('');
-    const none = !res.contexts.length && !res.works.length;
+  const searchRows = (list, from, to) => list.slice(from, to).map(e => ctxCard(e)).join('');
+  const chips = (list) => list.map(({ work: w }) =>
+    `<a class="chip" href="${attr(pathOf('w', w.slug))}"><span class="h">#</span>${esc(tagText(w))}</a>`).join('');
+  const CHIPS = 80;        // 作品の札は、はじめにこの数まで。残りは「ほか n 作品を見る」で開く
+  /* 探した結果のところだけ。o.to：札を何枚まで、o.wait：本文の中は、まだ探している途中 */
+  function searchOut(q, res, o){
+    o = o || {};
+    const none = !res.contexts.length && !res.works.length, rest = res.works.length - CHIPS;
+    const ctx = res.contexts.length ? `<div class="ctx-cards" id="long">${searchRows(res.contexts, 0, o.to || LONG)}</div>${more}` : '';
+    return `${q ? `<p class="meta only-sp">SEARCH RESULTS</p><h3 class="seek-res">「${esc(q)}」の検索結果<small>${res.contexts.length}件</small></h3>` : ''}
+          ${none && q ? (o.wait ? '<p>本文の中を探しています…</p>' : '<p>見つかりませんでした。別の言葉で辿ってみてください。</p>') : ''}
+          ${ctx}
+          ${res.works.length ? `<p class="meta more-label">作品</p><div class="chips">${chips(res.works.slice(0, CHIPS))}</div>${rest > 0 ? `<button type="button" class="more-btn" data-chips-all>ほか ${rest} 作品を見る</button>` : ''}` : ''}`;
+  }
+  function search(q, res, o){
     return `
       <article class="page text-page search-page">
         ${backTop()}${topLogo('on-paper')}${topExtras('言葉で、つながる。')}
@@ -677,13 +720,15 @@
           ${keywords(q)}
           </header>
           ${discovery(q)}
-          ${q ? `<p class="meta only-sp">SEARCH RESULTS</p><h3 class="seek-res">「${esc(q)}」の検索結果<small>${res.contexts.length}件</small></h3>` : ''}
-          ${none && q ? `<p>見つかりませんでした。別の言葉で辿ってみてください。</p>` : ''}
-          ${ctx}
-          ${works ? `<p class="meta more-label">作品</p><div class="chips">${works}</div>` : ''}
+          <i id="seekOut" hidden></i>
+          ${searchOut(q, res, o)}
         </div>
       </article>`;
   }
+
+  const creditRows = (list, from, to) => list.slice(from, to).map(({ work: w, slug }) => `
+        <li><a href="${attr(pathOf('w', slug))}">${esc(w.title)}</a>
+          <small>${esc(w.credit)}${safeUrl(w.creditUrl) ? `　<a href="${attr(safeUrl(w.creditUrl))}" target="_blank" rel="noopener nofollow">出典</a>` : ''}</small></li>`).join('');
 
   /* ---------- 読み物のページ ---------- */
   /* 「Beautiful Context とは」の説明文（検索結果の説明と、構造化データで同じものを使う） */
@@ -784,14 +829,11 @@
         sp: '利用規約・<br>プライバシーポリシー',
         head: `<p class="tm-sub">物語と向き合うすべての方に、安心してご利用いただくために。</p><p class="lead">これはデモ版です。正式な利用規約とプライバシーポリシーは、サービス公開時に用意します。</p>` });
     if (name === 'credits'){
-      /* 画像の出典。CC BY / BY-SA の表示義務もここで満たす */
-      const rows = S.works(S.all()).filter(h => h.work.credit).map(({ work: w, slug }) => `
-        <li><a href="${attr(pathOf('w', slug))}">${esc(w.title)}</a>
-          <small>${esc(w.credit)}${safeUrl(w.creditUrl) ? `　<a href="${attr(safeUrl(w.creditUrl))}" target="_blank" rel="noopener nofollow">出典</a>` : ''}</small></li>`).join('');
+      /* 画像の出典。CC BY / BY-SA の表示義務もここで満たす。出典の一覧は、このページを開いたときに読む（S.loadCredits。app.js） */
       return shell('画像の出典', `
         <p class="lead">作品の画像は、作品紹介のための引用、または自由な利用が許された写真です。著作権は各権利者に帰属します。</p>
         <p>クリエイティブ・コモンズ（CC BY／CC BY-SA）の写真は、撮影者と条件をここに記しています。ポスター・表紙・キービジュアルは、デモでの作品紹介のために掲載しています。公開の前に権利を確かめ、必要なものは差し替えます。背景の墨と和紙の絵は、Beautiful Context のために制作したものです。</p>
-        <ul class="credits">${rows}</ul>`, 'SOURCES', {});
+        <ul class="credits" id="long"><li>出典の一覧を読み込んでいます…</li></ul>${more}`, 'SOURCES', {});
     }
     if (name === 'ad') return shell('広告枠のご案内', `
       <p class="ms-mark is-left"><span>OUR VALUE</span></p>
@@ -810,12 +852,12 @@
     /* DISCOVER MORE：辿る道のはじめの二本と、UniverseIt!・ReMixIt!（どの端末でも同じものが出る） */
     const card = (href, pic, kind, text, extra) => `<a class="nf-card" href="${attr(href)}"${extra || ''}><span class="nf-img">${pic
       ? `<img src="${attr(pic)}" alt="" loading="lazy" decoding="async">` : ''}</span><small>${kind}</small><b>${esc(text)}</b></a>`;
-    const more = S.trail().slice(0, 2).map(({ entry: e }) =>
+    const two = S.trail().slice(0, 2).map(({ entry: e }) =>
       card(pathOf('c', e.context.slug), safeImg(e.a.image) || safeImg(e.b.image), 'CONTEXT', String(e.context.headline || '').replace(/\n/g, ''))).join('');
     return shell('お探しのページは<br>見つかりませんでした。', `
       <section class="nf-more" aria-label="DISCOVER MORE">
         <p class="meta">DISCOVER MORE<small>ここからも辿れます</small></p>
-        <div class="nf-cards">${more}${card('#/', 'img/deco/ink-scene.png', 'UNIVERSEIT!', 'すべての言葉から辿る', ' data-uni')}${card('editor.html?new=1', 'img/deco/ink-palms.png', 'REMIXIT!', 'つながりを創る', ' data-remix')}</div>
+        <div class="nf-cards">${two}${card('#/', 'img/deco/ink-scene.png', 'UNIVERSEIT!', 'すべての言葉から辿る', ' data-uni')}${card('editor.html?new=1', 'img/deco/ink-palms.png', 'REMIXIT!', 'つながりを創る', ' data-remix')}</div>
       </section>`, 'NOT FOUND', { tag: "TODAY'S EDITOR'S CHOICE", head: `<hr class="rule-d nf-rule">
         <p class="lead">お探しのページは移動したか、公開が終了した可能性があります。</p>
         <p class="nf-acts">${pill('#/today', '今日のつながりへ戻る', 0, ' data-home')}${pill('#/list', 'つながりの一覧へ', 1)}</p>
@@ -878,7 +920,7 @@
       datePublished: e.createdAt,
       dateModified: e.updatedAt,
       inLanguage: 'ja',
-      articleBody: S.plain(e.context.body).slice(0, 4000),
+      articleBody: e.lite ? undefined : S.plain(e.context.body).slice(0, 4000),
       url
     };
     const ai = safeUrl(e.context.aiUrl);
@@ -905,28 +947,29 @@
   /* ---------- UniverseIt! のハッシュタグ ----------
      構成図 flow0921-2 のとおり、「# 言葉」を横に並べて折り返す。
      一つひとつが作品ページ（駅）の入口になる。
-     「黒澤明『天国と地獄』」は括弧の中だけを言葉にする。 */
+     「黒澤明『天国と地獄』」は括弧の中だけを言葉にする。
+     作品が何千にもなるので、from 番目から to 番目までを足す形（続きは app.js が、下へ送るにつれて足す）。返り値：すべての数 */
   function tagText(w){
     const inner = String(w.title || '').match(/『(.+?)』/);
     return inner ? inner[1] : w.title;
   }
-  function buildTags(box){
-    const works = S.works().sort((x, y) => S.byOrder(x, y));
-    box.textContent = '';
+  function buildTags(box, from, to){
+    const works = S.works().sort(S.byOrder);
+    if (!from) box.textContent = '';
     if (!works.length){
       const p = document.createElement('p');
       p.className = 'uv-none';
       p.textContent = 'まだ公開されたページがありません。ReMixIt! から新しいつながりを創ってください。';
       box.appendChild(p);
-      return;
+      return 0;
     }
     const frag = document.createDocumentFragment();
-    works.forEach((w, i) => {
+    works.slice(from || 0, to).forEach((w, i) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'tag';
       b.dataset.work = w.slug;
-      b.style.setProperty('--i', Math.min(i, 24));
+      b.style.setProperty('--i', Math.min((from || 0) + i, 24));
       const h = document.createElement('span');
       h.className = 'h';
       h.textContent = '#';
@@ -939,13 +982,15 @@
       frag.appendChild(document.createTextNode(' '));
     });
     box.appendChild(frag);
+    return works.length;
   }
 
   /* エディターのプレビューで使う線（エディターの見本の形） */
   const linePath = (n) => smooth(SHAPES[Math.abs(n | 0) % SHAPES.length]);
 
   window.BCRender = {
-    pathOf, urlOf, thing, esc, clean, safeUrl, safeImg, thumb, art, roots, ad, workPage, contextPage, editorPage, journey, nextCtx, todayDots, listPage, comments, loginChip, search, page,
+    pathOf, urlOf, thing, esc, clean, safeUrl, safeImg, thumb, art, roots, ad, workPage, contextPage, story, storyFail, credits, credit, editorPage, editorRows, journey, nextCtx, todayDots,
+    LONG, listPage, listRows, listFilter, listCount, listNone, comments, loginChip, search, searchOut, searchRows, chips, creditRows, page,
     mapMarkup, jsonLd, listLd, aboutLd, ABOUT_DESC, buildTags, tagText, readLabel, feedPage, feedStops, lineColor, linePath, ICON,
     PALETTE, SHAPE_COUNT: SHAPES.length
   };

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>タイタニック号の船上楽団が沈没時にも演奏を続けたという証言が、ギャビン・ブライヤーズの1969年の曲『タイタニック号の沈没』の出発点になった。</h2><p>船が沈む間、楽団は何を演奏したのか。無線士ハロルド・ブライドは、船が沈みゆく最後に「Autumn」を聴いたと証言した一方、別の証言や記録には「Nearer, My God, to Thee（主よ、みもとに近づかん）」も現れ、曲目には異説が残る。</p><p>ブライヤーズはこの食い違いも作品に取り込み、「Autumn」を軸に複数の旋律を扱った。初期の構想では、音楽が水中に沈んだ船とともに響きつづけるという想像も重ねられている。史実の断片と海底の余韻が、船そのものを音楽の素材へ変えたのである。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>船上楽団の賛美歌</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic" target="_blank" rel="noopener">Sinking Of The Titanic</a><small>Gavin Bryars（Bandcamp公式アカウント）</small></li><li><a href="https://forma.org.uk/projects/the-sinking-of-the-titanic" target="_blank" rel="noopener">The Sinking of the Titanic</a><small>Forma</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"沈む船の上で旋律は続いた。","alternativeHeadline":"沈没の旋律","about":[{"@type":"CreativeWork","name":"タイタニック号","description":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。","creator":{"@type":"Person","name":"ホワイト・スター・ライン"}},{"@type":"MusicRecording","name":"タイタニック号の沈没","description":"沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。","creator":{"@type":"Person","name":"ギャビン・ブライヤーズ作曲"}}],"author":{"@type":"Person","name":"AI編集者 チトセ（生成AI）"},"datePublished":"2026-12-10T11:21:43.541Z","dateModified":"2026-12-10T11:21:43.541Z","inLanguage":"ja","articleBody":"タイタニック号の船上楽団が沈没時にも演奏を続けたという証言が、ギャビン・ブライヤーズの1969年の曲『タイタニック号の沈没』の出発点になった。船が沈む間、楽団は何を演奏したのか。無線士ハロルド・ブライドは、船が沈みゆく最後に「Autumn」を聴いたと証言した一方、別の証言や記録には「Nearer, My God, to Thee（主よ、みもとに近づかん）」も現れ、曲目には異説が残る。ブライヤーズはこの食い違いも作品に取り込み、「Autumn」を軸に複数の旋律を扱った。初期の構想では、音楽が水中に沈んだ船とともに響きつづけるという想像も重ねられている。史実の断片と海底の余韻が、船そのものを音楽の素材へ変えたのである。","url":"https://beautifulcontext.com/c/rms-titanic--the-sinking-of-the-titanic/","citation":[{"@type":"CreativeWork","name":"Sinking Of The Titanic","url":"https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic","publisher":{"@type":"Organization","name":"Gavin Bryars（Bandcamp公式アカウント）"}},{"@type":"CreativeWork","name":"The Sinking of the Titanic","url":"https://forma.org.uk/projects/the-sinking-of-the-titanic","publisher":{"@type":"Organization","name":"Forma"}}],"image":"https://beautifulcontext.com/img/works/rms-titanic.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-rms-titanic--the-sinking-of-the-titanic","createdAt":"2026-12-10T11:21:43.541Z","updatedAt":"2026-12-10T11:21:43.541Z","a":{"title":"タイタニック号","type":"船","year":"1912","creator":"ホワイト・スター・ライン","slug":"rms-titanic","order":127,"image":"img/works/rms-titanic.jpg","credit":"サウサンプトンを出るタイタニック号（1912年4月10日、撮影 F・G・O・スチュアート）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg","summary":"1912年4月、処女航海でサウサンプトンからニューヨークへ向かう途中、北大西洋で氷山に衝突して沈んだ客船。1,500人以上が亡くなった。"},"b":{"title":"ギャビン・ブライヤーズ『タイタニック号の沈没』","type":"音楽","year":"1969","creator":"ギャビン・ブライヤーズ作曲","slug":"the-sinking-of-the-titanic","order":134,"image":"img/works/the-sinking-of-the-titanic.jpg","credit":"ギャビン・ブライヤーズ・アンサンブル盤（1994）のジャケット／© 権利者／出典 Apple Music","creditUrl":"https://music.apple.com/jp/album/bryars-the-sinking-of-the-titanic/1452257591","summary":"沈みゆく船で楽団が弾いていたという賛美歌をもとにした曲。1975年、ブライアン・イーノのオブスキュア・レーベルの第1作として録音された。"},"context":{"routeName":"沈没の旋律","label":"CONTEXT","kind":"事実","hub":"船上楽団の賛美歌","score":[3,4,4,5],"headline":"沈む船の上で\n旋律は続いた。","slug":"rms-titanic--the-sinking-of-the-titanic","relation":"タイタニック号 ── 船上楽団の賛美歌 ── ギャビン・ブライヤーズ『タイタニック号の沈没』","leftStation":"タイタニック号","rightStation":"ブライヤーズの曲","author":"AI編集者 チトセ（生成AI）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#b8792c"},"body":"\u003cp>\u003cstrong>タイタニック号の船上楽団が沈没時にも演奏を続けたという証言が、ギャビン・ブライヤーズの1969年の曲『タイタニック号の沈没』の出発点になった。\u003c/strong>\u003c/p>\u003cp>船が沈む間、楽団は何を演奏したのか。無線士ハロルド・ブライドは、船が沈みゆく最後に「Autumn」を聴いたと証言した一方、別の証言や記録には「Nearer, My God, to Thee（主よ、みもとに近づかん）」も現れ、曲目には異説が残る。\u003c/p>\u003cp>ブライヤーズはこの食い違いも作品に取り込み、「Autumn」を軸に複数の旋律を扱った。初期の構想では、音楽が水中に沈んだ船とともに響きつづけるという想像も重ねられている。史実の断片と海底の余韻が、船そのものを音楽の素材へ変えたのである。\u003c/p>","sources":[{"title":"Sinking Of The Titanic","site":"Gavin Bryars（Bandcamp公式アカウント）","url":"https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic","primary":true},{"title":"The Sinking of the Titanic","site":"Forma","url":"https://forma.org.uk/projects/the-sinking-of-the-titanic","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

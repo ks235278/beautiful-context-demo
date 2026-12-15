@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>ノーベル文学賞とアカデミー賞の両方を受けた人は、これまでに二人しかいないとされる。劇作家ジョージ・バーナード・ショーと、ボブ・ディランである。</h2><p>ショーは1925年にノーベル文学賞を受け、1938年の映画『ピグマリオン』の脚本でアカデミー賞を受けた。原作は自身の戯曲で、のちのミュージカル『マイ・フェア・レディ』のもとになった作品だ。</p><p>ディランは2001年、映画『ワンダー・ボーイズ』のための「シングス・ハヴ・チェンジド」でアカデミー歌曲賞を受けた。そして2016年、ノーベル文学賞を受けている。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>ノーベル文学賞とアカデミー賞</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikipedia.org/wiki/George_Bernard_Shaw" target="_blank" rel="noopener">George Bernard Shaw</a><small>Wikipedia（英語版）</small></li><li><a href="https://en.wikipedia.org/wiki/Bob_Dylan" target="_blank" rel="noopener">Bob Dylan</a><small>Wikipedia（英語版）</small></li><li><a href="https://faroutmagazine.co.uk/only-people-won-oscar-and-nobel-prize/" target="_blank" rel="noopener">The only two people to have won an Oscar and a Nobel Prize</a><small>Far Out Magazine</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"ノーベル賞とオスカー、両方を持つ二人。","alternativeHeadline":"二つの賞","about":[{"@type":"Person","name":"ジョージ・バーナード・ショー","description":"ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。"},{"@type":"Person","name":"ボブ・ディラン","description":"アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:41:00.000Z","dateModified":"2026-11-28T10:41:00.000Z","inLanguage":"ja","articleBody":"ノーベル文学賞とアカデミー賞の両方を受けた人は、これまでに二人しかいないとされる。劇作家ジョージ・バーナード・ショーと、ボブ・ディランである。ショーは1925年にノーベル文学賞を受け、1938年の映画『ピグマリオン』の脚本でアカデミー賞を受けた。原作は自身の戯曲で、のちのミュージカル『マイ・フェア・レディ』のもとになった作品だ。ディランは2001年、映画『ワンダー・ボーイズ』のための「シングス・ハヴ・チェンジド」でアカデミー歌曲賞を受けた。そして2016年、ノーベル文学賞を受けている。","url":"https://beautifulcontext.com/c/george-bernard-shaw--bob-dylan/","citation":[{"@type":"CreativeWork","name":"George Bernard Shaw","url":"https://en.wikipedia.org/wiki/George_Bernard_Shaw","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"Bob Dylan","url":"https://en.wikipedia.org/wiki/Bob_Dylan","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"The only two people to have won an Oscar and a Nobel Prize","url":"https://faroutmagazine.co.uk/only-people-won-oscar-and-nobel-prize/","publisher":{"@type":"Organization","name":"Far Out Magazine"}}],"image":"https://beautifulcontext.com/img/works/george-bernard-shaw.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-george-bernard-shaw--bob-dylan","createdAt":"2026-11-28T10:41:00.000Z","updatedAt":"2026-11-28T10:41:00.000Z","a":{"title":"ジョージ・バーナード・ショー","type":"人物","year":"1856","creator":"劇作家（1856–1950）","slug":"george-bernard-shaw","order":148,"image":"img/works/george-bernard-shaw.jpg","credit":"1908年（撮影 アルヴィン・ラングドン・コバーン）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:George_Bernard_Shaw_by_Coburn%2C_1908.jpg","summary":"ダブリン生まれの劇作家。『ピグマリオン』などで知られ、1925年にノーベル文学賞を受けた。"},"b":{"title":"ボブ・ディラン","type":"人物","year":"1941","creator":"シンガーソングライター（1941–）","slug":"bob-dylan","order":164,"image":"img/works/bob-dylan.jpg","credit":"ボブ・ディラン（1965年の宣伝写真、撮影 ダニエル・クレイマー）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Bob_Dylan_1965_publicity_photo.jpg","summary":"アメリカのシンガーソングライター。2016年、「アメリカの歌の伝統の中に新しい詩の表現を生みだした」としてノーベル文学賞を受けた。"},"context":{"routeName":"二つの賞","label":"CONTEXT","kind":"ハブ","hub":"ノーベル文学賞とアカデミー賞","score":[5,4,4,3],"headline":"ノーベル賞とオスカー、\n両方を持つ二人。","slug":"george-bernard-shaw--bob-dylan","relation":"ジョージ・バーナード・ショー ── ノーベル文学賞とアカデミー賞 ── ボブ・ディラン","leftStation":"バーナード・ショー","rightStation":"ボブ・ディラン","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#d2691e"},"body":"\u003cp>\u003cstrong>ノーベル文学賞とアカデミー賞の両方を受けた人は、これまでに二人しかいないとされる。劇作家ジョージ・バーナード・ショーと、ボブ・ディランである。\u003c/strong>\u003c/p>\u003cp>ショーは1925年にノーベル文学賞を受け、1938年の映画『ピグマリオン』の脚本でアカデミー賞を受けた。原作は自身の戯曲で、のちのミュージカル『マイ・フェア・レディ』のもとになった作品だ。\u003c/p>\u003cp>ディランは2001年、映画『ワンダー・ボーイズ』のための「シングス・ハヴ・チェンジド」でアカデミー歌曲賞を受けた。そして2016年、ノーベル文学賞を受けている。\u003c/p>","sources":[{"title":"George Bernard Shaw","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/George_Bernard_Shaw","primary":false},{"title":"Bob Dylan","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Bob_Dylan","primary":false},{"title":"The only two people to have won an Oscar and a Nobel Prize","site":"Far Out Magazine","url":"https://faroutmagazine.co.uk/only-people-won-oscar-and-nobel-prize/","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -221,8 +220,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Person","name":"ヴァーツラフ・ニジンスキー","description":"バレエ・リュスで踊り、『牧神の午後』などを振り付けた。1919年に心を病んで舞台を離れ、その直前に手記を書いた。","url":"https://beautifulcontext.com/w/vaslav-nijinsky/","image":"https://beautifulcontext.com/img/works/vaslav-nijinsky.jpg","subjectOf":[{"@type":"Article","headline":"いちばん不快な記録と呼ばれた手記。","url":"https://beautifulcontext.com/c/the-outsider--vaslav-nijinsky/"}]}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"w":[["vaslav-nijinsky","『シェエラザード』のニジンスキー（1912年ごろ）／Public domain／Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Nijinsky_in_Scheherazade2.jpg"]]}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

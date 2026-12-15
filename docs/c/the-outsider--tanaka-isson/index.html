@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>意味の上での近さから結ばれた区間。</h2><p>ウィルソンの『アウトサイダー』は、社会の中に居場所を見いだせず、それでも自分の見たものを表現しようとした人々をたどった。</p><p>田中一村は、中央の画壇に認められないまま50歳で奄美大島に渡り、大島紬の染色工として働きながら、亜熱帯の植物と鳥を描き続けた。その作品が広く知られたのは、亡くなったあとのことである。</p><p>一村の生き方は、ウィルソンが描いたアウトサイダーの、日本のひとつの姿のように見える。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>似ている</b></span><span>ハブ<b>アウトサイダー</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://amamipark.com/isson/%e7%94%b0%e4%b8%ad%e4%b8%80%e6%9d%91%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/" target="_blank" rel="noopener">田中一村について</a><small>鹿児島県奄美パーク</small></li><li><a href="https://www.amamipark.com/isson/" target="_blank" rel="noopener">田中一村記念美術館</a><small>鹿児島県奄美パーク</small></li><li><a href="https://ja.wikipedia.org/wiki/田中一村" target="_blank" rel="noopener">田中一村</a><small>Wikipedia（日本語版）</small></li><li><a href="https://ja.wikipedia.org/wiki/コリン・ウィルソン" target="_blank" rel="noopener">コリン・ウィルソン</a><small>Wikipedia（日本語版）</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"画壇の外で、描き続けた画家。","alternativeHeadline":"中央から離れて","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Person","name":"田中一村","description":"50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T01:20:00.000Z","dateModified":"2026-09-14T01:20:00.000Z","inLanguage":"ja","articleBody":"意味の上での近さから結ばれた区間。ウィルソンの『アウトサイダー』は、社会の中に居場所を見いだせず、それでも自分の見たものを表現しようとした人々をたどった。田中一村は、中央の画壇に認められないまま50歳で奄美大島に渡り、大島紬の染色工として働きながら、亜熱帯の植物と鳥を描き続けた。その作品が広く知られたのは、亡くなったあとのことである。一村の生き方は、ウィルソンが描いたアウトサイダーの、日本のひとつの姿のように見える。","url":"https://beautifulcontext.com/c/the-outsider--tanaka-isson/","citation":[{"@type":"CreativeWork","name":"田中一村について","url":"https://amamipark.com/isson/%e7%94%b0%e4%b8%ad%e4%b8%80%e6%9d%91%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/","publisher":{"@type":"Organization","name":"鹿児島県奄美パーク"}},{"@type":"CreativeWork","name":"田中一村記念美術館","url":"https://www.amamipark.com/isson/","publisher":{"@type":"Organization","name":"鹿児島県奄美パーク"}},{"@type":"CreativeWork","name":"田中一村","url":"https://ja.wikipedia.org/wiki/田中一村","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"コリン・ウィルソン","url":"https://ja.wikipedia.org/wiki/コリン・ウィルソン","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-the-outsider--tanaka-isson","createdAt":"2026-09-14T01:20:00.000Z","updatedAt":"2026-09-14T01:20:00.000Z","a":{"title":"コリン・ウィルソン『アウトサイダー』","type":"書籍","year":"1956","creator":"コリン・ウィルソン","slug":"the-outsider","order":93,"image":"img/works/the-outsider.jpg","credit":"中公文庫の表紙（写真は著者）／© 中央公論新社／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784122057388","summary":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。"},"b":{"title":"田中一村","type":"人物","year":"1908","creator":"日本画家（1908–1977）","slug":"tanaka-isson","order":34,"image":"img/works/tanaka-isson.jpg","credit":"奄美市の田中一村終焉の家（撮影 Kireinakokoro）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:%E5%A5%84%E7%BE%8E%E5%B8%82%E3%81%AE%E7%94%B0%E4%B8%AD%E4%B8%80%E6%9D%91%E3%81%AE%E4%BD%8F%E5%B1%85%E8%B7%A1.jpg","summary":"50歳で奄美大島に移り住み、亜熱帯の植物や鳥を描き続けた日本画家。中央の画壇から離れて暮らした。"},"context":{"routeName":"中央から離れて","label":"CONTEXT","kind":"似ている","hub":"アウトサイダー","score":[5,4,4,4],"headline":"画壇の外で、\n描き続けた画家。","slug":"the-outsider--tanaka-isson","relation":"コリン・ウィルソン『アウトサイダー』── アウトサイダー ── 田中一村","leftStation":"アウトサイダー","rightStation":"田中一村","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#c43f9a"},"body":"\u003cp>\u003cstrong>意味の上での近さから結ばれた区間。\u003c/strong>\u003c/p>\u003cp>ウィルソンの『アウトサイダー』は、社会の中に居場所を見いだせず、それでも自分の見たものを表現しようとした人々をたどった。\u003c/p>\u003cp>田中一村は、中央の画壇に認められないまま50歳で奄美大島に渡り、大島紬の染色工として働きながら、亜熱帯の植物と鳥を描き続けた。その作品が広く知られたのは、亡くなったあとのことである。\u003c/p>\u003cp>一村の生き方は、ウィルソンが描いたアウトサイダーの、日本のひとつの姿のように見える。\u003c/p>","sources":[{"title":"田中一村について","site":"鹿児島県奄美パーク","url":"https://amamipark.com/isson/%e7%94%b0%e4%b8%ad%e4%b8%80%e6%9d%91%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/","primary":true},{"title":"田中一村記念美術館","site":"鹿児島県奄美パーク","url":"https://www.amamipark.com/isson/","primary":true},{"title":"田中一村","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/田中一村","primary":false},{"title":"The Outsider (Wilson book)","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/The_Outsider_(Wilson_book)","primary":false},{"title":"コリン・ウィルソン","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/コリン・ウィルソン","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>同じ「カーツ」が、小説から詩へ、そして映画へ渡っていく。</h2><p>エリオットは『うつろな人々』の冒頭に、「Mistah Kurtz—he dead（カーツの旦那—死んだよ）」という一行を掲げた。コンラッド『闇の奥』で、カーツの死を告げる言葉だ。</p><p>『闇の奥』は『地獄の黙示録』の下敷きになった小説でもある。小説、詩、映画が、カーツという一人の人物でつながっている。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>「カーツ氏—死んだ」</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikisource.org/wiki/The_Hollow_Men" target="_blank" rel="noopener">The Hollow Men</a><small>Wikisource</small></li><li><a href="https://www.gutenberg.org/files/219/219-h/219-h.htm" target="_blank" rel="noopener">Heart of Darkness</a><small>Project Gutenberg</small></li><li><a href="https://en.wikipedia.org/wiki/Heart_of_Darkness" target="_blank" rel="noopener">Heart of Darkness</a><small>Wikipedia</small></li><li><a href="https://en.wikipedia.org/wiki/Apocalypse_Now" target="_blank" rel="noopener">Apocalypse Now</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"詩の冒頭に、小説の一行がある。","alternativeHeadline":"題辞","about":[{"@type":"CreativeWork","name":"うつろな人々","description":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。","creator":{"@type":"Person","name":"T・S・エリオット"}},{"@type":"Book","name":"闇の奥","description":"象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。","creator":{"@type":"Person","name":"ジョセフ・コンラッド"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T05:50:00.000Z","dateModified":"2026-09-30T05:50:00.000Z","inLanguage":"ja","articleBody":"同じ「カーツ」が、小説から詩へ、そして映画へ渡っていく。エリオットは『うつろな人々』の冒頭に、「Mistah Kurtz—he dead（カーツの旦那—死んだよ）」という一行を掲げた。コンラッド『闇の奥』で、カーツの死を告げる言葉だ。『闇の奥』は『地獄の黙示録』の下敷きになった小説でもある。小説、詩、映画が、カーツという一人の人物でつながっている。","url":"https://beautifulcontext.com/c/the-hollow-men--heart-of-darkness/","citation":[{"@type":"CreativeWork","name":"The Hollow Men","url":"https://en.wikisource.org/wiki/The_Hollow_Men","publisher":{"@type":"Organization","name":"Wikisource"}},{"@type":"CreativeWork","name":"Heart of Darkness","url":"https://www.gutenberg.org/files/219/219-h/219-h.htm","publisher":{"@type":"Organization","name":"Project Gutenberg"}},{"@type":"CreativeWork","name":"Heart of Darkness","url":"https://en.wikipedia.org/wiki/Heart_of_Darkness","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"Apocalypse Now","url":"https://en.wikipedia.org/wiki/Apocalypse_Now","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/the-hollow-men.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-the-hollow-men--heart-of-darkness","createdAt":"2026-09-30T05:50:00.000Z","updatedAt":"2026-09-30T05:50:00.000Z","a":{"title":"『うつろな人々』The Hollow Men","type":"詩","year":"1925","creator":"T・S・エリオット","slug":"the-hollow-men","order":117,"image":"img/works/the-hollow-men.jpg","credit":"題辞「A penny for the Old Guy」のガイ・フォークス人形（撮影 paddy patterson）／CC BY 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:PennyForTheGuy.jpg","summary":"「世界の終わりはこうだ、爆発ではなく、すすり泣きで」と結ばれる詩。題辞にコンラッド『闇の奥』の一行を掲げる。"},"b":{"title":"ジョセフ・コンラッド『闇の奥』","type":"書籍","year":"1899","creator":"ジョセフ・コンラッド","slug":"heart-of-darkness","order":30,"image":"img/works/heart-of-darkness.jpg","credit":"初出の「ブラックウッズ・マガジン」1899年2月号／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Blackwood%27s_Magazine_-_1899_cover.jpg","summary":"象牙交易の奥地へ向かう船乗りマーロウが、消息を絶った交易所の責任者クルツを探す物語。当時のコンゴ自由国が舞台とされる。"},"context":{"routeName":"題辞","label":"CONTEXT","kind":"事実","hub":"「カーツ氏—死んだ」","score":[5,4,4,5],"headline":"詩の冒頭に、\n小説の一行がある。","slug":"the-hollow-men--heart-of-darkness","relation":"コンラッド『闇の奥』── 題辞 ── 『うつろな人々』","leftStation":"うつろな人々","rightStation":"闇の奥","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#f2cf12"},"body":"\u003cp>\u003cstrong>同じ「カーツ」が、小説から詩へ、そして映画へ渡っていく。\u003c/strong>\u003c/p>\u003cp>エリオットは『うつろな人々』の冒頭に、「Mistah Kurtz—he dead（カーツの旦那—死んだよ）」という一行を掲げた。コンラッド『闇の奥』で、カーツの死を告げる言葉だ。\u003c/p>\u003cp>『闇の奥』は『地獄の黙示録』の下敷きになった小説でもある。小説、詩、映画が、カーツという一人の人物でつながっている。\u003c/p>","sources":[{"title":"The Hollow Men","site":"Wikisource","url":"https://en.wikisource.org/wiki/The_Hollow_Men","primary":true},{"title":"Heart of Darkness","site":"Project Gutenberg","url":"https://www.gutenberg.org/files/219/219-h/219-h.htm","primary":true},{"title":"Heart of Darkness","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/Heart_of_Darkness","primary":false},{"title":"Apocalypse Now","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/Apocalypse_Now","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

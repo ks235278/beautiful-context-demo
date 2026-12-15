@@ -75,10 +75,11 @@
     items.forEach(b => { const to = document.getElementById(b.dataset.toc); if (to) tocIO.observe(to); });
   }
   /* pre：書き出したページを引き継ぐとき。もう見えている塊を薄くすると、一度消えて浮かぶ（点滅に見える） */
-  function reveal(root, pre){
-    if (!rvIO || !motionOK() || !root) return;
+  function reveal(root, pre){ if (root) revealAll(root.querySelectorAll(RV), pre); }
+  function revealAll(els, pre){
+    if (!rvIO || !motionOK()) return;
     const H = window.innerHeight;
-    root.querySelectorAll(RV).forEach(el => {
+    els.forEach(el => {
       if (el.classList.contains('rv') || (pre && el.getBoundingClientRect().top < H)) return;
       el.classList.add('rv'); rvIO.observe(el);
     });
@@ -92,7 +93,8 @@
     toast.t = setTimeout(() => t.classList.remove('show'), Math.min(8000, Math.max(1800, String(msg).length * 120)));
   }
 
-  const listLd = () => JSON.stringify(R.listLd(S.visible(), brand));
+  /* 新しいほうから 300 本まで（何千本になっても重くしない。すべてのアドレスは sitemap.xml にある） */
+  const listLd = () => JSON.stringify(R.listLd(S.visible().slice(0, 300), brand));
   ld.textContent = listLd();
 
   /* 下の帯と上の見出しの高さを、UniverseIt! の一覧とページの余白に渡す */
@@ -132,14 +134,16 @@
     openToday();
     landingNote();
   }
-  function armIdle(){
+  /* 表紙のあいだに、次に開く今日の一本の本文を読んでおく */
+  const warmToday = () => { const x = todayList()[0]; if (x) warm(x.e); };
+  function armIdle(ms){
     clearTimeout(idle);
     idle = setTimeout(() => {
       if (stage !== 'intro') return;
       /* 裏に回っている間は送らない。表に出てきたら、もう一度待ち直す */
       if (document.hidden) return;
       toHome();
-    }, 1600);
+    }, ms || 1600);
   }
   document.addEventListener('visibilitychange', () => { if (!document.hidden && stage === 'intro') armIdle(); });
   intro.addEventListener('click', toHome);
@@ -419,8 +423,8 @@
     } else if (name === 'e' && arg){
       const ed = S.editorById(arg);
       if (ed){
-        const html = editorHtml(ed);
-        return show({ key: 'e:' + ed.id, kind: 'page', editorId: ed.id, html }, html, motion, ed.name);
+        const m = leftAt('e:' + ed.id), list = S.byEditor(ed.id), html = editorHtml(ed, m && m.to);
+        return show({ key: 'e:' + ed.id, kind: 'page', editorId: ed.id, html, to: m && m.to, long: { items: list, from: 0, to: m && m.to, rows: R.editorRows } }, html, motion, ed.name);
       }
     } else if (name === 'c' && arg){
       const e = S.byContextSlug(arg);
@@ -434,6 +438,15 @@
         const opts = ctxOpts(e);
         return show({ key: 'c:' + e.id, kind: 'route', entry: e, step: 1, feed: opts.rail },
           R.contextPage(e, pickAd(e), opts), motion, `${e.a.title} ＋ ${e.b.title}`);
+      }
+      /* この端末の一覧に無い：控えの一覧より新しいつながりかもしれない。サイトに聞いてから決める（いまの画面のまま待つ） */
+      if (!dry && !nowhere.has(arg)){
+        const wait = routed;
+        S.load(arg).catch(() => null).then(x => {
+          if (x) trailMemo = posMemo = null; else nowhere.add(arg);
+          if (routed === wait) routeTo(hash, motion);
+        });
+        return;
       }
     } else if (name === 'w' && arg){
       const hit = S.workBySlug(arg) || S.works(S.all()).find(w => w.slug === arg);
@@ -452,11 +465,13 @@
       if (items.length) return show({ key: 'f:' + arg, kind: 'page', feed: items },
         R.feedPage(items, FEED_BATCH), motion, `${R.tagText(items[0].work)}から辿る`);
     } else if (name === 'list'){
-      return show({ key: 'list', kind: 'page', list: true },
-        R.listPage(trail(), { read: readCtx, here: lastCtx }), motion, 'つながりの一覧');
+      const l = listView(leftAt('list'));
+      return show({ key: 'list', kind: 'page', list: true, long: l }, R.listPage(trail(), l), motion, 'つながりの一覧');
     } else if (name === 'search'){
       const s = q.get('q') || '';
-      return show({ key: 's:' + s, kind: 'page' }, R.search(s, S.search(s)), motion, s ? `「${s}」を辿る` : '言葉で辿る');
+      const m = leftAt('s:' + s), res = S.search(s);
+      return show({ key: 's:' + s, kind: 'page', q: s, long: { items: res.contexts, from: 0, to: m && m.to, rows: R.searchRows } },
+        R.search(s, res, { to: m && m.to, wait: !S.textReady() }), motion, s ? `「${s}」を辿る` : '言葉で辿る');
     } else if (name === 'login' && window.BCLoginPage){
       /* ログインの画面（js/login-page.js）。?new=1 なら、携帯では「アカウント作成」の札から。
          ?reset=1 はパスワードを忘れた人がメールのリンクで戻ってきたところ（新しいパスワードだけ。別の key にして描き直す） */
@@ -787,7 +802,11 @@
       localStorage.setItem('bc-read', JSON.stringify([...readCtx].slice(-2000)));
     } catch (e) {}
   }
-  const memo = new Map();   /* ページごとのスクロール位置 */
+  const memo = new Map();   /* ページごとの、離れたときのようす：スクロール位置 y、路線の駅の数 n、長い一覧の描いてあった所 from・to、一覧の札 cat・言葉 q */
+  const leaving = () => Object.assign({ y: window.scrollY, n: viewIn.querySelectorAll('.stop').length }, longAt && { from: longAt.from, to: longAt.to, cat: longAt.cat, q: longAt.q });
+  /* 戻ってきたとき・後ろに写しを置くときだけ、離れたときのようすで組む */
+  const leftAt = (key) => (backNav || dry) && memo.get(key) || null;
+  const nowhere = new Set();   /* サイトに聞いても無かった c/… */
   let backNav = false;      /* 戻る向きの移動か */
   let dry = null;           /* 描かずに組み立てるときの受け皿 */
   /* 来た画面の写しを、持ち上げた絵の後ろに置く（離したときの位置のまま） */
@@ -884,7 +903,7 @@
     const moving = motionOK() && !motion.fade && !motion.swipe && !motion.pre;
     const was = view.classList.contains('on');
     /* 離れるページのスクロール位置（路線なら読み足した駅の数も）を覚えておく */
-    if (was && here) memo.set(here.key, { y: window.scrollY, n: viewIn.querySelectorAll('.stop').length });
+    if (was && here) memo.set(here.key, leaving());
     const before = moving ? capture() : [];
     if (moving && was) ghostOf(motion.dismiss ? 0 : motion.dir, lifted ? lifted.o : 1);
 
@@ -904,6 +923,7 @@
 
     if (page.feed) mountFeed(page.feed);
     else if (feedIO){ feedIO.disconnect(); feedIO = null; }
+    mountLong(page.long);
     body.classList.add('viewing');
     view.classList.add('on');
     view.style.opacity = '';
@@ -933,6 +953,7 @@
     hintNext(true);
     armStrips();
     watchRead(page);
+    fill(page, m);
     if (page.kind === 'route') setDock(page.entry, page.step);
     else setDock(null);
 
@@ -975,6 +996,7 @@
        自分自身と組になり、絵がその場から動かない */
     viewIn.innerHTML = '';
     if (feedIO){ feedIO.disconnect(); feedIO = null; }
+    mountLong(null);
     here = null;
     document.title = homeTitle;
     count(null);
@@ -1023,6 +1045,124 @@
     reveal(f.rail);
     f.shown = to;
     if (f.shown >= f.items.length && feedIO){ feedIO.disconnect(); feedIO = null; }
+  }
+
+  /* ---------- 中身を読む ----------
+     つながりの本文・出典・絵の出典は、開いたときに一本ぶんだけ読む（S.load。1KB ほど）。題・絵・関係・路線は一覧にあるので、待たずに描いてある。
+     たいていは先に読んである（warm：次の行き先・触れた瞬間・マウスを載せたとき）。読む前に開いたら、席をあけておき（R.story）、読めたら入れ替える */
+  const warm = (e) => { if (e && e.lite) S.load(e.context.slug).catch(() => {}); };
+  const put = (sel, html) => {
+    const at = viewIn.querySelector(sel);
+    if (!at) return [];
+    const t = document.createElement('template');
+    t.innerHTML = html;
+    const els = [...t.content.children];
+    at.replaceWith(t.content);
+    return els;
+  };
+  /* 見えている所（el）を動かさずに、その上を描き替える */
+  function steady(el, change){
+    const y = el ? el.getBoundingClientRect().top : 0;
+    change();
+    const d = el && el.isConnected ? el.getBoundingClientRect().top - y : 0;
+    if (d) window.scrollBy({ top: d, behavior: 'instant' });
+  }
+  /* m：離れたときのようす（戻ってきたとき）。待つ席の高さはだいたいなので、読者がまだ動かしていなければ、中身が入ってから位置を合わせ直す */
+  function fill(page, m){
+    const e = page.entry, y0 = window.scrollY, mine = () => here === page && view.classList.contains('on');
+    const still = () => !!m && Math.abs(window.scrollY - y0) < 2, back = () => window.scrollTo({ top: m.y, behavior: 'instant' });
+    if (page.key === 'p:credits'){
+      const show = () => {
+        if (!mine()) return;
+        const items = S.works(S.all()).filter(h => h.work.credit), to = m && m.to, kept = still();
+        viewIn.querySelector('#long').innerHTML = items.length ? R.creditRows(items, 0, to || R.LONG) : '<li>出典の一覧を読み込めませんでした。電波のよい所で、もう一度開いてください。</li>';
+        mountLong({ items, from: 0, to, rows: R.creditRows });
+        if (kept) back();
+      };
+      S.loadCredits().then(show, show);
+    } else if (page.q && !S.textReady()) S.loadText().catch(() => {}).then(() => { if (mine()) moreFound(page); });
+    else if (page.work) S.loadWork(page.slug).then(() => {
+      const hit = mine() && S.workBySlug(page.slug);
+      if (hit) put('[data-credits]', R.credit(hit.work));
+    }).catch(() => {});
+    else if (e && page.step === 1 && e.lite) S.load(e.context.slug).then((x) => {
+      if (!mine() || !viewIn.querySelector('[data-story]')) return;
+      if (!x) throw new Error('404');
+      const kept = still(), past = viewIn.querySelector('[data-story]').getBoundingClientRect().bottom < 0;
+      steady(past && !kept ? viewIn.querySelector('#story .byline') : null, () => revealAll(put('[data-story]', R.story(x)).filter(n => n.matches(RV)), true));
+      put('[data-credits]', R.credits(x));
+      if (kept) back();
+      ld.textContent = JSON.stringify(R.jsonLd(x, R.urlOf('c', x.context.slug)));
+    }).catch(() => { if (mine()) put('[data-story]', R.storyFail()); });
+  }
+  const retryStory = () => {
+    if (!here || !here.entry || !viewIn.querySelector('.story-wait.fail')) return;
+    put('[data-story]', R.story(here.entry));
+    fill(here, null);
+  };
+  window.addEventListener('online', retryStory);   /* 電波が戻った */
+  /* 言葉で辿る：題や説明で見つかったものは、もう出してある。本文の中だけで見つかったものを、その後ろに足す */
+  function moreFound(page){
+    const res = S.search(page.q), n = viewIn.querySelector('.seek-res small');
+    if (!viewIn.querySelector('#long')){
+      const at = viewIn.querySelector('#seekOut');
+      while (at.nextSibling) at.nextSibling.remove();
+      at.insertAdjacentHTML('afterend', R.searchOut(page.q, res));
+      mountLong({ items: res.contexts, from: 0, rows: R.searchRows });
+      return;
+    }
+    longAt.items = res.contexts;
+    if (n) n.textContent = res.contexts.length + '件';
+    growLong(Math.max(longAt.to, R.LONG));
+  }
+
+  /* ---------- 長い一覧 ----------
+     つながりの一覧・編集者のページ・検索・画像の出典：はじめの一山（R.LONG）だけを描き、下の端が近づいたら続きを足す。
+     longAt：{ items, from, to, rows(items, from, to), cat, q }。from より前は「前のつながりを見る」で足す（一覧だけ） */
+  let longAt = null, longIO = null;
+  function mountLong(l){
+    if (longIO){ longIO.disconnect(); longIO = null; }
+    longAt = l || null;
+    const end = l && viewIn.querySelector('#longMore');
+    if (l) l.to = Math.min(l.to || l.from + R.LONG, l.items.length);
+    if (!end || !('IntersectionObserver' in window)) return;
+    longIO = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) growLong(longAt.to + R.LONG); }, { rootMargin: '0px 0px 1200px 0px' });
+    longIO.observe(end);
+  }
+  function growLong(to){
+    const l = longAt, box = viewIn.querySelector('#long'), end = viewIn.querySelector('#longMore');
+    to = Math.min(to, l ? l.items.length : 0);
+    if (!l || !box || l.to >= to) return;
+    box.insertAdjacentHTML('beforeend', l.rows(l.items, l.to, to, l));
+    l.to = to;
+    if (longIO && end){ longIO.unobserve(end); longIO.observe(end); }   /* 足しても端がまだ近ければ、もう一度 */
+  }
+  /* 一覧の、いま出すところ。m：離れたときのようす（無ければ、最後に読んだ「いまここ」のまわりから） */
+  function listView(m){
+    const cat = (m && m.cat) || '', q = (m && m.q) || '', words = q.toLowerCase().split(/[\s　]+/).filter(Boolean), plain = !!(cat || words.length);
+    const items = plain ? R.listFilter(trail(), cat, words, readCtx) : trail();
+    const at = m || plain || !lastCtx ? -1 : posOf(lastCtx), from = m ? m.from || 0 : at > R.LONG / 2 ? Math.floor((at - 12) / 6) * 6 : 0;   /* 二列・三列の並びが崩れないように、六の倍数から */
+    return { items, from, to: Math.min((m && m.to) || from + R.LONG, items.length), rows: R.listRows, cat, q, plain, read: readCtx, here: lastCtx };
+  }
+  function paintList(l){
+    const box = viewIn.querySelector('#long'), all = trail(), done = all.filter(t => readCtx.has(t.entry.id)).length;
+    if (!box) return;
+    box.innerHTML = R.listRows(l.items, l.from, l.to, l);
+    const cnt = viewIn.querySelector('.ls-count'), none = $('lsNone'), prev = viewIn.querySelector('[data-long-prev]');
+    if (cnt) cnt.textContent = R.listCount(l, all.length, done);
+    if (prev) prev.parentElement.hidden = !l.from;
+    if (none){
+      none.hidden = l.items.length > 0;
+      none.textContent = R.listNone(l);
+    }
+    mountLong(l);
+  }
+  /* 一覧の上の端が画面の外にあれば、そこまで戻す（絞ったら一番上から、はじめから見るときも） */
+  function listTop(){
+    const box = viewIn.querySelector('#long'), bar = viewIn.querySelector('.ls-bar'), r = bar && bar.getBoundingClientRect();
+    /* パソコンは、上に留まる探す欄のすぐ下。携帯は、左上に浮かぶ ≡ の下 */
+    const head = r && getComputedStyle(bar).position === 'sticky' && r.top < 80 ? r.bottom + 12 : 68, y = box ? box.getBoundingClientRect().top - head : 0;
+    if (y < 0) window.scrollBy({ top: y, behavior: 'instant' });
   }
 
   /* ---------- 下の帯 ---------- */
@@ -1077,9 +1217,13 @@
      ・編集者のマイページ：その人が選んだつながりから
      ・路線：画面に見えている区間のうち、まだ読んでいないものへ
      ・そのほか（検索・読み物）：最後に開いた区間の続きから */
-  let trailMemo = null;
+  let trailMemo = null, posMemo = null;
   const trail = () => trailMemo || (trailMemo = S.trail());
-  const posOf = (id) => trail().findIndex(t => t.entry.id === id);
+  const posOf = (id) => {
+    if (!posMemo) posMemo = new Map(trail().map((t, i) => [t.entry.id, i]));
+    const i = posMemo.get(id);
+    return i == null ? -1 : i;
+  };
   /* 道の上で、その区間の次。道に無ければ（または最後なら）道の始めへ */
   const after = (id) => { const T = trail(); return T.length ? T[(posOf(id) + 1) % T.length].entry : null; };
   function nextPlan(){
@@ -1297,15 +1441,14 @@
     });
     const hint = $('selHint'), label = $('uniLabel');
     if (!sel){ hint.textContent = ''; label.textContent = 'UniverseIt!'; return; }
-    const w = S.works().find(h => h.slug === sel);
-    const name = w ? R.tagText(w.work) : '';
+    const name = nameOf(sel);
     label.textContent = name + ' へ';
     hint.innerHTML = `${R.esc(name)}とつながる ${lit.size - 1} 作品が光っています<button type="button" class="sel-clear" data-clear-sel>すべての言葉に戻る</button>`;
   }
   /* ---------- ReMixIt!（左の白い画面）：つなぐ二つの言葉を選び、つながりを創る ---------- */
   const isRemix = () => document.documentElement.dataset.theme === 'white';
   let pick = [];
-  const nameOf = (k) => { const w = S.works().find(h => h.slug === k); return w ? R.tagText(w.work) : ''; };
+  const nameOf = (k) => { const w = S.workBySlug(k); return w ? R.tagText(w.work) : ''; };
   function paintPick(){
     body.classList.remove('has-sel');
     body.classList.toggle('has-pick', pick.length > 0);
@@ -1350,26 +1493,11 @@
 
   /* 一覧を絞る：選んだ種類の札（または「読んだ」）と、打った言葉の両方に合うものだけ。番号は道の順のまま */
   function filterList(){
-    const on = viewIn.querySelector('[data-cat].on');
-    const cat = on ? on.dataset.cat : '';
-    const box = viewIn.querySelector('[data-ls-seek] input');
-    const words = (box ? box.value : '').toLowerCase().split(/[\s　]+/).filter(Boolean);
-    let n = 0;
-    viewIn.querySelectorAll('.ls-row').forEach(li => {
-      const ok = (!cat || (cat === ':read' ? li.classList.contains('done') : li.dataset.kinds.split('|').includes(cat)))
-        && words.every(w => li.dataset.hay.includes(w));
-      li.hidden = !ok;
-      if (ok) n++;
-    });
-    const all = !cat && !words.length;
-    viewIn.querySelectorAll('.ls-sep').forEach(s => { s.hidden = !all; });
-    const rows = viewIn.querySelectorAll('.ls-row'), cnt = viewIn.querySelector('.ls-count');
-    if (cnt) cnt.textContent = `${all ? rows.length : n + ' / ' + rows.length} のつながり　·　読んだ ${viewIn.querySelectorAll('.ls-row.done').length}`;
-    const none = $('lsNone');
-    if (none){
-      none.hidden = n > 0;
-      none.textContent = cat === ':read' && !words.length ? 'まだ読んだつながりはありません。' : '見つかりませんでした。別の言葉で探してみてください。';
-    }
+    const on = viewIn.querySelector('[data-cat].on'), box = viewIn.querySelector('[data-ls-seek] input');
+    const l = listView({ cat: on ? on.dataset.cat : '', q: box ? box.value : '' });
+    if (!longAt || (l.cat === longAt.cat && l.q === longAt.q)) return;
+    paintList(l);
+    listTop();
   }
   document.addEventListener('input', ev => { if (ev.target.closest('[data-ls-seek]')) filterList(); });
 
@@ -1465,6 +1593,18 @@
     if (t.closest('[data-top]')){ ev.preventDefault(); how('logo'); openMenu(false); if (!(here && here.list)) go('#/list', { dir: 1 }); return; }
     /* 一覧を種類で分ける */
     const cat = t.closest('[data-cat]');
+    /* 一覧：描いてある所より前の六十本を足す（見ている行は動かさない）・はじめから */
+    if (t.closest('[data-long-prev]') && longAt){
+      const from = Math.max(0, longAt.from - R.LONG), box = viewIn.querySelector('#long');
+      steady(box.querySelector('.ls-row'), () => { box.insertAdjacentHTML('afterbegin', R.listRows(longAt.items, from, longAt.from, longAt)); t.closest('.ls-prev').hidden = !from; });
+      longAt.from = from;
+      return;
+    }
+    if (t.closest('[data-long-top]')){ paintList(listView({})); listTop(); return; }
+    /* 検索：作品の札の残りを開く */
+    const rest = t.closest('[data-chips-all]');
+    if (rest && here && here.q){ rest.previousElementSibling.innerHTML = R.chips(S.search(here.q).works); rest.remove(); return; }
+    if (t.closest('[data-story-retry]')){ retryStory(); return; }
     if (cat){ viewIn.querySelectorAll('[data-cat]').forEach(b => { b.classList.toggle('on', b === cat); b.setAttribute('aria-pressed', String(b === cat)); }); filterList();
       track('list_filter', { category: cat.dataset.cat === ':read' ? 'read' : cat.dataset.cat || 'all' }); return; }
 
@@ -1558,6 +1698,21 @@
     const m = rest.match(/^(c|w|e)\/([^/]+)\/?$/);
     return m ? `#/${m[1]}/${m[2]}${u.search}` : null;
   }
+
+  /* 触れた瞬間・マウスを載せて少し止まったときに、行き先の本文を読み始める（指を離して画面が替わるころには届いている） */
+  const linked = (t) => {
+    const a = t && t.closest && t.closest('a[href]'), href = a && a.getAttribute('href');
+    const m = /^#\/c\/([^?]+)/.exec((a && (href.startsWith('#/') ? href : routeOfLink(a))) || '');
+    try { return m ? S.byContextSlug(decodeURIComponent(m[1])) : null; } catch (e) { return null; }
+  };
+  let hoverT = 0;
+  document.addEventListener('pointerdown', ev => warm(linked(ev.target)), { passive: true });
+  document.addEventListener('pointerover', ev => {
+    if (ev.pointerType !== 'mouse') return;
+    clearTimeout(hoverT);
+    const e = linked(ev.target);
+    if (e && e.lite) hoverT = setTimeout(() => warm(e), 60);
+  }, { passive: true });
 
   /* ---------- アカウント・フォロー・コメント ----------
      まず中身を見せ、名前は必要になったときにだけ作ってもらう（いまは見本：この端末の中だけ。js/social.js） */
@@ -1653,17 +1808,18 @@
   }
   /* 編集者のページ。自分のページなら「プロフィールを直す」「つながりを創る」と、ひとことを書く欄が付く */
   const notesAll = new Set();   // ひとことを全部開いた編集者
-  function editorHtml(ed){
+  /* to：つながりの一覧を何本目まで描くか */
+  function editorHtml(ed, to){
     const B = window.BCBackend, own = B && B.mine ? B.mine() : null;
     return R.editorPage(ed, S.byEditor(ed.id), Social.isFollowing(ed.id),
-      { mine: !!(own && own.id === ed.id), notes: (B && B.notes && B.notes(ed.id)) || [], all: notesAll.has(ed.id) });
+      { mine: !!(own && own.id === ed.id), notes: (B && B.notes && B.notes(ed.id)) || [], all: notesAll.has(ed.id), to });
   }
   /* ログイン・ひとこと・プロフィールが変わったら、変わったところだけを入れ替える（読んでいる位置と、書きかけの文は動かさない） */
   function redrawEditor(){
     if (!here || !here.editorId || !view.classList.contains('on')) return;
     const ed = S.editorById(here.editorId), page = viewIn.querySelector('.editor-page');
     if (!ed || !page) return;
-    const html = editorHtml(ed);
+    const html = editorHtml(ed, here.to);
     if (html === here.html) return;
     const dom = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d; };
     const was = dom(here.html), now = dom(html);
@@ -1679,6 +1835,10 @@
       const nt = (text || at) && b && b.querySelector('textarea');
       if (nt){ nt.value = text; if (at){ nt.focus({ preventScroll: true }); nt.setSelectionRange(at[0], at[1]); } }
     });
+    /* つながりの一覧が描き直されていたら、読み足してあったところまで足し直す */
+    const to = longAt ? longAt.to : 0;
+    mountLong({ items: S.byEditor(ed.id), from: 0, to: page.querySelectorAll('.ed-item').length, rows: R.editorRows });
+    growLong(to);
     document.title = ed.name + '｜' + brand;
   }
   /* 書いたコメントの欄だけを描き直す（読んでいる位置は動かさない） */
@@ -2148,17 +2308,32 @@
   window.BCRouteOf = routeOfLink;
 
   /* エディターや管理画面で書き換えられたら、組み直す */
-  const rebuild = () => { R.buildTags(tags); paintSelection(); };
+  const rebuild = () => { trailMemo = posMemo = null; buildTags(tagsTo); paintSelection(); };
   window.addEventListener('storage', ev => { if (ev.key === S.KEY) rebuild(); });
   window.addEventListener('pageshow', ev => { if (ev.persisted) rebuild(); });
 
-  /* 絵を先に読んでおく。運ぶ途中で白くならないように。次に行く所と、その次だけ（四枚まで）。
+  /* UniverseIt! の言葉。はじめに TAGS だけ置き、下へ送るにつれて足す（作品が何千になっても、開くのが遅くならないように） */
+  const TAGS = 300;
+  let tagsTo = 0, tagsIO = null;
+  function moreTags(to){
+    const n = R.buildTags(tags, tagsTo, to);
+    tagsTo = Math.min(to, n);
+    if (tagsIO) tagsIO.disconnect();
+    if (tagsTo >= n || !('IntersectionObserver' in window)) return;
+    tagsIO = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)){ moreTags(tagsTo + TAGS); paintSelection(); } }, { rootMargin: '0px 0px 900px 0px' });
+    tagsIO.observe(tags.lastElementChild);
+  }
+  const buildTags = (to) => { tagsTo = 0; moreTags(Math.max(TAGS, to || 0)); };
+
+  /* 次に行く所の本文と絵を先に読んでおく。絵は、運ぶ途中で白くならないように。次に行く所と、その次だけ（四枚まで）。
      以前はどのページを開いてもサイトの絵を全部（136 枚、13MB）読んでいた。データ節約・遅い回線・裏に回っているときは読まない */
   const preloaded = new Set();
   function preloadNext(p){
     const c = navigator.connection;
-    if (!p || !here || here.kind !== 'route' || document.hidden || (c && (c.saveData || /2g|3g/.test(c.effectiveType || '')))) return;
+    if (!p || !here || document.hidden) return;
     const first = p.entry || (here.entry ? after(here.entry.id) : null), second = first ? after(first.id) : null;
+    warm(first);   /* 本文は一本 1KB ほどなので、どの回線でも */
+    if (here.kind !== 'route' || (c && (c.saveData || /2g|3g/.test(c.effectiveType || '')))) return;
     [p.work, first && first.a, first && first.b, second && second.a, second && second.b]
       .map(w => w && R.safeImg(w.image)).filter(s => s && !preloaded.has(s)).slice(0, 4).forEach(s => {
         preloaded.add(s);
@@ -2173,7 +2348,7 @@
   };
 
   /* ---------- 起動 ---------- */
-  R.buildTags(tags);
+  buildTags();
   setDock(null);
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   /* ---------- アプリの殻（sw.js）と、見えないところでの入れ替え ----------
@@ -2185,8 +2360,8 @@
     try {
       sessionStorage.setItem(RESUME, JSON.stringify({
         at: Date.now(), stage, theme: document.documentElement.dataset.theme, sel, pick, read: [...readCtx],
-        uniY: body.classList.contains('viewing') ? uniScroll : window.scrollY,
-        y: window.scrollY, key: here && here.key, n: viewIn.querySelectorAll('.stop').length, stack: stack.slice()
+        uniY: body.classList.contains('viewing') ? uniScroll : window.scrollY, tags: tagsTo,
+        key: here && here.key, was: leaving(), stack: stack.slice(), waited: performance.now()
       }));
     } catch (e) {}
   }
@@ -2201,15 +2376,21 @@
     /* 開いてすぐ（まだ触れていない）に新しい版が揃ったら、その場で読み直す。以前は裏に回るまで待つので、
        開いた人には古い版が見え続けた（2026.11.03 CTO「変わっていない」）。読み始めていたら、これまでどおり裏に回ったときに */
     let updateReady = false, touched = false;
+    /* 読み直すと消えるもの：書きかけの文、開いているシートとログインの画面（メールのコードを見に行っているあいだなど）。そのときは、次に裏に回るまで待つ */
+    const busy = () => !!document.querySelector('.sheet,.login-page') || [...document.querySelectorAll('textarea')].some(t => t.value.trim());
+    const renew = () => { saveResume(); location.reload(); };
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(t => window.addEventListener(t, () => { touched = true; }, { once: true, passive: true }));
     navigator.serviceWorker.addEventListener('message', (ev) => {
       if (!ev.data || ev.data.type !== 'bc-updated') return;
       updateReady = true;
-      if (!touched && performance.now() < 8000){ saveResume(); location.reload(); }
+      if (touched) return;
+      /* つながりが増えただけ（data。一日に何十回もある）なら、表紙のあいだだけ（同じ絵のままなので見えない）。
+         もう読む画面になっていたら、目の前では替えない。静的なページ（c/…/ など）は、開いたときからいつも新しい */
+      if (ev.data.data ? stage === 'intro' : performance.now() < 8000) renew();
     });
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden){ if (updateReady){ saveResume(); location.reload(); } }
+      if (document.hidden){ if (updateReady && !busy()) renew(); }
       else if (navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage('bc-check');
     });
   }
@@ -2239,11 +2420,12 @@
     /* 静的なページ（c/…/ など）のアドレスには # が無い。その道は body の data-route。
        以前は # だけを見ていて、読み直すと here が空のまま（次の行き先も、いまの位置も失っていた） */
     const at = location.hash.length > 2 ? location.hash : (body.dataset.route || '');
-    if (resume.stage === 'uni' || at) toUni(false); else armIdle();
+    if (resume.tags > tagsTo) moreTags(resume.tags);
+    if (resume.stage === 'uni' || at) toUni(false); else { armIdle(Math.max(500, 1600 - (resume.waited || 0))); warmToday(); }
     if (at){
       stack.length = 0;
       (resume.stack && resume.stack.length ? resume.stack : [at]).forEach(h => stack.push(h));
-      if (resume.key){ memo.set(resume.key, { y: resume.y || 0, n: resume.n || 0 }); backNav = true; }
+      if (resume.key){ memo.set(resume.key, resume.was || { y: resume.y || 0, n: resume.n || 0 }); backNav = true; }
       /* 新しい版への入れ替えで読み直しただけ。同じページをもう一度は数えない */
       quiet = true;
       routeTo(at, location.hash.length > 2 ? { dismiss: true } : { pre: true });
@@ -2267,6 +2449,7 @@
     landingNote();
   } else {
     armIdle();
+    warmToday();
   }
   /* 深い所で読み直した：覚えている道筋はこのページだけ */
   if (depth() > rootDepth() && stack.length < 2) pathKnown = false;

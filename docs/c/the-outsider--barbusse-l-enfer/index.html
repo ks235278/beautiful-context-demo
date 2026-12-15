@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>コリン・ウィルソンの『アウトサイダー』の第1章には、壁の穴から隣の部屋を覗く男が登場する。アンリ・バルビュスの小説『地獄』の主人公である。</h2><p>1908年に出た『地獄』の主人公は、パリの下宿に部屋を借りた独り身の男だ。壁に小さな穴を見つけた彼は、隣の部屋で起きる誕生や死、密会を覗き続け、やがてその穴の前から離れられなくなる。</p><p>1956年、24歳のウィルソンは第1章「盲人の国」でこの小説を取り上げ、続けてウェルズやサルトルを読んでいく。</p><p>社会の中に住みながら、壁一枚へだてた場所から人間を見ている男。ウィルソンがアウトサイダーと呼んだ人々の姿が、この覗き穴にすでに表れている。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>『地獄』</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://murrayewing.co.uk/outsider/index.php" target="_blank" rel="noopener">Works discussed in Colin Wilson’s The Outsider</a><small>Murray Ewing</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"壁の穴から、世界を覗いた男。","alternativeHeadline":"壁の穴から","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Book","name":"地獄","description":"パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。","creator":{"@type":"Person","name":"アンリ・バルビュス"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:52:00.000Z","dateModified":"2026-11-28T08:52:00.000Z","inLanguage":"ja","articleBody":"コリン・ウィルソンの『アウトサイダー』の第1章には、壁の穴から隣の部屋を覗く男が登場する。アンリ・バルビュスの小説『地獄』の主人公である。1908年に出た『地獄』の主人公は、パリの下宿に部屋を借りた独り身の男だ。壁に小さな穴を見つけた彼は、隣の部屋で起きる誕生や死、密会を覗き続け、やがてその穴の前から離れられなくなる。1956年、24歳のウィルソンは第1章「盲人の国」でこの小説を取り上げ、続けてウェルズやサルトルを読んでいく。社会の中に住みながら、壁一枚へだてた場所から人間を見ている男。ウィルソンがアウトサイダーと呼んだ人々の姿が、この覗き穴にすでに表れている。","url":"https://beautifulcontext.com/c/the-outsider--barbusse-l-enfer/","citation":[{"@type":"CreativeWork","name":"Works discussed in Colin Wilson’s The Outsider","url":"https://murrayewing.co.uk/outsider/index.php","publisher":{"@type":"Organization","name":"Murray Ewing"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-the-outsider--barbusse-l-enfer","createdAt":"2026-11-28T08:52:00.000Z","updatedAt":"2026-11-28T08:52:00.000Z","a":{"title":"コリン・ウィルソン『アウトサイダー』","type":"書籍","year":"1956","creator":"コリン・ウィルソン","slug":"the-outsider","order":93,"image":"img/works/the-outsider.jpg","credit":"中公文庫の表紙（写真は著者）／© 中央公論新社／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784122057388","summary":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。"},"b":{"title":"アンリ・バルビュス『地獄』","type":"書籍","year":"1908","creator":"アンリ・バルビュス","slug":"barbusse-l-enfer","order":135,"image":"img/works/barbusse-l-enfer.jpg","credit":"1925年クレス社版の表紙／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Barbusse_-_L%E2%80%99Enfer.djvu","summary":"パリの下宿の壁に穴を見つけた男が、隣の部屋の人々を覗き続ける小説。1908年刊。"},"context":{"routeName":"壁の穴から","label":"CONTEXT","kind":"事実","hub":"『地獄』","score":[4,3,4,4],"headline":"壁の穴から、\n世界を覗いた男。","slug":"the-outsider--barbusse-l-enfer","relation":"コリン・ウィルソン『アウトサイダー』 ── 『地獄』 ── アンリ・バルビュス『地獄』","leftStation":"アウトサイダー","rightStation":"地獄","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":0,"color":"#c43f9a"},"body":"\u003cp>\u003cstrong>コリン・ウィルソンの『アウトサイダー』の第1章には、壁の穴から隣の部屋を覗く男が登場する。アンリ・バルビュスの小説『地獄』の主人公である。\u003c/strong>\u003c/p>\u003cp>1908年に出た『地獄』の主人公は、パリの下宿に部屋を借りた独り身の男だ。壁に小さな穴を見つけた彼は、隣の部屋で起きる誕生や死、密会を覗き続け、やがてその穴の前から離れられなくなる。\u003c/p>\u003cp>1956年、24歳のウィルソンは第1章「盲人の国」でこの小説を取り上げ、続けてウェルズやサルトルを読んでいく。\u003c/p>\u003cp>社会の中に住みながら、壁一枚へだてた場所から人間を見ている男。ウィルソンがアウトサイダーと呼んだ人々の姿が、この覗き穴にすでに表れている。\u003c/p>","sources":[{"title":"Works discussed in Colin Wilson’s The Outsider","site":"Murray Ewing","url":"https://murrayewing.co.uk/outsider/index.php","primary":false},{"title":"Hell (Barbusse novel)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Hell_(Barbusse_novel)","primary":false},{"title":"The Outsider (Wilson book)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/The_Outsider_(Wilson_book)","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

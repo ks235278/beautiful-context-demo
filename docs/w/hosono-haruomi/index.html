@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -221,8 +220,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。","url":"https://beautifulcontext.com/w/hosono-haruomi/","image":"https://beautifulcontext.com/img/works/hosono-haruomi.jpg","subjectOf":[{"@type":"Article","headline":"沈没船の記憶は、孫の音楽へ渡った。","url":"https://beautifulcontext.com/c/rms-titanic--hosono-haruomi/"},{"@type":"Article","headline":"生還者の孫が、銀河鉄道に音をつけた。","url":"https://beautifulcontext.com/c/hosono-haruomi--night-on-the-galactic-railroad/"},{"@type":"Article","headline":"万引き家族の音楽は、細野晴臣だった。","url":"https://beautifulcontext.com/c/hosono-haruomi--shoplifters/"},{"@type":"Article","headline":"祖父の便箋が、家の名を晴らした。","url":"https://beautifulcontext.com/c/hosono-masabumi--hosono-haruomi/"},{"@type":"Article","headline":"始まりは、一曲のカバー計画。","url":"https://beautifulcontext.com/c/hosono-haruomi--yellow-magic-orchestra/"},{"@type":"Article","headline":"ロックを、日本語で歌った。","url":"https://beautifulcontext.com/c/hosono-haruomi--happy-end/"}]}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"w":[["hosono-haruomi","第32回東京国際映画祭（2019）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg"]]}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

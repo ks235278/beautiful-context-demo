@@ -28,7 +28,8 @@
     c.body = c.body || '<p>長文コンテクストを入力してください。</p>';
     c.slug = c.slug || S.slugify(c.routeName) || 'preview';
     c.author = c.author || '編集部';
-    if (!Array.isArray(c.sources) || !c.sources.length) c.sources = ((window.BC_SOURCES || {})[c.slug]) || [];
+    /* 参考・出典は、エディターが読んだ区間の中身に入っている（新しいつながりには、まだ無い） */
+    if (!Array.isArray(c.sources)) c.sources = [];
     c.line = c.line || {};
     return e;
   }

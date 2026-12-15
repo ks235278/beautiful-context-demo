@@ -1,5 +1,5 @@
 // BC への公開。gpt-pipe 専用の BC の写し（state/site）で、いつも最新の main から始めて、
-// 一本足す → ?v= を上げる → 絵の控え → 静的ページ（prerender）→ コミット → push。
+// 一本足す → 絵の控え → 静的ページ（prerender）→ コミット → push。
 // push は、このパソコンでログインした先生の GitHub アカウントで行う（Git Credential Manager）。
 // 誰かが先に push していたら、最新の main を取り直して、足すところからやり直す。
 import fs from 'node:fs';

@@ -423,8 +423,9 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/config.js?v=215"></script>
-  <script src="js/seed.js?v=215"></script>
-  <script src="js/sources.js?v=215"></script>
+  <!--bc-list-->
+  <script src="data/base.js?h=27a4c8fb"></script>
+  <!--/bc-list-->
   <script src="js/backend.js?v=215"></script>
   <script src="js/store.js?v=215"></script>
   <script src="js/render.js?v=215"></script>
@@ -444,6 +445,7 @@
     let currentId = null;
     let status = 'public';      /* 公開 / 非公開。一時非表示は管理画面だけで扱う */
     let fromTitle = null;       /* 既存の作品に B を足すときの、その作品名 */
+    let ready = null;           /* 一覧にしか無い区間・作品は、本文・出典・絵の出典を読んでから欄に入れる（読めるまで触れない） */
     let state = loadState();
     let active = 'a';
     const $ = (id) => document.getElementById(id);
@@ -454,13 +456,18 @@
 
     function loadState(){
       const q = new URLSearchParams(location.search);
-      const slug = q.get('slug');
+      const slug = q.get('slug'), S = window.BCStore;
       if (slug){
-        const e = window.BCStore.byContextSlug(slug);
-        if (e){ currentId = e.id; status = e.status || 'public'; return JSON.parse(JSON.stringify({a:e.a,b:e.b,context:e.context})); }
+        const e = S.byContextSlug(slug);
+        /* 一覧の一行だけ（本文・出典がまだ無い）か、この一覧より新しい区間：読めたら、もう一度ここへ */
+        if ((!e || e.lite) && !ready) ready = S.load(slug);
+        if (e){ currentId = e.id; status = e.status || 'public'; return JSON.parse(JSON.stringify({a:e.a,b:e.b,context:Object.assign({body:''},e.context)})); }
+        if (ready && !ready.done) return JSON.parse(JSON.stringify(BLANK));
       }
       /* 既存の A／B に B を足す（構成図 2.6）。A にその作品を入れ、B と関係は空から */
       const from = q.get('from');
+      /* 作品の絵の出典は、その作品のつながりを一本読むまで無い */
+      if (from && !ready) ready = Promise.all([from, q.get('to')].filter(Boolean).map(s => S.loadWork(s)));
       if (from){
         const hit = window.BCStore.works(window.BCStore.all()).find(w => w.slug === from);
         if (hit){
@@ -613,6 +620,25 @@
         : `${fromTitle} に、新しいつながりを足します。B の作品と、二つの関係を入力してください。`;
       note.hidden = false;
       switchPage(both ? 'context' : 'b');   /* A と B が決まっていれば、コンテクストから */
+    }
+    /* 読み終えたら欄を入れ直す。読めるまで、フォームと保存には触れない（本文の無いまま保存すると、本文が消える） */
+    if (ready){
+      const form = $('editorForm'), save = $('saveBtn'), was = $('saveState').textContent;
+      form.inert = true; save.disabled = true;
+      const slow = setTimeout(() => { $('saveState').textContent = '読み込んでいます…'; }, 300);
+      const fail = () => {
+        clearTimeout(slow); $('saveState').textContent = '読み込めませんでした';
+        showToast('本文を読み込めませんでした。通信がもどると、開き直します');
+        addEventListener('online', () => location.reload(), { once: true });
+      };
+      ready.then(() => {
+        ready.done = true;
+        state = loadState();
+        const e = currentId && window.BCStore.byId(currentId);
+        if (e && e.lite) return fail();      /* 中身のファイルが見つからなかった */
+        clearTimeout(slow); switchPage(active);
+        form.inert = false; save.disabled = false; $('saveState').textContent = was;
+      }, fail);
     }
 
     /* ---------- AI に初稿を頼む（config.js の gptDrafts。編集者・運営者だけ。書くのは先生のパソコンの gpt-pipe：ChatGPT、利用枠が尽きたら Claude） ----------

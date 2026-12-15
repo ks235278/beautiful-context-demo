@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。</h2><p>書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。</p><p>作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。</p><p>それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>作者と作品</b></span><span>ハブ<b>1606年の上演</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://en.wikipedia.org/wiki/King_Lear" target="_blank" rel="noopener">King Lear</a><small>Wikipedia（英語版）</small></li><li><a href="https://ciatr.jp/topics/339802" target="_blank" rel="noopener">『俺のこと、なんか言ってた？』解説</a><small>ciatr</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"記録に残る初演は、王の前だった。","alternativeHeadline":"王の前の初演","about":[{"@type":"CreativeWork","name":"リア王","description":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。","creator":{"@type":"Person","name":"ウィリアム・シェイクスピア"}},{"@type":"Person","name":"ウィリアム・シェイクスピア","description":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:32:00.000Z","dateModified":"2026-11-28T08:32:00.000Z","inLanguage":"ja","articleBody":"シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。","url":"https://beautifulcontext.com/c/king-lear--william-shakespeare/","citation":[{"@type":"CreativeWork","name":"King Lear","url":"https://en.wikipedia.org/wiki/King_Lear","publisher":{"@type":"Organization","name":"Wikipedia（英語版）"}},{"@type":"CreativeWork","name":"『俺のこと、なんか言ってた？』解説","url":"https://ciatr.jp/topics/339802","publisher":{"@type":"Organization","name":"ciatr"}}],"image":"https://beautifulcontext.com/img/works/king-lear.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-king-lear--william-shakespeare","createdAt":"2026-11-28T08:32:00.000Z","updatedAt":"2026-11-28T08:32:00.000Z","a":{"title":"シェイクスピア『リア王』","type":"戯曲","year":"1606","creator":"ウィリアム・シェイクスピア","slug":"king-lear","order":156,"image":"img/works/king-lear.jpg","credit":"末娘コーディリア（アレクサンダー・ジョンストン画、1849）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Cordelia%2C_King_Lear%2C_Alexander_Johnston_(artist).jpg","summary":"老王リアが国を娘たちに分け与え、誠実な末娘を追放したことから破滅していく悲劇。記録に残る最初の上演は1606年。"},"b":{"title":"ウィリアム・シェイクスピア","type":"人物","year":"1564","creator":"劇作家（1564–1616）","slug":"william-shakespeare","order":157,"image":"img/works/william-shakespeare.jpg","credit":"チャンドス肖像画／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Shakespeare.jpg","summary":"イングランドの劇作家・詩人。『ハムレット』『マクベス』『リア王』など、四大悲劇を含む多くの戯曲を書いた。"},"context":{"routeName":"王の前の初演","label":"CONTEXT","kind":"作者と作品","hub":"1606年の上演","score":[3,3,4,3],"headline":"記録に残る初演は、\n王の前だった。","slug":"king-lear--william-shakespeare","relation":"シェイクスピア『リア王』 ── 1606年の上演 ── ウィリアム・シェイクスピア","leftStation":"リア王","rightStation":"シェイクスピア","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#f2cf12"},"body":"\u003cp>\u003cstrong>シェイクスピアの『リア王』で記録に残る最初の上演は、1606年12月26日、国王ジェームズ1世の前で行われた。\u003c/strong>\u003c/p>\u003cp>書籍業組合の登録簿には、聖ステファノの日にジェームズ王の御前で上演されたことが記されている。国を分ける王の悲劇を、実際の王が観たことになる。\u003c/p>\u003cp>作品は1603年から1606年のあいだに書かれたと考えられている。1608年に四つ折り版が、1623年に作品集のフォリオ版が出たが、両者には大きな違いがある。四つ折り版にはフォリオにない285行があり、フォリオには四つ折り版にない約100行がある。\u003c/p>\u003cp>それから400年あまり。2026年の日本のドラマでは、ロンドンのグローブ座でリアを演じた俳優が主人公になった。\u003c/p>","sources":[{"title":"King Lear","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/King_Lear","primary":false},{"title":"『俺のこと、なんか言ってた？』解説","site":"ciatr","url":"https://ciatr.jp/topics/339802","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>ハブは土地。同じ市の中にある、湖と湯宿。</h2><p>田沢湖は水深が日本一の湖で、湖畔には、永遠の美しさを願って龍になったという辰子の伝説が残る。</p><p>その湖から山へ入った先に、乳頭温泉郷がある。なかでも鶴の湯は、茅葺き屋根の長屋が並ぶ、郷でもっとも古いとされる湯宿である。</p><p>深く青い湖と、乳白色の湯。旅の一日に並べて訪ねられる二つが、ひとつの土地の表と奥を見せる。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>ハブ</b></span><span>ハブ<b>秋田県仙北市</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="2 / 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://www.city.semboku.akita.jp/sightseeing/spot/04_tazawako.html" target="_blank" rel="noopener">田沢湖 観光情報 仙北市</a><small>仙北市</small></li><li><a href="http://www.tsurunoyu.com/FONDMENT/t-annai.html" target="_blank" rel="noopener">ご案内｜秋田県の秘湯、乳頭温泉郷の鶴の湯温泉</a><small>鶴の湯温泉（公式）</small></li><li><a href="https://serai.jp/tour/232" target="_blank" rel="noopener">乳頭温泉・鶴の湯｜320年以上の歴史ある憧れの露天風呂【魅惑の温泉案内 第1回】</a><small>サライ.jp（小学館）</small></li><li><a href="https://ja.wikipedia.org/wiki/田沢湖" target="_blank" rel="noopener">田沢湖</a><small>Wikipedia</small></li><li><a href="https://ja.wikipedia.org/wiki/乳頭温泉郷" target="_blank" rel="noopener">乳頭温泉郷</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"日本一深い湖から、山の奥の湯宿へ。","alternativeHeadline":"仙北の湖と秘湯","about":[{"@type":"CreativeWork","name":"田沢湖","description":"秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。","creator":{"@type":"Person","name":"秋田県仙北市"}},{"@type":"LodgingBusiness","name":"乳頭温泉郷「鶴の湯」","description":"秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T04:10:00.000Z","dateModified":"2026-09-15T04:10:00.000Z","inLanguage":"ja","articleBody":"ハブは土地。同じ市の中にある、湖と湯宿。田沢湖は水深が日本一の湖で、湖畔には、永遠の美しさを願って龍になったという辰子の伝説が残る。その湖から山へ入った先に、乳頭温泉郷がある。なかでも鶴の湯は、茅葺き屋根の長屋が並ぶ、郷でもっとも古いとされる湯宿である。深く青い湖と、乳白色の湯。旅の一日に並べて訪ねられる二つが、ひとつの土地の表と奥を見せる。","url":"https://beautifulcontext.com/c/tazawako--tsurunoyu/","citation":[{"@type":"CreativeWork","name":"田沢湖 観光情報 仙北市","url":"https://www.city.semboku.akita.jp/sightseeing/spot/04_tazawako.html","publisher":{"@type":"Organization","name":"仙北市"}},{"@type":"CreativeWork","name":"ご案内｜秋田県の秘湯、乳頭温泉郷の鶴の湯温泉","url":"http://www.tsurunoyu.com/FONDMENT/t-annai.html","publisher":{"@type":"Organization","name":"鶴の湯温泉（公式）"}},{"@type":"CreativeWork","name":"乳頭温泉・鶴の湯｜320年以上の歴史ある憧れの露天風呂【魅惑の温泉案内 第1回】","url":"https://serai.jp/tour/232","publisher":{"@type":"Organization","name":"サライ.jp（小学館）"}},{"@type":"CreativeWork","name":"田沢湖","url":"https://ja.wikipedia.org/wiki/田沢湖","publisher":{"@type":"Organization","name":"Wikipedia"}},{"@type":"CreativeWork","name":"乳頭温泉郷","url":"https://ja.wikipedia.org/wiki/乳頭温泉郷","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/tazawako.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-tazawako--tsurunoyu","createdAt":"2026-09-15T04:10:00.000Z","updatedAt":"2026-09-15T04:10:00.000Z","a":{"title":"田沢湖","type":"場所","year":"","creator":"秋田県仙北市","slug":"tazawako","order":36,"image":"img/works/tazawako.jpg","credit":"田沢湖と漢槎宮（撮影 掬茶）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg","summary":"秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。"},"b":{"title":"乳頭温泉郷「鶴の湯」","type":"宿","year":"","creator":"秋田県仙北市","slug":"tsurunoyu","order":35,"image":"img/works/tsurunoyu.jpg","credit":"撮影 Fumiaki Yoshimatsu／CC BY-SA 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Tsurunoyu_Onsen_03.jpg","summary":"秋田県の乳頭温泉郷でもっとも古いとされる湯宿。茅葺き屋根の長屋と白濁の湯で知られる。"},"context":{"routeName":"仙北の湖と秘湯","label":"CONTEXT","kind":"ハブ","hub":"秋田県仙北市","score":[2,4,3,4],"headline":"日本一深い湖から、\n山の奥の湯宿へ。","slug":"tazawako--tsurunoyu","relation":"田沢湖 ── 秋田県仙北市 ── 乳頭温泉郷「鶴の湯」","leftStation":"田沢湖","rightStation":"鶴の湯","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#3447c9"},"body":"\u003cp>\u003cstrong>ハブは土地。同じ市の中にある、湖と湯宿。\u003c/strong>\u003c/p>\u003cp>田沢湖は水深が日本一の湖で、湖畔には、永遠の美しさを願って龍になったという辰子の伝説が残る。\u003c/p>\u003cp>その湖から山へ入った先に、乳頭温泉郷がある。なかでも鶴の湯は、茅葺き屋根の長屋が並ぶ、郷でもっとも古いとされる湯宿である。\u003c/p>\u003cp>深く青い湖と、乳白色の湯。旅の一日に並べて訪ねられる二つが、ひとつの土地の表と奥を見せる。\u003c/p>","sources":[{"title":"田沢湖 観光情報 仙北市","site":"仙北市","url":"https://www.city.semboku.akita.jp/sightseeing/spot/04_tazawako.html","primary":true},{"title":"ご案内｜秋田県の秘湯、乳頭温泉郷の鶴の湯温泉","site":"鶴の湯温泉（公式）","url":"http://www.tsurunoyu.com/FONDMENT/t-annai.html","primary":true},{"title":"乳頭温泉・鶴の湯｜320年以上の歴史ある憧れの露天風呂【魅惑の温泉案内 第1回】","site":"サライ.jp（小学館）","url":"https://serai.jp/tour/232","primary":false},{"title":"田沢湖","site":"Wikipedia","url":"https://ja.wikipedia.org/wiki/田沢湖","primary":false},{"title":"乳頭温泉郷","site":"Wikipedia","url":"https://ja.wikipedia.org/wiki/乳頭温泉郷","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

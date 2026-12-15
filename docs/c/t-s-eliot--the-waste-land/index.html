@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>戦争のあとの荒れ果てた世界を、言葉の断片で描いた詩として読まれてきた。</h2><p>『荒地』は1922年に発表された。冒頭の一行は「四月はいちばん残酷な月」だ。ラテン語やギリシア語、ドイツ語、フランス語、サンスクリット語など、さまざまな言語の引用と酒場の会話が、切り替わりを示さないまま並べられる。</p><p>筋を追うよりも、崩れた文明の破片を拾い集めるように読む詩だと言える。断片を並べるこの手法は、20世紀の詩と文学に大きな影響を与えたとされる。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>作者と作品</b></span><span>ハブ<b>代表作</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://www.nobelprize.org/prizes/literature/1948/ceremony-speech/" target="_blank" rel="noopener">Award ceremony speech - NobelPrize.org</a><small>NobelPrize.org（Nobel Prize Outreach）</small></li><li><a href="https://poets.org/poem/waste-land" target="_blank" rel="noopener">The Waste Land by T. S. Eliot - Poems | Academy of American Poets</a><small>Academy of American Poets</small></li><li><a href="https://poets.org/poet/t-s-eliot" target="_blank" rel="noopener">About T. S. Eliot | Academy of American Poets</a><small>Academy of American Poets</small></li><li><a href="https://en.wikipedia.org/wiki/The_Waste_Land" target="_blank" rel="noopener">The Waste Land - Wikipedia</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"四月は、いちばん残酷な月。","alternativeHeadline":"詩人と作品","about":[{"@type":"Person","name":"T・S・エリオット","description":"アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。"},{"@type":"CreativeWork","name":"荒地","description":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。","creator":{"@type":"Person","name":"T・S・エリオット"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-30T06:30:00.000Z","dateModified":"2026-09-30T06:30:00.000Z","inLanguage":"ja","articleBody":"戦争のあとの荒れ果てた世界を、言葉の断片で描いた詩として読まれてきた。『荒地』は1922年に発表された。冒頭の一行は「四月はいちばん残酷な月」だ。ラテン語やギリシア語、ドイツ語、フランス語、サンスクリット語など、さまざまな言語の引用と酒場の会話が、切り替わりを示さないまま並べられる。筋を追うよりも、崩れた文明の破片を拾い集めるように読む詩だと言える。断片を並べるこの手法は、20世紀の詩と文学に大きな影響を与えたとされる。","url":"https://beautifulcontext.com/c/t-s-eliot--the-waste-land/","citation":[{"@type":"CreativeWork","name":"Award ceremony speech - NobelPrize.org","url":"https://www.nobelprize.org/prizes/literature/1948/ceremony-speech/","publisher":{"@type":"Organization","name":"NobelPrize.org（Nobel Prize Outreach）"}},{"@type":"CreativeWork","name":"The Waste Land by T. S. Eliot - Poems | Academy of American Poets","url":"https://poets.org/poem/waste-land","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"About T. S. Eliot | Academy of American Poets","url":"https://poets.org/poet/t-s-eliot","publisher":{"@type":"Organization","name":"Academy of American Poets"}},{"@type":"CreativeWork","name":"The Waste Land - Wikipedia","url":"https://en.wikipedia.org/wiki/The_Waste_Land","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/t-s-eliot.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-t-s-eliot--the-waste-land","createdAt":"2026-09-30T06:30:00.000Z","updatedAt":"2026-09-30T06:30:00.000Z","a":{"title":"T・S・エリオット","type":"人物","year":"","creator":"詩人・批評家（1888–1965）","slug":"t-s-eliot","order":114,"image":"img/works/t-s-eliot.jpg","credit":"1923年（撮影 Lady Ottoline Morrell）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:T.S._Eliot,_1923.JPG","summary":"アメリカに生まれ、英国で活躍した詩人・批評家。『荒地』『うつろな人々』を書き、1948年にノーベル文学賞を受賞した。"},"b":{"title":"長編詩『荒地』The Waste Land","type":"詩","year":"1922","creator":"T・S・エリオット","slug":"the-waste-land","order":116,"image":"img/works/the-waste-land.jpg","credit":"『荒地』が初めて載った季刊誌「The Criterion」創刊号（1922年10月）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:THE_CRITERION_PORTADA.jpg","summary":"「四月はいちばん残酷な月」で始まる長編詩。第一次世界大戦後のヨーロッパの荒廃を描いたと読まれてきた、モダニズム詩の代表作。"},"context":{"routeName":"詩人と作品","label":"CONTEXT","kind":"作者と作品","hub":"代表作","score":[3,4,5,5],"headline":"四月は、\nいちばん残酷な月。","slug":"t-s-eliot--the-waste-land","relation":"T・S・エリオット ── 代表作 ── 『荒地』","leftStation":"T・S・エリオット","rightStation":"荒地","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>戦争のあとの荒れ果てた世界を、言葉の断片で描いた詩として読まれてきた。\u003c/strong>\u003c/p>\u003cp>『荒地』は1922年に発表された。冒頭の一行は「四月はいちばん残酷な月」だ。ラテン語やギリシア語、ドイツ語、フランス語、サンスクリット語など、さまざまな言語の引用と酒場の会話が、切り替わりを示さないまま並べられる。\u003c/p>\u003cp>筋を追うよりも、崩れた文明の破片を拾い集めるように読む詩だと言える。断片を並べるこの手法は、20世紀の詩と文学に大きな影響を与えたとされる。\u003c/p>","sources":[{"title":"Award ceremony speech - NobelPrize.org","site":"NobelPrize.org（Nobel Prize Outreach）","url":"https://www.nobelprize.org/prizes/literature/1948/ceremony-speech/","primary":true},{"title":"The Waste Land by T. S. Eliot - Poems | Academy of American Poets","site":"Academy of American Poets","url":"https://poets.org/poem/waste-land","primary":true},{"title":"About T. S. Eliot | Academy of American Poets","site":"Academy of American Poets","url":"https://poets.org/poet/t-s-eliot","primary":false},{"title":"The Waste Land - Wikipedia","site":"Wikipedia","url":"https://en.wikipedia.org/wiki/The_Waste_Land","primary":false},{"title":"荒地 (詩)","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/%E8%8D%92%E5%9C%B0_(%E8%A9%A9)","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

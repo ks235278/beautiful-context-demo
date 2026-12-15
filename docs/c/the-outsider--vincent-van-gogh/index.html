@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>コリン・ウィルソンは、ゴッホの『星月夜』と、ゴッホの最後の言葉とされるものとのあいだに、アウトサイダーの問題が凝縮されていると考えた。</h2><p>『星月夜』は1889年、南仏サン＝レミの療養院で描かれた。渦を巻く夜空が、圧倒的な肯定の感覚で画面を満たしている。</p><p>一方、1890年に37歳で世を去ったゴッホの最後の言葉として、悲しみは永遠に続く、という一句が伝えられている。ウィルソンは『アウトサイダー』で、この絵と言葉の落差を取り上げた。</p><p>一枚の絵に表れた肯定と、言葉に残った絶望。その両方を抱えてしまう人を、ウィルソンはアウトサイダーと呼んだ。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>『星月夜』</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://colinwilsononline.com/cw-essays/" target="_blank" rel="noopener">Colin Wilson’s essays</a><small>Colin Wilson Online</small></li><li><a href="https://murrayewing.co.uk/outsider/index.php" target="_blank" rel="noopener">Works discussed in Colin Wilson’s The Outsider</a><small>Murray Ewing</small></li><li><a href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener">The Starry Night</a><small>MoMA</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"『星月夜』と、最後の言葉のあいだ。","alternativeHeadline":"星月夜と最後の言葉","about":[{"@type":"Book","name":"アウトサイダー","description":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。","creator":{"@type":"Person","name":"コリン・ウィルソン"}},{"@type":"Person","name":"フィンセント・ファン・ゴッホ","description":"オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。"}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T08:46:00.000Z","dateModified":"2026-11-28T08:46:00.000Z","inLanguage":"ja","articleBody":"コリン・ウィルソンは、ゴッホの『星月夜』と、ゴッホの最後の言葉とされるものとのあいだに、アウトサイダーの問題が凝縮されていると考えた。『星月夜』は1889年、南仏サン＝レミの療養院で描かれた。渦を巻く夜空が、圧倒的な肯定の感覚で画面を満たしている。一方、1890年に37歳で世を去ったゴッホの最後の言葉として、悲しみは永遠に続く、という一句が伝えられている。ウィルソンは『アウトサイダー』で、この絵と言葉の落差を取り上げた。一枚の絵に表れた肯定と、言葉に残った絶望。その両方を抱えてしまう人を、ウィルソンはアウトサイダーと呼んだ。","url":"https://beautifulcontext.com/c/the-outsider--vincent-van-gogh/","citation":[{"@type":"CreativeWork","name":"Colin Wilson’s essays","url":"https://colinwilsononline.com/cw-essays/","publisher":{"@type":"Organization","name":"Colin Wilson Online"}},{"@type":"CreativeWork","name":"Works discussed in Colin Wilson’s The Outsider","url":"https://murrayewing.co.uk/outsider/index.php","publisher":{"@type":"Organization","name":"Murray Ewing"}},{"@type":"CreativeWork","name":"The Starry Night","url":"https://www.moma.org/collection/works/79802","publisher":{"@type":"Organization","name":"MoMA"}}],"image":"https://beautifulcontext.com/img/works/the-outsider.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-the-outsider--vincent-van-gogh","createdAt":"2026-11-28T08:46:00.000Z","updatedAt":"2026-11-28T08:46:00.000Z","a":{"title":"コリン・ウィルソン『アウトサイダー』","type":"書籍","year":"1956","creator":"コリン・ウィルソン","slug":"the-outsider","order":93,"image":"img/works/the-outsider.jpg","credit":"中公文庫の表紙（写真は著者）／© 中央公論新社／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784122057388","summary":"社会の中に居場所を見いだせない人間＝アウトサイダーを、カミュ、ドストエフスキー、ゴッホらの作品と生涯からたどった評論。20代半ばのデビュー作がベストセラーになった。"},"b":{"title":"フィンセント・ファン・ゴッホ","type":"人物","year":"1853","creator":"画家（1853–1890）","slug":"vincent-van-gogh","order":140,"image":"img/works/vincent-van-gogh.jpg","credit":"自画像（1887）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:VanGogh_1887_Selbstbildnis.jpg","summary":"オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。"},"context":{"routeName":"星月夜と最後の言葉","label":"CONTEXT","kind":"事実","hub":"『星月夜』","score":[4,5,4,4],"headline":"『星月夜』と、\n最後の言葉のあいだ。","slug":"the-outsider--vincent-van-gogh","relation":"コリン・ウィルソン『アウトサイダー』 ── 『星月夜』 ── フィンセント・ファン・ゴッホ","leftStation":"アウトサイダー","rightStation":"ゴッホ","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#c43f9a"},"body":"\u003cp>\u003cstrong>コリン・ウィルソンは、ゴッホの『星月夜』と、ゴッホの最後の言葉とされるものとのあいだに、アウトサイダーの問題が凝縮されていると考えた。\u003c/strong>\u003c/p>\u003cp>『星月夜』は1889年、南仏サン＝レミの療養院で描かれた。渦を巻く夜空が、圧倒的な肯定の感覚で画面を満たしている。\u003c/p>\u003cp>一方、1890年に37歳で世を去ったゴッホの最後の言葉として、悲しみは永遠に続く、という一句が伝えられている。ウィルソンは『アウトサイダー』で、この絵と言葉の落差を取り上げた。\u003c/p>\u003cp>一枚の絵に表れた肯定と、言葉に残った絶望。その両方を抱えてしまう人を、ウィルソンはアウトサイダーと呼んだ。\u003c/p>","sources":[{"title":"Colin Wilson’s essays","site":"Colin Wilson Online","url":"https://colinwilsononline.com/cw-essays/","primary":false},{"title":"Works discussed in Colin Wilson’s The Outsider","site":"Murray Ewing","url":"https://murrayewing.co.uk/outsider/index.php","primary":false},{"title":"The Starry Night","site":"MoMA","url":"https://www.moma.org/collection/works/79802","primary":true}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

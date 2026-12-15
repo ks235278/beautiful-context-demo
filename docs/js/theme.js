@@ -4,12 +4,12 @@
    管理画面で決めた値を読み、html に印を付けるだけの小さなファイル。
    store.js を待たずに head の中で同期的に走らせるので、ここだけで完結させる。 */
 (() => {
-  const KEY = 'beautiful-context-store-v2';
+  const KEYS = ['beautiful-context-store-v3', 'beautiful-context-store-v2'];   /* v2：まだ引っ越していない端末（store.js） */
   /* 地の色：炭は墨の山の絵（紺）、白は和紙の絵の地 */
   const GROUND = { charcoal: '#071a30', white: '#f8f4eb' };
   const PAPER = '#faf7f1';   /* 読むページの紙（app.css の --paper） */
   let s = {};
-  try { s = (JSON.parse(localStorage.getItem(KEY)) || {}).settings || {}; } catch (e) {}
+  try { s = (KEYS.map((k) => JSON.parse(localStorage.getItem(k))).find(Boolean) || {}).settings || {}; } catch (e) {}
 
   const theme = s.theme === 'white' ? 'white' : 'charcoal';
   /* 橙は先生の構成図の色。以前の既定値（#d9761f）のままの端末もこの色にする */

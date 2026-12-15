@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>1985年、ますむらひろしの描く猫のキャラクターで作られたアニメ映画『銀河鉄道の夜』の音楽を、細野晴臣が担当した。</h2><p>物語には、氷山にぶつかって沈んだ客船の乗客が出てくる。タイタニック号の沈没をモチーフにした場面だ。そして細野の祖父・細野正文は、そのタイタニック号から生還した日本人だった。</p><p>公開当時、この組み合わせは奇縁として紹介された。細野自身も、偶然ではなく運命的なものと受けとめたと語っている。映画は、この船の場面だけを猫の世界ではなく人間の世界の出来事として描いた。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>1985年のアニメ映画</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C" target="_blank" rel="noopener">銀河鉄道の夜</a><small>Wikipedia（日本語版）</small></li><li><a href="https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3" target="_blank" rel="noopener">細野晴臣</a><small>Wikipedia（日本語版）</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"生還者の孫が、銀河鉄道に音をつけた。","alternativeHeadline":"運命の映画音楽","about":[{"@type":"Person","name":"細野晴臣","description":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},{"@type":"Book","name":"銀河鉄道の夜","description":"孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。","creator":{"@type":"Person","name":"宮沢賢治"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:59:00.000Z","dateModified":"2026-11-28T10:59:00.000Z","inLanguage":"ja","articleBody":"1985年、ますむらひろしの描く猫のキャラクターで作られたアニメ映画『銀河鉄道の夜』の音楽を、細野晴臣が担当した。物語には、氷山にぶつかって沈んだ客船の乗客が出てくる。タイタニック号の沈没をモチーフにした場面だ。そして細野の祖父・細野正文は、そのタイタニック号から生還した日本人だった。公開当時、この組み合わせは奇縁として紹介された。細野自身も、偶然ではなく運命的なものと受けとめたと語っている。映画は、この船の場面だけを猫の世界ではなく人間の世界の出来事として描いた。","url":"https://beautifulcontext.com/c/hosono-haruomi--night-on-the-galactic-railroad/","citation":[{"@type":"CreativeWork","name":"銀河鉄道の夜","url":"https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}},{"@type":"CreativeWork","name":"細野晴臣","url":"https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3","publisher":{"@type":"Organization","name":"Wikipedia（日本語版）"}}],"image":"https://beautifulcontext.com/img/works/hosono-haruomi.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-hosono-haruomi--night-on-the-galactic-railroad","createdAt":"2026-11-28T10:59:00.000Z","updatedAt":"2026-11-28T10:59:00.000Z","a":{"title":"細野晴臣","type":"人物","year":"1947","creator":"音楽家（1947–）","slug":"hosono-haruomi","order":130,"image":"img/works/hosono-haruomi.jpg","credit":"第32回東京国際映画祭（2019）（撮影 Dick Thomas Johnson）／CC BY 2.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg","summary":"はっぴいえんど、イエロー・マジック・オーケストラで活動した音楽家。歌謡曲や映画音楽も数多く手がけた。"},"b":{"title":"宮沢賢治『銀河鉄道の夜』","type":"書籍","year":"1934","creator":"宮沢賢治","slug":"night-on-the-galactic-railroad","order":158,"image":"img/works/night-on-the-galactic-railroad.jpg","credit":"新潮文庫『新編 銀河鉄道の夜』（1989）の表紙／© 権利者／出典 Apple Books","creditUrl":"https://books.apple.com/jp/book/id828440706","summary":"孤独な少年ジョバンニが、友だちのカムパネルラと銀河を走る鉄道で旅をする物語。賢治の死後に草稿のまま遺され、1934年に初めて刊行された。"},"context":{"routeName":"運命の映画音楽","label":"CONTEXT","kind":"事実","hub":"1985年のアニメ映画","score":[5,5,5,5],"headline":"生還者の孫が、\n銀河鉄道に音をつけた。","slug":"hosono-haruomi--night-on-the-galactic-railroad","relation":"細野晴臣 ── 1985年のアニメ映画 ── 宮沢賢治『銀河鉄道の夜』","leftStation":"細野晴臣","rightStation":"銀河鉄道の夜","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":1,"color":"#d2691e"},"body":"\u003cp>\u003cstrong>1985年、ますむらひろしの描く猫のキャラクターで作られたアニメ映画『銀河鉄道の夜』の音楽を、細野晴臣が担当した。\u003c/strong>\u003c/p>\u003cp>物語には、氷山にぶつかって沈んだ客船の乗客が出てくる。タイタニック号の沈没をモチーフにした場面だ。そして細野の祖父・細野正文は、そのタイタニック号から生還した日本人だった。\u003c/p>\u003cp>公開当時、この組み合わせは奇縁として紹介された。細野自身も、偶然ではなく運命的なものと受けとめたと語っている。映画は、この船の場面だけを猫の世界ではなく人間の世界の出来事として描いた。\u003c/p>","sources":[{"title":"銀河鉄道の夜","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93%E3%81%AE%E5%A4%9C","primary":false},{"title":"細野晴臣","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

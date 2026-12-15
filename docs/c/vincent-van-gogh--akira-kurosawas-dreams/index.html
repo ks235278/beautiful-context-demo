@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>黒澤明の『夢』（1990年）は、黒澤が実際に繰り返し見た夢をもとにした八つの短い話でできている。その一つ「鴉」で、ゴッホを演じたのは映画監督のマーティン・スコセッシだった。</h2><p>絵を学ぶ若者が、ゴッホの絵の中に入りこみ、麦畑で画家本人に出会って言葉を交わす。若者を演じたのは寺尾聰である。スコセッシは『グッドフェローズ』を監督していたさなかに来日し、北海道・女満別町の麦畑でのロケに加わった。</p><p>『夢』は、黒澤が45年ぶりにひとりで脚本を書いた映画でもあった。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>第五話「鴉」</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div></dl>
       </section>
-          
-          
           <p class="byline">BC 編集部　·　2026/11/28</p>
           
       <section class="comments" id="comments" data-ctx="seed-vincent-van-gogh--akira-kurosawas-dreams">
@@ -414,8 +410,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"黒澤の夢のゴッホを、スコセッシが演じた。","alternativeHeadline":"鴉","about":[{"@type":"Person","name":"フィンセント・ファン・ゴッホ","description":"オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。"},{"@type":"Movie","name":"夢","description":"黒澤明が実際に繰り返し見た夢をもとにした、八つの短い話からなる映画。寺尾聰が全編の「私」を演じた。","creator":{"@type":"Person","name":"黒澤明"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-11-28T10:42:00.000Z","dateModified":"2026-11-28T10:42:00.000Z","inLanguage":"ja","articleBody":"黒澤明の『夢』（1990年）は、黒澤が実際に繰り返し見た夢をもとにした八つの短い話でできている。その一つ「鴉」で、ゴッホを演じたのは映画監督のマーティン・スコセッシだった。絵を学ぶ若者が、ゴッホの絵の中に入りこみ、麦畑で画家本人に出会って言葉を交わす。若者を演じたのは寺尾聰である。スコセッシは『グッドフェローズ』を監督していたさなかに来日し、北海道・女満別町の麦畑でのロケに加わった。『夢』は、黒澤が45年ぶりにひとりで脚本を書いた映画でもあった。","url":"https://beautifulcontext.com/c/vincent-van-gogh--akira-kurosawas-dreams/","image":"https://beautifulcontext.com/img/works/vincent-van-gogh.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-vincent-van-gogh--akira-kurosawas-dreams","createdAt":"2026-11-28T10:42:00.000Z","updatedAt":"2026-11-28T10:42:00.000Z","a":{"title":"フィンセント・ファン・ゴッホ","type":"人物","year":"1853","creator":"画家（1853–1890）","slug":"vincent-van-gogh","order":140,"image":"img/works/vincent-van-gogh.jpg","credit":"自画像（1887）／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:VanGogh_1887_Selbstbildnis.jpg","summary":"オランダ出身の画家。『星月夜』『ひまわり』などを描き、1890年、37歳で亡くなった。"},"b":{"title":"黒澤明『夢』","type":"映画","year":"1990","creator":"黒澤明","slug":"akira-kurosawas-dreams","order":163,"image":"img/works/akira-kurosawas-dreams.jpg","credit":"© 権利者／出典 映画.com","creditUrl":"https://eiga.com/movie/30817/","summary":"黒澤明が実際に繰り返し見た夢をもとにした、八つの短い話からなる映画。寺尾聰が全編の「私」を演じた。"},"context":{"routeName":"鴉","label":"CONTEXT","kind":"事実","hub":"第五話「鴉」","score":[5,4,5,4],"headline":"黒澤の夢のゴッホを、\nスコセッシが演じた。","slug":"vincent-van-gogh--akira-kurosawas-dreams","relation":"フィンセント・ファン・ゴッホ ── 第五話「鴉」 ── 黒澤明『夢』","leftStation":"ゴッホ","rightStation":"夢","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#d2691e"},"body":"\u003cp>\u003cstrong>黒澤明の『夢』（1990年）は、黒澤が実際に繰り返し見た夢をもとにした八つの短い話でできている。その一つ「鴉」で、ゴッホを演じたのは映画監督のマーティン・スコセッシだった。\u003c/strong>\u003c/p>\u003cp>絵を学ぶ若者が、ゴッホの絵の中に入りこみ、麦畑で画家本人に出会って言葉を交わす。若者を演じたのは寺尾聰である。スコセッシは『グッドフェローズ』を監督していたさなかに来日し、北海道・女満別町の麦畑でのロケに加わった。\u003c/p>\u003cp>『夢』は、黒澤が45年ぶりにひとりで脚本を書いた映画でもあった。\u003c/p>","sources":[{"title":"Dreams (1990 film)","site":"Wikipedia（英語版）","url":"https://en.wikipedia.org/wiki/Dreams_(1990_film)","primary":false},{"title":"夢 (映画)","site":"Wikipedia（日本語版）","url":"https://ja.wikipedia.org/wiki/%E5%A4%A2_(%E6%98%A0%E7%94%BB)","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

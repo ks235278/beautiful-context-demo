@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>前田先生が note に書き写した一節から。</h2><p>書き写されたのは鷲田清一の文章で、note の日付は2017年12月30日。出典には『＜わたし＞と国家のあいだ』とある。『時代のきしみ』の副題と同じ題だ。</p><p>文章は、こう始まる。「ひとは時代を拒否し、時代から遁走しようとすればするだけ、より緻密に時代に絡みとられてゆく。」法律や制度、習俗や縁といった生の背景が、もはや背景ではすまなくなるからだ、と鷲田は書く。</p><p>鷲田はさらに、わたしたちの存在を編んでいる意味の糸が、思考や欲望のかたちを左右するだけでなく、システムの貫通や包囲をかわそうとする「抵抗のスタイル」までも規定している、と述べる。結びの一文はこうだ。「その意味で、時代を拒否するとは、ほとんどじぶんの存在を脱臼させるにひとしい。」</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>作者と作品</b></span><span>ハブ<b>作者</b></span><span>下敷き<b>前田先生の note（2017–2018）</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="1 / 5"><i class="on"></i><i></i><i></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://ndlsearch.ndl.go.jp/books/R100000002-I000003678639" target="_blank" rel="noopener">時代のきしみ : &lt;わたし&gt;と国家のあいだ</a><small>国立国会図書館サーチ</small></li><li><a href="https://note.com/mdkh/n/n237fee5ec4bd" target="_blank" rel="noopener">『＜わたし＞と国家のあいだ』 鷲田清一</a><small>note（前田邦宏）</small></li><li><a href="https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%94%B0%E6%B8%85%E4%B8%80" target="_blank" rel="noopener">鷲田清一</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"時代を拒むほど、時代に絡めとられる。","alternativeHeadline":"書き手と本","about":[{"@type":"Person","name":"鷲田清一","description":"京都生まれの哲学者。大阪大学総長をつとめた。『モードの迷宮』『「聴く」ことの力』など、ファッションや身体、ケアを哲学の主題にしてきた。"},{"@type":"Book","name":"時代のきしみ——〈わたし〉と国家のあいだ","description":"法律や制度、習俗や縁といった「生の背景」が、個人の存在をどう編み上げているのかを考える哲学エッセイ集。","creator":{"@type":"Person","name":"鷲田清一"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-14T05:50:00.000Z","dateModified":"2026-09-14T05:50:00.000Z","inLanguage":"ja","articleBody":"前田先生が note に書き写した一節から。書き写されたのは鷲田清一の文章で、note の日付は2017年12月30日。出典には『＜わたし＞と国家のあいだ』とある。『時代のきしみ』の副題と同じ題だ。文章は、こう始まる。「ひとは時代を拒否し、時代から遁走しようとすればするだけ、より緻密に時代に絡みとられてゆく。」法律や制度、習俗や縁といった生の背景が、もはや背景ではすまなくなるからだ、と鷲田は書く。鷲田はさらに、わたしたちの存在を編んでいる意味の糸が、思考や欲望のかたちを左右するだけでなく、システムの貫通や包囲をかわそうとする「抵抗のスタイル」までも規定している、と述べる。結びの一文はこうだ。「その意味で、時代を拒否するとは、ほとんどじぶんの存在を脱臼させるにひとしい。」","url":"https://beautifulcontext.com/c/washida-kiyokazu--jidai-no-kishimi/","citation":[{"@type":"CreativeWork","name":"時代のきしみ : \u003cわたし>と国家のあいだ","url":"https://ndlsearch.ndl.go.jp/books/R100000002-I000003678639","publisher":{"@type":"Organization","name":"国立国会図書館サーチ"}},{"@type":"CreativeWork","name":"『＜わたし＞と国家のあいだ』 鷲田清一","url":"https://note.com/mdkh/n/n237fee5ec4bd","publisher":{"@type":"Organization","name":"note（前田邦宏）"}},{"@type":"CreativeWork","name":"鷲田清一","url":"https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%94%B0%E6%B8%85%E4%B8%80","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/washida-kiyokazu.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-washida-kiyokazu--jidai-no-kishimi","createdAt":"2026-09-14T05:50:00.000Z","updatedAt":"2026-09-14T05:50:00.000Z","a":{"title":"鷲田清一","type":"人物","year":"1949","creator":"哲学者","slug":"washida-kiyokazu","order":63,"image":"img/works/washida-kiyokazu.jpg","credit":"著書『モードの迷宮』（ちくま学芸文庫）の表紙／© 筑摩書房／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784480082442","summary":"京都生まれの哲学者。大阪大学総長をつとめた。『モードの迷宮』『「聴く」ことの力』など、ファッションや身体、ケアを哲学の主題にしてきた。"},"b":{"title":"鷲田清一『時代のきしみ——〈わたし〉と国家のあいだ』","type":"書籍","year":"2002","creator":"鷲田清一","slug":"jidai-no-kishimi","order":62,"image":"img/works/jidai-no-kishimi.jpg","credit":"表紙／© 鷲田清一／出典 版元ドットコム","creditUrl":"https://www.hanmoto.com/bd/isbn/9784484022055","summary":"法律や制度、習俗や縁といった「生の背景」が、個人の存在をどう編み上げているのかを考える哲学エッセイ集。"},"context":{"routeName":"書き手と本","label":"CONTEXT","kind":"作者と作品","hub":"作者","score":[1,4,4,5],"basis":"前田先生の note（2017–2018）","headline":"時代を拒むほど、\n時代に絡めとられる。","slug":"washida-kiyokazu--jidai-no-kishimi","relation":"鷲田清一 ──『時代のきしみ——〈わたし〉と国家のあいだ』","leftStation":"鷲田清一","rightStation":"〈わたし〉と国家のあいだ","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":3,"color":"#2f8f5b"},"body":"\u003cp>\u003cstrong>前田先生が note に書き写した一節から。\u003c/strong>\u003c/p>\u003cp>書き写されたのは鷲田清一の文章で、note の日付は2017年12月30日。出典には『＜わたし＞と国家のあいだ』とある。『時代のきしみ』の副題と同じ題だ。\u003c/p>\u003cp>文章は、こう始まる。「ひとは時代を拒否し、時代から遁走しようとすればするだけ、より緻密に時代に絡みとられてゆく。」法律や制度、習俗や縁といった生の背景が、もはや背景ではすまなくなるからだ、と鷲田は書く。\u003c/p>\u003cp>鷲田はさらに、わたしたちの存在を編んでいる意味の糸が、思考や欲望のかたちを左右するだけでなく、システムの貫通や包囲をかわそうとする「抵抗のスタイル」までも規定している、と述べる。結びの一文はこうだ。「その意味で、時代を拒否するとは、ほとんどじぶんの存在を脱臼させるにひとしい。」\u003c/p>","sources":[{"title":"時代のきしみ : \u003cわたし>と国家のあいだ","site":"国立国会図書館サーチ","url":"https://ndlsearch.ndl.go.jp/books/R100000002-I000003678639","primary":true},{"title":"『＜わたし＞と国家のあいだ』 鷲田清一","site":"note（前田邦宏）","url":"https://note.com/mdkh/n/n237fee5ec4bd","primary":true},{"title":"鷲田清一","site":"Wikipedia","url":"https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%94%B0%E6%B8%85%E4%B8%80","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

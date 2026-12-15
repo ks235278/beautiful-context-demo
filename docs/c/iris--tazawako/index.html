@@ -43,7 +43,6 @@ try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classLis
 <link rel="preload" as="image" href="img/logo-layer-words.png">
 <!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
      src と同じアドレス（?v= まで）でないと、二度取りに行く -->
-<link rel="preload" as="script" href="js/seed.js?v=215">
 <link rel="preload" as="script" href="js/app.js?v=215">
 <link rel="manifest" href="manifest.webmanifest?v=215">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -220,14 +219,11 @@ document.addEventListener('click', function (e) {
         <article class="context-body" id="story">
           <p class="meta">CONTEXT STORY</p>
           <h2>ドラマの舞台が、旅の目的地になる。</h2><p>イ・ビョンホン主演の韓国ドラマ『アイリス』（2009）は、同年3月に秋田県内の約20カ所で撮影が行われ、田沢湖や乳頭温泉などもロケ地となった。</p><p>放送後、秋田では「アイリス」効果が大きく、韓国との定期便の搭乗者数は2009年11月から2010年3月に前年比3.4倍となったと報じられている。作品が土地へ人を運ぶことは、作品と場所のあいだに区間を引くこのサービスの、分かりやすい例でもある。</p>
-          
       <section class="axes" aria-label="このつながりの型と評価">
         <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
         <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>ロケ地</b></span></p>
         <dl class="ax"><div><dt>意外性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="2 / 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></dd></div></dl>
       </section>
-          
-          
           <section class="refs" aria-label="参考・出典">
             <p class="meta">参考・出典</p>
             <ol><li><a href="https://www.city.kitaakita.akita.jp/archive/contents-3851" target="_blank" rel="noopener">人気韓流ドラマのパネル展開幕</a><small>北秋田市</small></li><li><a href="https://www.j-cast.com/2010/08/18073762.html?p=all" target="_blank" rel="noopener">韓国の次は台湾観光客を狙う 秋田県「アイリス」効果に期待</a><small>J-CASTニュース</small></li><li><a href="https://ja.wikipedia.org/wiki/IRIS_-アイリス-" target="_blank" rel="noopener">IRIS -アイリス-</a><small>Wikipedia</small></li></ol>
@@ -418,8 +414,10 @@ document.addEventListener('click', function (e) {
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"韓国ドラマのロケ地に、秋田の田沢湖もあった。","alternativeHeadline":"ロケ地になった湖","about":[{"@type":"CreativeWork","name":"アイリス","description":"韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。","creator":{"@type":"Person","name":"イ・ビョンホン主演"}},{"@type":"CreativeWork","name":"田沢湖","description":"秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。","creator":{"@type":"Person","name":"秋田県仙北市"}}],"author":{"@type":"Person","name":"生成AI（初稿）"},"datePublished":"2026-09-15T04:00:00.000Z","dateModified":"2026-09-15T04:00:00.000Z","inLanguage":"ja","articleBody":"ドラマの舞台が、旅の目的地になる。イ・ビョンホン主演の韓国ドラマ『アイリス』（2009）は、同年3月に秋田県内の約20カ所で撮影が行われ、田沢湖や乳頭温泉などもロケ地となった。放送後、秋田では「アイリス」効果が大きく、韓国との定期便の搭乗者数は2009年11月から2010年3月に前年比3.4倍となったと報じられている。作品が土地へ人を運ぶことは、作品と場所のあいだに区間を引くこのサービスの、分かりやすい例でもある。","url":"https://beautifulcontext.com/c/iris--tazawako/","citation":[{"@type":"CreativeWork","name":"人気韓流ドラマのパネル展開幕","url":"https://www.city.kitaakita.akita.jp/archive/contents-3851","publisher":{"@type":"Organization","name":"北秋田市"}},{"@type":"CreativeWork","name":"韓国の次は台湾観光客を狙う 秋田県「アイリス」効果に期待","url":"https://www.j-cast.com/2010/08/18073762.html?p=all","publisher":{"@type":"Organization","name":"J-CASTニュース"}},{"@type":"CreativeWork","name":"IRIS -アイリス-","url":"https://ja.wikipedia.org/wiki/IRIS_-アイリス-","publisher":{"@type":"Organization","name":"Wikipedia"}}],"image":"https://beautifulcontext.com/img/works/iris.jpg"}</script>
 
 <script src="js/config.js?v=215"></script>
-<script src="js/seed.js?v=215"></script>
-<script src="js/sources.js?v=215"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-iris--tazawako","createdAt":"2026-09-15T04:00:00.000Z","updatedAt":"2026-09-15T04:00:00.000Z","a":{"title":"韓国ドラマ『アイリス』","type":"ドラマ","year":"2009","creator":"イ・ビョンホン主演","slug":"iris","order":37,"image":"img/works/iris.jpg","credit":"© 2009 TAEWON ENTERTAINMENT.（映画版『アイリス THE LAST』）／出典 映画.com","creditUrl":"https://eiga.com/movie/55869/","summary":"韓国の特殊工作員を主人公にしたアクション・ドラマ。秋田県でのロケが行われ、日本でも話題になった。"},"b":{"title":"田沢湖","type":"場所","year":"","creator":"秋田県仙北市","slug":"tazawako","order":36,"image":"img/works/tazawako.jpg","credit":"田沢湖と漢槎宮（撮影 掬茶）／CC BY-SA 4.0／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Lake_Tazawa_and_Kansa-g%C5%AB_20210213.jpg","summary":"秋田県仙北市の湖。水深は日本一で、湖畔には辰子の伝説が残る。"},"context":{"routeName":"ロケ地になった湖","label":"CONTEXT","kind":"事実","hub":"ロケ地","score":[4,4,3,2],"headline":"韓国ドラマのロケ地に、\n秋田の田沢湖もあった。","slug":"iris--tazawako","relation":"韓国ドラマ『アイリス』── ロケ地 ── 田沢湖","leftStation":"アイリス","rightStation":"田沢湖","author":"生成AI（初稿）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#f2cf12"},"body":"\u003cp>\u003cstrong>ドラマの舞台が、旅の目的地になる。\u003c/strong>\u003c/p>\u003cp>イ・ビョンホン主演の韓国ドラマ『アイリス』（2009）は、同年3月に秋田県内の約20カ所で撮影が行われ、田沢湖や乳頭温泉などもロケ地となった。\u003c/p>\u003cp>放送後、秋田では「アイリス」効果が大きく、韓国との定期便の搭乗者数は2009年11月から2010年3月に前年比3.4倍となったと報じられている。作品が土地へ人を運ぶことは、作品と場所のあいだに区間を引くこのサービスの、分かりやすい例でもある。\u003c/p>","sources":[{"title":"人気韓流ドラマのパネル展開幕","site":"北秋田市","url":"https://www.city.kitaakita.akita.jp/archive/contents-3851","primary":true},{"title":"韓国の次は台湾観光客を狙う 秋田県「アイリス」効果に期待","site":"J-CASTニュース","url":"https://www.j-cast.com/2010/08/18073762.html?p=all","primary":false},{"title":"IRIS -アイリス-","site":"Wikipedia","url":"https://ja.wikipedia.org/wiki/IRIS_-アイリス-","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=27a4c8fb"></script>
+<!--/bc-list-->
 <script src="js/backend.js?v=215"></script>
 <script src="js/store.js?v=215"></script>
 <script src="js/social.js?v=215"></script>

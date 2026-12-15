@@ -5,7 +5,7 @@
    service_role（secret key）は、ここにも、ほかのどのファイルにも絶対に書かない。
 
    backend
-     'supabase' … 本番。読むものは seed.js（のちに snapshot.js）と、編集者が Supabase に書いた公開中のもの（migration 15）。
+     'supabase' … 本番。読むものは docs/data/ の一覧と中身（元は seed.js。tools/build-data.mjs）と、編集者が Supabase に書いた公開中のもの（migration 15）。
                   ログイン・フォロー・共感・コメント・編集者の公開も Supabase へ
      'local'    … いままでどおり、この端末の中だけ（戻すときはここを 'local' に）
      'snapshot' … プリレンダー（tools/prerender.mjs が ?static=1 で開く）。ネットに一切出ない */

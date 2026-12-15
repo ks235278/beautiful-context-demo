@@ -6,8 +6,14 @@
    ・index.html などが変わっていたら、その版が使う CSS・JS（?v= 付き）をすべて先に取り揃えてから
      控えを入れ替える。次に開いたときも、ネットを待たずに新しい版がそのまま描ける。
    ・入れ替えたことはページに知らせる。ページは、利用者が画面を離れたとき（裏に回ったとき）に
-     見えないところで読み直し、いまの画面とスクロール位置のまま戻す（app.js）。 */
+     見えないところで読み直し、いまの画面とスクロール位置のまま戻す（app.js）。
+   つながりの一覧と中身（data/、tools/build-data.mjs）：
+   ・?h= は中身の印。印が同じなら中身も同じなので、控えのまま（ネットへ確かめに行かない）。
+   ・一覧（data/*.js）は、頭のコメントにも同じ印がある。印の合わない中身（配る側の入れ替えの途中など）は控えない。
+   ・つながりが増えただけ（ページの違いが一覧の読み込みだけ）なら、ページに data: true と知らせる。
+   ・使われなくなった一覧と、同じ中身の古い版は捨てる。読んだつながりの中身は、新しいほうから KEEP 本まで。 */
 const CACHE = 'bc-shell';
+const KEEP = 300;
 const PAGES = ['./index.html', './editor.html', './manage.html'];
 /* 背景は墨の山（炭）と和紙（白）の絵。携帯の縦の絵と、タブレット・パソコンの横の絵。白の表紙・紙の上の紺のロゴも */
 const STATIC = ['./img/ink-navy.jpg', './img/ink-paper.jpg', './img/ink-navy-wide.jpg', './img/ink-paper-wide.jpg',
@@ -24,21 +30,68 @@ function assetsOf(html, base){
   });
   return [...out];
 }
+/* base.js が読み込む一覧（list-*.js）。ページには base.js しか書いていない */
+const listsOf = (text) => [...text.matchAll(/data\/list-\d+\.js\?h=[0-9a-z]+/g)].map((m) => new URL(m[0], self.location).href);
+async function withLists(c, urls){
+  const out = urls.slice();
+  for (const u of urls) if (/\/data\/base\.js/.test(u)){ const r = await c.match(u); if (r) out.push(...listsOf(await r.text())); }
+  return out;
+}
+async function fill(c, urls){
+  const need = [];
+  for (const u of urls) if (!(await c.match(u))) need.push(u);
+  await Promise.all(need.map((u) => fetch(u, { cache: 'no-store' }).then((r) => r.ok && store(c, u, r))));
+}
+/* 一覧の頭の印が、アドレスの ?h= と同じか（data/*.js のほかは、いつも同じとみなす） */
+async function sound(url, res){
+  const u = new URL(url), h = u.searchParams.get('h');
+  if (!h || !/\/data\/[^/]+\.js$/.test(u.pathname)) return true;
+  return (await res.clone().text()).startsWith('/*' + h + '*/');
+}
+async function store(c, url, res){
+  if (await sound(url, res)) await c.put(url, res);
+}
+/* 一覧の読み込み（<!--bc-list-->）と中身の印を除いたページ。これが同じなら、つながりが増えただけ */
+const frame = (html) => html.replace(/<!--bc-list-->[\s\S]*?<!--\/bc-list-->/g, '').replace(/\?h=[0-9a-z]+/g, '');
+/* 入れ替えたら 'data'（つながりが増えただけ）か 'app'。変わっていない・はじめて控えたときは '' */
 async function take(page){
   const c = await caches.open(CACHE);
   const res = await fetch(page, { cache: 'no-store' });
-  if (!res.ok) return false;
+  if (!res.ok) return '';
   const html = await res.clone().text();
   const before = await c.match(page);
-  const changed = !before || (await before.text()) !== html;
-  if (changed){
-    /* 新しい版の部品をすべて揃えてから、ページを入れ替える（揃わないうちは古い版のまま） */
-    const need = [];
-    for (const u of assetsOf(html, res.url)) if (!(await c.match(u))) need.push(u);
-    await Promise.all(need.map((u) => fetch(u, { cache: 'no-store' }).then((r) => r.ok && c.put(u, r))));
-    await c.put(page, res);
+  const old = before ? await before.text() : null;
+  if (old === html) return '';
+  /* 新しい版の部品をすべて揃えてから、ページを入れ替える（揃わないうちは古い版のまま）。base.js が読み込む一覧も */
+  const parts = assetsOf(html, res.url);
+  await fill(c, parts);
+  await fill(c, await withLists(c, parts));
+  await c.put(page, res);
+  return old == null ? '' : frame(old) === frame(html) ? 'data' : 'app';
+}
+/* 使われなくなった一覧、同じ中身の古い版、多すぎる中身を捨てる */
+async function tidy(){
+  const c = await caches.open(CACHE), want = new Set();
+  for (const p of PAGES){
+    const href = new URL(p, self.location).href, r = await c.match(href);
+    if (r) (await withLists(c, assetsOf(await r.text(), href))).forEach((u) => want.add(u));
   }
-  return changed && !!before;
+  const last = new Map(), have = new Set(), stale = new Map();
+  for (const k of await c.keys()){
+    const u = new URL(k.url);
+    if (!/\/data\//.test(u.pathname)) continue;
+    if (u.pathname.endsWith('.js')){
+      if (want.has(k.url)) have.add(u.pathname);
+      else { if (!stale.has(u.pathname)) stale.set(u.pathname, []); stale.get(u.pathname).push(k); }
+      continue;
+    }
+    if (last.has(u.pathname)) await c.delete(last.get(u.pathname));
+    last.set(u.pathname, k);
+  }
+  /* 使う版がまだ手元に無い一覧は、つながらないときのために前の版を一つだけ残す */
+  for (const [p, ks] of stale) for (const k of have.has(p) ? ks : ks.slice(0, -1)) await c.delete(k);
+  const posts = [...last].filter(([p]) => /\/data\/c\//.test(p));
+  for (const [, k] of posts.slice(0, Math.max(0, posts.length - KEEP))) await c.delete(k);
 }
 
 self.addEventListener('install', (ev) => {
@@ -61,9 +114,10 @@ let checking = null;
 function refresh(){
   if (checking) return checking;
   checking = (async () => {
-    let updated = false;
-    for (const p of PAGES) updated = (await take(new URL(p, self.location).href).catch(() => false)) || updated;
-    if (updated) for (const cl of await self.clients.matchAll()) cl.postMessage({ type: 'bc-updated' });
+    const got = [];
+    for (const p of PAGES) got.push(await take(new URL(p, self.location).href).catch(() => ''));
+    await tidy().catch(() => {});
+    if (got.some(Boolean)) for (const cl of await self.clients.matchAll()) cl.postMessage({ type: 'bc-updated', data: !got.includes('app') });
   })().finally(() => { setTimeout(() => { checking = null; }, 15000); });
   return checking;
 }
@@ -90,19 +144,26 @@ self.addEventListener('fetch', (ev) => {
   const keep = (res) => {
     if (res && res.ok && (res.type === 'basic' || res.type === 'cors')){
       const copy = res.clone();
-      caches.open(CACHE).then((c) => c.put(req, copy));
+      caches.open(CACHE).then((c) => store(c, req.url, copy)).catch(() => {});
     }
     return res;
   };
-  /* ?v= の付いた CSS・JS は版ごとに変わらないので控えのまま。
+  /* ?v= の付いた CSS・JS、?h= の付いた一覧・中身は、版ごとに変わらないので控えのまま。
      それ以外（作品の絵・フォントなど）は控えをすぐ返し、裏で新しいものと入れ替える */
-  const versioned = /[?&]v=/.test(url.search);
+  const versioned = /[?&][vh]=/.test(url.search);
+  const data = mine && /\/data\//.test(url.pathname);
   ev.respondWith((async () => {
     const hit = await caches.match(req);
     if (hit){
       if (!versioned) ev.waitUntil(fetch(req).then(keep).catch(() => {}));
       return hit;
     }
-    return fetch(req).then(keep);
+    try { return await fetch(req).then(keep); }
+    catch (err){
+      /* つながっていない：一覧・中身は、前の版の控えでも返す（何も出ないよりよい） */
+      const old = data && await caches.match(req, { ignoreSearch: true });
+      if (old) return old;
+      throw err;
+    }
   })());
 });
