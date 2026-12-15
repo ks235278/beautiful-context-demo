@@ -5994,5 +5994,19 @@ window.BC_SOURCES = {
    "url": "https://fr.wikisource.org/wiki/L%E2%80%99Enfer_(Barbusse)",
    "primary": true
   }
+ ],
+ "night-on-the-galactic-railroad--shoplifters": [
+  {
+   "title": "『怪物』秘密基地は「銀河鉄道の夜」をイメージ！是枝監督の想像を超えた名シーン秘話",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0137333",
+   "primary": false
+  },
+  {
+   "title": "ABOUT THE MOVIE｜是枝裕和監督 最新作『万引き家族』公式サイト",
+   "site": "ギャガ",
+   "url": "https://gaga.ne.jp/manbiki-kazoku/about.html",
+   "primary": true
+  }
  ]
 };
