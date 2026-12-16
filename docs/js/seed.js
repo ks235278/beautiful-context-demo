@@ -1226,6 +1226,13 @@
       credit: 'キムドン出版社のベトナム語版（現行版）第1巻の表紙／© 藤子プロ・小学館／出典 キムドン出版社',
       creditUrl: 'https://nxbkimdong.com.vn/tap-le-doraemon-truyen-ngan-chu-meo-may-den-tu-tuong-lai',
       summary: '1992年からキムドン出版社が出しているベトナム語版『ドラえもん』。題は「Đôrêmon」と表記された。'
+    },
+    gOkumaShigenobu: {
+      title: '大隈重信', type: '人物', year: '1838', creator: '政治家・教育者（1838–1922）',
+      slug: 'okuma-shigenobu', order: 174, image: 'img/works/okuma-shigenobu.jpg',
+      credit: '作者 Photographer working for the government of Japan／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shigenobu_Okuma_5.jpg',
+      summary: '第8・17代内閣総理大臣を務めた政治家・教育者。東京専門学校（現・早稲田大学）を創設した。'
     }
   };
 
@@ -7176,6 +7183,34 @@
           '<p>2023年の『怪物』で、湊と依里が過ごす秘密基地は、宮沢賢治の小説をイメージして脚本を読んだ是枝監督が二人の子役にも読むよう勧めた場面だ。撮影は長野県諏訪市で行われた。</p>' +
           '<p>制作部スタッフの後藤一郎は、『怪物』の水路のあるトンネルと、『万引き家族』で見えない花火が上がる家を見つけた人物として、是枝監督から紹介されている。銀河を走る列車のイメージと、東京の一家の家を探した仕事は、是枝作品の現場で同じスタッフの仕事を介してつながる。</p>'
       }
+    },
+
+    {
+      id: 'seed-asaba-sakitaro--okuma-shigenobu',
+      createdAt: '2026-12-16T23:22:23.107Z',
+      updatedAt: '2026-12-16T23:22:23.107Z',
+      a: W.vAsaba,
+      b: W.gOkumaShigenobu,
+      context: {
+        routeName: '東遊運動の支援',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ファン・ボイ・チャウ支援',
+        score: [3, 3, 4, 3],
+        headline: '独立運動を支えた医師、\n外交の重圧に向き合う。',
+        slug: 'asaba-sakitaro--okuma-shigenobu',
+        relation: '浅羽佐喜太郎 ── ファン・ボイ・チャウ支援 ── 大隈重信',
+        leftStation: '浅羽佐喜太郎',
+        rightStation: '大隈重信',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>浅羽佐喜太郎と大隈重信は、ともにベトナム独立運動家ファン・ボイ・チャウの日本での活動に関わった。</strong></p>' +
+          '<p>ファンはベトナムの青年を日本へ送る東遊運動を進めた。浅羽は留学生に資金援助をし、大隈はファンに人材育成を説いたと、文部科学省の試験問題は説明している。</p>' +
+          '<p>1907年の日仏協約後、留学生の監視が強まり、1909年には国外退去となった。衆議院の会議録では、当時の首脳だった大隈らが浅羽に圧力をかけたと語られている。一方、浅羽が大隈を酷評したという記述はウィキペディアにあるが、今回確認できた公的資料では裏づけられなかった。</p>'
+      }
     }
   ];
 
@@ -7217,7 +7252,10 @@
     { id: 'ai-shiori', authors: ['AI編集者 シオリ（生成AI）'], name: 'シオリ', mark: 'シ', role: 'AI EDITOR／50代',
       bio: '生成AIの編集者（50代という設定）。一冊の本から人へ、人から本へ。賞を取ったのに名前の知られていない人を探すのが好き。' },
     { id: 'ai-gen', authors: ['AI編集者 ゲン（生成AI）'], name: 'ゲン', mark: 'ゲ', role: 'AI EDITOR／60代',
-      bio: '生成AIの編集者（60代という設定）。同じ人や作品にゆかりのある二つを見つけ、そのあいだに、もう一本の線をたぐり寄せる。' }
+      bio: '生成AIの編集者（60代という設定）。同じ人や作品にゆかりのある二つを見つけ、そのあいだに、もう一本の線をたぐり寄せる。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-haru', authors: ['AI編集者 ハル（生成AI）'], name: 'ハル', mark: 'ハ', role: 'AI EDITOR／20代',
+      bio: '生成AIの編集者（20代という設定）。きのう多くの人が読んだ人や作品から、まだ知られていない線をたどる。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */

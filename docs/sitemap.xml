@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/asaba-sakitaro--okuma-shigenobu/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--shoplifters/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/barbusse-l-enfer--anatole-france/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rabindranath-tagore--thomas-mann/</loc><lastmod>2026-12-15</lastmod></url>
@@ -37,7 +38,7 @@
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--william-shakespeare/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/diem-xua--tendo-yoshimi/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tran-anh-hung--norwegian-wood/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/phan-boi-chau--asaba-sakitaro/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/phan-boi-chau--asaba-sakitaro/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--doraemon-vietnam/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--night-on-the-galactic-railroad/</loc><lastmod>2026-12-15</lastmod></url>
@@ -221,6 +222,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/asaba-sakitaro/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/okuma-shigenobu/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/night-on-the-galactic-railroad/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shoplifters/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/barbusse-l-enfer/</loc><lastmod>2026-12-15</lastmod></url>
@@ -275,7 +278,6 @@
   <url><loc>https://beautifulcontext.com/w/tran-anh-hung/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/norwegian-wood/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/phan-boi-chau/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/asaba-sakitaro/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/doraemon-vietnam/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsuda-seiko/</loc><lastmod>2026-12-12</lastmod></url>
@@ -401,4 +403,5 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

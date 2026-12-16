@@ -6008,5 +6008,31 @@ window.BC_SOURCES = {
    "url": "https://gaga.ne.jp/manbiki-kazoku/about.html",
    "primary": true
   }
+ ],
+ "asaba-sakitaro--okuma-shigenobu": [
+  {
+   "title": "浅羽佐喜太郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E7%BE%BD%E4%BD%90%E5%96%9C%E5%A4%AA%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "第186回国会 法務委員会 第5号（平成26年3月19日）",
+   "site": "衆議院",
+   "url": "https://www.shugiin.go.jp/internet/itdb_kaigirokua.nsf/html/kaigirokua/000418620140319005.htm",
+   "primary": true
+  },
+  {
+   "title": "令和4年第1回高卒認定試験問題（世界史）",
+   "site": "文部科学省",
+   "url": "https://www.mext.go.jp/content/20240513-mxt_syogai02-mext_00002452_02a_sekaishi.pdf",
+   "primary": true
+  },
+  {
+   "title": "大隈重信",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9A%88%E9%87%8D%E4%BF%A1",
+   "primary": false
+  }
  ]
 };
