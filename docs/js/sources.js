@@ -6034,5 +6034,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9A%88%E9%87%8D%E4%BF%A1",
    "primary": false
   }
+ ],
+ "the-grapes-of-wrath--henry-fonda": [
+  {
+   "title": "The Grapes of Wrath (1940) – AFI Catalog",
+   "site": "American Film Institute",
+   "url": "https://catalog.afi.com/Film/6073-THE-GRAPES-OF-WRATH?cxt=ymal",
+   "primary": true
+  },
+  {
+   "title": "ヘンリー・フォンダ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%80",
+   "primary": false
+  },
+  {
+   "title": "怒りの葡萄",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%80%92%E3%82%8A%E3%81%AE%E8%91%A1%E8%90%84",
+   "primary": false
+  },
+  {
+   "title": "File:Henry Fonda, 1940.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Fonda,_1940.jpg",
+   "primary": false
+  }
  ]
 };

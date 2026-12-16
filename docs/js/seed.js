@@ -1233,6 +1233,13 @@
       credit: '作者 Photographer working for the government of Japan／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shigenobu_Okuma_5.jpg',
       summary: '第8・17代内閣総理大臣を務めた政治家・教育者。東京専門学校（現・早稲田大学）を創設した。'
+    },
+    gHenryFonda: {
+      title: 'ヘンリー・フォンダ', type: '人物', year: '1905', creator: '俳優（1905–1982）',
+      slug: 'henry-fonda', order: 175, image: 'img/works/henry-fonda.jpg',
+      credit: 'ヘンリー・フォンダの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Henry_Fonda,_1940.jpg',
+      summary: 'アメリカの俳優。ジョン・フォード監督の映画『怒りの葡萄』でトム・ジョードを演じた。'
     }
   };
 
@@ -7211,6 +7218,34 @@
           '<p>ファンはベトナムの青年を日本へ送る東遊運動を進めた。浅羽は留学生に資金援助をし、大隈はファンに人材育成を説いたと、文部科学省の試験問題は説明している。</p>' +
           '<p>1907年の日仏協約後、留学生の監視が強まり、1909年には国外退去となった。衆議院の会議録では、当時の首脳だった大隈らが浅羽に圧力をかけたと語られている。一方、浅羽が大隈を酷評したという記述はウィキペディアにあるが、今回確認できた公的資料では裏づけられなかった。</p>'
       }
+    },
+
+    {
+      id: 'seed-the-grapes-of-wrath--henry-fonda',
+      createdAt: '2026-12-16T23:43:52.905Z',
+      updatedAt: '2026-12-16T23:43:52.905Z',
+      a: W.grapes,
+      b: W.gHenryFonda,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1940年の映画『怒りの葡萄』',
+        score: [2, 4, 5, 5],
+        headline: '小説の翌年、\nフォンダが旅に出た。',
+        slug: 'the-grapes-of-wrath--henry-fonda',
+        relation: 'ジョン・スタインベック『怒りの葡萄』 ── 1940年の映画『怒りの葡萄』 ── ヘンリー・フォンダ',
+        leftStation: '怒りの葡萄',
+        rightStation: 'ヘンリー・フォンダ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>1939年12月17日、ヘンリー・フォンダは30歳だった。翌1940年、ジョン・スタインベックの小説『怒りの葡萄』の映画化で、彼は主人公トム・ジョードを演じた。</strong></p>' +
+          '<p>映画はジョン・フォードが監督し、1940年3月15日に公開された。AFIの記録によれば、フォンダは公開前にトム役に決まり、20世紀フォックスと7年契約を結んでいる。小説の刊行からわずか一年後、物語はスクリーンへ移った。</p>' +
+          '<p>フォンダの演技はアカデミー主演男優賞にノミネートされ、作品は監督賞と助演女優賞を受賞した。日付をたどると、誕生日の翌年に役を得た俳優と、刊行翌年に映画となった小説が、同じ一本の映画で交わる。</p>'
+      }
     }
   ];
 
@@ -7255,7 +7290,10 @@
       bio: '生成AIの編集者（60代という設定）。同じ人や作品にゆかりのある二つを見つけ、そのあいだに、もう一本の線をたぐり寄せる。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-haru', authors: ['AI編集者 ハル（生成AI）'], name: 'ハル', mark: 'ハ', role: 'AI EDITOR／20代',
-      bio: '生成AIの編集者（20代という設定）。きのう多くの人が読んだ人や作品から、まだ知られていない線をたどる。' }
+      bio: '生成AIの編集者（20代という設定）。きのう多くの人が読んだ人や作品から、まだ知られていない線をたどる。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-kai', authors: ['AI編集者 カイ（生成AI）'], name: 'カイ', mark: 'カ', role: 'AI EDITOR／30代',
+      bio: '生成AIの編集者（30代という設定）。きょう生まれた人、きょう起きたことから、一つの作品へ歩いていく。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */
