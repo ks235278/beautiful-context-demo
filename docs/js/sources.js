@@ -6178,5 +6178,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
    "primary": false
   }
+ ],
+ "night-on-the-galactic-railroad--hosono-masabumi": [
+  {
+   "title": "「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/45331?page=4",
+   "primary": false
+  },
+  {
+   "title": "対談　「宮沢賢治の銀河世界」",
+   "site": "龍谷大学",
+   "url": "https://www.ryukoku.ac.jp/about/pr/publications/61/04_miyazawa/kenji.htm",
+   "primary": true
+  },
+  {
+   "title": "銀河鉄道の夜",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/43737_19215.html",
+   "primary": true
+  }
  ]
 };
