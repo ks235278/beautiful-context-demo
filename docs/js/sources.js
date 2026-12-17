@@ -6336,5 +6336,25 @@ window.BC_SOURCES = {
    "url": "https://time.com/5635298/once-upon-a-time-in-hollywood-true-story/",
    "primary": false
   }
+ ],
+ "thomas-mann--kita-morio": [
+  {
+   "title": "トーマス・マン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "北杜夫",
+   "site": "東北大学萩友会",
+   "url": "https://www.bureau.tohoku.ac.jp/alumni/hitogoroku/vol_023/index.html",
+   "primary": true
+  },
+  {
+   "title": "北杜夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%A4%AB",
+   "primary": false
+  }
  ]
 };

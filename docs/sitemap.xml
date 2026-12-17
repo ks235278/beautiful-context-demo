@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/thomas-mann--kita-morio/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/look-back--sharon-tate/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--takeda-tetsuya/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romain-rolland--victor-hugo/</loc><lastmod>2026-12-17</lastmod></url>
@@ -18,7 +19,7 @@
   <url><loc>https://beautifulcontext.com/c/asaba-sakitaro--okuma-shigenobu/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--shoplifters/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/barbusse-l-enfer--anatole-france/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/rabindranath-tagore--thomas-mann/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/rabindranath-tagore--thomas-mann/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/look-back--w-eugene-smith/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/apocalypse-now--lost-in-translation/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/affordance--bob-dylan/</loc><lastmod>2026-12-15</lastmod></url>
@@ -44,7 +45,7 @@
   <url><loc>https://beautifulcontext.com/c/heart-of-darkness--john-galsworthy/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/gyoza-sakaba-kachidoki--zhou-tokyo-diary/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--h-g-wells/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-wind-rises--thomas-mann/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-wind-rises--thomas-mann/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/johnny-depp--the-zero-theorem/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tengoku-book--harada-tomoyo/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rms-titanic--hosono-masabumi/</loc><lastmod>2026-12-17</lastmod></url>
@@ -99,7 +100,7 @@
   <url><loc>https://beautifulcontext.com/c/rabindranath-tagore--romain-rolland/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/w-b-yeats--george-bernard-shaw/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/george-bernard-shaw--john-galsworthy/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/thomas-mann--der-zauberberg/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/thomas-mann--der-zauberberg/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rudyard-kipling--pearl-s-buck/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--yakusho-koji/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--kudo-kankuro/</loc><lastmod>2026-12-09</lastmod></url>
@@ -235,6 +236,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/thomas-mann/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kita-morio/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/look-back/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sharon-tate/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-12-17</lastmod></url>
@@ -266,7 +269,6 @@
   <url><loc>https://beautifulcontext.com/w/barbusse-l-enfer/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/anatole-france/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rabindranath-tagore/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/thomas-mann/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/w-eugene-smith/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/apocalypse-now/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/lost-in-translation/</loc><lastmod>2026-12-15</lastmod></url>
@@ -427,9 +429,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

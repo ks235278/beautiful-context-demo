@@ -1308,6 +1308,13 @@
       credit: 'シャロン・テートの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sharon-Tate-1.png',
       summary: 'アメリカの女優。1960年代に映画やテレビで活動し、1969年にロサンゼルスで殺害された。'
+    },
+    gKitaMorio: {
+      title: '北杜夫', type: '人物', year: '1927', creator: '小説家・随筆家・精神科医（1927–2011）',
+      slug: 'kita-morio', order: 186, image: 'img/works/kita-morio.jpg',
+      credit: '北杜夫の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Morio-Kita-1.jpg',
+      summary: '小説家・随筆家であり、精神科医でもあった。『どくとるマンボウ航海記』や『楡家の人びと』などを著した。'
     }
   };
 
@@ -7649,6 +7656,34 @@
           '<p><strong>2021年の漫画『ルックバック』は、2019年の米映画を通じて、1969年ロサンゼルスのシャロン・テート殺害事件と結びつく。</strong></p>' +
           '<p>藤本タツキの漫画には、映画『ワンス・アポン・ア・タイム・イン・ハリウッド』のDVDパッケージらしきものが描かれる。批評家・天野龍太郎は、両作が暴力的な事件をフィクションの中で別の可能性へ導く点を論じている。</p>' +
           '<p>タランティーノ監督も、観客がテートの史実上の運命を知っていることが映画に切実さを与えると語った。映画はその歴史を背景に、テートを物語の人物として描く。漫画と映画が過去をなかったことにするのではなく、創作の中に異なる筋書きを置く。その接点に、実在した女優の名がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-thomas-mann--kita-morio',
+      createdAt: '2026-12-17T05:14:57.841Z',
+      updatedAt: '2026-12-17T05:14:57.841Z',
+      a: W.lMann,
+      b: W.gKitaMorio,
+      context: {
+        routeName: '小説から名前へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『トーニオ・クレーゲル』',
+        score: [4, 4, 4, 3],
+        headline: 'マンの小説が\n北の名になった',
+        slug: 'thomas-mann--kita-morio',
+        relation: 'トーマス・マン ── 『トーニオ・クレーゲル』 ── 北杜夫',
+        leftStation: 'トーマス・マン',
+        rightStation: '北杜夫',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>北杜夫のペンネーム「杜夫」は、学生時代から親しんだトーマス・マンの小説『トーニオ・クレーゲル』にちなむ。</strong></p>' +
+          '<p>北は旧制松本高校から東北大学へ進む時期にマンの作品を読み、作品中の名「トニオ」をもとに「杜二夫」と名づけようとした。漢字の印象を考えて「二」を外し、「杜夫」としたという。</p>' +
+          '<p>「北」は松本や仙台など北の地方で過ごしたことに由来する。マンの小説は北の愛読書にとどまらず、ペンネームの一部に形を変えて残った。『トーニオ・クレーゲル』の名が、日本の作家の署名へ渡ったのである。</p>'
       }
     }
   ];
