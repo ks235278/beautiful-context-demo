@@ -6760,5 +6760,31 @@ window.BC_SOURCES = {
    "url": "https://s-media.nyc.gov/agencies/lpc/lp/2679.pdf#page=8",
    "primary": true
   }
+ ],
+ "tama-cemetery--yamamoto-isoroku": [
+  {
+   "title": "東京都多磨霊園案内",
+   "site": "東京都公園協会",
+   "url": "https://www.tokyo-park.or.jp/reien/tama/assets/files/tama_map.pdf?date=20250901174729#page=2",
+   "primary": true
+  },
+  {
+   "title": "葬儀　葬儀ノ期日、斎場並埋葬地ノ件",
+   "site": "アジア歴史資料センター（国立公文書館）",
+   "url": "https://www.jacar.archives.go.jp/das/meta/A10110818900",
+   "primary": true
+  },
+  {
+   "title": "山本五十六",
+   "site": "国立国会図書館「近代日本人の肖像」",
+   "url": "https://www.ndl.go.jp/portrait/datas/344",
+   "primary": true
+  },
+  {
+   "title": "多磨霊園",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
+   "primary": false
+  }
  ]
 };

@@ -1404,6 +1404,13 @@
       credit: '作者 Alex Proimos from Sydney, Australia／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Cinematic_New_York_City_(6033969880).jpg',
       summary: 'ニューヨーク州を南北に走る通り。マンハッタンの劇場街を指す呼び名としても使われる。'
+    },
+    gYamamotoIsoroku: {
+      title: '山本五十六', type: '人物', year: '1884', creator: '海軍軍人（1884–1943）',
+      slug: 'yamamoto-isoroku', order: 200, image: 'img/works/yamamoto-isoroku.jpg',
+      credit: '山本五十六の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg',
+      summary: '新潟県長岡出身の海軍軍人。連合艦隊司令長官を務め、戦時中に元帥を追贈された。'
     }
   };
 
@@ -8305,6 +8312,34 @@
           '<p><strong>T・S・エリオットの猫の詩集は、ミュージカル『キャッツ』となり、ブロードウェイの舞台にも立った。</strong></p>' +
           '<p>エリオットは1939年、『キャッツ―ポッサムおじさんの猫とつき合う法』を刊行した。作曲家アンドルー・ロイド・ウェバーはこの詩集をもとにミュージカルを作り、1981年にロンドンで初演。ブロードウェイでは翌1982年に開幕した。</p>' +
           '<p>ブロードウェイはマンハッタンを南北に走る通りで、タイムズスクエア周辺の劇場街を指す言葉としても使われる。詩の言葉が音楽と舞台に移り、ニューヨークの劇場街に届いた。エリオットとブロードウェイを結ぶのは、猫たちの詩を舞台へ運んだ『キャッツ』である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tama-cemetery--yamamoto-isoroku',
+      createdAt: '2026-12-17T16:12:11.618Z',
+      updatedAt: '2026-12-17T16:12:11.618Z',
+      a: W.gTamaCemetery,
+      b: W.gYamamotoIsoroku,
+      context: {
+        routeName: '名誉霊域',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '7区特種1側2番',
+        score: [2, 3, 3, 2],
+        headline: '国葬の先にある墓所\n山本五十六、7区へ',
+        slug: 'tama-cemetery--yamamoto-isoroku',
+        relation: '多磨霊園 ── 7区特種1側2番 ── 山本五十六',
+        leftStation: '多磨霊園',
+        rightStation: '山本五十六',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>山本五十六の墓所は、多磨霊園の7区特種1側2番にある。</strong></p>' +
+          '<p>東京都公園協会の園内案内は、山本を「海軍元帥」と記し、墓所を7区特種1側2番と示す。多磨霊園は1923年に開設され、山本が亡くなった1943年には、すでにこの墓地があった。</p>' +
+          '<p>国立公文書館の葬儀関係文書には、1943年6月5日に日比谷公園で葬儀を行い、墓所を「東京市営多磨墓地」とする決定が記録されている。園内案内と公文書を合わせると、国葬の時点で埋葬地が定められ、現在もその墓所の位置が案内されていることがわかる。</p>'
       }
     }
   ];
