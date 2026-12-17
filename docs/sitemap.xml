@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/seiji-ozawa--haruki-murakami/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/harada-tomoyo--sanada-hiroyuki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--tom-cruise/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/heart-of-darkness--kong-skull-island-2017/</loc><lastmod>2026-12-17</lastmod></url>
@@ -248,6 +249,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/seiji-ozawa/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/haruki-murakami/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/harada-tomoyo/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sanada-hiroyuki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/war-of-the-worlds-2005/</loc><lastmod>2026-12-17</lastmod></url>
@@ -257,7 +260,6 @@
   <url><loc>https://beautifulcontext.com/w/hosono-haruomi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-sinking-of-the-titanic/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yellow-magic-orchestra/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/seiji-ozawa/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/johnny-depp/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/keith-richards/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/apocalypse-now/</loc><lastmod>2026-12-17</lastmod></url>
@@ -449,9 +451,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

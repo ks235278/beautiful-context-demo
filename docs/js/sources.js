@@ -6602,5 +6602,25 @@ window.BC_SOURCES = {
    "url": "https://www.bunka.go.jp/seisaku/geijutsubunka/eiga/eigaweek/pdf/93969101_06.pdf#page=32",
    "primary": true
   }
+ ],
+ "seiji-ozawa--haruki-murakami": [
+  {
+   "title": "『小澤征爾さんと、音楽について話をする』",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/353428/",
+   "primary": true
+  },
+  {
+   "title": "小澤征爾さんと、音楽について話をする｜作品紹介",
+   "site": "新潮社（村上春樹公式サイト）",
+   "url": "https://www.shinchosha.co.jp/harukimurakami/books/353428.html",
+   "primary": true
+  },
+  {
+   "title": "トピックスのとびら",
+   "site": "神奈川県立図書館",
+   "url": "https://www.klnet.pref.kanagawa.jp/publications/public-relations/topicsnotobira/2024/02/4c8c553a50927a709b25c2df47e9de85.pdf",
+   "primary": false
+  }
  ]
 };

@@ -1369,6 +1369,13 @@
       credit: '作者 Embassy of the United States in Japan／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroyuki_Sanada_20240220.jpg',
       summary: '子役を経て、アクション俳優として頭角を現した日本の俳優。映画『魔界転生』『里見八犬伝』などに出演。'
+    },
+    gHarukiMurakami: {
+      title: '村上春樹', type: '人物', year: '1949', creator: '小説家（1949–）',
+      slug: 'haruki-murakami', order: 195, image: 'img/works/haruki-murakami.jpg',
+      credit: '作者 Ministerio Cultura y Patrimonio from Quito, Ecuador／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Conversatorio_Haruki_Murakami_(12_de_12)_(45747009452)_(cropped).jpg',
+      summary: '京都市生まれの小説家。小説やエッセイのほか、翻訳も手がける。'
     }
   };
 
@@ -8074,6 +8081,34 @@
           '<p><strong>1982年、原田知世は真田広之の相手役を選ぶ『伊賀忍法帖』ヒロイン募集に応募し、特別賞を受けた。</strong></p>' +
           '<p>原田は後年、真田のファンで、映画の相手役募集を知って応募したと振り返っている。東映の創立70周年特別寄稿も、真田主演の『伊賀忍法帖』のヒロイン募集に原田が応募し、特別賞を受けた経緯を記す。</p>' +
           '<p>この募集は、原田にとって俳優として歩み出す入口となった。真田に会えるかもしれないという憧れから始まった一歩が、二人を同じ映画の企画の上に結びつけたのである.</p>'
+      }
+    },
+
+    {
+      id: 'seed-seiji-ozawa--haruki-murakami',
+      createdAt: '2026-12-17T12:48:33.093Z',
+      updatedAt: '2026-12-17T12:48:33.093Z',
+      a: W.gSeijiOzawa,
+      b: W.gHarukiMurakami,
+      context: {
+        routeName: '対話の響き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '一年に及ぶロング・インタビュー',
+        score: [3, 5, 4, 5],
+        headline: '指揮者の記憶を、\n小説家が書きとめた。',
+        slug: 'seiji-ozawa--haruki-murakami',
+        relation: '小澤征爾 ── 一年に及ぶロング・インタビュー ── 村上春樹',
+        leftStation: '小澤征爾',
+        rightStation: '村上春樹',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>小澤征爾の音楽人生を、村上春樹が一年に及ぶ対話で聞き取り、一冊の本に書きとめた。</strong></p>' +
+          '<p>『小澤征爾さんと、音楽について話をする』は、2011年に刊行された小澤と村上の共著である。東京、ハワイ、スイスで行われたインタビューでは、ベートーヴェンの協奏曲やカーネギー・ホールでの復活公演、次の世代の演奏家たちについて語り合った。</p>' +
+          '<p>村上は問いを重ね、その言葉を書き起こした。指揮台から鳴る音の話が、聞き手の手を経て本のページに移る。対話は第11回小林秀雄賞を受けた。二人を結ぶのは、音楽をめぐる話し声を、読める記録に変えた共同作業である。</p>'
       }
     }
   ];
