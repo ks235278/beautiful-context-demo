@@ -6734,5 +6734,31 @@ window.BC_SOURCES = {
    "url": "https://catalog.afi.com/Catalog/moviedetails/60825",
    "primary": false
   }
+ ],
+ "t-s-eliot--broadway-manhattan": [
+  {
+   "title": "Cats – Broadway Musical – Original",
+   "site": "Internet Broadway Database",
+   "url": "https://www.ibdb.com/broadway-production/cats-4186",
+   "primary": true
+  },
+  {
+   "title": "Cats",
+   "site": "Andrew Lloyd Webber Musicals",
+   "url": "https://www.andrewlloydwebber.com/show/cats",
+   "primary": true
+  },
+  {
+   "title": "Old possum's book of practical cats / T.S. Eliot.",
+   "site": "The Morgan Library & Museum",
+   "url": "https://www.themorgan.org/printed-books/160882",
+   "primary": true
+  },
+  {
+   "title": "History and Significance — 1 Wall Street Banking Room Interior Designation Report",
+   "site": "NYC Landmarks Preservation Commission",
+   "url": "https://s-media.nyc.gov/agencies/lpc/lp/2679.pdf#page=8",
+   "primary": true
+  }
  ]
 };

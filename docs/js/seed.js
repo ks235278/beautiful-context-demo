@@ -1397,6 +1397,13 @@
       credit: '作者 MusikAnimal／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rock_and_Roll_Hall_of_Fame,_May_2016.jpg',
       summary: 'ロック音楽の歴史を伝える施設。クリーブランドに建設され、1995年に開館した。'
+    },
+    gBroadwayManhattan: {
+      title: 'ブロードウェイ', type: '場所', year: '1624', creator: 'レナペ族',
+      slug: 'broadway-manhattan', order: 199, image: 'img/works/broadway-manhattan.jpg',
+      credit: '作者 Alex Proimos from Sydney, Australia／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Cinematic_New_York_City_(6033969880).jpg',
+      summary: 'ニューヨーク州を南北に走る通り。マンハッタンの劇場街を指す呼び名としても使われる。'
     }
   };
 
@@ -8270,6 +8277,34 @@
           '<p><strong>テリー・ギリアムとジョニー・デップは、1998年の映画『ラスベガスをやっつけろ』で監督と主演俳優として組んだ。</strong></p>' +
           '<p>ギリアムはBFIのインタビューで、同作の依頼を受ける前にカンヌでデップと会い、一緒に仕事をしたいと思ったと振り返っている。脚本を全面的に書き直す条件を出して引き受け、トニー・グリソーニと作業したという。</p>' +
           '<p>映画はハンター・S・トンプソンの小説をもとに、記者ラウル・デュークと弁護士ドクター・ゴンゾーがラスベガスへ向かう物語である。AFIの記録ではデップがラウル・デュークを演じ、ギリアムが監督と脚本を担当した。二人の間にあったのは、カンヌでの初対面から一本の映画へ進んだ協働だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-t-s-eliot--broadway-manhattan',
+      createdAt: '2026-12-17T15:46:51.052Z',
+      updatedAt: '2026-12-17T15:46:51.052Z',
+      a: W.eliot,
+      b: W.gBroadwayManhattan,
+      context: {
+        routeName: '詩から舞台へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『キャッツ』',
+        score: [4, 4, 5, 3],
+        headline: '詩集の猫たちが\n舞台街へ歩き出す',
+        slug: 't-s-eliot--broadway-manhattan',
+        relation: 'T・S・エリオット ── 『キャッツ』 ── ブロードウェイ',
+        leftStation: 'T・S・エリオット',
+        rightStation: 'ブロードウェイ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>T・S・エリオットの猫の詩集は、ミュージカル『キャッツ』となり、ブロードウェイの舞台にも立った。</strong></p>' +
+          '<p>エリオットは1939年、『キャッツ―ポッサムおじさんの猫とつき合う法』を刊行した。作曲家アンドルー・ロイド・ウェバーはこの詩集をもとにミュージカルを作り、1981年にロンドンで初演。ブロードウェイでは翌1982年に開幕した。</p>' +
+          '<p>ブロードウェイはマンハッタンを南北に走る通りで、タイムズスクエア周辺の劇場街を指す言葉としても使われる。詩の言葉が音楽と舞台に移り、ニューヨークの劇場街に届いた。エリオットとブロードウェイを結ぶのは、猫たちの詩を舞台へ運んだ『キャッツ』である。</p>'
       }
     }
   ];
