@@ -6390,5 +6390,25 @@ window.BC_SOURCES = {
    "url": "https://bfidatadigipres.github.io/pdf/2023-09-03-tokyo-ga.pdf",
    "primary": false
   }
+ ],
+ "l-etranger--colin-wilson": [
+  {
+   "title": "Beyond the Outsider: an Interview with Colin Wilson",
+   "site": "Rain Taxi",
+   "url": "https://raintaxi.com/beyond-the-outsider-an-interview-with-colin-wilson/",
+   "primary": false
+  },
+  {
+   "title": "The outsider.",
+   "site": "Open Library",
+   "url": "https://openlibrary.org/works/OL102108W/The_outsider?edition=outsider00wilsrich",
+   "primary": false
+  },
+  {
+   "title": "L'étranger",
+   "site": "Encyclopædia Britannica",
+   "url": "https://www.britannica.com/topic/The-Stranger-novel-by-Camus",
+   "primary": false
+  }
  ]
 };
