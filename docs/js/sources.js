@@ -6106,5 +6106,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%84%87%E9%A0%86%E4%B8%89%E9%83%8E",
    "primary": false
   }
+ ],
+ "blade-runner-2049--vladimir-nabokov": [
+  {
+   "title": "いま再びよみがえるカルト作！《前篇》",
+   "site": "考える人（新潮社）",
+   "url": "https://kangaeruhito.jp/interview/1458",
+   "primary": false
+  },
+  {
+   "title": "Pale Fire by Vladimir Nabokov",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/",
+   "primary": true
+  },
+  {
+   "title": "ウラジーミル・ナボコフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%A9%E3%82%B8%E3%83%BC%E3%83%9F%E3%83%AB%E3%83%BB%E3%83%8A%E3%83%9C%E3%82%B3%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "Vladimir Nabokov",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/",
+   "primary": true
+  }
  ]
 };

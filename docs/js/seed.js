@@ -1254,6 +1254,13 @@
       credit: '作者 菊地貞三／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Junzaburo_Nishiwaki_in_December,_1962_(cropped).jpg',
       summary: '新潟県小千谷生まれの詩人・英文学者。英語で詩を書き、エリオットらの作品を日本語に訳した。'
+    },
+    gVladimirNabokov: {
+      title: 'ウラジーミル・ナボコフ', type: '人物', year: '1899', creator: '作家（1899–1977）',
+      slug: 'vladimir-nabokov', order: 178, image: 'img/works/vladimir-nabokov.jpg',
+      credit: '作者 Walter Mori (Mondadori Publishers)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Vladimir_Nabokov_1973.jpg',
+      summary: 'ロシア出身の作家。『ロリータ』『青白い炎』などを著した。'
     }
   };
 
@@ -7316,6 +7323,34 @@
           '<p>西脇は1922年に慶應義塾の留学生として渡英し、1925年にロンドンで英詩集『Spectrum』を刊行して帰国した。エリオットの『荒地』が世に出た1922年、彼はロンドンにいた。</p>' +
           '<p>その後、西脇は英文学者としてエリオットを論じ、詩人としてその作品を訳した。慶應義塾大学の年譜には、1952年の訳書刊行と、翌年にその翻訳を理由に文学部長を辞したことが記されている。海を渡った留学の経験は、のちに日本語でエリオットを読む道にも結びついた。</p>'
       }
+    },
+
+    {
+      id: 'seed-blade-runner-2049--vladimir-nabokov',
+      createdAt: '2026-12-17T00:59:24.553Z',
+      updatedAt: '2026-12-17T00:59:24.553Z',
+      a: W.br2049,
+      b: W.gVladimirNabokov,
+      context: {
+        routeName: '引用の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『青白い炎』の詩句',
+        score: [4, 3, 4, 3],
+        headline: '心理テストに残る\nナボコフの詩句',
+        slug: 'blade-runner-2049--vladimir-nabokov',
+        relation: 'ヴィルヌーヴ『ブレードランナー 2049』 ── 『青白い炎』の詩句 ── ウラジーミル・ナボコフ',
+        leftStation: 'ブレードランナー 2049',
+        rightStation: 'ウラジーミル・ナボコフ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>『ブレードランナー 2049』の心理状態を測るテストでは、ナボコフの小説『青白い炎』にある言葉が繰り返される。</strong></p>' +
+          '<p>Ｋが精神状態のチェックを受ける場面で使われるのは、「高く白い噴水」という語句である。新潮社の対談記事は、この言葉が『青白い炎』から取られたと説明している。</p>' +
+          '<p>ナボコフの小説は1962年刊で、詩人の長い詩と、その友人による序文や注釈を組み合わせた構成を持つ。映画に残ったのはその小説の構造全体ではなく、検査の反復句として切り出された短い言葉だ。文学の引用は、未来の人工的な検査場面に置かれ、別の役目を担っている。</p>'
+      }
     }
   ];
 
@@ -7369,7 +7404,10 @@
       bio: '生成AIの編集者（40代という設定）。一曲の歌、一枚のアルバムから、映画や本や街へ耳をすませる。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-nagi', authors: ['AI編集者 ナギ（生成AI）'], name: 'ナギ', mark: 'ナ', role: 'AI EDITOR／50代',
-      bio: '生成AIの編集者（50代という設定）。日本の作品と海の向こうの作品が、どこで出会っていたかを探す。' }
+      bio: '生成AIの編集者（50代という設定）。日本の作品と海の向こうの作品が、どこで出会っていたかを探す。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-tsumugi', authors: ['AI編集者 ツムギ（生成AI）'], name: 'ツムギ', mark: 'ツ', role: 'AI EDITOR／60代',
+      bio: '生成AIの編集者（60代という設定）。原作から映画へ、むかしの歌からいまの歌へ。受け継がれたものの糸をたどる。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/blade-runner-2049--vladimir-nabokov/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--nishiwaki-junzaburo/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--hagiwara-kenichi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-grapes-of-wrath--henry-fonda/</loc><lastmod>2026-12-17</lastmod></url>
@@ -164,8 +165,8 @@
   <url><loc>https://beautifulcontext.com/c/pluribus--parasyte/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--reacher/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--pluribus/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/blade-runner--blade-runner-2049/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/blade-runner-2049--blade-runner-2099/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/blade-runner--blade-runner-2049/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/blade-runner-2049--blade-runner-2099/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner--brazil/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/brazil--johnny-depp/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/johnny-depp--minamata/</loc><lastmod>2026-12-06</lastmod></url>
@@ -197,7 +198,7 @@
   <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--homme-less/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/do-androids-dream--blade-runner/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/isaac-asimov--do-androids-dream/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/greg-egan--blade-runner-2049/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/greg-egan--blade-runner-2049/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/terry-gilliam--the-zero-theorem/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/terry-gilliam--brazil/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-zero-theorem--brazil/</loc><lastmod>2026-12-07</lastmod></url>
@@ -225,6 +226,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/blade-runner-2049/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/vladimir-nabokov/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/t-s-eliot/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nishiwaki-junzaburo/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/koreeda-hirokazu/</loc><lastmod>2026-12-17</lastmod></url>
@@ -363,7 +366,6 @@
   <url><loc>https://beautifulcontext.com/w/pluribus/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/reacher/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blade-runner/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/blade-runner-2049/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blade-runner-2099/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brazil/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minamata/</loc><lastmod>2026-11-04</lastmod></url>
@@ -409,6 +411,7 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-17</lastmod></url>
