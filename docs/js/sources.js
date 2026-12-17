@@ -6622,5 +6622,37 @@ window.BC_SOURCES = {
    "url": "https://www.klnet.pref.kanagawa.jp/publications/public-relations/topicsnotobira/2024/02/4c8c553a50927a709b25c2df47e9de85.pdf",
    "primary": false
   }
+ ],
+ "akira-kurosawas-dreams--martin-scorsese": [
+  {
+   "title": "3437",
+   "site": "龍谷大学 黒澤明デジタルアーカイブ",
+   "url": "https://www.ss.i.ryukoku.ac.jp/ka/asset/03437.html",
+   "primary": true
+  },
+  {
+   "title": "夢",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=2141",
+   "primary": true
+  },
+  {
+   "title": "Vincent Scorsese",
+   "site": "EL PAÍS",
+   "url": "https://elpais.com/diario/1990/05/11/cultura/642376802_850215.html",
+   "primary": false
+  },
+  {
+   "title": "Martin SCORSESE",
+   "site": "カンヌ国際映画祭",
+   "url": "https://www.festival-cannes.com/en/p/martin-scorsese/",
+   "primary": true
+  },
+  {
+   "title": "Akira Kurosawa’s Dreams",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/28700",
+   "primary": false
+  }
  ]
 };

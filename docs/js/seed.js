@@ -1376,6 +1376,13 @@
       credit: '作者 Ministerio Cultura y Patrimonio from Quito, Ecuador／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Conversatorio_Haruki_Murakami_(12_de_12)_(45747009452)_(cropped).jpg',
       summary: '京都市生まれの小説家。小説やエッセイのほか、翻訳も手がける。'
+    },
+    gMartinScorsese: {
+      title: 'マーティン・スコセッシ', type: '人物', year: '1942', creator: '映画製作者（1942–）',
+      slug: 'martin-scorsese', order: 196, image: 'img/works/martin-scorsese.jpg',
+      credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Martin_Scorsese-68754.jpg',
+      summary: 'アメリカの映画製作者。黒澤明監督の『夢』では、ゴッホ役で出演した。'
     }
   };
 
@@ -8109,6 +8116,34 @@
           '<p><strong>小澤征爾の音楽人生を、村上春樹が一年に及ぶ対話で聞き取り、一冊の本に書きとめた。</strong></p>' +
           '<p>『小澤征爾さんと、音楽について話をする』は、2011年に刊行された小澤と村上の共著である。東京、ハワイ、スイスで行われたインタビューでは、ベートーヴェンの協奏曲やカーネギー・ホールでの復活公演、次の世代の演奏家たちについて語り合った。</p>' +
           '<p>村上は問いを重ね、その言葉を書き起こした。指揮台から鳴る音の話が、聞き手の手を経て本のページに移る。対話は第11回小林秀雄賞を受けた。二人を結ぶのは、音楽をめぐる話し声を、読める記録に変えた共同作業である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-kurosawas-dreams--martin-scorsese',
+      createdAt: '2026-12-17T13:13:54.917Z',
+      updatedAt: '2026-12-17T13:13:54.917Z',
+      a: W.xYume,
+      b: W.gMartinScorsese,
+      context: {
+        routeName: '海を越えた出演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『夢』のゴッホ役',
+        score: [3, 4, 4, 3],
+        headline: '北海道の麦畑で、\n監督はゴッホになった。',
+        slug: 'akira-kurosawas-dreams--martin-scorsese',
+        relation: '黒澤明『夢』 ── 『夢』のゴッホ役 ── マーティン・スコセッシ',
+        leftStation: '黒澤明『夢』',
+        rightStation: 'マーティン・スコセッシ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1990年、北海道女満別。アメリカの映画監督マーティン・スコセッシは、黒澤明の『夢』でゴッホを演じた。</strong></p>' +
+          '<p>スコセッシは撮影を監督する側から、黒澤の演出を受ける側へ移った。撮影後のインタビューで、黒澤からゴッホ役の依頼を手紙で受け、すぐに日本へ向かったと語っている。</p>' +
+          '<p>国立映画アーカイブの記録では、本作の演出補佐は本多猪四郎、出演者にはスコセッシの名が並ぶ。北海道の麦畑で撮られた「鴉」の場面に、海を越えて来た映画監督が立つ。『夢』は、黒澤とスコセッシが同じ映画の現場で交わった記録でもある。</p>'
       }
     }
   ];
