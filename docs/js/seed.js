@@ -1341,6 +1341,13 @@
       credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(63_of_125)_(Keith_Richards).jpg',
       summary: 'ローリング・ストーンズのギタリスト。俳優ジョニー・デップとは、息子の友人として知り合った。'
+    },
+    gSeijiOzawa: {
+      title: '小澤征爾', type: '人物', year: '1935', creator: '指揮者（1935–2024）',
+      slug: 'seiji-ozawa', order: 191, image: 'img/works/seiji-ozawa.jpg',
+      credit: '作者 文化庁／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Seiji_Ozawa_-_a_candidate_for_membership_of_the_Japan_Art_Academy.png',
+      summary: '日本の指揮者。ボストン交響楽団の音楽監督を長く務め、世界各地のオーケストラを指揮した。'
     }
   };
 
@@ -7906,6 +7913,34 @@
           '<p><strong>ジョニー・デップは『パイレーツ・オブ・カリビアン』のジャック・スパロウを、キース・リチャーズを手がかりに作った。やがてリチャーズ自身も、映画に海賊として現れる。</strong></p>' +
           '<p>リチャーズによれば、デップは撮影前に電話をかけ、「あなたをまねた」と先に打ち明けた。二人はリチャーズの息子マーロンの友人を通じて知り合い、デップはギターを集め、弾く人でもあったという。</p>' +
           '<p>2007年の第三作でリチャーズが演じたのは、ジャックの父キャプテン・ティーグである。第四作にも同じ役で戻り、デップは彼が「重要な着想の一つ」だったと説明した。ロックのギターから借りた揺れる身ぶりが、映画の海賊の姿になり、本人までその世界に乗り込んだのだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yellow-magic-orchestra--seiji-ozawa',
+      createdAt: '2026-12-17T09:28:17.166Z',
+      updatedAt: '2026-12-17T09:28:17.166Z',
+      a: W.lYmo,
+      b: W.gSeijiOzawa,
+      context: {
+        routeName: '髪型の着想',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '北京のオーケストラ',
+        score: [4, 4, 4, 3],
+        headline: '小澤征爾の指揮姿が\nYMOの髪型の種に',
+        slug: 'yellow-magic-orchestra--seiji-ozawa',
+        relation: 'イエロー・マジック・オーケストラ ── 北京のオーケストラ ── 小澤征爾',
+        leftStation: 'YMO',
+        rightStation: '小澤征爾',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>小澤征爾が北京のオーケストラを指揮するテレビ番組を見たことが、YMOの「テクノカット」の着想につながった。</strong></p>' +
+          '<p>細野晴臣によれば、メンバー三人でテレビを見ていたとき、小澤が北京中央楽団を指揮する番組が流れていた。演奏家たちの短く刈り込んだ髪型と、生き生きと演奏する姿が細野の印象に残ったという。</p>' +
+          '<p>その後、細野は美容師の本多三記夫に中国風のイメージを伝え、髪型を整えてもらった。高橋幸宏と坂本龍一も同じ髪型にし、やがて「テクノカット」と呼ばれるスタイルとして広がった。小澤の指揮そのものを模したのではなく、テレビに映った楽団の姿が、YMOの視覚的なイメージへと受け継がれたのである。</p>'
       }
     }
   ];

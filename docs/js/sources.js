@@ -6496,5 +6496,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA",
    "primary": false
   }
+ ],
+ "yellow-magic-orchestra--seiji-ozawa": [
+  {
+   "title": "細野ゼミ 10コマ目（中編）細野晴臣とテクノ",
+   "site": "ぴあ音楽",
+   "url": "https://lp.p.pia.jp/article/news/245753/index.html",
+   "primary": true
+  },
+  {
+   "title": "現代中国研究論集（該当章）",
+   "site": "現代中国研究",
+   "url": "https://spc.jst.go.jp/cad/literatures/download/15064#page=15",
+   "primary": false
+  },
+  {
+   "title": "Seiji Ozawa, Conductor",
+   "site": "セイジ・オザワ松本フェスティバル",
+   "url": "https://www.ozawa-festival.com/archive/en/about/seijiozawa.html",
+   "primary": true
+  },
+  {
+   "title": "音楽のいずみ 最終回",
+   "site": "全国大学生活協同組合連合会",
+   "url": "https://www.univcoop.or.jp/fresh/book/izumi/news/news_detail_733.html",
+   "primary": false
+  }
  ]
 };
