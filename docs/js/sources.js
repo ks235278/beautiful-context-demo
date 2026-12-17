@@ -6080,5 +6080,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8E%9F%E5%81%A5%E4%B8%80",
    "primary": false
   }
+ ],
+ "t-s-eliot--nishiwaki-junzaburo": [
+  {
+   "title": "西脇順三郎年譜",
+   "site": "慶應義塾大学学術情報リポジトリ",
+   "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00072643-00140001-0126.pdf?file_id=73440#page=2",
+   "primary": true
+  },
+  {
+   "title": "T・S・エリオット",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/T%E3%83%BBS%E3%83%BB%E3%82%A8%E3%83%AA%E3%82%AA%E3%83%83%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "ウェブでしか読めない西脇順三郎｜回想の西脇順三郎",
+   "site": "慶應義塾大学出版会",
+   "url": "https://www.keio-up.co.jp/kup/webonly/art/kaisou/vol1.html",
+   "primary": true
+  },
+  {
+   "title": "西脇順三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%84%87%E9%A0%86%E4%B8%89%E9%83%8E",
+   "primary": false
+  }
  ]
 };

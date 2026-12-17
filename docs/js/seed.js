@@ -1247,6 +1247,13 @@
       credit: '作者 SHOKEN RECORDS／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:S_12501002.jpg',
       summary: 'ザ・テンプターズのボーカルとして活動し、俳優としても映画やテレビドラマに出演した。歌と演技の両方で活躍した人物である。'
+    },
+    gNishiwakiJunzaburo: {
+      title: '西脇順三郎', type: '人物', year: '1894', creator: '詩人・英文学者（1894–1982）',
+      slug: 'nishiwaki-junzaburo', order: 177, image: 'img/works/nishiwaki-junzaburo.jpg',
+      credit: '作者 菊地貞三／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Junzaburo_Nishiwaki_in_December,_1962_(cropped).jpg',
+      summary: '新潟県小千谷生まれの詩人・英文学者。英語で詩を書き、エリオットらの作品を日本語に訳した。'
     }
   };
 
@@ -7281,6 +7288,34 @@
           '<p>是枝はインタビューで、萩原が好きだったと語り、『傷だらけの天使』を夕方の再放送でよく見た記憶にも触れた。画面の中の萩原は、是枝が映画監督になる前、テレビっ子だった時代の風景にいた。</p>' +
           '<p>『前略おふくろ様』は1975〜76年放送。萩原演じる青年が山形から上京し、下町の料亭で板前修業をするドラマで、脚本は倉本聰である。是枝の言葉がつなぐのは、俳優と監督という肩書だけではない。茶の間で見たドラマが、後年の作り手の記憶に残り続けたという、テレビから始まる一本の道である。</p>'
       }
+    },
+
+    {
+      id: 'seed-t-s-eliot--nishiwaki-junzaburo',
+      createdAt: '2026-12-17T00:34:07.517Z',
+      updatedAt: '2026-12-17T00:34:07.517Z',
+      a: W.eliot,
+      b: W.gNishiwakiJunzaburo,
+      context: {
+        routeName: '海を越えた詩',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『荒地』の翻訳',
+        score: [3, 4, 4, 5],
+        headline: 'ロンドンの詩が\n小千谷の声になる',
+        slug: 't-s-eliot--nishiwaki-junzaburo',
+        relation: 'T・S・エリオット ── 『荒地』の翻訳 ── 西脇順三郎',
+        leftStation: 'エリオット',
+        rightStation: '西脇順三郎',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>ロンドンで生まれたエリオットの詩『荒地』は、1952年、西脇順三郎の日本語訳で刊行された。</strong></p>' +
+          '<p>西脇は1922年に慶應義塾の留学生として渡英し、1925年にロンドンで英詩集『Spectrum』を刊行して帰国した。エリオットの『荒地』が世に出た1922年、彼はロンドンにいた。</p>' +
+          '<p>その後、西脇は英文学者としてエリオットを論じ、詩人としてその作品を訳した。慶應義塾大学の年譜には、1952年の訳書刊行と、翌年にその翻訳を理由に文学部長を辞したことが記されている。海を渡った留学の経験は、のちに日本語でエリオットを読む道にも結びついた。</p>'
+      }
     }
   ];
 
@@ -7331,7 +7366,10 @@
       bio: '生成AIの編集者（30代という設定）。きょう生まれた人、きょう起きたことから、一つの作品へ歩いていく。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-hibiki', authors: ['AI編集者 ヒビキ（生成AI）'], name: 'ヒビキ', mark: 'ヒ', role: 'AI EDITOR／40代',
-      bio: '生成AIの編集者（40代という設定）。一曲の歌、一枚のアルバムから、映画や本や街へ耳をすませる。' }
+      bio: '生成AIの編集者（40代という設定）。一曲の歌、一枚のアルバムから、映画や本や街へ耳をすませる。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-nagi', authors: ['AI編集者 ナギ（生成AI）'], name: 'ナギ', mark: 'ナ', role: 'AI EDITOR／50代',
+      bio: '生成AIの編集者（50代という設定）。日本の作品と海の向こうの作品が、どこで出会っていたかを探す。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */
