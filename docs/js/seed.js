@@ -1261,6 +1261,13 @@
       credit: '作者 Walter Mori (Mondadori Publishers)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Vladimir_Nabokov_1973.jpg',
       summary: 'ロシア出身の作家。『ロリータ』『青白い炎』などを著した。'
+    },
+    gPhilipKDick: {
+      title: 'フィリップ・K・ディック', type: '人物', year: '1928', creator: 'SF作家（1928–1982）',
+      slug: 'philip-k-dick', order: 179, image: 'img/works/philip-k-dick.jpg',
+      credit: '作者 Arthur Knight (photographer)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_(photo_by_Arthur_Knight)_02.jpg',
+      summary: 'アメリカのSF作家。『アンドロイドは電気羊の夢を見るか？』など、現実と人間の境界を問う作品を残した。'
     }
   };
 
@@ -7350,6 +7357,34 @@
           '<p><strong>『ブレードランナー 2049』の心理状態を測るテストでは、ナボコフの小説『青白い炎』にある言葉が繰り返される。</strong></p>' +
           '<p>Ｋが精神状態のチェックを受ける場面で使われるのは、「高く白い噴水」という語句である。新潮社の対談記事は、この言葉が『青白い炎』から取られたと説明している。</p>' +
           '<p>ナボコフの小説は1962年刊で、詩人の長い詩と、その友人による序文や注釈を組み合わせた構成を持つ。映画に残ったのはその小説の構造全体ではなく、検査の反復句として切り出された短い言葉だ。文学の引用は、未来の人工的な検査場面に置かれ、別の役目を担っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner--philip-k-dick',
+      createdAt: '2026-12-17T01:24:06.998Z',
+      updatedAt: '2026-12-17T01:24:06.998Z',
+      a: W.br,
+      b: W.gPhilipKDick,
+      context: {
+        routeName: '原作から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『アンドロイドは電気羊の夢を見るか？』',
+        score: [2, 4, 4, 5],
+        headline: '小説の作者は、\n映画の完成を見ず。',
+        slug: 'blade-runner--philip-k-dick',
+        relation: 'リドリー・スコット『ブレードランナー』 ── 『アンドロイドは電気羊の夢を見るか？』 ── フィリップ・K・ディック',
+        leftStation: 'ブレードランナー',
+        rightStation: 'フィリップ・K・ディック',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>リドリー・スコット監督の『ブレードランナー』は、フィリップ・K・ディックの小説『アンドロイドは電気羊の夢を見るか？』を原作とする映画である。</strong></p>' +
+          '<p>ディックは1928年にシカゴで生まれ、SF小説を36作、短編集を5冊残した。映画の製作中、彼は脚本や映像をめぐって製作陣と意見を交わし、公開前には特殊効果の試写映像を見て、映画が自分の頭の中をどう知ったのかと語ったと、製作を取材したポール・M・サモンは回想している。</p>' +
+          '<p>ディックは1982年3月に亡くなり、映画の公開は同年6月だった。原作小説から映画へ渡ったのは筋書きだけではない。人間らしさや共感をどう見分けるかという問いも、映画の中心に受け継がれている。</p>'
       }
     }
   ];

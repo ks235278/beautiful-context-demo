@@ -6132,5 +6132,31 @@ window.BC_SOURCES = {
    "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/",
    "primary": true
   }
+ ],
+ "blade-runner--philip-k-dick": [
+  {
+   "title": "Blade Runner",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/68260-Blade-Runner",
+   "primary": true
+  },
+  {
+   "title": "Biography",
+   "site": "Philip K. Dick Official Site",
+   "url": "https://philipdick.com/biography/",
+   "primary": true
+  },
+  {
+   "title": "Philip Dick wasn't crazy about his novel being adapted into 'Blade Runner'",
+   "site": "LAist",
+   "url": "https://laist.com/shows/the-frame/philip-dick-wasnt-crazy-about-his-novel-being-adapted-into-blade-runner",
+   "primary": false
+  },
+  {
+   "title": "File:Philip K Dick in early 1960s Arthur Knight (3x4 cropped).jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_Arthur_Knight_(3x4_cropped).jpg",
+   "primary": true
+  }
  ]
 };
