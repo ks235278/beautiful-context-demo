@@ -1320,6 +1320,13 @@
       title: '鎌倉', type: '場所', year: '1985', creator: 'ヴィム・ヴェンダース',
       slug: 'kamakura', order: 187, image: '',
       summary: '神奈川県南部にある歴史的な町。北鎌倉の円覚寺には小津安二郎の墓があり、映画人が訪ねる場所としても知られる。'
+    },
+    gMinistryOfEducationCultureSportsScienceAndTechnology: {
+      title: '文部科学省', type: '場所', year: '1932', creator: '日本の行政機関',
+      slug: 'ministry-of-education-culture-sports-science-and-technology', order: 188, image: 'img/works/ministry-of-education-culture-sports-science-and-technology.jpg',
+      credit: '作者 Rs1421／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kasumigaseki-Common-Gate-01.jpg',
+      summary: '教育、学術、スポーツ、文化、科学技術の振興などを所管する日本の行政機関。映画などの映像作品を教育的観点から審査し、選定する制度も担う。'
     }
   };
 
@@ -7801,6 +7808,34 @@
           '<p><strong>1912年4月のタイタニック号沈没を、細野正文は救助船上で手記に記し、ギャビン・ブライヤーズは音楽として描いた。</strong></p>' +
           '<p>鉄道事業の研究を終えた細野は、帰国途上の1912年4月、サウサンプトンからニューヨークへ向かうタイタニック号に二等船客として乗り、遭難した。救助されたカルパチア号の船内で、船に備え付けの便箋に氷山衝突後の混乱や沈没の様子を書き残した。</p>' +
           '<p>1969年、英国の作曲家ブライヤーズはこの事故を題材に『タイタニック号の沈没』の草稿を書いた。船上楽団が沈没の最後まで賛美歌を演奏したという報告を出発点にし、後の録音には生存者のインタビュー断片も取り入れた。手記と曲は、同じ災害を記録する異なる方法である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kono-sekai-no-katasumi-ni--ministry-of-education-culture-sports-science-and-technology',
+      createdAt: '2026-12-17T07:23:10.724Z',
+      updatedAt: '2026-12-17T07:23:10.724Z',
+      a: W.konosekai,
+      b: W.gMinistryOfEducationCultureSportsScienceAndTechnology,
+      context: {
+        routeName: '映画の公的選定',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '文部科学省選定',
+        score: [3, 3, 3, 2],
+        headline: '戦時の日々描く映画\n文科省が映画を選定',
+        slug: 'kono-sekai-no-katasumi-ni--ministry-of-education-culture-sports-science-and-technology',
+        relation: '『この世界の片隅に』 ── 文部科学省選定 ── 文部科学省',
+        leftStation: 'この世界の片隅に',
+        rightStation: '文部科学省',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>『この世界の片隅に』は、文部科学省から少年・青年・成人・家庭向きの選定を受けた映画だ。</strong></p>' +
+          '<p>同省の教育映像等審査制度は、映画などの映像作品から、教育上価値が高く、学校教育や社会教育で広く使うのが適当と認めた作品を選ぶ仕組みである。選定は、映画を「学校で上映すべき」と一律に命じるものではなく、対象別に審査される。</p>' +
+          '<p>戦時下の呉で暮らす人々を描いた本作は、文化庁メディア芸術祭の紹介によれば、文献や地図、現地調査、当時を知る人への聞き取りを重ねて街並みを再現した。映画の物語と考証を、教育向け作品の審査制度が公的に評価した接点がある。</p>'
       }
     }
   ];

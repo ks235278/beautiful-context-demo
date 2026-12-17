@@ -6430,5 +6430,31 @@ window.BC_SOURCES = {
    "url": "https://forma.org.uk/projects/the-sinking-of-the-titanic",
    "primary": false
   }
+ ],
+ "kono-sekai-no-katasumi-ni--ministry-of-education-culture-sports-science-and-technology": [
+  {
+   "title": "この世界の片隅に (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E7%89%87%E9%9A%85%E3%81%AB_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "教育映像等審査制度",
+   "site": "文部科学省",
+   "url": "https://www.mext.go.jp/a_menu/shougai/movie/main9_a1.htm",
+   "primary": true
+  },
+  {
+   "title": "この世界の片隅に",
+   "site": "文化庁メディア芸術祭",
+   "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/in-this-corner-of-the-world/index.html",
+   "primary": true
+  },
+  {
+   "title": "文部科学省",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E9%83%A8%E7%A7%91%E5%AD%A6%E7%9C%81",
+   "primary": false
+  }
  ]
 };
