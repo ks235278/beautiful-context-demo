@@ -1390,6 +1390,13 @@
       credit: 'ジャンヌ・ダルクの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg',
       summary: '15世紀のフランスで活動した女性軍人。ジャンヌをめぐる裁判記録は、後世の芸術家が彼女を描く際の重要な資料となった。'
+    },
+    gRockAndRollHallOfFame: {
+      title: 'ロックの殿堂', type: '場所', year: '1983', creator: 'ロックの殿堂財団',
+      slug: 'rock-and-roll-hall-of-fame', order: 198, image: 'img/works/rock-and-roll-hall-of-fame.jpg',
+      credit: '作者 MusikAnimal／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rock_and_Roll_Hall_of_Fame,_May_2016.jpg',
+      summary: 'ロック音楽の歴史を伝える施設。クリーブランドに建設され、1995年に開館した。'
     }
   };
 
@@ -8179,6 +8186,34 @@
           '<p><strong>ショーはジャンヌ・ダルクの裁判記録をもとに、戯曲『聖女ジョウン』を作った。</strong></p>' +
           '<p>彼が参照したのは、1431年の裁判と1456年の名誉回復に関する記録を収めた資料の英訳だった。戯曲の裁判場面には、ジャンヌの応答がほぼそのまま取り入れられている。</p>' +
           '<p>ショーが変えたのは、記録を舞台に移す方法と、ジャンヌを囲む人々の見え方である。彼は彼女を単純な英雄として描くのでなく、裁判官たちにも職務や責任があったという視点を加えた。『聖女ジョウン』は1923年に初演され、ショーは1925年のノーベル文学賞を受けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-david-bowie--rock-and-roll-hall-of-fame',
+      createdAt: '2026-12-17T14:29:36.561Z',
+      updatedAt: '2026-12-17T14:29:36.561Z',
+      a: W.bowie,
+      b: W.gRockAndRollHallOfFame,
+      context: {
+        routeName: 'WMMSから殿堂へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'クリーブランドのWMMS',
+        score: [4, 4, 4, 4],
+        headline: 'WMMSが鳴らした街、\nボウイを殿堂へ送る。',
+        slug: 'david-bowie--rock-and-roll-hall-of-fame',
+        relation: 'デヴィッド・ボウイ ── クリーブランドのWMMS ── ロックの殿堂',
+        leftStation: 'デヴィッド・ボウイ',
+        rightStation: 'ロックの殿堂',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>クリーブランドのラジオ局WMMSが米国での初公演を後押ししたボウイは、同じ街に建つロックの殿堂に1996年に選ばれた。</strong></p>' +
+          '<p>1972年9月、ボウイはクリーブランドのミュージック・ホールで米国初公演を行った。国立公園局の歴史登録資料によれば、WMMSは地元でのレコード売上を背景に公演を主催し、ツアー終盤にも追加公演を開いた。</p>' +
+          '<p>ロックの殿堂財団が物理的な施設の候補地を選んだのは1985年で、クリーブランドが公的支援と市民の後押しを得て選ばれた。殿堂は1995年に開館し、ボウイは翌年に殿堂入りする。街のラジオが最初の米国公演を迎えた場所と、後年その名を刻む場所を結んでいる。</p>'
       }
     }
   ];

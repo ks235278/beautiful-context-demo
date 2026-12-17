@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/david-bowie--rock-and-roll-hall-of-fame/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/george-bernard-shaw--jeanne-darc/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawas-dreams--martin-scorsese/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/seiji-ozawa--haruki-murakami/</loc><lastmod>2026-12-17</lastmod></url>
@@ -230,8 +231,8 @@
   <url><loc>https://beautifulcontext.com/c/foundation--isaac-asimov/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/foundation--pluribus/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/youssou-ndour--peter-gabriel/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/peter-gabriel--david-bowie/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/david-bowie--merry-christmas-mr-lawrence/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/peter-gabriel--david-bowie/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/david-bowie--merry-christmas-mr-lawrence/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--the-seed-and-the-sower/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--minamata/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/minakata-kumagusu--minakata-mandala/</loc><lastmod>2026-12-12</lastmod></url>
@@ -251,6 +252,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/david-bowie/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/rock-and-roll-hall-of-fame/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-bernard-shaw/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jeanne-darc/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-kurosawas-dreams/</loc><lastmod>2026-12-17</lastmod></url>
@@ -436,7 +439,6 @@
   <url><loc>https://beautifulcontext.com/w/foundation/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/youssou-ndour/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-gabriel/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/david-bowie/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-seed-and-the-sower/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minakata-mandala/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/james-j-gibson/</loc><lastmod>2026-12-15</lastmod></url>
@@ -450,9 +452,9 @@
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>

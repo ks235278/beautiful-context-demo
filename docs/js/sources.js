@@ -6668,5 +6668,31 @@ window.BC_SOURCES = {
    "url": "https://officiallondontheatre.com/news/26-march-1924-thorndike-is-first-saint-joan-98446/",
    "primary": false
   }
+ ],
+ "david-bowie--rock-and-roll-hall-of-fame": [
+  {
+   "title": "WHK Studio One（National Register of Historic Places 登録資料）",
+   "site": "米国国立公園局",
+   "url": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004561.pdf#page=15",
+   "primary": true
+  },
+  {
+   "title": "About",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/about/",
+   "primary": true
+  },
+  {
+   "title": "David Bowie",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/david-bowie/",
+   "primary": true
+  },
+  {
+   "title": "Greatest Cleveland concerts: No. 3 — David Bowie's debut",
+   "site": "Axios Cleveland",
+   "url": "https://www.axios.com/local/cleveland/2023/10/23/david-bowie-debut-america",
+   "primary": false
+  }
  ]
 };
