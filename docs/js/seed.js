@@ -1348,6 +1348,13 @@
       credit: '作者 文化庁／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Seiji_Ozawa_-_a_candidate_for_membership_of_the_Japan_Art_Academy.png',
       summary: '日本の指揮者。ボストン交響楽団の音楽監督を長く務め、世界各地のオーケストラを指揮した。'
+    },
+    gKongSkullIsland2017: {
+      title: '『キングコング:髑髏島の巨神』', type: '映画', year: '2017', creator: 'ジョーダン・ヴォート＝ロバーツ',
+      slug: 'kong-skull-island-2017', order: 192, image: 'img/works/kong-skull-island-2017.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kong-_Skull_Island_Japan_Premiere_Red_Carpet-_Tom_Hiddleston,_Brie_Larson_%26_Samuel_L._Jackson_(37024493990).jpg',
+      summary: '1970年代、調査隊が太平洋の未踏の島へ向かう。島で巨大生物キングコングと遭遇する冒険映画。'
     }
   };
 
@@ -7969,6 +7976,34 @@
           '<p><strong>細野晴臣は、ギャビン・ブライヤーズの《タイタニック号の沈没》1994年版CDの日本盤ライナーノーツで、祖父・細野正文に関する質疑に答えている。</strong></p>' +
           '<p>細野正文は、タイタニック号に乗船して生還した日本人である。細野晴臣はその孫として、祖父の経験と作品を結ぶ場所に言葉を寄せた。</p>' +
           '<p>ブライヤーズによれば、この曲は1969年に構想され、沈没の最終局面で船上の楽団が賛美歌を演奏したという報告を出発点の一つとした。1994年版CDの日本盤ライナーノーツは、沈没を音にした作品と、その出来事を家族の歴史として受け継ぐ細野晴臣が交わる記録である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-heart-of-darkness--kong-skull-island-2017',
+      createdAt: '2026-12-17T11:33:05.908Z',
+      updatedAt: '2026-12-17T11:33:05.908Z',
+      a: W.hod,
+      b: W.gKongSkullIsland2017,
+      context: {
+        routeName: '川を遡る物語',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『闇の奥』の着想',
+        score: [4, 3, 4, 4],
+        headline: '怪獣映画の芯に、\n『闇の奥』がいた。',
+        slug: 'heart-of-darkness--kong-skull-island-2017',
+        relation: 'ジョセフ・コンラッド『闇の奥』 ── 『闇の奥』の着想 ── 『キングコング:髑髏島の巨神』',
+        leftStation: '『闇の奥』',
+        rightStation: '髑髏島の巨神',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>『髑髏島の巨神』の脚本家と監督は、川を遡る物語の発想に『闇の奥』があったと語っている。</strong></p>' +
+          '<p>脚本家マックス・ボレンスタインは、当初、第一次世界大戦期を舞台にした川遡行の物語を考えたという。その時代設定を「『闇の奥』の時代」と結びつけ、作品の構想を説明した。</p>' +
+          '<p>監督ジョーダン・ヴォート＝ロバーツも、主人公たちを川に送り込む発想の「背骨」として、コンラッドとマーロウの名が提案されたと話す。映画は1970年代の島へ舞台を移したが、古典の川旅は、巨大怪獣と対面する冒険の出発点に残った。</p>'
       }
     }
   ];

@@ -6542,5 +6542,31 @@ window.BC_SOURCES = {
    "url": "https://www.arttowermito.or.jp/gallery/lineup/article_2345.html",
    "primary": true
   }
+ ],
+ "heart-of-darkness--kong-skull-island-2017": [
+  {
+   "title": "闇の奥",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%97%87%E3%81%AE%E5%A5%A5",
+   "primary": false
+  },
+  {
+   "title": "Writer Max Borenstein Talks Kong: Skull Island",
+   "site": "Dread Central",
+   "url": "https://www.dreadcentral.com/news/215863/writer-max-borenstein-talks-kong-skull-island/",
+   "primary": true
+  },
+  {
+   "title": "Kong: Skull Island: “My own personal Heart of Darkness”",
+   "site": "Kevin EG Perry: Collected Works",
+   "url": "https://kevinegperry.com/2017/03/08/kong-skull-island-director-this-is-my-own-personal-heart-of-darkness/",
+   "primary": true
+  },
+  {
+   "title": "キングコング:髑髏島の巨神",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%82%B0:%E9%AB%91%E9%AB%8F%E5%B3%B6%E3%81%AE%E5%B7%A8%E7%A5%9E",
+   "primary": false
+  }
  ]
 };
