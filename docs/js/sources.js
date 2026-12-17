@@ -6582,5 +6582,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(2005%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "harada-tomoyo--sanada-hiroyuki": [
+  {
+   "title": "原田知世に怖いものなし　デビュー35年振り返る",
+   "site": "日刊スポーツ",
+   "url": "https://www.nikkansports.com/m/entertainment/news/amp/1849788.html",
+   "primary": false
+  },
+  {
+   "title": "第5章「映画とテレビでトップをめざせ！不良性感度と勧善懲悪」",
+   "site": "東映行進曲（東映）",
+   "url": "https://note.com/toei70th/n/nb6a808a096b9",
+   "primary": true
+  },
+  {
+   "title": "映画人の視点　映画人、真田広之の世界",
+   "site": "文化庁",
+   "url": "https://www.bunka.go.jp/seisaku/geijutsubunka/eiga/eigaweek/pdf/93969101_06.pdf#page=32",
+   "primary": true
+  }
  ]
 };

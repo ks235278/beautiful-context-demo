@@ -1362,6 +1362,13 @@
       credit: '作者 Kevin Paul／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg',
       summary: 'アメリカの俳優、映画プロデューサー。『宇宙戦争』ではレイ・フェリアーを演じた。'
+    },
+    gSanadaHiroyuki: {
+      title: '真田広之', type: '人物', year: '1960', creator: '俳優（1960–）',
+      slug: 'sanada-hiroyuki', order: 194, image: 'img/works/sanada-hiroyuki.jpg',
+      credit: '作者 Embassy of the United States in Japan／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroyuki_Sanada_20240220.jpg',
+      summary: '子役を経て、アクション俳優として頭角を現した日本の俳優。映画『魔界転生』『里見八犬伝』などに出演。'
     }
   };
 
@@ -8039,6 +8046,34 @@
           '<p><strong>2005年の『宇宙戦争』で、トム・クルーズはスピルバーグ監督と再び組み、地球侵略に直面する父親を演じた。</strong></p>' +
           '<p>二人の最初の共同作業は、2002年の『マイノリティ・リポート』だった。次の作品に選ばれたのが、H・G・ウェルズの小説を現代に移した『宇宙戦争』である。</p>' +
           '<p>クルーズが演じるレイは、子どもたちを守ろうとする港湾労働者だ。アメリカの一家の視点から侵略を描く物語で、スピルバーグは異星人との戦いを家族の逃避行として見せた。公開当時の二人の再タッグは、旧作の再映画化でありながら、親子の関係を物語の軸に据えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-harada-tomoyo--sanada-hiroyuki',
+      createdAt: '2026-12-17T12:24:13.274Z',
+      updatedAt: '2026-12-17T12:24:13.274Z',
+      a: W.harada,
+      b: W.gSanadaHiroyuki,
+      context: {
+        routeName: '憧れの相手役',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『伊賀忍法帖』ヒロイン募集',
+        score: [4, 4, 4, 3],
+        headline: '憧れの俳優へ、\n原田知世は応募した。',
+        slug: 'harada-tomoyo--sanada-hiroyuki',
+        relation: '原田知世 ── 『伊賀忍法帖』ヒロイン募集 ── 真田広之',
+        leftStation: '原田知世',
+        rightStation: '真田広之',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1982年、原田知世は真田広之の相手役を選ぶ『伊賀忍法帖』ヒロイン募集に応募し、特別賞を受けた。</strong></p>' +
+          '<p>原田は後年、真田のファンで、映画の相手役募集を知って応募したと振り返っている。東映の創立70周年特別寄稿も、真田主演の『伊賀忍法帖』のヒロイン募集に原田が応募し、特別賞を受けた経緯を記す。</p>' +
+          '<p>この募集は、原田にとって俳優として歩み出す入口となった。真田に会えるかもしれないという憧れから始まった一歩が、二人を同じ映画の企画の上に結びつけたのである.</p>'
       }
     }
   ];
