@@ -1268,6 +1268,13 @@
       credit: '作者 Arthur Knight (photographer)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_(photo_by_Arthur_Knight)_02.jpg',
       summary: 'アメリカのSF作家。『アンドロイドは電気羊の夢を見るか？』など、現実と人間の境界を問う作品を残した。'
+    },
+    gTamaCemetery: {
+      title: '多磨霊園', type: '場所', year: '1923', creator: '東京都',
+      slug: 'tama-cemetery', order: 180, image: 'img/works/tama-cemetery.jpg',
+      credit: '作者 おむこさん志望／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tama_Cemetery_Entrance.jpg',
+      summary: '東京都府中市と小金井市にまたがる都立霊園。1923年に開園した、日本初の公園墓地である。'
     }
   };
 
@@ -7385,6 +7392,34 @@
           '<p><strong>リドリー・スコット監督の『ブレードランナー』は、フィリップ・K・ディックの小説『アンドロイドは電気羊の夢を見るか？』を原作とする映画である。</strong></p>' +
           '<p>ディックは1928年にシカゴで生まれ、SF小説を36作、短編集を5冊残した。映画の製作中、彼は脚本や映像をめぐって製作陣と意見を交わし、公開前には特殊効果の試写映像を見て、映画が自分の頭の中をどう知ったのかと語ったと、製作を取材したポール・M・サモンは回想している。</p>' +
           '<p>ディックは1982年3月に亡くなり、映画の公開は同年6月だった。原作小説から映画へ渡ったのは筋書きだけではない。人間らしさや共感をどう見分けるかという問いも、映画の中心に受け継がれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-masabumi--tama-cemetery',
+      createdAt: '2026-12-17T01:48:58.107Z',
+      updatedAt: '2026-12-17T01:48:58.107Z',
+      a: W.lMasabumi,
+      b: W.gTamaCemetery,
+      context: {
+        routeName: '墓所をたどる',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '10区1種18側81番',
+        score: [2, 3, 3, 2],
+        headline: 'タイタニックの生還者、\n眠る場所は武蔵野の森。',
+        slug: 'hosono-masabumi--tama-cemetery',
+        relation: '細野正文 ── 10区1種18側81番 ── 多磨霊園',
+        leftStation: '細野正文',
+        rightStation: '多磨霊園',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>タイタニック号から生還した細野正文の墓所は、多磨霊園の10区1種18側81番にある。</strong></p>' +
+          '<p>墓所の番地は、霊園を歩くための手がかりにもなる。多磨霊園は1923年に開園した都立霊園で、東京都公園協会は、新宿の西方約20キロ、武蔵野の面影を残す128ヘクタールの公園墓地と紹介している。</p>' +
+          '<p>園内にはアカマツや雑木林、桜並木が点在し、各界の著名人の墓所も多い。細野の名をたどると、巨大な船の生還者の物語は、森に囲まれた区画の一角へ続いている。</p>'
       }
     }
   ];

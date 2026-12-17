@@ -6158,5 +6158,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_Arthur_Knight_(3x4_cropped).jpg",
    "primary": true
   }
+ ],
+ "hosono-masabumi--tama-cemetery": [
+  {
+   "title": "細野正文",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%AD%A3%E6%96%87",
+   "primary": false
+  },
+  {
+   "title": "多磨霊園｜TOKYO霊園さんぽ",
+   "site": "公益財団法人東京都公園協会",
+   "url": "https://www.tokyo-park.or.jp/reien/tama/",
+   "primary": true
+  },
+  {
+   "title": "多磨霊園",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
+   "primary": false
+  }
  ]
 };
