@@ -6356,5 +6356,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%A4%AB",
    "primary": false
   }
+ ],
+ "do-androids-dream--philip-k-dick": [
+  {
+   "title": "Do Androids Dream of Electric Sheep?",
+   "site": "コーネル大学図書館",
+   "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep",
+   "primary": true
+  },
+  {
+   "title": "Bibliography",
+   "site": "Philip K. Dick公式サイト",
+   "url": "https://philipdick.com/biography/bibliography/",
+   "primary": true
+  }
  ]
 };
