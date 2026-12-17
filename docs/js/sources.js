@@ -6714,5 +6714,25 @@ window.BC_SOURCES = {
    "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/readers-guide",
    "primary": false
   }
+ ],
+ "terry-gilliam--johnny-depp": [
+  {
+   "title": "“Hollywood has been very timid these days”: Terry Gilliam on his 50-year directing career",
+   "site": "BFI",
+   "url": "https://www.bfi.org.uk/interviews/terry-gilliam-his-50-year-directing-career",
+   "primary": false
+  },
+  {
+   "title": "Fear and Loathing in Las Vegas",
+   "site": "Universal Pictures At Home",
+   "url": "https://www.universalpicturesathome.com/movies/fear-and-loathing-in-las-vegas",
+   "primary": true
+  },
+  {
+   "title": "Fear and Loathing in Las Vegas (1998)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/60825",
+   "primary": false
+  }
  ]
 };
