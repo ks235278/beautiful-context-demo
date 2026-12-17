@@ -6476,5 +6476,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
    "primary": false
   }
+ ],
+ "johnny-depp--keith-richards": [
+  {
+   "title": "PIRATES OF THE CARIBBEAN: ON STRANGER TIDES",
+   "site": "カンヌ国際映画祭配布資料",
+   "url": "https://cdn.festival-cannes.com/media/uploads/2023/03/71091.pdf#page=14",
+   "primary": true
+  },
+  {
+   "title": "Keith Richards: Back with a Band",
+   "site": "Guitar World",
+   "url": "https://www.guitarworld.com/features/keith-richards-back-band",
+   "primary": true
+  },
+  {
+   "title": "キース・リチャーズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA",
+   "primary": false
+  }
  ]
 };

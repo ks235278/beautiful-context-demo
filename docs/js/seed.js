@@ -1334,6 +1334,13 @@
       credit: '作者 Ken Domon／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg',
       summary: '『金閣寺』『豊饒の海』などで知られる日本の作家。小説や戯曲、評論を幅広く手がけた。'
+    },
+    gKeithRichards: {
+      title: 'キース・リチャーズ', type: '人物', year: '1943', creator: 'ミュージシャン、ギタリスト（1943–）',
+      slug: 'keith-richards', order: 190, image: 'img/works/keith-richards.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(63_of_125)_(Keith_Richards).jpg',
+      summary: 'ローリング・ストーンズのギタリスト。俳優ジョニー・デップとは、息子の友人として知り合った。'
     }
   };
 
@@ -7871,6 +7878,34 @@
           '<p><strong>『地獄の黙示録』の編集を進めていたコッポラは、合間に三島由紀夫の『豊饒の海』四部作を読み続けていた。</strong></p>' +
           '<p>この読書の記録は、監督の妻エレノア・コッポラが撮影と製作の現場を綴った回想録に基づく。映画の画面に三島作品が引用されたという話ではなく、編集作業の時間と読書が隣り合っていたという記録である。</p>' +
           '<p>『豊饒の海』は『春の雪』『奔馬』『暁の寺』『天人五衰』からなる連作長編だ。撮影後の編集室でコッポラが何を読み、どんな時間を過ごしたかを通じて、映画の完成を支えたもう一つの物語が見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-johnny-depp--keith-richards',
+      createdAt: '2026-12-17T08:37:48.032Z',
+      updatedAt: '2026-12-17T08:37:48.032Z',
+      a: W.depp,
+      b: W.gKeithRichards,
+      context: {
+        routeName: '海賊のギター線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『パイレーツ・オブ・カリビアン』',
+        score: [3, 4, 5, 5],
+        headline: 'ギターの音から、\n海賊の身ぶりへ。',
+        slug: 'johnny-depp--keith-richards',
+        relation: 'ジョニー・デップ ── 『パイレーツ・オブ・カリビアン』 ── キース・リチャーズ',
+        leftStation: 'ジョニー・デップ',
+        rightStation: 'キース・リチャーズ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>ジョニー・デップは『パイレーツ・オブ・カリビアン』のジャック・スパロウを、キース・リチャーズを手がかりに作った。やがてリチャーズ自身も、映画に海賊として現れる。</strong></p>' +
+          '<p>リチャーズによれば、デップは撮影前に電話をかけ、「あなたをまねた」と先に打ち明けた。二人はリチャーズの息子マーロンの友人を通じて知り合い、デップはギターを集め、弾く人でもあったという。</p>' +
+          '<p>2007年の第三作でリチャーズが演じたのは、ジャックの父キャプテン・ティーグである。第四作にも同じ役で戻り、デップは彼が「重要な着想の一つ」だったと説明した。ロックのギターから借りた揺れる身ぶりが、映画の海賊の姿になり、本人までその世界に乗り込んだのだ。</p>'
       }
     }
   ];
