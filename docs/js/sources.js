@@ -6786,5 +6786,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
    "primary": false
   }
+ ],
+ "yukio-mishima--ueno-station": [
+  {
+   "title": "三島由紀夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "日本における1950年以降の重大バス事故の一覧",
+   "site": "社会安全学研究（関西大学）",
+   "url": "https://www.kansai-u.ac.jp/Fc_ss/report/study/pdf/bulletin009_6.pdf#page=6",
+   "primary": true
+  },
+  {
+   "title": "上野駅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E9%A7%85",
+   "primary": false
+  }
  ]
 };

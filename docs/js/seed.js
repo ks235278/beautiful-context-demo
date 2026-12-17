@@ -1411,6 +1411,13 @@
       credit: '山本五十六の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg',
       summary: '新潟県長岡出身の海軍軍人。連合艦隊司令長官を務め、戦時中に元帥を追贈された。'
+    },
+    gUenoStation: {
+      title: '上野駅', type: '場所', year: '1883', creator: '日本鉄道（現・JR東日本）、東京地下鉄',
+      slug: 'ueno-station', order: 201, image: 'img/works/ueno-station.jpg',
+      credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JRE-Ueno-STA.jpg',
+      summary: '東京都台東区にある、JR東日本と東京メトロの駅。1883年に開業し、1932年には二代目駅舎が営業を始めた。'
     }
   };
 
@@ -8340,6 +8347,34 @@
           '<p><strong>山本五十六の墓所は、多磨霊園の7区特種1側2番にある。</strong></p>' +
           '<p>東京都公園協会の園内案内は、山本を「海軍元帥」と記し、墓所を7区特種1側2番と示す。多磨霊園は1923年に開設され、山本が亡くなった1943年には、すでにこの墓地があった。</p>' +
           '<p>国立公文書館の葬儀関係文書には、1943年6月5日に日比谷公園で葬儀を行い、墓所を「東京市営多磨墓地」とする決定が記録されている。園内案内と公文書を合わせると、国葬の時点で埋葬地が定められ、現在もその墓所の位置が案内されていることがわかる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yukio-mishima--ueno-station',
+      createdAt: '2026-12-17T16:37:59.470Z',
+      updatedAt: '2026-12-17T16:37:59.470Z',
+      a: W.gYukioMishima,
+      b: W.gUenoStation,
+      context: {
+        routeName: '本の手渡し',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『花ざかりの森』献呈',
+        score: [4, 3, 4, 4],
+        headline: '入隊前の友へ\n駅で渡した初版本',
+        slug: 'yukio-mishima--ueno-station',
+        relation: '三島由紀夫 ── 『花ざかりの森』献呈 ── 上野駅',
+        leftStation: '三島由紀夫',
+        rightStation: '上野駅',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1944年10月、三島由紀夫は処女短編集『花ざかりの森』の見本を、入隊直前の友人・三谷信に上野駅で手渡した。</strong></p>' +
+          '<p>当時、出版統制と紙不足のなかで刊行されたこの本は、三島が「この世の形見」として世に残そうと奔走した一冊だった。見本が届いた17日に、まず三谷へ贈られたという。</p>' +
+          '<p>12月18日は、1950年に埼玉県大宮市の東北本線踏切で、東武バスが上野行列車と衝突した日でもある。上野駅は、ある時には戦地へ向かう友へ本を渡す場所となり、別の時には遠方から来る列車の行き先として記録に残った。二つの日付が、駅を人の移動と記憶の交点にする。</p>'
       }
     }
   ];
