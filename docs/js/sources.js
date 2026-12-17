@@ -6410,5 +6410,25 @@ window.BC_SOURCES = {
    "url": "https://www.britannica.com/topic/The-Stranger-novel-by-Camus",
    "primary": false
   }
+ ],
+ "hosono-masabumi--the-sinking-of-the-titanic": [
+  {
+   "title": "「タイタニック日本人生存者の手記」",
+   "site": "横浜みなと博物館",
+   "url": "https://www.waterfront.or.jp/portmuseum/topics/view/307",
+   "primary": true
+  },
+  {
+   "title": "a portrait",
+   "site": "Gavin Bryars 公式サイト",
+   "url": "https://gavinbryars.com/post/a-portrait",
+   "primary": true
+  },
+  {
+   "title": "The Sinking of the Titanic",
+   "site": "Forma",
+   "url": "https://forma.org.uk/projects/the-sinking-of-the-titanic",
+   "primary": false
+  }
  ]
 };
