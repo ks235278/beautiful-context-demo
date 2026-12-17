@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--hagiwara-kenichi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-grapes-of-wrath--henry-fonda/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/asaba-sakitaro--okuma-shigenobu/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--shoplifters/</loc><lastmod>2026-12-15</lastmod></url>
@@ -142,8 +143,8 @@
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--look-back/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--chainsaw-man/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/chainsaw-man--parasyte/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--nobody-knows/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--shoplifters/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--nobody-knows/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/koreeda-hirokazu--shoplifters/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/nobody-knows--shoplifters/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shoplifters--apocalypse-now/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/daiyame--domaine-tetta/</loc><lastmod>2026-12-15</lastmod></url>
@@ -223,6 +224,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/koreeda-hirokazu/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/hagiwara-kenichi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-grapes-of-wrath/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/henry-fonda/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/asaba-sakitaro/</loc><lastmod>2026-12-17</lastmod></url>
@@ -349,7 +352,6 @@
   <url><loc>https://beautifulcontext.com/w/torikawa-misoni/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujimoto-tatsuki/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/chainsaw-man/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/koreeda-hirokazu/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nobody-knows/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/daiyame/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/domaine-tetta/</loc><lastmod>2026-12-09</lastmod></url>
@@ -405,6 +407,7 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

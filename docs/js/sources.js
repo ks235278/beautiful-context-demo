@@ -6060,5 +6060,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Henry_Fonda,_1940.jpg",
    "primary": false
   }
+ ],
+ "koreeda-hirokazu--hagiwara-kenichi": [
+  {
+   "title": "角田陽一郎×是枝裕和（映画監督）「“テレビっ子”だった是枝少年が衝撃を受けた作品は...」",
+   "site": "週プレNEWS（集英社）",
+   "url": "https://wpb.shueisha.co.jp/news/entertainment/20191023-109982/",
+   "primary": true
+  },
+  {
+   "title": "名作ドラマブルーレイディスクシリーズ　前略おふくろ様",
+   "site": "バップ",
+   "url": "https://www.vap.co.jp/masterpiece/zenryaku1.html",
+   "primary": true
+  },
+  {
+   "title": "萩原健一",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8E%9F%E5%81%A5%E4%B8%80",
+   "primary": false
+  }
  ]
 };

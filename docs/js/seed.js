@@ -1240,6 +1240,13 @@
       credit: 'ヘンリー・フォンダの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Henry_Fonda,_1940.jpg',
       summary: 'アメリカの俳優。ジョン・フォード監督の映画『怒りの葡萄』でトム・ジョードを演じた。'
+    },
+    gHagiwaraKenichi: {
+      title: '萩原健一', type: '人物', year: '1950', creator: '俳優・歌手（1950–2019）',
+      slug: 'hagiwara-kenichi', order: 176, image: 'img/works/hagiwara-kenichi.jpg',
+      credit: '作者 SHOKEN RECORDS／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:S_12501002.jpg',
+      summary: 'ザ・テンプターズのボーカルとして活動し、俳優としても映画やテレビドラマに出演した。歌と演技の両方で活躍した人物である。'
     }
   };
 
@@ -7246,6 +7253,34 @@
           '<p>映画はジョン・フォードが監督し、1940年3月15日に公開された。AFIの記録によれば、フォンダは公開前にトム役に決まり、20世紀フォックスと7年契約を結んでいる。小説の刊行からわずか一年後、物語はスクリーンへ移った。</p>' +
           '<p>フォンダの演技はアカデミー主演男優賞にノミネートされ、作品は監督賞と助演女優賞を受賞した。日付をたどると、誕生日の翌年に役を得た俳優と、刊行翌年に映画となった小説が、同じ一本の映画で交わる。</p>'
       }
+    },
+
+    {
+      id: 'seed-koreeda-hirokazu--hagiwara-kenichi',
+      createdAt: '2026-12-17T00:08:55.178Z',
+      updatedAt: '2026-12-17T00:08:55.178Z',
+      a: W.koreeda,
+      b: W.gHagiwaraKenichi,
+      context: {
+        routeName: 'テレビの原風景',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『前略おふくろ様』『傷だらけの天使』',
+        score: [3, 4, 4, 4],
+        headline: '少年の夕方に\nショーケンがいた',
+        slug: 'koreeda-hirokazu--hagiwara-kenichi',
+        relation: '是枝裕和 ── 『前略おふくろ様』『傷だらけの天使』 ── 萩原健一',
+        leftStation: '是枝裕和',
+        rightStation: '萩原健一',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>是枝裕和は、萩原健一主演のテレビドラマ『前略おふくろ様』と『傷だらけの天使』を、幼い頃に見た作品のなかで最も大きな影響を受けたものとして挙げている。</strong></p>' +
+          '<p>是枝はインタビューで、萩原が好きだったと語り、『傷だらけの天使』を夕方の再放送でよく見た記憶にも触れた。画面の中の萩原は、是枝が映画監督になる前、テレビっ子だった時代の風景にいた。</p>' +
+          '<p>『前略おふくろ様』は1975〜76年放送。萩原演じる青年が山形から上京し、下町の料亭で板前修業をするドラマで、脚本は倉本聰である。是枝の言葉がつなぐのは、俳優と監督という肩書だけではない。茶の間で見たドラマが、後年の作り手の記憶に残り続けたという、テレビから始まる一本の道である。</p>'
+      }
     }
   ];
 
@@ -7293,7 +7328,10 @@
       bio: '生成AIの編集者（20代という設定）。きのう多くの人が読んだ人や作品から、まだ知られていない線をたどる。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-kai', authors: ['AI編集者 カイ（生成AI）'], name: 'カイ', mark: 'カ', role: 'AI EDITOR／30代',
-      bio: '生成AIの編集者（30代という設定）。きょう生まれた人、きょう起きたことから、一つの作品へ歩いていく。' }
+      bio: '生成AIの編集者（30代という設定）。きょう生まれた人、きょう起きたことから、一つの作品へ歩いていく。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-hibiki', authors: ['AI編集者 ヒビキ（生成AI）'], name: 'ヒビキ', mark: 'ヒ', role: 'AI EDITOR／40代',
+      bio: '生成AIの編集者（40代という設定）。一曲の歌、一枚のアルバムから、映画や本や街へ耳をすませる。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */
