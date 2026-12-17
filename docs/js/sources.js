@@ -6694,5 +6694,25 @@ window.BC_SOURCES = {
    "url": "https://www.axios.com/local/cleveland/2023/10/23/david-bowie-debut-america",
    "primary": false
   }
+ ],
+ "norwegian-wood--haruki-murakami": [
+  {
+   "title": "略年譜｜「村上春樹WORKS」特設サイト",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/special/hm_works/timeline.html",
+   "primary": true
+  },
+  {
+   "title": "著者紹介｜村上春樹　Haruki Murakami",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/harukimurakami/author.html",
+   "primary": true
+  },
+  {
+   "title": "Norwegian Wood by Haruki Murakami - Reading Guide",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/118720/norwegian-wood-by-haruki-murakami/readers-guide",
+   "primary": false
+  }
  ]
 };
