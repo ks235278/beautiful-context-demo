@@ -6456,5 +6456,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E9%83%A8%E7%A7%91%E5%AD%A6%E7%9C%81",
    "primary": false
   }
+ ],
+ "apocalypse-now--yukio-mishima": [
+  {
+   "title": "地獄の黙示録",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E3%81%AE%E9%BB%99%E7%A4%BA%E9%8C%B2",
+   "primary": false
+  },
+  {
+   "title": "Notes: The Making of Apocalypse Now",
+   "site": "Open Library",
+   "url": "https://openlibrary.org/books/OL4408301M/Notes?show_page_status=1",
+   "primary": true
+  },
+  {
+   "title": "三島由紀夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
+   "primary": false
+  }
  ]
 };

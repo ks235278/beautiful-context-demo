@@ -1327,6 +1327,13 @@
       credit: '作者 Rs1421／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kasumigaseki-Common-Gate-01.jpg',
       summary: '教育、学術、スポーツ、文化、科学技術の振興などを所管する日本の行政機関。映画などの映像作品を教育的観点から審査し、選定する制度も担う。'
+    },
+    gYukioMishima: {
+      title: '三島由紀夫', type: '人物', year: '1925', creator: '作家（1925–1970）',
+      slug: 'yukio-mishima', order: 189, image: 'img/works/yukio-mishima.jpg',
+      credit: '作者 Ken Domon／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg',
+      summary: '『金閣寺』『豊饒の海』などで知られる日本の作家。小説や戯曲、評論を幅広く手がけた。'
     }
   };
 
@@ -7836,6 +7843,34 @@
           '<p><strong>『この世界の片隅に』は、文部科学省から少年・青年・成人・家庭向きの選定を受けた映画だ。</strong></p>' +
           '<p>同省の教育映像等審査制度は、映画などの映像作品から、教育上価値が高く、学校教育や社会教育で広く使うのが適当と認めた作品を選ぶ仕組みである。選定は、映画を「学校で上映すべき」と一律に命じるものではなく、対象別に審査される。</p>' +
           '<p>戦時下の呉で暮らす人々を描いた本作は、文化庁メディア芸術祭の紹介によれば、文献や地図、現地調査、当時を知る人への聞き取りを重ねて街並みを再現した。映画の物語と考証を、教育向け作品の審査制度が公的に評価した接点がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-apocalypse-now--yukio-mishima',
+      createdAt: '2026-12-17T07:49:08.880Z',
+      updatedAt: '2026-12-17T07:49:08.880Z',
+      a: W.apocalypse,
+      b: W.gYukioMishima,
+      context: {
+        routeName: '編集室の読書',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『豊饒の海』四部作',
+        score: [4, 3, 4, 3],
+        headline: '編集の合間に\n三島を読んだ',
+        slug: 'apocalypse-now--yukio-mishima',
+        relation: 'コッポラ『地獄の黙示録』 ── 『豊饒の海』四部作 ── 三島由紀夫',
+        leftStation: '地獄の黙示録',
+        rightStation: '三島由紀夫',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『地獄の黙示録』の編集を進めていたコッポラは、合間に三島由紀夫の『豊饒の海』四部作を読み続けていた。</strong></p>' +
+          '<p>この読書の記録は、監督の妻エレノア・コッポラが撮影と製作の現場を綴った回想録に基づく。映画の画面に三島作品が引用されたという話ではなく、編集作業の時間と読書が隣り合っていたという記録である。</p>' +
+          '<p>『豊饒の海』は『春の雪』『奔馬』『暁の寺』『天人五衰』からなる連作長編だ。撮影後の編集室でコッポラが何を読み、どんな時間を過ごしたかを通じて、映画の完成を支えたもう一つの物語が見えてくる。</p>'
       }
     }
   ];
