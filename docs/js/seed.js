@@ -1289,6 +1289,13 @@
       credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg',
       summary: 'アメリカの映画製作者。『パルプ・フィクション』などの監督・脚本を手がける。'
+    },
+    gVictorHugo: {
+      title: 'ヴィクトル・ユーゴー', type: '人物', year: '1802', creator: '詩人・小説家（1802–1885）',
+      slug: 'victor-hugo', order: 183, image: 'img/works/victor-hugo.jpg',
+      credit: '作者 Étienne Carjat／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg',
+      summary: 'フランスの詩人・小説家。『レ・ミゼラブル』や『ノートルダム・ド・パリ』などで知られる。'
     }
   };
 
@@ -7546,6 +7553,34 @@
           '<p><strong>映画の引用が話題の『ルックバック』には、藤本タツキがオマージュしたタランティーノ作品の痕跡が描き込まれている。</strong></p>' +
           '<p>日本語版ウィキペディアは、藤本が『ルックバック』でタランティーノ監督作品をオマージュし、映画からの影響を公言していると記す。NiEWの記事は、具体的に『ワンス・アポン・ア・タイム・イン・ハリウッド』をモチーフの一つとし、作中の背景にパッケージらしきものがあると指摘する。</p>' +
           '<p>同作は、1969年のシャロン・テート殺人事件を扱うタランティーノ監督作である。『ルックバック』は事件そのものを再現するのでなく、現実の悲劇をフィクションで書き換える映画の手つきを、漫画のなかに引用している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-romain-rolland--victor-hugo',
+      createdAt: '2026-12-17T03:57:35.496Z',
+      updatedAt: '2026-12-17T03:57:35.496Z',
+      a: W.lRolland,
+      b: W.gVictorHugo,
+      context: {
+        routeName: 'ヴィルヌーヴの邂逅',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1883年8月19日、ホテル・バイロン',
+        score: [3, 4, 4, 4],
+        headline: '十六歳のロラン、\nユーゴーを見た夏。',
+        slug: 'romain-rolland--victor-hugo',
+        relation: 'ロマン・ロラン ── 1883年8月19日、ホテル・バイロン ── ヴィクトル・ユーゴー',
+        leftStation: 'ロマン・ロラン',
+        rightStation: 'ヴィクトル・ユーゴー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1883年8月19日、十六歳のロマン・ロランはスイスのヴィルヌーヴで、憧れていたヴィクトル・ユーゴーを目にした。</strong></p>' +
+          '<p>ロランは母とともにホテル・ポールに一泊し、翌日、ユーゴーがホテル・バイロンにいると聞いて母と公園へ向かった。人々の歓声に応えるユーゴーを、ロランは木々の下で待ち、ついに垣間見たと、後年の文章に記している。</p>' +
+          '<p>出会いは短いものだったが、ロランにとっては青年期の記憶に刻まれる出来事となった。スイス文学アーカイブも、1883年のヴィルヌーヴ滞在中にホテル・バイロンでユーゴーと出会ったと記録する。ユーゴーが亡くなるのはその二年後、1885年である。</p>'
       }
     }
   ];

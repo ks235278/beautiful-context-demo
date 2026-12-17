@@ -6264,5 +6264,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg",
    "primary": false
   }
+ ],
+ "romain-rolland--victor-hugo": [
+  {
+   "title": "Le vieux Orphée : Victor Hugo（Jean Lacosteによる講演録）",
+   "site": "Cahiers de Brèves",
+   "url": "https://association-romainrolland.org/image_articles33/Lacoste%2033.pdf#page=1",
+   "primary": false
+  },
+  {
+   "title": "Rolland, Romain: Collection Romain Rolland",
+   "site": "Archives littéraires suisses（スイス国立図書館）",
+   "url": "https://ead.nb.admin.ch/html/rolland_0.html",
+   "primary": true
+  },
+  {
+   "title": "ヴィクトル・ユーゴー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%A6%E3%83%BC%E3%82%B4%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "ロマン・ロラン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%BB%E3%83%AD%E3%83%A9%E3%83%B3",
+   "primary": false
+  }
  ]
 };
