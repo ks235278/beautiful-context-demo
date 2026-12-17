@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--takeda-tetsuya/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romain-rolland--victor-hugo/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--quentin-tarantino/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/downfall--wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
@@ -50,7 +51,7 @@
   <url><loc>https://beautifulcontext.com/c/diem-xua--tendo-yoshimi/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tran-anh-hung--norwegian-wood/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/phan-boi-chau--asaba-sakitaro/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--doraemon-vietnam/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--doraemon-vietnam/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rms-titanic--night-on-the-galactic-railroad/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--night-on-the-galactic-railroad/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/der-zauberberg--the-wind-rises/</loc><lastmod>2026-12-15</lastmod></url>
@@ -233,6 +234,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/takeda-tetsuya/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/romain-rolland/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/victor-hugo/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujimoto-tatsuki/</loc><lastmod>2026-12-17</lastmod></url>
@@ -305,7 +308,6 @@
   <url><loc>https://beautifulcontext.com/w/tran-anh-hung/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/norwegian-wood/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/phan-boi-chau/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/doraemon-vietnam/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsuda-seiko/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/t-e-lawrence/</loc><lastmod>2026-12-15</lastmod></url>
@@ -423,9 +425,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

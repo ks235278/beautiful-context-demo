@@ -6290,5 +6290,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%BB%E3%83%AD%E3%83%A9%E3%83%B3",
    "primary": false
   }
+ ],
+ "fujiko-f-fujio--takeda-tetsuya": [
+  {
+   "title": "映画ドラえもん コレクション",
+   "site": "テレビ朝日",
+   "url": "https://www.tv-asahi.co.jp/doraemon/movie_collection/",
+   "primary": true
+  },
+  {
+   "title": "ドラえもん 映画主題歌篇",
+   "site": "日本コロムビア",
+   "url": "https://columbia.jp/prod-info/COCX-32885/",
+   "primary": true
+  },
+  {
+   "title": "武田鉄矢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%94%B0%E9%89%84%E7%9F%A2",
+   "primary": false
+  },
+  {
+   "title": "100年ドラえもん パンフレット",
+   "site": "小学館",
+   "url": "https://www.shogakukan.co.jp/pr/100dora/img/100dora_pamphlet.pdf#page=2",
+   "primary": true
+  }
  ]
 };
