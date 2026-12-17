@@ -6568,5 +6568,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%82%B0:%E9%AB%91%E9%AB%8F%E5%B3%B6%E3%81%AE%E5%B7%A8%E7%A5%9E",
    "primary": false
   }
+ ],
+ "war-of-the-worlds-2005--tom-cruise": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "宇宙戦争 (2005年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(2005%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };

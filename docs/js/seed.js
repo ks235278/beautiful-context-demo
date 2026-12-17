@@ -1355,6 +1355,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kong-_Skull_Island_Japan_Premiere_Red_Carpet-_Tom_Hiddleston,_Brie_Larson_%26_Samuel_L._Jackson_(37024493990).jpg',
       summary: '1970年代、調査隊が太平洋の未踏の島へ向かう。島で巨大生物キングコングと遭遇する冒険映画。'
+    },
+    gTomCruise: {
+      title: 'トム・クルーズ', type: '人物', year: '1962', creator: '俳優・映画プロデューサー（1962–）',
+      slug: 'tom-cruise', order: 193, image: 'img/works/tom-cruise.jpg',
+      credit: '作者 Kevin Paul／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg',
+      summary: 'アメリカの俳優、映画プロデューサー。『宇宙戦争』ではレイ・フェリアーを演じた。'
     }
   };
 
@@ -8004,6 +8011,34 @@
           '<p><strong>『髑髏島の巨神』の脚本家と監督は、川を遡る物語の発想に『闇の奥』があったと語っている。</strong></p>' +
           '<p>脚本家マックス・ボレンスタインは、当初、第一次世界大戦期を舞台にした川遡行の物語を考えたという。その時代設定を「『闇の奥』の時代」と結びつけ、作品の構想を説明した。</p>' +
           '<p>監督ジョーダン・ヴォート＝ロバーツも、主人公たちを川に送り込む発想の「背骨」として、コンラッドとマーロウの名が提案されたと話す。映画は1970年代の島へ舞台を移したが、古典の川旅は、巨大怪獣と対面する冒険の出発点に残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-war-of-the-worlds-2005--tom-cruise',
+      createdAt: '2026-12-17T11:59:13.754Z',
+      updatedAt: '2026-12-17T11:59:13.754Z',
+      a: W.wotwfilm,
+      b: W.gTomCruise,
+      context: {
+        routeName: '再タッグの現場',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『宇宙戦争』（2005）',
+        score: [2, 4, 4, 4],
+        headline: '二度目の共演で\n侵略に立ち向かう',
+        slug: 'war-of-the-worlds-2005--tom-cruise',
+        relation: 'スピルバーグ『宇宙戦争』 ── 『宇宙戦争』（2005） ── トム・クルーズ',
+        leftStation: 'スピルバーグ『宇宙戦争』',
+        rightStation: 'トム・クルーズ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>2005年の『宇宙戦争』で、トム・クルーズはスピルバーグ監督と再び組み、地球侵略に直面する父親を演じた。</strong></p>' +
+          '<p>二人の最初の共同作業は、2002年の『マイノリティ・リポート』だった。次の作品に選ばれたのが、H・G・ウェルズの小説を現代に移した『宇宙戦争』である。</p>' +
+          '<p>クルーズが演じるレイは、子どもたちを守ろうとする港湾労働者だ。アメリカの一家の視点から侵略を描く物語で、スピルバーグは異星人との戦いを家族の逃避行として見せた。公開当時の二人の再タッグは、旧作の再映画化でありながら、親子の関係を物語の軸に据えた。</p>'
       }
     }
   ];
