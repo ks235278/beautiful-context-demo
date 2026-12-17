@@ -1418,6 +1418,13 @@
       credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JRE-Ueno-STA.jpg',
       summary: '東京都台東区にある、JR東日本と東京メトロの駅。1883年に開業し、1932年には二代目駅舎が営業を始めた。'
+    },
+    gMichaelJackson: {
+      title: 'マイケル・ジャクソン', type: '人物', year: '1958', creator: '歌手・ソングライター・音楽プロデューサー・ダンサー（1958–2009）',
+      slug: 'michael-jackson', order: 202, image: 'img/works/michael-jackson.jpg',
+      credit: '作者 United Press International／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Michael_Jackson_with_Grammy_Awards_in_1984.jpg',
+      summary: 'アメリカの歌手、ソングライター、音楽プロデューサー、ダンサー。「Bad」などの楽曲と、物語性のある短編映像で知られる。'
     }
   };
 
@@ -8375,6 +8382,34 @@
           '<p><strong>1944年10月、三島由紀夫は処女短編集『花ざかりの森』の見本を、入隊直前の友人・三谷信に上野駅で手渡した。</strong></p>' +
           '<p>当時、出版統制と紙不足のなかで刊行されたこの本は、三島が「この世の形見」として世に残そうと奔走した一冊だった。見本が届いた17日に、まず三谷へ贈られたという。</p>' +
           '<p>12月18日は、1950年に埼玉県大宮市の東北本線踏切で、東武バスが上野行列車と衝突した日でもある。上野駅は、ある時には戦地へ向かう友へ本を渡す場所となり、別の時には遠方から来る列車の行き先として記録に残った。二つの日付が、駅を人の移動と記憶の交点にする。</p>'
+      }
+    },
+
+    {
+      id: 'seed-martin-scorsese--michael-jackson',
+      createdAt: '2026-12-17T17:02:20.977Z',
+      updatedAt: '2026-12-17T17:02:20.977Z',
+      a: W.gMartinScorsese,
+      b: W.gMichaelJackson,
+      context: {
+        routeName: '音楽と短編映画',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『Bad』短編映画',
+        score: [3, 4, 5, 5],
+        headline: '街の物語に\nビートが鳴る',
+        slug: 'martin-scorsese--michael-jackson',
+        relation: 'マーティン・スコセッシ ── 『Bad』短編映画 ── マイケル・ジャクソン',
+        leftStation: 'スコセッシ',
+        rightStation: 'ジャクソン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>マイケル・ジャクソンの曲「Bad」をもとにした短編映画を、マーティン・スコセッシが監督した。歌と街の物語が、約18分の映像でひとつになる。</strong></p>' +
+          '<p>1987年、アルバム『Bad』から生まれたこの映像は、通常のミュージックビデオより長く、前半には物語が置かれている。ポンピドゥー・センターの上映記録は、作品を16分と記し、アルバムを宣伝する映像として紹介している。</p>' +
+          '<p>画面は白黒の街から始まり、ジャクソンの歌と踊りへ移る。スコセッシは振付を追う場面に、素早い切り返しよりも寄りの画や移動撮影を選んだと語っている。ポップソングの拍子が、街の空気を描く映画のリズムへ変わっていく。</p>'
       }
     }
   ];

@@ -6806,5 +6806,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E9%A7%85",
    "primary": false
   }
+ ],
+ "martin-scorsese--michael-jackson": [
+  {
+   "title": "マーティン・スコセッシの短編映画",
+   "site": "ポンピドゥー・センター",
+   "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/cMdGdyM",
+   "primary": true
+  },
+  {
+   "title": "Epic/Legacy Recordings to Release 'Michael Jackson's Vision'",
+   "site": "Legacy Recordings／PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/epiclegacy-recordings-to-release-michael-jacksons-vision-the-first-ever-complete-collection-of-all-the-short-films-produced-by-michael-jackson-104856894.html",
+   "primary": true
+  },
+  {
+   "title": "マイケル・ジャクソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+   "primary": false
+  }
  ]
 };
