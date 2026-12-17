@@ -6654,5 +6654,19 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/28700",
    "primary": false
   }
+ ],
+ "george-bernard-shaw--jeanne-darc": [
+  {
+   "title": "George Bernard Shaw and World Literature",
+   "site": "Irish University Review / The Shaw Society",
+   "url": "https://shawsociety.org/wp-content/uploads/2024/02/kent-2023-tides-of-influence-bernard-shaw-the-irish-writer-and-world-literature.pdf",
+   "primary": false
+  },
+  {
+   "title": "26 March 1924: Thorndike is first Saint Joan",
+   "site": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/news/26-march-1924-thorndike-is-first-saint-joan-98446/",
+   "primary": false
+  }
  ]
 };

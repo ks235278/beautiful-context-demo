@@ -1383,6 +1383,13 @@
       credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Martin_Scorsese-68754.jpg',
       summary: 'アメリカの映画製作者。黒澤明監督の『夢』では、ゴッホ役で出演した。'
+    },
+    gJeanneDarc: {
+      title: 'ジャンヌ・ダルク', type: '人物', year: '1412', creator: '軍人（1412–1431）',
+      slug: 'jeanne-darc', order: 197, image: 'img/works/jeanne-darc.jpg',
+      credit: 'ジャンヌ・ダルクの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg',
+      summary: '15世紀のフランスで活動した女性軍人。ジャンヌをめぐる裁判記録は、後世の芸術家が彼女を描く際の重要な資料となった。'
     }
   };
 
@@ -8144,6 +8151,34 @@
           '<p><strong>1990年、北海道女満別。アメリカの映画監督マーティン・スコセッシは、黒澤明の『夢』でゴッホを演じた。</strong></p>' +
           '<p>スコセッシは撮影を監督する側から、黒澤の演出を受ける側へ移った。撮影後のインタビューで、黒澤からゴッホ役の依頼を手紙で受け、すぐに日本へ向かったと語っている。</p>' +
           '<p>国立映画アーカイブの記録では、本作の演出補佐は本多猪四郎、出演者にはスコセッシの名が並ぶ。北海道の麦畑で撮られた「鴉」の場面に、海を越えて来た映画監督が立つ。『夢』は、黒澤とスコセッシが同じ映画の現場で交わった記録でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-george-bernard-shaw--jeanne-darc',
+      createdAt: '2026-12-17T13:39:29.004Z',
+      updatedAt: '2026-12-17T13:39:29.004Z',
+      a: W.lShaw,
+      b: W.gJeanneDarc,
+      context: {
+        routeName: '裁判記録の翻案',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『聖女ジョウン』',
+        score: [4, 3, 4, 3],
+        headline: '裁判の声を戯曲へ\nジャンヌを描くショー',
+        slug: 'george-bernard-shaw--jeanne-darc',
+        relation: 'ジョージ・バーナード・ショー ── 『聖女ジョウン』 ── ジャンヌ・ダルク',
+        leftStation: 'バーナード・ショー',
+        rightStation: 'ジャンヌ・ダルク',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>ショーはジャンヌ・ダルクの裁判記録をもとに、戯曲『聖女ジョウン』を作った。</strong></p>' +
+          '<p>彼が参照したのは、1431年の裁判と1456年の名誉回復に関する記録を収めた資料の英訳だった。戯曲の裁判場面には、ジャンヌの応答がほぼそのまま取り入れられている。</p>' +
+          '<p>ショーが変えたのは、記録を舞台に移す方法と、ジャンヌを囲む人々の見え方である。彼は彼女を単純な英雄として描くのでなく、裁判官たちにも職務や責任があったという視点を加えた。『聖女ジョウン』は1923年に初演され、ショーは1925年のノーベル文学賞を受けた。</p>'
       }
     }
   ];
