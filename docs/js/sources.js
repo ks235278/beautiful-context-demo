@@ -6238,5 +6238,31 @@ window.BC_SOURCES = {
    "url": "https://www.daserste.de/unterhaltung/film/der-untergang/sendung/der-untergang-142.html",
    "primary": true
   }
+ ],
+ "fujimoto-tatsuki--quentin-tarantino": [
+  {
+   "title": "藤本タツキ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9C%AC%E3%82%BF%E3%83%84%E3%82%AD",
+   "primary": false
+  },
+  {
+   "title": "藤本タツキ『ルックバック』は、なぜクリエイターに衝撃を与えたのか",
+   "site": "NiEW",
+   "url": "https://niewmedia.com/specials/lookback/4/",
+   "primary": false
+  },
+  {
+   "title": "Quentin TARANTINO",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/p/quentin-tarantino/",
+   "primary": true
+  },
+  {
+   "title": "File:Quentin Tarantino by Gage Skidmore.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg",
+   "primary": false
+  }
  ]
 };

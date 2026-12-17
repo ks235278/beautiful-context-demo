@@ -1282,6 +1282,13 @@
       credit: '作者 Avi1111 dr. avishai teicher／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Adolf_Hitler%27s_Bunker_in_Wolfsschanze.JPG',
       summary: '東プロイセンに築かれたヒトラーの総統大本営。1941年に建設が始まり、現在は遺跡となっている。'
+    },
+    gQuentinTarantino: {
+      title: 'クエンティン・タランティーノ', type: '人物', year: '1963', creator: '映画製作者（1963–）',
+      slug: 'quentin-tarantino', order: 182, image: 'img/works/quentin-tarantino.jpg',
+      credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg',
+      summary: 'アメリカの映画製作者。『パルプ・フィクション』などの監督・脚本を手がける。'
     }
   };
 
@@ -7511,6 +7518,34 @@
           '<p><strong>映画『ヒトラー〜最期の12日間〜』は、秘書トラウドル・ユンゲがヴォルフスシャンツェで採用される場面から始まる。</strong></p>' +
           '<p>舞台は1942年11月。東プロイセンのラステンブルクに置かれた総統大本営の一つで、ユンゲはヒトラーの秘書採用試験を受ける。映画はこの出会いを入口に、ベルリンでの最後の日々へ進んでいく。</p>' +
           '<p>ヴォルフスシャンツェは1941年に建設が始まり、ヒトラーが総統大本営のなかで最も長く滞在した場所だ。映画の中心となる1945年のベルリンとは別の場所だが、ユンゲの物語をたどれば、狼の巣はその始点として結びついている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fujimoto-tatsuki--quentin-tarantino',
+      createdAt: '2026-12-17T03:36:43.307Z',
+      updatedAt: '2026-12-17T03:36:43.307Z',
+      a: W.fujimoto,
+      b: W.gQuentinTarantino,
+      context: {
+        routeName: '映画の引用',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『ルックバック』',
+        score: [4, 4, 5, 4],
+        headline: '漫画に映った\nタランティーノ',
+        slug: 'fujimoto-tatsuki--quentin-tarantino',
+        relation: '藤本タツキ ── 『ルックバック』 ── クエンティン・タランティーノ',
+        leftStation: '藤本タツキ',
+        rightStation: 'クエンティン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>映画の引用が話題の『ルックバック』には、藤本タツキがオマージュしたタランティーノ作品の痕跡が描き込まれている。</strong></p>' +
+          '<p>日本語版ウィキペディアは、藤本が『ルックバック』でタランティーノ監督作品をオマージュし、映画からの影響を公言していると記す。NiEWの記事は、具体的に『ワンス・アポン・ア・タイム・イン・ハリウッド』をモチーフの一つとし、作中の背景にパッケージらしきものがあると指摘する。</p>' +
+          '<p>同作は、1969年のシャロン・テート殺人事件を扱うタランティーノ監督作である。『ルックバック』は事件そのものを再現するのでなく、現実の悲劇をフィクションで書き換える映画の手つきを、漫画のなかに引用している。</p>'
       }
     }
   ];
