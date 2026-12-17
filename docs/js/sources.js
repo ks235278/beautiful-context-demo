@@ -6370,5 +6370,25 @@ window.BC_SOURCES = {
    "url": "https://philipdick.com/biography/bibliography/",
    "primary": true
   }
+ ],
+ "wim-wenders--kamakura": [
+  {
+   "title": "Tokyo-Ga",
+   "site": "Wim Wenders Stiftung",
+   "url": "https://wimwendersstiftung.de/film/tokyo-ga/",
+   "primary": true
+  },
+  {
+   "title": "Tokyo-Ga",
+   "site": "Harvard Film Archive",
+   "url": "https://harvardfilmarchive.org/calendar/tokyo-ga-2003-11",
+   "primary": false
+  },
+  {
+   "title": "Tokyo-Ga",
+   "site": "BFI / Sight and Sound",
+   "url": "https://bfidatadigipres.github.io/pdf/2023-09-03-tokyo-ga.pdf",
+   "primary": false
+  }
  ]
 };
