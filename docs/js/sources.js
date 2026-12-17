@@ -6522,5 +6522,25 @@ window.BC_SOURCES = {
    "url": "https://www.univcoop.or.jp/fresh/book/izumi/news/news_detail_733.html",
    "primary": false
   }
+ ],
+ "hosono-haruomi--the-sinking-of-the-titanic": [
+  {
+   "title": "細野晴臣",
+   "site": "Wikipedia（日本語版保存ページ）",
+   "url": "https://www.wikipedia-is-dead.com/wiki/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3",
+   "primary": false
+  },
+  {
+   "title": "The Sinking of the Titanic",
+   "site": "Gavin Bryars 公式サイト",
+   "url": "https://gavinbryars.com/post/the-sinking-of-the-titanic-2",
+   "primary": true
+  },
+  {
+   "title": "ギャヴィン・ブライヤーズ ライヴ at ボルタンスキー：タイタニック号の沈没",
+   "site": "水戸芸術館",
+   "url": "https://www.arttowermito.or.jp/gallery/lineup/article_2345.html",
+   "primary": true
+  }
  ]
 };
