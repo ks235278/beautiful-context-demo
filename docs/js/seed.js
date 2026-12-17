@@ -1275,6 +1275,13 @@
       credit: '作者 おむこさん志望／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tama_Cemetery_Entrance.jpg',
       summary: '東京都府中市と小金井市にまたがる都立霊園。1923年に開園した、日本初の公園墓地である。'
+    },
+    gWolfsschanze: {
+      title: 'ヴォルフスシャンツェ', type: '場所', year: '1941', creator: 'ナチス・ドイツ',
+      slug: 'wolfsschanze', order: 181, image: 'img/works/wolfsschanze.jpg',
+      credit: '作者 Avi1111 dr. avishai teicher／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Adolf_Hitler%27s_Bunker_in_Wolfsschanze.JPG',
+      summary: '東プロイセンに築かれたヒトラーの総統大本営。1941年に建設が始まり、現在は遺跡となっている。'
     }
   };
 
@@ -7476,6 +7483,34 @@
           '<p><strong>細野晴臣は、1912年のタイタニック号沈没を生き延びた細野正文の孫であり、正文の体験は1997年公開の映画『タイタニック』をめぐる文章でも語られてきた。</strong></p>' +
           '<p>細野正文は鉄道院の在外研究員としてロシアでの調査を終え、イギリスから日本へ帰る途中にタイタニック号へ乗船した。救命ボートに移って生還した経験を、自身の手記に記録している。</p>' +
           '<p>映画公開翌年の1998年、細野晴臣はウォルター・ロード『タイタニック号の最期』再刊時に、祖父についての文章を寄せたと紹介されている。映画が描く大事故の歴史は、晴臣にとって家族の記録にも接する出来事だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-downfall--wolfsschanze',
+      createdAt: '2026-12-17T03:06:35.541Z',
+      updatedAt: '2026-12-17T03:06:35.541Z',
+      a: W.downfall,
+      b: W.gWolfsschanze,
+      context: {
+        routeName: '秘書の始まり',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'トラウドル・ユンゲ',
+        score: [4, 3, 4, 4],
+        headline: '映画の冒頭は、\n狼の巣から始まる。',
+        slug: 'downfall--wolfsschanze',
+        relation: '映画『ヒトラー〜最期の12日間〜』 ── トラウドル・ユンゲ ── ヴォルフスシャンツェ',
+        leftStation: 'ヒトラー〜最期の12日間〜',
+        rightStation: 'ヴォルフスシャンツェ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>映画『ヒトラー〜最期の12日間〜』は、秘書トラウドル・ユンゲがヴォルフスシャンツェで採用される場面から始まる。</strong></p>' +
+          '<p>舞台は1942年11月。東プロイセンのラステンブルクに置かれた総統大本営の一つで、ユンゲはヒトラーの秘書採用試験を受ける。映画はこの出会いを入口に、ベルリンでの最後の日々へ進んでいく。</p>' +
+          '<p>ヴォルフスシャンツェは1941年に建設が始まり、ヒトラーが総統大本営のなかで最も長く滞在した場所だ。映画の中心となる1945年のベルリンとは別の場所だが、ユンゲの物語をたどれば、狼の巣はその始点として結びついている。</p>'
       }
     }
   ];

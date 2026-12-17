@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/downfall--wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--titanic-1997/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--hosono-masabumi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-masabumi--tama-cemetery/</loc><lastmod>2026-12-17</lastmod></url>
@@ -101,9 +102,9 @@
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--king-lear/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/king-lear--william-shakespeare/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/anthony-hopkins--the-bunker/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-bunker--downfall/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-bunker--downfall/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/think-different--uniqlock/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/downfall--bruno-ganz/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/downfall--bruno-ganz/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/bruno-ganz--wings-of-desire/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--jonathan-demme/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--anthony-hopkins/</loc><lastmod>2026-12-09</lastmod></url>
@@ -230,6 +231,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/downfall/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hosono-haruomi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/titanic-1997/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/night-on-the-galactic-railroad/</loc><lastmod>2026-12-17</lastmod></url>
@@ -328,7 +331,6 @@
   <url><loc>https://beautifulcontext.com/w/pearl-s-buck/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kudo-kankuro/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-bunker-1981/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/downfall/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/think-different/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/uniqlock/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/bruno-ganz/</loc><lastmod>2026-11-04</lastmod></url>
@@ -413,9 +415,9 @@
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-17</lastmod></url>

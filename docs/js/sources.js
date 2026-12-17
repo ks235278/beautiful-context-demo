@@ -6212,5 +6212,31 @@ window.BC_SOURCES = {
    "url": "https://bunshun.jp/articles/-/45331?page=4",
    "primary": false
   }
+ ],
+ "downfall--wolfsschanze": [
+  {
+   "title": "ヒトラー 〜最期の12日間〜",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%88%E3%83%A9%E3%83%BC_%E3%80%9C%E6%9C%80%E6%9C%9F%E3%81%AE12%E6%97%A5%E9%96%93%E3%80%9C",
+   "primary": false
+  },
+  {
+   "title": "ヴォルフスシャンツェ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%95%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%84%E3%82%A7",
+   "primary": false
+  },
+  {
+   "title": "Der Kommandant Führerhauptquartier",
+   "site": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/der-kommandant-fuehrerhauptquartier/",
+   "primary": true
+  },
+  {
+   "title": "Der Untergang",
+   "site": "Das Erste（ARD）",
+   "url": "https://www.daserste.de/unterhaltung/film/der-untergang/sendung/der-untergang-142.html",
+   "primary": true
+  }
  ]
 };
