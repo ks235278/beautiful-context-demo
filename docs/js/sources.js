@@ -6316,5 +6316,25 @@ window.BC_SOURCES = {
    "url": "https://www.shogakukan.co.jp/pr/100dora/img/100dora_pamphlet.pdf#page=2",
    "primary": true
   }
+ ],
+ "look-back--sharon-tate": [
+  {
+   "title": "『ルックバック』批評:受け手に湧き上がる衝動によって駆動する物語",
+   "site": "電ファミニコゲーマー",
+   "url": "https://news.denfaminicogamer.jp/kikakuthetower/210730b",
+   "primary": false
+  },
+  {
+   "title": "Quentin Tarantino on Once upon a Time… in Hollywood",
+   "site": "BFI Sight and Sound",
+   "url": "https://www.bfi.org.uk/sight-and-sound/interviews/live-die-la-quentin-tarantino-once-upon-time-hollywood",
+   "primary": true
+  },
+  {
+   "title": "The True Story Behind Once Upon a Time in Hollywood",
+   "site": "TIME",
+   "url": "https://time.com/5635298/once-upon-a-time-in-hollywood-true-story/",
+   "primary": false
+  }
  ]
 };
