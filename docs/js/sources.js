@@ -6198,5 +6198,19 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/cards/000081/files/43737_19215.html",
    "primary": true
   }
+ ],
+ "hosono-haruomi--titanic-1997": [
+  {
+   "title": "【独自レポート】タイタニック号に乗った唯一の日本人は新潟県上越市出身だった！ 孫はYMOの細野晴臣さん",
+   "site": "にいがた経済新聞",
+   "url": "https://www.niikei.jp/725340/",
+   "primary": false
+  },
+  {
+   "title": "「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか　一人の日本人乗客が結ぶ2つの“残されたものの物語”",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/45331?page=4",
+   "primary": false
+  }
  ]
 };
