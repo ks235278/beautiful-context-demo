@@ -7392,5 +7392,19 @@ window.BC_SOURCES = {
    "url": "https://www.shakespearesglobe.com/discover/william-shakespeare/shakespeares-plays/a-midsummer-nights-dream/",
    "primary": true
   }
+ ],
+ "the-wind-rises--hayao-miyazaki": [
+  {
+   "title": "風立ちぬ（2013）",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  },
+  {
+   "title": "スタジオジブリの歴史",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/history/",
+   "primary": true
+  }
  ]
 };
