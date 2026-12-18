@@ -1446,6 +1446,11 @@
       credit: '作者 John Thaxter／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Peter_Brook.JPG',
       summary: 'イギリスの演出家、映画監督。舞台と映画の双方でシェイクスピア作品を手がけた。'
+    },
+    gKyuurokushikiRikujouKougekiki: {
+      title: '九六式陸上攻撃機', type: '乗り物', year: '1935', creator: '本庄季郎・三菱内燃機株式会社',
+      slug: 'kyuurokushiki-rikujou-kougekiki', order: 206, image: '',
+      summary: '日本海軍の陸上攻撃機。高い航続性能をもち、九六陸攻とも呼ばれた。'
     }
   };
 
@@ -8515,6 +8520,34 @@
           '<p><strong>ピーター・ブルックは、ポール・スコフィールド主演の舞台版『リア王』を経て、同じ戯曲を映画として脚本・監督した。</strong></p>' +
           '<p>ブルックが演出したロイヤル・シェイクスピア・カンパニーの舞台版は1962年にロンドンで開幕し、スコフィールドがリアを演じた。二人はこの舞台をニューヨークにも持ち込んでいる。</p>' +
           '<p>映画版ではブルックが脚本と監督を担い、スコフィールドが再びリアを演じた。白黒の画面に冬のデンマークの風景を置き、音楽をつけず、風の音などを響かせる。その映画はシェイクスピア戯曲をブルックが初めて映画化した作品でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamamoto-isoroku--kyuurokushiki-rikujou-kougekiki',
+      createdAt: '2026-12-18T13:15:19.529Z',
+      updatedAt: '2026-12-18T13:15:19.529Z',
+      a: W.gYamamotoIsoroku,
+      b: W.gKyuurokushikiRikujouKougekiki,
+      context: {
+        routeName: '航空本部の試作',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '長距離陸上攻撃機の開発',
+        score: [3, 3, 4, 4],
+        headline: '陸上基地から、\n遠い艦隊をねらう。',
+        slug: 'yamamoto-isoroku--kyuurokushiki-rikujou-kougekiki',
+        relation: '山本五十六 ── 長距離陸上攻撃機の開発 ── 九六式陸上攻撃機',
+        leftStation: '山本五十六',
+        rightStation: '九六式陸攻',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>航空本部技術部長だった山本五十六は、陸上攻撃機の試作決定と、その後の開発に深く関与した。九六式陸上攻撃機は、その開発の成果として1936年に制式化された。</strong></p>' +
+          '<p>海軍は、艦隊決戦に先立ち、陸上基地から敵艦隊を攻撃する長距離機を構想した。航空本部は1932年に試作を決め、山本らが計画を検討した。設計主務者は三菱の本庄季郎であり、山本ひとりが機体を作ったわけではない。</p>' +
+          '<p>三菱製の九六陸攻は、魚雷または爆弾を最大800キロ搭載でき、行動半径は600海里とされた。マリアナ諸島やトラック島などの基地から敵艦隊を攻撃する構想を担った機体である。航空本部の机上で練られた長距離という条件が、島々の滑走路と海上の標的を結んでいた。</p>'
       }
     }
   ];

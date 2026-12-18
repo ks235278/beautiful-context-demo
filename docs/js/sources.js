@@ -6898,5 +6898,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF",
    "primary": false
   }
+ ],
+ "yamamoto-isoroku--kyuurokushiki-rikujou-kougekiki": [
+  {
+   "title": "海幹校戦略研究 第13巻第1号（通巻第26号）",
+   "site": "海上自衛隊幹部学校",
+   "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2023_06_00.pdf#page=85",
+   "primary": true
+  },
+  {
+   "title": "九六式陸上攻撃機",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%85%AD%E5%BC%8F%E9%99%B8%E4%B8%8A%E6%94%BB%E6%92%83%E6%A9%9F",
+   "primary": false
+  },
+  {
+   "title": "日本におけるエア・パワーの誕生と発展",
+   "site": "防衛研究所",
+   "url": "https://www.nids.mod.go.jp/event/proceedings/forum/pdf/2005/forum_j2005_06.pdf#page=15",
+   "primary": true
+  }
  ]
 };
