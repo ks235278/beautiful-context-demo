@@ -7116,5 +7116,31 @@ window.BC_SOURCES = {
    "url": "https://www.britishmuseum.org/sites/default/files/2024-07/British_Museum_Annual_Report_Accounts_2023-24.pdf",
    "primary": true
   }
+ ],
+ "night-on-the-galactic-railroad--tezuka-osamu": [
+  {
+   "title": "手塚治虫と賢治",
+   "site": "宮澤賢治の詩の世界",
+   "url": "https://ihatov.cc/blog/archives/2009/04/post_619.htm",
+   "primary": false
+  },
+  {
+   "title": "『手塚治虫エッセイ集成 ルーツと音楽』",
+   "site": "立東舎／リットーミュージック（PR TIMES）",
+   "url": "https://prtimes.jp/a/?c=5875&f=d5875-1946-pdf-0.pdf&r=1946",
+   "primary": true
+  },
+  {
+   "title": "プロフィール",
+   "site": "手塚治虫 TEZUKA OSAMU OFFICIAL",
+   "url": "https://tezukaosamu.net/jp/about/index.html",
+   "primary": true
+  },
+  {
+   "title": "図書カード：銀河鉄道の夜",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000081/card43737.html",
+   "primary": false
+  }
  ]
 };

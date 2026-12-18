@@ -1500,6 +1500,13 @@
       credit: '作者 Luke Massey & the Greater London National Park City Initiati／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:British_Museum_(aerial).jpg',
       summary: 'ロンドンのブルームズベリーにある国立博物館。1753年に創設され、世界各地の歴史と文化に関わるコレクションを所蔵する。'
+    },
+    gTezukaOsamu: {
+      title: '手塚治虫', type: '人物', year: '1928', creator: '漫画家（1928–1989）',
+      slug: 'tezuka-osamu', order: 214, image: 'img/works/tezuka-osamu.jpg',
+      credit: '手塚治虫の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Osamu_Tezuka_1951_Scan10008-2.JPG',
+      summary: '大阪府豊中市生まれの漫画家・アニメーション作家。漫画やアニメーションを幅広く手がけた。'
     }
   };
 
@@ -8850,6 +8857,34 @@
           '<p><strong>野宿したハムステッド・ヒースから大英博物館へ通い、ウィルソンは旧閲覧室で『アウトサイダー』を書いた。</strong></p>' +
           '<p>1950年代半ば、生活費を切り詰めるために寝袋で夜を過ごし、昼は博物館の閲覧室で執筆する。その日課は、彼の自伝を紹介する記事や本人の回想にも記されている。</p>' +
           '<p>博物館は1753年に創設され、1759年に一般公開された。巨大な収蔵品の陰に、書き手が机に向かう読書室があった。ウィルソンにとってここは、野外の寝床から毎朝向かう仕事場であり、最初の本が形になる場所でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-night-on-the-galactic-railroad--tezuka-osamu',
+      createdAt: '2026-12-18T17:54:23.420Z',
+      updatedAt: '2026-12-18T17:54:23.420Z',
+      a: W.xGinga,
+      b: W.gTezukaOsamu,
+      context: {
+        routeName: '空の読書',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「『銀河鉄道の夜』を読む」',
+        score: [3, 4, 4, 4],
+        headline: '飛行機の窓辺で\n賢治を読み返す',
+        slug: 'night-on-the-galactic-railroad--tezuka-osamu',
+        relation: '宮沢賢治『銀河鉄道の夜』 ── 「『銀河鉄道の夜』を読む」 ── 手塚治虫',
+        leftStation: '銀河鉄道の夜',
+        rightStation: '手塚治虫',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>手塚治虫は1985年、フランス滞在中に『銀河鉄道の夜』を読み返した体験をエッセイに記した。</strong></p>' +
+          '<p>その文章「『銀河鉄道の夜』を読む」は、朝日新聞の1985年7月7日紙面に掲載された。手塚は日仏文化サミットへの参加でフランスに滞在し、星が流れていく飛行機の窓辺で、ジョバンニになったような気分を味わったと書いている。</p>' +
+          '<p>手塚は別の箇所で、この作品の映像や音の豊かさにも触れている。物語の車窓から見える景色と、空を飛ぶ機内の夜空が重なったその読書体験は、作品を漫画家の目で読み直す一つの記録でもある。</p>'
       }
     }
   ];
