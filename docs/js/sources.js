@@ -7280,5 +7280,31 @@ window.BC_SOURCES = {
    "url": "https://www.oscars.org/oscars/ceremonies/2004",
    "primary": true
   }
+ ],
+ "terry-gilliam--alan-moore": [
+  {
+   "title": "Legendary Comics Writer Alan Moore on Superheroes, The League, and Making Magic",
+   "site": "WIRED",
+   "url": "https://www.wired.com/2009/02/ff-moore-qa/",
+   "primary": true
+  },
+  {
+   "title": "Marrakech Film Festival ’11: Terry Gilliam Talks 3D, ‘Harry Potter,’ ‘Watchmen’ & The Inoffensiveness Of Modern Comedy",
+   "site": "The Playlist",
+   "url": "https://theplaylist.net/marrakech-film-festival-11-terry-gilliam-talks-3d-harry-potter-watchmen-the-inoffensiveness-of-modern-comedy-20111215/",
+   "primary": true
+  },
+  {
+   "title": "Alan Moore",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/authors/2008721/alan-moore/",
+   "primary": true
+  },
+  {
+   "title": "テリー・ギリアム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AE%E3%83%AA%E3%82%A2%E3%83%A0",
+   "primary": false
+  }
  ]
 };
