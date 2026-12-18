@@ -7076,5 +7076,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%82%BA",
    "primary": false
   }
+ ],
+ "a-midsummer-nights-dream--william-shakespeare": [
+  {
+   "title": "A Midsummer Night's Dream, first edition",
+   "site": "Shakespeare Documented（Folger Shakespeare Library）",
+   "url": "https://shakespearedocumented.folger.edu/node/269",
+   "primary": true
+  },
+  {
+   "title": "A Midsummer Night’s Dream",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/",
+   "primary": true
+  },
+  {
+   "title": "About Shakespeare’s A Midsummer Night’s Dream",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/about-shakespeares-a-midsummer-nights-dream/",
+   "primary": true
+  }
  ]
 };
