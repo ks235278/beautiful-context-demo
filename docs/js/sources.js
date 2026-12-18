@@ -6978,5 +6978,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
    "primary": false
   }
+ ],
+ "hannah-arendt--mao-zedong": [
+  {
+   "title": "China the Anomaly: Hannah Arendt, Totalitarianism, and the Maoist Regime",
+   "site": "European Journal of Political Theory（SAGE Journals）",
+   "url": "https://journals.sagepub.com/doi/10.1177/1474885110363981",
+   "primary": false
+  },
+  {
+   "title": "ON THE CORRECT HANDLING OF CONTRADICTIONS AMONG THE PEOPLE",
+   "site": "Selected Works of Mao Tse-tung",
+   "url": "https://lenin.incn.dev/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
+   "primary": true
+  },
+  {
+   "title": "毛沢東",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
+   "primary": false
+  }
  ]
 };

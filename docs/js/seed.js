@@ -1465,6 +1465,13 @@
       credit: '作者 NBC Television／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Peter_Falk_Richard_Kiley_Colombo_1974.JPG',
       summary: '犯人が犯行を実行する様子を先に見せ、刑事コロンボが手がかりを積み上げて追い詰める米国のテレビミステリー。'
+    },
+    gMaoZedong: {
+      title: '毛沢東', type: '人物', year: '1893', creator: '中国の政治家・思想家（1893–1976）',
+      slug: 'mao-zedong', order: 209, image: 'img/works/mao-zedong.jpg',
+      credit: '作者 侯波（1924-2017）、孟庆彪（1925-1985）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Wv-1-6b_(page_1_crop)_(full_crop).jpg',
+      summary: '中国共産党の指導者で、中華人民共和国の建国を宣言し、1949年から死去まで同国の最高指導者を務めた。'
     }
   };
 
@@ -8646,6 +8653,34 @@
           '<p><strong>『刑事コロンボ』の生みの親ウィリアム・リンクは、コロンボの原型を『罪と罰』の判事ポルフィーリーだと語っている。</strong></p>' +
           '<p>ポルフィーリーは、老婆殺しを追う予審判事である。容疑者ラスコーリニコフとの対話を重ね、言葉の応酬で追い詰めていく。その捜査の姿に、リンクとリチャード・レヴィンソンは着目した。</p>' +
           '<p>二人はまず1960年のテレビ劇「Enough Rope」でコロンボを登場させ、舞台劇『殺人処方箋』を経て、1968年にピーター・フォーク主演のテレビ映画を制作した。原型はロシア文学の判事、そこから米国の刑事ドラマへ。犯人を先に見せる倒叙形式の中で、対話を重ねる捜査の面白さが受け継がれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hannah-arendt--mao-zedong',
+      createdAt: '2026-12-18T14:57:24.420Z',
+      updatedAt: '2026-12-18T14:57:24.420Z',
+      a: W.arendt,
+      b: W.gMaoZedong,
+      context: {
+        routeName: '全体主義論',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '全体主義',
+        score: [4, 3, 5, 5],
+        headline: '中国を見た思想家\n毛沢東をどう捉えたか',
+        slug: 'hannah-arendt--mao-zedong',
+        relation: 'ハンナ・アーレント ── 全体主義 ── 毛沢東',
+        leftStation: 'アーレント',
+        rightStation: '毛沢東',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>毛沢東体制を全体主義として捉える問いは、アーレントの全体主義論と中国を結ぶ接点になった。</strong></p>' +
+          '<p>アーレントは1949年、中国で全体主義が成立する見込みを高いと見ていた一方、文化大革命前夜には毛沢東体制の全体主義性について揺れる判断を示した。政治学者ピーター・ベールは、彼女の中国分析には事実誤認もあったと指摘しつつ、その理論が毛沢東体制を考える手がかりになったと論じている。</p>' +
+          '<p>接点の一つは、毛沢東の1957年演説『人民内部の矛盾を正しく処理することについて』である。アーレントは1958年の著作の注でこの演説に触れており、二人は全体主義という概念と、それをめぐる中国の政治を通じてつながっている。</p>'
       }
     }
   ];
