@@ -7260,5 +7260,25 @@ window.BC_SOURCES = {
    "url": "https://www.daily.co.jp/gossip/2018/01/12/0010889949.shtml",
    "primary": false
   }
+ ],
+ "lost-in-translation--spike-jonze": [
+  {
+   "title": "Sofia Coppola Discusses ‘Lost in Translation’ on Its 10th Anniversary",
+   "site": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/sofia-coppola-discusses-lost-in-translation-on-its-10th-anniversary",
+   "primary": false
+  },
+  {
+   "title": "Obvious History: Spike Jonze wooed Sofia Coppola with a fat suit",
+   "site": "Interview Magazine",
+   "url": "https://www.interviewmagazine.com/film/obvious-history-spike-jonze-wooed-sofia-coppola-fat-suit",
+   "primary": false
+  },
+  {
+   "title": "The 76th Academy Awards | 2004",
+   "site": "Academy of Motion Picture Arts and Sciences",
+   "url": "https://www.oscars.org/oscars/ceremonies/2004",
+   "primary": true
+  }
  ]
 };

@@ -1535,6 +1535,13 @@
       credit: '作者 U.S. Department of State／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yukiyoshi_Ozawa_20151205.jpg',
       summary: '日本の俳優。小澤征爾の長男で、映画やテレビドラマなどに出演する。'
+    },
+    gSpikeJonze: {
+      title: 'スパイク・ジョーンズ', type: '人物', year: '1969', creator: '映画監督（1969–）',
+      slug: 'spike-jonze', order: 219, image: 'img/works/spike-jonze.jpg',
+      credit: '作者 aphrodite-in-nyc／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Spike_Jonze_Her_Premiere_NYFF_2013_(cropped).jpg',
+      summary: 'アメリカの映画監督。ソフィア・コッポラとは1992年に出会い、1998年に結婚、2003年に離婚した。'
     }
   };
 
@@ -9053,6 +9060,34 @@
           '<p><strong>水戸芸術館開館20周年の舞台で、小澤征爾がメンデルスゾーンの音楽を指揮し、息子の小澤征悦が「夏の夜の夢」を朗読した。</strong></p>' +
           '<p>2009年4月、水戸芸術館コンサートホールATMで収録された公演は、メンデルスゾーン生誕200年も記念していた。征爾の指揮のもと、水戸室内管弦楽団がピアノ協奏曲第1番と劇音楽「夏の夜の夢」を演奏し、小澅征悦はシェイクスピアの言葉を声にした。</p>' +
           '<p>父の仕事は音楽を束ね、息子の仕事はその音楽に重なる言葉を届けることだった。二人の共演は、親子という関係を越えて、オーケストラと朗読が同じ舞台で物語を立ち上げる一夜の記録として残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lost-in-translation--spike-jonze',
+      createdAt: '2026-12-18T20:26:53.780Z',
+      updatedAt: '2026-12-18T20:26:53.780Z',
+      a: W.xLit,
+      b: W.gSpikeJonze,
+      context: {
+        routeName: '海の向こう',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '東京での結婚生活',
+        score: [3, 4, 4, 4],
+        headline: '東京の映画に\n元夫の影が差す',
+        slug: 'lost-in-translation--spike-jonze',
+        relation: 'ソフィア・コッポラ『ロスト・イン・トランスレーション』 ── 東京での結婚生活 ── スパイク・ジョーンズ',
+        leftStation: 'ロスト・イン・トランスレーション',
+        rightStation: 'スパイク・ジョーンズ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>2003年の東京を舞台にした『ロスト・イン・トランスレーション』には、ソフィア・コッポラが当時の夫スパイク・ジョーンズとの関係をもとにした人物造形がある。</strong></p>' +
+          '<p>映画でシャーロットの夫ジョンを演じるのは、写真家として東京に来たジョヴァンニ・リビシである。コッポラは公開10周年のインタビューで、夫の人物そのものをジョーンズの写しと断定せず、「夫との関係は、その時に自分が経験していたことがもとになった」と語った。</p>' +
+          '<p>二人は1992年、ソニック・ユースの「100%」のミュージックビデオ撮影で出会い、1998年に結婚、2003年に離婚した。同じ年に公開された映画は、東京で過ごした時間と結婚生活の揺らぎを、一人の若い妻と写真家の夫の距離に移し替えた。海を渡った東京の風景に、コッポラ自身の記憶が重なる。</p>'
       }
     }
   ];
