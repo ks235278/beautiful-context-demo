@@ -1549,6 +1549,13 @@
       credit: '作者 Fimb／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Alan_Moore_(2).jpg',
       summary: 'イギリスの漫画家・作家。『ウォッチメン』『Vフォー・ヴェンデッタ』などの作品で知られる。'
+    },
+    gHayaoMiyazaki: {
+      title: '宮崎駿', type: '人物', year: '1941', creator: 'アニメーション映画監督・アニメーター・漫画家（1941–）',
+      slug: 'hayao-miyazaki', order: 221, image: 'img/works/hayao-miyazaki.jpg',
+      credit: '作者 Natasha Baucas at https://www.flickr.com/photos/sdnatasha/／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg',
+      summary: '日本のアニメーション映画監督、アニメーター、漫画家。スタジオジブリ作品などで知られる。'
     }
   };
 
@@ -9179,6 +9186,34 @@
           '<p><strong>南方熊楠は大英博物館の図書館で本を読み写し、帰国までに52冊の「ロンドン抜書」を作った。</strong></p>' +
           '<p>ロンドンに着いたのは1892年。熊楠は1893年に大英博物館への出入りを許され、東洋関係の文物の整理にも携わった。1895年から図書館で民俗学や博物学、旅行記などの筆写を始めたと、国立科学博物館の年譜にある。</p>' +
           '<p>抜書は、館の蔵書から得た知識を手元に集める作業だった。龍谷大学教授・松居竜五の解説によれば、52冊は一万ページを超え、英語や日本語など複数の言語で書かれた約700冊を写したものだ。大英博物館の閲覧席から生まれたノートが、熊楠の比較民俗学の足場になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-der-zauberberg--hayao-miyazaki',
+      createdAt: '2026-12-18T22:07:50.568Z',
+      updatedAt: '2026-12-18T22:07:50.568Z',
+      a: W.lZauberberg,
+      b: W.gHayaoMiyazaki,
+      context: {
+        routeName: '映画の中の小説',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ハンス・カストルプ',
+        score: [3, 4, 4, 4],
+        headline: '小説の名が、\n映画の人物になる。',
+        slug: 'der-zauberberg--hayao-miyazaki',
+        relation: 'トーマス・マン『魔の山』 ── ハンス・カストルプ ── 宮崎駿',
+        leftStation: '『魔の山』',
+        rightStation: '宮崎駿',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>宮崎駿は『風立ちぬ』に、トーマス・マン『魔の山』の主人公と同じ名を持つドイツ人、カストルプを登場させた。</strong></p>' +
+          '<p>映画の舞台となる高原のホテルで、カストルプは二郎に「ここは魔の山です」と告げる。新潮社の記事は、彼の名が小説の主人公ハンス・カストルプと同じであり、ホテルをダヴォスのサナトリウムになぞらえる台詞があると紹介している。</p>' +
+          '<p>スタジオジブリの作品ページによれば、『風立ちぬ』は2013年公開で、原作・脚本・監督は宮崎駿である。映画の中の人物名と台詞によって、マンの小説は物語の背景をなぞる目印として置かれた。</p>'
       }
     }
   ];

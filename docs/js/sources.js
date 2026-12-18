@@ -7352,5 +7352,25 @@ window.BC_SOURCES = {
    "url": "https://www.minakatakumagusu-kinenkan.jp/english/exhibition-guide/corner2/corner2-2",
    "primary": true
   }
+ ],
+ "der-zauberberg--hayao-miyazaki": [
+  {
+   "title": "ジブリ映画「風立ちぬ」を深く理解するための新潮文庫4作品",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/bunko/blog/2013/08/20.html",
+   "primary": false
+  },
+  {
+   "title": "風立ちぬ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  },
+  {
+   "title": "INTERVIEW: Steve Alpert on Working for Ghibli, His Books, and Miyazaki",
+   "site": "Otaku USA Magazine",
+   "url": "https://otakuusamagazine.com/interview-steve-alpert-on-working-for-ghibli-his-books-and-miyazaki/",
+   "primary": false
+  }
  ]
 };
