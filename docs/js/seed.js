@@ -1451,6 +1451,13 @@
       title: '九六式陸上攻撃機', type: '乗り物', year: '1935', creator: '本庄季郎・三菱内燃機株式会社',
       slug: 'kyuurokushiki-rikujou-kougekiki', order: 206, image: '',
       summary: '日本海軍の陸上攻撃機。高い航続性能をもち、九六陸攻とも呼ばれた。'
+    },
+    gAMidsummerNightsDream: {
+      title: '『夏の夜の夢』', type: '戯曲', year: '1595', creator: 'ウィリアム・シェイクスピア',
+      slug: 'a-midsummer-nights-dream', order: 207, image: 'img/works/a-midsummer-nights-dream.jpg',
+      credit: '作者 Photo taken by Cowardly Lion／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:FirstFolioMidsummer.jpg',
+      summary: 'シェイクスピア作の喜劇。若者たちと妖精たちが織りなす、森を舞台にした戯曲。'
     }
   };
 
@@ -8548,6 +8555,34 @@
           '<p><strong>航空本部技術部長だった山本五十六は、陸上攻撃機の試作決定と、その後の開発に深く関与した。九六式陸上攻撃機は、その開発の成果として1936年に制式化された。</strong></p>' +
           '<p>海軍は、艦隊決戦に先立ち、陸上基地から敵艦隊を攻撃する長距離機を構想した。航空本部は1932年に試作を決め、山本らが計画を検討した。設計主務者は三菱の本庄季郎であり、山本ひとりが機体を作ったわけではない。</p>' +
           '<p>三菱製の九六陸攻は、魚雷または爆弾を最大800キロ搭載でき、行動半径は600海里とされた。マリアナ諸島やトラック島などの基地から敵艦隊を攻撃する構想を担った機体である。航空本部の机上で練られた長距離という条件が、島々の滑走路と海上の標的を結んでいた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-peter-brook--a-midsummer-nights-dream',
+      createdAt: '2026-12-18T13:40:35.741Z',
+      updatedAt: '2026-12-18T13:40:35.741Z',
+      a: W.gPeterBrook,
+      b: W.gAMidsummerNightsDream,
+      context: {
+        routeName: '白い箱の夢',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1970年のRSC上演',
+        score: [3, 4, 5, 4],
+        headline: '妖精の森を白い箱へ\nブルックの舞台転換',
+        slug: 'peter-brook--a-midsummer-nights-dream',
+        relation: 'ピーター・ブルック ── 1970年のRSC上演 ── 『夏の夜の夢』',
+        leftStation: 'ピーター・ブルック',
+        rightStation: '夏の夜の夢',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1970年、ピーター・ブルックはロイヤル・シェイクスピア・カンパニーで『夏の夜の夢』を演出し、妖精の森を白い箱と空中ブランコの舞台へ置き換えた。</strong></p>' +
+          '<p>森やアテネの宮廷を描く伝統的な装置に代わり、美術家サリー・ジェイコブズが設計したのは、明るく照らされた白い箱だった。俳優たちは鮮やかな絹の衣装をまとい、皿回しや空中ブランコなど、サーカスを思わせる動きを見せた。</p>' +
+          '<p>ブルックはオーベロンとシーシアス、ティターニアとヒポリタをそれぞれ同じ俳優に演じさせ、人間の宮廷と妖精の世界を重ねた。RSCによれば、初演は1970年8月27日。シェイクスピアの喜劇を、舞台の仕掛けと配役によって読み替えた上演である。</p>'
       }
     }
   ];

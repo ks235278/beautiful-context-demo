@@ -6918,5 +6918,25 @@ window.BC_SOURCES = {
    "url": "https://www.nids.mod.go.jp/event/proceedings/forum/pdf/2005/forum_j2005_06.pdf#page=15",
    "primary": true
   }
+ ],
+ "peter-brook--a-midsummer-nights-dream": [
+  {
+   "title": "Peter Brook 1970 production",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/past-productions/peter-brook-1970-production",
+   "primary": true
+  },
+  {
+   "title": "Fifty years of Brook's Dream",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/news/archive/fifty-years-of-brooks-dream",
+   "primary": true
+  },
+  {
+   "title": "夏の夜の夢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A4%A2",
+   "primary": false
+  }
  ]
 };
