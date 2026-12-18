@@ -7306,5 +7306,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AE%E3%83%AA%E3%82%A2%E3%83%A0",
    "primary": false
   }
+ ],
+ "apocalypse-now--spike-jonze": [
+  {
+   "title": "Apocalypse Now",
+   "site": "American Film Institute",
+   "url": "https://watch.afi.com/movie/apocalypse-now",
+   "primary": true
+  },
+  {
+   "title": "Being John Malkovich",
+   "site": "Yale Film Study Center",
+   "url": "https://web.library.yale.edu/sites/default/files/files/Malkovich%20Notes.pdf",
+   "primary": false
+  },
+  {
+   "title": "‘John Malkovich isn’t me’: John Malkovich remembers ‘Being John Malkovich’",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/entertainment-arts/movies/story/2024-10-29/being-john-malkovich-spike-jonze-charlie-kaufman",
+   "primary": false
+  },
+  {
+   "title": "Being John Malkovich",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/28055-being-john-malkovich",
+   "primary": true
+  }
  ]
 };
