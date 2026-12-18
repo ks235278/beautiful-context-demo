@@ -7096,5 +7096,25 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/about-shakespeares-a-midsummer-nights-dream/",
    "primary": true
   }
+ ],
+ "colin-wilson--british-museum": [
+  {
+   "title": "Colin Wilson's autobiography",
+   "site": "Colin Wilson World",
+   "url": "https://www.colinwilsonworld.net/the-autobiography",
+   "primary": true
+  },
+  {
+   "title": "Look back in wonder",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/books/2006/aug/12/society",
+   "primary": false
+  },
+  {
+   "title": "The British Museum: Report and Accounts 2023-24",
+   "site": "大英博物館",
+   "url": "https://www.britishmuseum.org/sites/default/files/2024-07/British_Museum_Annual_Report_Accounts_2023-24.pdf",
+   "primary": true
+  }
  ]
 };

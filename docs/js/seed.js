@@ -1493,6 +1493,13 @@
       credit: '作者 ABC／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Robin_Williams_1978.jpg',
       summary: 'アメリカの俳優・コメディアン。映画『バイセンテニアル・マン』で、アシモフの物語をもとにした主人公アンドリューを演じた。'
+    },
+    gBritishMuseum: {
+      title: '大英博物館', type: '場所', year: '1753', creator: '大英博物館',
+      slug: 'british-museum', order: 213, image: 'img/works/british-museum.jpg',
+      credit: '作者 Luke Massey & the Greater London National Park City Initiati／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:British_Museum_(aerial).jpg',
+      summary: 'ロンドンのブルームズベリーにある国立博物館。1753年に創設され、世界各地の歴史と文化に関わるコレクションを所蔵する。'
     }
   };
 
@@ -8815,6 +8822,34 @@
           '<p><strong>『夏の夜の夢』の1600年初版は、その標題紙に「ウィリアム・シェイクスピア作」と記し、戯曲と作者を結びつけている。</strong></p>' +
           '<p>初版の題は「A midsommer nights dreame」。標題紙には、チェンバレン卿一座によって幾度も公に上演されたこと、そしてウィリアム・シェイクスピアが書いたことが記されている。上演の履歴と作者名が、一枚の紙面に並ぶ。</p>' +
           '<p>フォルジャー・シェイクスピア図書館が所蔵するこの初版は、1600年にロンドンで刊行された四つ折り本である。妖精や恋人、職人たちが交差する喜劇の作者名は、後世の伝記だけでなく、作品が生前に印刷された時点の記録にも残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-colin-wilson--british-museum',
+      createdAt: '2026-12-18T17:29:01.156Z',
+      updatedAt: '2026-12-18T17:29:01.156Z',
+      a: W.wilson,
+      b: W.gBritishMuseum,
+      context: {
+        routeName: '野宿と読書室',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '旧閲覧室',
+        score: [3, 4, 4, 4],
+        headline: '夜はヒースで眠り、\n昼は博物館で書いた。',
+        slug: 'colin-wilson--british-museum',
+        relation: 'コリン・ウィルソン ── 旧閲覧室 ── 大英博物館',
+        leftStation: 'コリン・ウィルソン',
+        rightStation: '大英博物館',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>野宿したハムステッド・ヒースから大英博物館へ通い、ウィルソンは旧閲覧室で『アウトサイダー』を書いた。</strong></p>' +
+          '<p>1950年代半ば、生活費を切り詰めるために寝袋で夜を過ごし、昼は博物館の閲覧室で執筆する。その日課は、彼の自伝を紹介する記事や本人の回想にも記されている。</p>' +
+          '<p>博物館は1753年に創設され、1759年に一般公開された。巨大な収蔵品の陰に、書き手が机に向かう読書室があった。ウィルソンにとってここは、野外の寝床から毎朝向かう仕事場であり、最初の本が形になる場所でもあった。</p>'
       }
     }
   ];
