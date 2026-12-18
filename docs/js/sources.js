@@ -7030,5 +7030,25 @@ window.BC_SOURCES = {
    "url": "https://www.nikkan-gendai.com/articles/view/geino/141255",
    "primary": false
   }
+ ],
+ "bob-dylan--miura-jun": [
+  {
+   "title": "「老い」と音楽の趣味の関係。みうらじゅんの音楽遍歴を振り返り、聞いてみた",
+   "site": "Always Listening by Audio-Technica",
+   "url": "https://www.audio-technica.co.jp/always-listening/articles/miurajun/",
+   "primary": true
+  },
+  {
+   "title": "みうらじゅん",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/writer/2872/",
+   "primary": true
+  },
+  {
+   "title": "ボブ・ディラン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%83%BB%E3%83%87%E3%82%A3%E3%83%A9%E3%83%B3",
+   "primary": false
+  }
  ]
 };

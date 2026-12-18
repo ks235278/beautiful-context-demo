@@ -1479,6 +1479,13 @@
       credit: '坂本龍馬の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakamoto_Ryoma.jpg',
       summary: '土佐藩郷士の家に生まれ、幕末に志士として活動した人物。亀山社中を結成し、薩長同盟の成立にも協力した。'
+    },
+    gMiuraJun: {
+      title: 'みうらじゅん', type: '人物', year: '1958', creator: '漫画家・イラストレーター（1958–）',
+      slug: 'miura-jun', order: 211, image: 'img/works/miura-jun.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Miura_Jun_from_%22I_am_a_pervert%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(32829392573).jpg',
+      summary: '京都市生まれの漫画家、イラストレーター。漫画やエッセイのほか、「マイブーム」「ゆるキャラ」などの言葉でも知られる。'
     }
   };
 
@@ -8717,6 +8724,34 @@
           '<p>武田が龍馬を敬愛していたことは、海援隊の名にも表れている。龍馬が結成した海援隊にちなみ、武田ら三人は1971年にグループを結成した。</p>' +
           '<p>龍馬は1836年生まれで、1867年に亡くなった。公的な紹介では33歳とされるが、これは数え年で、満年齢では31歳だった。武田の33歳は満年齢であり、同じ「33」でも数え方は異なる。</p>' +
           '<p>武田は1982年の解散について、龍馬が殺された年齢に自分もなり、海援隊の名を龍馬に返してよい頃だと思ったと語っている。グループは1994年に再結成された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-bob-dylan--miura-jun',
+      createdAt: '2026-12-18T16:12:15.073Z',
+      updatedAt: '2026-12-18T16:12:15.073Z',
+      a: W.xDylan,
+      b: W.gMiuraJun,
+      context: {
+        routeName: '拓郎経由',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '吉田拓郎',
+        score: [3, 4, 4, 3],
+        headline: '拓郎を経て\nディランへ',
+        slug: 'bob-dylan--miura-jun',
+        relation: 'ボブ・ディラン ── 吉田拓郎 ── みうらじゅん',
+        leftStation: 'ボブ・ディラン',
+        rightStation: 'みうらじゅん',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>みうらじゅんがボブ・ディランを知った入口は、吉田拓郎だった。</strong></p>' +
+          '<p>中学三年で吉田拓郎に夢中になり、「拓郎さんになりたい」とギターを始めたみうらは、拓郎を通してディランを知ったと振り返る。京都から届いた憧れは、やがて海の向こうの歌い手へ向かった。</p>' +
+          '<p>1970年代、みうらはディランのアルバムを順に買い集め、『Bringing It All Back Home』に出会った驚きを今も覚えているという。サングラスもディランがかけていたことがきっかけだと語る。拓郎を経由した出会いは、聴く音楽だけでなく、彼の装いにも痕跡を残している。</p>'
       }
     }
   ];
