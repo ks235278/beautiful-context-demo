@@ -6872,5 +6872,31 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/film/15a15bb4-4074-52fb-9ae7-792406d3e2af/things-to-come",
    "primary": true
   }
+ ],
+ "king-lear--peter-brook": [
+  {
+   "title": "King Lear",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/54423",
+   "primary": true
+  },
+  {
+   "title": "King Lear. 1971. Written and directed by Peter Brook",
+   "site": "MoMA",
+   "url": "https://www.moma.org/calendar/events/2397",
+   "primary": true
+  },
+  {
+   "title": "リア王",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E7%8E%8B",
+   "primary": false
+  },
+  {
+   "title": "ピーター・ブルック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF",
+   "primary": false
+  }
  ]
 };

@@ -1439,6 +1439,13 @@
       credit: '作者 Strauss-Peyton Studio／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg',
       summary: 'イギリスの喜劇俳優、映画製作者。無声映画の時代から、自ら出演・監督・製作を担った。'
+    },
+    gPeterBrook: {
+      title: 'ピーター・ブルック', type: '人物', year: '1925', creator: '演出家（1925–2022）',
+      slug: 'peter-brook', order: 205, image: 'img/works/peter-brook.jpg',
+      credit: '作者 John Thaxter／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Peter_Brook.JPG',
+      summary: 'イギリスの演出家、映画監督。舞台と映画の双方でシェイクスピア作品を手がけた。'
     }
   };
 
@@ -8480,6 +8487,34 @@
           '<p><strong>H・G・ウェルズは自作『来るべき世界』の映画化にあたり、懇意にしていたチャールズ・チャップリンに助言を求めた。</strong></p>' +
           '<p>二人の関わりは助言だけではない。チャップリンは1921年のロンドン訪問中、ウェルズの家に滞在したと記録されている。大群衆の歓迎を受け、著名人との社交もあった旅のなかに、作家の家を訪ねる時間があった。</p>' +
           '<p>『来るべき世界』はウェルズが脚本を担当し、ウィリアム・キャメロン・メンジースが監督した1936年の映画である。原作の未来史をスクリーンに移す過程で、喜劇映画の巨匠は助言者として関わった。作品の方向を決める立場はウェルズにあり、チャップリンとの交流は、その構想を映画へ運ぶ一つの手がかりとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-king-lear--peter-brook',
+      createdAt: '2026-12-18T12:49:47.141Z',
+      updatedAt: '2026-12-18T12:49:47.141Z',
+      a: W.lLear,
+      b: W.gPeterBrook,
+      context: {
+        routeName: '舞台から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『リア王』の舞台・映画化',
+        score: [3, 4, 4, 5],
+        headline: '舞台で育てたリア王を\nブルックは映画にした。',
+        slug: 'king-lear--peter-brook',
+        relation: 'シェイクスピア『リア王』 ── 『リア王』の舞台・映画化 ── ピーター・ブルック',
+        leftStation: 'リア王',
+        rightStation: 'ピーター・ブルック',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>ピーター・ブルックは、ポール・スコフィールド主演の舞台版『リア王』を経て、同じ戯曲を映画として脚本・監督した。</strong></p>' +
+          '<p>ブルックが演出したロイヤル・シェイクスピア・カンパニーの舞台版は1962年にロンドンで開幕し、スコフィールドがリアを演じた。二人はこの舞台をニューヨークにも持ち込んでいる。</p>' +
+          '<p>映画版ではブルックが脚本と監督を担い、スコフィールドが再びリアを演じた。白黒の画面に冬のデンマークの風景を置き、音楽をつけず、風の音などを響かせる。その映画はシェイクスピア戯曲をブルックが初めて映画化した作品でもあった。</p>'
       }
     }
   ];
