@@ -6826,5 +6826,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
    "primary": false
   }
+ ],
+ "matsuda-seiko--disneyland-anaheim": [
+  {
+   "title": "松田聖子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%81%96%E5%AD%90",
+   "primary": false
+  },
+  {
+   "title": "松田聖子デビューから４５年、伝説のプロデューサー若松宗雄が語る誕生秘話",
+   "site": "コモレバWEB",
+   "url": "https://www.conex-eco.co.jp/special-feature/145285/",
+   "primary": false
+  },
+  {
+   "title": "Happy 50th Birthday, Disneyland!",
+   "site": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/press-releases/happy-50th-birthday-disneyland/",
+   "primary": true
+  }
  ]
 };

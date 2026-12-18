@@ -1425,6 +1425,13 @@
       credit: '作者 United Press International／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Michael_Jackson_with_Grammy_Awards_in_1984.jpg',
       summary: 'アメリカの歌手、ソングライター、音楽プロデューサー、ダンサー。「Bad」などの楽曲と、物語性のある短編映像で知られる。'
+    },
+    gDisneylandAnaheim: {
+      title: 'ディズニーランド', type: '場所', year: '1955', creator: 'ウォルト・ディズニー・カンパニー',
+      slug: 'disneyland-anaheim', order: 203, image: 'img/works/disneyland-anaheim.jpg',
+      credit: 'ディズニーランドの画像／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Disneyland_Anaheim.jpg',
+      summary: 'アメリカ・カリフォルニア州アナハイムにあるテーマパーク。1955年に開園した。'
     }
   };
 
@@ -8410,6 +8417,34 @@
           '<p><strong>マイケル・ジャクソンの曲「Bad」をもとにした短編映画を、マーティン・スコセッシが監督した。歌と街の物語が、約18分の映像でひとつになる。</strong></p>' +
           '<p>1987年、アルバム『Bad』から生まれたこの映像は、通常のミュージックビデオより長く、前半には物語が置かれている。ポンピドゥー・センターの上映記録は、作品を16分と記し、アルバムを宣伝する映像として紹介している。</p>' +
           '<p>画面は白黒の街から始まり、ジャクソンの歌と踊りへ移る。スコセッシは振付を追う場面に、素早い切り返しよりも寄りの画や移動撮影を選んだと語っている。ポップソングの拍子が、街の空気を描く映画のリズムへ変わっていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-matsuda-seiko--disneyland-anaheim',
+      createdAt: '2026-12-18T11:37:11.294Z',
+      updatedAt: '2026-12-18T11:37:11.294Z',
+      a: W.lSeiko,
+      b: W.gDisneylandAnaheim,
+      context: {
+        routeName: '海の向こうへ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ミス・セブンティーンの優勝特典',
+        score: [4, 4, 4, 3],
+        headline: '応募の先にあったのは、\n西海岸のミッキー。',
+        slug: 'matsuda-seiko--disneyland-anaheim',
+        relation: '松田聖子 ── ミス・セブンティーンの優勝特典 ── ディズニーランド',
+        leftStation: '松田聖子',
+        rightStation: 'ディズニーランド',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>1978年、松田聖子はコンテストの優勝特典として、アメリカ西海岸のディズニーランドに招かれることを楽しみに応募した。</strong></p>' +
+          '<p>当時16歳、本名は蒲池法子。CBS・ソニーと集英社の雑誌『セブンティーン』が主催したコンテストで九州大会に優勝したが、全国大会への出場はかなわなかった。応募の動機には、歌手への憧れだけでなく、大好きなミッキーマウスに会えるという期待もあった。</p>' +
+          '<p>カリフォルニア州アナハイムのディズニーランドが開園したのは1955年。遠いアメリカの遊園地は、のちに日本のポップスを代表する歌手となる少女にとって、コンテストへ向かう小さな入口でもあった。海を越える夢は、まず一枚の応募から始まったのである。</p>'
       }
     }
   ];
