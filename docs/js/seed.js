@@ -1432,6 +1432,13 @@
       credit: 'ディズニーランドの画像／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Disneyland_Anaheim.jpg',
       summary: 'アメリカ・カリフォルニア州アナハイムにあるテーマパーク。1955年に開園した。'
+    },
+    gCharlesChaplin: {
+      title: 'チャールズ・チャップリン', type: '人物', year: '1889', creator: '喜劇俳優・映画製作者（1889–1977）',
+      slug: 'charles-chaplin', order: 204, image: 'img/works/charles-chaplin.jpg',
+      credit: '作者 Strauss-Peyton Studio／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg',
+      summary: 'イギリスの喜劇俳優、映画製作者。無声映画の時代から、自ら出演・監督・製作を担った。'
     }
   };
 
@@ -8445,6 +8452,34 @@
           '<p><strong>1978年、松田聖子はコンテストの優勝特典として、アメリカ西海岸のディズニーランドに招かれることを楽しみに応募した。</strong></p>' +
           '<p>当時16歳、本名は蒲池法子。CBS・ソニーと集英社の雑誌『セブンティーン』が主催したコンテストで九州大会に優勝したが、全国大会への出場はかなわなかった。応募の動機には、歌手への憧れだけでなく、大好きなミッキーマウスに会えるという期待もあった。</p>' +
           '<p>カリフォルニア州アナハイムのディズニーランドが開園したのは1955年。遠いアメリカの遊園地は、のちに日本のポップスを代表する歌手となる少女にとって、コンテストへ向かう小さな入口でもあった。海を越える夢は、まず一枚の応募から始まったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-h-g-wells--charles-chaplin',
+      createdAt: '2026-12-18T12:25:04.113Z',
+      updatedAt: '2026-12-18T12:25:04.113Z',
+      a: W.lWells,
+      b: W.gCharlesChaplin,
+      context: {
+        routeName: '助言と訪問',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『来るべき世界』映画化',
+        score: [4, 3, 4, 3],
+        headline: '未来映画の相談相手は\n喜劇王チャップリン',
+        slug: 'h-g-wells--charles-chaplin',
+        relation: 'H・G・ウェルズ ── 『来るべき世界』映画化 ── チャールズ・チャップリン',
+        leftStation: 'H・G・ウェルズ',
+        rightStation: 'チャップリン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>H・G・ウェルズは自作『来るべき世界』の映画化にあたり、懇意にしていたチャールズ・チャップリンに助言を求めた。</strong></p>' +
+          '<p>二人の関わりは助言だけではない。チャップリンは1921年のロンドン訪問中、ウェルズの家に滞在したと記録されている。大群衆の歓迎を受け、著名人との社交もあった旅のなかに、作家の家を訪ねる時間があった。</p>' +
+          '<p>『来るべき世界』はウェルズが脚本を担当し、ウィリアム・キャメロン・メンジースが監督した1936年の映画である。原作の未来史をスクリーンに移す過程で、喜劇映画の巨匠は助言者として関わった。作品の方向を決める立場はウェルズにあり、チャップリンとの交流は、その構想を映画へ運ぶ一つの手がかりとなった。</p>'
       }
     }
   ];

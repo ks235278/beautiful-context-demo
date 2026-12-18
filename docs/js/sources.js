@@ -6846,5 +6846,31 @@ window.BC_SOURCES = {
    "url": "https://thewaltdisneycompany.com/press-releases/happy-50th-birthday-disneyland/",
    "primary": true
   }
+ ],
+ "h-g-wells--charles-chaplin": [
+  {
+   "title": "H・G・ウェルズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "チャールズ・チャップリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%83%81%E3%83%A3%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Things to Come",
+   "site": "AFI Catalog of Feature Films",
+   "url": "https://catalog.afi.com/Film/4300-THINGS-TOCOME",
+   "primary": true
+  },
+  {
+   "title": "Things to Come (1936)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/15a15bb4-4074-52fb-9ae7-792406d3e2af/things-to-come",
+   "primary": true
+  }
  ]
 };
