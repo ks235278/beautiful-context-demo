@@ -7332,5 +7332,25 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/28055-being-john-malkovich",
    "primary": true
   }
+ ],
+ "british-museum--minakata-kumagusu": [
+  {
+   "title": "日本の科学者技術者展シリーズ第4回 南方熊楠 －森羅万象の探求者－",
+   "site": "国立科学博物館",
+   "url": "https://www.kahaku.go.jp/plan/2006/10minakata/minakata.html",
+   "primary": true
+  },
+  {
+   "title": "Minakata Kumagusu and the British Museum",
+   "site": "Japan Policy Forum（松居竜五）",
+   "url": "https://www.japanpolicyforum.jp/society/pt201310070347292823.html",
+   "primary": false
+  },
+  {
+   "title": "The British Museum and Quest for Knowledge",
+   "site": "南方熊楠記念館",
+   "url": "https://www.minakatakumagusu-kinenkan.jp/english/exhibition-guide/corner2/corner2-2",
+   "primary": true
+  }
  ]
 };
