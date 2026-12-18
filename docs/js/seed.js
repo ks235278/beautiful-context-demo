@@ -1458,6 +1458,13 @@
       credit: '作者 Photo taken by Cowardly Lion／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:FirstFolioMidsummer.jpg',
       summary: 'シェイクスピア作の喜劇。若者たちと妖精たちが織りなす、森を舞台にした戯曲。'
+    },
+    gColumbo: {
+      title: '『刑事コロンボ』', type: 'ドラマ', year: '1968', creator: 'リチャード・レヴィンソン、ウィリアム・リンク',
+      slug: 'columbo', order: 208, image: 'img/works/columbo.jpg',
+      credit: '作者 NBC Television／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Peter_Falk_Richard_Kiley_Colombo_1974.JPG',
+      summary: '犯人が犯行を実行する様子を先に見せ、刑事コロンボが手がかりを積み上げて追い詰める米国のテレビミステリー。'
     }
   };
 
@@ -8611,6 +8618,34 @@
           '<p><strong>『ブレードランナー 2099』のショーランナー、シルカ・ルイーザは、企画を進める際、1982年作の監督リドリー・スコットに世界設定について質問した。</strong></p>' +
           '<p>2022年2月、Amazonの実写シリーズ企画が報じられた時点で、スコットはエグゼクティブ・プロデューサーとして参加すると発表されていた。ルイーザは後年のインタビューで、パイロット脚本を見せ、作品世界の来歴や設定について助言を求めたと語っている。</p>' +
           '<p>質問には、作中で語られない「オフワールド」やレプリカントの起源、タイレル社の人物像も含まれた。スコットは初作の監督として、その世界をどう組み立てたかを伝えた。シリーズの制作に、1982年の映画を作った人物の記憶が参照されたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-crime-and-punishment--columbo',
+      createdAt: '2026-12-18T14:32:01.848Z',
+      updatedAt: '2026-12-18T14:32:01.848Z',
+      a: W.crime,
+      b: W.gColumbo,
+      context: {
+        routeName: '原型をたどる',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ポルフィーリー判事',
+        score: [4, 4, 5, 4],
+        headline: 'ロシア文学の判事が、\nコロンボの原型に。',
+        slug: 'crime-and-punishment--columbo',
+        relation: '罪と罰 ── ポルフィーリー判事 ── 刑事コロンボ',
+        leftStation: '罪と罰',
+        rightStation: '刑事コロンボ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>『刑事コロンボ』の生みの親ウィリアム・リンクは、コロンボの原型を『罪と罰』の判事ポルフィーリーだと語っている。</strong></p>' +
+          '<p>ポルフィーリーは、老婆殺しを追う予審判事である。容疑者ラスコーリニコフとの対話を重ね、言葉の応酬で追い詰めていく。その捜査の姿に、リンクとリチャード・レヴィンソンは着目した。</p>' +
+          '<p>二人はまず1960年のテレビ劇「Enough Rope」でコロンボを登場させ、舞台劇『殺人処方箋』を経て、1968年にピーター・フォーク主演のテレビ映画を制作した。原型はロシア文学の判事、そこから米国の刑事ドラマへ。犯人を先に見せる倒叙形式の中で、対話を重ねる捜査の面白さが受け継がれている。</p>'
       }
     }
   ];

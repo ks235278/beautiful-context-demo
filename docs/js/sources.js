@@ -6952,5 +6952,31 @@ window.BC_SOURCES = {
    "url": "https://www.creativescreenwriting.com/cswcms/blade-runner-2099-silka-luisa/",
    "primary": false
   }
+ ],
+ "crime-and-punishment--columbo": [
+  {
+   "title": "Crime and Punishment and Columbo: The Inverted Mystery, the Everyman, and Investigation by Rhetoric of Inquiry",
+   "site": "McFarland & Company",
+   "url": "https://mcfarlandbooks.com/wp-content/uploads/10-Berzsenyi-Clu402.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "Chevy Mystery Show: “Enough Rope”",
+   "site": "UCLA Film & Television Archive",
+   "url": "https://cinema.ucla.edu/events/chevy-mystery-show-enough-rope-2021-04-01/",
+   "primary": true
+  },
+  {
+   "title": "刑事コロンボ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%88%91%E4%BA%8B%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%9C",
+   "primary": false
+  },
+  {
+   "title": "罪と罰",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
+   "primary": false
+  }
  ]
 };
