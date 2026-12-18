@@ -7050,5 +7050,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%83%BB%E3%83%87%E3%82%A3%E3%83%A9%E3%83%B3",
    "primary": false
   }
+ ],
+ "isaac-asimov--robin-williams": [
+  {
+   "title": "アイザック・アシモフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B6%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "Bicentennial Man (1999)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/60906",
+   "primary": true
+  },
+  {
+   "title": "Bicentennial Man (1999) Production Notes",
+   "site": "Robin Williams Filmography",
+   "url": "https://robin-williams.net/pn/bicentennial.php",
+   "primary": true
+  },
+  {
+   "title": "ロビン・ウィリアムズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%82%BA",
+   "primary": false
+  }
  ]
 };

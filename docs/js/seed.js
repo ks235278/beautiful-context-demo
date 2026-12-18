@@ -1486,6 +1486,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Miura_Jun_from_%22I_am_a_pervert%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(32829392573).jpg',
       summary: '京都市生まれの漫画家、イラストレーター。漫画やエッセイのほか、「マイブーム」「ゆるキャラ」などの言葉でも知られる。'
+    },
+    gRobinWilliams: {
+      title: 'ロビン・ウィリアムズ', type: '人物', year: '1951', creator: '俳優・コメディアン（1951–2014）',
+      slug: 'robin-williams', order: 212, image: 'img/works/robin-williams.jpg',
+      credit: '作者 ABC／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Robin_Williams_1978.jpg',
+      summary: 'アメリカの俳優・コメディアン。映画『バイセンテニアル・マン』で、アシモフの物語をもとにした主人公アンドリューを演じた。'
     }
   };
 
@@ -8752,6 +8759,34 @@
           '<p><strong>みうらじゅんがボブ・ディランを知った入口は、吉田拓郎だった。</strong></p>' +
           '<p>中学三年で吉田拓郎に夢中になり、「拓郎さんになりたい」とギターを始めたみうらは、拓郎を通してディランを知ったと振り返る。京都から届いた憧れは、やがて海の向こうの歌い手へ向かった。</p>' +
           '<p>1970年代、みうらはディランのアルバムを順に買い集め、『Bringing It All Back Home』に出会った驚きを今も覚えているという。サングラスもディランがかけていたことがきっかけだと語る。拓郎を経由した出会いは、聴く音楽だけでなく、彼の装いにも痕跡を残している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-asimov--robin-williams',
+      createdAt: '2026-12-18T16:39:13.062Z',
+      updatedAt: '2026-12-18T16:39:13.062Z',
+      a: W.asimov,
+      b: W.gRobinWilliams,
+      context: {
+        routeName: '物語の受け渡し',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『バイセンテニアル・マン』',
+        score: [3, 4, 5, 4],
+        headline: 'アシモフのロボットが\nウィリアムズの役に',
+        slug: 'isaac-asimov--robin-williams',
+        relation: 'アイザック・アシモフ ── 『バイセンテニアル・マン』 ── ロビン・ウィリアムズ',
+        leftStation: 'アイザック・アシモフ',
+        rightStation: 'ロビン・ウィリアムズ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>アシモフの中編『バイセンテニアル・マン』は、ロビン・ウィリアムズ主演の映画へと受け継がれた。</strong></p>' +
+          '<p>アシモフの中編は1976年に発表され、ロボットのアンドリューを主人公とする。1999年公開の映画は、この中編とアシモフ、ロバート・シルヴァーバーグ共著の長編『The Positronic Man』をもとにしており、ウィリアムズがアンドリューを演じた。日本では『アンドリューNDR114』の題で公開された。</p>' +
+          '<p>映画化では、活字の物語が一人の俳優の演技と映像に置き換わった。ウィリアムズは制作資料で、人工知能と人間の行動を扱う点や、ロボットの好奇心に惹かれたと語っている。原作の問いを受け継ぎながら、映画はアンドリューを彼の身体表現に託した。</p>'
       }
     }
   ];
