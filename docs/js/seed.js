@@ -1528,6 +1528,13 @@
       credit: '犬養毅の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Inukai_Tsuyoshi.jpg',
       summary: '明治から昭和初期にかけて活動した政治家。第29代内閣総理大臣を務めた。'
+    },
+    gYukiyoshiOzawa: {
+      title: '小澤征悦', type: '人物', year: '1974', creator: '俳優（1974–）',
+      slug: 'yukiyoshi-ozawa', order: 218, image: 'img/works/yukiyoshi-ozawa.jpg',
+      credit: '作者 U.S. Department of State／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yukiyoshi_Ozawa_20151205.jpg',
+      summary: '日本の俳優。小澤征爾の長男で、映画やテレビドラマなどに出演する。'
     }
   };
 
@@ -9018,6 +9025,34 @@
           '<p><strong>1905年に来日したファン・ボイ・チャウを、浅羽佐喜太郎と犬養毅はそれぞれ異なる形で支えた。</strong></p>' +
           '<p>犬養は梁啓超を介してファンと知り合い、ベトナム青年の日本留学を進める東遊運動を支援した。ファンの自著に基づく研究資料では、帰国を急ぐ留学生への対応に苦慮した際、犬養が日本郵船の旅券と現金を提供したとされる。</p>' +
           '<p>一方、医師の浅羽は、フランスの圧力で留学生への監視が強まり、ベトナムからの送金も途絶えた時期に、ファンへ多額の資金を援助した。二人は同じ運動の周辺でファンを支えたが、犬養の政治的・組織的な後押しと、浅羽の個人的な資金援助は別の役割だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-seiji-ozawa--yukiyoshi-ozawa',
+      createdAt: '2026-12-18T20:02:23.715Z',
+      updatedAt: '2026-12-18T20:02:23.715Z',
+      a: W.gSeijiOzawa,
+      b: W.gYukiyoshiOzawa,
+      context: {
+        routeName: '舞台を分け合う',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '水戸芸術館の「夏の夜の夢」',
+        score: [3, 4, 4, 4],
+        headline: '父は指揮し、\n息子は朗読。',
+        slug: 'seiji-ozawa--yukiyoshi-ozawa',
+        relation: '小澤征爾 ── 水戸芸術館の「夏の夜の夢」 ── 小澤征悦',
+        leftStation: '小澤征爾',
+        rightStation: '小澤征悦',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>水戸芸術館開館20周年の舞台で、小澤征爾がメンデルスゾーンの音楽を指揮し、息子の小澤征悦が「夏の夜の夢」を朗読した。</strong></p>' +
+          '<p>2009年4月、水戸芸術館コンサートホールATMで収録された公演は、メンデルスゾーン生誕200年も記念していた。征爾の指揮のもと、水戸室内管弦楽団がピアノ協奏曲第1番と劇音楽「夏の夜の夢」を演奏し、小澅征悦はシェイクスピアの言葉を声にした。</p>' +
+          '<p>父の仕事は音楽を束ね、息子の仕事はその音楽に重なる言葉を届けることだった。二人の共演は、親子という関係を越えて、オーケストラと朗読が同じ舞台で物語を立ち上げる一夜の記録として残っている。</p>'
       }
     }
   ];

@@ -7234,5 +7234,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/ijin/1425447016973.html",
    "primary": true
   }
+ ],
+ "seiji-ozawa--yukiyoshi-ozawa": [
+  {
+   "title": "ＮＨＫクラシカル 水戸室内管弦楽団 メンデルスゾーン・プログラム 小澤征爾 小菅優",
+   "site": "NHKエンタープライズ",
+   "url": "https://www.nhk-ep.com/products/detail/h13873AA/",
+   "primary": true
+  },
+  {
+   "title": "令和3年度 日本芸術院会員候補者の決定について",
+   "site": "文化庁",
+   "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/93672201_01.pdf",
+   "primary": true
+  },
+  {
+   "title": "小澤征悦",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%BE%A4%E5%BE%81%E6%82%A6",
+   "primary": false
+  },
+  {
+   "title": "小澤征爾氏が甥・オザケン、息子・征悦を語る「随分頑張ってる」",
+   "site": "デイリースポーツ",
+   "url": "https://www.daily.co.jp/gossip/2018/01/12/0010889949.shtml",
+   "primary": false
+  }
  ]
 };
