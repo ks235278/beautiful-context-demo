@@ -1521,6 +1521,13 @@
       credit: 'フーゴー・ユンカースの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hugo_Junkers_1920.jpg',
       summary: 'ドイツの技術者、発明家、実業家。全金属製飛行機の開発を先駆け、自ら設立した航空機会社をナチス政権下で追われた。'
+    },
+    gInukaiTsuyoshi: {
+      title: '犬養毅', type: '人物', year: '1855', creator: '政治家（1855–1932）',
+      slug: 'inukai-tsuyoshi', order: 217, image: 'img/works/inukai-tsuyoshi.jpg',
+      credit: '犬養毅の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Inukai_Tsuyoshi.jpg',
+      summary: '明治から昭和初期にかけて活動した政治家。第29代内閣総理大臣を務めた。'
     }
   };
 
@@ -8983,6 +8990,34 @@
           '<p><strong>『風立ちぬ』に登場する航空機製作者ユンカースは、実在した技術者フーゴー・ユンカースをモデルとしている。</strong></p>' +
           '<p>映画では、ドイツを訪れた二郎と本庄がユンカース社の格納庫で本人に出会い、飛行機内部の見学を許可される。日本語版ウィキペディアの作品記事は、この登場人物が実在の創業者をモデルにしたと記している。</p>' +
           '<p>フーゴー・ユンカースは1859年生まれの技術者で、1915年に全金属飛行機J 1を開発した。ドイツ歴史博物館によれば、ナチス政権成立後、彼は特許と株式の譲渡を強いられ、自らの会社を離れた。映画の短い登場には、航空技術の先駆者であり、政権に会社を奪われた人物の実人生が重なっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-asaba-sakitaro--inukai-tsuyoshi',
+      createdAt: '2026-12-18T19:37:22.901Z',
+      updatedAt: '2026-12-18T19:37:22.901Z',
+      a: W.vAsaba,
+      b: W.gInukaiTsuyoshi,
+      context: {
+        routeName: '東遊運動の支援',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ファン・ボイ・チャウ',
+        score: [3, 4, 4, 4],
+        headline: '留学生を支えた\n二つの援助',
+        slug: 'asaba-sakitaro--inukai-tsuyoshi',
+        relation: '浅羽佐喜太郎 ── ファン・ボイ・チャウ ── 犬養毅',
+        leftStation: '浅羽佐喜太郎',
+        rightStation: '犬養毅',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1905年に来日したファン・ボイ・チャウを、浅羽佐喜太郎と犬養毅はそれぞれ異なる形で支えた。</strong></p>' +
+          '<p>犬養は梁啓超を介してファンと知り合い、ベトナム青年の日本留学を進める東遊運動を支援した。ファンの自著に基づく研究資料では、帰国を急ぐ留学生への対応に苦慮した際、犬養が日本郵船の旅券と現金を提供したとされる。</p>' +
+          '<p>一方、医師の浅羽は、フランスの圧力で留学生への監視が強まり、ベトナムからの送金も途絶えた時期に、ファンへ多額の資金を援助した。二人は同じ運動の周辺でファンを支えたが、犬養の政治的・組織的な後押しと、浅羽の個人的な資金援助は別の役割だった。</p>'
       }
     }
   ];

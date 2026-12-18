@@ -7202,5 +7202,37 @@ window.BC_SOURCES = {
    "url": "https://eiga-square.jp/title/kaze_tachinu/character/12",
    "primary": false
   }
+ ],
+ "asaba-sakitaro--inukai-tsuyoshi": [
+  {
+   "title": "令和4年第1回高卒認定試験問題",
+   "site": "文部科学省",
+   "url": "https://www.mext.go.jp/content/20240513-mxt_syogai02-mext_00002452_02b_seaishi.pdf#page=15",
+   "primary": true
+  },
+  {
+   "title": "東遊運動と日本人支援者に関する論文",
+   "site": "国立国会図書館デジタルコレクション",
+   "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11508315#page=34",
+   "primary": false
+  },
+  {
+   "title": "浅羽佐喜太郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E7%BE%BD%E4%BD%90%E5%96%9C%E5%A4%AA%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "犬養毅｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/17/index.html",
+   "primary": true
+  },
+  {
+   "title": "浅羽佐喜太郎（あさば さきたろう）",
+   "site": "袋井市",
+   "url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/ijin/1425447016973.html",
+   "primary": true
+  }
  ]
 };
