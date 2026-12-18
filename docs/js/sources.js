@@ -7406,5 +7406,37 @@ window.BC_SOURCES = {
    "url": "https://www.ghibli.jp/history/",
    "primary": true
   }
+ ],
+ "h-g-wells--jonathan-swift": [
+  {
+   "title": "La postérité du livre IV de Gulliver's Travels de Jonathan Swift : The Island of Doctor Moreau (1896) de H. G. Wells",
+   "site": "Persée",
+   "url": "https://www.persee.fr/doc/xvii_0291-3798_2003_num_56_1_1823",
+   "primary": false
+  },
+  {
+   "title": "H.G. Wells - Books, Time Machine & War of the Worlds",
+   "site": "Biography.com",
+   "url": "https://www.biography.com/authors-writers/hg-wells",
+   "primary": false
+  },
+  {
+   "title": "Jonathan Swift (1667-1745)",
+   "site": "Trinity College Dublin",
+   "url": "https://www.tcd.ie/trinitywriters/writers/jonathan-swift/",
+   "primary": true
+  },
+  {
+   "title": "The Island of Dr. Moreau",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/188556/the-island-of-dr-moreau-by-h-g-wells/",
+   "primary": true
+  },
+  {
+   "title": "File:Jonathan Swift by Charles Jervas.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg",
+   "primary": false
+  }
  ]
 };

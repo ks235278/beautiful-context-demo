@@ -1556,6 +1556,13 @@
       credit: '作者 Natasha Baucas at https://www.flickr.com/photos/sdnatasha/／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg',
       summary: '日本のアニメーション映画監督、アニメーター、漫画家。スタジオジブリ作品などで知られる。'
+    },
+    gJonathanSwift: {
+      title: 'ジョナサン・スウィフト', type: '人物', year: '1667', creator: '諷刺作家・随筆家・司祭（1667–1745）',
+      slug: 'jonathan-swift', order: 222, image: 'img/works/jonathan-swift.jpg',
+      credit: '作者 Charles Jervas／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg',
+      summary: 'アイルランド出身の作家・司祭。諷刺作品『ガリバー旅行記』で知られる。'
     }
   };
 
@@ -9270,6 +9277,34 @@
           '<p><strong>『風立ちぬ』では、宮崎駿が原作・脚本・監督の三役を務めた。</strong></p>' +
           '<p>映画の作り手が自ら原作も担う。宮崎は2009年、模型雑誌で同名の漫画を連載し、それを映画の原作にした。スタジオジブリの作品紹介にも、三つの役割すべてに宮崎の名が記されている。</p>' +
           '<p>映画は2013年7月20日に公開された。宮崎駿という人物と、その作品をつなぐのは、単なる監督名のクレジットではない。企画の出発点となる原作から脚本、演出までを一人で引き受けたという、制作記録に残る関係だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-h-g-wells--jonathan-swift',
+      createdAt: '2026-12-18T23:24:54.571Z',
+      updatedAt: '2026-12-18T23:24:54.571Z',
+      a: W.lWells,
+      b: W.gJonathanSwift,
+      context: {
+        routeName: '書棚の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ガリバー旅行記』',
+        score: [4, 4, 5, 4],
+        headline: '少年ウェルズを変えた\nスウィフトの旅物語',
+        slug: 'h-g-wells--jonathan-swift',
+        relation: 'H・G・ウェルズ ── 『ガリバー旅行記』 ── ジョナサン・スウィフト',
+        leftStation: 'H・G・ウェルズ',
+        rightStation: 'ジョナサン・スウィフト',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>少年時代に『ガリバー旅行記』を読んだウェルズは、その影響を後年『モロー博士の島』に生かした。</strong></p>' +
+          '<p>ウェルズが母の勤め先にあった館の図書室でスウィフトを読んだことは、本人の自伝に基づく研究で確認できる。14歳ごろ、当時の子ども向け版では削られがちだった第四篇を含む、無削除版を読んだという。</p>' +
+          '<p>その第四篇を扱う研究は、『モロー博士の島』にスウィフトの『ガリバー旅行記』第四篇の後継を見いだし、ウェルズ自身も同作へのスウィフトの影響を認めていたと指摘する。読書の記憶は、ただの蔵書紹介ではなく、後の小説へ渡った文学的な糸になった。</p>'
       }
     }
   ];
