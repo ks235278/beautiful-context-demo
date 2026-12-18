@@ -6938,5 +6938,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A4%A2",
    "primary": false
   }
+ ],
+ "blade-runner--blade-runner-2099": [
+  {
+   "title": "'Blade Runner' Live-Action Amazon Series in the Works With Ridley Scott",
+   "site": "TheWrap",
+   "url": "https://www.thewrap.com/blade-runner-live-action-tv-series-in-the-works-at-amazon-with-ridley-scott/",
+   "primary": false
+  },
+  {
+   "title": "Silka Luisa on Creating ‘Blade Runner 2099’: Replicants, Legacy & A New Future",
+   "site": "Creative Screenwriting",
+   "url": "https://www.creativescreenwriting.com/cswcms/blade-runner-2099-silka-luisa/",
+   "primary": false
+  }
  ]
 };
