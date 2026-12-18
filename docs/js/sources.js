@@ -7142,5 +7142,19 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/cards/000081/card43737.html",
    "primary": false
   }
+ ],
+ "chainsaw-man--look-back": [
+  {
+   "title": "「少年ジャンプ＋」、「チェンソーマン」藤本タツキ氏の新作読み切りマンガ「ルックバック」を公開",
+   "site": "GAME Watch",
+   "url": "https://game.watch.impress.co.jp/docs/news/1339001.html",
+   "primary": false
+  },
+  {
+   "title": "藤本タツキが劇場アニメ版『ルックバック』に太鼓判！「自分が原作を書いたのに、自分の絵より上手いのが悔しかった(笑)」",
+   "site": "MOVIE WALKER PRESS",
+   "url": "https://press.moviewalker.jp/news/article/1204766/p2/",
+   "primary": true
+  }
  ]
 };
