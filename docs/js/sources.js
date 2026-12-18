@@ -7156,5 +7156,25 @@ window.BC_SOURCES = {
    "url": "https://press.moviewalker.jp/news/article/1204766/p2/",
    "primary": true
   }
+ ],
+ "rudyard-kipling--winnie-the-pooh-1926": [
+  {
+   "title": "ラドヤード・キップリング",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%89%E3%83%A4%E3%83%BC%E3%83%89%E3%83%BB%E3%82%AD%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0",
+   "primary": false
+  },
+  {
+   "title": "The Bear and the Tiger: Decoding Attitudes and Anxieties towards Nature through A.A. Milne's Winnie-the-Pooh in Post-WWI Britain",
+   "site": "University of Birmingham Digital Commons",
+   "url": "https://digitalcommons.library.uab.edu/etd-collection/3353/",
+   "primary": false
+  },
+  {
+   "title": "AA Milne",
+   "site": "Royal Literary Fund",
+   "url": "https://www.rlf.org.uk/estate/a-a-milne/",
+   "primary": true
+  }
  ]
 };

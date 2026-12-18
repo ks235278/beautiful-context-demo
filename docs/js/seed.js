@@ -1507,6 +1507,13 @@
       credit: '手塚治虫の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Osamu_Tezuka_1951_Scan10008-2.JPG',
       summary: '大阪府豊中市生まれの漫画家・アニメーション作家。漫画やアニメーションを幅広く手がけた。'
+    },
+    gWinnieThePooh1926: {
+      title: '『クマのプーさん』', type: '小説', year: '1926', creator: 'A・A・ミルン',
+      slug: 'winnie-the-pooh-1926', order: 215, image: 'img/works/winnie-the-pooh-1926.jpg',
+      credit: '作者 Ernest Howard Shepard／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Winnie-the-Pooh_19.png',
+      summary: 'A・A・ミルンが書き、E・H・シェパードが挿絵を描いた児童文学。森に暮らすクマのプーと仲間たちの日々を描く。'
     }
   };
 
@@ -8913,6 +8920,34 @@
           '<p><strong>藤本タツキは『チェンソーマン』第一部の完結後、次に描く優先順位を一位として『ルックバック』を発表した。</strong></p>' +
           '<p>2021年7月19日、『ルックバック』は「少年ジャンプ＋」で公開された。『チェンソーマン』の新作としてではなく、藤本が第一部完結後に描いた145ページの長編読切である。</p>' +
           '<p>藤本は2024年のインタビューで、読切を多く描きたいという考えのもと、『ルックバック』の内容が具体的に決まっていたため、第一部のあとに描く優先順位を一位にしたと語っている。二作は別々の題材を持ちながら、発表の順序では、連載の一区切りが次の長編読切へとつながっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--winnie-the-pooh-1926',
+      createdAt: '2026-12-18T18:46:35.555Z',
+      updatedAt: '2026-12-18T18:46:35.555Z',
+      a: W.lKipling,
+      b: W.gWinnieThePooh1926,
+      context: {
+        routeName: '物語の先祖',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『ジャングル・ブック』',
+        score: [3, 3, 4, 3],
+        headline: '百エーカーの森に\nジャングルの先祖',
+        slug: 'rudyard-kipling--winnie-the-pooh-1926',
+        relation: 'ラドヤード・キップリング ── 『ジャングル・ブック』 ── 『クマのプーさん』',
+        leftStation: 'キップリング',
+        rightStation: 'プーさん',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『ジャングル・ブック』は、キップリングからミルンの『クマのプーさん』へ届いた、児童文学の先行作として位置づけられている。</strong></p>' +
+          '<p>キップリングが1894年に刊行した『ジャングル・ブック』は、動物たちの暮らしを物語にした作品集だ。1926年刊の『クマのプーさん』も、クマやトラなど動物の仲間たちを描く。</p>' +
+          '<p>ただし、二作のつながりは、作者同士が直接交流したという記録ではない。バーミンガム大学の研究論文は、プーとティガーを『ジャングル・ブック』の文学的な先祖と比べ、類似点と違いを論じる。インドの植民地時代を背景にした動物の世界と、戦後のイングランドの森。その距離を読むと、同じ動物の物語が時代ごとに違う自然観を映すことが見えてくる。</p>'
       }
     }
   ];
