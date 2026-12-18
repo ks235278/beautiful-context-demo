@@ -7176,5 +7176,31 @@ window.BC_SOURCES = {
    "url": "https://www.rlf.org.uk/estate/a-a-milne/",
    "primary": true
   }
+ ],
+ "the-wind-rises--hugo-junkers": [
+  {
+   "title": "風立ちぬ (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "フーゴー・ユンカース",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%BB%E3%83%A6%E3%83%B3%E3%82%AB%E3%83%BC%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "LeMO Biografie – Hugo Junkers",
+   "site": "ドイツ歴史博物館（DHM）",
+   "url": "https://www.dhm.de/lemo/biografie/hugo-junkers",
+   "primary": true
+  },
+  {
+   "title": "ユンカース - 「風立ちぬ」",
+   "site": "映画スクエア",
+   "url": "https://eiga-square.jp/title/kaze_tachinu/character/12",
+   "primary": false
+  }
  ]
 };

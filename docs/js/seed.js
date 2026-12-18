@@ -1514,6 +1514,13 @@
       credit: '作者 Ernest Howard Shepard／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Winnie-the-Pooh_19.png',
       summary: 'A・A・ミルンが書き、E・H・シェパードが挿絵を描いた児童文学。森に暮らすクマのプーと仲間たちの日々を描く。'
+    },
+    gHugoJunkers: {
+      title: 'フーゴー・ユンカース', type: '人物', year: '1859', creator: '技術者・発明家・実業家（1859–1935）',
+      slug: 'hugo-junkers', order: 216, image: 'img/works/hugo-junkers.jpg',
+      credit: 'フーゴー・ユンカースの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hugo_Junkers_1920.jpg',
+      summary: 'ドイツの技術者、発明家、実業家。全金属製飛行機の開発を先駆け、自ら設立した航空機会社をナチス政権下で追われた。'
     }
   };
 
@@ -8948,6 +8955,34 @@
           '<p><strong>『ジャングル・ブック』は、キップリングからミルンの『クマのプーさん』へ届いた、児童文学の先行作として位置づけられている。</strong></p>' +
           '<p>キップリングが1894年に刊行した『ジャングル・ブック』は、動物たちの暮らしを物語にした作品集だ。1926年刊の『クマのプーさん』も、クマやトラなど動物の仲間たちを描く。</p>' +
           '<p>ただし、二作のつながりは、作者同士が直接交流したという記録ではない。バーミンガム大学の研究論文は、プーとティガーを『ジャングル・ブック』の文学的な先祖と比べ、類似点と違いを論じる。インドの植民地時代を背景にした動物の世界と、戦後のイングランドの森。その距離を読むと、同じ動物の物語が時代ごとに違う自然観を映すことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-wind-rises--hugo-junkers',
+      createdAt: '2026-12-18T19:13:05.716Z',
+      updatedAt: '2026-12-18T19:13:05.716Z',
+      a: W.xKazetachinu,
+      b: W.gHugoJunkers,
+      context: {
+        routeName: '映画のモデル',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '映画の登場人物のモデル',
+        score: [3, 3, 4, 4],
+        headline: '映画に現れる\n実在の航空技術者',
+        slug: 'the-wind-rises--hugo-junkers',
+        relation: '宮崎駿『風立ちぬ』 ── 映画の登場人物のモデル ── フーゴー・ユンカース',
+        leftStation: '風立ちぬ',
+        rightStation: 'フーゴー・ユンカース',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>『風立ちぬ』に登場する航空機製作者ユンカースは、実在した技術者フーゴー・ユンカースをモデルとしている。</strong></p>' +
+          '<p>映画では、ドイツを訪れた二郎と本庄がユンカース社の格納庫で本人に出会い、飛行機内部の見学を許可される。日本語版ウィキペディアの作品記事は、この登場人物が実在の創業者をモデルにしたと記している。</p>' +
+          '<p>フーゴー・ユンカースは1859年生まれの技術者で、1915年に全金属飛行機J 1を開発した。ドイツ歴史博物館によれば、ナチス政権成立後、彼は特許と株式の譲渡を強いられ、自らの会社を離れた。映画の短い登場には、航空技術の先駆者であり、政権に会社を奪われた人物の実人生が重なっている。</p>'
       }
     }
   ];
