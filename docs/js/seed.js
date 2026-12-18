@@ -1472,6 +1472,13 @@
       credit: '作者 侯波（1924-2017）、孟庆彪（1925-1985）／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Wv-1-6b_(page_1_crop)_(full_crop).jpg',
       summary: '中国共産党の指導者で、中華人民共和国の建国を宣言し、1949年から死去まで同国の最高指導者を務めた。'
+    },
+    gSakamotoRyoma: {
+      title: '坂本龍馬', type: '人物', year: '1836', creator: '志士（1836–1867）',
+      slug: 'sakamoto-ryoma', order: 210, image: 'img/works/sakamoto-ryoma.jpg',
+      credit: '坂本龍馬の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakamoto_Ryoma.jpg',
+      summary: '土佐藩郷士の家に生まれ、幕末に志士として活動した人物。亀山社中を結成し、薩長同盟の成立にも協力した。'
     }
   };
 
@@ -8681,6 +8688,35 @@
           '<p><strong>毛沢東体制を全体主義として捉える問いは、アーレントの全体主義論と中国を結ぶ接点になった。</strong></p>' +
           '<p>アーレントは1949年、中国で全体主義が成立する見込みを高いと見ていた一方、文化大革命前夜には毛沢東体制の全体主義性について揺れる判断を示した。政治学者ピーター・ベールは、彼女の中国分析には事実誤認もあったと指摘しつつ、その理論が毛沢東体制を考える手がかりになったと論じている。</p>' +
           '<p>接点の一つは、毛沢東の1957年演説『人民内部の矛盾を正しく処理することについて』である。アーレントは1958年の著作の注でこの演説に触れており、二人は全体主義という概念と、それをめぐる中国の政治を通じてつながっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-takeda-tetsuya--sakamoto-ryoma',
+      createdAt: '2026-12-18T15:22:43.732Z',
+      updatedAt: '2026-12-18T15:22:43.732Z',
+      a: W.gTakedaTetsuya,
+      b: W.gSakamotoRyoma,
+      context: {
+        routeName: '年齢の重なり',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '満33歳の年の海援隊解散',
+        score: [4, 4, 4, 4],
+        headline: '龍馬の33歳を、\n武田は解散に重ねた。',
+        slug: 'takeda-tetsuya--sakamoto-ryoma',
+        relation: '武田鉄矢 ── 満33歳の年の海援隊解散 ── 坂本龍馬',
+        leftStation: '武田鉄矢',
+        rightStation: '坂本龍馬',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1982年、武田鉄矢は坂本龍馬が亡くなった年齢に自分が並んだ年に、海援隊を解散した。</strong></p>' +
+          '<p>武田が龍馬を敬愛していたことは、海援隊の名にも表れている。龍馬が結成した海援隊にちなみ、武田ら三人は1971年にグループを結成した。</p>' +
+          '<p>龍馬は1836年生まれで、1867年に亡くなった。公的な紹介では33歳とされるが、これは数え年で、満年齢では31歳だった。武田の33歳は満年齢であり、同じ「33」でも数え方は異なる。</p>' +
+          '<p>武田は1982年の解散について、龍馬が殺された年齢に自分もなり、海援隊の名を龍馬に返してよい頃だと思ったと語っている。グループは1994年に再結成された。</p>'
       }
     }
   ];

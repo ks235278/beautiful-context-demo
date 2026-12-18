@@ -6998,5 +6998,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
    "primary": false
   }
+ ],
+ "takeda-tetsuya--sakamoto-ryoma": [
+  {
+   "title": "武田鉄矢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%94%B0%E9%89%84%E7%9F%A2",
+   "primary": false
+  },
+  {
+   "title": "BIOGRAPHY",
+   "site": "ユニバーサル ミュージック ジャパン",
+   "url": "https://www.universal-music.co.jp/kaientai-takeda-tetsuya/biography/",
+   "primary": true
+  },
+  {
+   "title": "坂本龍馬",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E9%BE%8D%E9%A6%AC",
+   "primary": false
+  },
+  {
+   "title": "坂本龍馬 - 観光情報サイト",
+   "site": "高知市",
+   "url": "https://www.city.kochi.kochi.jp/site/kanko/ryoma-syoukai.html",
+   "primary": true
+  },
+  {
+   "title": "坂本龍馬の命日に「海援隊」を解散した武田鉄矢",
+   "site": "日刊ゲンダイDIGITAL",
+   "url": "https://www.nikkan-gendai.com/articles/view/geino/141255",
+   "primary": false
+  }
  ]
 };
