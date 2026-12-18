@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--king-lear/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/der-zauberberg--hayao-miyazaki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/british-museum--minakata-kumagusu/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/apocalypse-now--spike-jonze/</loc><lastmod>2026-12-19</lastmod></url>
@@ -23,7 +24,7 @@
   <url><loc>https://beautifulcontext.com/c/blade-runner--blade-runner-2099/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/peter-brook--a-midsummer-nights-dream/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yamamoto-isoroku--kyuurokushiki-rikujou-kougekiki/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/king-lear--peter-brook/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/king-lear--peter-brook/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/h-g-wells--charles-chaplin/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/matsuda-seiko--disneyland-anaheim/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/martin-scorsese--michael-jackson/</loc><lastmod>2026-12-18</lastmod></url>
@@ -111,7 +112,7 @@
   <url><loc>https://beautifulcontext.com/c/w-b-yeats--ezra-pound/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romain-rolland--thomas-mann/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yakusho-koji--wim-wenders/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/king-lear--anthony-hopkins/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/king-lear--anthony-hopkins/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/william-shakespeare--natsume-soseki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--shoplifters/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yellow-magic-orchestra--merry-christmas-mr-lawrence/</loc><lastmod>2026-12-17</lastmod></url>
@@ -150,7 +151,7 @@
   <url><loc>https://beautifulcontext.com/c/rudyard-kipling--pearl-s-buck/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--yakusho-koji/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--kudo-kankuro/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--king-lear/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--king-lear/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/king-lear--william-shakespeare/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/anthony-hopkins--the-bunker/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-bunker--downfall/</loc><lastmod>2026-12-17</lastmod></url>
@@ -282,6 +283,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/a-midsummer-nights-dream/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/king-lear/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/der-zauberberg/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hayao-miyazaki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/british-museum/</loc><lastmod>2026-12-19</lastmod></url>
@@ -304,7 +307,6 @@
   <url><loc>https://beautifulcontext.com/w/night-on-the-galactic-railroad/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tezuka-osamu/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/colin-wilson/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/a-midsummer-nights-dream/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/william-shakespeare/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/isaac-asimov/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/robin-williams/</loc><lastmod>2026-12-19</lastmod></url>
@@ -321,7 +323,6 @@
   <url><loc>https://beautifulcontext.com/w/peter-brook/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yamamoto-isoroku/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kyuurokushiki-rikujou-kougekiki/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/king-lear/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/h-g-wells/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/charles-chaplin/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsuda-seiko/</loc><lastmod>2026-12-18</lastmod></url>

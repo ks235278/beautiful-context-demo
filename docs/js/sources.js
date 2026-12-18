@@ -7372,5 +7372,25 @@ window.BC_SOURCES = {
    "url": "https://otakuusamagazine.com/interview-steve-alpert-on-working-for-ghibli-his-books-and-miyazaki/",
    "primary": false
   }
+ ],
+ "a-midsummer-nights-dream--king-lear": [
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/king-lear/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "A Midsummer Night’s Dream | Shakespeare’s plays",
+   "site": "Shakespeare’s Globe",
+   "url": "https://www.shakespearesglobe.com/discover/william-shakespeare/shakespeares-plays/a-midsummer-nights-dream/",
+   "primary": true
+  }
  ]
 };
