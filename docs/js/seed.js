@@ -1793,6 +1793,13 @@
       credit: '作者 Attributed to Tosa Mitsunobu／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshimasa.jpg',
       summary: '室町幕府第8代将軍。銀閣に代表される東山文化を築いた人物としても知られる。'
+    },
+    gGessho: {
+      title: '月照', type: '人物', year: '1813', creator: '僧侶（1813–1858）',
+      slug: 'gessho', order: 257, image: 'img/works/gessho.jpg',
+      credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gesho.jpg',
+      summary: '清水寺成就院の住職を務めた幕末期の尊王攘夷派僧侶。西郷隆盛らと親交を結び、政治運動にも関わった。'
     }
   };
 
@@ -10655,6 +10662,34 @@
           '<p><strong>2009年の映画『TAJOMARU』で、萩原健一は室町幕府第8代将軍・足利義政を演じた。</strong></p>' +
           '<p>史実の義政は1436年生まれ。将軍として応仁の乱の時代を生き、銀閣に代表される東山文化を築いた人物でもある。映画では、彼が畠山家の兄弟の運命を左右する将軍として登場する。</p>' +
           '<p>『TAJOMARU』は、芥川龍之介の小説「藪の中」に登場する盗賊・多襄丸を主役に据えたオリジナルストーリーだ。史料に残る将軍の名が、物語を動かす役として現代の映画に登場する。萩原にとっては5年ぶりの映画出演作だったと報じられている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-saigo-takamori--gessho',
+      createdAt: '2026-12-19T20:49:17.632Z',
+      updatedAt: '2026-12-19T20:49:17.632Z',
+      a: W.gSaigoTakamori,
+      b: W.gGessho,
+      context: {
+        routeName: '錦江湾入水',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '錦江湾への入水',
+        score: [2, 3, 4, 3],
+        headline: '逃避行の果て、\n錦江湾へ二人で。',
+        slug: 'saigo-takamori--gessho',
+        relation: '西郷隆盛 ── 錦江湾への入水 ── 月照',
+        leftStation: '西郷隆盛',
+        rightStation: '月照',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>安政5年（1858年）11月16日未明、西郷隆盛と月照は錦江湾に身を投じた。月照の命日は新暦では12月20日にあたる。</strong></p>' +
+          '<p>月照は京都・清水寺成就院の住職で、尊王攘夷派の活動に関わった。安政の大獄で追われると、西郷は月照を伴って京都を離れ、薩摩へ向かった。</p>' +
+          '<p>薩摩藩が月照の保護を拒み、日向送りを命じたのち、二人は海へ入った。後始末を記した家老の覚書は、出来事を「月照，西郷隆盛入水一件書類」と記す。寺に残る碑には、のちに西郷が月照を悼んで捧げた弔詩が刻まれている。</p>'
       }
     }
   ];

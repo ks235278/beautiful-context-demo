@@ -8328,5 +8328,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%94%BF",
    "primary": false
   }
+ ],
+ "saigo-takamori--gessho": [
+  {
+   "title": "西郷・月照入水の後始末書",
+   "site": "鹿児島県歴史・美術センター黎明館",
+   "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/josetsu/theme/gendai/toubaku/kgs04_s1_1.html",
+   "primary": true
+  },
+  {
+   "title": "成就院 維新の足跡",
+   "site": "音羽山 清水寺",
+   "url": "https://www.kiyomizudera.or.jp/read/%E6%88%90%E5%B0%B1%E9%99%A2-%E7%B6%AD%E6%96%B0%E3%81%AE%E8%B6%B3%E8%B7%A1",
+   "primary": true
+  },
+  {
+   "title": "月照",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E7%85%A7",
+   "primary": false
+  },
+  {
+   "title": "西郷隆盛",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B",
+   "primary": false
+  },
+  {
+   "title": "File:Gesho.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGesho.jpg",
+   "primary": false
+  }
  ]
 };
