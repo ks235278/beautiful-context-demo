@@ -7906,5 +7906,25 @@ window.BC_SOURCES = {
    "url": "https://bunshun.jp/articles/-/45331?page=2",
    "primary": false
   }
+ ],
+ "kono-sekai-no-katasumi-ni--non": [
+  {
+   "title": "この世界の片隅に〖映画〗",
+   "site": "映画『この世界の片隅に』公式サイト",
+   "url": "https://konosekai.jp/",
+   "primary": true
+  },
+  {
+   "title": "「この世界の片隅に」が公開いたしました。",
+   "site": "のん公式サイト",
+   "url": "https://nondesu.jp/150/",
+   "primary": true
+  },
+  {
+   "title": "第38回ヨコハマ映画祭にて映画『この世界の片隅に』が作品賞、のんが審査員特別賞を受賞いたしました。",
+   "site": "のん公式サイト",
+   "url": "https://nondesu.jp/258/",
+   "primary": true
+  }
  ]
 };

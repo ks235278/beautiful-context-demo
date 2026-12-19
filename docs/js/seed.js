@@ -1678,6 +1678,13 @@
       credit: '作者 Peng Chen／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:J-3005.jpg',
       summary: 'ノースロップが開発した超音速戦闘機。各国に輸出され、地上支援や迎撃などに用いられた。'
+    },
+    gNon: {
+      title: 'のん', type: '人物', year: '1993', creator: '女優・ファッションモデル・歌手・芸術家・YouTuber（1993–）',
+      slug: 'non', order: 240, image: 'img/works/non.jpg',
+      credit: '作者 環境省エコジン／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E7%92%B0%E5%A2%83%E7%9C%81%E3%82%A8%E3%82%B3%E3%82%B8%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC17%E3%81%AE%E3%82%932_(cropped).jpg',
+      summary: '兵庫県出身の俳優・アーティスト。本作でアニメーション映画初主演を務め、主人公すずの声を演じた。'
     }
   };
 
@@ -10008,6 +10015,34 @@
           '<p><strong>『銀河鉄道の夜』の沈没船の場面は、1912年のタイタニック号沈没をモデルの一つとする。</strong></p>' +
           '<p>宮沢賢治は1912年、岩手県花巻から修学旅行で石巻へ向かい、初めて海を見た。タイタニック号沈没のニュースが日本に届いた約一か月後のことだったと、宮沢賢治研究者の山根知子は記している。</p>' +
           '<p>作品には、氷山にぶつかった船から来た青年と子どもたちが登場する。エンサイクロペディア・タイタニカは1996年に始まったタイタニック号の歴史資料サイトであり、史実の沈没を記録する一方、賢治の物語はその記憶を銀河の旅へ移した。両者を結ぶのは、同じ遭難を記録と文学が受けとめた線である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kono-sekai-no-katasumi-ni--non',
+      createdAt: '2026-12-19T11:35:22.273Z',
+      updatedAt: '2026-12-19T11:35:22.273Z',
+      a: W.konosekai,
+      b: W.gNon,
+      context: {
+        routeName: 'すずの声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'すず役の声',
+        score: [2, 4, 5, 4],
+        headline: 'すずに息を吹き込む\n声を託されたのん',
+        slug: 'kono-sekai-no-katasumi-ni--non',
+        relation: '『この世界の片隅に』 ── すず役の声 ── のん',
+        leftStation: 'この世界の片隅に',
+        rightStation: 'のん',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>のんは、アニメーション映画『この世界の片隅に』で主人公すずの声を演じ、アニメ映画初主演を飾った。</strong></p>' +
+          '<p>映画の公式サイトは、のんの声がすずに「息を吹き込んだ」と紹介している。のん自身も公開時、片渕須直監督とこうの史代の原作による作品で北條すず役を演じると発表した。</p>' +
+          '<p>2016年の第38回ヨコハマ映画祭では、映画が作品賞、のんが審査員特別賞を受賞した。二つの賞は作品と声の演技をそれぞれ讃えた。映画の中心にいるすずの声を、のんが担ったという結びつきが、同じ舞台で形になった。</p>'
       }
     }
   ];
