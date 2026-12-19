@@ -7860,5 +7860,31 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001289076",
    "primary": true
   }
+ ],
+ "apocalypse-now--f-5": [
+  {
+   "title": "Apocalypse Now",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/67464-APOCALYPSE-NOW",
+   "primary": true
+  },
+  {
+   "title": "地獄の黙示録",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E3%81%AE%E9%BB%99%E7%A4%BA%E9%8C%B2",
+   "primary": false
+  },
+  {
+   "title": "F-5 Tiger Fighter Jet",
+   "site": "Northrop Grumman",
+   "url": "https://www.northropgrumman.com/what-we-do/aircraft/f5-tiger",
+   "primary": true
+  },
+  {
+   "title": "Photos - Armed Forces Of The Philippines Photos | Page 10",
+   "site": "Military Images",
+   "url": "https://www.militaryimages.net/threads/armed-forces-of-the-philippines-photos.6698/page-10",
+   "primary": false
+  }
  ]
 };
