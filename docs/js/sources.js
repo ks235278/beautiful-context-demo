@@ -8406,5 +8406,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AD%AB%E6%96%87",
    "primary": false
   }
+ ],
+ "the-war-of-the-worlds--steven-spielberg": [
+  {
+   "title": "War of the Worlds (2005)",
+   "site": "Paramount Pictures",
+   "url": "https://www.paramountpictures.com/movies/war-of-the-worlds-2005",
+   "primary": true
+  },
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "宇宙戦争 (H・G・ウェルズ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA)",
+   "primary": false
+  },
+  {
+   "title": "The war of the worlds / by H.G. Wells",
+   "site": "The Morgan Library & Museum",
+   "url": "https://www.themorgan.org/printed-books/371751",
+   "primary": true
+  }
  ]
 };

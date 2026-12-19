@@ -1814,6 +1814,13 @@
       credit: '作者 上海波尔照相馆／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg',
       summary: '中国の革命家で、初代中華民国臨時大総統。日本に亡命して活動し、東京で中国革命同盟会を創設した。'
+    },
+    gStevenSpielberg: {
+      title: 'スティーヴン・スピルバーグ', type: '人物', year: '1946', creator: '映画監督・映画プロデューサー（1946–）',
+      slug: 'steven-spielberg', order: 260, image: 'img/works/steven-spielberg.jpg',
+      credit: '作者 Martin Kraft／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg',
+      summary: 'アメリカ合衆国の映画監督、映画プロデューサー。2005年にH・G・ウェルズの小説『宇宙戦争』を映画化した。'
     }
   };
 
@@ -10760,6 +10767,34 @@
           '<p><strong>1897年、犬養毅は孫文の東京滞在を認めさせるため、大隈重信への橋渡しをした。</strong></p>' +
           '<p>宮崎滔天と平山周の手引きで日本へ亡命した孫文は、東京滞在の許可を求めた。外務次官の小村寿太郎に断られた平山らは、犬養を通じて外相の大隈に相談し、「平山の雇人」という名目で申請する案を得た。早稲田大学歴史館によれば、この方針で許可され、孫文は早稲田鶴巻町の借家で過ごした。</p>' +
           '<p>中国から海を渡ってきた政治家にとって、東京は革命運動の拠点となった。孫文記念館は、犬養が孫文の身を守り、政府各方面に働きかけたと記す。滞在許可をめぐるこの一件には、亡命者を受け入れる側の政治家と、活動の場を求める革命家との接点が刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-war-of-the-worlds--steven-spielberg',
+      createdAt: '2026-12-19T22:29:28.034Z',
+      updatedAt: '2026-12-19T22:29:28.034Z',
+      a: W.wotw,
+      b: W.gStevenSpielberg,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '2005年の映画化',
+        score: [3, 4, 4, 4],
+        headline: '火星の侵略譚を、\n現代アメリカへ。',
+        slug: 'the-war-of-the-worlds--steven-spielberg',
+        relation: 'H・G・ウェルズ『宇宙戦争』 ── 2005年の映画化 ── スティーヴン・スピルバーグ',
+        leftStation: 'ウェルズ『宇宙戦争』',
+        rightStation: 'スピルバーグ',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>スティーヴン・スピルバーグは2005年、H・G・ウェルズの『宇宙戦争』を現代アメリカを舞台に映画化した。</strong></p>' +
+          '<p>パラマウントの作品紹介によれば、映画は原作を自由に翻案し、ニュージャージーに暮らす父親が子どもたちを守ろうとする物語に置き換えている。監督の名だけでなく、脚本家や出演者の情報も公式ページに記されている。</p>' +
+          '<p>原作の三本足の戦闘機械「トライポッド」は、映画にも登場する。舞台や主人公を移しながら、侵略する側とされる側が反転する恐怖の核を、別の時代の観客へ渡した仕事である。</p>'
       }
     }
   ];
