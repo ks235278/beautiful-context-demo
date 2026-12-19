@@ -7636,5 +7636,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%80%81%E4%BA%BA%E3%81%A8%E6%B5%B7",
    "primary": false
   }
+ ],
+ "the-war-of-the-worlds--edward-gorey": [
+  {
+   "title": "War of the Worlds",
+   "site": "Loyola University Chicago Digital Special Collections",
+   "url": "https://specialcollections.luc.edu/exhibits/show/gorey/looking-glass-library/war-of-the-worlds",
+   "primary": false
+  },
+  {
+   "title": "Edward Gorey Bibliography",
+   "site": "The Edward Gorey House",
+   "url": "https://edwardgoreyhouse.org/pages/edward-gorey-bibliography",
+   "primary": true
+  },
+  {
+   "title": "The War of the Worlds",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/643713/the-war-of-the-worlds-by-h-g-wells-illustrated-by-edward-gorey/",
+   "primary": true
+  },
+  {
+   "title": "宇宙戦争 (H・G・ウェルズ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA)",
+   "primary": false
+  }
  ]
 };

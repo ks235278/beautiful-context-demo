@@ -1619,6 +1619,13 @@
       credit: '『老人と海』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_The_old_man_Jonathan_Cape_1952_Title.jpg',
       summary: 'キューバの老漁師サンチャゴと巨大な魚との闘いを描く小説。1952年に刊行された。'
+    },
+    gEdwardGorey: {
+      title: 'エドワード・ゴーリー', type: '人物', year: '1925', creator: '絵本作家（1925–2000）',
+      slug: 'edward-gorey', order: 231, image: 'img/works/edward-gorey.jpg',
+      credit: '作者 Christopher Seufert, of Mooncusser Films (shot a documentary／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gorey28.jpg',
+      summary: 'アメリカの作家・イラストレーター。自作の絵本に加え、他の作家の本の装画や挿絵も数多く手がけた。'
     }
   };
 
@@ -9613,6 +9620,34 @@
           '<p><strong>1952年に米国で刊行されたヘミングウェイの小説は、三年後、福田恆存の日本語訳として日本の読者に届いた。</strong></p>' +
           '<p>東京で英米文学を読み、翻訳家としても活動した福田にとって、『老人と海』は海の向こうの現代小説を日本語へ移す仕事だった。中央公論新社によれば、福田訳は1955年の初訳以来改訂を重ね、累計500万部を超えて読み継がれている。</p>' +
           '<p>福田はこの小説を、客観的な外面描写によって理想的な人間像を描く「剛毅の文学」と捉えた。老漁夫の物語が日本語で長く読まれてきた背景には、作品の力と、それを言葉に移した翻訳者の読みがある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-war-of-the-worlds--edward-gorey',
+      createdAt: '2026-12-19T05:40:34.013Z',
+      updatedAt: '2026-12-19T05:40:34.013Z',
+      a: W.wotw,
+      b: W.gEdwardGorey,
+      context: {
+        routeName: '挿絵の仕事',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1960年版の挿絵',
+        score: [4, 3, 4, 5],
+        headline: '火星人の姿を描いた\nもう一人の作り手',
+        slug: 'the-war-of-the-worlds--edward-gorey',
+        relation: 'H・G・ウェルズ『宇宙戦争』 ── 1960年版の挿絵 ── エドワード・ゴーリー',
+        leftStation: '宇宙戦争',
+        rightStation: 'エドワード・ゴーリー',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1960年刊の『宇宙戦争』では、エドワード・ゴーリーが表紙と各章の挿絵を描いた。</strong></p>' +
+          '<p>ウェルズの小説は1898年に刊行され、後の版では挿絵を担う作り手も変わっていく。シカゴのロヨラ大学図書館が所蔵資料を紹介するページには、1960年ごろのLooking Glass Library版が掲載され、表紙と章ごとの挿絵をゴーリーが担当したと記録されている。</p>' +
+          '<p>ゴーリーの線は、火星人の侵略を語る小説に、黒と白の細い線が生む独特の視覚を添えた。彼の作品目録も、Looking Glass Libraryから1960年に出た版を「挿絵」として記録する。ウェルズの文章を読む経験は、ゴーリーの絵が加わった版では、ページをめくるたびに別の形で立ち上がる。</p>'
       }
     }
   ];
