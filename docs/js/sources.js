@@ -8288,5 +8288,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File%3AOrson_Welles_1937.jpg",
    "primary": false
   }
+ ],
+ "thomas-mann--hayao-miyazaki": [
+  {
+   "title": "The Gakushuin Journal of International Studies VOLUME 9, MARCH 2023",
+   "site": "学習院大学リポジトリ",
+   "url": "https://glim-re.repo.nii.ac.jp/record/5575/files/gjis_9_27_42.pdf#page=12",
+   "primary": false
+  },
+  {
+   "title": "Hayao Miyazaki",
+   "site": "Bloomsbury Collections",
+   "url": "https://www.bloomsburycollections.com/app/downloadpdf?cachepagetype=monodet&chapterPdfId=9781501335976.ch-006.pdf&citationExist=true&currentTime=Fri+Jan+30+2026+16%3A00%3A00+Pacific+Standard+Time&docIdS=b-9781501335976&documentId=b-9781501335976&epdfIsbn=undefined&lang=en&mlaCitation=&openAccess=true&productLogo=bloomsbury_assets%2Fcollections%2Fimages%2FBDR_Blue_Logo_Transparent_Background.png&productName=collections&territory=&tocId=b-9781501335976-chapter6&tocPage=false&type=monograph&workloc=%24workPath&xmlPath=%2Fcontent-types%2Fmonograph%2Fmonograph-detail-download.xsl#page=25",
+   "primary": false
+  },
+  {
+   "title": "Miyazaki Hayao’s Kaze tachinu (The Wind Rises) as an Homage to Hori Tatsuo",
+   "site": "BUNRON",
+   "url": "https://hasp.ub.uni-heidelberg.de/journals/bunron/article/download/1165/2471#page=27",
+   "primary": false
+  }
  ]
 };
