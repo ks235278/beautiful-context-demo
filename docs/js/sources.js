@@ -7458,5 +7458,25 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000983377",
    "primary": true
   }
+ ],
+ "natsume-soseki--masaoka-shiki": [
+  {
+   "title": "子規がつくった俳句 その1「子規と漱石」",
+   "site": "松山市立子規記念博物館",
+   "url": "https://shiki-museum.com/file/guidesheet/guide_5-1.pdf?20260119=#page=1",
+   "primary": true
+  },
+  {
+   "title": "漱石と子規、「愚陀佛庵」での五十二日間",
+   "site": "愚陀佛庵 公式サイト",
+   "url": "https://gudabutsuan.jp/",
+   "primary": true
+  },
+  {
+   "title": "漱石の生涯 学生時代",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syogai-02.html",
+   "primary": true
+  }
  ]
 };

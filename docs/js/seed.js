@@ -1570,6 +1570,13 @@
       credit: '福田恆存の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Fukuda_Tsuneari.jpg',
       summary: '東京生まれの評論家・翻訳家・劇作家・演出家。エリオットの詩劇を翻訳し、その作品形式を論じた。'
+    },
+    gMasaokaShiki: {
+      title: '正岡子規', type: '人物', year: '1867', creator: '俳人・文学者（1867–1902）',
+      slug: 'masaoka-shiki', order: 224, image: 'img/works/masaoka-shiki.jpg',
+      credit: '正岡子規の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masaoka_Shiki.jpg',
+      summary: '近代俳句・短歌の革新に取り組んだ松山出身の文学者。俳号の「子規」は、ほととぎすを指す。'
     }
   };
 
@@ -9340,6 +9347,34 @@
           '<p><strong>1951年、東京で福田恆存はエリオットの『カクテル・パーティー』を翻訳し、その解説で作品の形式美を論じた。</strong></p>' +
           '<p>福田は、エリオットの詩劇で堅固なスタイルが思想を支えると捉えた。筑波大学の論文は、この作品形式への注目が、福田自身の詩劇『崖のうへ』や『明暗』へ通じる視点だったと指摘する。</p>' +
           '<p>海を越えたのは戯曲の筋だけではない。翻訳と批評を経て、詩と劇をどう結びつけるかという問いが福田の創作へ渡ったのである。影響の線は、受容と変形のあいだに引かれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-natsume-soseki--masaoka-shiki',
+      createdAt: '2026-12-19T01:03:29.256Z',
+      updatedAt: '2026-12-19T01:03:29.256Z',
+      a: W.soseki,
+      b: W.gMasaokaShiki,
+      context: {
+        routeName: '愚陀佛庵の日々',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '愚陀佛庵',
+        score: [3, 4, 4, 4],
+        headline: '同じ庵で暮らした\n俳句が交わる52日',
+        slug: 'natsume-soseki--masaoka-shiki',
+        relation: '夏目漱石 ── 愚陀佛庵 ── 正岡子規',
+        leftStation: '夏目漱石',
+        rightStation: '正岡子規',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1895年、松山の愚陀佛庵で、夏目漱石と正岡子規は52日間を共に暮らし、俳句と句会を通じて交流した。</strong></p>' +
+          '<p>漱石が英語教師として松山に赴任した年、子規は帰郷して漱石の下宿の一階に移った。二人は学生時代からの親友で、子規の滞在中には松山の俳句結社「松風会」の人々が集まり、句会を開いた。</p>' +
+          '<p>子規は松風会の人々に俳句を教え、俳論『俳諧大要』の執筆も進めた。漱石もやがて句会に加わり、「愚陀佛」の号で俳句を作る。文学者としての二人の交流は、ひとつ屋根の下で、教える側と学ぶ側が固定されない場を作っていた。</p>'
       }
     }
   ];
