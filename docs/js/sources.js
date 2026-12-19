@@ -8196,5 +8196,25 @@ window.BC_SOURCES = {
    "url": "https://www.andrewlloydwebber.com/news/happy-35th-anniversary-to-the-phantom-of-the-opera-on-broadway",
    "primary": true
   }
+ ],
+ "wim-wenders--tokyo-story-1953": [
+  {
+   "title": "Tokyo-Ga",
+   "site": "Wim Wenders公式サイト",
+   "url": "https://www.wim-wenders.com/photo/tokyo-ga/",
+   "primary": true
+  },
+  {
+   "title": "東京画 2Kレストア版",
+   "site": "Morc阿佐ヶ谷",
+   "url": "https://www.morc-asagaya.com/film/tokyo-ga/",
+   "primary": false
+  },
+  {
+   "title": "TOKYO MONOGATARI (TOKYO STORY)",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/f/tokyo-monogatari/",
+   "primary": true
+  }
  ]
 };

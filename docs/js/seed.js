@@ -1758,6 +1758,13 @@
       title: 'ミュージカル『オペラ座の怪人』', type: 'ミュージカル', year: '1986', creator: 'アンドルー・ロイド・ウェバー',
       slug: 'phantom-of-the-opera-musical', order: 251, image: '',
       summary: 'ガストン・ルルーの小説をもとに、アンドルー・ロイド・ウェバーが作曲したミュージカル。1986年にロンドンで初演された。'
+    },
+    gTokyoStory1953: {
+      title: '小津安二郎『東京物語』', type: '映画', year: '1953', creator: '小津安二郎',
+      slug: 'tokyo-story-1953', order: 252, image: 'img/works/tokyo-story-1953.jpg',
+      credit: '作者 Shochiku Company, Limited (松竹株式会社, Shōchiku Kabushiki Gaisha／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_monogatari_poster.jpg',
+      summary: '尾道に暮らす老夫婦が東京の子どもたちを訪ねる、小津安二郎監督の日本映画。'
     }
   };
 
@@ -10452,6 +10459,34 @@
           '<p><strong>ブロードウェイで長く続いた『キャッツ』の記録を、同じ作曲家の『オペラ座の怪人』が2006年に塗り替えた。</strong></p>' +
           '<p>『キャッツ』は1982年にブロードウェイで開幕し、18年にわたって上演された。その間、歌と踊りに満ちた猫たちの舞台は、同地のロングラン記録を保っていた。</p>' +
           '<p>後を継いだのは、ロンドンで1986年に初演された『オペラ座の怪人』である。アンドルー・ロイド・ウェバーが作曲し、キャメロン・マッキントッシュが両作のプロデューサーを務めた。舞台の景色はごみ捨て場からオペラ座の地下へ移るが、音楽劇を長く走らせた作り手たちの仕事はつながっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-wim-wenders--tokyo-story-1953',
+      createdAt: '2026-12-19T17:27:29.902Z',
+      updatedAt: '2026-12-19T17:27:29.902Z',
+      a: W.wenders,
+      b: W.gTokyoStory1953,
+      context: {
+        routeName: '海を越えた視線',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『東京画』',
+        score: [4, 4, 5, 5],
+        headline: '小津の東京を探しに、\nヴェンダースは渡った。',
+        slug: 'wim-wenders--tokyo-story-1953',
+        relation: 'ヴィム・ヴェンダース ── 『東京画』 ── 東京物語',
+        leftStation: 'ヴェンダース',
+        rightStation: '東京物語',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>1983年、ドイツの映画監督ヴィム・ヴェンダースは、小津安二郎『東京物語』が描いた東京を探して来日した。</strong></p>' +
+          '<p>その旅から生まれたのが、1985年のドキュメンタリー『東京画』である。東京の街を歩き、同作で周吉を演じた笠智衆や、小津作品の撮影を担った厚田雄春と対話しながら、映画の中の東京と変わりゆく街を見つめた。</p>' +
+          '<p>『東京物語』は1953年の日本映画で、尾道の老夫婦が東京の子どもたちを訪ねる物語である。ヴェンダースの旅は、名作への敬意を述べるだけにとどまらない。映画に刻まれた場所を訪ね、その時間の隔たりをカメラに収めることで、遠いドイツの監督が小津の東京を自分の目でたどった記録となった。</p>'
       }
     }
   ];
