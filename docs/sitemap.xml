@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/cats--phantom-of-the-opera-musical/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--saigo-takamori/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/johnny-depp--tim-burton/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/william-shakespeare--peter-brook/</loc><lastmod>2026-12-20</lastmod></url>
@@ -203,7 +204,7 @@
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--nobel-literature-laureates/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-grapes-of-wrath--nobel-literature-laureates/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elmer-gantry--nobel-literature-laureates/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/cats--t-s-eliot/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/cats--t-s-eliot/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--the-waste-land/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ezra-pound--the-waste-land/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--the-hollow-men/</loc><lastmod>2026-12-19</lastmod></url>
@@ -318,6 +319,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/cats/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/phantom-of-the-opera-musical/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yukio-mishima/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/johnny-depp/</loc><lastmod>2026-12-20</lastmod></url>
@@ -511,7 +514,6 @@
   <url><loc>https://beautifulcontext.com/w/peter-falk/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-handke/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/elmer-gantry/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/cats/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-waste-land/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-hollow-men/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/lorenzos-oil/</loc><lastmod>2026-11-28</lastmod></url>
@@ -575,9 +577,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

@@ -8176,5 +8176,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
    "primary": false
   }
+ ],
+ "cats--phantom-of-the-opera-musical": [
+  {
+   "title": "キャッツ (ミュージカル)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%83%83%E3%83%84_%28%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB%29",
+   "primary": false
+  },
+  {
+   "title": "History • Phantom of the Opera",
+   "site": "The Phantom of the Opera 公式サイト",
+   "url": "https://www.phantomoftheopera.com/history",
+   "primary": true
+  },
+  {
+   "title": "Happy 35th anniversary to The Phantom of the Opera on Broadway!",
+   "site": "Andrew Lloyd Webber Musicals",
+   "url": "https://www.andrewlloydwebber.com/news/happy-35th-anniversary-to-the-phantom-of-the-opera-on-broadway",
+   "primary": true
+  }
  ]
 };
