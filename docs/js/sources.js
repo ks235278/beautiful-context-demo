@@ -7478,5 +7478,31 @@ window.BC_SOURCES = {
    "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syogai-02.html",
    "primary": true
   }
+ ],
+ "merry-christmas-mr-lawrence--laurens-van-der-post": [
+  {
+   "title": "戦場のメリークリスマス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "『影の獄にて』販売ページ",
+   "site": "復刊ドットコム",
+   "url": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68335213",
+   "primary": true
+  },
+  {
+   "title": "ローレンス・ヴァン・デル・ポスト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%AC%E3%83%B3%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%BB%E3%83%87%E3%83%AB%E3%83%BB%E3%83%9D%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "Laurens van der Post",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/authors/31837/laurens-van-der-post/",
+   "primary": true
+  }
  ]
 };
