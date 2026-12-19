@@ -7714,5 +7714,19 @@ window.BC_SOURCES = {
    "url": "https://www.futuretextpublishing.com/2020/Future_of_Text_Book_2020%20PDF.pdf#page=404",
    "primary": true
   }
+ ],
+ "vaslav-nijinsky--colin-wilson": [
+  {
+   "title": "Colin Wilson obituary",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/books/2013/dec/09/colin-wilson",
+   "primary": false
+  },
+  {
+   "title": "The Outsider",
+   "site": "Penguin Random House Higher Education",
+   "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780399173103",
+   "primary": true
+  }
  ]
 };
