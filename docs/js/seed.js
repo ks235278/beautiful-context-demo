@@ -1692,6 +1692,13 @@
       credit: '作者 PhilipRomano／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano.jpg',
       summary: 'アメリカ合衆国の俳優、演出家。ドラマ『ブレイキング・バッド』でウォルター・ホワイトを演じた。'
+    },
+    gElizabethTaylor: {
+      title: 'エリザベス・テイラー', type: '人物', year: '1932', creator: '女優・実業家・人道主義者（1932–2011）',
+      slug: 'elizabeth-taylor', order: 242, image: 'img/works/elizabeth-taylor.jpg',
+      credit: '作者 Studio publicity still／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Taylor,_Elizabeth_posed.jpg',
+      summary: 'イギリス出身のアメリカ合衆国の俳優、実業家、人道主義者。映画界で長く活躍し、HIV/AIDS支援にも取り組んだ。'
     }
   };
 
@@ -10078,6 +10085,34 @@
           '<p><strong>『ブレイキング・バッド』でウォルター・ホワイトを演じたブライアン・クランストンは、その役でエミー賞主演男優賞を三年連続で受賞した。</strong></p>' +
           '<p>いま作品を見返すとき、物語の中心にいる俳優がどのように評価されたかも気になる。ソニーの公式紹介は、ウォルターをニューメキシコ州の化学教師として記し、クランストンをその役の演者として明記している。</p>' +
           '<p>テレビ芸術科学アカデミーによると、受賞は2008、2010、2014年。三年連続受賞は、ケーブルテレビのシリーズで初めてであり、エミー賞主演男優賞の歴史でも二人目だった。さらにクランストンは同作の複数話で監督も務め、出演者としてだけでなく制作にも関わった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-michael-jackson--elizabeth-taylor',
+      createdAt: '2026-12-19T12:26:51.813Z',
+      updatedAt: '2026-12-19T12:26:51.813Z',
+      a: W.gMichaelJackson,
+      b: W.gElizabethTaylor,
+      context: {
+        routeName: '王号のひと言',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「真のポップ、ロック、ソウルの王」',
+        score: [4, 4, 4, 4],
+        headline: '女優のひと言が、\nポップの王号になった。',
+        slug: 'michael-jackson--elizabeth-taylor',
+        relation: 'マイケル・ジャクソン ── 「真のポップ、ロック、ソウルの王」 ── エリザベス・テイラー',
+        leftStation: 'マイケル・ジャクソン',
+        rightStation: 'エリザベス・テイラー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>1989年、エリザベス・テイラーは授賞式でマイケル・ジャクソンを「ポップ、ロック、ソウルの真の王」と呼んだ。後に定着する「キング・オブ・ポップ」につながる言葉である。</strong></p>' +
+          '<p>この場面はソウル・トレイン・ミュージック・アワードで、テイラーはジャクソンにヘリテージ賞を贈った。ジャクソン自身も後年、テイラーが台本にない言葉で彼を「ポップ、ロック、ソウルの王」と紹介し、その後、報道機関やファンが「キング・オブ・ポップ」と呼ぶようになったと語っている。</p>' +
+          '<p>二人の親交はこの場だけのものではなかった。テイラーは、コンサートを途中で退出した理由を説明する電話が三時間の会話になり、長い友情へ発展したと振り返っている。幼くしてスターになった経験を互いに理解し合ったことも、彼女が挙げた親しさの理由だった。</p>'
       }
     }
   ];

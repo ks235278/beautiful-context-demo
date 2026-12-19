@@ -7940,5 +7940,31 @@ window.BC_SOURCES = {
    "url": "https://www.televisionacademy.com/bios/bryan-cranston",
    "primary": true
   }
+ ],
+ "michael-jackson--elizabeth-taylor": [
+  {
+   "title": "マイケル・ジャクソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Elizabeth Taylor and Michael Jackson: Hollywood's Odd Couple, Now Gone",
+   "site": "ABC News",
+   "url": "https://abcnews.com/Entertainment/elizabeth-taylor-michael-jackson-hollywoods-odd-couple-now/story?id=13214580",
+   "primary": false
+  },
+  {
+   "title": "Taylor renews support for Michael Jackson",
+   "site": "UPI Archives",
+   "url": "https://www.upi.com/Archives/1993/11/19/Taylor-renews-support-for-Michael-Jackson/4627753685200/",
+   "primary": true
+  },
+  {
+   "title": "Elizabeth Taylor, Iconic Actress and Humanitarian, Dies at 79",
+   "site": "Television Academy",
+   "url": "https://www.televisionacademy.com/features/news/news/elizabeth-taylor-iconic-actress-and-humanitarian-dies-79",
+   "primary": true
+  }
  ]
 };
