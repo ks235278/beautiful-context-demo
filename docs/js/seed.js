@@ -1727,6 +1727,13 @@
       credit: '左近允洋の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%B7%A6%E8%BF%91%E5%85%81%E6%B4%8B.png',
       summary: '吹き替えやアニメーションの音響演出を手がけた音響監督。大島渚監督作『日本の夜と霧』には俳優として出演している。'
+    },
+    gVivienLeigh: {
+      title: 'ヴィヴィアン・リー', type: '人物', year: '1913', creator: '女優（1913–1967）',
+      slug: 'vivien-leigh', order: 247, image: 'img/works/vivien-leigh.jpg',
+      credit: '作者 Fawcett Publications／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Vivien_Leigh_Scarlet.jpg',
+      summary: 'イギリスの女優。映画『風と共に去りぬ』や『欲望という名の電車』で知られる。'
     }
   };
 
@@ -10253,6 +10260,34 @@
           '<p><strong>左近允洋は大島渚の『日本の夜と霧』に出演し、のちに『戦場のメリークリスマス』のテレビ吹き替え部分を演出した。</strong></p>' +
           '<p>1984年、テレビ朝日で初放送された際、トム・コンティの台詞部分は池田勝が吹き替える特別版となった。その吹き替えの製作をグロービジョンが担い、演出を左近允が担当した。</p>' +
           '<p>二人の接点はこの仕事だけではない。国立映画アーカイブの記録では、1960年の大島監督作『日本の夜と霧』の出演者に左近允の名がある。映画の撮影現場で俳優として参加した人が、後年、監督作の日本語吹き替えを演出する。画面の外に広がる二人の仕事の時間が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-george-bernard-shaw--vivien-leigh',
+      createdAt: '2026-12-19T14:32:07.755Z',
+      updatedAt: '2026-12-19T14:32:07.755Z',
+      a: W.lShaw,
+      b: W.gVivienLeigh,
+      context: {
+        routeName: 'クレオパトラ役',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '映画『シーザーとクレオパトラ』',
+        score: [3, 3, 4, 4],
+        headline: '戯曲のクレオパトラを\n映画のリーが演じた',
+        slug: 'george-bernard-shaw--vivien-leigh',
+        relation: 'ジョージ・バーナード・ショー ── 映画『シーザーとクレオパトラ』 ── ヴィヴィアン・リー',
+        leftStation: 'バーナード・ショー',
+        rightStation: 'ヴィヴィアン・リー',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1945年の映画『シーザーとクレオパトラ』で、ショーが脚本を書き、ヴィヴィアン・リーがクレオパトラを演じた。</strong></p>' +
+          '<p>映画はショーの1901年の戯曲をもとに、ガブリエル・パスカルが監督した。大英映画協会の記録には、出演者としてリーとクロード・レインズ、脚本担当としてショーとW・P・リップスコムの名が並ぶ。</p>' +
+          '<p>クライテリオンの紹介によれば、リーはレインズ演じるカエサルとともに、ショーの戯曲を映画化した作品の中心を担った。戯曲からスクリーンへ移ると、古代エジプトの女王は、リーの姿とカラー映像を通して観客の前に現れた。</p>'
       }
     }
   ];
