@@ -1746,6 +1746,13 @@
       credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tim_Burton-63605.jpg',
       summary: 'アメリカの映画監督・アーティスト。『シザーハンズ』『ビートルジュース』など、実写とストップモーションの作品を手がける。'
+    },
+    gSaigoTakamori: {
+      title: '西郷隆盛', type: '人物', year: '1828', creator: '政治家・軍人（1828–1877）',
+      slug: 'saigo-takamori', order: 250, image: 'img/works/saigo-takamori.jpg',
+      credit: '作者 Edoardo Chiossone (1833 - 1898)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Takamori_Saigo.jpg',
+      summary: '明治維新を主導した政治家・軍人。薩長同盟や江戸城無血開城に関わり、明治政府で参議を務めた。'
     }
   };
 
@@ -10384,6 +10391,34 @@
           '<p><strong>ジョニー・デップとティム・バートンは、1990年の初共作から2012年までに、計8本の映画で仕事をした。</strong></p>' +
           '<p>最初の一本は、バートンが監督した『シザーハンズ』である。以後、『エド・ウッド』『スリーピー・ホロウ』『チャーリーとチョコレート工場』などで、デップは主演や声の出演を重ねた。</p>' +
           '<p>二人の組み合わせは、同じ役柄の反復ではない。デップは無口なエドワードから風変わりな工場主ウォンカまで異なる人物を演じ、バートンは実写やストップモーションをまたいで映画化した。八本という数字の背後には、作品ごとに役と表現を変えながら続いた監督と俳優の協働がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yukio-mishima--saigo-takamori',
+      createdAt: '2026-12-19T16:37:44.953Z',
+      updatedAt: '2026-12-19T16:37:44.953Z',
+      a: W.gYukioMishima,
+      b: W.gSaigoTakamori,
+      context: {
+        routeName: '最後の侍像',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '「最後の真の侍」という三島の言葉',
+        score: [4, 3, 4, 5],
+        headline: '三島が西郷に見た、\n「最後の真の侍」',
+        slug: 'yukio-mishima--saigo-takamori',
+        relation: '三島由紀夫 ── 「最後の真の侍」という三島の言葉 ── 西郷隆盛',
+        leftStation: '三島由紀夫',
+        rightStation: '西郷隆盛',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>1858年12月20日未明、西郷隆盛は僧・月照と錦江湾に入水し、西郷だけが救出された。その姿は、のちに三島由紀夫が「最後の真の侍」と語る人物像の一部になった。</strong></p>' +
+          '<p>鹿児島県の記録には、安政5年11月16日未明に西郷と月照が入水したこと、そして後始末をした家老の覚書が残る。国立国会図書館の解説によれば、西郷は安政の大獄と島津斉彬の死を契機に入水を図り、その後、明治維新の指導者として活動した。</p>' +
+          '<p>三島が西郷について語った言葉を伝えるのは、友人のヘンリー・スコット・ストークスである。ストークスの回想では、三島は西郷の行動と自決の作法を称え、「西郷は最後の真の侍だ」と述べたという。出来事の日付からたどると、二人を結ぶのは同時代の接点ではなく、西郷の生涯を三島が読み取った言葉である。</p>'
       }
     }
   ];

@@ -8150,5 +8150,31 @@ window.BC_SOURCES = {
    "url": "https://www.independent.co.uk/arts-entertainment/tv/news/tim-burton-johnny-depp-reunion-b2657188.html",
    "primary": false
   }
+ ],
+ "yukio-mishima--saigo-takamori": [
+  {
+   "title": "小島信夫『小説のミシマ論』所収のストークス回想",
+   "site": "連載コラム・資料紹介サイト",
+   "url": "https://rendaico.jp/kodaishi/nihonseishinco/mishimayukioco/syoshinomishimaron.html",
+   "primary": false
+  },
+  {
+   "title": "西郷・月照入水の後始末書",
+   "site": "鹿児島県歴史・美術センター黎明館",
+   "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/josetsu/theme/gendai/toubaku/kgs04_s1_1.html",
+   "primary": true
+  },
+  {
+   "title": "西郷隆盛｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/85/",
+   "primary": true
+  },
+  {
+   "title": "三島由紀夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
+   "primary": false
+  }
  ]
 };
