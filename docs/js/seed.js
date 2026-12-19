@@ -1765,6 +1765,13 @@
       credit: '作者 Shochiku Company, Limited (松竹株式会社, Shōchiku Kabushiki Gaisha／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_monogatari_poster.jpg',
       summary: '尾道に暮らす老夫婦が東京の子どもたちを訪ねる、小津安二郎監督の日本映画。'
+    },
+    gKazuoIshiguro: {
+      title: 'カズオ・イシグロ', type: '人物', year: '1954', creator: '小説家（1954–）',
+      slug: 'kazuo-ishiguro', order: 253, image: 'img/works/kazuo-ishiguro.jpg',
+      credit: '作者 Martin Kraft／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MKr378396_Kazuo_Ishiguro_(A_Pale_View_of_Hills,_Cannes_2025).jpg',
+      summary: '長崎生まれのイギリスの小説家。『日の名残り』で1989年のブッカー賞を受賞し、2017年にノーベル文学賞を受けた。'
     }
   };
 
@@ -10487,6 +10494,34 @@
           '<p><strong>1983年、ドイツの映画監督ヴィム・ヴェンダースは、小津安二郎『東京物語』が描いた東京を探して来日した。</strong></p>' +
           '<p>その旅から生まれたのが、1985年のドキュメンタリー『東京画』である。東京の街を歩き、同作で周吉を演じた笠智衆や、小津作品の撮影を担った厚田雄春と対話しながら、映画の中の東京と変わりゆく街を見つめた。</p>' +
           '<p>『東京物語』は1953年の日本映画で、尾道の老夫婦が東京の子どもたちを訪ねる物語である。ヴェンダースの旅は、名作への敬意を述べるだけにとどまらない。映画に刻まれた場所を訪ね、その時間の隔たりをカメラに収めることで、遠いドイツの監督が小津の東京を自分の目でたどった記録となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-anthony-hopkins--kazuo-ishiguro',
+      createdAt: '2026-12-19T17:52:13.962Z',
+      updatedAt: '2026-12-19T17:52:13.962Z',
+      a: W.hopkins,
+      b: W.gKazuoIshiguro,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『日の名残り』',
+        score: [3, 4, 5, 4],
+        headline: '執事の沈黙を、\n小説から映画へ。',
+        slug: 'anthony-hopkins--kazuo-ishiguro',
+        relation: 'アンソニー・ホプキンス ── 『日の名残り』 ── カズオ・イシグロ',
+        leftStation: 'ホプキンス',
+        rightStation: 'イシグロ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>カズオ・イシグロの小説『日の名残り』は、1993年にジェームズ・アイヴォリー監督、アンソニー・ホプキンス主演で映画化された。</strong></p>' +
+          '<p>小説は1989年刊。執事スティーブンスが旅の途上で過去を振り返る構成で、記憶や忠誠、語られない感情を抑制された語り口で描く。ブッカー賞を受けたこの作品が、四年後に映画という別の語り方へ移った。</p>' +
+          '<p>映画ではホプキンスがスティーブンスを演じ、ルース・プラワー・ジャブヴァーラが一人称の語りを脚本に移し替えた。映画の制作元は、小説の内面にあった皮肉を保ちながら、登場人物を取り巻く社会や政治の広がりを描いたと説明する。同じ執事の物語でも、文字の声は俳優の姿勢や間合いへと受け継がれた。</p>'
       }
     }
   ];

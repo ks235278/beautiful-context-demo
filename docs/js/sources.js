@@ -8216,5 +8216,31 @@ window.BC_SOURCES = {
    "url": "https://www.festival-cannes.com/en/f/tokyo-monogatari/",
    "primary": true
   }
+ ],
+ "anthony-hopkins--kazuo-ishiguro": [
+  {
+   "title": "アンソニー・ホプキンス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%9B%E3%83%97%E3%82%AD%E3%83%B3%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "The Remains of the Day",
+   "site": "Merchant Ivory Productions",
+   "url": "https://merchantivory.com/film/theremainsoftheday",
+   "primary": true
+  },
+  {
+   "title": "The Remains of the Day",
+   "site": "The Booker Prizes",
+   "url": "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+   "primary": true
+  },
+  {
+   "title": "The Nobel Prize in Literature 2017: Biobibliographical notes",
+   "site": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/uploads/2018/06/bio-bibl-15.pdf#page=1",
+   "primary": true
+  }
  ]
 };
