@@ -1584,6 +1584,13 @@
       credit: '作者 Marwoode／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Van_Dijk_with_Sir_Laurens_van_Der_Post,_CBE_visiting_together_at_the_home_of_Carl_Jung_on_the_shore_of_Lake_Z%C3%BCrich.jpg',
       summary: '南アフリカ生まれの作家。短編集『影の獄にて』は、大島渚監督作『戦場のメリークリスマス』の原作となった。'
+    },
+    gInstantRamen: {
+      title: 'インスタントラーメン', type: '料理', year: '1958', creator: '安藤百福',
+      slug: 'instant-ramen', order: 226, image: 'img/works/instant-ramen.jpg',
+      credit: '作者 Takeaway／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg',
+      summary: 'お湯を注ぐなどの簡単な調理で食べられるように加工した麺食品。日本では1958年にチキンラーメンが発売された。'
     }
   };
 
@@ -9410,6 +9417,34 @@
           '<p><strong>大島渚の映画『戦場のメリークリスマス』は、ローレンス・ヴァン・デル・ポストの短編集『影の獄にて』のうち二編をもとにしている。</strong></p>' +
           '<p>映画の土台になったのは「影さす牢格子」と「種子と蒔く者」だ。前者は1954年に刊行され、後者は1963年に加わった。復刊ドットコムの刊行案内によれば、映画は第三編「剣と人形」を含む三部作のうち、この二編をもとにしている。</p>' +
           '<p>ヴァン・デル・ポストは1906年、現在の南アフリカにあたる地域に生まれた作家である。原作本の紹介では、ジャワ島の日本軍俘虜収容所での体験を描いた作品とされる。映画から原作へ進むと、同じ収容所を舞台にした物語が、映画では選ばれた二つの編を通じて再構成されたことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fujiko-f-fujio--instant-ramen',
+      createdAt: '2026-12-19T01:53:49.681Z',
+      updatedAt: '2026-12-19T01:53:49.681Z',
+      a: W.vFujiko,
+      b: W.gInstantRamen,
+      context: {
+        routeName: '屋上の魔法',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'お湯で戻る麺の魔法',
+        score: [4, 4, 4, 4],
+        headline: '屋上で食べた一杯が、\n漫画の発想を温めた。',
+        slug: 'fujiko-f-fujio--instant-ramen',
+        relation: '藤子・F・不二雄 ── お湯で戻る麺の魔法 ── インスタントラーメン',
+        leftStation: '藤子・F・不二雄',
+        rightStation: 'インスタントラーメン',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>藤子・F・不二雄は、お湯をかけるだけで食べられるインスタントラーメンを「魔法のよう」と語り、旧スタジオゼロの屋上で食べる姿も記録された。</strong></p>' +
+          '<p>麺を湯に入れると、固い塊から食べ物へ変わる。その手軽さと変化に、藤子は好奇心をそそられたという。作品にたびたび登場する小池さんと同じく、好物はインスタントラーメン、とくにチキンラーメンだった。</p>' +
+          '<p>チキンラーメンが発売されたのは1958年。日清食品の記録によれば、世界初のインスタントラーメンとして8月25日に販売が始まった。スタジオゼロの屋上に持ち込まれた一杯は、忙しい漫画家の食事であると同時に、湯だけで麺が変わる不思議を味わう時間でもあった。</p>'
       }
     }
   ];

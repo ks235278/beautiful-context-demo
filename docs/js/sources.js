@@ -7504,5 +7504,25 @@ window.BC_SOURCES = {
    "url": "https://www.penguinrandomhouse.com/authors/31837/laurens-van-der-post/",
    "primary": true
   }
+ ],
+ "fujiko-f-fujio--instant-ramen": [
+  {
+   "title": "藤子・F・不二雄",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%AD%90%E3%83%BBF%E3%83%BB%E4%B8%8D%E4%BA%8C%E9%9B%84",
+   "primary": false
+  },
+  {
+   "title": "速水健朗『ラーメンと愛国』",
+   "site": "藤子不二雄ファンはここにいる",
+   "url": "https://koikesan.hatenablog.com/entry/20120307",
+   "primary": false
+  },
+  {
+   "title": "1958.8「チキンラーメン」発売",
+   "site": "日清食品グループ",
+   "url": "https://www.nissin.com/jp/about/history/topics/187",
+   "primary": true
+  }
  ]
 };
