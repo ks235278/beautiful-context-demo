@@ -1821,6 +1821,13 @@
       credit: '作者 Martin Kraft／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg',
       summary: 'アメリカ合衆国の映画監督、映画プロデューサー。2005年にH・G・ウェルズの小説『宇宙戦争』を映画化した。'
+    },
+    gMadeleine: {
+      title: 'マドレーヌ', type: '料理', year: '1755', creator: 'ジャン・アヴィス',
+      slug: 'madeleine', order: 261, image: 'img/works/madeleine.jpg',
+      credit: '作者 myself (Bernard Leprêtre)／CC BY-SA 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg',
+      summary: '貝殻形の小さな焼き菓子。フランス北東部ロレーヌ地方のコメルシーと結びついた名物として知られる。'
     }
   };
 
@@ -10795,6 +10802,34 @@
           '<p><strong>スティーヴン・スピルバーグは2005年、H・G・ウェルズの『宇宙戦争』を現代アメリカを舞台に映画化した。</strong></p>' +
           '<p>パラマウントの作品紹介によれば、映画は原作を自由に翻案し、ニュージャージーに暮らす父親が子どもたちを守ろうとする物語に置き換えている。監督の名だけでなく、脚本家や出演者の情報も公式ページに記されている。</p>' +
           '<p>原作の三本足の戦闘機械「トライポッド」は、映画にも登場する。舞台や主人公を移しながら、侵略する側とされる側が反転する恐怖の核を、別の時代の観客へ渡した仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-marcel-proust--madeleine',
+      createdAt: '2026-12-19T22:54:46.942Z',
+      updatedAt: '2026-12-19T22:54:46.942Z',
+      a: W.xProust,
+      b: W.gMadeleine,
+      context: {
+        routeName: '記憶のひと口',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '紅茶に浸した味',
+        score: [2, 5, 5, 5],
+        headline: 'ひと口がひらく\n失われた時間',
+        slug: 'marcel-proust--madeleine',
+        relation: 'マルセル・プルースト ── 紅茶に浸した味 ── マドレーヌ',
+        leftStation: 'プルースト',
+        rightStation: 'マドレーヌ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>紅茶に浸したマドレーヌの味が、プルーストの小説では語り手の幼年時代の記憶を呼び戻す。</strong></p>' +
+          '<p>パリの菓子店で買える焼き菓子を、ひと口紅茶に浸す。『失われた時を求めて』の語り手は、その味をきっかけに、幼いころコンブレーでレオニー叔母から与えられた記憶へ導かれる。フランス国立図書館によれば、この場面は初めからマドレーヌだったわけではなく、草稿ではトーストやラスクなどに書き換えられていた。</p>' +
+          '<p>菓子の故郷として知られるコメルシーでは、19世紀に鉄道が通ると駅のホームで焼き菓子が売られ、町の名物として広まった。プルーストの小説が描くのは特定の産地ではなく、味と記憶の結びつきである。記憶の扉を開くひと口が、いまでは「プルーストのマドレーヌ」と呼ばれる現象の名にもなった。</p>'
       }
     }
   ];

@@ -8432,5 +8432,31 @@ window.BC_SOURCES = {
    "url": "https://www.themorgan.org/printed-books/371751",
    "primary": true
   }
+ ],
+ "marcel-proust--madeleine": [
+  {
+   "title": "Exposition Marcel Proust. La fabrique de l’œuvre – Dossier de presse",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf",
+   "primary": true
+  },
+  {
+   "title": "“Proust’s madeleine” finally explained by neuroscience",
+   "site": "フランス国立科学研究センター（CNRS）",
+   "url": "https://www.cnrs.fr/en/press/prousts-madeleine-finally-explained-neuroscience",
+   "primary": true
+  },
+  {
+   "title": "La Madeleine de Commercy",
+   "site": "コメルシー市",
+   "url": "https://www.commercy.fr/la-madeleine-de-commercy/",
+   "primary": true
+  },
+  {
+   "title": "マドレーヌ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%89%E3%83%AC%E3%83%BC%E3%83%8C",
+   "primary": false
+  }
  ]
 };
