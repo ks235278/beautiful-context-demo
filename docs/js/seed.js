@@ -1631,6 +1631,13 @@
       title: '『古事記』', type: '書籍', year: '0712', creator: '太安万侶（筆録）',
       slug: 'kojiki', order: 232, image: '',
       summary: '神話から天皇の系譜や事績までを記した、現存する日本最古の歴史書。712年に完成した。'
+    },
+    gGuinnessWorldRecords: {
+      title: '『ギネス世界記録』', type: '書籍', year: '1955', creator: 'ギネス社',
+      slug: 'guinness-world-records', order: 233, image: 'img/works/guinness-world-records.jpg',
+      credit: '作者 663highland／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hashi_no_kagakukan05_960.jpg',
+      summary: '世界各地のさまざまな記録を認定・公開する組織の記録集。1955年に初版が刊行された。'
     }
   };
 
@@ -9681,6 +9688,34 @@
           '<p><strong>『古事記』の景行天皇段に「鎌倉之別」が登場し、鎌倉の名を古典の中に見つけることができる。</strong></p>' +
           '<p>鎌倉市の総合計画資料は、地名の由来は諸説あって明らかでないとしたうえで、『古事記』に「鎌倉之別」があり、鎌倉という名が初めて見られると記す。地名の由来が確定したという話ではない。</p>' +
           '<p>神奈川県の資料では、「別」は地方に封ぜられた存在として説明され、鎌倉別を東部域の鎌倉郡・三浦郡にあてる考えが有力とされる。鎌倉の丘陵や海辺を歩くとき、地名の背後に古代の地域区分を想像する手がかりになる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-victor-hugo--guinness-world-records',
+      createdAt: '2026-12-19T06:31:19.931Z',
+      updatedAt: '2026-12-19T06:31:19.931Z',
+      a: W.gVictorHugo,
+      b: W.gGuinnessWorldRecords,
+      context: {
+        routeName: '一文字の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「？」と「！」の電報',
+        score: [4, 3, 3, 2],
+        headline: '一文字ずつの往復が\n記録集に残った',
+        slug: 'victor-hugo--guinness-world-records',
+        relation: 'ヴィクトル・ユーゴー ── 「？」と「！」の電報 ── ギネス世界記録',
+        leftStation: 'ユーゴー',
+        rightStation: 'ギネス世界記録',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>『レ・ミゼラブル』の売れ行きを尋ねたユーゴーの「？」と、出版社の「！」の電報は、『ギネス世界記録』に最短の手紙として載った。</strong></p>' +
+          '<p>1862年、完成した『レ・ミゼラブル』が出版されたころ、ユーゴーは旅先から出版社へ一文字の電報を送ったという。返事も一文字で、作品の売れ行きが好調であることを伝えたとされる。</p>' +
+          '<p>この逸話は、記録集が扱う「世界一」の小さな例として広く知られてきた。ただし、手紙ではなく電報とされること、また逸話自体の史実性には疑問も呈されている。英国紙『インディペンデント』もギネス記録に触れながら紹介しているが、確かな同時代の記録とは区別して読む必要がある。</p>'
       }
     }
   ];

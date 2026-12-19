@@ -7688,5 +7688,31 @@ window.BC_SOURCES = {
    "url": "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/",
    "primary": true
   }
+ ],
+ "victor-hugo--guinness-world-records": [
+  {
+   "title": "ヴィクトル・ユーゴー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%A6%E3%83%BC%E3%82%B4%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "ギネス世界記録",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%8D%E3%82%B9%E4%B8%96%E7%95%8C%E8%A8%98%E9%8C%B2",
+   "primary": false
+  },
+  {
+   "title": "SCIENCE: NUDGE NUDGE, WINK WINK",
+   "site": "The Independent",
+   "url": "https://www.the-independent.com/arts-entertainment/science-nudge-nudge-wink-wink-1175133.html",
+   "primary": false
+  },
+  {
+   "title": "The Future of Text Book 2020",
+   "site": "Future Text Publishing",
+   "url": "https://www.futuretextpublishing.com/2020/Future_of_Text_Book_2020%20PDF.pdf#page=404",
+   "primary": true
+  }
  ]
 };
