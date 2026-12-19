@@ -7544,5 +7544,31 @@ window.BC_SOURCES = {
    "url": "https://www.penguin.co.uk/books/356934/the-seed-and-the-sower-by-van-der-post-laurens/9780099428763",
    "primary": true
   }
+ ],
+ "sakamoto-ryoma--showa-emperor": [
+  {
+   "title": "田中光顕",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%85%89%E9%A1%95",
+   "primary": false
+  },
+  {
+   "title": "東奔西走のうちに、僅か33歳の生涯を終えた龍馬は、数多くの手紙を書き、現在136通が残されています",
+   "site": "高知県立坂本龍馬記念館",
+   "url": "https://ryoma-kinenkan.jp/share/img/about/hitou15.pdf#page=4",
+   "primary": true
+  },
+  {
+   "title": "THE HISTORY OF RYOMA",
+   "site": "宝塚歌劇",
+   "url": "https://archive.kageki.hankyu.co.jp/revue/06/cosmos_takarazuka_ryoma/special/history_02.html",
+   "primary": false
+  },
+  {
+   "title": "昭和天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E5%A4%A9%E7%9A%87",
+   "primary": false
+  }
  ]
 };

@@ -1591,6 +1591,13 @@
       credit: '作者 Takeaway／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg',
       summary: 'お湯を注ぐなどの簡単な調理で食べられるように加工した麺食品。日本では1958年にチキンラーメンが発売された。'
+    },
+    gShowaEmperor: {
+      title: '昭和天皇', type: '人物', year: '1901', creator: '天皇（1901–1989）',
+      slug: 'showa-emperor', order: 227, image: 'img/works/showa-emperor.jpg',
+      credit: '作者 宮内省(Imperial Household Agency)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Showa.jpg',
+      summary: '日本の第124代天皇。1926年に即位し、昭和の時代を通じて在位した。'
     }
   };
 
@@ -9473,6 +9480,34 @@
           '<p><strong>『影の獄にて』の原著『The Seed and the Sower』は、ローレンス・ヴァン・デル・ポストが書き、1963年に刊行した本である。</strong></p>' +
           '<p>Google Booksの書誌は、著者をLaurens Van der Post、出版社をW. Morrow、刊行年を1963年と記録する。ダラム大学のアーカイブは彼の生年を1906年とし、刊行時に57歳だったことも確認できる。</p>' +
           '<p>ペンギンの紹介文によれば、本書は日本側の看守と捕虜となった英国将校らの関係を描く。ここでのつながりは、題材や後年の映画を経由するものではなく、作品とその作者の関係そのものだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sakamoto-ryoma--showa-emperor',
+      createdAt: '2026-12-19T03:36:18.739Z',
+      updatedAt: '2026-12-19T03:36:18.739Z',
+      a: W.gSakamotoRyoma,
+      b: W.gShowaEmperor,
+      context: {
+        routeName: '即位の献上品',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'エヘンの手紙',
+        score: [5, 3, 4, 2],
+        headline: '姉への自慢の手紙が、\n天皇即位の御物に。',
+        slug: 'sakamoto-ryoma--showa-emperor',
+        relation: '坂本龍馬 ── エヘンの手紙 ── 昭和天皇',
+        leftStation: '坂本龍馬',
+        rightStation: '昭和天皇',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>坂本龍馬が姉・乙女に送った「エヘンの手紙」は、昭和天皇の即位を機に御物として献上された。</strong></p>' +
+          '<p>文久3年（1863年）、龍馬は勝海舟の弟子として認められたことを乙女に書き、「エヘンエヘン」と誇った。高知県立坂本龍馬記念館は、この5月17日付の手紙を「エヘン顔」の手紙として紹介している。</p>' +
+          '<p>龍馬の没後、この手紙は元宮内大臣・田中光顕の手に渡った。昭和3年（1928年）、昭和天皇の即位記念に、田中は維新志士の資料とともに御物として献上したとされる。姉への近況報告が、時を経て新天皇に贈る品となったのである。</p>'
       }
     }
   ];
