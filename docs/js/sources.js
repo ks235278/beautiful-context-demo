@@ -8262,5 +8262,31 @@ window.BC_SOURCES = {
    "url": "https://www.semperoper.de/spielplan/stuecke/stid/lohengrin/166.html",
    "primary": true
   }
+ ],
+ "heart-of-darkness--orson-welles": [
+  {
+   "title": "Heart of Darkness / Life With Father",
+   "site": "Indiana University Lilly Library",
+   "url": "https://orsonwelles.indiana.edu/items/show/1973",
+   "primary": true
+  },
+  {
+   "title": "The seeing ear: the presence of radio in Orson Welles’s Heart of Darkness",
+   "site": "Case Western Reserve University",
+   "url": "https://artscimedia.case.edu/wp-content/uploads/sites/92/2022/09/16143715/spadoni-seeing-ear.pdf",
+   "primary": false
+  },
+  {
+   "title": "About Orson Welles's “The Heart of Darkness”",
+   "site": "Heart of Darkness Archive（ミシガン大学 Humanities Collaboratory 支援）",
+   "url": "https://heartofdarknessarchive.org/pages/heart-of-darkness/about-orson-welles-the-heart-of-darkness/",
+   "primary": false
+  },
+  {
+   "title": "File:Orson Welles 1937.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File%3AOrson_Welles_1937.jpg",
+   "primary": false
+  }
  ]
 };

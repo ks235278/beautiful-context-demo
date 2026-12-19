@@ -1779,6 +1779,13 @@
       credit: '作者 Adolph von Menzel／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Schumann.jpg',
       summary: 'ドイツ・ロマン派を代表する作曲家。ピアノ曲や歌曲をはじめ、交響曲から合唱曲まで幅広い作品を残した。'
+    },
+    gOrsonWelles: {
+      title: 'オーソン・ウェルズ', type: '人物', year: '1915', creator: '映画監督・脚本家（1915–1985）',
+      slug: 'orson-welles', order: 255, image: 'img/works/orson-welles.jpg',
+      credit: '作者 Carl Van Vechten／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Orson_Welles_1937.jpg',
+      summary: 'アメリカの映画監督、脚本家、俳優。ラジオや舞台でも活動し、映画『市民ケーン』などを監督した。'
     }
   };
 
@@ -10557,6 +10564,34 @@
           '<p><strong>1845年、リヒャルト・ワーグナーが『ローエングリン』の台本を朗読した場に、ロベルト・シューマンもいた。</strong></p>' +
           '<p>会場はドレスデンの芸術家たちの集まりで、シューマンは翌日、フェリックス・メンデルスゾーンへの手紙にその出来事を書いた。彼は以前からアーサー王と円卓の騎士を題材にしたオペラを考えていたが、ワーグナーの台本を読み、自分の構想を「井戸に投げ込む」と記した。</p>' +
           '<p>この場面で見えるのは、完成した舞台を聴く批評家ではなく、同じ題材を作品にしようとしていた作曲家の反応である。『ローエングリン』の成立をめぐる一夜の朗読は、シューマン自身が手放した創作案の輪郭も伝えている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-heart-of-darkness--orson-welles',
+      createdAt: '2026-12-19T19:08:38.310Z',
+      updatedAt: '2026-12-19T19:08:38.310Z',
+      a: W.hod,
+      b: W.gOrsonWelles,
+      context: {
+        routeName: 'ラジオから映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1938年のラジオドラマ',
+        score: [4, 4, 5, 5],
+        headline: 'ラジオで語った小説が、\n幻の映画になった。',
+        slug: 'heart-of-darkness--orson-welles',
+        relation: 'ジョセフ・コンラッド『闇の奥』 ── 1938年のラジオドラマ ── オーソン・ウェルズ',
+        leftStation: '闇の奥',
+        rightStation: 'オーソン・ウェルズ',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>ウェルズは1938年、『闇の奥』をラジオドラマにし、翌年には映画化に着手した。</strong></p>' +
+          '<p>インディアナ大学の記録によれば、1938年11月6日放送の「Mercury Theatre on the Air」で、ウェルズらはコンラッド作品を脚色した。後年の研究論文は、この番組をウェルズが演出・出演した二度のラジオ版の最初と記している。</p>' +
+          '<p>ハリウッドで彼が映画化を望んだのも同じ小説だった。ミシガン大学の研究アーカイブによると、ウェルズは一人称の視点で撮る構想を立て、脚本や撮影準備を進めたが、セットなどにかかる費用が予算を超え、RKOは企画を見送った。ラジオで形にした物語は、映画では実現しない構想として残った。</p>'
       }
     }
   ];
