@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--yamazaki-toyoko/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/george-bernard-shaw--vivien-leigh/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--sakonjo-hiroshi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/christopher-nolan--stanley-kubrick/</loc><lastmod>2026-12-19</lastmod></url>
@@ -311,9 +312,11 @@
   <url><loc>https://beautifulcontext.com/c/the-outsider--tanaka-isson/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--k-pax/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--gundam-the-origin/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/niji-iro-no-trotsky/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yamazaki-toyoko/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-bernard-shaw/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/vivien-leigh/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/merry-christmas-mr-lawrence/</loc><lastmod>2026-12-19</lastmod></url>
@@ -558,15 +561,14 @@
   <url><loc>https://beautifulcontext.com/w/k-pax/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yasuhiko-yoshikazu/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gundam-the-origin/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/niji-iro-no-trotsky/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-19</lastmod></url>

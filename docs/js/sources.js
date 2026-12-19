@@ -8078,5 +8078,31 @@ window.BC_SOURCES = {
    "url": "https://vivienleighlegend.com/filmography/",
    "primary": false
   }
+ ],
+ "niji-iro-no-trotsky--yamazaki-toyoko": [
+  {
+   "title": "虹色のトロツキー①",
+   "site": "中央公論新社",
+   "url": "https://www.chuko.co.jp/bunko/2000/03/203624.html",
+   "primary": true
+  },
+  {
+   "title": "山崎豊子全集 19 大地の子（一）",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/644529/",
+   "primary": true
+  },
+  {
+   "title": "虹色のトロツキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E8%89%B2%E3%81%AE%E3%83%88%E3%83%AD%E3%83%84%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "漫画「フィチンさん」をとおしてみるハルピンの情景、満洲国、戦後日中関係",
+   "site": "現代と文化（日本福祉大学リポジトリ）",
+   "url": "https://nfu.repo.nii.ac.jp/record/3624/files/gendai144-02harata.pdf#page=3",
+   "primary": false
+  }
  ]
 };
