@@ -1612,6 +1612,13 @@
       credit: '作者 Francisco Peralta Torrejón／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Lohengrin_8420-Peralta.jpg',
       summary: 'ワーグナーが台本と音楽を手がけた全3幕のロマンティック・オペラ。中世の伝説をもとに、10世紀前半のアントウェルペンを舞台とする。'
+    },
+    gTheOldManAndTheSea: {
+      title: '『老人と海』', type: '小説', year: '1952', creator: 'アーネスト・ヘミングウェイ',
+      slug: 'the-old-man-and-the-sea', order: 230, image: 'img/works/the-old-man-and-the-sea.jpg',
+      credit: '『老人と海』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_The_old_man_Jonathan_Cape_1952_Title.jpg',
+      summary: 'キューバの老漁師サンチャゴと巨大な魚との闘いを描く小説。1952年に刊行された。'
     }
   };
 
@@ -9578,6 +9585,34 @@
           '<p><strong>プルーストの小説では、食卓を囲む人々の会話に『ローエングリン』が現れ、ワーグナーをめぐる好みの違いまで描かれる。</strong></p>' +
           '<p>『失われた時を求めて』の一場面で、ゲルマント公爵はワーグナーを聴くと眠くなると言う。妻のオリアーヌは、長さには難があるとしながらも、ワーグナーには才能があり、『ローエングリン』は傑作だと返す。</p>' +
           '<p>ここでオペラは、ただ題名を飾るだけではない。古い歌を好む公爵と、新しい音楽の価値を認める公爵夫人のやりとりが、食卓の軽妙な空気と二人の違いを浮かび上がらせる。1850年にワイマールで初演されたオペラは、プルーストの小説の中で、社交の会話に響くひとつの物差しとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fukuda-tsuneari--the-old-man-and-the-sea',
+      createdAt: '2026-12-19T04:50:38.439Z',
+      updatedAt: '2026-12-19T04:50:38.439Z',
+      a: W.gFukudaTsuneari,
+      b: W.gTheOldManAndTheSea,
+      context: {
+        routeName: '海の向こう',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '福田訳『老人と海』',
+        score: [3, 4, 4, 3],
+        headline: '海を渡った小説\n日本語にした福田',
+        slug: 'fukuda-tsuneari--the-old-man-and-the-sea',
+        relation: '福田恆存 ── 福田訳『老人と海』 ── 『老人と海』',
+        leftStation: '福田恆存',
+        rightStation: '『老人と海』',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>1952年に米国で刊行されたヘミングウェイの小説は、三年後、福田恆存の日本語訳として日本の読者に届いた。</strong></p>' +
+          '<p>東京で英米文学を読み、翻訳家としても活動した福田にとって、『老人と海』は海の向こうの現代小説を日本語へ移す仕事だった。中央公論新社によれば、福田訳は1955年の初訳以来改訂を重ね、累計500万部を超えて読み継がれている。</p>' +
+          '<p>福田はこの小説を、客観的な外面描写によって理想的な人間像を描く「剛毅の文学」と捉えた。老漁夫の物語が日本語で長く読まれてきた背景には、作品の力と、それを言葉に移した翻訳者の読みがある。</p>'
       }
     }
   ];

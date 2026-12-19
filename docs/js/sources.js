@@ -7610,5 +7610,31 @@ window.BC_SOURCES = {
    "url": "https://www.bayreuther-festspiele.de/programm/auffuehrungen/lohengrin/",
    "primary": true
   }
+ ],
+ "fukuda-tsuneari--the-old-man-and-the-sea": [
+  {
+   "title": "福田恆存",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E6%81%86%E5%AD%98",
+   "primary": false
+  },
+  {
+   "title": "The old man and the sea / Ernest Hemingway.",
+   "site": "The Morgan Library & Museum",
+   "url": "https://www.themorgan.org/printed-books/449371",
+   "primary": true
+  },
+  {
+   "title": "老人と海 -ヘミングウェイ 著／福田恆存 訳",
+   "site": "中央公論新社",
+   "url": "https://www.chuko.co.jp/ebook/2025/05/519456.html",
+   "primary": true
+  },
+  {
+   "title": "老人と海",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%80%81%E4%BA%BA%E3%81%A8%E6%B5%B7",
+   "primary": false
+  }
  ]
 };
