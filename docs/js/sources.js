@@ -8360,5 +8360,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File%3AGesho.jpg",
    "primary": false
   }
+ ],
+ "tatsuya-nakadai--toshiro-mifune": [
+  {
+   "title": "24用心棒",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/program/japanese-cinema-and-music202404-24/",
+   "primary": true
+  },
+  {
+   "title": "生誕100年 映画俳優 三船敏郎-16",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/program/mifune202009-16/",
+   "primary": true
+  },
+  {
+   "title": "Yojimbo (1961)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/597",
+   "primary": false
+  }
  ]
 };

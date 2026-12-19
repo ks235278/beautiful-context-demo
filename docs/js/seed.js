@@ -1800,6 +1800,13 @@
       credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gesho.jpg',
       summary: '清水寺成就院の住職を務めた幕末期の尊王攘夷派僧侶。西郷隆盛らと親交を結び、政治運動にも関わった。'
+    },
+    gToshiroMifune: {
+      title: '三船敏郎', type: '人物', year: '1920', creator: '俳優（1920–1997）',
+      slug: 'toshiro-mifune', order: 258, image: 'img/works/toshiro-mifune.jpg',
+      credit: '作者 映画世界社 (Eiga Sekai Publications, Inc.)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Toshiro_Mifune_1954_Scan10003_160913.jpg',
+      summary: '日本映画を代表する俳優の一人。黒澤明監督の『用心棒』では桑畑三十郎を演じた。'
     }
   };
 
@@ -10690,6 +10697,34 @@
           '<p><strong>安政5年（1858年）11月16日未明、西郷隆盛と月照は錦江湾に身を投じた。月照の命日は新暦では12月20日にあたる。</strong></p>' +
           '<p>月照は京都・清水寺成就院の住職で、尊王攘夷派の活動に関わった。安政の大獄で追われると、西郷は月照を伴って京都を離れ、薩摩へ向かった。</p>' +
           '<p>薩摩藩が月照の保護を拒み、日向送りを命じたのち、二人は海へ入った。後始末を記した家老の覚書は、出来事を「月照，西郷隆盛入水一件書類」と記す。寺に残る碑には、のちに西郷が月照を悼んで捧げた弔詩が刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tatsuya-nakadai--toshiro-mifune',
+      createdAt: '2026-12-19T21:14:17.983Z',
+      updatedAt: '2026-12-19T21:14:17.983Z',
+      a: W.gTatsuyaNakadai,
+      b: W.gToshiroMifune,
+      context: {
+        routeName: '用心棒の音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '黒澤明『用心棒』',
+        score: [3, 4, 4, 5],
+        headline: '二人の剣が向く先\n佐藤勝の音が結ぶ',
+        slug: 'tatsuya-nakadai--toshiro-mifune',
+        relation: '仲代達矢 ── 黒澤明『用心棒』 ── 三船敏郎',
+        leftStation: '仲代達矢',
+        rightStation: '三船敏郎',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>仲代達矢と三船敏郎は、佐藤勝の音楽が鳴る黒澤明『用心棒』（1961年）で、浪人・桑畑三十郎と敵役・新田の卯之助を演じた。</strong></p>' +
+          '<p>白黒の宿場町に三十郎が現れる。腰の刀で場の均衡を測る三船に対し、卯之助は拳銃を手に立ちはだかる。二人の対決を、作曲家・佐藤勝の音楽が支える。</p>' +
+          '<p>この映画で三船は、泥くさく力強い浪人を演じ、仲代はその前に立つ切れ者を演じた。二人の役は敵同士だが、同じ画面の緊張を別々の方向から押し上げる。黒澤時代劇の世界観は、対照的な二人の人物と、佐藤の音で形づくられている。</p>'
       }
     }
   ];
