@@ -1638,6 +1638,13 @@
       credit: '作者 663highland／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hashi_no_kagakukan05_960.jpg',
       summary: '世界各地のさまざまな記録を認定・公開する組織の記録集。1955年に初版が刊行された。'
+    },
+    gLasVegas: {
+      title: 'ラスベガス', type: '場所', year: '1905', creator: 'ラスベガス土地水会社',
+      slug: 'las-vegas', order: 234, image: 'img/works/las-vegas.jpg',
+      credit: '作者 Composite made by Ruhrfisch ( talk ), photos by Mfield , Kcf／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Las_Vegas_composite.png',
+      summary: 'アメリカ合衆国ネバダ州の都市。1905年、鉄道会社による土地の競売を経て鉄道町として成立した。'
     }
   };
 
@@ -9744,6 +9751,34 @@
           '<p><strong>1956年刊の『アウトサイダー』で、コリン・ウィルソンはニジンスキーを論じた。</strong></p>' +
           '<p>ウィルソンが扱ったのは、踊り手の生涯だけではない。彼はニジンスキーの日記を、西洋の芸術家や思想家を通じて「アウトサイダー」という人物像を探る本の一例として取り上げた。</p>' +
           '<p>ニジンスキーとウィルソンの接点は、同じ時代を生きたことではなく、書き手が後年に日記を読み、独自の思想のなかに位置づけたことにある。『アウトサイダー』は1956年に刊行され、ウィルソンはニジンスキーらの事例を一つの類型としてまとめた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner-2049--las-vegas',
+      createdAt: '2026-12-19T07:23:01.305Z',
+      updatedAt: '2026-12-19T07:23:01.305Z',
+      a: W.br2049,
+      b: W.gLasVegas,
+      context: {
+        routeName: '廃墟のラスベガス',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ラスベガスの廃墟',
+        score: [3, 3, 4, 4],
+        headline: '未来のラスベガス\n光は廃墟に残る',
+        slug: 'blade-runner-2049--las-vegas',
+        relation: 'ヴィルヌーヴ『ブレードランナー 2049』 ── ラスベガスの廃墟 ── ラスベガス',
+        leftStation: 'ブレードランナー2049',
+        rightStation: 'ラスベガス',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>『ブレードランナー 2049』は、ゴーストタウンとなった未来のラスベガスを舞台に、デッカードとKを引き合わせる。</strong></p>' +
+          '<p>作中でデッカードは、使われなくなった劇場のショールームに隠れているKを見つける。映画の視覚効果を担当したBUFによれば、暗い劇場でデッカードが古い照明装置を作動させると、エルヴィスらのホログラムが乱れながら現れる場面だ。</p>' +
+          '<p>現実のラスベガスは、1905年に鉄道会社が土地を競売し、鉄道町として成立した。映画は、カジノやショーで知られる都市の記憶を、無人の建物に残る光として描き直す。観光都市の華やかさと、止まった時間の対照が、この場所を未来の舞台にしている。</p>'
       }
     }
   ];

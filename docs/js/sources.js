@@ -7728,5 +7728,25 @@ window.BC_SOURCES = {
    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780399173103",
    "primary": true
   }
+ ],
+ "blade-runner-2049--las-vegas": [
+  {
+   "title": "BLADE RUNNER 2049",
+   "site": "BUF Compagnie",
+   "url": "https://buf.com/films/blade-runner-2049/",
+   "primary": true
+  },
+  {
+   "title": "Timeline",
+   "site": "City of Las Vegas",
+   "url": "https://www.lasvegasnevada.gov/Residents/History/Timeline",
+   "primary": true
+  },
+  {
+   "title": "File:Las Vegas composite.png",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Las_Vegas_composite.png",
+   "primary": false
+  }
  ]
 };
