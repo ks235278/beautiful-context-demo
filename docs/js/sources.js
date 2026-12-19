@@ -8458,5 +8458,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%89%E3%83%AC%E3%83%BC%E3%83%8C",
    "primary": false
   }
+ ],
+ "parasyte--takashi-yamazaki": [
+  {
+   "title": "JFDB - 寄生獣",
+   "site": "日本映画データベース（JFDB）",
+   "url": "https://jfdb.jp/title/5476",
+   "primary": true
+  },
+  {
+   "title": "Movies",
+   "site": "山崎貴監督 応援サイト",
+   "url": "https://takashi-yamazaki.net/movies/",
+   "primary": true
+  },
+  {
+   "title": "山崎貴",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E8%B2%B4",
+   "primary": false
+  }
  ]
 };

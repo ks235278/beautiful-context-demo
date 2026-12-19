@@ -1828,6 +1828,13 @@
       credit: '作者 myself (Bernard Leprêtre)／CC BY-SA 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg',
       summary: '貝殻形の小さな焼き菓子。フランス北東部ロレーヌ地方のコメルシーと結びついた名物として知られる。'
+    },
+    gTakashiYamazaki: {
+      title: '山崎貴', type: '人物', year: '1964', creator: '映画監督（1964–）',
+      slug: 'takashi-yamazaki', order: 262, image: 'img/works/takashi-yamazaki.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamazaki_Takashi_from_%22Godzilla_Minus_One%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_(53348355520)_(cropped)_(2).jpg',
+      summary: '長野県松本市生まれの映画監督・脚本家・VFX制作者。映画『ジュブナイル』で監督デビューし、実写映画やアニメーション映画を手がける。'
     }
   };
 
@@ -10830,6 +10837,34 @@
           '<p><strong>紅茶に浸したマドレーヌの味が、プルーストの小説では語り手の幼年時代の記憶を呼び戻す。</strong></p>' +
           '<p>パリの菓子店で買える焼き菓子を、ひと口紅茶に浸す。『失われた時を求めて』の語り手は、その味をきっかけに、幼いころコンブレーでレオニー叔母から与えられた記憶へ導かれる。フランス国立図書館によれば、この場面は初めからマドレーヌだったわけではなく、草稿ではトーストやラスクなどに書き換えられていた。</p>' +
           '<p>菓子の故郷として知られるコメルシーでは、19世紀に鉄道が通ると駅のホームで焼き菓子が売られ、町の名物として広まった。プルーストの小説が描くのは特定の産地ではなく、味と記憶の結びつきである。記憶の扉を開くひと口が、いまでは「プルーストのマドレーヌ」と呼ばれる現象の名にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-parasyte--takashi-yamazaki',
+      createdAt: '2026-12-19T23:19:17.117Z',
+      updatedAt: '2026-12-19T23:19:17.117Z',
+      a: W.kiseiju,
+      b: W.gTakashiYamazaki,
+      context: {
+        routeName: '漫画の実写化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '実写映画『寄生獣』',
+        score: [2, 4, 4, 5],
+        headline: '漫画の右手が、\n山崎貴のVFXへ。',
+        slug: 'parasyte--takashi-yamazaki',
+        relation: '岩明均『寄生獣』 ── 実写映画『寄生獣』 ── 山崎貴',
+        leftStation: '岩明均『寄生獣』',
+        rightStation: '山崎貴',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>岩明均の漫画『寄生獣』は、2014年、山崎貴が監督・脚本・VFXを担う実写映画になった。</strong></p>' +
+          '<p>映画の公開日は2014年11月29日。日本映画データベースは、原作を岩明均、監督と脚本、VFXを山崎貴と記録している。原作の物語を別の媒体へ移す仕事で、山崎は演出だけでなく映像効果の設計にも参加した。</p>' +
+          '<p>映画は漫画の設定を、俳優の演技とVFXを組み合わせた映像へ置き換えた。右手に寄生生物を宿す新一を染谷将太、ミギーを阿部サダヲが演じる。翌年には山崎が続編『寄生獣 完結編』も監督し、二部作として物語を映画化した。</p>'
       }
     }
   ];
