@@ -7524,5 +7524,25 @@ window.BC_SOURCES = {
    "url": "https://www.nissin.com/jp/about/history/topics/187",
    "primary": true
   }
+ ],
+ "the-seed-and-the-sower--laurens-van-der-post": [
+  {
+   "title": "The Seed and the Sower",
+   "site": "Google Books",
+   "url": "https://books.google.com/books/about/The_Seed_and_the_Sower.html?id=WC-sAAAAIAAJ",
+   "primary": true
+  },
+  {
+   "title": "Catalogue of Sir Laurens van der Post Papers",
+   "site": "Durham University Library, Archives & Special Collections",
+   "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2v979v306r.xml",
+   "primary": true
+  },
+  {
+   "title": "The Seed and the Sower",
+   "site": "Penguin Books",
+   "url": "https://www.penguin.co.uk/books/356934/the-seed-and-the-sower-by-van-der-post-laurens/9780099428763",
+   "primary": true
+  }
  ]
 };
