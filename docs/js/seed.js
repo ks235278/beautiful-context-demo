@@ -1563,6 +1563,13 @@
       credit: '作者 Charles Jervas／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg',
       summary: 'アイルランド出身の作家・司祭。諷刺作品『ガリバー旅行記』で知られる。'
+    },
+    gFukudaTsuneari: {
+      title: '福田恆存', type: '人物', year: '1912', creator: '評論家・翻訳家・劇作家・演出家（1912–1994）',
+      slug: 'fukuda-tsuneari', order: 223, image: 'img/works/fukuda-tsuneari.jpg',
+      credit: '福田恆存の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Fukuda_Tsuneari.jpg',
+      summary: '東京生まれの評論家・翻訳家・劇作家・演出家。エリオットの詩劇を翻訳し、その作品形式を論じた。'
     }
   };
 
@@ -9305,6 +9312,34 @@
           '<p><strong>少年時代に『ガリバー旅行記』を読んだウェルズは、その影響を後年『モロー博士の島』に生かした。</strong></p>' +
           '<p>ウェルズが母の勤め先にあった館の図書室でスウィフトを読んだことは、本人の自伝に基づく研究で確認できる。14歳ごろ、当時の子ども向け版では削られがちだった第四篇を含む、無削除版を読んだという。</p>' +
           '<p>その第四篇を扱う研究は、『モロー博士の島』にスウィフトの『ガリバー旅行記』第四篇の後継を見いだし、ウェルズ自身も同作へのスウィフトの影響を認めていたと指摘する。読書の記憶は、ただの蔵書紹介ではなく、後の小説へ渡った文学的な糸になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-t-s-eliot--fukuda-tsuneari',
+      createdAt: '2026-12-19T00:38:08.289Z',
+      updatedAt: '2026-12-19T00:38:08.289Z',
+      a: W.eliot,
+      b: W.gFukudaTsuneari,
+      context: {
+        routeName: '海を越えた詩劇',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『カクテル・パーティー』論と翻訳',
+        score: [4, 3, 4, 5],
+        headline: 'ロンドンの詩劇が、\n東京で批評から創作へ。',
+        slug: 't-s-eliot--fukuda-tsuneari',
+        relation: 'T・S・エリオット ── 『カクテル・パーティー』論と翻訳 ── 福田恆存',
+        leftStation: 'エリオット',
+        rightStation: '福田恆存',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1951年、東京で福田恆存はエリオットの『カクテル・パーティー』を翻訳し、その解説で作品の形式美を論じた。</strong></p>' +
+          '<p>福田は、エリオットの詩劇で堅固なスタイルが思想を支えると捉えた。筑波大学の論文は、この作品形式への注目が、福田自身の詩劇『崖のうへ』や『明暗』へ通じる視点だったと指摘する。</p>' +
+          '<p>海を越えたのは戯曲の筋だけではない。翻訳と批評を経て、詩と劇をどう結びつけるかという問いが福田の創作へ渡ったのである。影響の線は、受容と変形のあいだに引かれている。</p>'
       }
     }
   ];

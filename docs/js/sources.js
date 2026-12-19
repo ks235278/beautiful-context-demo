@@ -7438,5 +7438,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg",
    "primary": false
   }
+ ],
+ "t-s-eliot--fukuda-tsuneari": [
+  {
+   "title": "福田恆存の『カクテル・パーティー』受容─『龍を撫でた男』を中心に─",
+   "site": "筑波大学『国際日本研究』",
+   "url": "https://japan.tsukuba.ac.jp/journal_r/pdf/3_yoshida.pdf#page=9",
+   "primary": true
+  },
+  {
+   "title": "福田恆存 | 著者プロフィール",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/writer/2658/",
+   "primary": true
+  },
+  {
+   "title": "エリオット全集 第2",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000983377",
+   "primary": true
+  }
  ]
 };
