@@ -8104,5 +8104,25 @@ window.BC_SOURCES = {
    "url": "https://nfu.repo.nii.ac.jp/record/3624/files/gendai144-02harata.pdf#page=3",
    "primary": false
   }
+ ],
+ "william-shakespeare--peter-brook": [
+  {
+   "title": "Peter Brook",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/peter-brook/",
+   "primary": true
+  },
+  {
+   "title": "Fifty years of Brook's Dream",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/news/archive/fifty-years-of-brooks-dream",
+   "primary": true
+  },
+  {
+   "title": "Peter Brook 1970 production",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/past-productions/peter-brook-1970-production",
+   "primary": true
+  }
  ]
 };
