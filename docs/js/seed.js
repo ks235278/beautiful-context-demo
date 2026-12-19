@@ -1626,6 +1626,11 @@
       credit: '作者 Christopher Seufert, of Mooncusser Films (shot a documentary／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gorey28.jpg',
       summary: 'アメリカの作家・イラストレーター。自作の絵本に加え、他の作家の本の装画や挿絵も数多く手がけた。'
+    },
+    gKojiki: {
+      title: '『古事記』', type: '書籍', year: '0712', creator: '太安万侶（筆録）',
+      slug: 'kojiki', order: 232, image: '',
+      summary: '神話から天皇の系譜や事績までを記した、現存する日本最古の歴史書。712年に完成した。'
     }
   };
 
@@ -9648,6 +9653,34 @@
           '<p><strong>1960年刊の『宇宙戦争』では、エドワード・ゴーリーが表紙と各章の挿絵を描いた。</strong></p>' +
           '<p>ウェルズの小説は1898年に刊行され、後の版では挿絵を担う作り手も変わっていく。シカゴのロヨラ大学図書館が所蔵資料を紹介するページには、1960年ごろのLooking Glass Library版が掲載され、表紙と章ごとの挿絵をゴーリーが担当したと記録されている。</p>' +
           '<p>ゴーリーの線は、火星人の侵略を語る小説に、黒と白の細い線が生む独特の視覚を添えた。彼の作品目録も、Looking Glass Libraryから1960年に出た版を「挿絵」として記録する。ウェルズの文章を読む経験は、ゴーリーの絵が加わった版では、ページをめくるたびに別の形で立ち上がる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kamakura--kojiki',
+      createdAt: '2026-12-19T06:05:51.519Z',
+      updatedAt: '2026-12-19T06:05:51.519Z',
+      a: W.gKamakura,
+      b: W.gKojiki,
+      context: {
+        routeName: '地名の古層',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '鎌倉之別',
+        score: [3, 4, 4, 5],
+        headline: '古典の一節に、\n鎌倉の名がある。',
+        slug: 'kamakura--kojiki',
+        relation: '鎌倉 ── 鎌倉之別 ── 『古事記』',
+        leftStation: '鎌倉',
+        rightStation: '古事記',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『古事記』の景行天皇段に「鎌倉之別」が登場し、鎌倉の名を古典の中に見つけることができる。</strong></p>' +
+          '<p>鎌倉市の総合計画資料は、地名の由来は諸説あって明らかでないとしたうえで、『古事記』に「鎌倉之別」があり、鎌倉という名が初めて見られると記す。地名の由来が確定したという話ではない。</p>' +
+          '<p>神奈川県の資料では、「別」は地方に封ぜられた存在として説明され、鎌倉別を東部域の鎌倉郡・三浦郡にあてる考えが有力とされる。鎌倉の丘陵や海辺を歩くとき、地名の背後に古代の地域区分を想像する手がかりになる。</p>'
       }
     }
   ];

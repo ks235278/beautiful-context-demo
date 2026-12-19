@@ -7662,5 +7662,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA)",
    "primary": false
   }
+ ],
+ "kamakura--kojiki": [
+  {
+   "title": "市政発展の歩み",
+   "site": "鎌倉市",
+   "url": "https://www.city.kamakura.kanagawa.jp/keiki/4th-plan/documents/vision2034tougoubannhajimeni.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "ゼミナールテキスト",
+   "site": "神奈川県",
+   "url": "https://www.pref.kanagawa.jp/documents/8040/seminar2022.pdf#page=41",
+   "primary": true
+  },
+  {
+   "title": "鎌倉之別",
+   "site": "國學院大學 古典文化学事業",
+   "url": "https://kojiki.kokugakuin.ac.jp/ujizoku/kamakuranowake/",
+   "primary": true
+  },
+  {
+   "title": "『古事記』あらすじ",
+   "site": "國學院大學 古典文化学事業",
+   "url": "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/",
+   "primary": true
+  }
  ]
 };
