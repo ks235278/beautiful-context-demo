@@ -1685,6 +1685,13 @@
       credit: '作者 環境省エコジン／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E7%92%B0%E5%A2%83%E7%9C%81%E3%82%A8%E3%82%B3%E3%82%B8%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC17%E3%81%AE%E3%82%932_(cropped).jpg',
       summary: '兵庫県出身の俳優・アーティスト。本作でアニメーション映画初主演を務め、主人公すずの声を演じた。'
+    },
+    gBryanCranston: {
+      title: 'ブライアン・クランストン', type: '人物', year: '1956', creator: '俳優・演出家（1956–）',
+      slug: 'bryan-cranston', order: 241, image: 'img/works/bryan-cranston.jpg',
+      credit: '作者 PhilipRomano／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano.jpg',
+      summary: 'アメリカ合衆国の俳優、演出家。ドラマ『ブレイキング・バッド』でウォルター・ホワイトを演じた。'
     }
   };
 
@@ -10043,6 +10050,34 @@
           '<p><strong>のんは、アニメーション映画『この世界の片隅に』で主人公すずの声を演じ、アニメ映画初主演を飾った。</strong></p>' +
           '<p>映画の公式サイトは、のんの声がすずに「息を吹き込んだ」と紹介している。のん自身も公開時、片渕須直監督とこうの史代の原作による作品で北條すず役を演じると発表した。</p>' +
           '<p>2016年の第38回ヨコハマ映画祭では、映画が作品賞、のんが審査員特別賞を受賞した。二つの賞は作品と声の演技をそれぞれ讃えた。映画の中心にいるすずの声を、のんが担ったという結びつきが、同じ舞台で形になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-breaking-bad--bryan-cranston',
+      createdAt: '2026-12-19T12:02:06.251Z',
+      updatedAt: '2026-12-19T12:02:06.251Z',
+      a: W.bb,
+      b: W.gBryanCranston,
+      context: {
+        routeName: '主演と受賞',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウォルター・ホワイト役',
+        score: [2, 4, 4, 5],
+        headline: '化学教師を演じ、\n三年連続で受賞。',
+        slug: 'breaking-bad--bryan-cranston',
+        relation: 'ドラマ『ブレイキング・バッド』 ── ウォルター・ホワイト役 ── ブライアン・クランストン',
+        leftStation: 'ブレイキング・バッド',
+        rightStation: 'ブライアン・クランストン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>『ブレイキング・バッド』でウォルター・ホワイトを演じたブライアン・クランストンは、その役でエミー賞主演男優賞を三年連続で受賞した。</strong></p>' +
+          '<p>いま作品を見返すとき、物語の中心にいる俳優がどのように評価されたかも気になる。ソニーの公式紹介は、ウォルターをニューメキシコ州の化学教師として記し、クランストンをその役の演者として明記している。</p>' +
+          '<p>テレビ芸術科学アカデミーによると、受賞は2008、2010、2014年。三年連続受賞は、ケーブルテレビのシリーズで初めてであり、エミー賞主演男優賞の歴史でも二人目だった。さらにクランストンは同作の複数話で監督も務め、出演者としてだけでなく制作にも関わった。</p>'
       }
     }
   ];

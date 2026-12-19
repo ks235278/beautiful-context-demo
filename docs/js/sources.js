@@ -7926,5 +7926,19 @@ window.BC_SOURCES = {
    "url": "https://nondesu.jp/258/",
    "primary": true
   }
+ ],
+ "breaking-bad--bryan-cranston": [
+  {
+   "title": "BREAKING BAD",
+   "site": "Sony Pictures Entertainment",
+   "url": "https://www.sonypictures.com/tv/breakingbad",
+   "primary": true
+  },
+  {
+   "title": "Bryan Cranston | Emmy Awards and Nominations",
+   "site": "Television Academy",
+   "url": "https://www.televisionacademy.com/bios/bryan-cranston",
+   "primary": true
+  }
  ]
 };
