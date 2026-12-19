@@ -8012,5 +8012,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%A1%9A%E6%B2%BB%E8%99%AB",
    "primary": false
   }
+ ],
+ "christopher-nolan--stanley-kubrick": [
+  {
+   "title": "OSCARS: Chris Nolan Q&A About Inception",
+   "site": "Deadline（転載PDF）",
+   "url": "https://englishchaplin.pbworks.com/w/file/fetch/84630658/Chris%20Nolan%20Inception%20Interview.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "Screen Writer and Director Christopher Nolan",
+   "site": "NPR Fresh Air Archive",
+   "url": "https://freshairarchive.org/segments/screen-writer-and-director-christopher-nolan",
+   "primary": true
+  },
+  {
+   "title": "Where to begin with Christopher Nolan",
+   "site": "BFI",
+   "url": "https://www.bfi.org.uk/features/where-begin-with-christopher-nolan",
+   "primary": false
+  },
+  {
+   "title": "Stanley Kubrick Archive record",
+   "site": "University of the Arts London Archives and Special Collections",
+   "url": "https://archives.arts.ac.uk/calmview/Record.aspx?id=SK",
+   "primary": true
+  }
  ]
 };

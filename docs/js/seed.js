@@ -1713,6 +1713,13 @@
       credit: '作者 dalbera from Paris, France／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mostra_Internazionale_d%E2%80%99Arte_Cinematografica_(Venezia)_(4979198162).jpg',
       summary: 'イタリアのヴェネツィアで開かれる映画祭。1932年に初開催され、リド島を会場とする。'
+    },
+    gStanleyKubrick: {
+      title: 'スタンリー・キューブリック', type: '人物', year: '1928', creator: '映画監督・脚本家・映画プロデューサー（1928–1999）',
+      slug: 'stanley-kubrick', order: 245, image: 'img/works/stanley-kubrick.jpg',
+      credit: '作者 Columbia Pictures／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg',
+      summary: 'アメリカの映画監督、脚本家、映画プロデューサー。『2001年宇宙の旅』などを手がけた。'
     }
   };
 
@@ -10183,6 +10190,34 @@
           '<p><strong>1967年、手塚治虫原作の劇場版『ジャングル大帝』が、ヴェネツィア国際映画祭でサンマルコ銀獅子賞を受けた。</strong></p>' +
           '<p>会場はイタリア、ヴェネツィア。映画祭はリド島で開かれ、1932年に始まった。賞の記録に残るのは、漫画家の名だけではない。原作を映画へ移した作品そのものが、海の向こうの映画祭に届いたのである。</p>' +
           '<p>この長編は1966年に虫プロダクションが制作し、監督は山本暎一、原作は手塚治虫と公式作品紹介に記される。手塚自身が漫画で描いた物語は、映画という別の形をまとい、翌年ヴェネツィアで賞を得た。漫画家と映画祭を結ぶのは、この受賞の記録だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-christopher-nolan--stanley-kubrick',
+      createdAt: '2026-12-19T13:41:36.259Z',
+      updatedAt: '2026-12-19T13:41:36.259Z',
+      a: W.nolan,
+      b: W.gStanleyKubrick,
+      context: {
+        routeName: '撮影の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『2001年宇宙の旅』の無重力撮影',
+        score: [4, 3, 4, 4],
+        headline: '宇宙の無重力を\nスタジオに受け継ぐ',
+        slug: 'christopher-nolan--stanley-kubrick',
+        relation: 'クリストファー・ノーラン ── 『2001年宇宙の旅』の無重力撮影 ── スタンリー・キューブリック',
+        leftStation: 'クリストファー・ノーラン',
+        rightStation: 'スタンリー・キューブリック',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>ノーランは『インセプション』の無重力演出に、子どもの頃に見たキューブリック『2001年宇宙の旅』の撮影上の工夫がつながっていると語った。</strong></p>' +
+          '<p>ノーランが手本として挙げたのは、無重力を観客に信じさせるための仕掛けである。セットの向きを変えたり、ワイヤーを使ったりする撮影技法を見て、その「だまし」の面白さに惹かれたという。</p>' +
+          '<p>『インセプション』では、夢の中の無重力状態を大掛かりな回転セットで撮影した。『2001年宇宙の旅』から受け継いだのは宇宙の物語そのものというより、現実にはない感覚を撮影現場の工夫で生み、観客に体験させる発想だった。影響を語りながら、ノーランは自作を成立させた自信は自身の大規模撮影の経験から来たとも述べている。</p>'
       }
     }
   ];
