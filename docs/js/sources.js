@@ -7794,5 +7794,25 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001289076",
    "primary": true
   }
+ ],
+ "suda-masaki--nakano-taiga": [
+  {
+   "title": "菅田将暉「お前は俺の何？」親友・仲野太賀に勝手に嫉妬され「めんどくさいなー！」",
+   "site": "ニッポン放送 NEWS ONLINE",
+   "url": "https://news.1242.com/article/343258",
+   "primary": true
+  },
+  {
+   "title": "太賀、菅田将暉と染谷将太のブレイク当時の心境を明かす 「ジェラシーの塊だった」",
+   "site": "ぴあ映画",
+   "url": "https://lp.p.pia.jp/article/news/23847/index.html",
+   "primary": false
+  },
+  {
+   "title": "仲野太賀",
+   "site": "スターダストプロモーション",
+   "url": "https://www.stardust.co.jp/talent/section2/nakanotaiga/",
+   "primary": true
+  }
  ]
 };

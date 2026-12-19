@@ -1659,6 +1659,13 @@
       credit: '森村桂の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Bungei-Shunju-1967-June-1.jpg',
       summary: '旅行記やエッセイを手がけた作家。ニューカレドニア旅行を描いた『天国にいちばん近い島』で知られる。'
+    },
+    gNakanoTaiga: {
+      title: '仲野太賀', type: '人物', year: '1993', creator: '俳優（1993–）',
+      slug: 'nakano-taiga', order: 237, image: 'img/works/nakano-taiga.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakano_Taiga_from_%2211_Rebels%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54577682191).jpg',
+      summary: '映画やドラマで活動する俳優。菅田将暉のアルバム写真や宣材写真の撮影も手がけている。'
     }
   };
 
@@ -9849,6 +9856,34 @@
           '<p><strong>1984年12月15日に公開された大林宣彦監督の映画は、森村桂が1966年に刊行した旅行記を原作としている。</strong></p>' +
           '<p>森村は1964年、幼いころ父から聞いた「天国にいちばん近い島」を求め、ニューカレドニアへ旅した。その体験を記した本は、学習研究社から1966年5月に刊行された。</p>' +
           '<p>映画の公式作品情報は、原作を森村桂、監督を大林宣彦と記録する。角川映画として公開されたこの作品を通じて、旅の記録にあった島の名は、映画の題名としても広く掲げられた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-suda-masaki--nakano-taiga',
+      createdAt: '2026-12-19T08:38:45.110Z',
+      updatedAt: '2026-12-19T08:38:45.110Z',
+      a: W.gSudaMasaki,
+      b: W.gNakanoTaiga,
+      context: {
+        routeName: '写真の旋律',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'アルバム写真の撮影',
+        score: [3, 4, 4, 4],
+        headline: '歌う菅田を、\n太賀が写真にした。',
+        slug: 'suda-masaki--nakano-taiga',
+        relation: '菅田将暉 ── アルバム写真の撮影 ── 仲野太賀',
+        leftStation: '菅田将暉',
+        rightStation: '仲野太賀',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>菅田将暉のアルバム『PLAY』『LOVE』のジャケット写真を撮影したのは、仲野太賀である。</strong></p>' +
+          '<p>俳優として知り合った二人のあいだには、カメラを介した仕事も続いてきた。仲野は菅田の宣材写真やアパレル企画のカタログも撮影し、長年撮りためた写真は六万枚以上だとラジオで語っている。</p>' +
+          '<p>菅田は歌手としてアルバムを出し、その顔を仲野の写真が包む。音源を再生する前から、ジャケットは聴き手に作品の気配を渡す。友人のレンズが、俳優の顔だけでなく、歌い手・菅田の入口も写し取っている。</p>'
       }
     }
   ];
