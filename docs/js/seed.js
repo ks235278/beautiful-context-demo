@@ -1605,6 +1605,13 @@
       credit: '作者 国際情報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakadai-Tatsuya-3.png',
       summary: '俳優座で舞台・映画に出演し、妻の宮崎恭子と無名塾を設立した俳優。舞台『どん底』にも出演した。'
+    },
+    gLohengrin: {
+      title: '『ローエングリン』', type: '音楽', year: '1850', creator: 'リヒャルト・ワーグナー',
+      slug: 'lohengrin', order: 229, image: 'img/works/lohengrin.jpg',
+      credit: '作者 Francisco Peralta Torrejón／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Lohengrin_8420-Peralta.jpg',
+      summary: 'ワーグナーが台本と音楽を手がけた全3幕のロマンティック・オペラ。中世の伝説をもとに、10世紀前半のアントウェルペンを舞台とする。'
     }
   };
 
@@ -9543,6 +9550,34 @@
           '<p><strong>仲代達矢主演の舞台『どん底』を見た役所広司は、その演技に感銘を受け、俳優を志した。</strong></p>' +
           '<p>東京都の略歴によれば、仲代は1932年12月13日生まれで、舞台『どん底』に出演した。役所は千代田区役所に勤めていた時期にこの舞台を観劇し、1978年に仲代が主宰する無名塾へ入ったとキネマ旬報は記す。</p>' +
           '<p>このつながりは、舞台を見た一人の観客が、のちにその舞台の主演俳優の養成所へ進むというものだ。役所の芸名も仲代が名付けたとされ、舞台の出会いは師弟関係へ続いていった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-marcel-proust--lohengrin',
+      createdAt: '2026-12-19T04:25:44.555Z',
+      updatedAt: '2026-12-19T04:25:44.555Z',
+      a: W.xProust,
+      b: W.gLohengrin,
+      context: {
+        routeName: '社交と音楽',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『失われた時を求めて』の音楽談義',
+        score: [3, 3, 4, 4],
+        headline: '小説の食卓に\nワーグナーが鳴る',
+        slug: 'marcel-proust--lohengrin',
+        relation: 'マルセル・プルースト ── 『失われた時を求めて』の音楽談義 ── 『ローエングリン』',
+        leftStation: 'マルセル・プルースト',
+        rightStation: 'ローエングリン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>プルーストの小説では、食卓を囲む人々の会話に『ローエングリン』が現れ、ワーグナーをめぐる好みの違いまで描かれる。</strong></p>' +
+          '<p>『失われた時を求めて』の一場面で、ゲルマント公爵はワーグナーを聴くと眠くなると言う。妻のオリアーヌは、長さには難があるとしながらも、ワーグナーには才能があり、『ローエングリン』は傑作だと返す。</p>' +
+          '<p>ここでオペラは、ただ題名を飾るだけではない。古い歌を好む公爵と、新しい音楽の価値を認める公爵夫人のやりとりが、食卓の軽妙な空気と二人の違いを浮かび上がらせる。1850年にワイマールで初演されたオペラは、プルーストの小説の中で、社交の会話に響くひとつの物差しとなった。</p>'
       }
     }
   ];

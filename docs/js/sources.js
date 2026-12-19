@@ -7590,5 +7590,25 @@ window.BC_SOURCES = {
    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/11/2025111340",
    "primary": true
   }
+ ],
+ "marcel-proust--lohengrin": [
+  {
+   "title": "253 — À la recherche du temps perdu",
+   "site": "À la recherche du temps perdu（本文掲載）",
+   "url": "https://alarecherchedutempsperdu.org/253.html",
+   "primary": true
+  },
+  {
+   "title": "マルセル・プルースト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%BB%E3%83%AB%E3%83%BB%E3%83%97%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "Lohengrin",
+   "site": "Bayreuther Festspiele",
+   "url": "https://www.bayreuther-festspiele.de/programm/auffuehrungen/lohengrin/",
+   "primary": true
+  }
  ]
 };
