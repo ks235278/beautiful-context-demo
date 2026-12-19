@@ -1720,6 +1720,13 @@
       credit: '作者 Columbia Pictures／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg',
       summary: 'アメリカの映画監督、脚本家、映画プロデューサー。『2001年宇宙の旅』などを手がけた。'
+    },
+    gSakonjoHiroshi: {
+      title: '左近允洋', type: '人物', year: '1931', creator: '音響監督（1931–2008）',
+      slug: 'sakonjo-hiroshi', order: 246, image: 'img/works/sakonjo-hiroshi.jpg',
+      credit: '左近允洋の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%B7%A6%E8%BF%91%E5%85%81%E6%B4%8B.png',
+      summary: '吹き替えやアニメーションの音響演出を手がけた音響監督。大島渚監督作『日本の夜と霧』には俳優として出演している。'
     }
   };
 
@@ -10218,6 +10225,34 @@
           '<p><strong>ノーランは『インセプション』の無重力演出に、子どもの頃に見たキューブリック『2001年宇宙の旅』の撮影上の工夫がつながっていると語った。</strong></p>' +
           '<p>ノーランが手本として挙げたのは、無重力を観客に信じさせるための仕掛けである。セットの向きを変えたり、ワイヤーを使ったりする撮影技法を見て、その「だまし」の面白さに惹かれたという。</p>' +
           '<p>『インセプション』では、夢の中の無重力状態を大掛かりな回転セットで撮影した。『2001年宇宙の旅』から受け継いだのは宇宙の物語そのものというより、現実にはない感覚を撮影現場の工夫で生み、観客に体験させる発想だった。影響を語りながら、ノーランは自作を成立させた自信は自身の大規模撮影の経験から来たとも述べている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-merry-christmas-mr-lawrence--sakonjo-hiroshi',
+      createdAt: '2026-12-19T14:06:29.459Z',
+      updatedAt: '2026-12-19T14:06:29.459Z',
+      a: W.merryxmas,
+      b: W.gSakonjoHiroshi,
+      context: {
+        routeName: '若き日の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『日本の夜と霧』と吹き替え演出',
+        score: [4, 3, 4, 4],
+        headline: '若き日の共演が、\n吹き替えの現場へ。',
+        slug: 'merry-christmas-mr-lawrence--sakonjo-hiroshi',
+        relation: '大島渚『戦場のメリークリスマス』 ── 『日本の夜と霧』と吹き替え演出 ── 左近允洋',
+        leftStation: '戦場のメリークリスマス',
+        rightStation: '左近允洋',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>左近允洋は大島渚の『日本の夜と霧』に出演し、のちに『戦場のメリークリスマス』のテレビ吹き替え部分を演出した。</strong></p>' +
+          '<p>1984年、テレビ朝日で初放送された際、トム・コンティの台詞部分は池田勝が吹き替える特別版となった。その吹き替えの製作をグロービジョンが担い、演出を左近允が担当した。</p>' +
+          '<p>二人の接点はこの仕事だけではない。国立映画アーカイブの記録では、1960年の大島監督作『日本の夜と霧』の出演者に左近允の名がある。映画の撮影現場で俳優として参加した人が、後年、監督作の日本語吹き替えを演出する。画面の外に広がる二人の仕事の時間が見える。</p>'
       }
     }
   ];

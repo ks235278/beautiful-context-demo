@@ -8038,5 +8038,25 @@ window.BC_SOURCES = {
    "url": "https://archives.arts.ac.uk/calmview/Record.aspx?id=SK",
    "primary": true
   }
+ ],
+ "merry-christmas-mr-lawrence--sakonjo-hiroshi": [
+  {
+   "title": "戦場のメリークリスマス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "左近允洋",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E8%BF%91%E5%85%81%E6%B4%8B",
+   "primary": false
+  },
+  {
+   "title": "37 日本の夜と霧",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/program/shochiku202006-37/",
+   "primary": true
+  }
  ]
 };
