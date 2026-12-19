@@ -7570,5 +7570,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E5%A4%A9%E7%9A%87",
    "primary": false
   }
+ ],
+ "yakusho-koji--tatsuya-nakadai": [
+  {
+   "title": "〖追悼 仲代達矢〗「叱ってくれてありがとう」役所広司が語った衝撃的な出会い、無名塾入塾、濃密な師弟関係",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/84198",
+   "primary": false
+  },
+  {
+   "title": "別紙（略歴）",
+   "site": "東京都",
+   "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251113_23_01#page=1",
+   "primary": true
+  },
+  {
+   "title": "訃報 東京都名誉都民 仲代達矢 様",
+   "site": "東京都",
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2025/11/2025111340",
+   "primary": true
+  }
  ]
 };

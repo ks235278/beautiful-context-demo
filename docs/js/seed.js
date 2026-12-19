@@ -1598,6 +1598,13 @@
       credit: '作者 宮内省(Imperial Household Agency)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Showa.jpg',
       summary: '日本の第124代天皇。1926年に即位し、昭和の時代を通じて在位した。'
+    },
+    gTatsuyaNakadai: {
+      title: '仲代達矢', type: '人物', year: '1932', creator: '俳優・演出家（1932–2025）',
+      slug: 'tatsuya-nakadai', order: 228, image: 'img/works/tatsuya-nakadai.jpg',
+      credit: '作者 国際情報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakadai-Tatsuya-3.png',
+      summary: '俳優座で舞台・映画に出演し、妻の宮崎恭子と無名塾を設立した俳優。舞台『どん底』にも出演した。'
     }
   };
 
@@ -9508,6 +9515,34 @@
           '<p><strong>坂本龍馬が姉・乙女に送った「エヘンの手紙」は、昭和天皇の即位を機に御物として献上された。</strong></p>' +
           '<p>文久3年（1863年）、龍馬は勝海舟の弟子として認められたことを乙女に書き、「エヘンエヘン」と誇った。高知県立坂本龍馬記念館は、この5月17日付の手紙を「エヘン顔」の手紙として紹介している。</p>' +
           '<p>龍馬の没後、この手紙は元宮内大臣・田中光顕の手に渡った。昭和3年（1928年）、昭和天皇の即位記念に、田中は維新志士の資料とともに御物として献上したとされる。姉への近況報告が、時を経て新天皇に贈る品となったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yakusho-koji--tatsuya-nakadai',
+      createdAt: '2026-12-19T04:01:12.326Z',
+      updatedAt: '2026-12-19T04:01:12.326Z',
+      a: W.lYakusho,
+      b: W.gTatsuyaNakadai,
+      context: {
+        routeName: 'どん底からの縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '舞台『どん底』',
+        score: [3, 4, 4, 4],
+        headline: '一夜の舞台が、\n俳優への道を開いた。',
+        slug: 'yakusho-koji--tatsuya-nakadai',
+        relation: '役所広司 ── 舞台『どん底』 ── 仲代達矢',
+        leftStation: '役所広司',
+        rightStation: '仲代達矢',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>仲代達矢主演の舞台『どん底』を見た役所広司は、その演技に感銘を受け、俳優を志した。</strong></p>' +
+          '<p>東京都の略歴によれば、仲代は1932年12月13日生まれで、舞台『どん底』に出演した。役所は千代田区役所に勤めていた時期にこの舞台を観劇し、1978年に仲代が主宰する無名塾へ入ったとキネマ旬報は記す。</p>' +
+          '<p>このつながりは、舞台を見た一人の観客が、のちにその舞台の主演俳優の養成所へ進むというものだ。役所の芸名も仲代が名付けたとされ、舞台の出会いは師弟関係へ続いていった。</p>'
       }
     }
   ];
