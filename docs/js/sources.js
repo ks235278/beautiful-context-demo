@@ -7992,5 +7992,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E6%AE%BF%E5%A0%82",
    "primary": false
   }
+ ],
+ "tezuka-osamu--venice-international-film-festival": [
+  {
+   "title": "ジャングル大帝 劇場版（1966）｜アニメ",
+   "site": "手塚治虫 TEZUKA OSAMU OFFICIAL",
+   "url": "https://tezukaosamu.net/jp/anime/6.html",
+   "primary": true
+  },
+  {
+   "title": "ヴェネツィア国際映画祭",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%8D%E3%83%84%E3%82%A3%E3%82%A2%E5%9B%BD%E9%9A%9B%E6%98%A0%E7%94%BB%E7%A5%AD",
+   "primary": false
+  },
+  {
+   "title": "手塚治虫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%A1%9A%E6%B2%BB%E8%99%AB",
+   "primary": false
+  }
  ]
 };

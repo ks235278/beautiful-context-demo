@@ -1706,6 +1706,13 @@
       credit: '作者 General Artists Corporation (management)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg',
       summary: 'アメリカのジャズ・ピアニストであり、歌手。ナット・キング・コール・トリオを率い、ピアノの演奏と温かみのある歌声で広く知られた。'
+    },
+    gVeniceInternationalFilmFestival: {
+      title: 'ヴェネツィア国際映画祭', type: '出来事', year: '1932', creator: 'ヴェネツィア・ビエンナーレ',
+      slug: 'venice-international-film-festival', order: 244, image: 'img/works/venice-international-film-festival.jpg',
+      credit: '作者 dalbera from Paris, France／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mostra_Internazionale_d%E2%80%99Arte_Cinematografica_(Venezia)_(4979198162).jpg',
+      summary: 'イタリアのヴェネツィアで開かれる映画祭。1932年に初開催され、リド島を会場とする。'
     }
   };
 
@@ -10148,6 +10155,34 @@
           '<p><strong>ナット・キング・コールは2000年、ロックの殿堂の「Musical Influence」部門に選ばれた。ジャズのピアニスト兼歌手の音楽が、ロックンロールへの影響として殿堂に記録されたのである。</strong></p>' +
           '<p>殿堂の公式記録は、この部門を、ロックンロールと音楽文化に直接影響を与えた音楽や演奏スタイルをたたえるものと説明する。同じ年にはビリー・ホリデイも選ばれている。</p>' +
           '<p>コールはピアノ、ギター、ベースの小さな編成によるトリオを率い、のちに歌手としても人気を広げた。殿堂入りの節目には、レイ・チャールズが顕彰し、式典ではコールの「Route 66」が演奏された。静かな歌声と鍵盤の人が、ロックの歴史を語る場に迎えられたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tezuka-osamu--venice-international-film-festival',
+      createdAt: '2026-12-19T13:16:32.654Z',
+      updatedAt: '2026-12-19T13:16:32.654Z',
+      a: W.gTezukaOsamu,
+      b: W.gVeniceInternationalFilmFestival,
+      context: {
+        routeName: '海を越えた賞',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ジャングル大帝』劇場版',
+        score: [4, 4, 4, 3],
+        headline: 'レオが海を越えた\nヴェネツィアの銀獅子',
+        slug: 'tezuka-osamu--venice-international-film-festival',
+        relation: '手塚治虫 ── 『ジャングル大帝』劇場版 ── ヴェネツィア国際映画祭',
+        leftStation: '手塚治虫',
+        rightStation: 'ヴェネツィア映画祭',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>1967年、手塚治虫原作の劇場版『ジャングル大帝』が、ヴェネツィア国際映画祭でサンマルコ銀獅子賞を受けた。</strong></p>' +
+          '<p>会場はイタリア、ヴェネツィア。映画祭はリド島で開かれ、1932年に始まった。賞の記録に残るのは、漫画家の名だけではない。原作を映画へ移した作品そのものが、海の向こうの映画祭に届いたのである。</p>' +
+          '<p>この長編は1966年に虫プロダクションが制作し、監督は山本暎一、原作は手塚治虫と公式作品紹介に記される。手塚自身が漫画で描いた物語は、映画という別の形をまとい、翌年ヴェネツィアで賞を得た。漫画家と映画祭を結ぶのは、この受賞の記録だ。</p>'
       }
     }
   ];
