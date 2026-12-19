@@ -1807,6 +1807,13 @@
       credit: '作者 映画世界社 (Eiga Sekai Publications, Inc.)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Toshiro_Mifune_1954_Scan10003_160913.jpg',
       summary: '日本映画を代表する俳優の一人。黒澤明監督の『用心棒』では桑畑三十郎を演じた。'
+    },
+    gSunYatSen: {
+      title: '孫文', type: '人物', year: '1866', creator: '中国の政治家・革命家（1866–1925）',
+      slug: 'sun-yat-sen', order: 259, image: 'img/works/sun-yat-sen.jpg',
+      credit: '作者 上海波尔照相馆／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg',
+      summary: '中国の革命家で、初代中華民国臨時大総統。日本に亡命して活動し、東京で中国革命同盟会を創設した。'
     }
   };
 
@@ -10725,6 +10732,34 @@
           '<p><strong>仲代達矢と三船敏郎は、佐藤勝の音楽が鳴る黒澤明『用心棒』（1961年）で、浪人・桑畑三十郎と敵役・新田の卯之助を演じた。</strong></p>' +
           '<p>白黒の宿場町に三十郎が現れる。腰の刀で場の均衡を測る三船に対し、卯之助は拳銃を手に立ちはだかる。二人の対決を、作曲家・佐藤勝の音楽が支える。</p>' +
           '<p>この映画で三船は、泥くさく力強い浪人を演じ、仲代はその前に立つ切れ者を演じた。二人の役は敵同士だが、同じ画面の緊張を別々の方向から押し上げる。黒澤時代劇の世界観は、対照的な二人の人物と、佐藤の音で形づくられている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-inukai-tsuyoshi--sun-yat-sen',
+      createdAt: '2026-12-19T21:38:58.667Z',
+      updatedAt: '2026-12-19T21:38:58.667Z',
+      a: W.gInukaiTsuyoshi,
+      b: W.gSunYatSen,
+      context: {
+        routeName: '亡命者の東京',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1897年の東京滞在許可',
+        score: [4, 3, 4, 4],
+        headline: '東京に渡った革命家、\n滞在を通した犬養。',
+        slug: 'inukai-tsuyoshi--sun-yat-sen',
+        relation: '犬養毅 ── 1897年の東京滞在許可 ── 孫文',
+        leftStation: '犬養毅',
+        rightStation: '孫文',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1897年、犬養毅は孫文の東京滞在を認めさせるため、大隈重信への橋渡しをした。</strong></p>' +
+          '<p>宮崎滔天と平山周の手引きで日本へ亡命した孫文は、東京滞在の許可を求めた。外務次官の小村寿太郎に断られた平山らは、犬養を通じて外相の大隈に相談し、「平山の雇人」という名目で申請する案を得た。早稲田大学歴史館によれば、この方針で許可され、孫文は早稲田鶴巻町の借家で過ごした。</p>' +
+          '<p>中国から海を渡ってきた政治家にとって、東京は革命運動の拠点となった。孫文記念館は、犬養が孫文の身を守り、政府各方面に働きかけたと記す。滞在許可をめぐるこの一件には、亡命者を受け入れる側の政治家と、活動の場を求める革命家との接点が刻まれている。</p>'
       }
     }
   ];

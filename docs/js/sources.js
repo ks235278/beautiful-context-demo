@@ -8380,5 +8380,31 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/597",
    "primary": false
   }
+ ],
+ "inukai-tsuyoshi--sun-yat-sen": [
+  {
+   "title": "世界の道は早稲田に通ず 大隈重信の民間外交",
+   "site": "早稲田大学歴史館",
+   "url": "https://www.waseda.jp/culture/archives/news/2015/10/19/1595/",
+   "primary": true
+  },
+  {
+   "title": "常設展について",
+   "site": "孫文記念館",
+   "url": "https://www.sonbunkinenkan.com/en/%E5%B8%B8%E8%A8%AD%E5%B1%95",
+   "primary": true
+  },
+  {
+   "title": "犬養毅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E9%A4%8A%E6%AF%85",
+   "primary": false
+  },
+  {
+   "title": "孫文",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AD%AB%E6%96%87",
+   "primary": false
+  }
  ]
 };
