@@ -8478,5 +8478,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E8%B2%B4",
    "primary": false
   }
+ ],
+ "francis-ford-coppola--spike-jonze": [
+  {
+   "title": "BEING JOHN MALKOVICH",
+   "site": "Yale Film Study Center",
+   "url": "https://web.library.yale.edu/sites/default/files/files/Malkovich%20Notes.pdf",
+   "primary": true
+  },
+  {
+   "title": "Obvious History: Spike Jonze wooed Sofia Coppola with a fat suit",
+   "site": "Interview Magazine",
+   "url": "https://www.interviewmagazine.com/film/obvious-history-spike-jonze-wooed-sofia-coppola-fat-suit",
+   "primary": false
+  }
  ]
 };
