@@ -7840,5 +7840,25 @@ window.BC_SOURCES = {
    "url": "https://www.musee-orsay.fr/en/artworks/la-charmeuse-de-serpents-9090",
    "primary": true
   }
+ ],
+ "tengoku-book--katsura-morimura": [
+  {
+   "title": "森村桂（もりむら かつら）",
+   "site": "コトバンク（デジタル版 日本人名大辞典+Plus）",
+   "url": "https://kotobank.jp/word/%E6%A3%AE%E6%9D%91%E6%A1%82-1115931",
+   "primary": false
+  },
+  {
+   "title": "杉並郷土博物館で「天国に一番近い島」森村桂さん紹介展示　人気に",
+   "site": "高円寺経済新聞",
+   "url": "https://koenji.keizai.biz/headline/363/",
+   "primary": false
+  },
+  {
+   "title": "天国にいちばん近い島 : 地球の先っぽにある土人島での物語（角川文庫）",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001289076",
+   "primary": true
+  }
  ]
 };
