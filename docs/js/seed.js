@@ -1786,6 +1786,13 @@
       credit: '作者 Carl Van Vechten／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Orson_Welles_1937.jpg',
       summary: 'アメリカの映画監督、脚本家、俳優。ラジオや舞台でも活動し、映画『市民ケーン』などを監督した。'
+    },
+    gAshikagaYoshimasa: {
+      title: '足利義政', type: '人物', year: '1436', creator: '室町幕府第8代将軍（1436–1490）',
+      slug: 'ashikaga-yoshimasa', order: 256, image: 'img/works/ashikaga-yoshimasa.jpg',
+      credit: '作者 Attributed to Tosa Mitsunobu／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshimasa.jpg',
+      summary: '室町幕府第8代将軍。銀閣に代表される東山文化を築いた人物としても知られる。'
     }
   };
 
@@ -10620,6 +10627,34 @@
           '<p><strong>宮崎駿は映画『風立ちぬ』に、トーマス・マンの小説『魔の山』を人物名と台詞で登場させた。</strong></p>' +
           '<p>2013年公開の映画には、ドイツ人のカストルプという人物が現れる。この名は『魔の山』の主人公ハンス・カストルプに由来し、映画の人物は堀越二郎と世界情勢について語る。</p>' +
           '<p>マンの小説は1924年刊行で、療養所を舞台に第一次世界大戦前のヨーロッパを描く。研究論文は、宮崎がこの人物を通じて『魔の山』と軽井沢のサナトリウムのイメージを結びつけたと論じている。作者マンと、作品を引用する映画監督。二人を結ぶ線は、映画のなかの読書にある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hagiwara-kenichi--ashikaga-yoshimasa',
+      createdAt: '2026-12-19T19:59:06.733Z',
+      updatedAt: '2026-12-19T19:59:06.733Z',
+      a: W.gHagiwaraKenichi,
+      b: W.gAshikagaYoshimasa,
+      context: {
+        routeName: 'スクリーンの将軍',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『TAJOMARU』',
+        score: [4, 3, 4, 2],
+        headline: '将軍が映画に帰還\n萩原健一が義政役',
+        slug: 'hagiwara-kenichi--ashikaga-yoshimasa',
+        relation: '萩原健一 ── 映画『TAJOMARU』 ── 足利義政',
+        leftStation: '萩原健一',
+        rightStation: '足利義政',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>2009年の映画『TAJOMARU』で、萩原健一は室町幕府第8代将軍・足利義政を演じた。</strong></p>' +
+          '<p>史実の義政は1436年生まれ。将軍として応仁の乱の時代を生き、銀閣に代表される東山文化を築いた人物でもある。映画では、彼が畠山家の兄弟の運命を左右する将軍として登場する。</p>' +
+          '<p>『TAJOMARU』は、芥川龍之介の小説「藪の中」に登場する盗賊・多襄丸を主役に据えたオリジナルストーリーだ。史料に残る将軍の名が、物語を動かす役として現代の映画に登場する。萩原にとっては5年ぶりの映画出演作だったと報じられている。</p>'
       }
     }
   ];

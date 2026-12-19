@@ -8308,5 +8308,25 @@ window.BC_SOURCES = {
    "url": "https://hasp.ub.uni-heidelberg.de/journals/bunron/article/download/1165/2471#page=27",
    "primary": false
   }
+ ],
+ "hagiwara-kenichi--ashikaga-yoshimasa": [
+  {
+   "title": "TAJOMARU",
+   "site": "日本映画データベース（JFDB）",
+   "url": "https://jfdb.jp/title/1655",
+   "primary": true
+  },
+  {
+   "title": "萩原健一",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8E%9F%E5%81%A5%E4%B8%80",
+   "primary": false
+  },
+  {
+   "title": "足利義政",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%94%BF",
+   "primary": false
+  }
  ]
 };
