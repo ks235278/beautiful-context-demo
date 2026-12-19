@@ -1645,6 +1645,13 @@
       credit: '作者 Composite made by Ruhrfisch ( talk ), photos by Mfield , Kcf／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Las_Vegas_composite.png',
       summary: 'アメリカ合衆国ネバダ州の都市。1905年、鉄道会社による土地の競売を経て鉄道町として成立した。'
+    },
+    gSudaMasaki: {
+      title: '菅田将暉', type: '人物', year: '1993', creator: '俳優・歌手（1993–）',
+      slug: 'suda-masaki', order: 235, image: 'img/works/suda-masaki.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Suda_Masaki_from_%22Sunset_Sunrise%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54576992127).jpg',
+      summary: '大阪府出身の俳優・歌手。2009年に『仮面ライダーW』でデビューし、映画や音楽でも活動する。'
     }
   };
 
@@ -9779,6 +9786,34 @@
           '<p><strong>『ブレードランナー 2049』は、ゴーストタウンとなった未来のラスベガスを舞台に、デッカードとKを引き合わせる。</strong></p>' +
           '<p>作中でデッカードは、使われなくなった劇場のショールームに隠れているKを見つける。映画の視覚効果を担当したBUFによれば、暗い劇場でデッカードが古い照明装置を作動させると、エルヴィスらのホログラムが乱れながら現れる場面だ。</p>' +
           '<p>現実のラスベガスは、1905年に鉄道会社が土地を競売し、鉄道町として成立した。映画は、カジノやショーで知られる都市の記憶を、無人の建物に残る光として描き直す。観光都市の華やかさと、止まった時間の対照が、この場所を未来の舞台にしている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-haruomi--suda-masaki',
+      createdAt: '2026-12-19T07:48:43.416Z',
+      updatedAt: '2026-12-19T07:48:43.416Z',
+      a: W.lHaruomi,
+      b: W.gSudaMasaki,
+      context: {
+        routeName: '授賞式の再会',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第21回渡辺晋賞授賞式',
+        score: [3, 4, 4, 3],
+        headline: '賞を祝うため、\n菅田が駆けつけた。',
+        slug: 'hosono-haruomi--suda-masaki',
+        relation: '細野晴臣 ── 第21回渡辺晋賞授賞式 ── 菅田将暉',
+        leftStation: '細野晴臣',
+        rightStation: '菅田将暉',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>2026年の渡辺晋賞授賞式で、細野晴臣の受賞を祝うため菅田将暉が駆けつけ、二人は久々に再会した。</strong></p>' +
+          '<p>渡辺音楽文化フォーラムによると、細野の受賞は、はっぴいえんどやYMOでの活動を含む音楽界への功績をたたえたものだった。授賞式では菅田が細野のプロデューサーとしての原点に触れ、YMO結成時の活動計画ノートについて語った。</p>' +
+          '<p>細野は、ノートに書かれた構想に「手書きの愛情とプロデュース能力を感じた」という菅田の言葉を受け、当時のメンバー集めを振り返った。世代も主な表現の場も異なる二人の接点は、祝辞だけでなく、細野の仕事の始まりを菅田が読み解く対話にもあった。</p>'
       }
     }
   ];

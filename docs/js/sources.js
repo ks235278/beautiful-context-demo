@@ -7748,5 +7748,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Las_Vegas_composite.png",
    "primary": false
   }
+ ],
+ "hosono-haruomi--suda-masaki": [
+  {
+   "title": "第21回渡辺晋賞 音楽家、プロデューサー、ベーシスト細野晴臣氏が受賞！",
+   "site": "Watamedia（一般財団法人渡辺音楽文化フォーラム）",
+   "url": "https://watamedia.com/news/4040/",
+   "primary": true
+  },
+  {
+   "title": "菅田将暉 | アーティスト",
+   "site": "TopCoat",
+   "url": "https://topcoat.co.jp/masaki_suda",
+   "primary": true
+  },
+  {
+   "title": "細野晴臣が第２１回渡辺晋賞を授賞　「本当に光栄です。正直まだ慣れませんね」　菅田将暉が駆けつけ祝福",
+   "site": "デイリースポーツ",
+   "url": "https://www.daily.co.jp/gossip/2026/03/03/0020080122.shtml",
+   "primary": false
+  }
  ]
 };
