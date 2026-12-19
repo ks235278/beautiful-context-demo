@@ -8124,5 +8124,31 @@ window.BC_SOURCES = {
    "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/past-productions/peter-brook-1970-production",
    "primary": true
   }
+ ],
+ "johnny-depp--tim-burton": [
+  {
+   "title": "ジョニー・デップ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
+   "primary": false
+  },
+  {
+   "title": "About Tim",
+   "site": "Tim Burton 公式サイト",
+   "url": "https://timburton.com/about-tim/",
+   "primary": true
+  },
+  {
+   "title": "Johnny Depp and Tim Burton team up again for eighth film",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2010/nov/05/johnny-depp-tim-burton-dark-shadows",
+   "primary": false
+  },
+  {
+   "title": "Tim Burton gives update on Johnny Depp reunion",
+   "site": "The Independent",
+   "url": "https://www.independent.co.uk/arts-entertainment/tv/news/tim-burton-johnny-depp-reunion-b2657188.html",
+   "primary": false
+  }
  ]
 };
