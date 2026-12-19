@@ -7814,5 +7814,31 @@ window.BC_SOURCES = {
    "url": "https://www.stardust.co.jp/talent/section2/nakanotaiga/",
    "primary": true
   }
+ ],
+ "tanaka-isson--henri-rousseau": [
+  {
+   "title": "花鳥画の世界",
+   "site": "新潟市医師会",
+   "url": "https://www.niigatashi-ishikai.or.jp/newsletter/moment/202209275971.html",
+   "primary": false
+  },
+  {
+   "title": "田中一村《不喰芋と蘇鐵》──トロピカルな精霊花鳥画",
+   "site": "artscape",
+   "url": "https://artscape.jp/study/art-achive/1221348_1984.html",
+   "primary": false
+  },
+  {
+   "title": "Henri Rousseau (1844 - 1910)",
+   "site": "Musée d'Orsay",
+   "url": "https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/henri-rousseau-21236",
+   "primary": true
+  },
+  {
+   "title": "La Charmeuse de serpents - Henri Rousseau",
+   "site": "Musée d'Orsay",
+   "url": "https://www.musee-orsay.fr/en/artworks/la-charmeuse-de-serpents-9090",
+   "primary": true
+  }
  ]
 };

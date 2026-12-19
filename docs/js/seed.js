@@ -1666,6 +1666,11 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakano_Taiga_from_%2211_Rebels%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54577682191).jpg',
       summary: '映画やドラマで活動する俳優。菅田将暉のアルバム写真や宣材写真の撮影も手がけている。'
+    },
+    gHenriRousseau: {
+      title: 'アンリ・ルソー', type: '人物', year: '1844', creator: '画家（1844–1910）',
+      slug: 'henri-rousseau', order: 238, image: '',
+      summary: 'フランスの画家。パリの植物園などで観察した植物や動物をもとに、熱帯の風景を描いた。'
     }
   };
 
@@ -9884,6 +9889,34 @@
           '<p><strong>菅田将暉のアルバム『PLAY』『LOVE』のジャケット写真を撮影したのは、仲野太賀である。</strong></p>' +
           '<p>俳優として知り合った二人のあいだには、カメラを介した仕事も続いてきた。仲野は菅田の宣材写真やアパレル企画のカタログも撮影し、長年撮りためた写真は六万枚以上だとラジオで語っている。</p>' +
           '<p>菅田は歌手としてアルバムを出し、その顔を仲野の写真が包む。音源を再生する前から、ジャケットは聴き手に作品の気配を渡す。友人のレンズが、俳優の顔だけでなく、歌い手・菅田の入口も写し取っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tanaka-isson--henri-rousseau',
+      createdAt: '2026-12-19T09:03:42.861Z',
+      updatedAt: '2026-12-19T09:03:42.861Z',
+      a: W.isson,
+      b: W.gHenriRousseau,
+      context: {
+        routeName: '熱帯のまなざし',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '熱帯の密林を描く絵画',
+        score: [4, 3, 4, 4],
+        headline: '奄美の森から\nパリの植物園へ',
+        slug: 'tanaka-isson--henri-rousseau',
+        relation: '田中一村 ── 熱帯の密林を描く絵画 ── アンリ・ルソー',
+        leftStation: '田中一村',
+        rightStation: 'アンリ・ルソー',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>奄美大島の田中一村とフランスのアンリ・ルソーは、熱帯の植物を画面いっぱいに描く絵画で結ばれる。</strong></p>' +
+          '<p>一村の《不喰芋と蘇鐵》を見ると、ルソーの《異国風景》を思い起こすという指摘がある。両者の主題だけでなく、筆致や色使いにも類似が見られると、新潟市医師会の美術紹介記事は述べている。これは直接の影響を示す記録ではなく、作品を見比べる視点としてのつながりだ。</p>' +
+          '<p>距離は制作の場所にも表れる。一村は1958年に奄美大島へ移り、亜熱帯の鳥や自然を描いた。一方、ルソーはフランスを出ることなく、パリの植物園などで見た植物や動物を手がかりに熱帯のジャングルを描いたと、オルセー美術館は紹介する。海を越えた二つの森は、それぞれの土地から想像と観察を重ねた画家のまなざしを伝えている。</p>'
       }
     }
   ];
