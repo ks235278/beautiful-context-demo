@@ -1772,6 +1772,13 @@
       credit: '作者 Martin Kraft／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MKr378396_Kazuo_Ishiguro_(A_Pale_View_of_Hills,_Cannes_2025).jpg',
       summary: '長崎生まれのイギリスの小説家。『日の名残り』で1989年のブッカー賞を受賞し、2017年にノーベル文学賞を受けた。'
+    },
+    gRobertSchumann: {
+      title: 'ロベルト・シューマン', type: '人物', year: '1810', creator: '作曲家（1810–1856）',
+      slug: 'robert-schumann', order: 254, image: 'img/works/robert-schumann.jpg',
+      credit: '作者 Adolph von Menzel／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Schumann.jpg',
+      summary: 'ドイツ・ロマン派を代表する作曲家。ピアノ曲や歌曲をはじめ、交響曲から合唱曲まで幅広い作品を残した。'
     }
   };
 
@@ -10522,6 +10529,34 @@
           '<p><strong>カズオ・イシグロの小説『日の名残り』は、1993年にジェームズ・アイヴォリー監督、アンソニー・ホプキンス主演で映画化された。</strong></p>' +
           '<p>小説は1989年刊。執事スティーブンスが旅の途上で過去を振り返る構成で、記憶や忠誠、語られない感情を抑制された語り口で描く。ブッカー賞を受けたこの作品が、四年後に映画という別の語り方へ移った。</p>' +
           '<p>映画ではホプキンスがスティーブンスを演じ、ルース・プラワー・ジャブヴァーラが一人称の語りを脚本に移し替えた。映画の制作元は、小説の内面にあった皮肉を保ちながら、登場人物を取り巻く社会や政治の広がりを描いたと説明する。同じ執事の物語でも、文字の声は俳優の姿勢や間合いへと受け継がれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lohengrin--robert-schumann',
+      createdAt: '2026-12-19T18:17:44.685Z',
+      updatedAt: '2026-12-19T18:17:44.685Z',
+      a: W.gLohengrin,
+      b: W.gRobertSchumann,
+      context: {
+        routeName: '朗読の夜',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1845年の台本朗読',
+        score: [4, 3, 4, 4],
+        headline: '競作の構想を\n朗読が変えた',
+        slug: 'lohengrin--robert-schumann',
+        relation: '『ローエングリン』 ── 1845年の台本朗読 ── ロベルト・シューマン',
+        leftStation: '『ローエングリン』',
+        rightStation: 'ロベルト・シューマン',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1845年、リヒャルト・ワーグナーが『ローエングリン』の台本を朗読した場に、ロベルト・シューマンもいた。</strong></p>' +
+          '<p>会場はドレスデンの芸術家たちの集まりで、シューマンは翌日、フェリックス・メンデルスゾーンへの手紙にその出来事を書いた。彼は以前からアーサー王と円卓の騎士を題材にしたオペラを考えていたが、ワーグナーの台本を読み、自分の構想を「井戸に投げ込む」と記した。</p>' +
+          '<p>この場面で見えるのは、完成した舞台を聴く批評家ではなく、同じ題材を作品にしようとしていた作曲家の反応である。『ローエングリン』の成立をめぐる一夜の朗読は、シューマン自身が手放した創作案の輪郭も伝えている。</p>'
       }
     }
   ];

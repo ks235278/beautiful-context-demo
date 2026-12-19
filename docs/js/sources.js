@@ -8242,5 +8242,25 @@ window.BC_SOURCES = {
    "url": "https://www.nobelprize.org/uploads/2018/06/bio-bibl-15.pdf#page=1",
    "primary": true
   }
+ ],
+ "lohengrin--robert-schumann": [
+  {
+   "title": "Gedichtabschriften von der Hand Robert und Clara Schumanns 1839–1853",
+   "site": "Robert-Schumann-Haus Zwickau",
+   "url": "https://www.schumann-zwickau.de/media/archiv-sonderausstellungen/2013_Schumann_und_Wagner.pdf",
+   "primary": true
+  },
+  {
+   "title": "ロベルト・シューマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Lohengrin",
+   "site": "Semperoper Dresden",
+   "url": "https://www.semperoper.de/spielplan/stuecke/stid/lohengrin/166.html",
+   "primary": true
+  }
  ]
 };
