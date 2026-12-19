@@ -7886,5 +7886,25 @@ window.BC_SOURCES = {
    "url": "https://www.militaryimages.net/threads/armed-forces-of-the-philippines-photos.6698/page-10",
    "primary": false
   }
+ ],
+ "night-on-the-galactic-railroad--encyclopedia-titanica": [
+  {
+   "title": "宮沢賢治「銀河鉄道の夜」と映画「タイタニック」",
+   "site": "ノートルダム清心女子大学",
+   "url": "https://www.ndsu.ac.jp/blog/article/index.php?c=blog_view&category2=1562240267&pk=1587551875096e60da8f37f53e1f80ca67f9126936",
+   "primary": true
+  },
+  {
+   "title": "銀河鉄道の夜",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/456_15050.html",
+   "primary": true
+  },
+  {
+   "title": "「タイタニック」の悲劇はなぜ『銀河鉄道の夜』に描かれたのか",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/45331?page=2",
+   "primary": false
+  }
  ]
 };
