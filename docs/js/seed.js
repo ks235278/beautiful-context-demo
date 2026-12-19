@@ -1652,6 +1652,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Suda_Masaki_from_%22Sunset_Sunrise%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54576992127).jpg',
       summary: '大阪府出身の俳優・歌手。2009年に『仮面ライダーW』でデビューし、映画や音楽でも活動する。'
+    },
+    gKatsuraMorimura: {
+      title: '森村桂', type: '人物', year: '1940', creator: '作家（1940–2004）',
+      slug: 'katsura-morimura', order: 236, image: 'img/works/katsura-morimura.jpg',
+      credit: '森村桂の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bungei-Shunju-1967-June-1.jpg',
+      summary: '旅行記やエッセイを手がけた作家。ニューカレドニア旅行を描いた『天国にいちばん近い島』で知られる。'
     }
   };
 
@@ -9814,6 +9821,34 @@
           '<p><strong>2026年の渡辺晋賞授賞式で、細野晴臣の受賞を祝うため菅田将暉が駆けつけ、二人は久々に再会した。</strong></p>' +
           '<p>渡辺音楽文化フォーラムによると、細野の受賞は、はっぴいえんどやYMOでの活動を含む音楽界への功績をたたえたものだった。授賞式では菅田が細野のプロデューサーとしての原点に触れ、YMO結成時の活動計画ノートについて語った。</p>' +
           '<p>細野は、ノートに書かれた構想に「手書きの愛情とプロデュース能力を感じた」という菅田の言葉を受け、当時のメンバー集めを振り返った。世代も主な表現の場も異なる二人の接点は、祝辞だけでなく、細野の仕事の始まりを菅田が読み解く対話にもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tengoku-film--katsura-morimura',
+      createdAt: '2026-12-19T08:14:20.155Z',
+      updatedAt: '2026-12-19T08:14:20.155Z',
+      a: W.tengokufilm,
+      b: W.gKatsuraMorimura,
+      context: {
+        routeName: '原作から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '原作',
+        score: [2, 4, 4, 4],
+        headline: '旅の記録が映画へ\n島の名を残した',
+        slug: 'tengoku-film--katsura-morimura',
+        relation: '大林宣彦『天国にいちばん近い島』 ── 原作 ── 森村桂',
+        leftStation: '大林映画',
+        rightStation: '森村桂',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>1984年12月15日に公開された大林宣彦監督の映画は、森村桂が1966年に刊行した旅行記を原作としている。</strong></p>' +
+          '<p>森村は1964年、幼いころ父から聞いた「天国にいちばん近い島」を求め、ニューカレドニアへ旅した。その体験を記した本は、学習研究社から1966年5月に刊行された。</p>' +
+          '<p>映画の公式作品情報は、原作を森村桂、監督を大林宣彦と記録する。角川映画として公開されたこの作品を通じて、旅の記録にあった島の名は、映画の題名としても広く掲げられた。</p>'
       }
     }
   ];

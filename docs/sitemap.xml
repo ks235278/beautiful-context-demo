@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tengoku-film--katsura-morimura/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--suda-masaki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner-2049--las-vegas/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vaslav-nijinsky--colin-wilson/</loc><lastmod>2026-12-19</lastmod></url>
@@ -251,9 +252,9 @@
   <url><loc>https://beautifulcontext.com/c/kill-your-friends--frida-sundemo/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/homme-less--happy-pharrell/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-planets--the-war-of-the-worlds/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tengoku-film--tengoku-book/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tengoku-film--tengoku-book/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tengoku-book--rebellion-ordre-et-morale/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tengoku-film--harada-tomoyo/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tengoku-film--harada-tomoyo/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shooting-an-elephant--nineteen-eighty-four/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shooting-an-elephant--heart-of-darkness/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/nineteen-eighty-four--think-different/</loc><lastmod>2026-12-09</lastmod></url>
@@ -300,6 +301,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/tengoku-film/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/katsura-morimura/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hosono-haruomi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/suda-masaki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blade-runner-2049/</loc><lastmod>2026-12-19</lastmod></url>
@@ -512,7 +515,6 @@
   <url><loc>https://beautifulcontext.com/w/homme-less/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/happy-pharrell/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-planets/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/tengoku-film/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rebellion-ordre-et-morale/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nineteen-eighty-four/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/breaking-bad/</loc><lastmod>2026-11-04</lastmod></url>
@@ -542,9 +544,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

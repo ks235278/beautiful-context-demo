@@ -7768,5 +7768,31 @@ window.BC_SOURCES = {
    "url": "https://www.daily.co.jp/gossip/2026/03/03/0020080122.shtml",
    "primary": false
   }
+ ],
+ "tengoku-film--katsura-morimura": [
+  {
+   "title": "作品情報 | 天国にいちばん近い島",
+   "site": "角川シネマコレクション",
+   "url": "https://cinemakadokawa.jp/product/entry-4837.html",
+   "primary": true
+  },
+  {
+   "title": "森村桂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9D%91%E6%A1%82",
+   "primary": false
+  },
+  {
+   "title": "森村桂さんの軌跡を紹介する展示が人気です",
+   "site": "杉並区",
+   "url": "https://www.city.suginami.tokyo.jp/documents/7670/kyoiku218_1.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "天国にいちばん近い島 : 地球の先っぽにある土人島での物語",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001289076",
+   "primary": true
+  }
  ]
 };
