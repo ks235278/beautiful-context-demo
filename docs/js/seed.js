@@ -1699,6 +1699,13 @@
       credit: '作者 Studio publicity still／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Taylor,_Elizabeth_posed.jpg',
       summary: 'イギリス出身のアメリカ合衆国の俳優、実業家、人道主義者。映画界で長く活躍し、HIV/AIDS支援にも取り組んだ。'
+    },
+    gNatKingCole: {
+      title: 'ナット・キング・コール', type: '人物', year: '1919', creator: 'ジャズ・ピアニスト、歌手（1919–1965）',
+      slug: 'nat-king-cole', order: 243, image: 'img/works/nat-king-cole.jpg',
+      credit: '作者 General Artists Corporation (management)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg',
+      summary: 'アメリカのジャズ・ピアニストであり、歌手。ナット・キング・コール・トリオを率い、ピアノの演奏と温かみのある歌声で広く知られた。'
     }
   };
 
@@ -10113,6 +10120,34 @@
           '<p><strong>1989年、エリザベス・テイラーは授賞式でマイケル・ジャクソンを「ポップ、ロック、ソウルの真の王」と呼んだ。後に定着する「キング・オブ・ポップ」につながる言葉である。</strong></p>' +
           '<p>この場面はソウル・トレイン・ミュージック・アワードで、テイラーはジャクソンにヘリテージ賞を贈った。ジャクソン自身も後年、テイラーが台本にない言葉で彼を「ポップ、ロック、ソウルの王」と紹介し、その後、報道機関やファンが「キング・オブ・ポップ」と呼ぶようになったと語っている。</p>' +
           '<p>二人の親交はこの場だけのものではなかった。テイラーは、コンサートを途中で退出した理由を説明する電話が三時間の会話になり、長い友情へ発展したと振り返っている。幼くしてスターになった経験を互いに理解し合ったことも、彼女が挙げた親しさの理由だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rock-and-roll-hall-of-fame--nat-king-cole',
+      createdAt: '2026-12-19T12:51:35.074Z',
+      updatedAt: '2026-12-19T12:51:35.074Z',
+      a: W.gRockAndRollHallOfFame,
+      b: W.gNatKingCole,
+      context: {
+        routeName: '影響の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2000年の殿堂入り',
+        score: [3, 4, 4, 4],
+        headline: 'ジャズの鍵盤から、\nロックの殿堂へ。',
+        slug: 'rock-and-roll-hall-of-fame--nat-king-cole',
+        relation: 'ロックの殿堂 ── 2000年の殿堂入り ── ナット・キング・コール',
+        leftStation: 'ロックの殿堂',
+        rightStation: 'ナット・キング・コール',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>ナット・キング・コールは2000年、ロックの殿堂の「Musical Influence」部門に選ばれた。ジャズのピアニスト兼歌手の音楽が、ロックンロールへの影響として殿堂に記録されたのである。</strong></p>' +
+          '<p>殿堂の公式記録は、この部門を、ロックンロールと音楽文化に直接影響を与えた音楽や演奏スタイルをたたえるものと説明する。同じ年にはビリー・ホリデイも選ばれている。</p>' +
+          '<p>コールはピアノ、ギター、ベースの小さな編成によるトリオを率い、のちに歌手としても人気を広げた。殿堂入りの節目には、レイ・チャールズが顕彰し、式典ではコールの「Route 66」が演奏された。静かな歌声と鍵盤の人が、ロックの歴史を語る場に迎えられたのである。</p>'
       }
     }
   ];

@@ -7966,5 +7966,31 @@ window.BC_SOURCES = {
    "url": "https://www.televisionacademy.com/features/news/news/elizabeth-taylor-iconic-actress-and-humanitarian-dies-79",
    "primary": true
   }
+ ],
+ "rock-and-roll-hall-of-fame--nat-king-cole": [
+  {
+   "title": "2000 Induction",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/classes/2000/",
+   "primary": true
+  },
+  {
+   "title": "ナット・キング・コール",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%83%88%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B3%E3%83%BC%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "Nat “King” Cole",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/nat-king-cole/?field_induction_category=All",
+   "primary": true
+  },
+  {
+   "title": "ロックの殿堂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E6%AE%BF%E5%A0%82",
+   "primary": false
+  }
  ]
 };
