@@ -9438,5 +9438,25 @@ window.BC_SOURCES = {
    "url": "https://www.britannica.com/topic/Frankenstein-or-The-Modern-Prometheus",
    "primary": false
   }
+ ],
+ "night-on-the-galactic-railroad--the-sinking-of-the-titanic": [
+  {
+   "title": "宮沢賢治「銀河鉄道の夜」と映画「タイタニック」",
+   "site": "ノートルダム清心女子大学",
+   "url": "https://www.ndsu.ac.jp/blog/article/index.php?c=blog_view&category2=1562240267&pk=1587551875096e60da8f37f53e1f80ca67f9126936",
+   "primary": false
+  },
+  {
+   "title": "Sinking Of The Titanic",
+   "site": "Gavin Bryars（Bandcamp）",
+   "url": "https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic",
+   "primary": true
+  },
+  {
+   "title": "タイタニック日本人生存者の手記",
+   "site": "横浜みなと博物館",
+   "url": "https://www.waterfront.or.jp/portmuseum/topics/view/307",
+   "primary": true
+  }
  ]
 };
