@@ -8860,5 +8860,25 @@ window.BC_SOURCES = {
    "url": "https://www.aboutswitzerland.eda.admin.ch/en/absinthe-swiss-local-product-leaves-behind-its-shady-past",
    "primary": true
   }
+ ],
+ "non--sakana-kun": [
+  {
+   "title": "のん主演で映画化！！さかなクンの自叙伝「さかなクンの一魚一会」が映画『さかなのこ』として2022年夏ロードショー！！",
+   "site": "のん 公式サイト",
+   "url": "https://nondesu.jp/14729/",
+   "primary": true
+  },
+  {
+   "title": "さかなのこ",
+   "site": "日活",
+   "url": "https://www.nikkatsu.com/movie/sakananoko.html",
+   "primary": true
+  },
+  {
+   "title": "さかなクン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8B%E3%81%AA%E3%82%AF%E3%83%B3",
+   "primary": false
+  }
  ]
 };

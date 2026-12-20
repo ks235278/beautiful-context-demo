@@ -1938,6 +1938,13 @@
       credit: '作者 Eric Litton／CC BY-SA 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg',
       summary: 'ニガヨモギ、アニス、フェンネルなどの植物を蒸留してつくる酒。19世紀のパリでは芸術家たちにも親しまれ、絵の題材にもなった。'
+    },
+    gSakanaKun: {
+      title: 'さかなクン', type: '人物', year: '1975', creator: '魚類学者・タレント・イラストレーター（1975–）',
+      slug: 'sakana-kun', order: 278, image: 'img/works/sakana-kun.jpg',
+      credit: '作者 環境省／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masayuki_Miyazawa_cropped_2_Masayuki_Miyazawa_20141024.jpg',
+      summary: '魚類への深い知識で知られ、講演や著作、イラスト制作などで活動する人物。自叙伝をもとにした映画『さかなのこ』では原作者を務めた。'
     }
   };
 
@@ -11444,6 +11451,34 @@
           '<p><strong>パリのカフェで見かけたアブサンは、ゴッホにとって酒であり、絵の題材でもあった。</strong></p>' +
           '<p>1887年、パリにいたゴッホは、グラスと水差しを置いたカフェの卓上を描いた。作品は現在、アムステルダムのゴッホ美術館が所蔵する「Café Table with Absinthe（カフェ・テーブル・ウィズ・アブサン）」である。街の一杯が、絵のなかでは静物としてテーブルに残った。</p>' +
           '<p>アブサンはニガヨモギなどの植物を使う蒸留酒で、19世紀には芸術家のあいだにも広まった。ゴッホの飲酒と病状を結びつける説もあるが、JAMA掲載の論文は、アブサン依存が病状を悪化させた可能性を論じるもので、単純な原因と結果を確定したものではない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-non--sakana-kun',
+      createdAt: '2026-12-20T08:30:58.816Z',
+      updatedAt: '2026-12-20T08:30:58.816Z',
+      a: W.gNon,
+      b: W.gSakanaKun,
+      context: {
+        routeName: '自叙伝の映画化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『さかなのこ』',
+        score: [3, 4, 5, 4],
+        headline: '魚の人生を、\nのんが演じた。',
+        slug: 'non--sakana-kun',
+        relation: 'のん ── 映画『さかなのこ』 ── さかなクン',
+        leftStation: 'のん',
+        rightStation: 'さかなクン',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>さかなクンの自叙伝を映画化した『さかなのこ』で、のんは主人公ミー坊を演じた。</strong></p>' +
+          '<p>2022年公開の映画『さかなのこ』は、さかなクン初の自叙伝『さかなクンの一魚一会』を原作に、沖田修一が監督・脚本を務めた作品だ。のんが演じるのは、魚好きの小学生として登場するミー坊。モデルとなったさかなクン本人も出演している。</p>' +
+          '<p>自伝の映画化は、本人の人生をそのまま再現することとは少し違う。公式の作品紹介は、脚本にフィクションも織り交ぜたと説明している。魚を追いかけた実在の歩みが、のんの演じるミー坊を通して、映画の物語へ組み替えられた。</p>'
       }
     }
   ];
