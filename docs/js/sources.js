@@ -8506,5 +8506,25 @@ window.BC_SOURCES = {
    "url": "https://amblin.com/movie/war-of-the-worlds/",
    "primary": true
   }
+ ],
+ "hannah-arendt--albert-einstein": [
+  {
+   "title": "ハンナ・アーレント",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%8A%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "アルベルト・アインシュタイン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "File:Albert Einstein and others letter.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_and_others_letter.jpg",
+   "primary": true
+  }
  ]
 };

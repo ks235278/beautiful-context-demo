@@ -1835,6 +1835,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamazaki_Takashi_from_%22Godzilla_Minus_One%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_(53348355520)_(cropped)_(2).jpg',
       summary: '長野県松本市生まれの映画監督・脚本家・VFX制作者。映画『ジュブナイル』で監督デビューし、実写映画やアニメーション映画を手がける。'
+    },
+    gAlbertEinstein: {
+      title: 'アルベルト・アインシュタイン', type: '人物', year: '1879', creator: '理論物理学者（1879–1955）',
+      slug: 'albert-einstein', order: 263, image: 'img/works/albert-einstein.jpg',
+      credit: '作者 Oren Jack Turner／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg',
+      summary: '相対性理論などで知られるドイツ出身の理論物理学者。科学上の業績に加え、政治や平和をめぐる発言でも知られる。'
     }
   };
 
@@ -10921,6 +10928,34 @@
           '<p><strong>スティーヴン・スピルバーグは、H・G・ウェルズの古典を現代のアメリカへ移し、『宇宙戦争』を監督した。</strong></p>' +
           '<p>2005年公開の映画は、ウェルズの小説を自由に翻案した作品だ。パラマウントの紹介では、異星人の侵略から子どもを守ろうとする父親が物語の中心に置かれている。</p>' +
           '<p>制作会社アンブリンは、この映画を9・11後の世界を映す同時代の再話と位置づける。宇宙からの脅威を描く古典は、スピルバーグの手で、家族の視点から現代を見つめる映画になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hannah-arendt--albert-einstein',
+      createdAt: '2026-12-20T00:36:13.197Z',
+      updatedAt: '2026-12-20T00:36:13.197Z',
+      a: W.arendt,
+      b: W.gAlbertEinstein,
+      context: {
+        routeName: '書簡の署名者',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1948年のニューヨーク・タイムズ書簡',
+        score: [4, 4, 4, 3],
+        headline: '物理学者と政治思想家\n同じ書簡に名を連ねた',
+        slug: 'hannah-arendt--albert-einstein',
+        relation: 'ハンナ・アーレント ── 1948年のニューヨーク・タイムズ書簡 ── アルベルト・アインシュタイン',
+        leftStation: 'ハンナ・アーレント',
+        rightStation: 'アルベルト・アインシュタイン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>1948年、ハンナ・アーレントとアルベルト・アインシュタインは、メナヘム・ベギンとヘルート党を批判する書簡に連名で署名した。</strong></p>' +
+          '<p>書簡はベギンの訪米中、同党をファシスト党に近いと論じ、パレスチナでの過去の行動を問題にした。デイル・ヤシンでの暴力にも触れ、米国の人々にベギンと党の記録を知らせるべきだと訴えている。</p>' +
+          '<p>二人は異なる分野で知られる人物だが、このときは同じ政治的声明の署名者だった。書簡は1948年12月4日付の『ニューヨーク・タイムズ』に掲載され、署名者一覧にはアーレントとアインシュタインの名が並ぶ。</p>'
       }
     }
   ];
