@@ -1959,6 +1959,11 @@
       credit: '作者 Alexander Bassano／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Queen_Victoria_-Golden_Jubilee_-3a_cropped.JPG',
       summary: '1837年に即位し、1901年まで在位したイギリス女王。'
+    },
+    gGastonLeroux: {
+      title: 'ガストン・ルルー', type: '人物', year: '1868', creator: '小説家（1868–1927）',
+      slug: 'gaston-leroux', order: 281, image: '',
+      summary: 'フランスの小説家。『オペラ座の怪人』など、謎と冒険を描く作品を残した。'
     }
   };
 
@@ -11549,6 +11554,34 @@
           '<p><strong>1843年9月、ヴィクトリアはルイ・フィリップの招きでウー城を訪れ、英仏の王室外交の場をひらいた。</strong></p>' +
           '<p>9月2日から7日まで、ヴィクトリアと夫アルバートはノルマンディーの城に滞在した。イギリスの君主がフランスを訪れるのは、1520年のヘンリー8世以来だったと王室コレクションは記す。</p>' +
           '<p>ルイ・フィリップは翌年、ウィンザーを訪問し、ウー城での出来事を描いた水彩画集をヴィクトリアに贈った。2007年12月20日には、エリザベス2世がヴィクトリアの81歳7か月29日の記録を超え、イギリス君主として史上最高齢となった。訪問の記録と年齢の記録が、二人を別の時代から同じ日付へ結び直す。</p>'
+      }
+    },
+
+    {
+      id: 'seed-phantom-of-the-opera-musical--gaston-leroux',
+      createdAt: '2026-12-20T09:46:25.442Z',
+      updatedAt: '2026-12-20T09:46:25.442Z',
+      a: W.gPhantomOfTheOperaMusical,
+      b: W.gGastonLeroux,
+      context: {
+        routeName: '小説から舞台へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『オペラ座の怪人』',
+        score: [2, 4, 4, 5],
+        headline: '小説の闇に、\n舞台の音が灯る。',
+        slug: 'phantom-of-the-opera-musical--gaston-leroux',
+        relation: 'ミュージカル『オペラ座の怪人』 ── 『オペラ座の怪人』 ── ガストン・ルルー',
+        leftStation: '舞台版',
+        rightStation: 'ルルー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ガストン・ルルーが書いた小説『オペラ座の怪人』は、アンドルー・ロイド・ウェバーのミュージカルへ姿を変え、舞台に音を与えた。</strong></p>' +
+          '<p>小説は1909年から1910年にかけて新聞連載され、パリ・オペラ座の地下に潜む怪人の物語を広く知らしめた。舞台版の公式年譜によれば、ロイド・ウェバーは1985年初めに英訳本を手にし、キャメロン・マッキントッシュと自分たちの舞台化を決めた。</p>' +
+          '<p>ルルーの小説が置いたのは、オペラ座の暗がりと、音楽に取りつかれた人物の気配である。そこへロイド・ウェバーの旋律が重なり、隠れた物語は歌とオーケストラの響きを得た。作者とミュージカルを結ぶのは、原作という確かな一本の道だ。</p>'
       }
     }
   ];

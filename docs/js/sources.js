@@ -8926,5 +8926,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AA%E3%82%A2_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E5%A5%B3%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "phantom-of-the-opera-musical--gaston-leroux": [
+  {
+   "title": "The Phantom of the Opera",
+   "site": "Andrew Lloyd Webber Musicals",
+   "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?tab=timeline",
+   "primary": true
+  },
+  {
+   "title": "Biographie officielle- Gaston Leroux",
+   "site": "Gaston-Leroux.com",
+   "url": "https://www.gaston-leroux.com/biographie/",
+   "primary": true
+  },
+  {
+   "title": "The Phantom of the Opera (Lloyd Webber)",
+   "site": "Concord Theatricals",
+   "url": "https://www.concordtheatricals.com/p/44825/the-phantom-of-the-opera-lloyd-webber?qid=6d3a21e7f02a1c7a5dfe33114c581e37",
+   "primary": true
+  }
  ]
 };
