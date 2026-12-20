@@ -2086,6 +2086,13 @@
       credit: 'リチャード3世の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Richard_III.jpg',
       summary: 'ヨーク公リチャードとセシリー・ネヴィルの子。1483年に即位し、ヨーク朝最後のイングランド王となった。'
+    },
+    gFrankensteinMaryShelley: {
+      title: '『フランケンシュタイン』', type: '小説', year: '1818', creator: 'メアリー・シェリー',
+      slug: 'frankenstein-mary-shelley', order: 300, image: 'img/works/frankenstein-mary-shelley.jpg',
+      credit: '作者 Theodor von Holst／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Frankenstein.1831.inside-cover.jpg',
+      summary: 'メアリー・シェリーが1818年に刊行したゴシック小説。生命を作り出そうとするヴィクター・フランケンシュタインの物語である。'
     }
   };
 
@@ -12264,6 +12271,34 @@
           '<p><strong>1483年、後のリチャード3世は甥のエドワード5世と弟リチャードをロンドン塔に入れ、その年の7月に王として戴冠した。</strong></p>' +
           '<p>兄エドワード4世の死後、グロスター公リチャードは幼いエドワードの後見人となった。エドワードは戴冠の準備のため塔に置かれ、弟も後から合流する。塔は新王が戴冠式まで滞在する場所でもあった。</p>' +
           '<p>ところが議会が二人を庶子と宣言し、叔父が王位につく。二人の王子は塔で最後に目撃された後、消息を絶った。1674年、塔で子ども二人の骨が見つかり、王子たちのものと考えられたが、誰が何をしたのかは確定していない。王の居所であり、王位をめぐる争いの舞台でもあった塔に、リチャード3世の治世の謎が残る。</p>'
+      }
+    },
+
+    {
+      id: 'seed-gaston-leroux--frankenstein-mary-shelley',
+      createdAt: '2026-12-20T20:17:01.087Z',
+      updatedAt: '2026-12-20T20:17:01.087Z',
+      a: W.gGastonLeroux,
+      b: W.gFrankensteinMaryShelley,
+      context: {
+        routeName: '怪奇小説の系譜',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '人造人間',
+        score: [3, 3, 4, 4],
+        headline: '怪奇の人形に、\nシェリーの影',
+        slug: 'gaston-leroux--frankenstein-mary-shelley',
+        relation: 'ガストン・ルルー ── 人造人間 ── 『フランケンシュタイン』',
+        leftStation: 'ガストン・ルルー',
+        rightStation: 'フランケンシュタイン',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>ルルーの『血まみれの人形』は、メアリー・シェリーの『フランケンシュタイン』を思わせる人造人間を怪奇小説の中心に置いた。</strong></p>' +
+          '<p>ルルー公式サイトによれば、『血まみれの人形』は1923年に発表された幻想小説で、翌年に単行本化された。国立図書館の解説も、この作品を『フランケンシュタイン』とドラキュラの交差点に位置づける。二作を結ぶのは、作家同士の面識ではなく、人間が作り出した存在をめぐる怪奇の想像力である。</p>' +
+          '<p>シェリーの小説は1818年刊。ルルーの作品は、生命を作るという問いを、機械仕掛けの身体や犯罪小説の仕掛けと結びつけた後世の変奏として読める。似ているという接点をたどると、怪物の物語が時代ごとの科学観や恐怖を受け止め直してきたことが見えてくる。</p>'
       }
     }
   ];

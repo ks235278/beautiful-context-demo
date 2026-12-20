@@ -9418,5 +9418,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%893%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "gaston-leroux--frankenstein-mary-shelley": [
+  {
+   "title": "La poupée sanglante",
+   "site": "Gaston Leroux（公式サイト）",
+   "url": "https://www.gaston-leroux.com/la-poupee-sanglante/",
+   "primary": true
+  },
+  {
+   "title": "Gaston Leroux ou les doubles jeux de l’écriture",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://classes.bnf.fr/pdf/Leroux1.pdf",
+   "primary": true
+  },
+  {
+   "title": "Frankenstein",
+   "site": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/Frankenstein-or-The-Modern-Prometheus",
+   "primary": false
+  }
  ]
 };
