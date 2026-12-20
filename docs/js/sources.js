@@ -9346,5 +9346,25 @@ window.BC_SOURCES = {
    "url": "https://about.usps.com/news/national-releases/2014/pr14_015.pdf#page=3",
    "primary": true
   }
+ ],
+ "takeda-tetsuya--jackie-chan": [
+  {
+   "title": "武田鉄矢が熱弁するジャッキー・チェンの魅力　“低予算作品こそがチャーミング”",
+   "site": "ENCOUNT",
+   "url": "https://encount.press/archives/607705/",
+   "primary": false
+  },
+  {
+   "title": "刑事物語 詩シリーズDVD-BOX｜刑事物語",
+   "site": "東宝",
+   "url": "https://www.toho-a-park.com/keiji/dvd.html",
+   "primary": true
+  },
+  {
+   "title": "Hong Kong Filmmakers Search: Jackie Chan",
+   "site": "香港電影資料館",
+   "url": "https://www.filmarchive.gov.hk/documents/18995340/19057018/Jackie%2BChan_e.pdf#page=1",
+   "primary": true
+  }
  ]
 };

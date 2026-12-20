@@ -2065,6 +2065,13 @@
       credit: 'ジミ・ヘンドリックスの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_cropped.jpg',
       summary: 'アメリカのギタリスト、シンガーソングライター。ジミ・ヘンドリックス・エクスペリエンスを率い、エレクトリックギターの音色と奏法を広げた。'
+    },
+    gJackieChan: {
+      title: 'ジャッキー・チェン', type: '人物', year: '1954', creator: '俳優・映画プロデューサー（1954–）',
+      slug: 'jackie-chan', order: 297, image: 'img/works/jackie-chan.jpg',
+      credit: '作者 Eva Rinaldi／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jackie_Chan_July_2016.jpg',
+      summary: '香港生まれの俳優、監督、映画プロデューサー。香港映画で活動を始め、アクションと喜劇を組み合わせた作品で知られる。'
     }
   };
 
@@ -12159,6 +12166,34 @@
           '<p><strong>ロックの殿堂の収蔵庫には、ジミ・ヘンドリックスが「Purple Haze」のために書いた、黄色いメモ紙の手書き歌詞が残る。</strong></p>' +
           '<p>殿堂のアーカイブ目録によれば、歌詞はしわの寄った紙に記され、資料の日付はおよそ1966年。殿堂は1991年にこれを購入した。ステージを揺らした音の前に、紙の上で言葉を選び、書き直した痕跡がある。</p>' +
           '<p>殿堂の公式紹介は、この曲の初期稿がごみ箱から救われたと記し、ヘンドリックスが夢を着想源として語ったことにも触れている。ギターの轟きだけでなく、曲が形になる途中の静かな手仕事まで、殿堂はひとつの紙片として保管している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-takeda-tetsuya--jackie-chan',
+      createdAt: '2026-12-20T18:36:20.741Z',
+      updatedAt: '2026-12-20T18:36:20.741Z',
+      a: W.gTakedaTetsuya,
+      b: W.gJackieChan,
+      context: {
+        routeName: '海を越えた手本',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『酔拳』',
+        score: [3, 4, 4, 4],
+        headline: '香港の拳法が、\n五島の刑事に宿る。',
+        slug: 'takeda-tetsuya--jackie-chan',
+        relation: '武田鉄矢 ── 『酔拳』 ── ジャッキー・チェン',
+        leftStation: '武田鉄矢',
+        rightStation: 'ジャッキー・チェン',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>1979年、日本で公開された『ドランクモンキー 酔拳』が、武田鉄矢にとってジャッキー・チェンとの出会いとなった。</strong></p>' +
+          '<p>武田は2024年のインタビューで、この映画を見てジャッキーに「飛びついた」と振り返っている。『刑事物語』でハンガーをヌンチャクのように振るうアクションを取り入れたのも、ジャッキーの影響だという。</p>' +
+          '<p>シリーズ第3作『刑事物語3 潮騒の詩』は1984年公開。東宝の作品紹介によれば、舞台は長崎県福江市で、武田は主演に加えて脚本にも名を連ねる。香港の映画で見た身のこなしが、海を隔てた日本の刑事映画へ移り、五島の町を駆ける片山刑事の身体に刻まれた。</p>'
       }
     }
   ];
