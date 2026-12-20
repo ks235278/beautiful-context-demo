@@ -8684,5 +8684,25 @@ window.BC_SOURCES = {
    "url": "https://www.penguinrandomhouse.com/books/116614/v-for-vendetta-by-alan-moore/",
    "primary": true
   }
+ ],
+ "fyodor-dostoevsky--ayn-rand": [
+  {
+   "title": "アイン・ランド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%B3%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "The Romantic Manifesto",
+   "site": "Ayn Rand Institute",
+   "url": "https://aynrand.org/novels/the-romantic-manifesto/",
+   "primary": true
+  },
+  {
+   "title": "Timeline",
+   "site": "Ayn Rand Institute",
+   "url": "https://aynrand.org/timeline/",
+   "primary": true
+  }
  ]
 };

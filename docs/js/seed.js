@@ -1891,6 +1891,13 @@
       credit: '作者 George Cruikshank／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Guy_Fawkes_by_Cruikshank.jpg',
       summary: '1605年の火薬陰謀事件に加わり、議会地下に運び込まれた火薬の管理を任されたイングランドの兵士。後世には反体制の象徴としても知られる。'
+    },
+    gAynRand: {
+      title: 'アイン・ランド', type: '人物', year: '1905', creator: '作家・思想家（1905–1982）',
+      slug: 'ayn-rand', order: 271, image: 'img/works/ayn-rand.jpg',
+      credit: '作者 Photo portrait credited to "Talbot" (though not on original ／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg',
+      summary: 'ロシア生まれの作家・思想家。『水源』『肩をすくめるアトラス』などの小説と、客観主義と名づけた思想で知られる。'
     }
   };
 
@@ -11201,6 +11208,34 @@
           '<p><strong>アラン・ムーアが原作を書いた『Vフォー・ヴェンデッタ』で、主人公Vはガイ・フォークスをかたどった仮面を着ける。その仮面は物語を出て、現実の抗議運動にも現れた。</strong></p>' +
           '<p>ムーアと作画家デヴィッド・ロイドが生んだ物語の舞台は、近未来の英国だ。全体主義的な国家に抗うアナキストVの装いに、1605年の火薬陰謀事件で火薬管理を任された兵士の顔が重ねられた。</p>' +
           '<p>この意外な借景は、2005年の映画化を経てさらに広がる。ロンドン博物館によれば、仮面は占拠運動やハクティビスト集団アノニマスの抗議で使われ、21世紀の抵抗の象徴として定着した。火薬陰謀事件の人物が、コミックの仮面を通じて現代の政治表現に戻ってきたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fyodor-dostoevsky--ayn-rand',
+      createdAt: '2026-12-20T04:47:04.182Z',
+      updatedAt: '2026-12-20T04:47:04.182Z',
+      a: W.dost,
+      b: W.gAynRand,
+      context: {
+        routeName: '愛読の系譜',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ランドの読書',
+        score: [4, 3, 4, 4],
+        headline: 'ランドが読み継いだ\nドストエフスキー',
+        slug: 'fyodor-dostoevsky--ayn-rand',
+        relation: 'ドストエフスキー ── ランドの読書 ── アイン・ランド',
+        leftStation: 'ドストエフスキー',
+        rightStation: 'アイン・ランド',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>アイン・ランドは学生時代、ドストエフスキーらの作品を読み、その後も長く愛読した。</strong></p>' +
+          '<p>ロシア語を読めたランドは、大学でアリストテレスやプラトンに出会ったのち、ドストエフスキー、ヴィクトル・ユーゴー、エドモン・ロスタン、フリードリヒ・シラーらの作品も読んだ。二人を結ぶのは、名を並べるだけの評価ではなく、ランド自身が続けた読書である。</p>' +
+          '<p>ランドはのちに『ロマン主義宣言』で、ドストエフスキーをロマン主義作家の例として論じた。若い読者として親しんだ作家を、後年は芸術論のなかで位置づけ直したのである。生涯を通じた読書と批評が、このつながりを具体的にしている。</p>'
       }
     }
   ];
