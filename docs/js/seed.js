@@ -2107,6 +2107,13 @@
       credit: '作者 京狩野家第9代 狩野永岳 (Kanō Eigaku (1790～1867))／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ii_Naosuke.jpg',
       summary: '江戸時代末期の幕府大老、彦根藩主。桜田門外の変で暗殺された。'
+    },
+    gSamuelLJackson: {
+      title: 'サミュエル・L・ジャクソン', type: '人物', year: '1948', creator: '俳優（1948–）',
+      slug: 'samuel-l-jackson', order: 303, image: 'img/works/samuel-l-jackson.jpg',
+      credit: '作者 Philip Romano／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg',
+      summary: 'アメリカの俳優。タランティーノ監督作を含む多くの映画に出演している。'
     }
   };
 
@@ -12397,6 +12404,34 @@
           '<p><strong>鎌倉の上行寺には、井伊直弼を襲った水戸浪士の一人、広木松之介の墓がある。墓所が、鎌倉と桜田門外の変をつないでいる。</strong></p>' +
           '<p>広木は、1860年の桜田門外の変で大老・井伊直弼を襲撃した水戸藩士の一人として記録される。鎌倉の記事は、上行寺にその墓があると記している。</p>' +
           '<p>寺の紹介では、広木は鎌倉へ逃れて上行寺にかくまわれたと伝わる。事件の舞台から離れた鎌倉に墓が残ることで、直弼の暗殺は江戸の路上だけで完結せず、襲撃者のその後を伝える土地にも結びつく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-quentin-tarantino--samuel-l-jackson',
+      createdAt: '2026-12-20T21:58:46.252Z',
+      updatedAt: '2026-12-20T21:58:46.252Z',
+      a: W.gQuentinTarantino,
+      b: W.gSamuelLJackson,
+      context: {
+        routeName: 'ベルリンの銀熊',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ジャッキー・ブラウン』',
+        score: [3, 4, 4, 4],
+        headline: '誕生日にたどる\n銀熊の共演',
+        slug: 'quentin-tarantino--samuel-l-jackson',
+        relation: 'クエンティン・タランティーノ ── 『ジャッキー・ブラウン』 ── サミュエル・L・ジャクソン',
+        leftStation: 'タランティーノ',
+        rightStation: 'ジャクソン',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>1948年12月21日生まれのサミュエル・L・ジャクソンは、クエンティン・タランティーノ監督作『ジャッキー・ブラウン』で主演し、1998年のベルリン国際映画祭で男優賞の銀熊賞を受けた。</strong></p>' +
+          '<p>映画はエルモア・レナードの小説『ラム・パンチ』をもとに、タランティーノが脚本と監督を担い、1997年に公開された。ベルリン国際映画祭の公式記録は、1998年のコンペティション作品として監督と出演者を記し、ジャクソンに最優秀男優賞を授与したと記録する。</p>' +
+          '<p>ジャクソンは武器商人オーデル・ロビーを演じた。ゴールデングローブ賞の記録でも、作品とタランティーノの監督・脚本、ジャクソンの出演が確認でき、ジャクソンは1998年のミュージカル／コメディ部門主演男優賞にノミネートされている。誕生日から作品へ、作品から賞へとたどると、二人の協働が国際映画祭の記録に刻まれている。</p>'
       }
     }
   ];

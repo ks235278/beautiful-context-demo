@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/quentin-tarantino--samuel-l-jackson/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--ii-naosuke/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawas-dreams--ishiro-honda/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--the-sinking-of-the-titanic/</loc><lastmod>2026-12-21</lastmod></url>
@@ -146,7 +147,7 @@
   <url><loc>https://beautifulcontext.com/c/look-back--sharon-tate/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--takeda-tetsuya/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romain-rolland--victor-hugo/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--quentin-tarantino/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--quentin-tarantino/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/downfall--wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--titanic-1997/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--hosono-masabumi/</loc><lastmod>2026-12-21</lastmod></url>
@@ -376,6 +377,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/quentin-tarantino/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/samuel-l-jackson/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ii-naosuke/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-kurosawas-dreams/</loc><lastmod>2026-12-21</lastmod></url>
@@ -568,7 +571,6 @@
   <url><loc>https://beautifulcontext.com/w/sharon-tate/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/romain-rolland/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujimoto-tatsuki/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/quentin-tarantino/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/downfall/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/titanic-1997/</loc><lastmod>2026-12-17</lastmod></url>
@@ -685,9 +687,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

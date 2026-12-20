@@ -9504,5 +9504,31 @@ window.BC_SOURCES = {
    "url": "https://www.library.metro.tokyo.lg.jp/bunkaweek/2021/chapter1/",
    "primary": true
   }
+ ],
+ "quentin-tarantino--samuel-l-jackson": [
+  {
+   "title": "Awards",
+   "site": "ベルリン国際映画祭",
+   "url": "https://www.berlinale.de/en/archive/awards-juries/awards.html/y=1998/o=desc/p=1/rp=40",
+   "primary": true
+  },
+  {
+   "title": "Jackie Brown",
+   "site": "ベルリン国際映画祭",
+   "url": "https://www.berlinale.de/en/1998/programme/19980303.html",
+   "primary": true
+  },
+  {
+   "title": "Jackie Brown",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/film/jackie-brown/",
+   "primary": true
+  },
+  {
+   "title": "サミュエル・L・ジャクソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9F%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BBL%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+   "primary": false
+  }
  ]
 };
