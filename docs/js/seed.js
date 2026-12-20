@@ -2128,6 +2128,13 @@
       credit: '作者 Ihei Kimura／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Tanizaki_Jun%27ichir%C5%8D_-_Atami_-_1950_-_Kimura_Ihei.png',
       summary: '東京生まれの小説家。『刺青』『痴人の愛』『細雪』などを残し、関東大震災後は関西に移った。'
+    },
+    gSwanLake: {
+      title: '『白鳥の湖』', type: '音楽', year: '1877', creator: 'ピョートル・チャイコフスキー',
+      slug: 'swan-lake', order: 306, image: 'img/works/swan-lake.jpg',
+      credit: '作者 KCBalletMedia／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Devon_Carney_and_Marie_Christine_Mouis_-_Swan_Lake_(26388722480).jpg',
+      summary: 'チャイコフスキーが作曲したバレエ音楽、およびその音楽を用いたバレエ作品。1877年にモスクワのボリショイ劇場で初演された。'
     }
   };
 
@@ -12502,6 +12509,34 @@
           '<p><strong>1986年、ロンドンでのインタビューで、カズオ・イシグロは谷崎潤一郎を日本側から受けた影響の一人に挙げた。</strong></p>' +
           '<p>取材は南ロンドンのイシグロの自宅で行われた。日本文学の影響を尋ねられた彼は、谷崎、川端康成、井伏鱒二、そして少し夏目漱石の名を挙げている。</p>' +
           '<p>ただし、イシグロがより強く影響を受けたのは日本映画だとも続けた。戦後の日本を舞台にした小津安二郎や成瀬巳喜男の映画には、彼自身が覚えている日本の映像があったという。1886年に東京で生まれた谷崎の名は、海を越えて育った作家が語る「日本」の一端に、控えめに置かれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lohengrin--swan-lake',
+      createdAt: '2026-12-20T23:13:33.357Z',
+      updatedAt: '2026-12-20T23:13:33.357Z',
+      a: W.gLohengrin,
+      b: W.gSwanLake,
+      context: {
+        routeName: '白鳥の影響',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '白鳥の主題と旋律',
+        score: [4, 3, 4, 4],
+        headline: '白鳥を運ぶ旋律\nバレエに響く',
+        slug: 'lohengrin--swan-lake',
+        relation: '『ローエングリン』 ── 白鳥の主題と旋律 ── 『白鳥の湖』',
+        leftStation: 'ローエングリン',
+        rightStation: '白鳥の湖',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>『白鳥の湖』には、ワーグナーの『ローエングリン』から白鳥の象徴と旋律の類似が受け継がれた可能性が指摘されている。</strong></p>' +
+          '<p>チャイコフスキーは1875年にバレエ音楽の作曲を依頼され、1877年にボリショイ劇場で初演された。物語の直接の起源は一つに定まらず、民話など複数の源が挙げられているため、ここで確かめられるのは筋書きの借用ではなく、音楽と白鳥のイメージをめぐる指摘である。</p>' +
+          '<p>オーストラリア・バレエ団の解説は、批評家がチャイコフスキーの白鳥の主題と『ローエングリン』の旋律に類似を認めたと記す。『ローエングリン』では白鳥が騎士を運び、『白鳥の湖』では白鳥が作品の中心的な象徴となる。共通の白鳥は残り、オペラの騎士の物語は、バレエの音楽と舞台の物語へと姿を変えた。</p>'
       }
     }
   ];

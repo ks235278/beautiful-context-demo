@@ -9576,5 +9576,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BA%E3%82%AA%E3%83%BB%E3%82%A4%E3%82%B7%E3%82%B0%E3%83%AD",
    "primary": false
   }
+ ],
+ "lohengrin--swan-lake": [
+  {
+   "title": "Making Music: Tchaikovsky and Swan Lake",
+   "site": "The Australian Ballet",
+   "url": "https://australianballet.com.au/blog/making-music-tchaikovsky-and-swan-lake",
+   "primary": true
+  },
+  {
+   "title": "白鳥の湖",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%B3%A5%E3%81%AE%E6%B9%96",
+   "primary": false
+  },
+  {
+   "title": "ローエングリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Swan Lake: the story behind Tchaikovsky's great ballet score",
+   "site": "Classical Music",
+   "url": "https://www.classical-music.com/articles/guide-swan-lake",
+   "primary": false
+  }
  ]
 };
