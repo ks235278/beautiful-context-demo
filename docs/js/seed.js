@@ -1884,6 +1884,13 @@
       credit: '作者 Los Angeles Daily News／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Ford_1946.jpg',
       summary: 'アメリカの映画監督。西部劇をはじめ、アメリカ社会や家族を描く作品を数多く手がけた。'
+    },
+    gGuyFawkes: {
+      title: 'ガイ・フォークス', type: '人物', year: '1570', creator: '兵士（1570–1606）',
+      slug: 'guy-fawkes', order: 270, image: 'img/works/guy-fawkes.jpg',
+      credit: '作者 George Cruikshank／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Guy_Fawkes_by_Cruikshank.jpg',
+      summary: '1605年の火薬陰謀事件に加わり、議会地下に運び込まれた火薬の管理を任されたイングランドの兵士。後世には反体制の象徴としても知られる。'
     }
   };
 
@@ -11166,6 +11173,34 @@
           '<p><strong>1939年に刊行された『怒りの葡萄』は、翌年、ジョン・フォード監督によって映画になった。</strong></p>' +
           '<p>スタンフォード大学のスタインベック研究所によれば、映画は1940年1月24日に公開され、脚本はナナリー・ジョンソン、製作はダリル・F・ザナックが担当した。小説の刊行から一年に満たない時期の映画化である。</p>' +
           '<p>英国映画協会は、フォードがこの作品で四度のアカデミー賞監督賞のうち二度目を受けたと記す。西部劇の監督として知られるフォードが、スタインベックの不況期の農民移住を描く小説を、白黒の長編映画へ移した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-alan-moore--guy-fawkes',
+      createdAt: '2026-12-20T04:20:47.231Z',
+      updatedAt: '2026-12-20T04:20:47.231Z',
+      a: W.gAlanMoore,
+      b: W.gGuyFawkes,
+      context: {
+        routeName: '仮面の継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『Vフォー・ヴェンデッタ』',
+        score: [4, 4, 5, 4],
+        headline: '火薬庫の兵士が、\n抗議の仮面になった。',
+        slug: 'alan-moore--guy-fawkes',
+        relation: 'アラン・ムーア ── 『Vフォー・ヴェンデッタ』 ── ガイ・フォークス',
+        leftStation: 'アラン・ムーア',
+        rightStation: 'ガイ・フォークス',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>アラン・ムーアが原作を書いた『Vフォー・ヴェンデッタ』で、主人公Vはガイ・フォークスをかたどった仮面を着ける。その仮面は物語を出て、現実の抗議運動にも現れた。</strong></p>' +
+          '<p>ムーアと作画家デヴィッド・ロイドが生んだ物語の舞台は、近未来の英国だ。全体主義的な国家に抗うアナキストVの装いに、1605年の火薬陰謀事件で火薬管理を任された兵士の顔が重ねられた。</p>' +
+          '<p>この意外な借景は、2005年の映画化を経てさらに広がる。ロンドン博物館によれば、仮面は占拠運動やハクティビスト集団アノニマスの抗議で使われ、21世紀の抵抗の象徴として定着した。火薬陰謀事件の人物が、コミックの仮面を通じて現代の政治表現に戻ってきたのである。</p>'
       }
     }
   ];

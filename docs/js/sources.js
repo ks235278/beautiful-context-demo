@@ -8658,5 +8658,31 @@ window.BC_SOURCES = {
    "url": "https://www.loc.gov/item/2002637908/",
    "primary": true
   }
+ ],
+ "alan-moore--guy-fawkes": [
+  {
+   "title": "アラン・ムーア",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%A0%E3%83%BC%E3%82%A2",
+   "primary": false
+  },
+  {
+   "title": "ガイ・フォークス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "The symbolism of Guy Fawkes",
+   "site": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/symbolism-of-guy-fawkes/",
+   "primary": true
+  },
+  {
+   "title": "V for Vendetta by Alan Moore",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/116614/v-for-vendetta-by-alan-moore/",
+   "primary": true
+  }
  ]
 };
