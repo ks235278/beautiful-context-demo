@@ -8998,5 +8998,37 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Eiji_Tsuburaya_1966.jpg",
    "primary": false
   }
+ ],
+ "apocalypse-now--isao-tomita": [
+  {
+   "title": "Isao Tomita",
+   "site": "Red Bull Music Academy",
+   "url": "https://www.redbullmusicacademy.com/lectures/isao-tomita/?linkId=24261110",
+   "primary": true
+  },
+  {
+   "title": "冨田勲が2枚のアルバムを同時発売! 「ファンタジア」から「みんなの世界」までを取り囲むトミタ・サウンドの壮大な宇宙",
+   "site": "Mikiki by TOWER RECORDS",
+   "url": "https://mikiki.tokyo.jp/articles/-/5600",
+   "primary": false
+  },
+  {
+   "title": "惑星サラウンドバージョン",
+   "site": "日本コロムビア",
+   "url": "https://columbia.jp/~tomita/COAQ-15.html",
+   "primary": true
+  },
+  {
+   "title": "「彼女に字幕をやらせてはどうか？」字幕翻訳者・戸田奈津子の誕生はコッポラ監督の鶴の一声！",
+   "site": "双葉社 THE CHANGE",
+   "url": "https://futabasha-change.com/articles/-/139?page=3",
+   "primary": false
+  },
+  {
+   "title": "プロフィール",
+   "site": "日本コロムビア",
+   "url": "https://columbia.jp/artist-info/tomita/prof.html",
+   "primary": true
+  }
  ]
 };
