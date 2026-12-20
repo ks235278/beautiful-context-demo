@@ -2011,6 +2011,13 @@
       credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Oliver_Stone_by_Gage_Skidmore.jpg',
       summary: 'アメリカの映画監督、脚本家、映画プロデューサー。『プラトーン』『JFK』『ニクソン』などを監督した。'
+    },
+    gRiteOfSpring: {
+      title: '『春の祭典』', type: '音楽', year: '1913', creator: 'イーゴリ・ストラヴィンスキー',
+      slug: 'rite-of-spring', order: 289, image: 'img/works/rite-of-spring.jpg',
+      credit: '『春の祭典』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RiteofSpringDancers.jpg',
+      summary: 'ストラヴィンスキーがバレエ・リュスのために作曲したバレエ音楽。1913年、ニジンスキー振付の舞台としてパリで初演された。'
     }
   };
 
@@ -11853,6 +11860,34 @@
           '<p><strong>1937年12月31日生まれのアンソニー・ホプキンスは、1995年の映画『ニクソン』でリチャード・ニクソンを演じた。監督はオリバー・ストーンである。</strong></p>' +
           '<p>『ニクソン』は、ストーンが監督・製作・脚本に関わり、ホプキンスが主演した作品だ。Kino Lorberの作品紹介は、ホプキンスをニクソン役として記し、アカデミー賞で主演男優賞を含む四部門にノミネートされたことも伝えている。</p>' +
           '<p>この映画の限定公開は1995年12月20日。ホプキンスの誕生日からちょうど58年後、20日目にあたる。日付の近さが、俳優と監督を結ぶ作品の公開日にも重なる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vaslav-nijinsky--rite-of-spring',
+      createdAt: '2026-12-20T13:57:53.821Z',
+      updatedAt: '2026-12-20T13:57:53.821Z',
+      a: W.lNijinsky,
+      b: W.gRiteOfSpring,
+      context: {
+        routeName: '足どりの革新',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1913年の初演',
+        score: [3, 3, 5, 5],
+        headline: '音の拍子に\n身体が逆らう',
+        slug: 'vaslav-nijinsky--rite-of-spring',
+        relation: 'ヴァーツラフ・ニジンスキー ── 1913年の初演 ── 『春の祭典』',
+        leftStation: 'ニジンスキー',
+        rightStation: '春の祭典',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>ニジンスキーは『春の祭典』の初演で、ストラヴィンスキーの音楽に、内股で踏み鳴らす身体をぶつけた。</strong></p>' +
+          '<p>1913年5月、パリのバレエ・リュス公演で初演されたこの作品は、音楽をストラヴィンスキー、振付をニジンスキー、舞台と衣装をニコライ・リョーリフが担った。作曲家と振付師は、複雑なリズムと動きを合わせるのに苦労したという。</p>' +
+          '<p>古典バレエの優雅な線とは異なり、ニジンスキーは脚を内側に向け、頭を曲げ、群れのように足を踏み鳴らす動きを作った。振付の多くは後に失われたが、ミリセント・ホドソンとケネス・アーチャーが資料をつなぎ合わせ、1987年にジョフリー・バレエが再構成版を上演した。音だけでなく、音に押し返す身体までが作品として受け継がれている。</p>'
       }
     }
   ];

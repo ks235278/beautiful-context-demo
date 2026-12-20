@@ -9142,5 +9142,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3",
    "primary": false
   }
+ ],
+ "vaslav-nijinsky--rite-of-spring": [
+  {
+   "title": "春の祭典",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E3%81%AE%E7%A5%AD%E5%85%B8",
+   "primary": false
+  },
+  {
+   "title": "Score for Le Sacre du Printemps, with Nijinsky’s Choreography",
+   "site": "Library of Congress",
+   "url": "https://www.loc.gov/exhibits/ballets-russes/exhibition-items.html",
+   "primary": true
+  },
+  {
+   "title": "1987",
+   "site": "National Endowment for the Arts",
+   "url": "https://www.arts.gov/timeline/1980s/1987",
+   "primary": true
+  }
  ]
 };
