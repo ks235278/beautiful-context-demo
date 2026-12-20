@@ -1863,6 +1863,13 @@
       credit: '作者 pikous／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tower_of_London,_April_2006.jpg',
       summary: 'テムズ川北岸に築かれた中世の要塞。11世紀から王宮や牢獄などとして使われ、1988年に世界遺産に登録された。'
+    },
+    gMatsueTetsuaki: {
+      title: '松江哲明', type: '人物', year: '1977', creator: '映画監督（1977–）',
+      slug: 'matsue-tetsuaki', order: 267, image: 'img/works/matsue-tetsuaki.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Matsue_Tetsuaki_from_%22DDT-_Dramatic_Dream_Team!!%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(33513662441).jpg',
+      summary: 'ドキュメンタリー映画を中心に手がける映画監督。『あんにょんキムチ』『ライブテープ』などを監督した。'
     }
   };
 
@@ -11061,6 +11068,34 @@
           '<p><strong>1900年10月、ロンドン留学中の夏目漱石はロンドン塔を訪れた。その記憶は、帰国後に書いた短編「倫敦塔」の土台となった。</strong></p>' +
           '<p>漱石が塔を見物したのは、ロンドン到着から三日後の10月31日。二年間の留学中、訪問はこの一度だったと、宇都宮共和大学の論考は日記も引いて記している。</p>' +
           '<p>短編「倫敦塔」は1905年1月に発表された。新潮社の紹介によれば、漱石は留学中に訪れた塔に魅せられ、二十世紀のロンドンから離れて、英国の過去を描く幻想へ移っていく。テムズ河畔の実在の要塞が、海を渡った日本人作家の文学の入口にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kono-sekai-no-katasumi-ni--matsue-tetsuaki',
+      createdAt: '2026-12-20T02:40:13.361Z',
+      updatedAt: '2026-12-20T02:40:13.361Z',
+      a: W.konosekai,
+      b: W.gMatsueTetsuaki,
+      context: {
+        routeName: '映画評の視点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '松江哲明の作品評',
+        score: [3, 4, 4, 5],
+        headline: '片隅の日常から、\n戦争を身近に描く。',
+        slug: 'kono-sekai-no-katasumi-ni--matsue-tetsuaki',
+        relation: '『この世界の片隅に』 ── 松江哲明の作品評 ── 松江哲明',
+        leftStation: 'この世界の片隅に',
+        rightStation: '松江哲明',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>映画監督の松江哲明は、映画『この世界の片隅に』を、戦争をいまの現実と地続きに想像できる作品として論じた。</strong></p>' +
+          '<p>松江は、戦場を俯瞰するのでなく、ひとりの女性の日常を通して戦争が近づく構成に注目する。戦争を直接体験していない世代にも、誰かの目を通すことでリアリティーが生まれるという読みだ。</p>' +
+          '<p>その評は、映画を単に戦争の悲惨さを伝えるものとしてではなく、暮らしの手触りから歴史を感じる作品として捉えている。公式サイトの応援コメントでも、松江は本作の緻密な調査と、現実とファンタジーを同時に描く表現に触れている。</p>'
       }
     }
   ];

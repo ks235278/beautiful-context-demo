@@ -8598,5 +8598,25 @@ window.BC_SOURCES = {
    "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-story-of-the-tower-of-london/",
    "primary": true
   }
+ ],
+ "kono-sekai-no-katasumi-ni--matsue-tetsuaki": [
+  {
+   "title": "松江哲明の『この世界の片隅に』評：いま生きている現実と地続きで戦争をイメージできる傑作",
+   "site": "Real Sound",
+   "url": "https://realsound.jp/movie/2016/11/post-3209.html",
+   "primary": false
+  },
+  {
+   "title": "応援コメント｜この世界の片隅に",
+   "site": "『この世界の片隅に』映画公式サイト",
+   "url": "https://konosekai.jp/comment/",
+   "primary": true
+  },
+  {
+   "title": "松江 哲明 | 武蔵野美術大学 美術館・図書館 イメージライブラリー所蔵 映像作品データベース",
+   "site": "武蔵野美術大学 美術館・図書館",
+   "url": "https://img-lib.musabi.ac.jp/search/person/detail/30108",
+   "primary": true
+  }
  ]
 };
