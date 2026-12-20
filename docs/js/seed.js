@@ -1910,6 +1910,13 @@
       title: 'キャサリン・ジャクソン', type: '人物', year: '1930', creator: '音楽家・主婦（1930–）',
       slug: 'katherine-jackson', order: 273, image: '',
       summary: 'マイケル・ジャクソンらの母。子どもたちにフォークソングを教え、家庭の音楽的な環境を支えた。'
+    },
+    gEisakuSato: {
+      title: '佐藤栄作', type: '人物', year: '1901', creator: '政治家（1901–1975）',
+      slug: 'eisaku-sato', order: 274, image: 'img/works/eisaku-sato.jpg',
+      credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Eisaku_Sato_19641109.jpg',
+      summary: '日本の政治家。第61・62・63代内閣総理大臣を務めた。'
     }
   };
 
@@ -11304,6 +11311,34 @@
           '<p><strong>マイケル・ジャクソンの声が世界へ届く前、母キャサリンは家で子どもたちにフォークソングを教えていた。</strong></p>' +
           '<p>ロサンゼルス・タイムズの追悼記事によれば、キャサリンは百貨店で働きながら子どもたちに歌を教え、父ジョセフはギターを弾き、息子たちを指導した。家には歌と楽器の音があり、幼いマイケルは兄弟とともに音楽に触れて育った。</p>' +
           '<p>やがてマイケルはジャクソン5の前に立ち、「I Want You Back」などのヒットを歌う。舞台のきらめきからさかのぼると、母が教えた歌がある。二人を結ぶのは、スターの誕生譚というより、声を覚えるための家庭の時間だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--eisaku-sato',
+      createdAt: '2026-12-20T06:01:09.467Z',
+      updatedAt: '2026-12-20T06:01:09.467Z',
+      a: W.zhou,
+      b: W.gEisakuSato,
+      context: {
+        routeName: '海を越えた親書',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '周恩来への親書',
+        score: [4, 3, 4, 3],
+        headline: '香港を経た親書が、\n北京への道を探った。',
+        slug: 'zhou-enlai--eisaku-sato',
+        relation: '周恩来 ── 周恩来への親書 ── 佐藤栄作',
+        leftStation: '周恩来',
+        rightStation: '佐藤栄作',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>1971年、佐藤栄作は密使を香港に送り、周恩来への親書と北京訪問の希望を託した。</strong></p>' +
+          '<p>佐藤政権下の日本は、中華人民共和国との国交正常化を探りながら、台湾との関係も抱えていた。佐藤の親書は、外交関係のない北京へ向けた水面下の接触だった。</p>' +
+          '<p>だが周恩来は、国連の中国代表権をめぐる決議に反対した佐藤政権への不信を示していた。親書を介した接触は、直ちに首脳会談や国交正常化へ結びつかなかった。翌年、田中角栄首相が北京を訪れ、周恩来と交渉して共同声明に至る。その前史には、香港経由で届こうとした佐藤の働きかけがある。</p>'
       }
     }
   ];

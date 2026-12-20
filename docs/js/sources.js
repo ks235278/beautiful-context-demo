@@ -8762,5 +8762,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Katherine_Jackson,_MJ,_others,_New_York_Amsterdam_News_1977_12_03_pg40_(cropped).jpg",
    "primary": false
   }
+ ],
+ "zhou-enlai--eisaku-sato": [
+  {
+   "title": "周恩来",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5",
+   "primary": false
+  },
+  {
+   "title": "佐藤栄作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%A0%84%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "佐藤栄作最後の密使――日中交渉秘史",
+   "site": "吉田書店",
+   "url": "https://www.yoshidashoten.com/pg3511081.html",
+   "primary": true
+  },
+  {
+   "title": "外交青書 1973年版 第2章",
+   "site": "外務省",
+   "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1973/s48-2-1-1-2.htm",
+   "primary": true
+  }
  ]
 };
