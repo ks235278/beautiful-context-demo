@@ -1964,6 +1964,13 @@
       title: 'ガストン・ルルー', type: '人物', year: '1868', creator: '小説家（1868–1927）',
       slug: 'gaston-leroux', order: 281, image: '',
       summary: 'フランスの小説家。『オペラ座の怪人』など、謎と冒険を描く作品を残した。'
+    },
+    gMiyazakiToten: {
+      title: '宮崎滔天', type: '人物', year: '1871', creator: '社会運動家（1871–1922）',
+      slug: 'miyazaki-toten', order: 282, image: 'img/works/miyazaki-toten.jpg',
+      credit: '宮崎滔天の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Miyazaki_Toten.jpg',
+      summary: '熊本出身の社会運動家。中国革命に関わり、孫文の革命運動を支援した。'
     }
   };
 
@@ -11582,6 +11589,34 @@
           '<p><strong>ガストン・ルルーが書いた小説『オペラ座の怪人』は、アンドルー・ロイド・ウェバーのミュージカルへ姿を変え、舞台に音を与えた。</strong></p>' +
           '<p>小説は1909年から1910年にかけて新聞連載され、パリ・オペラ座の地下に潜む怪人の物語を広く知らしめた。舞台版の公式年譜によれば、ロイド・ウェバーは1985年初めに英訳本を手にし、キャメロン・マッキントッシュと自分たちの舞台化を決めた。</p>' +
           '<p>ルルーの小説が置いたのは、オペラ座の暗がりと、音楽に取りつかれた人物の気配である。そこへロイド・ウェバーの旋律が重なり、隠れた物語は歌とオーケストラの響きを得た。作者とミュージカルを結ぶのは、原作という確かな一本の道だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sun-yat-sen--miyazaki-toten',
+      createdAt: '2026-12-20T10:11:57.810Z',
+      updatedAt: '2026-12-20T10:11:57.810Z',
+      a: W.gSunYatSen,
+      b: W.gMiyazakiToten,
+      context: {
+        routeName: '海を渡る革命',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『三十三年の夢』',
+        score: [4, 4, 5, 4],
+        headline: '日本の自伝が、\n孫文を中国へ伝えた。',
+        slug: 'sun-yat-sen--miyazaki-toten',
+        relation: '孫文 ── 『三十三年の夢』 ── 宮崎滔天',
+        leftStation: '孫文',
+        rightStation: '宮崎滔天',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1897年、東京で出会った宮崎滔天は、孫文の革命運動を支え、その半生を記した自伝を中国へ渡る言葉にした。</strong></p>' +
+          '<p>滔天は1902年、東京で『三十三年の夢』を刊行した。中国革命に身を投じた自らの歩みをつづるこの本は、翌1903年、章士釗によって中国語の『孫逸仙』として抄訳された。題名は孫文の名を掲げ、本文には滔天が見た革命家の姿が運ばれた。</p>' +
+          '<p>台湾の国立国父紀念館が掲載する研究概要は、この訳録が中国革命家のあいだに孫文の革命家像を形づくるうえで影響したとする。日本での出会いから始まった支援は、滔天の自伝を経て、中国で孫文を紹介する本へつながった。</p>'
       }
     }
   ];

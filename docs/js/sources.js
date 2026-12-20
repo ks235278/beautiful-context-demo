@@ -8946,5 +8946,25 @@ window.BC_SOURCES = {
    "url": "https://www.concordtheatricals.com/p/44825/the-phantom-of-the-opera-lloyd-webber?qid=6d3a21e7f02a1c7a5dfe33114c581e37",
    "primary": true
   }
+ ],
+ "sun-yat-sen--miyazaki-toten": [
+  {
+   "title": "宮崎滔天｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/339",
+   "primary": true
+  },
+  {
+   "title": "宮崎滔天與廿世紀初期中國的「革命想像」：以章士釗「譯錄」的《孫逸仙》為中心",
+   "site": "中山學術資料庫（國立國父紀念館）",
+   "url": "https://sunology.yatsen.gov.tw/detail/4becd779e56525103e0a93400cd2b3af/?seq=5",
+   "primary": true
+  },
+  {
+   "title": "宮崎兄弟資料館だより",
+   "site": "荒尾市",
+   "url": "https://www.city.arao.lg.jp/pdf/dlPq%3D22515_filelib_e4a19deffa8d0394a029fd34de1ad335.pdf#page=1",
+   "primary": true
+  }
  ]
 };
