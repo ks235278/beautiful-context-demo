@@ -1898,6 +1898,13 @@
       credit: '作者 Photo portrait credited to "Talbot" (though not on original ／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg',
       summary: 'ロシア生まれの作家・思想家。『水源』『肩をすくめるアトラス』などの小説と、客観主義と名づけた思想で知られる。'
+    },
+    gKiyomizuDera: {
+      title: '清水寺', type: '場所', year: '778', creator: '賢心（後に延鎮と改名）',
+      slug: 'kiyomizu-dera', order: 272, image: 'img/works/kiyomizu-dera.jpg',
+      credit: '作者 Martin Falbisoner／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg',
+      summary: '京都市東山区にある仏教寺院。境内の成就院は、幕末に月照が住職を務めた塔頭である。'
     }
   };
 
@@ -11236,6 +11243,34 @@
           '<p><strong>アイン・ランドは学生時代、ドストエフスキーらの作品を読み、その後も長く愛読した。</strong></p>' +
           '<p>ロシア語を読めたランドは、大学でアリストテレスやプラトンに出会ったのち、ドストエフスキー、ヴィクトル・ユーゴー、エドモン・ロスタン、フリードリヒ・シラーらの作品も読んだ。二人を結ぶのは、名を並べるだけの評価ではなく、ランド自身が続けた読書である。</p>' +
           '<p>ランドはのちに『ロマン主義宣言』で、ドストエフスキーをロマン主義作家の例として論じた。若い読者として親しんだ作家を、後年は芸術論のなかで位置づけ直したのである。生涯を通じた読書と批評が、このつながりを具体的にしている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-gessho--kiyomizu-dera',
+      createdAt: '2026-12-20T05:11:06.830Z',
+      updatedAt: '2026-12-20T05:11:06.830Z',
+      a: W.gGessho,
+      b: W.gKiyomizuDera,
+      context: {
+        routeName: '成就院の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '清水寺成就院',
+        score: [2, 4, 3, 5],
+        headline: '住職の名は、\n寺の歴史に残る。',
+        slug: 'gessho--kiyomizu-dera',
+        relation: '月照 ── 清水寺成就院 ── 清水寺',
+        leftStation: '月照',
+        rightStation: '清水寺',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>月照は清水寺成就院の住職を務めた僧であり、その関わりは寺の境内に今も遺跡碑として記されている。</strong></p>' +
+          '<p>京都市東山区の清水寺は、境内に成就院を擁する。寺の公式解説によれば、月照は成就院の第二十四代住職で、一時は清水寺の執行職も兼ね、財政改革にも尽力した。</p>' +
+          '<p>1858年12月20日（安政5年11月16日）、月照は西郷隆盛と錦江湾に入水し、月照は亡くなった。清水寺では新暦の11月16日に、月照と弟の信海を追善する「落葉忌」を営む。幕末の出来事の日付は、京都の寺で毎年の法要として刻まれている。</p>'
       }
     }
   ];

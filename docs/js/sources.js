@@ -8704,5 +8704,37 @@ window.BC_SOURCES = {
    "url": "https://aynrand.org/timeline/",
    "primary": true
   }
+ ],
+ "gessho--kiyomizu-dera": [
+  {
+   "title": "成就院 維新の足跡",
+   "site": "音羽山 清水寺",
+   "url": "https://www.kiyomizudera.or.jp/read/%E6%88%90%E5%B0%B1%E9%99%A2-%E7%B6%AD%E6%96%B0%E3%81%AE%E8%B6%B3%E8%B7%A1",
+   "primary": true
+  },
+  {
+   "title": "行事",
+   "site": "音羽山 清水寺",
+   "url": "https://www.kiyomizudera.or.jp/event/",
+   "primary": true
+  },
+  {
+   "title": "HI046 月照・信海両上人遺蹟",
+   "site": "京都市",
+   "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/hi046.html",
+   "primary": true
+  },
+  {
+   "title": "月照",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E7%85%A7",
+   "primary": false
+  },
+  {
+   "title": "歴史",
+   "site": "音羽山 清水寺",
+   "url": "https://www.kiyomizudera.or.jp/history/",
+   "primary": true
+  }
  ]
 };
