@@ -8618,5 +8618,25 @@ window.BC_SOURCES = {
    "url": "https://img-lib.musabi.ac.jp/search/person/detail/30108",
    "primary": true
   }
+ ],
+ "yoshida-shoin--ekoin": [
+  {
+   "title": "回向院（小塚原回向院）",
+   "site": "ゆいの森あらかわ（荒川区立図書館）",
+   "url": "https://www.yuinomori.city.arakawa.tokyo.jp/info?pid=1381",
+   "primary": true
+  },
+  {
+   "title": "吉田松陰の最初の墓",
+   "site": "山口県観光／旅行サイト「おいでませ山口へ」",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_17351.html",
+   "primary": true
+  },
+  {
+   "title": "回向院",
+   "site": "新纂浄土宗大辞典",
+   "url": "https://jodoshuzensho.jp/daijiten/index.php/%E5%9B%9E%E5%90%91%E9%99%A2",
+   "primary": true
+  }
  ]
 };

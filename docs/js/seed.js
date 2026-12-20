@@ -1870,6 +1870,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Matsue_Tetsuaki_from_%22DDT-_Dramatic_Dream_Team!!%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(33513662441).jpg',
       summary: 'ドキュメンタリー映画を中心に手がける映画監督。『あんにょんキムチ』『ライブテープ』などを監督した。'
+    },
+    gEkoin: {
+      title: '回向院', type: '場所', year: '1667', creator: '浄土宗 豊国山 回向院',
+      slug: 'ekoin', order: 268, image: 'img/works/ekoin.jpg',
+      credit: '作者 Utagawa Hiroshige／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:100_views_edo_005.jpg',
+      summary: '東京都墨田区両国にある浄土宗の寺院。明暦の大火の犠牲者を弔う万人塚を起源とする。'
     }
   };
 
@@ -11096,6 +11103,34 @@
           '<p><strong>映画監督の松江哲明は、映画『この世界の片隅に』を、戦争をいまの現実と地続きに想像できる作品として論じた。</strong></p>' +
           '<p>松江は、戦場を俯瞰するのでなく、ひとりの女性の日常を通して戦争が近づく構成に注目する。戦争を直接体験していない世代にも、誰かの目を通すことでリアリティーが生まれるという読みだ。</p>' +
           '<p>その評は、映画を単に戦争の悲惨さを伝えるものとしてではなく、暮らしの手触りから歴史を感じる作品として捉えている。公式サイトの応援コメントでも、松江は本作の緻密な調査と、現実とファンタジーを同時に描く表現に触れている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yoshida-shoin--ekoin',
+      createdAt: '2026-12-20T03:05:30.155Z',
+      updatedAt: '2026-12-20T03:05:30.155Z',
+      a: W.gYoshidaShoin,
+      b: W.gEkoin,
+      context: {
+        routeName: '最初の墓石',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '小塚原回向院',
+        score: [4, 4, 3, 3],
+        headline: '松陰の墓石は、\n両国の寺の別院へ。',
+        slug: 'yoshida-shoin--ekoin',
+        relation: '吉田松陰 ── 小塚原回向院 ── 回向院',
+        leftStation: '吉田松陰',
+        rightStation: '回向院',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>吉田松陰が最初に葬られたのは、両国ではなく、かつて本所回向院の別院だった小塚原回向院である。</strong></p>' +
+          '<p>現在の両国回向院は墨田区にある。小塚原回向院は荒川区南千住にあり、寛文七年（一六六七）、本所回向院が刑場の地に別院を設けたことに始まる。寺名が同じなのは、歴史の上でも親寺と別院だったからだ。</p>' +
+          '<p>吉田松陰は安政の大獄で刑死した後、小塚原回向院に葬られた。遺骸はのちに世田谷へ改葬されたが、松陰の墓碑は今も小塚原回向院に残る。地図で「回向院」を探すと両国へ着く。その名の先には、松陰の最初の墓所につながる南千住の別院もある。</p>'
       }
     }
   ];
