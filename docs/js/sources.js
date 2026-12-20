@@ -9162,5 +9162,31 @@ window.BC_SOURCES = {
    "url": "https://www.arts.gov/timeline/1980s/1987",
    "primary": true
   }
+ ],
+ "king-lear--akira-kurosawa": [
+  {
+   "title": "リア王",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E7%8E%8B",
+   "primary": false
+  },
+  {
+   "title": "黒澤明",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E6%BE%A4%E6%98%8E",
+   "primary": false
+  },
+  {
+   "title": "Kurosawa vs Shakespeare",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/features/kurosawa-vs-shakespeare",
+   "primary": true
+  },
+  {
+   "title": "Ran",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/754-ran",
+   "primary": true
+  }
  ]
 };

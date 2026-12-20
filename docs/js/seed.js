@@ -2018,6 +2018,13 @@
       credit: '『春の祭典』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:RiteofSpringDancers.jpg',
       summary: 'ストラヴィンスキーがバレエ・リュスのために作曲したバレエ音楽。1913年、ニジンスキー振付の舞台としてパリで初演された。'
+    },
+    gAkiraKurosawa: {
+      title: '黒澤明', type: '人物', year: '1910', creator: '映画監督（1910–1998）',
+      slug: 'akira-kurosawa', order: 290, image: 'img/works/akira-kurosawa.jpg',
+      credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1960-December-Special-1.jpg',
+      summary: '日本の映画監督。『羅生門』『七人の侍』『乱』などを監督した。'
     }
   };
 
@@ -11888,6 +11895,34 @@
           '<p><strong>ニジンスキーは『春の祭典』の初演で、ストラヴィンスキーの音楽に、内股で踏み鳴らす身体をぶつけた。</strong></p>' +
           '<p>1913年5月、パリのバレエ・リュス公演で初演されたこの作品は、音楽をストラヴィンスキー、振付をニジンスキー、舞台と衣装をニコライ・リョーリフが担った。作曲家と振付師は、複雑なリズムと動きを合わせるのに苦労したという。</p>' +
           '<p>古典バレエの優雅な線とは異なり、ニジンスキーは脚を内側に向け、頭を曲げ、群れのように足を踏み鳴らす動きを作った。振付の多くは後に失われたが、ミリセント・ホドソンとケネス・アーチャーが資料をつなぎ合わせ、1987年にジョフリー・バレエが再構成版を上演した。音だけでなく、音に押し返す身体までが作品として受け継がれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-king-lear--akira-kurosawa',
+      createdAt: '2026-12-20T14:23:10.476Z',
+      updatedAt: '2026-12-20T14:23:10.476Z',
+      a: W.lLear,
+      b: W.gAkiraKurosawa,
+      context: {
+        routeName: '海を渡る悲劇',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『乱』',
+        score: [4, 4, 5, 4],
+        headline: 'リア王、海を渡り\n戦国の日本へ',
+        slug: 'king-lear--akira-kurosawa',
+        relation: 'シェイクスピア『リア王』 ── 『乱』 ── 黒澤明',
+        leftStation: 'リア王',
+        rightStation: '黒澤明',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>1985年、黒澤明はシェイクスピアの『リア王』を、戦国時代の日本を舞台にした映画『乱』へ移し替えた。</strong></p>' +
+          '<p>英国の老王をめぐる悲劇は、海を越え、毛利元就の三本の矢の教えとも結びつく。黒澤は三人の娘を三人の息子に置き換え、分国をめぐる父と子の物語を、台詞より映像で描いた。</p>' +
+          '<p>構想はすぐ映画になったわけではない。『乱』の脚本初稿は1976年に完成していたが、資金調達が難航し、実現まで時間を要した。英語の戯曲が日本の戦国絵巻へ姿を変えるまで、企画は長く机上に留まっていたのである。</p>'
       }
     }
   ];
