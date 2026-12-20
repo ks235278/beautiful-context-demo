@@ -1849,6 +1849,13 @@
       credit: '吉田松陰の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshida_Shoin2.jpg',
       summary: '長州藩士・思想家。萩で松下村塾を主宰し、幕末から明治にかけて活躍する人々を育てた。'
+    },
+    gRosannaArquette: {
+      title: 'ロザンナ・アークエット', type: '人物', year: '1959', creator: '俳優（1959–）',
+      slug: 'rosanna-arquette', order: 265, image: 'img/works/rosanna-arquette.jpg',
+      credit: '作者 Bryan Berlin／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rosanna_Arquette_Blue_Moon-23.jpg',
+      summary: '米国の俳優、映画監督、活動家。映画やテレビに出演し、ドキュメンタリーの監督・制作も手がける。'
     }
   };
 
@@ -10991,6 +10998,34 @@
           '<p><strong>坂本龍馬と吉田松陰は、ともに佐久間象山の門下で学んだ。二人を結ぶのは、幕末の知識人・象山が開いた私塾である。</strong></p>' +
           '<p>龍馬は1853年12月、象山の私塾に入門し、砲術・漢学・蘭学などを学んだ。松陰は1851年に江戸で象山らに入門し、象山塾で砲術と蘭学を学んでいる。松陰の密航事件に象山が関係したとして投獄され、龍馬の師事期間は短かったとされる。</p>' +
           '<p>1857年11月5日、松陰は杉家の敷地内に塾舎を設け、松下村塾を開いた。象山塾で学んだ二人は、同じ師のもとを経て、それぞれ別の場で幕末の人材や議論に関わっていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-peter-gabriel--rosanna-arquette',
+      createdAt: '2026-12-20T01:24:35.998Z',
+      updatedAt: '2026-12-20T01:24:35.998Z',
+      a: W.gabriel,
+      b: W.gRosannaArquette,
+      context: {
+        routeName: '別れの余韻',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'アルバム『Us』',
+        score: [4, 4, 5, 5],
+        headline: '恋の終わりが、\n音の奥で続いていた。',
+        slug: 'peter-gabriel--rosanna-arquette',
+        relation: 'ピーター・ガブリエル ── アルバム『Us』 ── ロザンナ・アークエット',
+        leftStation: 'ガブリエル',
+        rightStation: 'アークエット',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>ピーター・ガブリエルは、ロザンナ・アークエットとの関係が終わったあと、その別れを含む人間関係の揺れを1992年のアルバム『Us』に刻んだ。</strong></p>' +
+          '<p>1992年の『Billboard』は、ガブリエルがこのアルバムを「主に人間関係について」と語ったことを伝えている。離婚と別の関係の破局を経て、自分の内側を探り直していた時期でもあった。</p>' +
+          '<p>アークエットとの交際は、単なる同時代の話題ではない。ガブリエル自身の言葉と当時の記録が示すのは、個人的な別れが、二人のあいだだけに閉じず、愛や距離を見つめる作品の背景になったことだ。音の中では、ひとつの関係の終わりが、より広い「私たち」の問いへと響いていく。</p>'
       }
     }
   ];

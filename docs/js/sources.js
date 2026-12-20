@@ -8552,5 +8552,25 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/217?c=10",
    "primary": true
   }
+ ],
+ "peter-gabriel--rosanna-arquette": [
+  {
+   "title": "Eros & Enchantment: Gabriel’s ‘US’",
+   "site": "Billboard（World Radio History所収）",
+   "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1992/Billboard-1992-08-22.pdf#page=3",
+   "primary": true
+  },
+  {
+   "title": "US",
+   "site": "Peter Gabriel 公式サイト",
+   "url": "https://petergabriel.com/release/us/",
+   "primary": true
+  },
+  {
+   "title": "ABOUT | Rosanna Arquette",
+   "site": "Rosanna Arquette 公式サイト",
+   "url": "https://www.rosannaarquette.com/about",
+   "primary": true
+  }
  ]
 };
