@@ -1877,6 +1877,13 @@
       credit: '作者 Utagawa Hiroshige／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:100_views_edo_005.jpg',
       summary: '東京都墨田区両国にある浄土宗の寺院。明暦の大火の犠牲者を弔う万人塚を起源とする。'
+    },
+    gJohnFord: {
+      title: 'ジョン・フォード', type: '人物', year: '1894', creator: '映画監督（1894–1973）',
+      slug: 'john-ford', order: 269, image: 'img/works/john-ford.jpg',
+      credit: '作者 Los Angeles Daily News／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Ford_1946.jpg',
+      summary: 'アメリカの映画監督。西部劇をはじめ、アメリカ社会や家族を描く作品を数多く手がけた。'
     }
   };
 
@@ -11131,6 +11138,34 @@
           '<p><strong>吉田松陰が最初に葬られたのは、両国ではなく、かつて本所回向院の別院だった小塚原回向院である。</strong></p>' +
           '<p>現在の両国回向院は墨田区にある。小塚原回向院は荒川区南千住にあり、寛文七年（一六六七）、本所回向院が刑場の地に別院を設けたことに始まる。寺名が同じなのは、歴史の上でも親寺と別院だったからだ。</p>' +
           '<p>吉田松陰は安政の大獄で刑死した後、小塚原回向院に葬られた。遺骸はのちに世田谷へ改葬されたが、松陰の墓碑は今も小塚原回向院に残る。地図で「回向院」を探すと両国へ着く。その名の先には、松陰の最初の墓所につながる南千住の別院もある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-grapes-of-wrath--john-ford',
+      createdAt: '2026-12-20T03:30:02.622Z',
+      updatedAt: '2026-12-20T03:30:02.622Z',
+      a: W.grapes,
+      b: W.gJohnFord,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1940年の映画化',
+        score: [2, 4, 4, 4],
+        headline: '小説の翌年、\nフォードが映画にした。',
+        slug: 'the-grapes-of-wrath--john-ford',
+        relation: 'ジョン・スタインベック『怒りの葡萄』 ── 1940年の映画化 ── ジョン・フォード',
+        leftStation: '怒りの葡萄',
+        rightStation: 'ジョン・フォード',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>1939年に刊行された『怒りの葡萄』は、翌年、ジョン・フォード監督によって映画になった。</strong></p>' +
+          '<p>スタンフォード大学のスタインベック研究所によれば、映画は1940年1月24日に公開され、脚本はナナリー・ジョンソン、製作はダリル・F・ザナックが担当した。小説の刊行から一年に満たない時期の映画化である。</p>' +
+          '<p>英国映画協会は、フォードがこの作品で四度のアカデミー賞監督賞のうち二度目を受けたと記す。西部劇の監督として知られるフォードが、スタインベックの不況期の農民移住を描く小説を、白黒の長編映画へ移した。</p>'
       }
     }
   ];

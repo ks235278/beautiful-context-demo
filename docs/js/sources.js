@@ -8638,5 +8638,25 @@ window.BC_SOURCES = {
    "url": "https://jodoshuzensho.jp/daijiten/index.php/%E5%9B%9E%E5%90%91%E9%99%A2",
    "primary": true
   }
+ ],
+ "the-grapes-of-wrath--john-ford": [
+  {
+   "title": "The Grapes of Wrath: Historical Background",
+   "site": "Stanford University, The Steinbeck Institute",
+   "url": "https://steinbeck.stanford.edu/grapeshistorical",
+   "primary": true
+  },
+  {
+   "title": "The Grapes of Wrath (1940)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/2a4f8d8c-5909-5ce9-b338-d7e82e290329/the-grapes-of-wrath",
+   "primary": false
+  },
+  {
+   "title": "The grapes of wrath",
+   "site": "Library of Congress",
+   "url": "https://www.loc.gov/item/2002637908/",
+   "primary": true
+  }
  ]
 };
