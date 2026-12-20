@@ -8736,5 +8736,31 @@ window.BC_SOURCES = {
    "url": "https://www.kiyomizudera.or.jp/history/",
    "primary": true
   }
+ ],
+ "michael-jackson--katherine-jackson": [
+  {
+   "title": "マイケル・ジャクソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "キャサリン・ジャクソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B5%E3%83%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Remembering Michael Jackson",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-2009-jul-12-me-ssjackson-obitrevise12-story.html",
+   "primary": true
+  },
+  {
+   "title": "File:Katherine Jackson, MJ, others, New York Amsterdam News 1977 12 03 pg40 (cropped).jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Katherine_Jackson,_MJ,_others,_New_York_Amsterdam_News_1977_12_03_pg40_(cropped).jpg",
+   "primary": false
+  }
  ]
 };

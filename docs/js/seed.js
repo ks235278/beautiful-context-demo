@@ -1905,6 +1905,11 @@
       credit: '作者 Martin Falbisoner／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg',
       summary: '京都市東山区にある仏教寺院。境内の成就院は、幕末に月照が住職を務めた塔頭である。'
+    },
+    gKatherineJackson: {
+      title: 'キャサリン・ジャクソン', type: '人物', year: '1930', creator: '音楽家・主婦（1930–）',
+      slug: 'katherine-jackson', order: 273, image: '',
+      summary: 'マイケル・ジャクソンらの母。子どもたちにフォークソングを教え、家庭の音楽的な環境を支えた。'
     }
   };
 
@@ -11271,6 +11276,34 @@
           '<p><strong>月照は清水寺成就院の住職を務めた僧であり、その関わりは寺の境内に今も遺跡碑として記されている。</strong></p>' +
           '<p>京都市東山区の清水寺は、境内に成就院を擁する。寺の公式解説によれば、月照は成就院の第二十四代住職で、一時は清水寺の執行職も兼ね、財政改革にも尽力した。</p>' +
           '<p>1858年12月20日（安政5年11月16日）、月照は西郷隆盛と錦江湾に入水し、月照は亡くなった。清水寺では新暦の11月16日に、月照と弟の信海を追善する「落葉忌」を営む。幕末の出来事の日付は、京都の寺で毎年の法要として刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-michael-jackson--katherine-jackson',
+      createdAt: '2026-12-20T05:35:38.986Z',
+      updatedAt: '2026-12-20T05:35:38.986Z',
+      a: W.gMichaelJackson,
+      b: W.gKatherineJackson,
+      context: {
+        routeName: '家の中の音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '子どもたちに教えた歌',
+        score: [3, 4, 3, 5],
+        headline: '世界を揺らす声の、\nはじまりは家の歌。',
+        slug: 'michael-jackson--katherine-jackson',
+        relation: 'マイケル・ジャクソン ── 子どもたちに教えた歌 ── キャサリン・ジャクソン',
+        leftStation: 'マイケル',
+        rightStation: 'キャサリン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>マイケル・ジャクソンの声が世界へ届く前、母キャサリンは家で子どもたちにフォークソングを教えていた。</strong></p>' +
+          '<p>ロサンゼルス・タイムズの追悼記事によれば、キャサリンは百貨店で働きながら子どもたちに歌を教え、父ジョセフはギターを弾き、息子たちを指導した。家には歌と楽器の音があり、幼いマイケルは兄弟とともに音楽に触れて育った。</p>' +
+          '<p>やがてマイケルはジャクソン5の前に立ち、「I Want You Back」などのヒットを歌う。舞台のきらめきからさかのぼると、母が教えた歌がある。二人を結ぶのは、スターの誕生譚というより、声を覚えるための家庭の時間だ。</p>'
       }
     }
   ];
