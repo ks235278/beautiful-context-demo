@@ -8880,5 +8880,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8B%E3%81%AA%E3%82%AF%E3%83%B3",
    "primary": false
   }
+ ],
+ "victor-hugo--louis-philippe": [
+  {
+   "title": "ヴィクトル・ユーゴー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%A6%E3%83%BC%E3%82%B4%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Questions about Victor Hugo's life?",
+   "site": "Maisons Victor Hugo",
+   "url": "https://www.maisonsvictorhugo.paris.fr/en/paris/museum/find-out-more-about-victor-hugo/des-questions-sur-la-vie-de-victor-hugo",
+   "primary": true
+  },
+  {
+   "title": "ルイ・フィリップ (フランス王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };

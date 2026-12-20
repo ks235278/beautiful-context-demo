@@ -1945,6 +1945,13 @@
       credit: '作者 環境省／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Masayuki_Miyazawa_cropped_2_Masayuki_Miyazawa_20141024.jpg',
       summary: '魚類への深い知識で知られ、講演や著作、イラスト制作などで活動する人物。自叙伝をもとにした映画『さかなのこ』では原作者を務めた。'
+    },
+    gLouisPhilippe: {
+      title: 'ルイ・フィリップ', type: '人物', year: '1773', creator: 'フランス国王（1773–1850）',
+      slug: 'louis-philippe', order: 279, image: 'img/works/louis-philippe.jpg',
+      credit: '作者 Franz Xaver Winterhalter／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:1841_portrait_painting_of_Louis_Philippe_I_(King_of_the_French)_by_Winterhalter.jpg',
+      summary: 'オルレアン朝のフランス国王。1830年から1848年まで在位した。'
     }
   };
 
@@ -11479,6 +11486,34 @@
           '<p><strong>さかなクンの自叙伝を映画化した『さかなのこ』で、のんは主人公ミー坊を演じた。</strong></p>' +
           '<p>2022年公開の映画『さかなのこ』は、さかなクン初の自叙伝『さかなクンの一魚一会』を原作に、沖田修一が監督・脚本を務めた作品だ。のんが演じるのは、魚好きの小学生として登場するミー坊。モデルとなったさかなクン本人も出演している。</p>' +
           '<p>自伝の映画化は、本人の人生をそのまま再現することとは少し違う。公式の作品紹介は、脚本にフィクションも織り交ぜたと説明している。魚を追いかけた実在の歩みが、のんの演じるミー坊を通して、映画の物語へ組み替えられた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-victor-hugo--louis-philippe',
+      createdAt: '2026-12-20T08:58:07.103Z',
+      updatedAt: '2026-12-20T08:58:07.103Z',
+      a: W.gVictorHugo,
+      b: W.gLouisPhilippe,
+      context: {
+        routeName: '王家との縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1837年の王太子の婚礼',
+        score: [4, 3, 3, 3],
+        headline: '招かれた詩人を、\n王太子妃のユーゴー愛。',
+        slug: 'victor-hugo--louis-philippe',
+        relation: 'ヴィクトル・ユーゴー ── 1837年の王太子の婚礼 ── ルイ・フィリップ',
+        leftStation: 'ユーゴー',
+        rightStation: 'ルイ・フィリップ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>1837年、ルイ・フィリップは長男の婚礼にヴィクトル・ユーゴーを招き、王家との交流が深まるきっかけをつくった。</strong></p>' +
+          '<p>きっかけは、長男フェルディナン・フィリップの妻となるオルレアン公妃エレーヌがユーゴーの熱心な読者だったことだと、日本語版ウィキペディアは記す。ユーゴーは婚礼に招かれ、国王や王家の人々と接する機会を得た。</p>' +
+          '<p>パリのヴィクトル・ユーゴー記念館も、1837年の婚礼に際してユーゴーがレジオンドヌール勲章の将校に昇進し、王子夫妻から絵画を贈られたと紹介する。文学を愛読する王太子妃を通じ、詩人と国王の家族が結びついた出来事である。</p>'
       }
     }
   ];
