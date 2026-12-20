@@ -8572,5 +8572,31 @@ window.BC_SOURCES = {
    "url": "https://www.rosannaarquette.com/about",
    "primary": true
   }
+ ],
+ "natsume-soseki--tower-of-london": [
+  {
+   "title": "「倫敦塔」点描",
+   "site": "宇都宮共和大学（J-STAGE）",
+   "url": "https://www.jstage.jst.go.jp/article/toshikeizai/10/0/10_KJ00007209660/_pdf/-char/ja#page=1",
+   "primary": false
+  },
+  {
+   "title": "『倫敦塔・幻影の盾』 夏目漱石",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/101002/",
+   "primary": true
+  },
+  {
+   "title": "Tower of London",
+   "site": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/488/",
+   "primary": true
+  },
+  {
+   "title": "The Tower of London: A Thousand Years of Royal History, Intrigue, and Legends",
+   "site": "Historic Royal Palaces",
+   "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-story-of-the-tower-of-london/",
+   "primary": true
+  }
  ]
 };

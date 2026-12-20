@@ -1856,6 +1856,13 @@
       credit: '作者 Bryan Berlin／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rosanna_Arquette_Blue_Moon-23.jpg',
       summary: '米国の俳優、映画監督、活動家。映画やテレビに出演し、ドキュメンタリーの監督・制作も手がける。'
+    },
+    gTowerOfLondon: {
+      title: 'ロンドン塔', type: '場所', year: '1078', creator: 'ウィリアム1世（征服王ウィリアム）',
+      slug: 'tower-of-london', order: 266, image: 'img/works/tower-of-london.jpg',
+      credit: '作者 pikous／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tower_of_London,_April_2006.jpg',
+      summary: 'テムズ川北岸に築かれた中世の要塞。11世紀から王宮や牢獄などとして使われ、1988年に世界遺産に登録された。'
     }
   };
 
@@ -11026,6 +11033,34 @@
           '<p><strong>ピーター・ガブリエルは、ロザンナ・アークエットとの関係が終わったあと、その別れを含む人間関係の揺れを1992年のアルバム『Us』に刻んだ。</strong></p>' +
           '<p>1992年の『Billboard』は、ガブリエルがこのアルバムを「主に人間関係について」と語ったことを伝えている。離婚と別の関係の破局を経て、自分の内側を探り直していた時期でもあった。</p>' +
           '<p>アークエットとの交際は、単なる同時代の話題ではない。ガブリエル自身の言葉と当時の記録が示すのは、個人的な別れが、二人のあいだだけに閉じず、愛や距離を見つめる作品の背景になったことだ。音の中では、ひとつの関係の終わりが、より広い「私たち」の問いへと響いていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-natsume-soseki--tower-of-london',
+      createdAt: '2026-12-20T01:50:25.276Z',
+      updatedAt: '2026-12-20T01:50:25.276Z',
+      a: W.soseki,
+      b: W.gTowerOfLondon,
+      context: {
+        routeName: '留学先の塔',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1900年の訪問',
+        score: [3, 4, 4, 4],
+        headline: '留学先の塔が、\n物語の舞台になった。',
+        slug: 'natsume-soseki--tower-of-london',
+        relation: '夏目漱石 ── 1900年の訪問 ── ロンドン塔',
+        leftStation: '夏目漱石',
+        rightStation: 'ロンドン塔',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>1900年10月、ロンドン留学中の夏目漱石はロンドン塔を訪れた。その記憶は、帰国後に書いた短編「倫敦塔」の土台となった。</strong></p>' +
+          '<p>漱石が塔を見物したのは、ロンドン到着から三日後の10月31日。二年間の留学中、訪問はこの一度だったと、宇都宮共和大学の論考は日記も引いて記している。</p>' +
+          '<p>短編「倫敦塔」は1905年1月に発表された。新潮社の紹介によれば、漱石は留学中に訪れた塔に魅せられ、二十世紀のロンドンから離れて、英国の過去を描く幻想へ移っていく。テムズ河畔の実在の要塞が、海を渡った日本人作家の文学の入口にもなった。</p>'
       }
     }
   ];
