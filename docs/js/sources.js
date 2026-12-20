@@ -9366,5 +9366,31 @@ window.BC_SOURCES = {
    "url": "https://www.filmarchive.gov.hk/documents/18995340/19057018/Jackie%2BChan_e.pdf#page=1",
    "primary": true
   }
+ ],
+ "night-on-the-galactic-railroad--bread": [
+  {
+   "title": "宮沢賢治 銀河鉄道の夜",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/456_15050.html",
+   "primary": true
+  },
+  {
+   "title": "増粘剤を使用しない米粉100％パンの開発とメカニズムの解明",
+   "site": "農林水産省",
+   "url": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/09/rice_flour_pro_cessing_01.html",
+   "primary": true
+  },
+  {
+   "title": "第７回 フィクション（３）",
+   "site": "片山恭一公式サイト",
+   "url": "https://katayamakyoichi.com/%E7%AC%AC%EF%BC%97%E5%9B%9E%E3%80%80%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%88%EF%BC%93%EF%BC%89",
+   "primary": false
+  },
+  {
+   "title": "日本でパンが本格的につくられたのはいつか？",
+   "site": "江戸東京博物館",
+   "url": "https://www.edo-tokyo-museum.or.jp/library/reference/10625.html",
+   "primary": true
+  }
  ]
 };

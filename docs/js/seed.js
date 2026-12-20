@@ -2072,6 +2072,13 @@
       credit: '作者 Eva Rinaldi／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jackie_Chan_July_2016.jpg',
       summary: '香港生まれの俳優、監督、映画プロデューサー。香港映画で活動を始め、アクションと喜劇を組み合わせた作品で知られる。'
+    },
+    gBread: {
+      title: 'パン', type: '食品', year: '1842', creator: '江川太郎左衛門',
+      slug: 'bread', order: 298, image: 'img/works/bread.jpg',
+      credit: '作者 Peggy Greb, USDA ARS／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Various_grains.jpg',
+      summary: '小麦粉などの粉を主原料に、生地を発酵させて焼き上げる食品。形や材料は土地や作り手によってさまざまに変わる。'
     }
   };
 
@@ -12194,6 +12201,34 @@
           '<p><strong>1979年、日本で公開された『ドランクモンキー 酔拳』が、武田鉄矢にとってジャッキー・チェンとの出会いとなった。</strong></p>' +
           '<p>武田は2024年のインタビューで、この映画を見てジャッキーに「飛びついた」と振り返っている。『刑事物語』でハンガーをヌンチャクのように振るうアクションを取り入れたのも、ジャッキーの影響だという。</p>' +
           '<p>シリーズ第3作『刑事物語3 潮騒の詩』は1984年公開。東宝の作品紹介によれば、舞台は長崎県福江市で、武田は主演に加えて脚本にも名を連ねる。香港の映画で見た身のこなしが、海を隔てた日本の刑事映画へ移り、五島の町を駆ける片山刑事の身体に刻まれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-night-on-the-galactic-railroad--bread',
+      createdAt: '2026-12-20T19:02:13.928Z',
+      updatedAt: '2026-12-20T19:02:13.928Z',
+      a: W.xGinga,
+      b: W.gBread,
+      context: {
+        routeName: '物語の食卓',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ジョバンニの買い物',
+        score: [2, 4, 3, 3],
+        headline: '銀河の旅の前に\nパンをひとつ。',
+        slug: 'night-on-the-galactic-railroad--bread',
+        relation: '宮沢賢治『銀河鉄道の夜』 ── ジョバンニの買い物 ── パン',
+        leftStation: '銀河鉄道の夜',
+        rightStation: 'パン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>『銀河鉄道の夜』でジョバンニは、働いて得た銀貨でパンを買い、家へ急ぐ。</strong></p>' +
+          '<p>青空文庫に掲載された本文では、活版所の仕事を終えたジョバンニがパン屋に寄り、パンの塊を一つと角砂糖を買う。銀河鉄道の夜が始まる前に置かれた、家計を助ける少年の日常の買い物である。</p>' +
+          '<p>パンは小麦粉などを使った生地を発酵させ、焼いて作る食品だ。作中では種類や味を細かく語られないが、銀貨を使う具体的な暮らしの品として登場する。幻想の旅が、こうした手に取れる食べ物のある生活から立ち上がるところに、この作品の足場が見える。</p>'
       }
     }
   ];
