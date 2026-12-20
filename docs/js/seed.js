@@ -1924,6 +1924,13 @@
       credit: 'アンドレイ・タルコフスキーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Andrei_tarkovsky_stamp_russia_2007.jpg',
       summary: 'ソ連の映画監督。『鏡』『惑星ソラリス』『ストーカー』などを監督した。'
+    },
+    gJohnLasseter: {
+      title: 'ジョン・ラセター', type: '人物', year: '1957', creator: '映画監督・アニメーション作家（1957–）',
+      slug: 'john-lasseter', order: 276, image: 'img/works/john-lasseter.jpg',
+      credit: '作者 nicolas genin from Paris, France／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Lasseter_2_cropped_2009.jpg',
+      summary: 'アメリカの映画監督、プロデューサー、アニメーション作家。『トイ・ストーリー』などを監督し、宮崎駿作品の英語版制作にも携わった。'
     }
   };
 
@@ -11374,6 +11381,34 @@
           '<p><strong>『インターステラー』の地上に吹く風や埃の手ざわりには、タルコフスキーの『鏡』から受け継いだ視線がある。ノーランは同作を大きな影響の一つに挙げた。</strong></p>' +
           '<p>ノーランによれば、『鏡』を見せたのは撮影監督ホイテ・ヴァン・ホイテマであり、自然の要素を扱うその映画から、風や埃、水に関わる部分が『インターステラー』に影響した。ノーランは農場の場面で、埃や風を美化せず、それでも自然のまま美しく見せることを出発点にしたと語っている。</p>' +
           '<p>タルコフスキーの『鏡』は1975年の作品で、記憶をたどるような映像の流れを持つ。宇宙へ向かう物語に受け継がれたのは、その筋立てではなく、地上の自然を触れられるものとして見つめる感覚だった。壮大な旅の前に、風が運ぶ埃が世界の危うさを知らせる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-wind-rises--john-lasseter',
+      createdAt: '2026-12-20T06:50:31.734Z',
+      updatedAt: '2026-12-20T06:50:31.734Z',
+      a: W.xKazetachinu,
+      b: W.gJohnLasseter,
+      context: {
+        routeName: '作品を渡す人',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『千と千尋の神隠し』英語版',
+        score: [4, 4, 4, 3],
+        headline: '『風立ちぬ』の友人は\nジブリを海の向こうへ',
+        slug: 'the-wind-rises--john-lasseter',
+        relation: '宮崎駿『風立ちぬ』 ── 『千と千尋の神隠し』英語版 ── ジョン・ラセター',
+        leftStation: '風立ちぬ',
+        rightStation: 'ジョン・ラセター',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>『風立ちぬ』の宮崎駿とジョン・ラセターを結ぶのは、ラセターが製作総指揮を務めた『千と千尋の神隠し』の英語版である。</strong></p>' +
+          '<p>ラセターは『風立ちぬ』の賞レースで競った『アナと雪の女王』の製作総指揮者として知られるが、宮崎との仕事はそれ以前にさかのぼる。2002年の米国公開時、彼は英語版の製作総指揮を担い、脚本の英訳や声優の配役に関わった。</p>' +
+          '<p>宮崎は当時のインタビューで、ラセターが米国公開への道を切り開いてくれたと語り、彼を古くからの友人と呼んだ。二人の接点は競合作の肩書だけではない。作品の意図を守りながら、宮崎の映画を英語圏の観客へ届ける役をラセターが引き受けていた。</p>'
       }
     }
   ];

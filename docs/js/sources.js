@@ -8814,5 +8814,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A4%E3%83%BB%E3%82%BF%E3%83%AB%E3%82%B3%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
    "primary": false
   }
+ ],
+ "the-wind-rises--john-lasseter": [
+  {
+   "title": "風立ちぬ（2013）",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  },
+  {
+   "title": "East meets West / Pixar executive aids Japan's top filmmaker",
+   "site": "SFGATE",
+   "url": "https://www.sfgate.com/entertainment/article/east-meets-west-pixar-executive-aids-japan-s-2793695.php",
+   "primary": false
+  },
+  {
+   "title": "Spirited Away (2001)",
+   "site": "Animated Views",
+   "url": "https://am.animatedviews.com/SpiritedAway.html",
+   "primary": false
+  },
+  {
+   "title": "John Lasseter",
+   "site": "Hollywood Walk of Fame",
+   "url": "https://walkoffame.com/john-lasseter/",
+   "primary": true
+  }
  ]
 };
