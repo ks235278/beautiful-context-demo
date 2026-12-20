@@ -9260,5 +9260,25 @@ window.BC_SOURCES = {
    "url": "https://www.kodansha.co.jp/comic/products/0000043830",
    "primary": true
   }
+ ],
+ "katsura-morimura--harada-tomoyo": [
+  {
+   "title": "作品情報 | 天国にいちばん近い島",
+   "site": "角川シネマコレクション（KADOKAWA）",
+   "url": "https://cinemakadokawa.jp/product/entry-4837.html",
+   "primary": true
+  },
+  {
+   "title": "映画宣伝用「天国にいちばん近い島」ポスター：資料情報",
+   "site": "草加市立歴史民俗資料館",
+   "url": "https://jmapps.ne.jp/sokasaitama/det.html?data_id=3813",
+   "primary": true
+  },
+  {
+   "title": "「天国にいちばん近い島」森村桂 [角川文庫]",
+   "site": "KADOKAWA",
+   "url": "https://www.kadokawa.co.jp/product/199999128701/",
+   "primary": true
+  }
  ]
 };
