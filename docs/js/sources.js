@@ -8900,5 +8900,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "louis-philippe--victoria": [
+  {
+   "title": "The Salon de Famille, Château d'Eu",
+   "site": "Royal Collection Trust",
+   "url": "https://www.rct.uk/collection/920007/the-salon-de-famille-chateau-d-eu",
+   "primary": true
+  },
+  {
+   "title": "France - Fan depicting 'Queen Victoria's arrival at Treport, 1843'",
+   "site": "Royal Collection Trust",
+   "url": "https://www.rct.uk/collection/25344/fan-depicting-queen-victorias-arrival-at-treport-1843",
+   "primary": true
+  },
+  {
+   "title": "Queen Elizabeth II becomes Britain's oldest monarch",
+   "site": "ABC News",
+   "url": "https://www.abc.net.au/news/2007-12-20/queen-elizabeth-ii-becomes-britains-oldest-monarch/2596808",
+   "primary": false
+  },
+  {
+   "title": "ヴィクトリア (イギリス女王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AA%E3%82%A2_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E5%A5%B3%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };

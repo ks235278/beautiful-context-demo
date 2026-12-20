@@ -1952,6 +1952,13 @@
       credit: '作者 Franz Xaver Winterhalter／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:1841_portrait_painting_of_Louis_Philippe_I_(King_of_the_French)_by_Winterhalter.jpg',
       summary: 'オルレアン朝のフランス国王。1830年から1848年まで在位した。'
+    },
+    gVictoria: {
+      title: 'ヴィクトリア', type: '人物', year: '1819', creator: 'イギリス女王（1819–1901）',
+      slug: 'victoria', order: 280, image: 'img/works/victoria.jpg',
+      credit: '作者 Alexander Bassano／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Queen_Victoria_-Golden_Jubilee_-3a_cropped.JPG',
+      summary: '1837年に即位し、1901年まで在位したイギリス女王。'
     }
   };
 
@@ -11514,6 +11521,34 @@
           '<p><strong>1837年、ルイ・フィリップは長男の婚礼にヴィクトル・ユーゴーを招き、王家との交流が深まるきっかけをつくった。</strong></p>' +
           '<p>きっかけは、長男フェルディナン・フィリップの妻となるオルレアン公妃エレーヌがユーゴーの熱心な読者だったことだと、日本語版ウィキペディアは記す。ユーゴーは婚礼に招かれ、国王や王家の人々と接する機会を得た。</p>' +
           '<p>パリのヴィクトル・ユーゴー記念館も、1837年の婚礼に際してユーゴーがレジオンドヌール勲章の将校に昇進し、王子夫妻から絵画を贈られたと紹介する。文学を愛読する王太子妃を通じ、詩人と国王の家族が結びついた出来事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-louis-philippe--victoria',
+      createdAt: '2026-12-20T09:21:38.585Z',
+      updatedAt: '2026-12-20T09:21:38.585Z',
+      a: W.gLouisPhilippe,
+      b: W.gVictoria,
+      context: {
+        routeName: '海峡を越えた訪問',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1843年のウー城訪問',
+        score: [4, 3, 4, 4],
+        headline: '1843年、女王は\n仏王の城へ渡る。',
+        slug: 'louis-philippe--victoria',
+        relation: 'ルイ・フィリップ ── 1843年のウー城訪問 ── ヴィクトリア',
+        leftStation: 'ルイ・フィリップ',
+        rightStation: 'ヴィクトリア',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>1843年9月、ヴィクトリアはルイ・フィリップの招きでウー城を訪れ、英仏の王室外交の場をひらいた。</strong></p>' +
+          '<p>9月2日から7日まで、ヴィクトリアと夫アルバートはノルマンディーの城に滞在した。イギリスの君主がフランスを訪れるのは、1520年のヘンリー8世以来だったと王室コレクションは記す。</p>' +
+          '<p>ルイ・フィリップは翌年、ウィンザーを訪問し、ウー城での出来事を描いた水彩画集をヴィクトリアに贈った。2007年12月20日には、エリザベス2世がヴィクトリアの81歳7か月29日の記録を超え、イギリス君主として史上最高齢となった。訪問の記録と年齢の記録が、二人を別の時代から同じ日付へ結び直す。</p>'
       }
     }
   ];
