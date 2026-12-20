@@ -9300,5 +9300,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E4%BA%8C%E9%83%8E",
    "primary": false
   }
+ ],
+ "tim-burton--vincent-price": [
+  {
+   "title": "About Tim",
+   "site": "Tim Burton 公式サイト",
+   "url": "https://timburton.com/about-tim/",
+   "primary": true
+  },
+  {
+   "title": "Vincent Price Papers [finding aid]",
+   "site": "米国議会図書館",
+   "url": "https://findingaids.loc.gov/repositories/19/resources/2033",
+   "primary": true
+  },
+  {
+   "title": "Edward Scissorhands",
+   "site": "20th Century Studios",
+   "url": "https://www.20thcenturystudios.com/movies/edward-scissorhands",
+   "primary": true
+  },
+  {
+   "title": "ティム・バートン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%90%E3%83%BC%E3%83%88%E3%83%B3",
+   "primary": false
+  }
  ]
 };

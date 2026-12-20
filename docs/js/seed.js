@@ -2051,6 +2051,13 @@
       title: '堀越二郎', type: '人物', year: '1903', creator: '航空技術者（1903–1982）',
       slug: 'jiro-horikoshi', order: 294, image: '',
       summary: '零式艦上戦闘機の設計者として知られる日本の航空技術者。宮崎駿監督の映画『風立ちぬ』では、彼の半生をもとにした主人公が描かれた。'
+    },
+    gVincentPrice: {
+      title: 'ヴィンセント・プライス', type: '人物', year: '1911', creator: '俳優（1911–1993）',
+      slug: 'vincent-price', order: 295, image: 'img/works/vincent-price.jpg',
+      credit: 'ヴィンセント・プライスの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Vincent_Price_holding_replica_of_Peter_Lorre%27s_head.jpg',
+      summary: '舞台、映画、テレビで活躍したアメリカの俳優。美術品の収集家、芸術支援者としても知られる。'
     }
   };
 
@@ -12089,6 +12096,34 @@
           '<p><strong>宮崎駿は、零戦の設計者・堀越二郎の半生をもとに、映画『風立ちぬ』の主人公を生み出した。</strong></p>' +
           '<p>堀越は1903年生まれの航空技術者で、零式艦上戦闘機の設計者として知られる。宮崎が描いたのは伝記映画ではなく、堀越と作家・堀辰雄、二人の半生を融合させた新たな人物だった。</p>' +
           '<p>そのため、映画の二郎には実在の設計者の仕事と、堀辰雄の小説から取り入れた物語の要素が重なる。空を夢見る技術者を描く作品の出発点には、航空史に名を残した一人の設計者がいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tim-burton--vincent-price',
+      createdAt: '2026-12-20T17:47:33.673Z',
+      updatedAt: '2026-12-20T17:47:33.673Z',
+      a: W.gTimBurton,
+      b: W.gVincentPrice,
+      context: {
+        routeName: '誕生日の声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '短編『Vincent』',
+        score: [4, 4, 4, 5],
+        headline: '5月27日に生まれた声\n少年の夢に応えた人',
+        slug: 'tim-burton--vincent-price',
+        relation: 'ティム・バートン ── 短編『Vincent』 ── ヴィンセント・プライス',
+        leftStation: 'バートン',
+        rightStation: 'プライス',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>5月27日生まれのヴィンセント・プライスは、ティム・バートンが1982年に監督した短編『Vincent』で語りを担った。</strong></p>' +
+          '<p>1911年5月27日、プライスはミズーリ州セントルイスに生まれた。舞台や映画で活躍した彼の声は、のちにバートンがディズニー在籍中に作った6分間の白黒ストップモーション作品に招かれる。バートンの公式プロフィールは、短編が自身の詩をもとにし、敬愛するプライスがナレーションを務めたと記す。</p>' +
+          '<p>短編の主人公は、プライスのようになりたいと夢見る少年ヴィンセント・マロイである。バートンにとって憧れの俳優は、画面の外から声を貸す協力者になった。後年の『シザーハンズ』ではプライスが発明家を演じ、二人の関係は声の出演から同じ長編映画の現場へと続いた。</p>'
       }
     }
   ];
