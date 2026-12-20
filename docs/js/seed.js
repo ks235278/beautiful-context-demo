@@ -2121,6 +2121,13 @@
       credit: '作者 William Hilton／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Keats_by_William_Hilton_circa_1822.jpg',
       summary: 'イギリスの詩人。『ギリシアの壺のオード』などの詩で、芸術と時間、移ろう生の関係を描いた。'
+    },
+    gJunichiroTanizaki: {
+      title: '谷崎潤一郎', type: '人物', year: '1886', creator: '小説家（1886–1965）',
+      slug: 'junichiro-tanizaki', order: 305, image: 'img/works/junichiro-tanizaki.jpg',
+      credit: '作者 Ihei Kimura／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Tanizaki_Jun%27ichir%C5%8D_-_Atami_-_1950_-_Kimura_Ihei.png',
+      summary: '東京生まれの小説家。『刺青』『痴人の愛』『細雪』などを残し、関東大震災後は関西に移った。'
     }
   };
 
@@ -12467,6 +12474,34 @@
           '<p><strong>ボブ・ディランは、初期の曲を書いたころにはキーツらの詩を多く読んでいたと語っている。</strong></p>' +
           '<p>つながりは、誰かが二人の名を並べたことだけではない。ディランは2004年のインタビューで、初期の曲を書いたころには多くの詩を読んでいて、バイロンやキーツ、ジョン・ダンらを挙げた。詩が歌の材料として、耳に届く言葉へ移っていく、その手前の読書の記憶である。</p>' +
           '<p>キーツの「ギリシアの壺のオード」には、時を止めた器の人物や、永遠に続く歌への憧れとためらいがある。詩の解説は、彼が芸術と生の有限さをめぐる矛盾をこの作品に込めたと読む。ディランの言葉から特定の曲への影響までは断定できないが、詩を読み、歌を書くという往復が二人を結んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kazuo-ishiguro--junichiro-tanizaki',
+      createdAt: '2026-12-20T22:48:41.894Z',
+      updatedAt: '2026-12-20T22:48:41.894Z',
+      a: W.gKazuoIshiguro,
+      b: W.gJunichiroTanizaki,
+      context: {
+        routeName: '日本からの影響',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '日本文学の影響',
+        score: [3, 3, 3, 4],
+        headline: 'ロンドンの書斎で\n谷崎の名が挙がる',
+        slug: 'kazuo-ishiguro--junichiro-tanizaki',
+        relation: 'カズオ・イシグロ ── 日本文学の影響 ── 谷崎潤一郎',
+        leftStation: 'イシグロ',
+        rightStation: '谷崎',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1986年、ロンドンでのインタビューで、カズオ・イシグロは谷崎潤一郎を日本側から受けた影響の一人に挙げた。</strong></p>' +
+          '<p>取材は南ロンドンのイシグロの自宅で行われた。日本文学の影響を尋ねられた彼は、谷崎、川端康成、井伏鱒二、そして少し夏目漱石の名を挙げている。</p>' +
+          '<p>ただし、イシグロがより強く影響を受けたのは日本映画だとも続けた。戦後の日本を舞台にした小津安二郎や成瀬巳喜男の映画には、彼自身が覚えている日本の映像があったという。1886年に東京で生まれた谷崎の名は、海を越えて育った作家が語る「日本」の一端に、控えめに置かれている。</p>'
       }
     }
   ];

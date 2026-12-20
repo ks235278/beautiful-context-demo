@@ -9556,5 +9556,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%83%BB%E3%83%87%E3%82%A3%E3%83%A9%E3%83%B3",
    "primary": false
   }
+ ],
+ "kazuo-ishiguro--junichiro-tanizaki": [
+  {
+   "title": "Kazuo Ishiguro: A Conversation with Gregory Mason",
+   "site": "Contemporary Literature（Scribd掲載）",
+   "url": "https://www.scribd.com/document/854961111/Mason-InterviewKazuoIshiguro-1989",
+   "primary": true
+  },
+  {
+   "title": "谷崎潤一郎｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6058/index.html",
+   "primary": true
+  },
+  {
+   "title": "カズオ・イシグロ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BA%E3%82%AA%E3%83%BB%E3%82%A4%E3%82%B7%E3%82%B0%E3%83%AD",
+   "primary": false
+  }
  ]
 };
