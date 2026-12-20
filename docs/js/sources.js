@@ -9458,5 +9458,25 @@ window.BC_SOURCES = {
    "url": "https://www.waterfront.or.jp/portmuseum/topics/view/307",
    "primary": true
   }
+ ],
+ "akira-kurosawas-dreams--ishiro-honda": [
+  {
+   "title": "夢",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=2141",
+   "primary": true
+  },
+  {
+   "title": "BIOGRAPHY",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/biography/",
+   "primary": true
+  },
+  {
+   "title": "Akira Kurosawa’s Dreams (1990)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/28700",
+   "primary": false
+  }
  ]
 };

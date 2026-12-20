@@ -2093,6 +2093,13 @@
       credit: '作者 Theodor von Holst／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Frankenstein.1831.inside-cover.jpg',
       summary: 'メアリー・シェリーが1818年に刊行したゴシック小説。生命を作り出そうとするヴィクター・フランケンシュタインの物語である。'
+    },
+    gIshiroHonda: {
+      title: '本多猪四郎', type: '人物', year: '1911', creator: '映画監督（1911–1993）',
+      slug: 'ishiro-honda', order: 301, image: 'img/works/ishiro-honda.jpg',
+      credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1962-April-early-7.jpg',
+      summary: '『ゴジラ』などの特撮映画を監督した映画監督。黒澤明とは助監督時代からの親友で、『夢』では演出補佐を務めた。'
     }
   };
 
@@ -12327,6 +12334,34 @@
           '<p><strong>『銀河鉄道の夜』の沈没船の場面と、ブライヤーズの音楽は、ともにタイタニック号の沈没を手がかりに生まれた。</strong></p>' +
           '<p>賢治の小説では、氷山にぶつかって沈んだ船の青年と姉妹が、銀河鉄道に乗り込む。研究者の山根知子は、この場面を史実のタイタニック号沈没事件をモデルにしたものと論じている。賢治が事件の報道を知っていたことも、作品との関係を考える背景にある。</p>' +
           '<p>英国の作曲家ギャビン・ブライヤーズは1969年、この沈没を主題にした作品に着手した。船が沈む間も楽団が演奏を続けたという証言が出発点で、演奏曲には異説があるため、作品もその不確かさを含む。小説は死者を星の旅へ送り、音楽は沈没の現場で消えたはずの音を長く響かせる。どちらも、出来事のあとに残るものを描く。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-kurosawas-dreams--ishiro-honda',
+      createdAt: '2026-12-20T21:07:33.175Z',
+      updatedAt: '2026-12-20T21:07:33.175Z',
+      a: W.xYume,
+      b: W.gIshiroHonda,
+      context: {
+        routeName: '演出補佐の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『夢』の演出補佐',
+        score: [3, 4, 4, 4],
+        headline: '『夢』を支えた\nゴジラの監督',
+        slug: 'akira-kurosawas-dreams--ishiro-honda',
+        relation: '黒澤明『夢』 ── 『夢』の演出補佐 ── 本多猪四郎',
+        leftStation: '黒澤明『夢』',
+        rightStation: '本多猪四郎',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>『夢』で演出補佐を務めたのは、『ゴジラ』シリーズの監督として知られる本多猪四郎である。</strong></p>' +
+          '<p>本多は黒澤明と助監督時代からの友人だった。国立映画アーカイブの所蔵資料にも、『夢』のスタッフとして「演出補佐　本多猪四郎」と記録されている。肩書きは監督でも、作品の制作現場を支える役割を担った。</p>' +
+          '<p>本多の公式サイトは、『乱』『夢』『八月の狂詩曲』『まあだだよ』でも演出補佐として黒澤を助けたと紹介する。怪獣映画の巨匠と、夢の映像を組み立てる黒澤。その交点は、長年の友情が晩年の現場で続いたことにある。</p>'
       }
     }
   ];
