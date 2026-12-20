@@ -9326,5 +9326,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%90%E3%83%BC%E3%83%88%E3%83%B3",
    "primary": false
   }
+ ],
+ "rock-and-roll-hall-of-fame--jimi-hendrix": [
+  {
+   "title": "Jimi Hendrix Lyrics (Rock and Roll Hall of Fame Collection)",
+   "site": "Rock & Roll Hall of Fame Archives",
+   "url": "https://catalog.rockhall.com/rrhof-ais/details/archive/110016920",
+   "primary": true
+  },
+  {
+   "title": "Jimi Hendrix Experience",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/jimi-hendrix-experience/",
+   "primary": true
+  },
+  {
+   "title": "U.S. Postal Service Honors Legendary Guitarist, Jimi Hendrix, with Limited-Edition Forever Stamp",
+   "site": "United States Postal Service",
+   "url": "https://about.usps.com/news/national-releases/2014/pr14_015.pdf#page=3",
+   "primary": true
+  }
  ]
 };

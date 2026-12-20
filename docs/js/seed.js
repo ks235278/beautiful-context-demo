@@ -2058,6 +2058,13 @@
       credit: 'ヴィンセント・プライスの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Vincent_Price_holding_replica_of_Peter_Lorre%27s_head.jpg',
       summary: '舞台、映画、テレビで活躍したアメリカの俳優。美術品の収集家、芸術支援者としても知られる。'
+    },
+    gJimiHendrix: {
+      title: 'ジミ・ヘンドリックス', type: '人物', year: '1942', creator: 'ギタリスト（1942–1970）',
+      slug: 'jimi-hendrix', order: 296, image: 'img/works/jimi-hendrix.jpg',
+      credit: 'ジミ・ヘンドリックスの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_cropped.jpg',
+      summary: 'アメリカのギタリスト、シンガーソングライター。ジミ・ヘンドリックス・エクスペリエンスを率い、エレクトリックギターの音色と奏法を広げた。'
     }
   };
 
@@ -12124,6 +12131,34 @@
           '<p><strong>5月27日生まれのヴィンセント・プライスは、ティム・バートンが1982年に監督した短編『Vincent』で語りを担った。</strong></p>' +
           '<p>1911年5月27日、プライスはミズーリ州セントルイスに生まれた。舞台や映画で活躍した彼の声は、のちにバートンがディズニー在籍中に作った6分間の白黒ストップモーション作品に招かれる。バートンの公式プロフィールは、短編が自身の詩をもとにし、敬愛するプライスがナレーションを務めたと記す。</p>' +
           '<p>短編の主人公は、プライスのようになりたいと夢見る少年ヴィンセント・マロイである。バートンにとって憧れの俳優は、画面の外から声を貸す協力者になった。後年の『シザーハンズ』ではプライスが発明家を演じ、二人の関係は声の出演から同じ長編映画の現場へと続いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rock-and-roll-hall-of-fame--jimi-hendrix',
+      createdAt: '2026-12-20T18:11:04.931Z',
+      updatedAt: '2026-12-20T18:11:04.931Z',
+      a: W.gRockAndRollHallOfFame,
+      b: W.gJimiHendrix,
+      context: {
+        routeName: '紙に残る音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「Purple Haze」の手書き歌詞',
+        score: [3, 4, 4, 5],
+        headline: '轟くギターの裏に、\n丸めた紙のことば。',
+        slug: 'rock-and-roll-hall-of-fame--jimi-hendrix',
+        relation: 'ロックの殿堂 ── 「Purple Haze」の手書き歌詞 ── ジミ・ヘンドリックス',
+        leftStation: 'ロックの殿堂',
+        rightStation: 'ジミ・ヘンドリックス',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>ロックの殿堂の収蔵庫には、ジミ・ヘンドリックスが「Purple Haze」のために書いた、黄色いメモ紙の手書き歌詞が残る。</strong></p>' +
+          '<p>殿堂のアーカイブ目録によれば、歌詞はしわの寄った紙に記され、資料の日付はおよそ1966年。殿堂は1991年にこれを購入した。ステージを揺らした音の前に、紙の上で言葉を選び、書き直した痕跡がある。</p>' +
+          '<p>殿堂の公式紹介は、この曲の初期稿がごみ箱から救われたと記し、ヘンドリックスが夢を着想源として語ったことにも触れている。ギターの轟きだけでなく、曲が形になる途中の静かな手仕事まで、殿堂はひとつの紙片として保管している。</p>'
       }
     }
   ];
