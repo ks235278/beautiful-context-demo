@@ -9082,5 +9082,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%94%BF%E4%BF%A1",
    "primary": false
   }
+ ],
+ "h-g-wells--steven-spielberg": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin Entertainment",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "H.G. Wells 150th anniversary: 10 essential film adaptations from the godfather of sci-fi",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/lists/hg-wells-10-essential-film-adaptations",
+   "primary": false
+  }
  ]
 };
