@@ -2004,6 +2004,13 @@
       credit: '作者 - The person in the photo is Ryunosuke Akutagawa.／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:AkutagawaRyunosuke.jpg',
       summary: '短編小説を中心に、日本近代文学を代表する作品を残した作家。初期には西洋文学の翻訳も手がけた。'
+    },
+    gOliverStone: {
+      title: 'オリバー・ストーン', type: '人物', year: '1946', creator: '映画監督（1946–）',
+      slug: 'oliver-stone', order: 288, image: 'img/works/oliver-stone.jpg',
+      credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Oliver_Stone_by_Gage_Skidmore.jpg',
+      summary: 'アメリカの映画監督、脚本家、映画プロデューサー。『プラトーン』『JFK』『ニクソン』などを監督した。'
     }
   };
 
@@ -11818,6 +11825,34 @@
           '<p><strong>芥川龍之介は学生時代、アナトール・フランスの短編『バルタザアル』を訳し、作家活動の初期にその名を筆名の陰に置いた。</strong></p>' +
           '<p>1914年、芥川は同人誌『新思潮』に「柳川隆之助」の筆名で『バルタザアル』の和訳を寄稿した。青空文庫の作品ページにも、原作者をフランス、訳者を芥川と記し、初出を同年二月の『新思潮』としている。</p>' +
           '<p>訳文は、アナトール・フランスの物語を日本語で読む入口であると同時に、芥川の初期の仕事を示す記録でもある。原作名と訳者名が同じ作品の上に並ぶことで、作家として知られる芥川が、まず他者の文章を読み解き移し替える仕事から誌面に現れたことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-anthony-hopkins--oliver-stone',
+      createdAt: '2026-12-20T13:33:12.187Z',
+      updatedAt: '2026-12-20T13:33:12.187Z',
+      a: W.hopkins,
+      b: W.gOliverStone,
+      context: {
+        routeName: '大統領を演じる',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『ニクソン』',
+        score: [2, 3, 4, 4],
+        headline: '誕生日から二十日後、\n大統領を演じた。',
+        slug: 'anthony-hopkins--oliver-stone',
+        relation: 'アンソニー・ホプキンス ── 映画『ニクソン』 ── オリバー・ストーン',
+        leftStation: 'ホプキンス',
+        rightStation: 'ストーン',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1937年12月31日生まれのアンソニー・ホプキンスは、1995年の映画『ニクソン』でリチャード・ニクソンを演じた。監督はオリバー・ストーンである。</strong></p>' +
+          '<p>『ニクソン』は、ストーンが監督・製作・脚本に関わり、ホプキンスが主演した作品だ。Kino Lorberの作品紹介は、ホプキンスをニクソン役として記し、アカデミー賞で主演男優賞を含む四部門にノミネートされたことも伝えている。</p>' +
+          '<p>この映画の限定公開は1995年12月20日。ホプキンスの誕生日からちょうど58年後、20日目にあたる。日付の近さが、俳優と監督を結ぶ作品の公開日にも重なる。</p>'
       }
     }
   ];

@@ -9116,5 +9116,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
    "primary": false
   }
+ ],
+ "anthony-hopkins--oliver-stone": [
+  {
+   "title": "アンソニー・ホプキンス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%9B%E3%83%97%E3%82%AD%E3%83%B3%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "Nixon (Special Edition)",
+   "site": "Kino Lorber",
+   "url": "https://kinolorber.com/film/nixon-special-edition",
+   "primary": true
+  },
+  {
+   "title": "Nixon (film)",
+   "site": "D23",
+   "url": "https://d23.com/a-to-z/nixon-film/",
+   "primary": false
+  },
+  {
+   "title": "オリバー・ストーン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3",
+   "primary": false
+  }
  ]
 };
