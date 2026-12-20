@@ -9056,5 +9056,31 @@ window.BC_SOURCES = {
    "url": "https://www.thamesriverstrust.org.uk/the-thames-river-basin/",
    "primary": true
   }
+ ],
+ "niji-iro-no-trotsky--tsuji-masanobu": [
+  {
+   "title": "虹色のトロツキー（漫画）",
+   "site": "マンガペディア",
+   "url": "https://mangapedia.com/%E8%99%B9%E8%89%B2%E3%81%AE%E3%83%88%E3%83%AD%E3%83%84%E3%82%AD%E3%83%BC-9xwtdka7o",
+   "primary": false
+  },
+  {
+   "title": "虹色のトロツキー①",
+   "site": "中央公論新社",
+   "url": "https://www.chuko.co.jp/bunko/2000/03/203624.html",
+   "primary": true
+  },
+  {
+   "title": "辻政信 | 人物詳細 | ふるさとコレクション | SHOSHO",
+   "site": "石川県立図書館",
+   "url": "https://www.library.pref.ishikawa.lg.jp/shosho/furucolle/list/prsn07837",
+   "primary": true
+  },
+  {
+   "title": "辻政信",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%94%BF%E4%BF%A1",
+   "primary": false
+  }
  ]
 };

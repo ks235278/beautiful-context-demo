@@ -1990,6 +1990,13 @@
       credit: '作者 Gb4dot_rivers.svg : * Gb4dot_merged_mapcolors.svg : Wereon ,／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gb4dot_rivers_England.png',
       summary: 'イングランド南部を流れ、ロンドンを通る川。歴史的に人や物資を運ぶ水路としても使われてきた。'
+    },
+    gTsujiMasanobu: {
+      title: '辻政信', type: '人物', year: '1902', creator: '陸軍軍人、政治家（1902–1968）',
+      slug: 'tsuji-masanobu', order: 286, image: 'img/works/tsuji-masanobu.jpg',
+      credit: '辻政信の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tuji_Masanobu.jpg',
+      summary: '陸軍の作戦参謀を務め、戦後は政治家となった人物。1961年にラオスで行方不明となり、のちに死亡宣告された。'
     }
   };
 
@@ -11720,6 +11727,34 @@
           '<p><strong>1605年の火薬陰謀では、テムズ川は火薬を議事堂へ運ぶ水路であり、フォークスの逃走路としても計画に組み込まれていた。</strong></p>' +
           '<p>議会の地下室を借りた一味は、スコットランドとの合同を検討する委員たちが同じ建物に滞在していたため、川向こうのランベスにロバート・ケイツビーの宿舎を確保した。保管した火薬や物資を、夜ごと船で運ぶためである。</p>' +
           '<p>フォークスには、導火線に火をつけたあとテムズ川を渡って逃げる役目も予定されていた。川は陰謀の荷運びと、実行後の退路を結ぶ実務的な線だった。火薬の運搬はアシュモレアン博物館も記し、フォークスの逃走計画は伝記資料などに伝わる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-niji-iro-no-trotsky--tsuji-masanobu',
+      createdAt: '2026-12-20T11:52:12.722Z',
+      updatedAt: '2026-12-20T11:52:12.722Z',
+      a: W.trotsky,
+      b: W.gTsujiMasanobu,
+      context: {
+        routeName: '建国大学の参謀',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '建国大学',
+        score: [3, 3, 4, 5],
+        headline: '漫画の参謀は、\n実在の辻政信。',
+        slug: 'niji-iro-no-trotsky--tsuji-masanobu',
+        relation: '安彦良和『虹色のトロツキー』 ── 辻政信 ── 辻政信',
+        leftStation: '虹色のトロツキー',
+        rightStation: '辻政信',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>『虹色のトロツキー』は、実在の関東軍参謀・辻政信を、物語の謀略と建国大学創設に関わる人物として登場させる。</strong></p>' +
+          '<p>作品紹介によれば、漫画の辻は石原莞爾の「五族共和」に共鳴し、建国大学の創設を進め、主人公ウムボルトを特別研修生として入学させる。作品のなかで彼は、歴史上の人物としての肩書だけでなく、若者を構想の中へ引き込む参謀として描かれている。</p>' +
+          '<p>石川県立図書館は、辻政信を陸軍軍人・政治家と記し、生年を1902年としている。漫画が扱う昭和初期の満州で、実在の参謀の名と役割が、建国大学やノモンハンをめぐる物語の線に重なる。</p>'
       }
     }
   ];
