@@ -8788,5 +8788,31 @@ window.BC_SOURCES = {
    "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1973/s48-2-1-1-2.htm",
    "primary": true
   }
+ ],
+ "interstellar--andrei-tarkovsky": [
+  {
+   "title": "Christopher Nolan's 5 Unexpected Influences for “Interstellar”",
+   "site": "Moveable Feast",
+   "url": "https://moveablefest.com/christopher-nolan-interstellar-inspirations/",
+   "primary": false
+  },
+  {
+   "title": "Interview: Interstellar cinematographer Hoyte van Hoytema",
+   "site": "Den of Geek",
+   "url": "https://www.denofgeek.com/movies/interview-interstellar-cinematographer-hoyte-van-hoytema/",
+   "primary": false
+  },
+  {
+   "title": "Mirror (1975)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/28894-mirror",
+   "primary": true
+  },
+  {
+   "title": "アンドレイ・タルコフスキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A4%E3%83%BB%E3%82%BF%E3%83%AB%E3%82%B3%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
+   "primary": false
+  }
  ]
 };

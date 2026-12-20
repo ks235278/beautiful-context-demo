@@ -1917,6 +1917,13 @@
       credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Eisaku_Sato_19641109.jpg',
       summary: '日本の政治家。第61・62・63代内閣総理大臣を務めた。'
+    },
+    gAndreiTarkovsky: {
+      title: 'アンドレイ・タルコフスキー', type: '人物', year: '1932', creator: '映画監督（1932–1986）',
+      slug: 'andrei-tarkovsky', order: 275, image: 'img/works/andrei-tarkovsky.jpg',
+      credit: 'アンドレイ・タルコフスキーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Andrei_tarkovsky_stamp_russia_2007.jpg',
+      summary: 'ソ連の映画監督。『鏡』『惑星ソラリス』『ストーカー』などを監督した。'
     }
   };
 
@@ -11339,6 +11346,34 @@
           '<p><strong>1971年、佐藤栄作は密使を香港に送り、周恩来への親書と北京訪問の希望を託した。</strong></p>' +
           '<p>佐藤政権下の日本は、中華人民共和国との国交正常化を探りながら、台湾との関係も抱えていた。佐藤の親書は、外交関係のない北京へ向けた水面下の接触だった。</p>' +
           '<p>だが周恩来は、国連の中国代表権をめぐる決議に反対した佐藤政権への不信を示していた。親書を介した接触は、直ちに首脳会談や国交正常化へ結びつかなかった。翌年、田中角栄首相が北京を訪れ、周恩来と交渉して共同声明に至る。その前史には、香港経由で届こうとした佐藤の働きかけがある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-interstellar--andrei-tarkovsky',
+      createdAt: '2026-12-20T06:25:50.952Z',
+      updatedAt: '2026-12-20T06:25:50.952Z',
+      a: W.interstellar,
+      b: W.gAndreiTarkovsky,
+      context: {
+        routeName: '自然の手ざわり',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『鏡』',
+        score: [4, 3, 4, 4],
+        headline: '宇宙映画に\n土の記憶',
+        slug: 'interstellar--andrei-tarkovsky',
+        relation: 'クリストファー・ノーラン『インターステラー』 ── 『鏡』 ── アンドレイ・タルコフスキー',
+        leftStation: 'インターステラー',
+        rightStation: 'タルコフスキー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>『インターステラー』の地上に吹く風や埃の手ざわりには、タルコフスキーの『鏡』から受け継いだ視線がある。ノーランは同作を大きな影響の一つに挙げた。</strong></p>' +
+          '<p>ノーランによれば、『鏡』を見せたのは撮影監督ホイテ・ヴァン・ホイテマであり、自然の要素を扱うその映画から、風や埃、水に関わる部分が『インターステラー』に影響した。ノーランは農場の場面で、埃や風を美化せず、それでも自然のまま美しく見せることを出発点にしたと語っている。</p>' +
+          '<p>タルコフスキーの『鏡』は1975年の作品で、記憶をたどるような映像の流れを持つ。宇宙へ向かう物語に受け継がれたのは、その筋立てではなく、地上の自然を触れられるものとして見つめる感覚だった。壮大な旅の前に、風が運ぶ埃が世界の危うさを知らせる。</p>'
       }
     }
   ];
