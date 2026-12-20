@@ -9030,5 +9030,31 @@ window.BC_SOURCES = {
    "url": "https://columbia.jp/artist-info/tomita/prof.html",
    "primary": true
   }
+ ],
+ "guy-fawkes--thames-river": [
+  {
+   "title": "Guy Fawkes' Lantern",
+   "site": "Ashmolean Museum",
+   "url": "https://britisharchaeology.ashmus.ox.ac.uk/highlights/guy-fawkes-lantern.html",
+   "primary": true
+  },
+  {
+   "title": "Guy Fawkes and the Gunpowder Plot",
+   "site": "Historic Royal Palaces",
+   "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/guy-fawkes-and-the-gunpowder-plot/",
+   "primary": true
+  },
+  {
+   "title": "ガイ・フォークス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "The Thames River Basin",
+   "site": "Thames Rivers Trust",
+   "url": "https://www.thamesriverstrust.org.uk/the-thames-river-basin/",
+   "primary": true
+  }
  ]
 };

@@ -1983,6 +1983,13 @@
       title: '冨田勲', type: '人物', year: '1932', creator: '作曲家・シンセサイザー奏者（1932–2016）',
       slug: 'isao-tomita', order: 284, image: '',
       summary: '日本の作曲家、編曲家、シンセサイザー奏者。クラシック音楽を電子音で再構成した作品や立体音響で知られる。'
+    },
+    gThamesRiver: {
+      title: 'テムズ川', type: '場所', year: '1605', creator: '自然形成',
+      slug: 'thames-river', order: 285, image: 'img/works/thames-river.jpg',
+      credit: '作者 Gb4dot_rivers.svg : * Gb4dot_merged_mapcolors.svg : Wereon ,／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gb4dot_rivers_England.png',
+      summary: 'イングランド南部を流れ、ロンドンを通る川。歴史的に人や物資を運ぶ水路としても使われてきた。'
     }
   };
 
@@ -11685,6 +11692,34 @@
           '<p><strong>コッポラは『地獄の黙示録』の音楽を冨田勲に依頼したが、冨田のレコード会社との契約が壁となり、実現しなかった。</strong></p>' +
           '<p>冨田のアルバム《惑星》を聴いたコッポラは、その音のようなサウンドトラックを望んだと冨田本人が回想している。冨田はフィリピンの撮影現場にも足を運び、参加に近づきながら、最後は契約上の理由で断念した。</p>' +
           '<p>完成作では、映画の音楽はコッポラの父カーマインらが担った。一方、冨田の《惑星》は、立体的な電子音響で知られる作品としてコッポラの構想を刺激した。映画に採用された音ではなく、採用されなかった作り手の音が、企画の初期に深く入り込んでいたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-guy-fawkes--thames-river',
+      createdAt: '2026-12-20T11:27:36.089Z',
+      updatedAt: '2026-12-20T11:27:36.089Z',
+      a: W.gGuyFawkes,
+      b: W.gThamesRiver,
+      context: {
+        routeName: '火薬の渡し',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '火薬の川運び',
+        score: [4, 3, 4, 4],
+        headline: '川を渡ったのは、\n火薬と逃げ道。',
+        slug: 'guy-fawkes--thames-river',
+        relation: 'ガイ・フォークス ── 火薬の川運び ── テムズ川',
+        leftStation: 'ガイ・フォークス',
+        rightStation: 'テムズ川',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1605年の火薬陰謀では、テムズ川は火薬を議事堂へ運ぶ水路であり、フォークスの逃走路としても計画に組み込まれていた。</strong></p>' +
+          '<p>議会の地下室を借りた一味は、スコットランドとの合同を検討する委員たちが同じ建物に滞在していたため、川向こうのランベスにロバート・ケイツビーの宿舎を確保した。保管した火薬や物資を、夜ごと船で運ぶためである。</p>' +
+          '<p>フォークスには、導火線に火をつけたあとテムズ川を渡って逃げる役目も予定されていた。川は陰謀の荷運びと、実行後の退路を結ぶ実務的な線だった。火薬の運搬はアシュモレアン博物館も記し、フォークスの逃走計画は伝記資料などに伝わる。</p>'
       }
     }
   ];
