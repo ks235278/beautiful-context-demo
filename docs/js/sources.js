@@ -8526,5 +8526,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_and_others_letter.jpg",
    "primary": true
   }
+ ],
+ "sakamoto-ryoma--yoshida-shoin": [
+  {
+   "title": "坂本龍馬",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E9%BE%8D%E9%A6%AC",
+   "primary": false
+  },
+  {
+   "title": "吉田松陰・文 略年譜",
+   "site": "萩市",
+   "url": "https://www.city.hagi.lg.jp/site/humi-hanamoyu/h9366.html",
+   "primary": true
+  },
+  {
+   "title": "象山ゆかりの偉人",
+   "site": "信州松代象山神社",
+   "url": "https://www.zozan.jp/relevant_people",
+   "primary": true
+  },
+  {
+   "title": "吉田松陰｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/217?c=10",
+   "primary": true
+  }
  ]
 };

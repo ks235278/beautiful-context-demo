@@ -1842,6 +1842,13 @@
       credit: '作者 Oren Jack Turner／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg',
       summary: '相対性理論などで知られるドイツ出身の理論物理学者。科学上の業績に加え、政治や平和をめぐる発言でも知られる。'
+    },
+    gYoshidaShoin: {
+      title: '吉田松陰', type: '人物', year: '1830', creator: '志士・思想家（1830–1859）',
+      slug: 'yoshida-shoin', order: 264, image: 'img/works/yoshida-shoin.jpg',
+      credit: '吉田松陰の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshida_Shoin2.jpg',
+      summary: '長州藩士・思想家。萩で松下村塾を主宰し、幕末から明治にかけて活躍する人々を育てた。'
     }
   };
 
@@ -10956,6 +10963,34 @@
           '<p><strong>1948年、ハンナ・アーレントとアルベルト・アインシュタインは、メナヘム・ベギンとヘルート党を批判する書簡に連名で署名した。</strong></p>' +
           '<p>書簡はベギンの訪米中、同党をファシスト党に近いと論じ、パレスチナでの過去の行動を問題にした。デイル・ヤシンでの暴力にも触れ、米国の人々にベギンと党の記録を知らせるべきだと訴えている。</p>' +
           '<p>二人は異なる分野で知られる人物だが、このときは同じ政治的声明の署名者だった。書簡は1948年12月4日付の『ニューヨーク・タイムズ』に掲載され、署名者一覧にはアーレントとアインシュタインの名が並ぶ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sakamoto-ryoma--yoshida-shoin',
+      createdAt: '2026-12-20T00:59:56.699Z',
+      updatedAt: '2026-12-20T00:59:56.699Z',
+      a: W.gSakamotoRyoma,
+      b: W.gYoshidaShoin,
+      context: {
+        routeName: '象山塾の縁',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '佐久間象山',
+        score: [3, 4, 4, 4],
+        headline: '同じ師の塾から、\n幕末を動かす二人へ。',
+        slug: 'sakamoto-ryoma--yoshida-shoin',
+        relation: '坂本龍馬 ── 佐久間象山 ── 吉田松陰',
+        leftStation: '坂本龍馬',
+        rightStation: '吉田松陰',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>坂本龍馬と吉田松陰は、ともに佐久間象山の門下で学んだ。二人を結ぶのは、幕末の知識人・象山が開いた私塾である。</strong></p>' +
+          '<p>龍馬は1853年12月、象山の私塾に入門し、砲術・漢学・蘭学などを学んだ。松陰は1851年に江戸で象山らに入門し、象山塾で砲術と蘭学を学んでいる。松陰の密航事件に象山が関係したとして投獄され、龍馬の師事期間は短かったとされる。</p>' +
+          '<p>1857年11月5日、松陰は杉家の敷地内に塾舎を設け、松下村塾を開いた。象山塾で学んだ二人は、同じ師のもとを経て、それぞれ別の場で幕末の人材や議論に関わっていく。</p>'
       }
     }
   ];
