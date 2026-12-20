@@ -2025,6 +2025,13 @@
       credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1960-December-Special-1.jpg',
       summary: '日本の映画監督。『羅生門』『七人の侍』『乱』などを監督した。'
+    },
+    gLightyear2022: {
+      title: '『バズ・ライトイヤー』', type: 'アニメ', year: '2022', creator: 'アンガス・マクレーン',
+      slug: 'lightyear-2022', order: 291, image: 'img/works/lightyear-2022.jpg',
+      credit: '作者 Disney Pixar Animation Studios／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Lightyear_movie_title_teaser.jpg',
+      summary: 'ピクサー制作のアニメーション映画。『トイ・ストーリー』の玩具バズ・ライトイヤーのもとになった宇宙飛行士を描く。'
     }
   };
 
@@ -11923,6 +11930,34 @@
           '<p><strong>1985年、黒澤明はシェイクスピアの『リア王』を、戦国時代の日本を舞台にした映画『乱』へ移し替えた。</strong></p>' +
           '<p>英国の老王をめぐる悲劇は、海を越え、毛利元就の三本の矢の教えとも結びつく。黒澤は三人の娘を三人の息子に置き換え、分国をめぐる父と子の物語を、台詞より映像で描いた。</p>' +
           '<p>構想はすぐ映画になったわけではない。『乱』の脚本初稿は1976年に完成していたが、資金調達が難航し、実現まで時間を要した。英語の戯曲が日本の戦国絵巻へ姿を変えるまで、企画は長く机上に留まっていたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-lasseter--lightyear-2022',
+      createdAt: '2026-12-20T14:48:30.393Z',
+      updatedAt: '2026-12-20T14:48:30.393Z',
+      a: W.gJohnLasseter,
+      b: W.gLightyear2022,
+      context: {
+        routeName: '玩具から宇宙へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: 'バズ・ライトイヤー',
+        score: [3, 4, 4, 4],
+        headline: '玩具の顔から、\n宇宙飛行士へ。',
+        slug: 'john-lasseter--lightyear-2022',
+        relation: 'ジョン・ラセター ── バズ・ライトイヤー ── 『バズ・ライトイヤー』',
+        leftStation: 'ジョン・ラセター',
+        rightStation: 'バズ・ライトイヤー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>ジョン・ラセターが生み出した玩具の宇宙飛行士は、2022年の映画で、その玩具のもとになった人物として描かれた。</strong></p>' +
+          '<p>ラセターは『トイ・ストーリー』の新しい玩具として、少年が夢中になる宇宙のヒーローを発想した。ピクサーによれば、映画『バズ・ライトイヤー』は玩具の起源となる宇宙飛行士の物語であり、アンガス・マクレーンが監督を務める。</p>' +
+          '<p>『トイ・ストーリー』のバズは、子ども部屋にいる玩具としてウッディと並ぶ。一方、2022年作では宇宙飛行士としてのバズが主役となり、声もクリス・エヴァンスが担った。ラセターの顔をモデルにしたという説は日本語版ウィキペディアに記載があるが、今回確認した公式資料では裏づけられなかったため、ここでは映画の設定として確認できる継承に絞った。</p>'
       }
     }
   ];

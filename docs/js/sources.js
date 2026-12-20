@@ -9188,5 +9188,37 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/754-ran",
    "primary": true
   }
+ ],
+ "john-lasseter--lightyear-2022": [
+  {
+   "title": "Tales from the Toy Box: The Story Behind Toy Story",
+   "site": "D23（ディズニー公式ファンクラブ）",
+   "url": "https://d23.com/story-behind-toy-story/",
+   "primary": true
+  },
+  {
+   "title": "Lightyear Is the Long-Awaited Origin Film Redefining Time and Space",
+   "site": "Disney News",
+   "url": "https://news.disney.com/lightyear-origin",
+   "primary": true
+  },
+  {
+   "title": "Lightyear",
+   "site": "Pixar Animation Studios",
+   "url": "https://www.pixar.com/lightyear",
+   "primary": true
+  },
+  {
+   "title": "ジョン・ラセター",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%A9%E3%82%BB%E3%82%BF%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "バズ・ライトイヤー (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%BA%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A4%E3%83%A4%E3%83%BC_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };
