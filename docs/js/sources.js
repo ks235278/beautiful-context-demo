@@ -9240,5 +9240,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BC%8F%E9%99%B8%E4%B8%8A%E6%94%BB%E6%92%83%E6%A9%9F",
    "primary": false
   }
+ ],
+ "tezuka-osamu--goethe-faust": [
+  {
+   "title": "ファウスト｜マンガ｜手塚治虫 TEZUKA OSAMU OFFICIAL",
+   "site": "手塚治虫公式サイト",
+   "url": "https://tezukaosamu.net/jp/manga/418.html",
+   "primary": true
+  },
+  {
+   "title": "ファウスト (ゲーテ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A6%E3%82%B9%E3%83%88_(%E3%82%B2%E3%83%BC%E3%83%86)",
+   "primary": false
+  },
+  {
+   "title": "『来るべき世界　ファウスト』（手塚 治虫）",
+   "site": "講談社",
+   "url": "https://www.kodansha.co.jp/comic/products/0000043830",
+   "primary": true
+  }
  ]
 };

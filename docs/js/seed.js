@@ -2039,6 +2039,13 @@
       credit: '一式陸上攻撃機の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:G4M-49.jpg',
       summary: '三菱が開発した日本海軍の双発陸上攻撃機。太平洋戦争で運用された。'
+    },
+    gGoetheFaust: {
+      title: '『ファウスト』', type: '戯曲', year: '1808', creator: 'ヨハン・ヴォルフガング・フォン・ゲーテ',
+      slug: 'goethe-faust', order: 293, image: 'img/works/goethe-faust.jpg',
+      credit: '『ファウスト』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Faust_by_Eug%C3%A8ne_Ferdinand_Victor_Delacroix.jpg',
+      summary: 'ゲーテがファウスト博士伝説をもとに書いた二部構成の韻文戯曲。第一部は1808年、第二部は1833年に発表された。'
     }
   };
 
@@ -11993,6 +12000,34 @@
           '<p><strong>1943年4月18日、山本五十六は前線部隊の視察に向かうため、一式陸上攻撃機に乗ってラバウルを発った。</strong></p>' +
           '<p>防衛省防衛研究所の展示は、山本が一式陸攻で移動を始め、ブーゲンビル島上空で米軍機に撃墜されて戦死した経緯を、国葬関係の史料とともに紹介している。機体の名は、海軍甲事件として記録された長官機撃墜の出来事に結びつく。</p>' +
           '<p>一式陸攻は三菱が開発した海軍の陸上攻撃機で、海上から離れた基地を出て長距離を飛ぶ機体だった。防衛研究所の別の展示では、山本が「い」号作戦後の前線視察に向かう途中だったことも確認できる。機種の説明を読むと、戦況を見に行く旅の足が、そのまま史料に残る事件の中心にあったことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tezuka-osamu--goethe-faust',
+      createdAt: '2026-12-20T16:04:02.082Z',
+      updatedAt: '2026-12-20T16:04:02.082Z',
+      a: W.gTezukaOsamu,
+      b: W.gGoetheFaust,
+      context: {
+        routeName: '名作を漫画に',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『ファウスト』の漫画化',
+        score: [3, 4, 4, 5],
+        headline: '戯曲は漫画へ\n手塚が描いた悪魔',
+        slug: 'tezuka-osamu--goethe-faust',
+        relation: '手塚治虫 ── 『ファウスト』の漫画化 ── 『ファウスト』',
+        leftStation: '手塚治虫',
+        rightStation: 'ゲーテ『ファウスト』',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>手塚治虫は、ゲーテの戯曲『ファウスト』を漫画化し、1950年1月15日に不二書房から単行本として発表した。</strong></p>' +
+          '<p>手塚プロダクションの作品解説によれば、手塚は中学生時代に原作を何度も読み、その印象を後年の『百物語』『ネオ・ファウスト』にも持ち込んだという。1950年の漫画版は、文学作品を漫画にすることに意欲的だった時期の仕事である。</p>' +
+          '<p>接点は題名だけではない。ゲーテの二部構成の戯曲を、手塚は当時の幻想的なアニメーション風のタッチで漫画に置き換えた。ひとつの物語が、読む韻文から絵とコマの連なりへ移る、その最初の手塚版がここにある。</p>'
       }
     }
   ];
