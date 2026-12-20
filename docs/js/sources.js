@@ -9220,5 +9220,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%BA%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A4%E3%83%A4%E3%83%BC_(%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "yamamoto-isoroku--mitsubishi-g4m": [
+  {
+   "title": "山本五十六の戦死",
+   "site": "防衛省防衛研究所",
+   "url": "https://www.nids.mod.go.jp/publication/showa100/showa6/",
+   "primary": true
+  },
+  {
+   "title": "太平洋戦争③　連合艦隊司令長官・山本五十六戦死８０年",
+   "site": "防衛省防衛研究所",
+   "url": "https://www.nids.mod.go.jp/military_archives/digital_siryo/pacificwar80th/pacificwar3.html",
+   "primary": true
+  },
+  {
+   "title": "一式陸上攻撃機",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BC%8F%E9%99%B8%E4%B8%8A%E6%94%BB%E6%92%83%E6%A9%9F",
+   "primary": false
+  }
  ]
 };

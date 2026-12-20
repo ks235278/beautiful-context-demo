@@ -2032,6 +2032,13 @@
       credit: '作者 Disney Pixar Animation Studios／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Lightyear_movie_title_teaser.jpg',
       summary: 'ピクサー制作のアニメーション映画。『トイ・ストーリー』の玩具バズ・ライトイヤーのもとになった宇宙飛行士を描く。'
+    },
+    gMitsubishiG4m: {
+      title: '一式陸上攻撃機', type: '乗り物', year: '1939', creator: '三菱重工業',
+      slug: 'mitsubishi-g4m', order: 292, image: 'img/works/mitsubishi-g4m.jpg',
+      credit: '一式陸上攻撃機の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:G4M-49.jpg',
+      summary: '三菱が開発した日本海軍の双発陸上攻撃機。太平洋戦争で運用された。'
     }
   };
 
@@ -11958,6 +11965,34 @@
           '<p><strong>ジョン・ラセターが生み出した玩具の宇宙飛行士は、2022年の映画で、その玩具のもとになった人物として描かれた。</strong></p>' +
           '<p>ラセターは『トイ・ストーリー』の新しい玩具として、少年が夢中になる宇宙のヒーローを発想した。ピクサーによれば、映画『バズ・ライトイヤー』は玩具の起源となる宇宙飛行士の物語であり、アンガス・マクレーンが監督を務める。</p>' +
           '<p>『トイ・ストーリー』のバズは、子ども部屋にいる玩具としてウッディと並ぶ。一方、2022年作では宇宙飛行士としてのバズが主役となり、声もクリス・エヴァンスが担った。ラセターの顔をモデルにしたという説は日本語版ウィキペディアに記載があるが、今回確認した公式資料では裏づけられなかったため、ここでは映画の設定として確認できる継承に絞った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamamoto-isoroku--mitsubishi-g4m',
+      createdAt: '2026-12-20T15:38:47.010Z',
+      updatedAt: '2026-12-20T15:38:47.010Z',
+      a: W.gYamamotoIsoroku,
+      b: W.gMitsubishiG4m,
+      context: {
+        routeName: '前線視察の乗機',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '海軍甲事件',
+        score: [3, 3, 4, 4],
+        headline: '前線へ向かう長官を\n運んだ陸攻',
+        slug: 'yamamoto-isoroku--mitsubishi-g4m',
+        relation: '山本五十六 ── 海軍甲事件 ── 一式陸上攻撃機',
+        leftStation: '山本五十六',
+        rightStation: '一式陸攻',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1943年4月18日、山本五十六は前線部隊の視察に向かうため、一式陸上攻撃機に乗ってラバウルを発った。</strong></p>' +
+          '<p>防衛省防衛研究所の展示は、山本が一式陸攻で移動を始め、ブーゲンビル島上空で米軍機に撃墜されて戦死した経緯を、国葬関係の史料とともに紹介している。機体の名は、海軍甲事件として記録された長官機撃墜の出来事に結びつく。</p>' +
+          '<p>一式陸攻は三菱が開発した海軍の陸上攻撃機で、海上から離れた基地を出て長距離を飛ぶ機体だった。防衛研究所の別の展示では、山本が「い」号作戦後の前線視察に向かう途中だったことも確認できる。機種の説明を読むと、戦況を見に行く旅の足が、そのまま史料に残る事件の中心にあったことが見えてくる。</p>'
       }
     }
   ];
