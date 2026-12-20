@@ -8840,5 +8840,25 @@ window.BC_SOURCES = {
    "url": "https://walkoffame.com/john-lasseter/",
    "primary": true
   }
+ ],
+ "vincent-van-gogh--absinthe": [
+  {
+   "title": "Café Table with Absinthe",
+   "site": "Van Gogh Museum",
+   "url": "https://www.vangoghmuseum.nl/en/collection/s0186V1962",
+   "primary": true
+  },
+  {
+   "title": "Vincent van Gogh and the Thujone Connection",
+   "site": "JAMA",
+   "url": "https://jamanetwork.com/journals/jama/article-abstract/375219",
+   "primary": false
+  },
+  {
+   "title": "Absinthe: Swiss local product leaves behind its shady past",
+   "site": "スイス連邦外務省（About Switzerland）",
+   "url": "https://www.aboutswitzerland.eda.admin.ch/en/absinthe-swiss-local-product-leaves-behind-its-shady-past",
+   "primary": true
+  }
  ]
 };

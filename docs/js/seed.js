@@ -1931,6 +1931,13 @@
       credit: '作者 nicolas genin from Paris, France／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Lasseter_2_cropped_2009.jpg',
       summary: 'アメリカの映画監督、プロデューサー、アニメーション作家。『トイ・ストーリー』などを監督し、宮崎駿作品の英語版制作にも携わった。'
+    },
+    gAbsinthe: {
+      title: 'アブサン', type: '酒類', year: '1887', creator: 'フィンセント・ファン・ゴッホ',
+      slug: 'absinthe', order: 277, image: 'img/works/absinthe.jpg',
+      credit: '作者 Eric Litton／CC BY-SA 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg',
+      summary: 'ニガヨモギ、アニス、フェンネルなどの植物を蒸留してつくる酒。19世紀のパリでは芸術家たちにも親しまれ、絵の題材にもなった。'
     }
   };
 
@@ -11409,6 +11416,34 @@
           '<p><strong>『風立ちぬ』の宮崎駿とジョン・ラセターを結ぶのは、ラセターが製作総指揮を務めた『千と千尋の神隠し』の英語版である。</strong></p>' +
           '<p>ラセターは『風立ちぬ』の賞レースで競った『アナと雪の女王』の製作総指揮者として知られるが、宮崎との仕事はそれ以前にさかのぼる。2002年の米国公開時、彼は英語版の製作総指揮を担い、脚本の英訳や声優の配役に関わった。</p>' +
           '<p>宮崎は当時のインタビューで、ラセターが米国公開への道を切り開いてくれたと語り、彼を古くからの友人と呼んだ。二人の接点は競合作の肩書だけではない。作品の意図を守りながら、宮崎の映画を英語圏の観客へ届ける役をラセターが引き受けていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vincent-van-gogh--absinthe',
+      createdAt: '2026-12-20T07:16:23.514Z',
+      updatedAt: '2026-12-20T07:16:23.514Z',
+      a: W.lVangogh,
+      b: W.gAbsinthe,
+      context: {
+        routeName: 'パリの一杯',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'カフェ・テーブル・ウィズ・アブサン',
+        score: [3, 4, 4, 5],
+        headline: 'カフェの卓上に、\n緑の酒が描かれた。',
+        slug: 'vincent-van-gogh--absinthe',
+        relation: 'フィンセント・ファン・ゴッホ ── カフェ・テーブル・ウィズ・アブサン ── アブサン',
+        leftStation: 'ゴッホ',
+        rightStation: 'アブサン',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>パリのカフェで見かけたアブサンは、ゴッホにとって酒であり、絵の題材でもあった。</strong></p>' +
+          '<p>1887年、パリにいたゴッホは、グラスと水差しを置いたカフェの卓上を描いた。作品は現在、アムステルダムのゴッホ美術館が所蔵する「Café Table with Absinthe（カフェ・テーブル・ウィズ・アブサン）」である。街の一杯が、絵のなかでは静物としてテーブルに残った。</p>' +
+          '<p>アブサンはニガヨモギなどの植物を使う蒸留酒で、19世紀には芸術家のあいだにも広まった。ゴッホの飲酒と病状を結びつける説もあるが、JAMA掲載の論文は、アブサン依存が病状を悪化させた可能性を論じるもので、単純な原因と結果を確定したものではない。</p>'
       }
     }
   ];
