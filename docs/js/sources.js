@@ -8966,5 +8966,37 @@ window.BC_SOURCES = {
    "url": "https://www.city.arao.lg.jp/pdf/dlPq%3D22515_filelib_e4a19deffa8d0394a029fd34de1ad335.pdf#page=1",
    "primary": true
   }
+ ],
+ "takashi-yamazaki--eiji-tsuburaya": [
+  {
+   "title": "「特撮の神様」円谷英二、日本人「初」のVES殿堂入り",
+   "site": "マイナビニュース",
+   "url": "https://news.mynavi.jp/article/20251110-3648797/",
+   "primary": false
+  },
+  {
+   "title": "創業者・円谷 英二",
+   "site": "円谷プロダクション",
+   "url": "https://qia.wpx.jp/company/eiji/",
+   "primary": true
+  },
+  {
+   "title": "生誕120年 円谷英二展",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/exhibition/tsuburaya120/",
+   "primary": true
+  },
+  {
+   "title": "円谷英二",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E8%B0%B7%E8%8B%B1%E4%BA%8C",
+   "primary": false
+  },
+  {
+   "title": "File:Eiji Tsuburaya 1966.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eiji_Tsuburaya_1966.jpg",
+   "primary": false
+  }
  ]
 };

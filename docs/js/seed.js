@@ -1971,6 +1971,13 @@
       credit: '宮崎滔天の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Miyazaki_Toten.jpg',
       summary: '熊本出身の社会運動家。中国革命に関わり、孫文の革命運動を支援した。'
+    },
+    gEijiTsuburaya: {
+      title: '円谷英二', type: '人物', year: '1901', creator: '特撮監督（1901–1970）',
+      slug: 'eiji-tsuburaya', order: 283, image: 'img/works/eiji-tsuburaya.jpg',
+      credit: '作者 Tsuburaya Productions／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Eiji_Tsuburaya_1966.jpg',
+      summary: '日本の特撮監督。東宝で映画の特殊撮影を手がけ、円谷特技プロダクション（現・円谷プロダクション）を創設した。'
     }
   };
 
@@ -11617,6 +11624,34 @@
           '<p><strong>1897年、東京で出会った宮崎滔天は、孫文の革命運動を支え、その半生を記した自伝を中国へ渡る言葉にした。</strong></p>' +
           '<p>滔天は1902年、東京で『三十三年の夢』を刊行した。中国革命に身を投じた自らの歩みをつづるこの本は、翌1903年、章士釗によって中国語の『孫逸仙』として抄訳された。題名は孫文の名を掲げ、本文には滔天が見た革命家の姿が運ばれた。</p>' +
           '<p>台湾の国立国父紀念館が掲載する研究概要は、この訳録が中国革命家のあいだに孫文の革命家像を形づくるうえで影響したとする。日本での出会いから始まった支援は、滔天の自伝を経て、中国で孫文を紹介する本へつながった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-takashi-yamazaki--eiji-tsuburaya',
+      createdAt: '2026-12-20T10:36:44.978Z',
+      updatedAt: '2026-12-20T10:36:44.978Z',
+      a: W.gTakashiYamazaki,
+      b: W.gEijiTsuburaya,
+      context: {
+        routeName: '特撮の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '本物に見せる特撮',
+        score: [3, 4, 4, 5],
+        headline: '模型の街から、\n本物の手触りへ。',
+        slug: 'takashi-yamazaki--eiji-tsuburaya',
+        relation: '山崎貴 ── 本物に見せる特撮 ── 円谷英二',
+        leftStation: '山崎貴',
+        rightStation: '円谷英二',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>山崎貴は、円谷英二が特撮で追求した「本物に見えること」を、現在のVFX制作でも参考にしている。</strong></p>' +
+          '<p>山崎は円谷の仕事について、光の当て方やアングルなどを通して、特撮で作ったものを実物らしく見せる努力に学んでいると語った。技術そのものをなぞるのではなく、映像の中に現実感を立ち上げる姿勢を受け取っている。</p>' +
+          '<p>円谷はミニチュアや合成を使い、空想の出来事を体感できるような臨場感で描いた。山崎の仕事ではCGを含むVFXがその手段となるが、観客に本物と思わせるという目標は重なる。撮影台の模型からデジタルの画面へ、道具が変わっても問いは続いている。</p>'
       }
     }
   ];
