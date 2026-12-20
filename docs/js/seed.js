@@ -2100,6 +2100,13 @@
       credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1962-April-early-7.jpg',
       summary: '『ゴジラ』などの特撮映画を監督した映画監督。黒澤明とは助監督時代からの親友で、『夢』では演出補佐を務めた。'
+    },
+    gIiNaosuke: {
+      title: '井伊直弼', type: '人物', year: '1815', creator: '幕府大老・彦根藩主（1815–1860）',
+      slug: 'ii-naosuke', order: 302, image: 'img/works/ii-naosuke.jpg',
+      credit: '作者 京狩野家第9代 狩野永岳 (Kanō Eigaku (1790～1867))／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ii_Naosuke.jpg',
+      summary: '江戸時代末期の幕府大老、彦根藩主。桜田門外の変で暗殺された。'
     }
   };
 
@@ -12362,6 +12369,34 @@
           '<p><strong>『夢』で演出補佐を務めたのは、『ゴジラ』シリーズの監督として知られる本多猪四郎である。</strong></p>' +
           '<p>本多は黒澤明と助監督時代からの友人だった。国立映画アーカイブの所蔵資料にも、『夢』のスタッフとして「演出補佐　本多猪四郎」と記録されている。肩書きは監督でも、作品の制作現場を支える役割を担った。</p>' +
           '<p>本多の公式サイトは、『乱』『夢』『八月の狂詩曲』『まあだだよ』でも演出補佐として黒澤を助けたと紹介する。怪獣映画の巨匠と、夢の映像を組み立てる黒澤。その交点は、長年の友情が晩年の現場で続いたことにある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kamakura--ii-naosuke',
+      createdAt: '2026-12-20T21:34:51.737Z',
+      updatedAt: '2026-12-20T21:34:51.737Z',
+      a: W.gKamakura,
+      b: W.gIiNaosuke,
+      context: {
+        routeName: '墓所を結ぶ糸',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '上行寺の広木松之介の墓',
+        score: [3, 3, 3, 2],
+        headline: '鎌倉の寺に眠る\n直弼襲撃の一人',
+        slug: 'kamakura--ii-naosuke',
+        relation: '鎌倉 ── 上行寺の広木松之介の墓 ── 井伊直弼',
+        leftStation: '鎌倉',
+        rightStation: '井伊直弼',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>鎌倉の上行寺には、井伊直弼を襲った水戸浪士の一人、広木松之介の墓がある。墓所が、鎌倉と桜田門外の変をつないでいる。</strong></p>' +
+          '<p>広木は、1860年の桜田門外の変で大老・井伊直弼を襲撃した水戸藩士の一人として記録される。鎌倉の記事は、上行寺にその墓があると記している。</p>' +
+          '<p>寺の紹介では、広木は鎌倉へ逃れて上行寺にかくまわれたと伝わる。事件の舞台から離れた鎌倉に墓が残ることで、直弼の暗殺は江戸の路上だけで完結せず、襲撃者のその後を伝える土地にも結びつく。</p>'
       }
     }
   ];

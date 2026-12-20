@@ -9478,5 +9478,31 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/28700",
    "primary": false
   }
+ ],
+ "kamakura--ii-naosuke": [
+  {
+   "title": "鎌倉",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89",
+   "primary": false
+  },
+  {
+   "title": "井伊直弼",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BC%8A%E7%9B%B4%E5%BC%BC",
+   "primary": false
+  },
+  {
+   "title": "桜田門外の変",
+   "site": "コトバンク（日本大百科全書）",
+   "url": "https://kotobank.jp/word/%E6%A1%9C%E7%94%B0%E9%96%80%E5%A4%96%E3%81%AE%E5%A4%89-68811",
+   "primary": false
+  },
+  {
+   "title": "第1章 江戸の大事件",
+   "site": "東京都立図書館",
+   "url": "https://www.library.metro.tokyo.lg.jp/bunkaweek/2021/chapter1/",
+   "primary": true
+  }
  ]
 };
