@@ -9280,5 +9280,25 @@ window.BC_SOURCES = {
    "url": "https://www.kadokawa.co.jp/product/199999128701/",
    "primary": true
   }
+ ],
+ "hayao-miyazaki--jiro-horikoshi": [
+  {
+   "title": "風立ちぬ（2013）",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  },
+  {
+   "title": "「野中くん発　ジブリだより」 7月号",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/info/009338/",
+   "primary": true
+  },
+  {
+   "title": "堀越二郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E4%BA%8C%E9%83%8E",
+   "primary": false
+  }
  ]
 };

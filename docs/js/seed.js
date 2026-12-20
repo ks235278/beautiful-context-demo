@@ -2046,6 +2046,11 @@
       credit: '『ファウスト』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Faust_by_Eug%C3%A8ne_Ferdinand_Victor_Delacroix.jpg',
       summary: 'ゲーテがファウスト博士伝説をもとに書いた二部構成の韻文戯曲。第一部は1808年、第二部は1833年に発表された。'
+    },
+    gJiroHorikoshi: {
+      title: '堀越二郎', type: '人物', year: '1903', creator: '航空技術者（1903–1982）',
+      slug: 'jiro-horikoshi', order: 294, image: '',
+      summary: '零式艦上戦闘機の設計者として知られる日本の航空技術者。宮崎駿監督の映画『風立ちぬ』では、彼の半生をもとにした主人公が描かれた。'
     }
   };
 
@@ -12056,6 +12061,34 @@
           '<p><strong>森村桂のニューカレドニア旅行記は、1984年、原田知世主演の角川映画『天国にいちばん近い島』へと形を変えた。</strong></p>' +
           '<p>映画は1984年12月15日に公開され、原田は主人公の万里を演じた。KADOKAWAの作品情報には、原作が森村桂、監督が大林宣彦と記されている。</p>' +
           '<p>原作は森村自身がニューカレドニアで過ごした半年の記録であり、映画はその題と島の設定を受け継いだ。草加市立歴史民俗資料館が所蔵する映画ポスターの解説によれば、ポスター裏面には原作者・森村のコメントも載っていた。旅を書いた人と、旅を演じた人。二人を結んだのは、現地の記録から生まれた一作である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hayao-miyazaki--jiro-horikoshi',
+      createdAt: '2026-12-20T17:21:49.902Z',
+      updatedAt: '2026-12-20T17:21:49.902Z',
+      a: W.gHayaoMiyazaki,
+      b: W.gJiroHorikoshi,
+      context: {
+        routeName: '映画の主人公',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『風立ちぬ』',
+        score: [3, 4, 5, 4],
+        headline: '設計者が、\n映画の主人公に。',
+        slug: 'hayao-miyazaki--jiro-horikoshi',
+        relation: '宮崎駿 ── 映画『風立ちぬ』 ── 堀越二郎',
+        leftStation: '宮崎駿',
+        rightStation: '堀越二郎',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>宮崎駿は、零戦の設計者・堀越二郎の半生をもとに、映画『風立ちぬ』の主人公を生み出した。</strong></p>' +
+          '<p>堀越は1903年生まれの航空技術者で、零式艦上戦闘機の設計者として知られる。宮崎が描いたのは伝記映画ではなく、堀越と作家・堀辰雄、二人の半生を融合させた新たな人物だった。</p>' +
+          '<p>そのため、映画の二郎には実在の設計者の仕事と、堀辰雄の小説から取り入れた物語の要素が重なる。空を夢見る技術者を描く作品の出発点には、航空史に名を残した一人の設計者がいる。</p>'
       }
     }
   ];
