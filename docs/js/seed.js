@@ -1997,6 +1997,13 @@
       credit: '辻政信の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tuji_Masanobu.jpg',
       summary: '陸軍の作戦参謀を務め、戦後は政治家となった人物。1961年にラオスで行方不明となり、のちに死亡宣告された。'
+    },
+    gAkutagawaRyunosuke: {
+      title: '芥川龍之介', type: '人物', year: '1892', creator: '日本の作家（1892–1927）',
+      slug: 'akutagawa-ryunosuke', order: 287, image: 'img/works/akutagawa-ryunosuke.jpg',
+      credit: '作者 - The person in the photo is Ryunosuke Akutagawa.／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:AkutagawaRyunosuke.jpg',
+      summary: '短編小説を中心に、日本近代文学を代表する作品を残した作家。初期には西洋文学の翻訳も手がけた。'
     }
   };
 
@@ -11783,6 +11790,34 @@
           '<p><strong>H・G・ウェルズが1898年に発表した小説『宇宙戦争』を、スティーヴン・スピルバーグは2005年、現代のニュージャージーを舞台に映画化した。</strong></p>' +
           '<p>映画の製作会社アンブリンは、スピルバーグ監督作をウェルズの小説に基づく現代版として紹介している。物語は火星人の侵攻を、米国の一つの家族が生き延びようとする視点から描く。</p>' +
           '<p>英国映画協会（BFI）によれば、ウェルズの1898年の物語は1953年にも映画化され、スピルバーグ版は同じ侵略小説を2005年のニュージャージーに置いた。原作の作者と映画の監督をつなぐのは、百年以上を隔てて映像化された一冊である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-anatole-france--akutagawa-ryunosuke',
+      createdAt: '2026-12-20T13:08:28.698Z',
+      updatedAt: '2026-12-20T13:08:28.698Z',
+      a: W.xFrance,
+      b: W.gAkutagawaRyunosuke,
+      context: {
+        routeName: '翻訳の入口',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『バルタザアル』',
+        score: [3, 4, 4, 3],
+        headline: '芥川の筆名が\n運んだフランス',
+        slug: 'anatole-france--akutagawa-ryunosuke',
+        relation: 'アナトール・フランス ── 『バルタザアル』 ── 芥川龍之介',
+        leftStation: 'アナトール・フランス',
+        rightStation: '芥川龍之介',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>芥川龍之介は学生時代、アナトール・フランスの短編『バルタザアル』を訳し、作家活動の初期にその名を筆名の陰に置いた。</strong></p>' +
+          '<p>1914年、芥川は同人誌『新思潮』に「柳川隆之助」の筆名で『バルタザアル』の和訳を寄稿した。青空文庫の作品ページにも、原作者をフランス、訳者を芥川と記し、初出を同年二月の『新思潮』としている。</p>' +
+          '<p>訳文は、アナトール・フランスの物語を日本語で読む入口であると同時に、芥川の初期の仕事を示す記録でもある。原作名と訳者名が同じ作品の上に並ぶことで、作家として知られる芥川が、まず他者の文章を読み解き移し替える仕事から誌面に現れたことが見えてくる。</p>'
       }
     }
   ];

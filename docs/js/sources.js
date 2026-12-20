@@ -9096,5 +9096,25 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/lists/hg-wells-10-essential-film-adaptations",
    "primary": false
   }
+ ],
+ "anatole-france--akutagawa-ryunosuke": [
+  {
+   "title": "図書カード：バルタザアル",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000338/card2289.html",
+   "primary": true
+  },
+  {
+   "title": "芥川龍之介",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B",
+   "primary": false
+  },
+  {
+   "title": "アナトール・フランス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
+   "primary": false
+  }
  ]
 };
