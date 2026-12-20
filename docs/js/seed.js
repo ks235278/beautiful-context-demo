@@ -2114,6 +2114,13 @@
       credit: '作者 Philip Romano／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg',
       summary: 'アメリカの俳優。タランティーノ監督作を含む多くの映画に出演している。'
+    },
+    gJohnKeats: {
+      title: 'ジョン・キーツ', type: '人物', year: '1795', creator: '詩人（1795–1821）',
+      slug: 'john-keats', order: 304, image: 'img/works/john-keats.jpg',
+      credit: '作者 William Hilton／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Keats_by_William_Hilton_circa_1822.jpg',
+      summary: 'イギリスの詩人。『ギリシアの壺のオード』などの詩で、芸術と時間、移ろう生の関係を描いた。'
     }
   };
 
@@ -12432,6 +12439,34 @@
           '<p><strong>1948年12月21日生まれのサミュエル・L・ジャクソンは、クエンティン・タランティーノ監督作『ジャッキー・ブラウン』で主演し、1998年のベルリン国際映画祭で男優賞の銀熊賞を受けた。</strong></p>' +
           '<p>映画はエルモア・レナードの小説『ラム・パンチ』をもとに、タランティーノが脚本と監督を担い、1997年に公開された。ベルリン国際映画祭の公式記録は、1998年のコンペティション作品として監督と出演者を記し、ジャクソンに最優秀男優賞を授与したと記録する。</p>' +
           '<p>ジャクソンは武器商人オーデル・ロビーを演じた。ゴールデングローブ賞の記録でも、作品とタランティーノの監督・脚本、ジャクソンの出演が確認でき、ジャクソンは1998年のミュージカル／コメディ部門主演男優賞にノミネートされている。誕生日から作品へ、作品から賞へとたどると、二人の協働が国際映画祭の記録に刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-bob-dylan--john-keats',
+      createdAt: '2026-12-20T22:23:36.053Z',
+      updatedAt: '2026-12-20T22:23:36.053Z',
+      a: W.xDylan,
+      b: W.gJohnKeats,
+      context: {
+        routeName: '詩から歌へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'キーツの詩を読んだ経験',
+        score: [4, 4, 4, 5],
+        headline: '若き日の歌に\nキーツの名が響く',
+        slug: 'bob-dylan--john-keats',
+        relation: 'ボブ・ディラン ── キーツの詩を読んだ経験 ── ジョン・キーツ',
+        leftStation: 'ボブ・ディラン',
+        rightStation: 'ジョン・キーツ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ボブ・ディランは、初期の曲を書いたころにはキーツらの詩を多く読んでいたと語っている。</strong></p>' +
+          '<p>つながりは、誰かが二人の名を並べたことだけではない。ディランは2004年のインタビューで、初期の曲を書いたころには多くの詩を読んでいて、バイロンやキーツ、ジョン・ダンらを挙げた。詩が歌の材料として、耳に届く言葉へ移っていく、その手前の読書の記憶である。</p>' +
+          '<p>キーツの「ギリシアの壺のオード」には、時を止めた器の人物や、永遠に続く歌への憧れとためらいがある。詩の解説は、彼が芸術と生の有限さをめぐる矛盾をこの作品に込めたと読む。ディランの言葉から特定の曲への影響までは断定できないが、詩を読み、歌を書くという往復が二人を結んでいる。</p>'
       }
     }
   ];

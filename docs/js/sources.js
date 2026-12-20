@@ -9530,5 +9530,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9F%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BBL%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
    "primary": false
   }
+ ],
+ "bob-dylan--john-keats": [
+  {
+   "title": "'I always admired true artists, so I learned from them': When the enigmatic Bob Dylan opened up in 2004",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/entertainment/music/la-et-ms-archives-bob-dylan-20161013-snap-story.html",
+   "primary": true
+  },
+  {
+   "title": "John Keats: “Ode on a Grecian Urn”",
+   "site": "Poetry Foundation",
+   "url": "https://www.poetryfoundation.org/articles/145240/john-keats-ode-on-a-grecian-urn",
+   "primary": false
+  },
+  {
+   "title": "ジョン・キーツ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%BC%E3%83%84",
+   "primary": false
+  },
+  {
+   "title": "ボブ・ディラン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%83%BB%E3%83%87%E3%82%A3%E3%83%A9%E3%83%B3",
+   "primary": false
+  }
  ]
 };
