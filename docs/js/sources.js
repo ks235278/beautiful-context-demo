@@ -8492,5 +8492,19 @@ window.BC_SOURCES = {
    "url": "https://www.interviewmagazine.com/film/obvious-history-spike-jonze-wooed-sofia-coppola-fat-suit",
    "primary": false
   }
+ ],
+ "war-of-the-worlds-2005--steven-spielberg": [
+  {
+   "title": "War of the Worlds (2005)",
+   "site": "Paramount Pictures",
+   "url": "https://www.paramountpictures.com/movies/war-of-the-worlds-2005",
+   "primary": true
+  },
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  }
  ]
 };
