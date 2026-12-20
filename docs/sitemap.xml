@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tower-of-london--richard-iii/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--bread/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/takeda-tetsuya--jackie-chan/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rock-and-roll-hall-of-fame--jimi-hendrix/</loc><lastmod>2026-12-21</lastmod></url>
@@ -36,7 +37,7 @@
   <url><loc>https://beautifulcontext.com/c/the-grapes-of-wrath--john-ford/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yoshida-shoin--ekoin/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--matsue-tetsuaki/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/natsume-soseki--tower-of-london/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/natsume-soseki--tower-of-london/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/peter-gabriel--rosanna-arquette/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--yoshida-shoin/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hannah-arendt--albert-einstein/</loc><lastmod>2026-12-20</lastmod></url>
@@ -371,6 +372,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/tower-of-london/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/richard-iii/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/night-on-the-galactic-railroad/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/bread/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/takeda-tetsuya/</loc><lastmod>2026-12-21</lastmod></url>
@@ -437,7 +440,6 @@
   <url><loc>https://beautifulcontext.com/w/kono-sekai-no-katasumi-ni/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsue-tetsuaki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/natsume-soseki/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/tower-of-london/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-gabriel/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rosanna-arquette/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakamoto-ryoma/</loc><lastmod>2026-12-20</lastmod></url>
@@ -670,9 +672,9 @@
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>

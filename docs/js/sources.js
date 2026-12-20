@@ -9392,5 +9392,31 @@ window.BC_SOURCES = {
    "url": "https://www.edo-tokyo-museum.or.jp/library/reference/10625.html",
    "primary": true
   }
+ ],
+ "tower-of-london--richard-iii": [
+  {
+   "title": "The Princes in the Tower: murdered or survived?",
+   "site": "Historic Royal Palaces",
+   "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-princes-in-the-tower/",
+   "primary": true
+  },
+  {
+   "title": "Who was Richard III?",
+   "site": "University of Leicester",
+   "url": "https://le.ac.uk/richard-iii/richard-iii-and-leicester/who-was-richard-iii",
+   "primary": true
+  },
+  {
+   "title": "ロンドン塔",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E5%A1%94",
+   "primary": false
+  },
+  {
+   "title": "リチャード3世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%893%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };

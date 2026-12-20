@@ -2079,6 +2079,13 @@
       credit: '作者 Peggy Greb, USDA ARS／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Various_grains.jpg',
       summary: '小麦粉などの粉を主原料に、生地を発酵させて焼き上げる食品。形や材料は土地や作り手によってさまざまに変わる。'
+    },
+    gRichardIii: {
+      title: 'リチャード3世', type: '人物', year: '1452', creator: 'イングランド王（1452–1485）',
+      slug: 'richard-iii', order: 299, image: 'img/works/richard-iii.jpg',
+      credit: 'リチャード3世の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Richard_III.jpg',
+      summary: 'ヨーク公リチャードとセシリー・ネヴィルの子。1483年に即位し、ヨーク朝最後のイングランド王となった。'
     }
   };
 
@@ -12229,6 +12236,34 @@
           '<p><strong>『銀河鉄道の夜』でジョバンニは、働いて得た銀貨でパンを買い、家へ急ぐ。</strong></p>' +
           '<p>青空文庫に掲載された本文では、活版所の仕事を終えたジョバンニがパン屋に寄り、パンの塊を一つと角砂糖を買う。銀河鉄道の夜が始まる前に置かれた、家計を助ける少年の日常の買い物である。</p>' +
           '<p>パンは小麦粉などを使った生地を発酵させ、焼いて作る食品だ。作中では種類や味を細かく語られないが、銀貨を使う具体的な暮らしの品として登場する。幻想の旅が、こうした手に取れる食べ物のある生活から立ち上がるところに、この作品の足場が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tower-of-london--richard-iii',
+      createdAt: '2026-12-20T19:51:41.754Z',
+      updatedAt: '2026-12-20T19:51:41.754Z',
+      a: W.gTowerOfLondon,
+      b: W.gRichardIii,
+      context: {
+        routeName: '塔の王位継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '塔に入った二人の王子',
+        score: [3, 4, 5, 5],
+        headline: '塔に入った王子、\n叔父は王となった。',
+        slug: 'tower-of-london--richard-iii',
+        relation: 'ロンドン塔 ── 塔に入った二人の王子 ── リチャード3世',
+        leftStation: 'ロンドン塔',
+        rightStation: 'リチャード3世',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1483年、後のリチャード3世は甥のエドワード5世と弟リチャードをロンドン塔に入れ、その年の7月に王として戴冠した。</strong></p>' +
+          '<p>兄エドワード4世の死後、グロスター公リチャードは幼いエドワードの後見人となった。エドワードは戴冠の準備のため塔に置かれ、弟も後から合流する。塔は新王が戴冠式まで滞在する場所でもあった。</p>' +
+          '<p>ところが議会が二人を庶子と宣言し、叔父が王位につく。二人の王子は塔で最後に目撃された後、消息を絶った。1674年、塔で子ども二人の骨が見つかり、王子たちのものと考えられたが、誰が何をしたのかは確定していない。王の居所であり、王位をめぐる争いの舞台でもあった塔に、リチャード3世の治世の謎が残る。</p>'
       }
     }
   ];
