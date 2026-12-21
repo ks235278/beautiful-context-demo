@@ -2196,6 +2196,13 @@
       credit: '作者 Рустам Абдрахимов／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4_-_panoramio_(1).jpg',
       summary: 'モスクワ中心部にある城塞。宮殿や大聖堂を含む複合施設で、ソ連時代には政府中枢を指す呼び名にもなった。'
+    },
+    gKingKongManga1967: {
+      title: '『キングコング』', type: '漫画', year: '1967', creator: '伊東章夫',
+      slug: 'king-kong-manga-1967', order: 316, image: 'img/works/king-kong-manga-1967.jpg',
+      credit: '作者 The chain of ownership of RKO properties after its demise in／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Kong_Fay_Wray_1933.jpg',
+      summary: '1967年のテレビアニメ放送に合わせて、『ぼくら』に連載されたコミカライズ版。キングコングと少年ボビーの物語を漫画にした作品。'
     }
   };
 
@@ -12906,6 +12913,34 @@
           '<p><strong>1949年12月、初訪ソの毛沢東はモスクワ到着の当日、クレムリンでスターリンと会見した。</strong></p>' +
           '<p>駅に降り立った毛沢東を待っていたのは、モスクワの冬だけではない。米国務省の当時の記録にも、到着したその日にクレムリンでスターリンらに会ったとある。</p>' +
           '<p>この会見は、建国直後の中国がソ連と結ぶ関係を探る長い滞在の入口だった。クレムリンは城壁に囲まれた場所であると同時に、ソ連の権力中枢を指す言葉でもあった。そこへ着いたばかりの毛が招かれたことに、二つの国の新しい距離が表れている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ishiro-honda--king-kong-manga-1967',
+      createdAt: '2026-12-21T04:40:07.815Z',
+      updatedAt: '2026-12-21T04:40:07.815Z',
+      a: W.gIshiroHonda,
+      b: W.gKingKongManga1967,
+      context: {
+        routeName: '怪獣の演じ方',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'キングコング対ゴジラ',
+        score: [4, 3, 4, 5],
+        headline: '着ぐるみの怪獣に、\n監督は人間を見た。',
+        slug: 'ishiro-honda--king-kong-manga-1967',
+        relation: '本多猪四郎 ── キングコング対ゴジラ ── 『キングコング』',
+        leftStation: '本多猪四郎',
+        rightStation: 'キングコング',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>本多猪四郎は『キングコング対ゴジラ』を監督し、着ぐるみの中に人がいると見えてしまう怪獣の演技に抵抗を示した。</strong></p>' +
+          '<p>1962年公開の同作で、本多はアメリカ生まれのキングコングをゴジラと対決させた。監督の公式サイトは、キングコングを円谷英二が特撮の手本とした存在と紹介し、本多が俳優の反応を細かく織り込んで特撮場面をつないだと記している。</p>' +
+          '<p>その後、日本で放送されたテレビアニメ版に合わせ、伊東章夫は『ぼくら』でコミカライズを連載した。映画では着ぐるみの動きに人間が透けることを気にした本多のキングコングが、漫画では線とコマの中で描かれる。怪獣をどう見せるかという問いは、映像から漫画へも渡っていった。</p>'
       }
     }
   ];

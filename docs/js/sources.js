@@ -9858,5 +9858,31 @@ window.BC_SOURCES = {
    "url": "https://whc.unesco.org/en/list/545/",
    "primary": true
   }
+ ],
+ "ishiro-honda--king-kong-manga-1967": [
+  {
+   "title": "キングコング対ゴジラ / King Kong vs. Godzilla",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/kingkong-vs-godzilla/",
+   "primary": true
+  },
+  {
+   "title": "キングコング対ゴジラ",
+   "site": "ゴジラ・ストア Online（東宝）",
+   "url": "https://tohoentertainmentonline.com/shop/e/eGS103/",
+   "primary": true
+  },
+  {
+   "title": "キングコング",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%82%B0",
+   "primary": false
+  },
+  {
+   "title": "本多猪四郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A4%9A%E7%8C%AA%E5%9B%9B%E9%83%8E",
+   "primary": false
+  }
  ]
 };
