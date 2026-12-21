@@ -9700,5 +9700,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E7%88%BA%E4%B8%B8%E4%BA%8B%E6%95%85",
    "primary": false
   }
+ ],
+ "miyazaki-toten--touchuken-kumoemon": [
+  {
+   "title": "大陸と反逆：宮崎滔天と石川三四郎のアナーキズム",
+   "site": "福岡大学学術リポジトリ",
+   "url": "https://fukuoka-u.repo.nii.ac.jp/record/6336/files/E6701_0001.pdf#page=3",
+   "primary": false
+  },
+  {
+   "title": "桃中軒雲右衛門",
+   "site": "コトバンク（精選版 日本国語大辞典）",
+   "url": "https://kotobank.jp/word/%E6%A1%83%E4%B8%AD%E8%BB%92%E9%9B%B2%E5%8F%B3%E8%A1%9B%E9%96%80-103898",
+   "primary": false
+  },
+  {
+   "title": "夢・桃中軒牛右衛門の",
+   "site": "劇団青年座",
+   "url": "https://www.seinenza.com/information/detail/id=420",
+   "primary": true
+  }
  ]
 };

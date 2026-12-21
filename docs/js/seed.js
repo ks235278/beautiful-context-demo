@@ -2156,6 +2156,11 @@
       credit: '洞爺丸事故の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Toya-Maru_Disaster.JPG',
       summary: '1954年9月、台風15号の影響で青函連絡船・洞爺丸が函館湾で転覆した海難事故。'
+    },
+    gTouchukenKumoemon: {
+      title: '桃中軒雲右衛門', type: '人物', year: '1873', creator: '浪曲師（1873–1916）',
+      slug: 'touchuken-kumoemon', order: 310, image: '',
+      summary: '明治・大正期の浪曲師。浪曲の台本や演出を整え、浪曲の社会的地位を高めた。'
     }
   };
 
@@ -12670,6 +12675,34 @@
           '<p><strong>洞爺丸事故をめぐる1954年の新聞寄稿が、40年以上前にタイタニック号から生還した細野正文を批判の対象として再び取り上げた。</strong></p>' +
           '<p>1954年10月4日付『新潟日報』夕刊に、早稲田大学教授・木村毅が洞爺丸事故に関連する文章を寄せた。ジャーナリスト安藤健二の調査を紹介する報道によれば、これが細野への明確な批判を確認できる最初の例だという。</p>' +
           '<p>記事によると、木村は女性や子どもが優先される状況で細野が救命ボートに乗ったと批判した。細野の次男・日出男は、父の遭難日誌を引用して「事実に相違する」と同紙に反論した。洞爺丸の事故そのものは9月26日に起き、国立公文書館の記録では1155人が亡くなっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-miyazaki-toten--touchuken-kumoemon',
+      createdAt: '2026-12-21T01:46:00.388Z',
+      updatedAt: '2026-12-21T01:46:00.388Z',
+      a: W.gMiyazakiToten,
+      b: W.gTouchukenKumoemon,
+      context: {
+        routeName: '浪曲師の師弟',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '桃中軒牛右衛門',
+        score: [4, 3, 4, 4],
+        headline: '革命家が弟子入り、\n浪曲師の名を得た。',
+        slug: 'miyazaki-toten--touchuken-kumoemon',
+        relation: '宮崎滔天 ── 桃中軒牛右衛門 ── 桃中軒雲右衛門',
+        leftStation: '宮崎滔天',
+        rightStation: '雲右衛門',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>宮崎滔天は1902年、浪曲師・桃中軒雲右衛門に弟子入りし、桃中軒牛右衛門の名を得た。</strong></p>' +
+          '<p>福岡大学の研究論文によれば、滔天は同年3月に雲右衛門を訪ね、浪曲師になりたいと申し出た。入門後の10月には『三十三年之夢』の出版記念を兼ねた公演を行っている。</p>' +
+          '<p>革命運動の人脈をつないだ滔天が、師匠の名を冠する芸名で高座に立つ。九州に戻った後は師匠と別れ、革命思想を広める浪曲を目指したという。二人の接点は、弟子入りだけでなく、政治の志を声に乗せる表現へと広がった。</p>'
       }
     }
   ];
