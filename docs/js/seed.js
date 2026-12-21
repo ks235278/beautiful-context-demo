@@ -2189,6 +2189,13 @@
       credit: '作者 William Carter／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter_(cropped).jpg',
       summary: 'アメリカの心理学者。自己実現や人間の可能性を論じ、人間性心理学の中心的な人物となった。'
+    },
+    gKremlin: {
+      title: 'クレムリン', type: '場所', year: '1485', creator: 'イタリア人建築家',
+      slug: 'kremlin', order: 315, image: 'img/works/kremlin.jpg',
+      credit: '作者 Рустам Абдрахимов／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4_-_panoramio_(1).jpg',
+      summary: 'モスクワ中心部にある城塞。宮殿や大聖堂を含む複合施設で、ソ連時代には政府中枢を指す呼び名にもなった。'
     }
   };
 
@@ -12871,6 +12878,34 @@
           '<p><strong>『ローエングリン』は、リヒャルト・ワーグナーが作曲だけでなく台本も手がけたオペラである。</strong></p>' +
           '<p>滋賀県立芸術劇場びわ湖ホールの作品紹介は、作曲と台本の双方をワーグナーの仕事として記録する。音楽は1848年に完成し、初演は1850年8月、ワイマール宮廷歌劇場で行われた。</p>' +
           '<p>初演を指揮したのはフランツ・リストだった。ワーグナーは革命運動への参加後にスイスへ逃れており、初演に立ち会えなかったと同ホールは説明する。作曲者と作品という関係のなかに、完成から舞台初登場までの二年と、作曲者不在の初演が刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mao-zedong--kremlin',
+      createdAt: '2026-12-21T04:15:44.225Z',
+      updatedAt: '2026-12-21T04:15:44.225Z',
+      a: W.gMaoZedong,
+      b: W.gKremlin,
+      context: {
+        routeName: 'モスクワの応接',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1949年のスターリン会見',
+        score: [3, 3, 4, 4],
+        headline: '毛沢東、初訪ソ\n迎えた場所はクレムリン',
+        slug: 'mao-zedong--kremlin',
+        relation: '毛沢東 ── 1949年のスターリン会見 ── クレムリン',
+        leftStation: '毛沢東',
+        rightStation: 'クレムリン',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1949年12月、初訪ソの毛沢東はモスクワ到着の当日、クレムリンでスターリンと会見した。</strong></p>' +
+          '<p>駅に降り立った毛沢東を待っていたのは、モスクワの冬だけではない。米国務省の当時の記録にも、到着したその日にクレムリンでスターリンらに会ったとある。</p>' +
+          '<p>この会見は、建国直後の中国がソ連と結ぶ関係を探る長い滞在の入口だった。クレムリンは城壁に囲まれた場所であると同時に、ソ連の権力中枢を指す言葉でもあった。そこへ着いたばかりの毛が招かれたことに、二つの国の新しい距離が表れている。</p>'
       }
     }
   ];

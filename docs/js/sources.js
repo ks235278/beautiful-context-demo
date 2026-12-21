@@ -9826,5 +9826,37 @@ window.BC_SOURCES = {
    "url": "https://www.rohcollections.org.uk/work.aspx?genre=Opera&letter=L&row=7&work=674",
    "primary": true
   }
+ ],
+ "mao-zedong--kremlin": [
+  {
+   "title": "Historical Documents: Moscow, December 17, 1949—noon",
+   "site": "U.S. Department of State, Office of the Historian",
+   "url": "https://history.state.gov/historicaldocuments/frus1949v08/d730",
+   "primary": true
+  },
+  {
+   "title": "Stalin and the Far East",
+   "site": "Stalin Digital Archive",
+   "url": "https://www.stalindigitalarchive.com/frontend/stalin-and-the-far-east",
+   "primary": true
+  },
+  {
+   "title": "クレムリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A0%E3%83%AA%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "毛沢東",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
+   "primary": false
+  },
+  {
+   "title": "Kremlin and Red Square, Moscow",
+   "site": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/545/",
+   "primary": true
+  }
  ]
 };
