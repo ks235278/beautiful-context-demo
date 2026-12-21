@@ -2346,6 +2346,13 @@
       credit: '坂上田村麻呂の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakanoue_Tamuramaro_sw.jpg',
       summary: '平安時代初期の武将・公卿。征夷大将軍として蝦夷征討に功績をあげた。'
+    },
+    gLibraryOfBabel: {
+      title: '『バベルの図書館』', type: '小説', year: '1941', creator: 'ホルヘ・ルイス・ボルヘス',
+      slug: 'library-of-babel', order: 338, image: 'img/works/library-of-babel.jpg',
+      credit: '作者 Jorge Romeira／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ficciones_(1944).jpg',
+      summary: 'ボルヘスの短編。あらゆる書物を収める図書館を、宇宙になぞらえて描く。'
     }
   };
 
@@ -13672,6 +13679,34 @@
           '<p><strong>清水寺の創建を語る縁起では、鹿狩りに音羽山を訪れた坂上田村麻呂が、瀧のほとりで僧・賢心と出会い、寺院建立に協力したとされる。</strong></p>' +
           '<p>清水寺の公式史によれば、賢心は奈良で修行した僧で、夢のお告げに従って音羽山へ来た人物である。田村麻呂は賢心を聖賢と仰ぎ、妻の三善高子とともに十一面千手観世音菩薩を本尊とする寺を建立し、音羽の瀧にちなみ清水寺と名付けたという。</p>' +
           '<p>ただし、これは寺の始まりを記した『清水寺縁起』に基づく由緒である。国立国会図書館の解説も、縁起類に田村麻呂の建立が見える一方、正確な創建年は不明としている。街の高みに張り出す舞台を見上げるとき、その足元には武人と僧が出会ったという、寺自身が伝えてきた物語がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-h-g-wells--library-of-babel',
+      createdAt: '2026-12-21T17:14:18.298Z',
+      updatedAt: '2026-12-21T17:14:18.298Z',
+      a: W.lWells,
+      b: W.gLibraryOfBabel,
+      context: {
+        routeName: 'ボルヘスの選書',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ボルヘス編纂の〈バベルの図書館〉',
+        score: [3, 3, 4, 4],
+        headline: '宇宙の図書館が\nウェルズを選ぶ',
+        slug: 'h-g-wells--library-of-babel',
+        relation: 'H・G・ウェルズ ── ボルヘス編纂の〈バベルの図書館〉 ── 『バベルの図書館』',
+        leftStation: 'ウェルズ',
+        rightStation: 'バベルの図書館',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>ウェルズの短編集がボルヘス編纂の〈バベルの図書館〉に収められたことで、ウェルズという作家と、図書館を宇宙に見立てたボルヘスの短編は、同じ名を持つ文学叢書で結ばれる。</strong></p>' +
+          '<p>国書刊行会の1988年刊『白壁の緑の扉』は、シリーズ「バベルの図書館」第8巻である。ウェルズの短編五篇を収め、ボルヘスが編纂し、各巻に序文を付した叢書の一冊として刊行された。</p>' +
+          '<p>一方、ボルヘスの「バベルの図書館」は1941年に短編集『八岐の園』で初出し、1944年の『フィクションズ』に収録された。物語の題がのちに幻想文学の叢書名にもなり、その選書にウェルズが加わる。作品と作家を直接結ぶのは、ボルヘスの編集という具体的な仕事である。</p>'
       }
     }
   ];

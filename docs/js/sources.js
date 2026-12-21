@@ -10376,5 +10376,25 @@ window.BC_SOURCES = {
    "url": "https://kotobank.jp/word/%E5%9D%82%E4%B8%8A%E7%94%B0%E6%9D%91%E9%BA%BB%E5%91%82-68533",
    "primary": true
   }
+ ],
+ "h-g-wells--library-of-babel": [
+  {
+   "title": "H・G・ウェルズ",
+   "site": "国書刊行会",
+   "url": "https://www.kokusho.co.jp/np/print_data.html?goods_id=5105",
+   "primary": true
+  },
+  {
+   "title": "白壁の緑の扉",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BN02663922?l=ja&linkamp=library-all-library",
+   "primary": true
+  },
+  {
+   "title": "Otra descripción del Universo",
+   "site": "Biblioteca Nacional Mariano Moreno",
+   "url": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/888ad4a8a0a9644a2b30859a16c3328b.pdf#page=14",
+   "primary": true
+  }
  ]
 };
