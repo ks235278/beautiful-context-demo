@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/l-etranger--luchino-visconti/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--nikko-toshogu/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/lohengrin--swan-lake/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--junichiro-tanizaki/</loc><lastmod>2026-12-21</lastmod></url>
@@ -144,7 +145,7 @@
   <url><loc>https://beautifulcontext.com/c/apocalypse-now--yukio-mishima/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--ministry-of-education-culture-sports-science-and-technology/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-masabumi--the-sinking-of-the-titanic/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/l-etranger--colin-wilson/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/l-etranger--colin-wilson/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wim-wenders--kamakura/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/do-androids-dream--philip-k-dick/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/thomas-mann--kita-morio/</loc><lastmod>2026-12-20</lastmod></url>
@@ -233,8 +234,8 @@
   <url><loc>https://beautifulcontext.com/c/the-outsider--barbusse-l-enfer/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--h-g-wells/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--la-nausee/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-outsider--l-etranger/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/la-nausee--l-etranger/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-outsider--l-etranger/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/la-nausee--l-etranger/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--vaslav-nijinsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--vincent-van-gogh/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-outsider--t-e-lawrence/</loc><lastmod>2026-12-15</lastmod></url>
@@ -381,6 +382,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/l-etranger/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/luchino-visconti/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/inukai-tsuyoshi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nikko-toshogu/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/lohengrin/</loc><lastmod>2026-12-21</lastmod></url>
@@ -572,7 +575,6 @@
   <url><loc>https://beautifulcontext.com/w/keith-richards/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ministry-of-education-culture-sports-science-and-technology/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hosono-masabumi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/l-etranger/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/do-androids-dream/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/philip-k-dick/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kita-morio/</loc><lastmod>2026-12-17</lastmod></url>
@@ -689,9 +691,9 @@
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>

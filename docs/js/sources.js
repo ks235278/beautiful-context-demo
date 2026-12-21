@@ -9628,5 +9628,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
    "primary": false
   }
+ ],
+ "l-etranger--luchino-visconti": [
+  {
+   "title": "異邦人 (カミュ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%95%B0%E9%82%A6%E4%BA%BA_(%E3%82%AB%E3%83%9F%E3%83%A5)",
+   "primary": false
+  },
+  {
+   "title": "Scheda film: Lo straniero",
+   "site": "ヴェネツィア・ビエンナーレ歴史アーカイブ",
+   "url": "https://asac.labiennale.org/attivita/cinema/5061",
+   "primary": true
+  },
+  {
+   "title": "EXTRANJERO, EL",
+   "site": "スペイン文化省 映画カタログ（ICAA）",
+   "url": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=758250",
+   "primary": true
+  },
+  {
+   "title": "ルキノ・ヴィスコンティ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AD%E3%83%8E%E3%83%BB%E3%83%B4%E3%82%A3%E3%82%B9%E3%82%B3%E3%83%B3%E3%83%86%E3%82%A3",
+   "primary": false
+  }
  ]
 };

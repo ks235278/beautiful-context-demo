@@ -2142,6 +2142,13 @@
       credit: '作者 Jpatokal／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg',
       summary: '徳川家康を主祭神とする、栃木県日光市の神社。社殿の彫刻や陽明門で知られる。'
+    },
+    gLuchinoVisconti: {
+      title: 'ルキノ・ヴィスコンティ', type: '人物', year: '1906', creator: '映画監督・舞台演出家（1906–1976）',
+      slug: 'luchino-visconti', order: 308, image: 'img/works/luchino-visconti.jpg',
+      credit: '作者 Marisa Rastellini (Mondadori Publisher)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Luchino_Visconti_1972b.jpg',
+      summary: 'イタリアの映画・舞台演出家。カミュの小説『異邦人』を原作とする映画『Lo straniero』を監督した。'
     }
   };
 
@@ -12572,6 +12579,34 @@
           '<p><strong>1929年12月8日、日光東照宮の板垣退助像の序幕式で、犬養毅は頭山満とともに祝辞を述べた。</strong></p>' +
           '<p>日光市の旧歴史年表にも、同日、板垣退助の銅像が建立されたと記録されている。東照宮へ向かう町の入口に立つ像は、境内の社殿を戦火から守ったとされる板垣の働きを記憶するために建てられた。</p>' +
           '<p>栃木県の解説によれば、板垣は戊辰戦争の際、日光の社寺を戦火にさらさないよう幕府軍を説得した。その功績をたたえた最初の像は昭和4年に建立され、現在の像は戦時中の金属供出を経て昭和42年に再建されたものだ。犬養が祝辞を述べたのは、日光の町が板垣の記憶を銅像に刻んだ、その最初の日である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-l-etranger--luchino-visconti',
+      createdAt: '2026-12-21T00:28:59.814Z',
+      updatedAt: '2026-12-21T00:28:59.814Z',
+      a: W.lStranger,
+      b: W.gLuchinoVisconti,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '映画『Lo straniero』（1967）',
+        score: [3, 4, 4, 4],
+        headline: '小説が映画になる\n異邦人を映像化',
+        slug: 'l-etranger--luchino-visconti',
+        relation: 'カミュ『異邦人』 ── 映画『Lo straniero』（1967） ── ルキノ・ヴィスコンティ',
+        leftStation: 'カミュ『異邦人』',
+        rightStation: 'ルキノ・ヴィスコンティ',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>1967年、ルキノ・ヴィスコンティはカミュの小説『異邦人』を原作とする映画『Lo straniero』を監督した。</strong></p>' +
+          '<p>ヴェネツィア・ビエンナーレの映画アーカイブは、同作の原題と製作年を記し、監督にヴィスコンティ、原案にアルベール・カミュを挙げる。出演者にはマルチェロ・マストロヤンニとアンナ・カリーナの名も並ぶ。小説から映画へ移る際、ヴィスコンティは脚本にも参加している。</p>' +
+          '<p>小説は1942年刊で、映画化までには四半世紀がある。カミュ本人とヴィスコンティが同じ時代を生きたというだけでなく、一冊の小説が監督の仕事へ具体的に渡った。その接点を、作品の題をそのまま掲げる映画記録が裏づけている。</p>'
       }
     }
   ];
