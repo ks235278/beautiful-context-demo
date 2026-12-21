@@ -2276,6 +2276,13 @@
       credit: '作者 WNET-TV/ PBS／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kurt_Vonnegut_1972.jpg',
       summary: 'アメリカの小説家。SFや風刺を取り入れた作品で知られ、日本でも広く読まれた。'
+    },
+    gGoichigoJiken: {
+      title: '五・一五事件', type: '出来事', year: '1932', creator: '不詳',
+      slug: 'goichigo-jiken', order: 328, image: 'img/works/goichigo-jiken.jpg',
+      credit: '作者 Tokyo Asahi Shimbun／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuyoshi_Inukai_May_15_Incident_Asahi_Shimbun.png',
+      summary: '1932年5月15日に東京で起きた反乱事件。海軍青年将校らが首相官邸などを襲撃した。'
     }
   };
 
@@ -13322,6 +13329,34 @@
           '<p><strong>1978年、村上春樹は神戸で書きはじめた最初の小説の文体を、後年、カート・ヴォネガットやリチャード・ブローティガンに似ていると振り返った。</strong></p>' +
           '<p>村上は英語で書いた冒頭を日本語に訳し、短い文をつなぐ方法に手応えを得たという。その小説が1979年刊の『風の歌を聴け』である。</p>' +
           '<p>ヴォネガットは村上が若いころ読んだアメリカ作家の一人だった。二人を結ぶのは、単に同じ棚に並ぶ名前ではない。神戸で英語の本を読み、英語で書いて日本語に戻した村上の出発点に、海の向こうの作家の文体が参照点として現れている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsuji-masanobu--goichigo-jiken',
+      createdAt: '2026-12-21T11:47:49.040Z',
+      updatedAt: '2026-12-21T11:47:49.040Z',
+      a: W.gTsujiMasanobu,
+      b: W.gGoichigoJiken,
+      context: {
+        routeName: '士官学校の余波',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '陸軍士官学校',
+        score: [4, 2, 4, 3],
+        headline: '事件の余波は\n士官学校へ',
+        slug: 'tsuji-masanobu--goichigo-jiken',
+        relation: '辻政信 ── 陸軍士官学校 ── 五・一五事件',
+        leftStation: '辻政信',
+        rightStation: '五・一五事件',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>五・一五事件の余波が広がる陸軍士官学校で、辻政信は後年、生徒隊中隊長としてクーデター計画の内偵と通報に関わった。</strong></p>' +
+          '<p>辻は1934年、陸軍士官学校本科の生徒隊中隊長に任命された。国立国会図書館の展示によれば、五・一五事件の実行者には陸軍士官学校の本科生も含まれていた。事件と辻を結ぶのは、同じ軍学校が一方では事件の実行者を出し、他方ではその後の辻の勤務先となった点である。</p>' +
+          '<p>辻の記事は、事件の影響で士官学校に国家革新を目指す思想が広まり、辻が生徒の報告を受けて内偵を命じ、情報を軍上層部へ伝えたと記す。つまり事件は、辻が赴任した学校の空気を形づくる背景として語られている。ただし、辻が五・一五事件そのものに関与したという意味ではない。</p>'
       }
     }
   ];

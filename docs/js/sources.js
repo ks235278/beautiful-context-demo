@@ -10146,5 +10146,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%8D%E3%82%AC%E3%83%83%E3%83%88",
    "primary": false
   }
+ ],
+ "tsuji-masanobu--goichigo-jiken": [
+  {
+   "title": "辻政信",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%94%BF%E4%BF%A1",
+   "primary": false
+  },
+  {
+   "title": "大木操：昭和7（1932）年5月15日の日記より",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/nikki/citeid/ookim_19320515/",
+   "primary": true
+  },
+  {
+   "title": "犬養毅首相が海軍青年将校に射殺される（五・一五事件）",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/ayumi/kobetsu/s07_1932_02.html",
+   "primary": true
+  }
  ]
 };
