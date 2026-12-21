@@ -2250,6 +2250,13 @@
       credit: '作者 SteveBancroft／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Bond_Themed_Prop_Hire.jpg',
       summary: 'イアン・フレミングが創作した英国の秘密情報部員。1953年刊の『カジノ・ロワイヤル』で初登場した。'
+    },
+    gTogoHeihachiro: {
+      title: '東郷平八郎', type: '人物', year: '1848', creator: '海軍軍人（1848–1934）',
+      slug: 'togo-heihachiro', order: 324, image: 'img/works/togo-heihachiro.jpg',
+      credit: '東郷平八郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:T%C5%8Dg%C5%8D_Heihachir%C5%8D.jpg',
+      summary: '薩摩藩士を経て海軍軍人となり、日露戦争では連合艦隊司令長官を務めた。'
     }
   };
 
@@ -13184,6 +13191,34 @@
           '<p><strong>ヘンドリックスを止めたジョン・レノンとポール・マッカートニーを、恋人のキャシー・エッチンガムは「ジェームズ・ボンドみたい」と振り返った。</strong></p>' +
           '<p>日本語版ウィキペディアによれば、クラブのロビーで電話中のエッチンガムをめぐり、ヘンドリックスが誤解から彼女に乱暴したという。そこへ偶然通りかかったレノンとマッカートニーが二人を引き離し、ヘンドリックスを落ち着かせたとされる。</p>' +
           '<p>彼女の比喩が指したのは、華やかな登場ではなく、危うい場面に割って入る二人の姿だった。ジェームズ・ボンドは1953年刊の『カジノ・ロワイヤル』で世に出た英国の秘密情報部員であり、後年の象徴的な姿がこの一場面の言葉に重ねられている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tama-cemetery--togo-heihachiro',
+      createdAt: '2026-12-21T09:42:56.940Z',
+      updatedAt: '2026-12-21T09:42:56.940Z',
+      a: W.gTamaCemetery,
+      b: W.gTogoHeihachiro,
+      context: {
+        routeName: '名誉霊域',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '名誉霊域への埋葬',
+        score: [4, 3, 4, 3],
+        headline: '墓地の名を広めた人\n東郷が眠る名誉霊域',
+        slug: 'tama-cemetery--togo-heihachiro',
+        relation: '多磨霊園 ── 名誉霊域への埋葬 ── 東郷平八郎',
+        leftStation: '多磨霊園',
+        rightStation: '東郷平八郎',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1934年、東郷平八郎は多磨墓地の名誉霊域に埋葬された。その墓は、まだ新しかった公園墓地の名を広めるきっかけになった。</strong></p>' +
+          '<p>多磨霊園は1923年に開設された。当時の名は「多磨墓地」。東京都公園協会の案内によると、東郷の墓所は7区の特種1側1番にある。園内でも特別な区画に、元帥海軍大将の墓が置かれた。</p>' +
+          '<p>東郷の死後、東京都は名誉霊域を墓所として提供する意向を伝え、東郷家が受け入れたと研究論文は記す。埋葬式は1934年6月5日、国葬の後に行われた。論文は、この墓の設置を、多磨墓地の評価が変わり一般利用が進む契機と位置づけている。翌1935年には名称も「多磨霊園」に改められた。</p>'
       }
     }
   ];

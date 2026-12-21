@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tama-cemetery--togo-heihachiro/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jimi-hendrix--james-bond/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rock-and-roll-hall-of-fame--elvis-presley/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/phantom-of-the-opera-musical--frederick-forsyth/</loc><lastmod>2026-12-21</lastmod></url>
@@ -399,6 +400,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/tama-cemetery/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/togo-heihachiro/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jimi-hendrix/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/james-bond/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rock-and-roll-hall-of-fame/</loc><lastmod>2026-12-21</lastmod></url>
@@ -596,7 +599,6 @@
   <url><loc>https://beautifulcontext.com/w/disneyland-anaheim/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/martin-scorsese/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ueno-station/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/tama-cemetery/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/broadway-manhattan/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/norwegian-wood/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/haruki-murakami/</loc><lastmod>2026-12-17</lastmod></url>
@@ -726,8 +728,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-21</lastmod></url>

@@ -10042,5 +10042,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
    "primary": false
   }
+ ],
+ "tama-cemetery--togo-heihachiro": [
+  {
+   "title": "歴史をつなぐ多磨霊園",
+   "site": "東京都",
+   "url": "https://www.metro.tokyo.lg.jp/tosei/hodohappyo/press/2023/03/22/documents/05_01.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "5章補論 墓地の聖地化——聖将・東郷平八郎の埋葬を事例として",
+   "site": "筑波大学機関リポジトリ",
+   "url": "https://tsukuba.repo.nii.ac.jp/record/50958/files/DA08895.pdf#page=135",
+   "primary": false
+  },
+  {
+   "title": "東京都多磨霊園案内",
+   "site": "東京都公園協会",
+   "url": "https://www.tokyo-park.or.jp/reien/tama/assets/files/tama_map.pdf?date=20250901174729#page=2",
+   "primary": true
+  },
+  {
+   "title": "故東郷平八郎提督の埋葬式",
+   "site": "昭和館デジタルアーカイブ",
+   "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016231",
+   "primary": true
+  },
+  {
+   "title": "東郷平八郎｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/141/",
+   "primary": true
+  }
  ]
 };
