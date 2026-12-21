@@ -2175,6 +2175,13 @@
       credit: '作者 Franz Hanfstaengl／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:RichardWagner.jpg',
       summary: 'ドイツの作曲家・指揮者。オペラ『タンホイザー』などを作曲した。'
+    },
+    gGustaveFlaubert: {
+      title: 'ギュスターヴ・フローベール', type: '人物', year: '1821', creator: '小説家（1821–1880）',
+      slug: 'gustave-flaubert', order: 313, image: 'img/works/gustave-flaubert.jpg',
+      credit: '作者 Nadar／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gustave_Flaubert.jpg',
+      summary: 'フランスの小説家。『ボヴァリー夫人』『三つの物語』などを著した。'
     }
   };
 
@@ -12773,6 +12780,34 @@
           '<p><strong>『魔の山』の療養所は、ワーグナーの『タンホイザー』に描かれるヴェーヌスベルクを思わせる場所として読まれてきた。</strong></p>' +
           '<p>『タンホイザー』では、主人公が山中のヴィーナスの領域にとどまり、現世での役目から遠ざかる。『魔の山』でも、ハンス・カストルプは療養のための短い滞在を、山上で長く引き延ばしていく。</p>' +
           '<p>似ているのは、山が景色ではなく、時間の感覚をゆるめ、誘惑に身を置かせる舞台になるところだ。ワーグナーの序曲では巡礼者の行進の響きが官能的なヴェーヌスベルクの音楽へ移り、二つの世界がせめぎ合う。その揺れが、小説の山にも遠く反響している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nishiwaki-junzaburo--gustave-flaubert',
+      createdAt: '2026-12-21T02:59:32.067Z',
+      updatedAt: '2026-12-21T02:59:32.067Z',
+      a: W.gNishiwakiJunzaburo,
+      b: W.gGustaveFlaubert,
+      context: {
+        routeName: '物語の渡航',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『聖ジユリアン』',
+        score: [4, 4, 5, 4],
+        headline: 'フランスの物語が、\n小千谷の詩人を渡る。',
+        slug: 'nishiwaki-junzaburo--gustave-flaubert',
+        relation: '西脇順三郎 ── 『聖ジユリアン』 ── ギュスターヴ・フローベール',
+        leftStation: '西脇順三郎',
+        rightStation: 'フローベール',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>1922年、東京の『三田文学』に、西脇順三郎はフローベール『三つの物語』の一篇をもとにした英詩を発表した。</strong></p>' +
+          '<p>誌面の目録には、同年7月号の詩として「聖ジユリアン」が記録されている。西脇の詩は、フランスの小説を英語の長詩へ移し替え、日本の文芸誌に載せたものだった。</p>' +
+          '<p>フローベールの原作は「聖ジュリアン伝」。光文社古典新訳文庫の紹介によれば、『三つの物語』に収められた一篇である。海を越えたのは作者本人ではなく、物語のかたちだった。</p>'
       }
     }
   ];

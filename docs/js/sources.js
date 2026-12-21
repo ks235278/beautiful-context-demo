@@ -9766,5 +9766,25 @@ window.BC_SOURCES = {
    "url": "https://dokumen.pub/the-cambridge-introduction-to-thomas-mann-9780521743860-9780521767927-2010034948.html",
    "primary": false
   }
+ ],
+ "nishiwaki-junzaburo--gustave-flaubert": [
+  {
+   "title": "三田文学（西脇順三郎の検索結果）",
+   "site": "ジャパン・デジタル・アーカイブズ・センター",
+   "url": "https://j-dac.jp/infolib/meta_pub/CsvSearch.cgi?DB_ID=G0000017MLMDB&DEF_XSL=MLMDetailSearchTop&GRP_ID=G0000017&IS_DB=G0000017MLMDB&IS_EXTSCH=&IS_KEY_S4=%E8%A5%BF%E8%84%87%E9%A0%86%E4%B8%89%E9%83%8E&IS_KIND=MLMDetailSearch&IS_MAP_S4=map&IS_NUMBER=100&IS_SCH=CSV&IS_START=1&IS_STYLE=default&IS_TAG_S4=Cul8&IS_TYPE=csv&META_KIND=NOFRAME&SUM_KIND=&SUM_NUMBER=&SUM_TYPE=normal",
+   "primary": true
+  },
+  {
+   "title": "三つの物語",
+   "site": "光文社古典新訳文庫",
+   "url": "https://www.kotensinyaku.jp/books/book286/",
+   "primary": true
+  },
+  {
+   "title": "西脇順三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%84%87%E9%A0%86%E4%B8%89%E9%83%8E",
+   "primary": false
+  }
  ]
 };
