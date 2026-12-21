@@ -2210,6 +2210,11 @@
       credit: 'ロバート・A・ハインラインの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Robert_A._Heinlein_(Doubleday_photo)_(retouched).jpg',
       summary: 'アメリカのSF作家。『夏への扉』『宇宙の戦士』『異星の客』などを著した。'
+    },
+    gSendaKoreya: {
+      title: '千田是也', type: '人物', year: '1904', creator: '演出家・俳優・デザイナー（1904–1994）',
+      slug: 'senda-koreya', order: 318, image: '',
+      summary: '俳優座を創立し、演出家・俳優として新劇の発展に携わった。著書『近代俳優術』で演技術を理論化した。'
     }
   };
 
@@ -12976,6 +12981,34 @@
           '<p><strong>第二次世界大戦中、アイザック・アシモフとロバート・A・ハインラインは、フィラデルフィア海軍造船所で同じ戦時の仕事に就いた。</strong></p>' +
           '<p>アシモフは化学者として、ハインラインは技術士官として勤務した。ハインラインの推薦を受けてアシモフが職を得た経緯も記されており、後に「三大SF作家」と並び称される二人の接点は、まず作家仲間というより職場にあった。</p>' +
           '<p>1944年の造船所で撮られた写真には、二人とL・スプレイグ・ディ・キャンプが並ぶ。戦時の工廠は彼らのSF作品そのものを生んだ場所ではないが、執筆の場を離れた三人が同じ現場にいたことを示している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tatsuya-nakadai--senda-koreya',
+      createdAt: '2026-12-21T06:21:44.497Z',
+      updatedAt: '2026-12-21T06:21:44.497Z',
+      a: W.gTatsuyaNakadai,
+      b: W.gSendaKoreya,
+      context: {
+        routeName: '舞台の師弟',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '俳優座養成所',
+        score: [3, 4, 4, 5],
+        headline: '舞台に心を動かされ、\nその師のもとへ。',
+        slug: 'tatsuya-nakadai--senda-koreya',
+        relation: '仲代達矢 ── 俳優座養成所 ── 千田是也',
+        leftStation: '仲代達矢',
+        rightStation: '千田是也',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>仲代達矢は高校時代に千田是也の舞台を観て新劇を志し、1952年に俳優座養成所へ入所、のちに千田に師事した。</strong></p>' +
+          '<p>出会いは、教室ではなく客席だった。仲代が俳優座公演で観た千田の演技に感銘を受けたことが、俳優を目指すきっかけになったと記録されている。</p>' +
+          '<p>千田は俳優座の創立に加わり、1949年には養成所を開いた。仲代はその養成所の第4期生として学び、俳優座の舞台で経験を重ねた。1994年12月21日に千田が亡くなった後も、仲代は師のせりふ術や舞台上の動きを鮮明に覚えていると語っている。</p>'
       }
     }
   ];

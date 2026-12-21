@@ -9904,5 +9904,31 @@ window.BC_SOURCES = {
    "url": "https://prologue.blogs.archives.gov/2025/01/01/a-space-cadet-in-the-u-s-navy-robert-anson-heinlein/",
    "primary": true
   }
+ ],
+ "tatsuya-nakadai--senda-koreya": [
+  {
+   "title": "俳優座の仲間たちから〝モヤ〟と呼ばれ、映画舞台の両輪で数々の賞を受賞した生まれながらの役者、仲代達矢",
+   "site": "コモレバWEB",
+   "url": "https://www.conex-eco.co.jp/actor-story/haiyuza/129372/",
+   "primary": false
+  },
+  {
+   "title": "仲代達矢",
+   "site": "無名塾 Official Website",
+   "url": "https://mumeijuku.net/nakadai/index.html",
+   "primary": true
+  },
+  {
+   "title": "千田是也",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E6%98%AF%E4%B9%9F",
+   "primary": false
+  },
+  {
+   "title": "俳優 仲代達矢さん 会見",
+   "site": "日本記者クラブ",
+   "url": "https://www.jnpc.or.jp/archive/conferences/36382/report",
+   "primary": true
+  }
  ]
 };
