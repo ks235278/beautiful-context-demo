@@ -10724,5 +10724,25 @@ window.BC_SOURCES = {
    "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780140436648",
    "primary": true
   }
+ ],
+ "las-vegas--elton-john": [
+  {
+   "title": "Final Million Dollar Piano Shows Announced",
+   "site": "Elton John公式サイト",
+   "url": "https://www.eltonjohn.com/stories/final-million-dollar-piano-shows-announced",
+   "primary": true
+  },
+  {
+   "title": "2000s",
+   "site": "Elton John公式サイト",
+   "url": "https://www.eltonjohn.com/timelines/2000s",
+   "primary": true
+  },
+  {
+   "title": "ラスベガス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9",
+   "primary": false
+  }
  ]
 };

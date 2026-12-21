@@ -2437,6 +2437,13 @@
       credit: '作者 replica by François D’Albert Durade (1804–1886)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Eliot,_por_Fran%C3%A7ois_D%27Albert_Durade.jpg',
       summary: '本名メアリー・アン・エヴァンズ。『牧師館物語』『アダム・ビード』『ミドルマーチ』などで知られるヴィクトリア朝の小説家。'
+    },
+    gEltonJohn: {
+      title: 'エルトン・ジョン', type: '人物', year: '1947', creator: '歌手・作曲家（1947–）',
+      slug: 'elton-john', order: 351, image: 'img/works/elton-john.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg',
+      summary: 'イギリスの歌手・作曲家。ラスベガスのシーザーズ・パレスで定期公演を行った。'
     }
   };
 
@@ -14183,6 +14190,34 @@
           '<p><strong>1876年、ジョージ・エリオットの小説を読んだことが、ゴッホの伝道師になりたいという希望に火を付けた。</strong></p>' +
           '<p>ゴッホはイギリスで教師として働いたのち、労働者や貧しい人々の間で働く伝道師を志し、少年たちに聖書を教えたり牧師を手伝ったりした。その時期に読んだのが、エリオットの『牧師館物語』と『アダム・ビード』だったとされる。</p>' +
           '<p>1877年1月21日付の弟テオ宛ての手紙には、父への贈り物として『牧師館物語』の翻訳版と『アダム・ビード』を贈ろうとする記述がある。エリオットは1880年12月22日に没した。作品を読んだ記録とその後の贈り物の話から、二人を結ぶのは、ゴッホの志が揺れていた時期に手元にあった小説である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-las-vegas--elton-john',
+      createdAt: '2026-12-21T23:32:42.489Z',
+      updatedAt: '2026-12-21T23:32:42.489Z',
+      a: W.gLasVegas,
+      b: W.gEltonJohn,
+      context: {
+        routeName: '赤いピアノ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「レッド・ピアノ」公演',
+        score: [3, 4, 4, 5],
+        headline: '砂漠の街に、\n赤いピアノが鳴る。',
+        slug: 'las-vegas--elton-john',
+        relation: 'ラスベガス ── 「レッド・ピアノ」公演 ── エルトン・ジョン',
+        leftStation: 'ラスベガス',
+        rightStation: 'エルトン・ジョン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>エルトン・ジョンはラスベガスのシーザーズ・パレスで、2004年から「レッド・ピアノ」の定期公演を開いた。</strong></p>' +
+          '<p>会場はホテル内のコロシアム。もとは3年間75公演の予定だったが、契約は延長され、2009年4月までに約240回を重ねた。ピアノの音を軸に、ステージの映像や照明も組み合わせたショーだった。</p>' +
+          '<p>ラスベガスでは、街のホテルが大きな舞台となり、歌手が同じ場所で公演を続ける。エルトンの赤いピアノも、その街の夜に何度も戻ってくる音になった。公式サイトによれば、約100万人がこの公演を見届けたという。</p>'
       }
     }
   ];
