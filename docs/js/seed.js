@@ -2215,6 +2215,13 @@
       title: '千田是也', type: '人物', year: '1904', creator: '演出家・俳優・デザイナー（1904–1994）',
       slug: 'senda-koreya', order: 318, image: '',
       summary: '俳優座を創立し、演出家・俳優として新劇の発展に携わった。著書『近代俳優術』で演技術を理論化した。'
+    },
+    gEdwardElgar: {
+      title: 'エドワード・エルガー', type: '人物', year: '1857', creator: '作曲家（1857–1934）',
+      slug: 'edward-elgar', order: 319, image: 'img/works/edward-elgar.jpg',
+      credit: 'エドワード・エルガーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Elgar.jpg',
+      summary: 'イギリスの作曲家、編曲家、指揮者。『エニグマ変奏曲』や行進曲『威風堂々』などで知られる。'
     }
   };
 
@@ -13009,6 +13016,34 @@
           '<p><strong>仲代達矢は高校時代に千田是也の舞台を観て新劇を志し、1952年に俳優座養成所へ入所、のちに千田に師事した。</strong></p>' +
           '<p>出会いは、教室ではなく客席だった。仲代が俳優座公演で観た千田の演技に感銘を受けたことが、俳優を目指すきっかけになったと記録されている。</p>' +
           '<p>千田は俳優座の創立に加わり、1949年には養成所を開いた。仲代はその養成所の第4期生として学び、俳優座の舞台で経験を重ねた。1994年12月21日に千田が亡くなった後も、仲代は師のせりふ術や舞台上の動きを鮮明に覚えていると語っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rudyard-kipling--edward-elgar',
+      createdAt: '2026-12-21T06:45:37.693Z',
+      updatedAt: '2026-12-21T06:45:37.693Z',
+      a: W.lKipling,
+      b: W.gEdwardElgar,
+      context: {
+        routeName: '艦隊の詩と音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『The Fringes of the Fleet』',
+        score: [3, 3, 4, 5],
+        headline: '詩の波間に\n四つの声が立つ',
+        slug: 'rudyard-kipling--edward-elgar',
+        relation: 'ラドヤード・キップリング ── 『The Fringes of the Fleet』 ── エドワード・エルガー',
+        leftStation: 'キップリング',
+        rightStation: 'エルガー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>キップリングが海の戦いを詠んだ四つの詩に、エルガーは四人のバリトンと管弦楽のための歌曲集『The Fringes of the Fleet』を書いた。</strong></p>' +
+          '<p>詩の題材は、武装した漁船や掃海艇、潜水艦など、海軍の周縁で働く船と人々である。エルガーの歌曲集は1917年6月にロンドンのコロシアム劇場で初演され、作曲者自身が指揮した。</p>' +
+          '<p>キップリングの言葉は、海の現場を文章と詩で描き、エルガーの音楽はその詩を複数の低い声とオーケストラに乗せた。戦時の海をめぐる作品群は、紙の上の観察を舞台の響きへ移し、港や海軍の仕事を聴衆の前に立ち上げたのである。</p>'
       }
     }
   ];

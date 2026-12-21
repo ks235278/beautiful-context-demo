@@ -9930,5 +9930,31 @@ window.BC_SOURCES = {
    "url": "https://www.jnpc.or.jp/archive/conferences/36382/report",
    "primary": true
   }
+ ],
+ "rudyard-kipling--edward-elgar": [
+  {
+   "title": "The Elgar Complete Edition - Carillon; Une Voix dans le Desert; Le Drapeau Belge; The Fringes of the Fleet",
+   "site": "Elgar Works",
+   "url": "https://www.elgar.org/9vol20.htm",
+   "primary": true
+  },
+  {
+   "title": "Elgar - His Music: Fringes of the Fleet",
+   "site": "Elgar - His Music",
+   "url": "https://www.elgar.org/3fringes.htm",
+   "primary": false
+  },
+  {
+   "title": "University of Sussex Library Special Collections: Kipling Papers",
+   "site": "University of Sussex Library",
+   "url": "https://www.sussex.ac.uk/library/speccoll/collection_catalogues/kipling.html",
+   "primary": true
+  },
+  {
+   "title": "ラドヤード・キップリング／エドワード・エルガー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%89%E3%83%A4%E3%83%BC%E3%83%89%E3%83%BB%E3%82%AD%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0",
+   "primary": false
+  }
  ]
 };
