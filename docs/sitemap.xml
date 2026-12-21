@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/samuel-l-jackson--shinichi-chiba/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/marcel-proust--franz-kafka/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/chainsaw-man--mamoru-oshii/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/disneyland-anaheim--nikita-khrushchev/</loc><lastmod>2026-12-21</lastmod></url>
@@ -408,6 +409,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/samuel-l-jackson/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/shinichi-chiba/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/marcel-proust/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/franz-kafka/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/chainsaw-man/</loc><lastmod>2026-12-21</lastmod></url>
@@ -469,7 +472,6 @@
   <url><loc>https://beautifulcontext.com/w/bob-dylan/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/john-keats/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/quentin-tarantino/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/samuel-l-jackson/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ii-naosuke/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-kurosawas-dreams/</loc><lastmod>2026-12-21</lastmod></url>
@@ -746,10 +748,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

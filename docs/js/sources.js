@@ -10258,5 +10258,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%82%AB%E3%83%95%E3%82%AB",
    "primary": false
   }
+ ],
+ "samuel-l-jackson--shinichi-chiba": [
+  {
+   "title": "千葉真一、サミュエル・L・ジャクソンと「武士道」映画化を企画中！",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0075448",
+   "primary": false
+  },
+  {
+   "title": "千葉真一：サミュエル・L・ジャクソンと映画製作を相談　題材は「武士道」？",
+   "site": "MANTANWEB",
+   "url": "https://mantan-web.jp/article/20150807dog00m200048000c.html",
+   "primary": false
+  },
+  {
+   "title": "Chiba Shin’ichi: A Martial Arts Actor Whose Impact Lives On",
+   "site": "Nippon.com",
+   "url": "https://www.nippon.com/en/articles/-/13465",
+   "primary": false
+  },
+  {
+   "title": "千葉真一",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%9F%E4%B8%80",
+   "primary": false
+  }
  ]
 };

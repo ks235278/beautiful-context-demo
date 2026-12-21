@@ -2311,6 +2311,13 @@
       credit: 'フランツ・カフカの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg',
       summary: 'プラハ生まれのドイツ語作家。『変身』『審判』など、不条理な状況に置かれる人間を描いた作品で知られる。'
+    },
+    gShinichiChiba: {
+      title: '千葉真一', type: '人物', year: '1939', creator: '俳優・体操選手・空手家・歌手・芸能プロモーター・アクション監督・演出家・映画監督・映画プロデューサー（1939–2021）',
+      slug: 'shinichi-chiba', order: 333, image: 'img/works/shinichi-chiba.jpg',
+      credit: '作者 国際情報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Chiba-Shinichi-1.jpg',
+      summary: '日本を代表するアクション俳優。 Sonny Chibaの名でも知られ、映画やテレビで活躍した。'
     }
   };
 
@@ -13497,6 +13504,34 @@
           '<p><strong>記憶をたどるプルーストと、不条理を描くカフカは、いまも同じ比較文学のテーブルに並ぶ。</strong></p>' +
           '<p>二人をつなぐのは、片方がもう片方に与えた影響ではない。プルーストとカフカの作品を並べ、近代小説のあり方を読み直す研究が続いている。</p>' +
           '<p>パリ東クレテイユ大学の研究グループが紹介する論集は、2015年の国際研究会を起点とし、二人を含む作家たちの作品を比較する。目次には「プルースト、ジョイス、カフカにおける経験と認識」という章もある。似ていると決めつけるのでなく、違いを確かめること自体が、二つの文学世界を渡る道になる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-samuel-l-jackson--shinichi-chiba',
+      createdAt: '2026-12-21T14:20:16.966Z',
+      updatedAt: '2026-12-21T14:20:16.966Z',
+      a: W.gSamuelLJackson,
+      b: W.gShinichiChiba,
+      context: {
+        routeName: '武士道企画',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '新渡戸稲造『武士道』映画化企画',
+        score: [4, 4, 4, 3],
+        headline: '憧れの俳優と\n映画を作る話へ',
+        slug: 'samuel-l-jackson--shinichi-chiba',
+        relation: 'サミュエル・L・ジャクソン ── 新渡戸稲造『武士道』映画化企画 ── 千葉真一',
+        leftStation: 'ジャクソン',
+        rightStation: '千葉真一',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>千葉真一は2015年、サミュエル・L・ジャクソンと新渡戸稲造『武士道』の映画化を企画していると明かした。</strong></p>' +
+          '<p>二人の接点は、憧れから始まった。千葉によれば、ジャクソンは初対面で「大ファンだ」とサインを求めたという。二人はその後も食事をしながら映画の話をする間柄になった。</p>' +
+          '<p>企画では千葉が脚本を用意し、ジャクソンも参加する構想だった。千葉は日本映画とアメリカ映画を組み合わせるための課題に触れつつ、実現に向けて進行中と語った。報道で確認できるのは企画を語った段階までであり、完成作の記録ではない。</p>'
       }
     }
   ];
