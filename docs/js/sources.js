@@ -9812,5 +9812,19 @@ window.BC_SOURCES = {
    "url": "https://books.google.com/books/about/New_Pathways_in_Psychology.html?hl=en&id=nx19AAAAMAAJ&output=html_text",
    "primary": true
   }
+ ],
+ "lohengrin--richard-wagner": [
+  {
+   "title": "びわ湖ホール プロデュースオペラ　ワーグナー作曲『ローエングリン』",
+   "site": "滋賀県立芸術劇場びわ湖ホール",
+   "url": "https://www.biwako-hall.or.jp/performance/_3_24",
+   "primary": true
+  },
+  {
+   "title": "Lohengrin",
+   "site": "Royal Ballet and Opera Collections",
+   "url": "https://www.rohcollections.org.uk/work.aspx?genre=Opera&letter=L&row=7&work=674",
+   "primary": true
+  }
  ]
 };
