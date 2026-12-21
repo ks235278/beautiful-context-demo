@@ -10218,5 +10218,25 @@ window.BC_SOURCES = {
    "url": "https://d23.com/a-to-z/khrushchev-nikita/",
    "primary": true
   }
+ ],
+ "chainsaw-man--mamoru-oshii": [
+  {
+   "title": "〖チェンソーマン〗ジャンプフェスタ2022まとめ『変えようがないラストだった』",
+   "site": "本日好天！エンタメ日和",
+   "url": "https://entamebiyori.com/chainsawman-jumpfesta2022",
+   "primary": false
+  },
+  {
+   "title": "人狼 JIN-ROH",
+   "site": "Mamoru Oshii Laboratory",
+   "url": "https://www.oshii-lab.com/home/works/%E6%98%A0%E7%94%BB%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/%E4%BA%BA%E7%8B%BC-jin-roh",
+   "primary": true
+  },
+  {
+   "title": "人狼 JIN-ROH",
+   "site": "バンダイチャンネル",
+   "url": "https://www.b-ch.com/titles/981/",
+   "primary": true
+  }
  ]
 };

@@ -2297,6 +2297,13 @@
       credit: '作者 TASS／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg',
       summary: 'ソビエト連邦の政治家。1953年から1964年まで同国の最高指導者を務めた。'
+    },
+    gMamoruOshii: {
+      title: '押井守', type: '人物', year: '1951', creator: 'アニメーション監督（1951–）',
+      slug: 'mamoru-oshii', order: 331, image: 'img/works/mamoru-oshii.jpg',
+      credit: '作者 Niccolò Caranti／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mamoru_Oshii_-_Lucca_Comics_%26_Games_2015.JPG',
+      summary: '日本のアニメーション監督。アニメ映画『人狼 JIN-ROH』では原作・脚本を担った。'
     }
   };
 
@@ -13427,6 +13434,34 @@
           '<p><strong>1959年、訪米中のフルシチョフはディズニーランド行きを望んだが、安全を保証できないとして訪問は取り消された。</strong></p>' +
           '<p>訪問予定が消えたのは、ロサンゼルス滞在中のことだ。PBSの年表によれば、昼食会の最中に中止を知ったフルシチョフは、案内役のヘンリー・キャボット・ロッジへ「大いに不満」と伝えた。</p>' +
           '<p>その日の夕方、20世紀フォックスでの歓迎会で、彼は予定にあったディズニーランドへ行けないと公の場で訴えた。本人の演説記録にも、米側が安全を保証できないと告げたこと、アメリカ人の余暇を見たかったことが残る。夢の国をめぐる一件は、冷戦下の首脳訪問が、観光の希望ひとつにも警備の現実を持ち込んだ場面だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-chainsaw-man--mamoru-oshii',
+      createdAt: '2026-12-21T13:03:29.734Z',
+      updatedAt: '2026-12-21T13:03:29.734Z',
+      a: W.csm,
+      b: W.gMamoruOshii,
+      context: {
+        routeName: '人狼の混ぜ方',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『人狼 JIN-ROH』',
+        score: [4, 4, 4, 4],
+        headline: 'レゼ編に混ぜた\n押井守の人狼',
+        slug: 'chainsaw-man--mamoru-oshii',
+        relation: '藤本タツキ『チェンソーマン』 ── 『人狼 JIN-ROH』 ── 押井守',
+        leftStation: 'チェンソーマン',
+        rightStation: '押井守',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>藤本タツキは『チェンソーマン』のレゼ編に、押井守が原作・脚本を担ったアニメ映画『人狼 JIN-ROH』を混ぜたと語っている。</strong></p>' +
+          '<p>連載時、デンジがマキマ以外の女性と出会い、惹かれる話を描こうとした藤本は、その筋が読者に見透かされないよう「異物」を入れたという。その異物が『人狼』だった。</p>' +
+          '<p>藤本は、両作には似たところがあり、爆発をきっかけに少女と主人公の物語が動き出す点や、レゼのポーズにも重なりがあると説明した。押井は『人狼』の原作・脚本を担い、監督は沖浦啓之。ここでの接点は、監督名の連想ではなく、作者自身が明かした作品の混ぜ方にある。</p>'
       }
     }
   ];
