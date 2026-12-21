@@ -10396,5 +10396,31 @@ window.BC_SOURCES = {
    "url": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/888ad4a8a0a9644a2b30859a16c3328b.pdf#page=14",
    "primary": true
   }
+ ],
+ "oliver-stone--edward-snowden": [
+  {
+   "title": "Snowden",
+   "site": "Universal Pictures At Home",
+   "url": "https://www.universalpicturesathome.com/movies/snowden",
+   "primary": true
+  },
+  {
+   "title": "Oliver Stone: ‘We owe Edward Snowden a huge debt. He’s a hero for our time’",
+   "site": "The Irish Times",
+   "url": "https://www.irishtimes.com/culture/film/oliver-stone-we-owe-edward-snowden-a-huge-debt-he-s-a-hero-for-our-time-1.2895077",
+   "primary": false
+  },
+  {
+   "title": "Oliver Stone: Snowden Is A Patriot Who Wants To Come Home",
+   "site": "NOEMA",
+   "url": "https://www.noemamag.com/oliver-stone-snowden-is-a-patriot-who-wants-to-come-home-2/",
+   "primary": false
+  },
+  {
+   "title": "エドワード・スノーデン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%87%E3%83%B3",
+   "primary": false
+  }
  ]
 };

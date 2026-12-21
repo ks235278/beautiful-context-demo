@@ -2353,6 +2353,13 @@
       credit: '作者 Jorge Romeira／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ficciones_(1944).jpg',
       summary: 'ボルヘスの短編。あらゆる書物を収める図書館を、宇宙になぞらえて描く。'
+    },
+    gEdwardSnowden: {
+      title: 'エドワード・スノーデン', type: '人物', year: '1983', creator: '元NSA・CIA職員、内部告発者（1983–）',
+      slug: 'edward-snowden', order: 339, image: 'img/works/edward-snowden.jpg',
+      credit: '作者 https://www.youtube.com/user/TheWikiLeaksChannel／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg',
+      summary: '米国家安全保障局（NSA）などに勤務し、2013年に米政府の情報収集活動を告発した人物。'
     }
   };
 
@@ -13707,6 +13714,34 @@
           '<p><strong>ウェルズの短編集がボルヘス編纂の〈バベルの図書館〉に収められたことで、ウェルズという作家と、図書館を宇宙に見立てたボルヘスの短編は、同じ名を持つ文学叢書で結ばれる。</strong></p>' +
           '<p>国書刊行会の1988年刊『白壁の緑の扉』は、シリーズ「バベルの図書館」第8巻である。ウェルズの短編五篇を収め、ボルヘスが編纂し、各巻に序文を付した叢書の一冊として刊行された。</p>' +
           '<p>一方、ボルヘスの「バベルの図書館」は1941年に短編集『八岐の園』で初出し、1944年の『フィクションズ』に収録された。物語の題がのちに幻想文学の叢書名にもなり、その選書にウェルズが加わる。作品と作家を直接結ぶのは、ボルヘスの編集という具体的な仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-oliver-stone--edward-snowden',
+      createdAt: '2026-12-21T17:39:50.422Z',
+      updatedAt: '2026-12-21T17:39:50.422Z',
+      a: W.gOliverStone,
+      b: W.gEdwardSnowden,
+      context: {
+        routeName: '映画と告発者',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '映画『スノーデン』',
+        score: [3, 4, 4, 4],
+        headline: '告発者の声を、\nストーンが映画にした。',
+        slug: 'oliver-stone--edward-snowden',
+        relation: 'オリバー・ストーン ── 映画『スノーデン』 ── エドワード・スノーデン',
+        leftStation: 'オリバー・ストーン',
+        rightStation: 'エドワード・スノーデン',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>2016年、オリバー・ストーンは、NSAの監視活動を告発したエドワード・スノーデンの物語を映画『スノーデン』にした。</strong></p>' +
+          '<p>ストーンは脚本執筆中、2014年から約1年半にわたりスノーデンと9回会ったと、2016年のインタビューで語っている。映画は告発者本人の証言だけを記録したものではなく、ストーンがその人生をドラマとして描いた作品である。</p>' +
+          '<p>その映画には、スノーデンが日本への公式出張中に米側によるマルウェア挿入に気づく場面がある。これは作品内の描写だ。ストーンは別のインタビューで、映画が日本のコンピューターシステムへのマルウェア挿入を扱うと説明している。現実の告発と映画の表現を分けて読むことで、二人の接点は単なる題材以上に、告発者とその物語を語る監督の協働として見えてくる。</p>'
       }
     }
   ];
