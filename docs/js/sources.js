@@ -10100,5 +10100,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "jackie-chan--teresa-teng": [
+  {
+   "title": "民主歌聲獻中華,1989",
+   "site": "六四記憶・人權博物館",
+   "url": "https://8964museum.com/art/en/a-c03-000/",
+   "primary": true
+  },
+  {
+   "title": "〖拍案驚奇〗從六四到反送中 港星的亂世抉擇",
+   "site": "大紀元時報（香港）",
+   "url": "https://hk.epochtimes.com/news/2019-08-07/3850003",
+   "primary": false
+  },
+  {
+   "title": "BIOGRAPHY - テレサ・テン",
+   "site": "ユニバーサル ミュージック ジャパン",
+   "url": "https://www.universal-music.co.jp/teresa-teng/biography/",
+   "primary": true
+  }
  ]
 };
