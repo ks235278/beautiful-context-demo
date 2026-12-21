@@ -9746,5 +9746,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Rosanjin_Kita%C5%8Dji_1954.jpg",
    "primary": false
   }
+ ],
+ "der-zauberberg--richard-wagner": [
+  {
+   "title": "魔の山",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E3%81%AE%E5%B1%B1",
+   "primary": false
+  },
+  {
+   "title": "Wagner - Overture and Bacchanale from Tannhäuser",
+   "site": "Boston Symphony Orchestra",
+   "url": "https://www.bso.org/works/wagner-overture-and-bacchanale-from-tannh%C3%A4user",
+   "primary": true
+  },
+  {
+   "title": "The Cambridge Introduction to Thomas Mann",
+   "site": "Cambridge University Press（閲覧ページ）",
+   "url": "https://dokumen.pub/the-cambridge-introduction-to-thomas-mann-9780521743860-9780521767927-2010034948.html",
+   "primary": false
+  }
  ]
 };

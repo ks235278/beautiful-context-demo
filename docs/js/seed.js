@@ -2168,6 +2168,13 @@
       credit: '作者 Bungei Shunjū／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rosanjin_Kita%C5%8Dji_1954.jpg',
       summary: '書、篆刻、陶芸、料理など幅広い分野で活動した日本の芸術家。東京・赤坂の星岡茶寮を運営した。'
+    },
+    gRichardWagner: {
+      title: 'リヒャルト・ワーグナー', type: '人物', year: '1813', creator: '作曲家・指揮者（1813–1883）',
+      slug: 'richard-wagner', order: 312, image: 'img/works/richard-wagner.jpg',
+      credit: '作者 Franz Hanfstaengl／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RichardWagner.jpg',
+      summary: 'ドイツの作曲家・指揮者。オペラ『タンホイザー』などを作曲した。'
     }
   };
 
@@ -12738,6 +12745,34 @@
           '<p><strong>1932年6月1日、チャールズ・チャップリンは東京・星岡茶寮を訪れ、富士山と大きな靴を描いた二枚の席画を残した。魯山人はその筆を高く評価した。</strong></p>' +
           '<p>星岡茶寮は、魯山人が料理と器を手がけた料亭である。チャップリンが訪れたのは初来日の最中で、東京市長・永田秀次郎の案内を受け、日本料理でもてなされたと記録されている。</p>' +
           '<p>魯山人は映画に通じていなかったが、席画を見てチャップリンの筆の線に美を認めた。その感想は、魯山人自身が編集・発行した雑誌『星岡』第十九号の「チャップリンの絵」に載る。魯山人の命日は1959年12月21日。日付をたどると、二人を結んだ一日の場面に戻る。</p>'
+      }
+    },
+
+    {
+      id: 'seed-der-zauberberg--richard-wagner',
+      createdAt: '2026-12-21T02:35:07.066Z',
+      updatedAt: '2026-12-21T02:35:07.066Z',
+      a: W.lZauberberg,
+      b: W.gRichardWagner,
+      context: {
+        routeName: '誘惑の山',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: 'ヴェーヌスベルク',
+        score: [4, 3, 4, 5],
+        headline: '療養所の山に、\n誘惑が響く。',
+        slug: 'der-zauberberg--richard-wagner',
+        relation: 'トーマス・マン『魔の山』 ── ヴェーヌスベルク ── リヒャルト・ワーグナー',
+        leftStation: '魔の山',
+        rightStation: 'ワーグナー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>『魔の山』の療養所は、ワーグナーの『タンホイザー』に描かれるヴェーヌスベルクを思わせる場所として読まれてきた。</strong></p>' +
+          '<p>『タンホイザー』では、主人公が山中のヴィーナスの領域にとどまり、現世での役目から遠ざかる。『魔の山』でも、ハンス・カストルプは療養のための短い滞在を、山上で長く引き延ばしていく。</p>' +
+          '<p>似ているのは、山が景色ではなく、時間の感覚をゆるめ、誘惑に身を置かせる舞台になるところだ。ワーグナーの序曲では巡礼者の行進の響きが官能的なヴェーヌスベルクの音楽へ移り、二つの世界がせめぎ合う。その揺れが、小説の山にも遠く反響している。</p>'
       }
     }
   ];
