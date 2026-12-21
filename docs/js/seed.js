@@ -2367,6 +2367,13 @@
       credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg',
       summary: '東京都千代田区永田町にある、内閣総理大臣の執務や閣議などに使われる施設。現在の官邸は2002年に開館した。'
+    },
+    gShibuyaScrambleCrossing: {
+      title: '渋谷スクランブル交差点', type: '場所', year: '1973', creator: '渋谷区',
+      slug: 'shibuya-scramble-crossing', order: 341, image: 'img/works/shibuya-scramble-crossing.jpg',
+      credit: '作者 Kakidai／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:2018_Shibuya_Crossing.jpg',
+      summary: '東京都渋谷区、渋谷駅前にある歩行者用のスクランブル交差点。大勢の人が行き交う東京の風景として知られる。'
     }
   };
 
@@ -13777,6 +13784,34 @@
           '<p><strong>1932年5月15日、五・一五事件で海軍青年将校らが首相官邸を襲撃し、犬養毅首相を殺害した。</strong></p>' +
           '<p>その現場となったのは、いまの建物ではなく、当時の首相官邸である。官邸は首相の執務や閣議などを担う場所として続いてきたが、現在の建物は2002年に開館した。</p>' +
           '<p>同じ「官邸」という名でも、事件の舞台と現在の建物は時代が異なる。永田町の政治拠点に刻まれた襲撃の記録をたどると、官邸が単なる建物ではなく、政治の中枢であることが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lost-in-translation--shibuya-scramble-crossing',
+      createdAt: '2026-12-21T18:31:30.704Z',
+      updatedAt: '2026-12-21T18:31:30.704Z',
+      a: W.xLit,
+      b: W.gShibuyaScrambleCrossing,
+      context: {
+        routeName: '雨の交差点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ゲリラ撮影',
+        score: [3, 4, 4, 4],
+        headline: '雨が降り、\n交差点が映画に。',
+        slug: 'lost-in-translation--shibuya-scramble-crossing',
+        relation: 'ソフィア・コッポラ『ロスト・イン・トランスレーション』 ── ゲリラ撮影 ── 渋谷スクランブル交差点',
+        leftStation: 'ロスト・イン・トランスレーション',
+        rightStation: '渋谷スクランブル交差点',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>『ロスト・イン・トランスレーション』でシャーロットが傘を差して渡る渋谷の交差点は、別の場面の準備中に降り出した雨をきっかけに撮られた。</strong></p>' +
+          '<p>2003年公開の映画は、東京の街を登場人物の孤独や出会いの背景に置いた。渋谷駅前の交差点もその一つで、撮影は少人数で短時間に行うゲリラ方式だったと映画解説サイトCINEMOREは記している。</p>' +
+          '<p>2026年、ソフィア・コッポラ監督はガーディアンのインタビューで、交差点を見下ろす映像は近くのスターバックスから撮ったと振り返った。交差点を映画の「舞台」として映しただけでなく、その眺めを得るための撮影の工夫まで、場所と作品を結ぶ具体的な記録として残っている。</p>'
       }
     }
   ];

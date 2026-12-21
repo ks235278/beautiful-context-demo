@@ -10448,5 +10448,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E9%96%A3%E7%B7%8F%E7%90%86%E5%A4%A7%E8%87%A3%E5%AE%98%E9%82%B8",
    "primary": false
   }
+ ],
+ "lost-in-translation--shibuya-scramble-crossing": [
+  {
+   "title": "『ロスト・イン・トランスレーション』名匠たちに愛される「トーキョー / ニッポン」の魅力",
+   "site": "CINEMORE",
+   "url": "https://cinemore.jp/jp/erudition/52/article_54_p2.html",
+   "primary": false
+  },
+  {
+   "title": "Sofia Coppola: ‘I’m glad we weren’t kicked out of Tokyo making Lost in Translation’",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/oct/08/sofia-coppola-director-lost-in-translation-interview",
+   "primary": true
+  },
+  {
+   "title": "名称未設定-1.indd",
+   "site": "東京都道路整備保全公社",
+   "url": "https://www.tmpc.or.jp/Portals/0/images/02_about-us/trmag/trmag_61.pdf#page=5",
+   "primary": false
+  }
  ]
 };
