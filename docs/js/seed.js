@@ -2318,6 +2318,13 @@
       credit: '作者 国際情報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Chiba-Shinichi-1.jpg',
       summary: '日本を代表するアクション俳優。 Sonny Chibaの名でも知られ、映画やテレビで活躍した。'
+    },
+    gCharlesDeGaulle: {
+      title: 'シャルル・ド・ゴール', type: '人物', year: '1890', creator: '政治家・軍人（1890–1970）',
+      slug: 'charles-de-gaulle', order: 334, image: 'img/works/charles-de-gaulle.jpg',
+      credit: '作者 Office of War Information, Overseas Picture Division. [1] Th／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI.jpg',
+      summary: 'フランスの政治家、軍人。第五共和政初代大統領として、1958年に大統領に選出された。'
     }
   };
 
@@ -13532,6 +13539,34 @@
           '<p><strong>千葉真一は2015年、サミュエル・L・ジャクソンと新渡戸稲造『武士道』の映画化を企画していると明かした。</strong></p>' +
           '<p>二人の接点は、憧れから始まった。千葉によれば、ジャクソンは初対面で「大ファンだ」とサインを求めたという。二人はその後も食事をしながら映画の話をする間柄になった。</p>' +
           '<p>企画では千葉が脚本を用意し、ジャクソンも参加する構想だった。千葉は日本映画とアメリカ映画を組み合わせるための課題に触れつつ、実現に向けて進行中と語った。報道で確認できるのは企画を語った段階までであり、完成作の記録ではない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nikita-khrushchev--charles-de-gaulle',
+      createdAt: '2026-12-21T14:44:11.597Z',
+      updatedAt: '2026-12-21T14:44:11.597Z',
+      a: W.gNikitaKhrushchev,
+      b: W.gCharlesDeGaulle,
+      context: {
+        routeName: 'パリ首脳会談',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1960年パリ首脳会談',
+        score: [4, 3, 5, 4],
+        headline: '会談の席に並んだ\n冷戦の二人の指導者',
+        slug: 'nikita-khrushchev--charles-de-gaulle',
+        relation: 'ニキータ・フルシチョフ ── 1960年パリ首脳会談 ── シャルル・ド・ゴール',
+        leftStation: 'フルシチョフ',
+        rightStation: 'ド・ゴール',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1958年12月21日に第五共和政初代大統領に選ばれたド・ゴールは、1960年のパリ首脳会談でフルシチョフと同じ会議の席についた。</strong></p>' +
+          '<p>会談に先立つ1959年12月、米英仏の首脳はフルシチョフを招き、翌年の会談を開くことで合意した。米国務省の外交文書には、ド・ゴールがアイゼンハワーとの会話でフルシチョフ訪米について話し、招待が一方的に決められたことを残念がった記録がある。</p>' +
+          '<p>1960年5月の会談は、米ソだけでなく英仏も加わる場だった。両者の接点は、対立する陣営の最高指導者が、パリで冷戦の緊張を話し合う席を共有したことにある。</p>'
       }
     }
   ];

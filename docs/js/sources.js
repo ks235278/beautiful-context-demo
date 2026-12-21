@@ -10284,5 +10284,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%9F%E4%B8%80",
    "primary": false
   }
+ ],
+ "nikita-khrushchev--charles-de-gaulle": [
+  {
+   "title": "1958. D’une République à l’autre",
+   "site": "フランス国立公文書館",
+   "url": "https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/1958-dune-republique-lautre",
+   "primary": true
+  },
+  {
+   "title": "Historical Documents: Memorandum of Conversation",
+   "site": "U.S. Department of State, Office of the Historian",
+   "url": "https://history.state.gov/historicaldocuments/frus1958-60v07p2/d131",
+   "primary": true
+  },
+  {
+   "title": "CHAPTER III. EISENHOWER AND KHRUSHCHEV",
+   "site": "Reagan Presidential Library",
+   "url": "https://www.reaganlibrary.gov/public/digitallibrary/smof/nsc-europeanandsovietaffairs/matlock/box-036/40-351-7452065-036-012-2018.pdf",
+   "primary": true
+  },
+  {
+   "title": "ニキータ・フルシチョフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%AD%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%83%AB%E3%82%B7%E3%83%81%E3%83%A7%E3%83%95",
+   "primary": false
+  }
  ]
 };
