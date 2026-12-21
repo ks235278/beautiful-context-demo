@@ -2416,6 +2416,13 @@
       credit: '作者 Università Reggio Calabria／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Umberto_Eco_04.jpg',
       summary: 'イタリアの記号論哲学者、小説家、中世研究者、文芸評論家。小説『薔薇の名前』で知られる。'
+    },
+    gCannesFilmFestival: {
+      title: 'カンヌ国際映画祭', type: '出来事', year: '1946', creator: 'カンヌ国際映画祭',
+      slug: 'cannes-film-festival', order: 348, image: 'img/works/cannes-film-festival.jpg',
+      credit: '作者 No machine-readable author provided. Nikita~commonswiki assu／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Cannes.Redcarpet.jpg',
+      summary: 'フランス・カンヌで毎年開かれる国際映画祭。世界各地の映画が集まり、賞が贈られる。'
     }
   };
 
@@ -14078,6 +14085,34 @@
           '<p><strong>1927年、野田高梧は小津安二郎の監督第一作『懺悔の刃』の脚本を担当した。二人の協働は、後年の『東京物語』より二十六年早く始まっている。</strong></p>' +
           '<p>同年10月14日に公開されたこの無声映画は、野田の脚本作品一覧にも小津の監督第一作として記録されている。函館市文化・スポーツ振興財団の人物紹介は、二人がその後も組み、サイレント期に12本、戦後の『晩春』から『秋刀魚の味』まで13本を手がけたとする。</p>' +
           '<p>協働は一本の代表作に限られない。蓼科高原映画祭の作品紹介でも、1960年の『秋日和』、1961年の『小早川家の秋』、1962年の『秋刀魚の味』で、野田と小津がともに脚本に名を連ねる。最初の接点から晩年の作品まで、二人は脚本を共同で積み重ねた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yakusho-koji--cannes-film-festival',
+      createdAt: '2026-12-21T22:18:11.136Z',
+      updatedAt: '2026-12-21T22:18:11.136Z',
+      a: W.lYakusho,
+      b: W.gCannesFilmFestival,
+      context: {
+        routeName: 'カンヌ受賞歴',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『PERFECT DAYS』男優賞',
+        score: [3, 4, 5, 4],
+        headline: '清掃員の役で、\nカンヌの主演男優賞。',
+        slug: 'yakusho-koji--cannes-film-festival',
+        relation: '役所広司 ── 『PERFECT DAYS』男優賞 ── カンヌ国際映画祭',
+        leftStation: '役所広司',
+        rightStation: 'カンヌ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>2023年、役所広司はヴィム・ヴェンダース監督作『PERFECT DAYS』で、カンヌ国際映画祭の男優賞を受賞した。</strong></p>' +
+          '<p>映画祭公式サイトの受賞記録には、作品名と役所の名が並ぶ。役所が演じたのは、東京で公衆トイレを清掃する平山だ。映画祭が称えたのは、スターの肩書きではなく、この日々を生きる人物の演技だった。</p>' +
+          '<p>役所とカンヌの縁は、この一作だけではない。青山真治監督の『EUREKA』にも出演し、同作は2000年のカンヌで国際批評家連盟賞とエキュメニカル審査員賞を受けた。四半世紀近くを隔てた二作が、役所の演技をカンヌの異なる賞の記録に刻んでいる。</p>'
       }
     }
   ];

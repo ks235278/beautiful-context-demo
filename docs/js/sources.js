@@ -10646,5 +10646,31 @@ window.BC_SOURCES = {
    "url": "https://ozueigasai1998.com/lineup2025/lineup2023_1/movieslineup/",
    "primary": true
   }
+ ],
+ "yakusho-koji--cannes-film-festival": [
+  {
+   "title": "PERFECT DAYS",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/f/perfect-days/",
+   "primary": true
+  },
+  {
+   "title": "EUREKA",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/f/eureka/",
+   "primary": true
+  },
+  {
+   "title": "Prize of the Ecumenical Jury, Cannes 2000",
+   "site": "INTERFILM",
+   "url": "https://www.inter-film.org/auszeichnungen/00000000/prize-ecumenical-jury-cannes-2000",
+   "primary": true
+  },
+  {
+   "title": "Yûrika",
+   "site": "FIPRESCI",
+   "url": "https://fipresci.org/awards/yurika/",
+   "primary": true
+  }
  ]
 };
