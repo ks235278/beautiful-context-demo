@@ -10310,5 +10310,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%AD%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%83%AB%E3%82%B7%E3%83%81%E3%83%A7%E3%83%95",
    "primary": false
   }
+ ],
+ "fyodor-dostoevsky--edogawa-rampo": [
+  {
+   "title": "フョードル・ドストエフスキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A7%E3%83%BC%E3%83%89%E3%83%AB%E3%83%BB%E3%83%89%E3%82%B9%E3%83%88%E3%82%A8%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "探偵小説における共通モチーフ別対比考察―2― ―乱歩と清張の場合―",
+   "site": "日本大学芸術学部紀要",
+   "url": "https://www.nichigei-bungei.info/wp/wp-content/uploads/2022/09/283cf45c43e653bf91ff1c7d927bcc0b.pdf#page=3",
+   "primary": false
+  },
+  {
+   "title": "都筑道夫とクリスティーとポーと倒叙ミステリ｜新保博久⇔法月綸太郎・死体置場で待ち合わせ〖第2回〗",
+   "site": "光文社 文芸／文庫編集部",
+   "url": "https://note.com/giallo_kobunsha/n/nc6740e73b20d",
+   "primary": true
+  }
  ]
 };

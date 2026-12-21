@@ -2325,6 +2325,13 @@
       credit: '作者 Office of War Information, Overseas Picture Division. [1] Th／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI.jpg',
       summary: 'フランスの政治家、軍人。第五共和政初代大統領として、1958年に大統領に選出された。'
+    },
+    gEdogawaRampo: {
+      title: '江戸川乱歩', type: '人物', year: '1894', creator: '小説家（1894–1965）',
+      slug: 'edogawa-rampo', order: 335, image: 'img/works/edogawa-rampo.jpg',
+      credit: '江戸川乱歩の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rampo_Edogawa_02.jpg',
+      summary: '日本の小説家。探偵小説を中心に執筆し、評論や随筆も残した。'
     }
   };
 
@@ -13567,6 +13574,34 @@
           '<p><strong>1958年12月21日に第五共和政初代大統領に選ばれたド・ゴールは、1960年のパリ首脳会談でフルシチョフと同じ会議の席についた。</strong></p>' +
           '<p>会談に先立つ1959年12月、米英仏の首脳はフルシチョフを招き、翌年の会談を開くことで合意した。米国務省の外交文書には、ド・ゴールがアイゼンハワーとの会話でフルシチョフ訪米について話し、招待が一方的に決められたことを残念がった記録がある。</p>' +
           '<p>1960年5月の会談は、米ソだけでなく英仏も加わる場だった。両者の接点は、対立する陣営の最高指導者が、パリで冷戦の緊張を話し合う席を共有したことにある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fyodor-dostoevsky--edogawa-rampo',
+      createdAt: '2026-12-21T15:34:02.046Z',
+      updatedAt: '2026-12-21T15:34:02.046Z',
+      a: W.dost,
+      b: W.gEdogawaRampo,
+      context: {
+        routeName: '読み返す系譜',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『罪と罰』から「心理試験」へ',
+        score: [4, 4, 5, 4],
+        headline: 'ロシアの犯罪心理が、\n日本の探偵小説へ。',
+        slug: 'fyodor-dostoevsky--edogawa-rampo',
+        relation: 'ドストエフスキー ── 『罪と罰』から「心理試験」へ ── 江戸川乱歩',
+        leftStation: 'ドストエフスキー',
+        rightStation: '江戸川乱歩',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>ロシアの『罪と罰』を読み返した江戸川乱歩は、その着想を1925年の短編「心理試験」に借りたと自ら記している。</strong></p>' +
+          '<p>東京で探偵小説を書いた乱歩が手がかりにしたのは、ラスコーリニコフが老婆殺しの後、予審判事との会話で動揺する場面だった。乱歩は随筆「楽屋噺」で、その場面の工夫を「そっくり拝借した」と明かしている。</p>' +
+          '<p>「心理試験」では、犯罪を犯した青年が心理試験を受ける。1925年の日本で生まれたこの短編には、ドストエフスキーの小説を読む行為が、犯罪者の内面を測ろうとする探偵小説の仕掛けへ移された経路が残っている。</p>'
       }
     }
   ];
