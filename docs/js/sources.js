@@ -10566,5 +10566,19 @@ window.BC_SOURCES = {
    "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2v979v306r.xml",
    "primary": true
   }
+ ],
+ "tokyo-story-1953--ozu-yasujiro": [
+  {
+   "title": "東京物語｜作品一覧｜映画監督 小津安二郎",
+   "site": "松竹映画（小津安二郎公式サイト）",
+   "url": "https://www.cinemaclassics.jp/ozu/movie/2851/",
+   "primary": true
+  },
+  {
+   "title": "[NFAJ]所蔵映画フィルム検索システム",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=1346&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=1448",
+   "primary": true
+  }
  ]
 };
