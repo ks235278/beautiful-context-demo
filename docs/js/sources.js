@@ -9602,5 +9602,31 @@ window.BC_SOURCES = {
    "url": "https://www.classical-music.com/articles/guide-swan-lake",
    "primary": false
   }
+ ],
+ "inukai-tsuyoshi--nikko-toshogu": [
+  {
+   "title": "犬養毅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E9%A4%8A%E6%AF%85",
+   "primary": false
+  },
+  {
+   "title": "旧日光市歴史年表（昭和・平成）",
+   "site": "日光市",
+   "url": "https://www.city.nikko.lg.jp/soshiki/10/1041/3/1/1513.html",
+   "primary": true
+  },
+  {
+   "title": "板垣退助と日光のかかわり",
+   "site": "栃木県",
+   "url": "https://www.pref.tochigi.lg.jp/h53/system/desaki/desaki/1182153905310.html",
+   "primary": true
+  },
+  {
+   "title": "日光東照宮",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "primary": false
+  }
  ]
 };

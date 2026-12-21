@@ -2135,6 +2135,13 @@
       credit: '作者 KCBalletMedia／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Devon_Carney_and_Marie_Christine_Mouis_-_Swan_Lake_(26388722480).jpg',
       summary: 'チャイコフスキーが作曲したバレエ音楽、およびその音楽を用いたバレエ作品。1877年にモスクワのボリショイ劇場で初演された。'
+    },
+    gNikkoToshogu: {
+      title: '日光東照宮', type: '場所', year: '1617', creator: '日光東照宮',
+      slug: 'nikko-toshogu', order: 307, image: 'img/works/nikko-toshogu.jpg',
+      credit: '作者 Jpatokal／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg',
+      summary: '徳川家康を主祭神とする、栃木県日光市の神社。社殿の彫刻や陽明門で知られる。'
     }
   };
 
@@ -12537,6 +12544,34 @@
           '<p><strong>『白鳥の湖』には、ワーグナーの『ローエングリン』から白鳥の象徴と旋律の類似が受け継がれた可能性が指摘されている。</strong></p>' +
           '<p>チャイコフスキーは1875年にバレエ音楽の作曲を依頼され、1877年にボリショイ劇場で初演された。物語の直接の起源は一つに定まらず、民話など複数の源が挙げられているため、ここで確かめられるのは筋書きの借用ではなく、音楽と白鳥のイメージをめぐる指摘である。</p>' +
           '<p>オーストラリア・バレエ団の解説は、批評家がチャイコフスキーの白鳥の主題と『ローエングリン』の旋律に類似を認めたと記す。『ローエングリン』では白鳥が騎士を運び、『白鳥の湖』では白鳥が作品の中心的な象徴となる。共通の白鳥は残り、オペラの騎士の物語は、バレエの音楽と舞台の物語へと姿を変えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-inukai-tsuyoshi--nikko-toshogu',
+      createdAt: '2026-12-21T00:03:32.907Z',
+      updatedAt: '2026-12-21T00:03:32.907Z',
+      a: W.gInukaiTsuyoshi,
+      b: W.gNikkoToshogu,
+      context: {
+        routeName: '板垣像の序幕',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '板垣退助像の序幕式',
+        score: [4, 3, 3, 3],
+        headline: '日光の銅像に、\n犬養毅が祝辞を寄せた。',
+        slug: 'inukai-tsuyoshi--nikko-toshogu',
+        relation: '犬養毅 ── 板垣退助像の序幕式 ── 日光東照宮',
+        leftStation: '犬養毅',
+        rightStation: '日光東照宮',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1929年12月8日、日光東照宮の板垣退助像の序幕式で、犬養毅は頭山満とともに祝辞を述べた。</strong></p>' +
+          '<p>日光市の旧歴史年表にも、同日、板垣退助の銅像が建立されたと記録されている。東照宮へ向かう町の入口に立つ像は、境内の社殿を戦火から守ったとされる板垣の働きを記憶するために建てられた。</p>' +
+          '<p>栃木県の解説によれば、板垣は戊辰戦争の際、日光の社寺を戦火にさらさないよう幕府軍を説得した。その功績をたたえた最初の像は昭和4年に建立され、現在の像は戦時中の金属供出を経て昭和42年に再建されたものだ。犬養が祝辞を述べたのは、日光の町が板垣の記憶を銅像に刻んだ、その最初の日である。</p>'
       }
     }
   ];
