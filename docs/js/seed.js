@@ -2182,6 +2182,13 @@
       credit: '作者 Nadar／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gustave_Flaubert.jpg',
       summary: 'フランスの小説家。『ボヴァリー夫人』『三つの物語』などを著した。'
+    },
+    gAbrahamMaslow: {
+      title: 'アブラハム・マズロー', type: '人物', year: '1908', creator: '心理学者（1908–1970）',
+      slug: 'abraham-maslow', order: 314, image: 'img/works/abraham-maslow.jpg',
+      credit: '作者 William Carter／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter_(cropped).jpg',
+      summary: 'アメリカの心理学者。自己実現や人間の可能性を論じ、人間性心理学の中心的な人物となった。'
     }
   };
 
@@ -12808,6 +12815,34 @@
           '<p><strong>1922年、東京の『三田文学』に、西脇順三郎はフローベール『三つの物語』の一篇をもとにした英詩を発表した。</strong></p>' +
           '<p>誌面の目録には、同年7月号の詩として「聖ジユリアン」が記録されている。西脇の詩は、フランスの小説を英語の長詩へ移し替え、日本の文芸誌に載せたものだった。</p>' +
           '<p>フローベールの原作は「聖ジュリアン伝」。光文社古典新訳文庫の紹介によれば、『三つの物語』に収められた一篇である。海を越えたのは作者本人ではなく、物語のかたちだった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-colin-wilson--abraham-maslow',
+      createdAt: '2026-12-21T03:25:05.106Z',
+      updatedAt: '2026-12-21T03:25:05.106Z',
+      a: W.wilson,
+      b: W.gAbrahamMaslow,
+      context: {
+        routeName: '心理学の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '健康と可能性',
+        score: [4, 3, 4, 4],
+        headline: '小説家が見た、\n健康な人の心理。',
+        slug: 'colin-wilson--abraham-maslow',
+        relation: 'コリン・ウィルソン ── 健康と可能性 ── アブラハム・マズロー',
+        leftStation: 'ウィルソン',
+        rightStation: 'マズロー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>ウィルソンはマズローの心理学に影響を受け、病理だけでなく健康な人間の可能性を論じる心理学を自著で掘り下げた。</strong></p>' +
+          '<p>マズローは心理学者として、健康な人々や自己実現を研究し、人間の成長に目を向けた。ウィルソンはその考えに関心を寄せ、両者は手紙を交わし、互いの著作で相手の考えに触れた。</p>' +
+          '<p>ウィルソンは1972年、『New Pathways in Psychology: Maslow and the Post-Freudian Revolution』を刊行した。マズローの仕事を紹介し、フロイト以後の心理学に位置づけた本である。ここでは受け継がれたものが一方向に留まらない。マズローの健康への視線をウィルソンが論じる一方、マズローもウィルソンの意識論に注目していた。</p>'
       }
     }
   ];

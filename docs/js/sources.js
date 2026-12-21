@@ -9786,5 +9786,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%84%87%E9%A0%86%E4%B8%89%E9%83%8E",
    "primary": false
   }
+ ],
+ "colin-wilson--abraham-maslow": [
+  {
+   "title": "Why Peak Experiences Matter",
+   "site": "Psychology Today",
+   "url": "https://www.psychologytoday.com/us/blog/the-peak-experience/202206/why-peak-experiences-matter",
+   "primary": false
+  },
+  {
+   "title": "New pathways in psychology : Maslow and the post-Freudian revolution",
+   "site": "CiNii Research",
+   "url": "https://cir.nii.ac.jp/crid/1971993809692645700?lang=en",
+   "primary": true
+  },
+  {
+   "title": "アブラハム・マズロー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%96%E3%83%A9%E3%83%8F%E3%83%A0%E3%83%BB%E3%83%9E%E3%82%BA%E3%83%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "New Pathways in Psychology: Maslow and the Post-Freudian Revolution",
+   "site": "Google Books",
+   "url": "https://books.google.com/books/about/New_Pathways_in_Psychology.html?hl=en&id=nx19AAAAMAAJ&output=html_text",
+   "primary": true
+  }
  ]
 };
