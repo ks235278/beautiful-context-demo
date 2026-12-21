@@ -2229,6 +2229,13 @@
       credit: '作者 Bassano Ltd／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg',
       summary: 'ウィンザー朝初代のイギリス国王。1910年から1936年まで在位した。'
+    },
+    gFrederickForsyth: {
+      title: 'フレデリック・フォーサイス', type: '人物', year: '1938', creator: '小説家（1938–2025）',
+      slug: 'frederick-forsyth', order: 321, image: 'img/works/frederick-forsyth.jpg',
+      credit: '作者 Das blaue Sofa／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Frederick_Forsyth_-_01.jpg',
+      summary: 'イギリスの小説家。スパイや国際政治を題材にしたスリラーで知られ、『マンハッタンの怪人』も執筆した。'
     }
   };
 
@@ -13079,6 +13086,34 @@
           '<p><strong>1921年5月、英国を訪れた皇太子裕仁を、ロンドンのヴィクトリア駅でジョージ5世が迎えた。</strong></p>' +
           '<p>裕仁は3月に横浜を出航し、約半年にわたる欧州訪問の最初の長い滞在先として英国へ向かった。日英同盟の時代、英国は未来の天皇が立憲君主制を学ぶ場としても見られていた。</p>' +
           '<p>ジョージ5世と過ごした時間について、昭和天皇は後年、英国王から立憲君主制について聞いたことが生涯の考えの根になったと振り返ったと伝わる。訪問は歓迎の儀礼にとどまらず、海を越えた王室の交わりが、君主の役割を考える手がかりにもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-phantom-of-the-opera-musical--frederick-forsyth',
+      createdAt: '2026-12-21T07:35:29.616Z',
+      updatedAt: '2026-12-21T07:35:29.616Z',
+      a: W.gPhantomOfTheOperaMusical,
+      b: W.gFrederickForsyth,
+      context: {
+        routeName: '怪人の続編譚',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『マンハッタンの怪人』',
+        score: [4, 3, 4, 5],
+        headline: '怪人は海を越え、\n舞台へ戻った。',
+        slug: 'phantom-of-the-opera-musical--frederick-forsyth',
+        relation: 'ミュージカル『オペラ座の怪人』 ── 『マンハッタンの怪人』 ── フレデリック・フォーサイス',
+        leftStation: 'オペラ座の怪人',
+        rightStation: 'フォーサイス',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>フォーサイスの小説『マンハッタンの怪人』は、ミュージカル『オペラ座の怪人』の続編ミュージカル『ラヴ・ネヴァー・ダイズ』へ物語を渡した。</strong></p>' +
+          '<p>1999年刊の小説は、ガストン・ルルーの原作から始まった怪人の物語をニューヨークへ運ぶ。出版社マクミランも、ルルーの小説で始まった物語の続きとして紹介している。</p>' +
+          '<p>その後の舞台版では、フォーサイスは単なる原案者ではなく脚本（book）の共同執筆者に加わった。アンドリュー・ロイド＝ウェバーの公式サイトによれば、『ラヴ・ネヴァー・ダイズ』は2010年にロンドンで開幕し、音楽と歌詞、脚本を複数の作家が分担した。小説がニューヨークへ移した舞台設定と続編の構想を受け継ぎながら、物語は歌と舞台装置を持つミュージカルへ姿を変えたのである。</p>'
       }
     }
   ];

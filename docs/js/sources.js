@@ -9976,5 +9976,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B85%E4%B8%96_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "phantom-of-the-opera-musical--frederick-forsyth": [
+  {
+   "title": "オペラ座の怪人 (1986年のミュージカル)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%9A%E3%83%A9%E5%BA%A7%E3%81%AE%E6%80%AA%E4%BA%BA_(1986%E5%B9%B4%E3%81%AE%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB)",
+   "primary": false
+  },
+  {
+   "title": "Love Never Dies",
+   "site": "Andrew Lloyd Webber Musicals",
+   "url": "https://www.andrewlloydwebber.com/show/love-never-dies",
+   "primary": true
+  },
+  {
+   "title": "The Phantom of Manhattan",
+   "site": "Macmillan Publishers",
+   "url": "https://us.macmillan.com/books/9781429974028/thephantomofmanhattan/",
+   "primary": true
+  },
+  {
+   "title": "Frederick Forsyth, 'Day of the Jackal' author, dies at 86",
+   "site": "Associated Press",
+   "url": "https://apnews.com/article/frederick-forsyth-death-day-of-jackal-983275d4e161aa29e42dc09255c9c721",
+   "primary": false
+  }
  ]
 };
