@@ -10002,5 +10002,25 @@ window.BC_SOURCES = {
    "url": "https://apnews.com/article/frederick-forsyth-death-day-of-jackal-983275d4e161aa29e42dc09255c9c721",
    "primary": false
   }
+ ],
+ "rock-and-roll-hall-of-fame--elvis-presley": [
+  {
+   "title": "Elvis Presley",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/elvis-presley/?field_induction_category=All",
+   "primary": true
+  },
+  {
+   "title": "Rock & Roll Hall of Fame Exhibition History",
+   "site": "Rock & Roll Hall of Fame Library & Archives",
+   "url": "https://library.rockhall.com/exhibition_history",
+   "primary": true
+  },
+  {
+   "title": "Elvis' Achievements",
+   "site": "Graceland",
+   "url": "https://www.graceland.com/achievements",
+   "primary": true
+  }
  ]
 };

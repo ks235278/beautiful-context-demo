@@ -2236,6 +2236,13 @@
       credit: '作者 Das blaue Sofa／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Frederick_Forsyth_-_01.jpg',
       summary: 'イギリスの小説家。スパイや国際政治を題材にしたスリラーで知られ、『マンハッタンの怪人』も執筆した。'
+    },
+    gElvisPresley: {
+      title: 'エルヴィス・プレスリー', type: '人物', year: '1935', creator: '歌手・俳優（1935–1977）',
+      slug: 'elvis-presley', order: 322, image: 'img/works/elvis-presley.jpg',
+      credit: 'エルヴィス・プレスリーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo,_1955_(cropped).jpg',
+      summary: 'アメリカの歌手・俳優。ブルース、カントリー、ゴスペルなどを取り入れた音楽で、ロックンロールを大衆文化へ広げた。'
     }
   };
 
@@ -13114,6 +13121,34 @@
           '<p><strong>フォーサイスの小説『マンハッタンの怪人』は、ミュージカル『オペラ座の怪人』の続編ミュージカル『ラヴ・ネヴァー・ダイズ』へ物語を渡した。</strong></p>' +
           '<p>1999年刊の小説は、ガストン・ルルーの原作から始まった怪人の物語をニューヨークへ運ぶ。出版社マクミランも、ルルーの小説で始まった物語の続きとして紹介している。</p>' +
           '<p>その後の舞台版では、フォーサイスは単なる原案者ではなく脚本（book）の共同執筆者に加わった。アンドリュー・ロイド＝ウェバーの公式サイトによれば、『ラヴ・ネヴァー・ダイズ』は2010年にロンドンで開幕し、音楽と歌詞、脚本を複数の作家が分担した。小説がニューヨークへ移した舞台設定と続編の構想を受け継ぎながら、物語は歌と舞台装置を持つミュージカルへ姿を変えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rock-and-roll-hall-of-fame--elvis-presley',
+      createdAt: '2026-12-21T08:25:53.143Z',
+      updatedAt: '2026-12-21T08:25:53.143Z',
+      a: W.gRockAndRollHallOfFame,
+      b: W.gElvisPresley,
+      context: {
+        routeName: '殿堂から展示へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1986年の選出と1998年の個展',
+        score: [3, 4, 4, 5],
+        headline: '殿堂の最初の一人\n翌年、展示の主役に',
+        slug: 'rock-and-roll-hall-of-fame--elvis-presley',
+        relation: 'ロックの殿堂 ── 1986年の選出と1998年の個展 ── エルヴィス・プレスリー',
+        leftStation: 'ロックの殿堂',
+        rightStation: 'エルヴィス',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>エルヴィス・プレスリーは1986年、ロックの殿堂の最初の選出者の一人となり、12年後には同館初の単独アーティスト特別展の主役になった。</strong></p>' +
+          '<p>クリーブランドの館内で、殿堂はまず名前を刻む場所として始まった。公式の展示史によれば、1998年8月から翌年9月まで開かれた「Elvis Is in the Building」は、グレイスランドの文書庫などから集めた100点を超える品々を見せる、メンフィス以外で最大規模のエルヴィス展だった。</p>' +
+          '<p>展示ケースの前では、選出という短い記録が、衣装や資料の集まる一年間の風景へ変わる。ロック史の入口に置かれた歌手を、殿堂はその生涯と音楽、文化的な影響をたどる個展であらためて紹介したのである。</p>'
       }
     }
   ];
