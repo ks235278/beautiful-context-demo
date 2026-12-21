@@ -2409,6 +2409,13 @@
       credit: '作者 nattou／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Asama_sansou.jpg',
       summary: '1972年2月、連合赤軍のメンバーが長野県軽井沢町のあさま山荘に人質を取って立てこもった事件。'
+    },
+    gUmbertoEco: {
+      title: 'ウンベルト・エーコ', type: '人物', year: '1932', creator: '記号論哲学者・小説家・中世研究者・文芸評論家（1932–2016）',
+      slug: 'umberto-eco', order: 347, image: 'img/works/umberto-eco.jpg',
+      credit: '作者 Università Reggio Calabria／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Umberto_Eco_04.jpg',
+      summary: 'イタリアの記号論哲学者、小説家、中世研究者、文芸評論家。小説『薔薇の名前』で知られる。'
     }
   };
 
@@ -14015,6 +14022,34 @@
           '<p><strong>1972年のあさま山荘事件で、包囲する警察官に配られたカップヌードルを食べる姿がテレビに映り、商品はその後よく売れるようになった。</strong></p>' +
           '<p>長野県軽井沢町の山荘を包囲する機動隊員たち。日清食品の社史は、非常用食料としてカップヌードルが配られ、食べる様子が中継で繰り返し映ったと記す。カップの湯気は、事件のニュース映像に入り込んだ。</p>' +
           '<p>事件当時、カップヌードルは発売から半年ほど。事件を機に売れ行きが伸びたという記録は、即席麺が食卓の外、現場の食事として見られた瞬間でもある。軽井沢の山荘から茶の間へ、商品名が届いた道筋がここにある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-library-of-babel--umberto-eco',
+      createdAt: '2026-12-21T21:27:51.446Z',
+      updatedAt: '2026-12-21T21:27:51.446Z',
+      a: W.gLibraryOfBabel,
+      b: W.gUmbertoEco,
+      context: {
+        routeName: '図書館の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『薔薇の名前』の図書館',
+        score: [4, 3, 5, 5],
+        headline: '架空の図書館が、\n修道院の迷宮へ。',
+        slug: 'library-of-babel--umberto-eco',
+        relation: '『バベルの図書館』 ── 『薔薇の名前』の図書館 ── ウンベルト・エーコ',
+        leftStation: 'バベルの図書館',
+        rightStation: 'ウンベルト・エーコ',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>エーコは『薔薇の名前』の図書館を構想する際、ボルヘスの「バベルの図書館」を念頭に置いていたと自ら記している。</strong></p>' +
+          '<p>エーコによれば、1976年に百科事典の「コード」項目でバベルの図書館を論じ、二年後に『薔薇の名前』を書き始めた。修道院の図書館の着想は自然に浮かび、盲目の司書ホルヘ・ダ・ブルゴスという人物もそこから生まれたという。</p>' +
+          '<p>ボルヘスの物語では、無数の書物を収める図書館が宇宙そのものとして語られる。エーコはその像を中世の修道院に移し、迷宮の図書館として小説の中心に据えた。架空の蔵書空間が、別の作家の物語では読者が歩き回る建築へと姿を変えたのである。</p>'
       }
     }
   ];

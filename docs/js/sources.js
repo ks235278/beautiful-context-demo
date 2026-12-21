@@ -10600,5 +10600,31 @@ window.BC_SOURCES = {
    "url": "https://books.bunshun.jp/articles/-/1860",
    "primary": false
   }
+ ],
+ "library-of-babel--umberto-eco": [
+  {
+   "title": "バベルの図書館",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%99%E3%83%AB%E3%81%AE%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+   "primary": false
+  },
+  {
+   "title": "On Literature",
+   "site": "Umberto Eco（Houghton Mifflin Harcourt刊、Google Books）",
+   "url": "https://books.google.com/books/about/On_Literature.html?id=r4j--L5MLQwC",
+   "primary": true
+  },
+  {
+   "title": "ウンベルト・エーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  },
+  {
+   "title": "The Libraries",
+   "site": "Fondazione Umberto Eco",
+   "url": "https://fondazioneumbertoeco.org/en/lebiblioteche",
+   "primary": true
+  }
  ]
 };
