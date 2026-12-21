@@ -2444,6 +2444,13 @@
       credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg',
       summary: 'イギリスの歌手・作曲家。ラスベガスのシーザーズ・パレスで定期公演を行った。'
+    },
+    gMasakazuTamura: {
+      title: '田村正和', type: '人物', year: '1943', creator: '俳優（1943–2021）',
+      slug: 'masakazu-tamura', order: 352, image: 'img/works/masakazu-tamura.jpg',
+      credit: '田村正和の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masakazu_Tamura1966.jpg',
+      summary: '時代劇や現代劇で活躍した俳優。『古畑任三郎』の主演で広く知られる。'
     }
   };
 
@@ -14218,6 +14225,34 @@
           '<p><strong>エルトン・ジョンはラスベガスのシーザーズ・パレスで、2004年から「レッド・ピアノ」の定期公演を開いた。</strong></p>' +
           '<p>会場はホテル内のコロシアム。もとは3年間75公演の予定だったが、契約は延長され、2009年4月までに約240回を重ねた。ピアノの音を軸に、ステージの映像や照明も組み合わせたショーだった。</p>' +
           '<p>ラスベガスでは、街のホテルが大きな舞台となり、歌手が同じ場所で公演を続ける。エルトンの赤いピアノも、その街の夜に何度も戻ってくる音になった。公式サイトによれば、約100万人がこの公演を見届けたという。</p>'
+      }
+    },
+
+    {
+      id: 'seed-peter-falk--masakazu-tamura',
+      createdAt: '2026-12-21T23:59:39.335Z',
+      updatedAt: '2026-12-21T23:59:39.335Z',
+      a: W.falk,
+      b: W.gMasakazuTamura,
+      context: {
+        routeName: 'ニューヨークの偶然',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ホテルのクラブ',
+        score: [5, 5, 4, 5],
+        headline: 'マンハッタンの一室で\nコロンボと古畑が並んだ',
+        slug: 'peter-falk--masakazu-tamura',
+        relation: 'ピーター・フォーク ── ホテルのクラブ ── 田村正和',
+        leftStation: 'ピーター・フォーク',
+        rightStation: '田村正和',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>2000年代のニューヨーク、ホテルの宿泊客専用クラブで、ピーター・フォークと田村正和は偶然、同じ空間に居合わせた。</strong></p>' +
+          '<p>田村がフジテレビのインタビューで語ったところでは、『新ニューヨーク恋物語』の撮影で滞在中、妻とホテルのクラブに座っていた。妻の目配せで振り返ると、斜め後ろにフォークがいたという。</p>' +
+          '<p>田村は「古畑」と「刑事コロンボ」が並んだ光景に笑い、部屋に戻ってからも可笑しさと感激を覚えたと話した。倒叙ミステリーの先輩を演じた俳優と、その日本版を思わせる刑事を演じた俳優が、広いニューヨークのホテルで隣り合わせになる。作品の系譜が、ふと現実の一室に重なった出来事である。</p>'
       }
     }
   ];

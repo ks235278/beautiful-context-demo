@@ -10744,5 +10744,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9",
    "primary": false
   }
+ ],
+ "peter-falk--masakazu-tamura": [
+  {
+   "title": "田村正和さんインタビュー",
+   "site": "フジテレビ",
+   "url": "https://www.fujitv.co.jp/m/ny/intv_tamura2-2.html",
+   "primary": true
+  },
+  {
+   "title": "〖訃報〗俳優の田村正和さんが亡くなられました（享年77）",
+   "site": "時代劇専門チャンネル",
+   "url": "https://www.jidaigeki.com/support/news/20210519_23934.html",
+   "primary": false
+  },
+  {
+   "title": "ドラマ放送30周年の「古畑任三郎」田村正和×三谷幸喜の黄金タッグが生み出した不朽の名作が令和のいまも“唯一無二”なワケ",
+   "site": "WEBザテレビジョン",
+   "url": "https://thetv.jp/news/detail/1205242/",
+   "primary": false
+  }
  ]
 };
