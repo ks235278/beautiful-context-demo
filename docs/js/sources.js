@@ -10074,5 +10074,31 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/141/",
    "primary": true
   }
+ ],
+ "the-wind-rises--werner-herzog": [
+  {
+   "title": "風立ちぬ",
+   "site": "ウォルト・ディズニー・ジャパン（スタジオジブリ作品紹介）",
+   "url": "https://www.waltdisneystudios.jp/studio/ghibli/1265",
+   "primary": true
+  },
+  {
+   "title": "Interview: Steve Alpert, The Westerner at Ghibli",
+   "site": "World ACG",
+   "url": "https://my.worldacg.com/interview/2020-06-17/steve-alpert-the-westerner-at-ghibli/.160678",
+   "primary": false
+  },
+  {
+   "title": "Werner Herzog",
+   "site": "Werner Herzog Film",
+   "url": "https://www.wernerherzog.com/?id=12",
+   "primary": true
+  },
+  {
+   "title": "風立ちぬ (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };

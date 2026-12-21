@@ -2257,6 +2257,13 @@
       credit: '東郷平八郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:T%C5%8Dg%C5%8D_Heihachir%C5%8D.jpg',
       summary: '薩摩藩士を経て海軍軍人となり、日露戦争では連合艦隊司令長官を務めた。'
+    },
+    gWernerHerzog: {
+      title: 'ヴェルナー・ヘルツォーク', type: '人物', year: '1942', creator: '映画監督・俳優（1942–）',
+      slug: 'werner-herzog', order: 325, image: 'img/works/werner-herzog.jpg',
+      credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Werner_Herzog-9290.jpg',
+      summary: 'ドイツの映画監督、俳優、脚本家。『アギーレ／神の怒り』『フィツカラルド』などの作品で知られる。'
     }
   };
 
@@ -13219,6 +13226,34 @@
           '<p><strong>1934年、東郷平八郎は多磨墓地の名誉霊域に埋葬された。その墓は、まだ新しかった公園墓地の名を広めるきっかけになった。</strong></p>' +
           '<p>多磨霊園は1923年に開設された。当時の名は「多磨墓地」。東京都公園協会の案内によると、東郷の墓所は7区の特種1側1番にある。園内でも特別な区画に、元帥海軍大将の墓が置かれた。</p>' +
           '<p>東郷の死後、東京都は名誉霊域を墓所として提供する意向を伝え、東郷家が受け入れたと研究論文は記す。埋葬式は1934年6月5日、国葬の後に行われた。論文は、この墓の設置を、多磨墓地の評価が変わり一般利用が進む契機と位置づけている。翌1935年には名称も「多磨霊園」に改められた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-wind-rises--werner-herzog',
+      createdAt: '2026-12-21T10:32:57.797Z',
+      updatedAt: '2026-12-21T10:32:57.797Z',
+      a: W.xKazetachinu,
+      b: W.gWernerHerzog,
+      context: {
+        routeName: '英語版の声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '英語版カストルプ役',
+        score: [4, 4, 4, 3],
+        headline: '軽井沢のドイツ人に、\n監督本人の声が宿る。',
+        slug: 'the-wind-rises--werner-herzog',
+        relation: '宮崎駿『風立ちぬ』 ── 英語版カストルプ役 ── ヴェルナー・ヘルツォーク',
+        leftStation: '風立ちぬ',
+        rightStation: 'ヘルツォーク',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>12月21日、ヴェルナー・ヘルツォークは83年前の1942年に生まれた。宮崎駿『風立ちぬ』では、英語版でドイツ人カストルプの声を担当している。</strong></p>' +
+          '<p>日本語版のカストルプを演じたのは、スタジオジブリの海外事業部にいたスティーブン・アルパートだ。ヘルツォークが声をあてたのは、作品の英語版である。</p>' +
+          '<p>映画の公式紹介は、カストルプを演じた日本語版キャストとしてアルパートを記し、英語版の配役は別の取材記事がヘルツォークと確認している。監督として知られる人物が、劇中のドイツ人の声を英語で担った。その縁は、声の配役から映画の国境を越えた広がりをたどらせる。</p>'
       }
     }
   ];
