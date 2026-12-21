@@ -9674,5 +9674,31 @@ window.BC_SOURCES = {
    "url": "https://www.encyclopedia-titanica.org/store/product/the-sinking-of-the-titanic-rebecca-aldridge/",
    "primary": true
   }
+ ],
+ "hosono-masabumi--toya-maru-disaster": [
+  {
+   "title": "「タイタニック」唯一の日本人生存者は細野正文、孫はYMOの細野晴臣",
+   "site": "ざわっとニュース",
+   "url": "https://zawatto.com/news/titanic-yuiitsu-no-nihonjin-hosono-masabumi-shuki/",
+   "primary": false
+  },
+  {
+   "title": "台風第15号による洞爺丸等遭難事件に関する件",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/high-growth/contents/09/index.html",
+   "primary": true
+  },
+  {
+   "title": "細野正文",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E6%AD%A3%E6%96%87",
+   "primary": false
+  },
+  {
+   "title": "洞爺丸事故",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E7%88%BA%E4%B8%B8%E4%BA%8B%E6%95%85",
+   "primary": false
+  }
  ]
 };

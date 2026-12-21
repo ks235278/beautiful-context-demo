@@ -2149,6 +2149,13 @@
       credit: '作者 Marisa Rastellini (Mondadori Publisher)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Luchino_Visconti_1972b.jpg',
       summary: 'イタリアの映画・舞台演出家。カミュの小説『異邦人』を原作とする映画『Lo straniero』を監督した。'
+    },
+    gToyaMaruDisaster: {
+      title: '洞爺丸事故', type: '出来事', year: '1954', creator: '日本国有鉄道',
+      slug: 'toya-maru-disaster', order: 309, image: 'img/works/toya-maru-disaster.jpg',
+      credit: '洞爺丸事故の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Toya-Maru_Disaster.JPG',
+      summary: '1954年9月、台風15号の影響で青函連絡船・洞爺丸が函館湾で転覆した海難事故。'
     }
   };
 
@@ -12635,6 +12642,34 @@
           '<p><strong>1912年4月のタイタニック号沈没を、ギャビン・ブライヤーズは音楽にし、エンサイクロペディア・タイタニカは記録として掘り下げている。</strong></p>' +
           '<p>ブライヤーズは公式の作品解説で、船が沈むあいだ楽団が賛美歌を演奏し続けたという報告を、曲の出発点に挙げる。1969年の構想をもとに、1972年にはロンドンのクイーン・エリザベス・ホールで演奏可能な形になった。</p>' +
           '<p>一方、エンサイクロペディア・タイタニカは沈没船と乗客・乗員に関する資料を集めるウェブ上の事典である。両者は同じ沈没事故を、音の残響と記録の蓄積という異なる方法でたどる。曲に登場する生存者エヴァ・ハートの回想も、個人の証言が歴史を伝える回路となる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hosono-masabumi--toya-maru-disaster',
+      createdAt: '2026-12-21T01:19:45.051Z',
+      updatedAt: '2026-12-21T01:19:45.051Z',
+      a: W.lMasabumi,
+      b: W.gToyaMaruDisaster,
+      context: {
+        routeName: '批判の再浮上',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1954年の木村毅寄稿',
+        score: [5, 3, 4, 2],
+        headline: '沈没事故が呼び戻す\n四十年前の生還者',
+        slug: 'hosono-masabumi--toya-maru-disaster',
+        relation: '細野正文 ── 1954年の木村毅寄稿 ── 洞爺丸事故',
+        leftStation: '細野正文',
+        rightStation: '洞爺丸事故',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>洞爺丸事故をめぐる1954年の新聞寄稿が、40年以上前にタイタニック号から生還した細野正文を批判の対象として再び取り上げた。</strong></p>' +
+          '<p>1954年10月4日付『新潟日報』夕刊に、早稲田大学教授・木村毅が洞爺丸事故に関連する文章を寄せた。ジャーナリスト安藤健二の調査を紹介する報道によれば、これが細野への明確な批判を確認できる最初の例だという。</p>' +
+          '<p>記事によると、木村は女性や子どもが優先される状況で細野が救命ボートに乗ったと批判した。細野の次男・日出男は、父の遭難日誌を引用して「事実に相違する」と同紙に反論した。洞爺丸の事故そのものは9月26日に起き、国立公文書館の記録では1155人が亡くなっている。</p>'
       }
     }
   ];
