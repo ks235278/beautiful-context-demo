@@ -2203,6 +2203,13 @@
       credit: '作者 The chain of ownership of RKO properties after its demise in／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Kong_Fay_Wray_1933.jpg',
       summary: '1967年のテレビアニメ放送に合わせて、『ぼくら』に連載されたコミカライズ版。キングコングと少年ボビーの物語を漫画にした作品。'
+    },
+    gRobertAHeinlein: {
+      title: 'ロバート・A・ハインライン', type: '人物', year: '1907', creator: 'SF作家（1907–1988）',
+      slug: 'robert-a-heinlein', order: 317, image: 'img/works/robert-a-heinlein.jpg',
+      credit: 'ロバート・A・ハインラインの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Robert_A._Heinlein_(Doubleday_photo)_(retouched).jpg',
+      summary: 'アメリカのSF作家。『夏への扉』『宇宙の戦士』『異星の客』などを著した。'
     }
   };
 
@@ -12941,6 +12948,34 @@
           '<p><strong>本多猪四郎は『キングコング対ゴジラ』を監督し、着ぐるみの中に人がいると見えてしまう怪獣の演技に抵抗を示した。</strong></p>' +
           '<p>1962年公開の同作で、本多はアメリカ生まれのキングコングをゴジラと対決させた。監督の公式サイトは、キングコングを円谷英二が特撮の手本とした存在と紹介し、本多が俳優の反応を細かく織り込んで特撮場面をつないだと記している。</p>' +
           '<p>その後、日本で放送されたテレビアニメ版に合わせ、伊東章夫は『ぼくら』でコミカライズを連載した。映画では着ぐるみの動きに人間が透けることを気にした本多のキングコングが、漫画では線とコマの中で描かれる。怪獣をどう見せるかという問いは、映像から漫画へも渡っていった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-asimov--robert-a-heinlein',
+      createdAt: '2026-12-21T05:57:58.693Z',
+      updatedAt: '2026-12-21T05:57:58.693Z',
+      a: W.asimov,
+      b: W.gRobertAHeinlein,
+      context: {
+        routeName: '海軍工廠の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'フィラデルフィア海軍造船所',
+        score: [3, 3, 4, 4],
+        headline: '戦時の工廠で、\nSFの巨星が同僚に。',
+        slug: 'isaac-asimov--robert-a-heinlein',
+        relation: 'アイザック・アシモフ ── フィラデルフィア海軍造船所 ── ロバート・A・ハインライン',
+        leftStation: 'アシモフ',
+        rightStation: 'ハインライン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>第二次世界大戦中、アイザック・アシモフとロバート・A・ハインラインは、フィラデルフィア海軍造船所で同じ戦時の仕事に就いた。</strong></p>' +
+          '<p>アシモフは化学者として、ハインラインは技術士官として勤務した。ハインラインの推薦を受けてアシモフが職を得た経緯も記されており、後に「三大SF作家」と並び称される二人の接点は、まず作家仲間というより職場にあった。</p>' +
+          '<p>1944年の造船所で撮られた写真には、二人とL・スプレイグ・ディ・キャンプが並ぶ。戦時の工廠は彼らのSF作品そのものを生んだ場所ではないが、執筆の場を離れた三人が同じ現場にいたことを示している。</p>'
       }
     }
   ];

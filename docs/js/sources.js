@@ -9884,5 +9884,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A4%9A%E7%8C%AA%E5%9B%9B%E9%83%8E",
    "primary": false
   }
+ ],
+ "isaac-asimov--robert-a-heinlein": [
+  {
+   "title": "アイザック・アシモフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B6%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "Asimov, de Camp and Heinlein at the Naval Aviation Experimental Station",
+   "site": "Kirkus Reviews",
+   "url": "https://www.kirkusreviews.com/news-and-features/articles/asimov-de-camp-and-heinlein-naval-aviation-experim/",
+   "primary": false
+  },
+  {
+   "title": "A Space Cadet in the U.S. Navy: Robert Anson Heinlein",
+   "site": "National Archives（Pieces of History）",
+   "url": "https://prologue.blogs.archives.gov/2025/01/01/a-space-cadet-in-the-u-s-navy-robert-anson-heinlein/",
+   "primary": true
+  }
  ]
 };
