@@ -2381,6 +2381,13 @@
       credit: '樺山資紀の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kabayama_Sukenori.jpg',
       summary: '薩摩藩士の家に生まれ、陸海軍の軍人と政治家を務めた。1891年の「蛮勇演説」でも知られる。'
+    },
+    gHectorBerlioz: {
+      title: 'エクトル・ベルリオーズ', type: '人物', year: '1803', creator: '作曲家（1803–1869）',
+      slug: 'hector-berlioz', order: 343, image: 'img/works/hector-berlioz.jpg',
+      credit: '作者 cabinet card, stamped "Franck, Phot(ographer)" (Paris); Fran／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hector_Berlioz_Crop.jpg',
+      summary: 'フランスの作曲家。ゲーテの『ファウスト』に基づく作品を若き日から晩年まで手がけた。'
     }
   };
 
@@ -13847,6 +13854,34 @@
           '<p><strong>1874年、鰻温泉に約一か月滞在した西郷隆盛の記憶は、1907年に樺山資紀の聞き書きとして残された。</strong></p>' +
           '<p>西郷は鰻温泉の福村市左衛門宅に滞在し、温泉に入り、昼は猟に出たという。指宿市の文化財マップによれば、樺山は1907年に指宿温泉を訪れた際、福村の妻と長男の依頼を受け、西郷の滞在の経緯を聞き書きした。</p>' +
           '<p>その記録は「樺山資紀文書」と呼ばれ、西郷の滞在中の暮らしや、江藤新平が訪ねた際の状況を伝える。1891年12月22日、樺山は海軍大臣として帝国議会で、のちに「蛮勇演説」と呼ばれる発言をした。議会の速記録に残る公の演説と、鰻温泉で人づてに集めた西郷の記録。樺山の名は、異なる二つの記録の場に刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-goethe-faust--hector-berlioz',
+      createdAt: '2026-12-21T19:20:00.737Z',
+      updatedAt: '2026-12-21T19:20:00.737Z',
+      a: W.gGoetheFaust,
+      b: W.gHectorBerlioz,
+      context: {
+        routeName: 'ファウストの響き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ファウスト』の音楽化',
+        score: [3, 4, 4, 5],
+        headline: '戯曲から生まれた\n八つの音の情景',
+        slug: 'goethe-faust--hector-berlioz',
+        relation: '『ファウスト』 ── 『ファウスト』の音楽化 ── エクトル・ベルリオーズ',
+        leftStation: '『ファウスト』',
+        rightStation: 'ベルリオーズ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ゲーテの『ファウスト』を読んだベルリオーズは、1829年に八つの場面を歌と音楽に移し、のちにその素材を『ファウストの劫罰』へ育てた。</strong></p>' +
+          '<p>ベルリオーズが出会ったのは、ジェラール・ド・ネルヴァルによるフランス語訳だった。若い作曲家はそこから『ファウストからの八つの情景』を作り、復活祭の歌やメフィストフェレスの歌など、物語の断片を声と管弦楽に託した。</p>' +
+          '<p>この初期作は一度退けられたが、音楽の種は消えなかった。1846年、ベルリオーズは八つの情景を広げ、独唱、合唱、管弦楽による『ファウストの劫罰』として発表する。書物の場面が、合唱のうねりや歌の輪郭をまとい、別の大きさの物語として響き直したのである。</p>'
       }
     }
   ];

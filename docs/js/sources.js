@@ -10494,5 +10494,31 @@ window.BC_SOURCES = {
    "url": "https://teikokugikai-i.ndl.go.jp/simple/detail?minId=000213242X02018911222&spkNum=0",
    "primary": true
   }
+ ],
+ "goethe-faust--hector-berlioz": [
+  {
+   "title": "ファウスト (ゲーテ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A6%E3%82%B9%E3%83%88_(%E3%82%B2%E3%83%BC%E3%83%86)",
+   "primary": false
+  },
+  {
+   "title": "La damnation de Faust",
+   "site": "Palazzetto Bru Zane",
+   "url": "https://bru-zane.com/en/stagione-2025-2026/evento/la-damnation-de-faust/",
+   "primary": true
+  },
+  {
+   "title": "Lettre d'Hector Berlioz à Humbert Ferrand, Paris, 2 février 1829",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb39749501j",
+   "primary": true
+  },
+  {
+   "title": "File:Huit scènes de Faust de Berlioz.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Huit_sc%C3%A8nes_de_Faust_de_Berlioz.jpg",
+   "primary": false
+  }
  ]
 };
