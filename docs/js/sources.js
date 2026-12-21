@@ -10672,5 +10672,31 @@ window.BC_SOURCES = {
    "url": "https://fipresci.org/awards/yurika/",
    "primary": true
   }
+ ],
+ "ekoin--ni-niroku-jiken": [
+  {
+   "title": "磯部浅一",
+   "site": "一般社団法人仏心会 2.26事件",
+   "url": "https://busshinkai.or.jp/127/",
+   "primary": false
+  },
+  {
+   "title": "23 軍部の台頭とテロ事件の多発",
+   "site": "東京都教育委員会",
+   "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/edotextbook#page=117",
+   "primary": true
+  },
+  {
+   "title": "オンライン版 二・二六事件東京陸軍軍法会議 目録",
+   "site": "Japan Digital Archives Center",
+   "url": "https://j-dac.jp/226/226_mokuroku.pdf#page=14",
+   "primary": true
+  },
+  {
+   "title": "回向院",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E5%90%91%E9%99%A2",
+   "primary": false
+  }
  ]
 };

@@ -2423,6 +2423,13 @@
       credit: '作者 No machine-readable author provided. Nikita~commonswiki assu／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Cannes.Redcarpet.jpg',
       summary: 'フランス・カンヌで毎年開かれる国際映画祭。世界各地の映画が集まり、賞が贈られる。'
+    },
+    gNiNirokuJiken: {
+      title: '二・二六事件', type: '出来事', year: '1936', creator: '青年将校ら',
+      slug: 'ni-niroku-jiken', order: 349, image: 'img/works/ni-niroku-jiken.jpg',
+      credit: '二・二六事件の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:2_26_Incident.jpg',
+      summary: '1936年2月、東京で陸軍の青年将校らが起こしたクーデター未遂事件。'
     }
   };
 
@@ -14113,6 +14120,34 @@
           '<p><strong>2023年、役所広司はヴィム・ヴェンダース監督作『PERFECT DAYS』で、カンヌ国際映画祭の男優賞を受賞した。</strong></p>' +
           '<p>映画祭公式サイトの受賞記録には、作品名と役所の名が並ぶ。役所が演じたのは、東京で公衆トイレを清掃する平山だ。映画祭が称えたのは、スターの肩書きではなく、この日々を生きる人物の演技だった。</p>' +
           '<p>役所とカンヌの縁は、この一作だけではない。青山真治監督の『EUREKA』にも出演し、同作は2000年のカンヌで国際批評家連盟賞とエキュメニカル審査員賞を受けた。四半世紀近くを隔てた二作が、役所の演技をカンヌの異なる賞の記録に刻んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ekoin--ni-niroku-jiken',
+      createdAt: '2026-12-21T22:43:57.451Z',
+      updatedAt: '2026-12-21T22:43:57.451Z',
+      a: W.gEkoin,
+      b: W.gNiNirokuJiken,
+      context: {
+        routeName: '墓所の選択',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '磯部浅一',
+        score: [4, 3, 4, 2],
+        headline: '事件の首謀者は\n回向院に眠る',
+        slug: 'ekoin--ni-niroku-jiken',
+        relation: '回向院 ── 磯部浅一 ── 二・二六事件',
+        leftStation: '回向院',
+        rightStation: '二・二六事件',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>二・二六事件の首謀者の一人、磯部浅一は、処刑後に回向院へ葬られた。事件と寺を結ぶのは、磯部の墓である。</strong></p>' +
+          '<p>1936年2月、陸軍の青年将校らが東京で反乱を起こした。事件後に処刑された磯部は、1937年8月19日に刑を執行され、回向院内に墓所があると記録されている。</p>' +
+          '<p>他の処刑者の遺体は郷里に引き取られた一方、磯部は本人の遺志で回向院に葬られたとされる。事件をたどると、政治・軍事の記録だけでなく、その後どこに葬られたかという選択にも行き着く。</p>'
       }
     }
   ];
