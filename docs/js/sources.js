@@ -10120,5 +10120,31 @@ window.BC_SOURCES = {
    "url": "https://www.universal-music.co.jp/teresa-teng/biography/",
    "primary": true
   }
+ ],
+ "haruki-murakami--kurt-vonnegut": [
+  {
+   "title": "Haruki Murakami: The Moment I Became a Novelist",
+   "site": "Literary Hub",
+   "url": "https://lithub.com/haruki-murakami-the-moment-i-became-a-novelist/",
+   "primary": true
+  },
+  {
+   "title": "Murakami is explorer of imagination",
+   "site": "Harvard Gazette",
+   "url": "https://news.harvard.edu/gazette/story/2005/12/murakami-is-explorer-of-imagination/",
+   "primary": false
+  },
+  {
+   "title": "村上春樹",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E6%98%A5%E6%A8%B9",
+   "primary": false
+  },
+  {
+   "title": "カート・ヴォネガット",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%8D%E3%82%AC%E3%83%83%E3%83%88",
+   "primary": false
+  }
  ]
 };

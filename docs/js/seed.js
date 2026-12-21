@@ -2269,6 +2269,13 @@
       title: 'テレサ・テン', type: '人物', year: '1953', creator: '歌手（1953–1995）',
       slug: 'teresa-teng', order: 326, image: '',
       summary: '台湾出身の歌手。中国語や日本語などで歌い、アジア各地で親しまれた。'
+    },
+    gKurtVonnegut: {
+      title: 'カート・ヴォネガット', type: '人物', year: '1922', creator: '小説家（1922–2007）',
+      slug: 'kurt-vonnegut', order: 327, image: 'img/works/kurt-vonnegut.jpg',
+      credit: '作者 WNET-TV/ PBS／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kurt_Vonnegut_1972.jpg',
+      summary: 'アメリカの小説家。SFや風刺を取り入れた作品で知られ、日本でも広く読まれた。'
     }
   };
 
@@ -13287,6 +13294,34 @@
           '<p><strong>1989年5月27日、香港の慈善コンサート「民主歌声献中華」に、ジャッキー・チェンとテレサ・テンが参加し、北京の学生を支援した。</strong></p>' +
           '<p>香港競馬場に集まった香港・台湾の芸能人は百人を超え、会場では北京の学生運動を支えるための歌声が響いた。二人は映画と歌謡、それぞれの舞台で知られたスターだったが、この日は同じ催しの出演者として名を連ねた。</p>' +
           '<p>人権博物館の記録によれば、催しは約1300万香港ドルを集め、その全額が学生運動の支援に充てられた。大勢の出演者の中で、二人の名が並ぶのは単なる顔合わせではない。娯楽の舞台が、海を隔てた学生への支援を届ける場になった一夜である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-haruki-murakami--kurt-vonnegut',
+      createdAt: '2026-12-21T11:23:22.775Z',
+      updatedAt: '2026-12-21T11:23:22.775Z',
+      a: W.gHarukiMurakami,
+      b: W.gKurtVonnegut,
+      context: {
+        routeName: '海を越えた文体',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『風の歌を聴け』',
+        score: [4, 3, 4, 4],
+        headline: '神戸から始まる\nヴォネガットの余韻',
+        slug: 'haruki-murakami--kurt-vonnegut',
+        relation: '村上春樹 ── 『風の歌を聴け』 ── カート・ヴォネガット',
+        leftStation: '村上春樹',
+        rightStation: 'ヴォネガット',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>1978年、村上春樹は神戸で書きはじめた最初の小説の文体を、後年、カート・ヴォネガットやリチャード・ブローティガンに似ていると振り返った。</strong></p>' +
+          '<p>村上は英語で書いた冒頭を日本語に訳し、短い文をつなぐ方法に手応えを得たという。その小説が1979年刊の『風の歌を聴け』である。</p>' +
+          '<p>ヴォネガットは村上が若いころ読んだアメリカ作家の一人だった。二人を結ぶのは、単に同じ棚に並ぶ名前ではない。神戸で英語の本を読み、英語で書いて日本語に戻した村上の出発点に、海の向こうの作家の文体が参照点として現れている。</p>'
       }
     }
   ];
