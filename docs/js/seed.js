@@ -2360,6 +2360,13 @@
       credit: '作者 https://www.youtube.com/user/TheWikiLeaksChannel／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg',
       summary: '米国家安全保障局（NSA）などに勤務し、2013年に米政府の情報収集活動を告発した人物。'
+    },
+    gNaikakuSoriDaijinKantei: {
+      title: '内閣総理大臣官邸', type: '場所', year: '2002', creator: '内閣官房',
+      slug: 'naikaku-sori-daijin-kantei', order: 340, image: 'img/works/naikaku-sori-daijin-kantei.jpg',
+      credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg',
+      summary: '東京都千代田区永田町にある、内閣総理大臣の執務や閣議などに使われる施設。現在の官邸は2002年に開館した。'
     }
   };
 
@@ -13742,6 +13749,34 @@
           '<p><strong>2016年、オリバー・ストーンは、NSAの監視活動を告発したエドワード・スノーデンの物語を映画『スノーデン』にした。</strong></p>' +
           '<p>ストーンは脚本執筆中、2014年から約1年半にわたりスノーデンと9回会ったと、2016年のインタビューで語っている。映画は告発者本人の証言だけを記録したものではなく、ストーンがその人生をドラマとして描いた作品である。</p>' +
           '<p>その映画には、スノーデンが日本への公式出張中に米側によるマルウェア挿入に気づく場面がある。これは作品内の描写だ。ストーンは別のインタビューで、映画が日本のコンピューターシステムへのマルウェア挿入を扱うと説明している。現実の告発と映画の表現を分けて読むことで、二人の接点は単なる題材以上に、告発者とその物語を語る監督の協働として見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-goichigo-jiken--naikaku-sori-daijin-kantei',
+      createdAt: '2026-12-21T18:05:13.821Z',
+      updatedAt: '2026-12-21T18:05:13.821Z',
+      a: W.gGoichigoJiken,
+      b: W.gNaikakuSoriDaijinKantei,
+      context: {
+        routeName: '官邸の記憶',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '首相官邸襲撃',
+        score: [3, 3, 4, 4],
+        headline: '官邸は、\n事件の現場だった。',
+        slug: 'goichigo-jiken--naikaku-sori-daijin-kantei',
+        relation: '五・一五事件 ── 首相官邸襲撃 ── 内閣総理大臣官邸',
+        leftStation: '五・一五事件',
+        rightStation: '首相官邸',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>1932年5月15日、五・一五事件で海軍青年将校らが首相官邸を襲撃し、犬養毅首相を殺害した。</strong></p>' +
+          '<p>その現場となったのは、いまの建物ではなく、当時の首相官邸である。官邸は首相の執務や閣議などを担う場所として続いてきたが、現在の建物は2002年に開館した。</p>' +
+          '<p>同じ「官邸」という名でも、事件の舞台と現在の建物は時代が異なる。永田町の政治拠点に刻まれた襲撃の記録をたどると、官邸が単なる建物ではなく、政治の中枢であることが見えてくる。</p>'
       }
     }
   ];

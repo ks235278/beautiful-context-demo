@@ -10422,5 +10422,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%87%E3%83%B3",
    "primary": false
   }
+ ],
+ "goichigo-jiken--naikaku-sori-daijin-kantei": [
+  {
+   "title": "昭和7年（1932）5月｜犬養毅首相が海軍青年将校に射殺される（五・一五事件）",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/ayumi/kobetsu/s07_1932_02.html",
+   "primary": true
+  },
+  {
+   "title": "江戸・東京事件の現場めぐり 日比谷・霞が関コース",
+   "site": "Visit Chiyoda（千代田区観光協会公式サイト）",
+   "url": "https://visit-chiyoda.tokyo/app/course/detail/48",
+   "primary": false
+  },
+  {
+   "title": "官庁営繕の業務概要",
+   "site": "国土交通省",
+   "url": "https://www.mlit.go.jp/saiyojoho/data/r02gyoumu_04.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "内閣総理大臣官邸",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E9%96%A3%E7%B7%8F%E7%90%86%E5%A4%A7%E8%87%A3%E5%AE%98%E9%82%B8",
+   "primary": false
+  }
  ]
 };
