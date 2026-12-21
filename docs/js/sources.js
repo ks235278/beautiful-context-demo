@@ -10238,5 +10238,25 @@ window.BC_SOURCES = {
    "url": "https://www.b-ch.com/titles/981/",
    "primary": true
   }
+ ],
+ "marcel-proust--franz-kafka": [
+  {
+   "title": "Proust, roman moderne : perspectives comparatistes",
+   "site": "パリ東クレテイユ大学",
+   "url": "https://lis.u-pec.fr/publications/proust-roman-moderne-perspectives-comparatistes",
+   "primary": true
+  },
+  {
+   "title": "マルセル・プルースト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%BB%E3%83%AB%E3%83%BB%E3%83%97%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "フランツ・カフカ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%82%AB%E3%83%95%E3%82%AB",
+   "primary": false
+  }
  ]
 };

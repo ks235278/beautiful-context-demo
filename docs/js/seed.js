@@ -2304,6 +2304,13 @@
       credit: '作者 Niccolò Caranti／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mamoru_Oshii_-_Lucca_Comics_%26_Games_2015.JPG',
       summary: '日本のアニメーション監督。アニメ映画『人狼 JIN-ROH』では原作・脚本を担った。'
+    },
+    gFranzKafka: {
+      title: 'フランツ・カフカ', type: '人物', year: '1883', creator: '作家（1883–1924）',
+      slug: 'franz-kafka', order: 332, image: 'img/works/franz-kafka.jpg',
+      credit: 'フランツ・カフカの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg',
+      summary: 'プラハ生まれのドイツ語作家。『変身』『審判』など、不条理な状況に置かれる人間を描いた作品で知られる。'
     }
   };
 
@@ -13462,6 +13469,34 @@
           '<p><strong>藤本タツキは『チェンソーマン』のレゼ編に、押井守が原作・脚本を担ったアニメ映画『人狼 JIN-ROH』を混ぜたと語っている。</strong></p>' +
           '<p>連載時、デンジがマキマ以外の女性と出会い、惹かれる話を描こうとした藤本は、その筋が読者に見透かされないよう「異物」を入れたという。その異物が『人狼』だった。</p>' +
           '<p>藤本は、両作には似たところがあり、爆発をきっかけに少女と主人公の物語が動き出す点や、レゼのポーズにも重なりがあると説明した。押井は『人狼』の原作・脚本を担い、監督は沖浦啓之。ここでの接点は、監督名の連想ではなく、作者自身が明かした作品の混ぜ方にある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-marcel-proust--franz-kafka',
+      createdAt: '2026-12-21T13:54:29.911Z',
+      updatedAt: '2026-12-21T13:54:29.911Z',
+      a: W.xProust,
+      b: W.gFranzKafka,
+      context: {
+        routeName: '比較文学の交差',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: 'プルーストとカフカの比較研究',
+        score: [3, 3, 4, 4],
+        headline: '記憶の小説と\n不条理の小説が交差',
+        slug: 'marcel-proust--franz-kafka',
+        relation: 'マルセル・プルースト ── プルーストとカフカの比較研究 ── フランツ・カフカ',
+        leftStation: 'プルースト',
+        rightStation: 'カフカ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>記憶をたどるプルーストと、不条理を描くカフカは、いまも同じ比較文学のテーブルに並ぶ。</strong></p>' +
+          '<p>二人をつなぐのは、片方がもう片方に与えた影響ではない。プルーストとカフカの作品を並べ、近代小説のあり方を読み直す研究が続いている。</p>' +
+          '<p>パリ東クレテイユ大学の研究グループが紹介する論集は、2015年の国際研究会を起点とし、二人を含む作家たちの作品を比較する。目次には「プルースト、ジョイス、カフカにおける経験と認識」という章もある。似ていると決めつけるのでなく、違いを確かめること自体が、二つの文学世界を渡る道になる。</p>'
       }
     }
   ];
