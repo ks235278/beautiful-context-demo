@@ -10022,5 +10022,25 @@ window.BC_SOURCES = {
    "url": "https://www.graceland.com/achievements",
    "primary": true
   }
+ ],
+ "jimi-hendrix--james-bond": [
+  {
+   "title": "ジミ・ヘンドリックス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%9F%E3%83%BB%E3%83%98%E3%83%B3%E3%83%89%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "Casino Royale",
+   "site": "Ian Fleming Publications",
+   "url": "https://ianfleming.com/book/casino-royale/",
+   "primary": true
+  },
+  {
+   "title": "ジェームズ・ボンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
+   "primary": false
+  }
  ]
 };

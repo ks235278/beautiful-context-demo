@@ -2243,6 +2243,13 @@
       credit: 'エルヴィス・プレスリーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo,_1955_(cropped).jpg',
       summary: 'アメリカの歌手・俳優。ブルース、カントリー、ゴスペルなどを取り入れた音楽で、ロックンロールを大衆文化へ広げた。'
+    },
+    gJamesBond: {
+      title: 'ジェームズ・ボンド', type: '小説', year: '1953', creator: 'イアン・フレミング',
+      slug: 'james-bond', order: 323, image: 'img/works/james-bond.jpg',
+      credit: '作者 SteveBancroft／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Bond_Themed_Prop_Hire.jpg',
+      summary: 'イアン・フレミングが創作した英国の秘密情報部員。1953年刊の『カジノ・ロワイヤル』で初登場した。'
     }
   };
 
@@ -13149,6 +13156,34 @@
           '<p><strong>エルヴィス・プレスリーは1986年、ロックの殿堂の最初の選出者の一人となり、12年後には同館初の単独アーティスト特別展の主役になった。</strong></p>' +
           '<p>クリーブランドの館内で、殿堂はまず名前を刻む場所として始まった。公式の展示史によれば、1998年8月から翌年9月まで開かれた「Elvis Is in the Building」は、グレイスランドの文書庫などから集めた100点を超える品々を見せる、メンフィス以外で最大規模のエルヴィス展だった。</p>' +
           '<p>展示ケースの前では、選出という短い記録が、衣装や資料の集まる一年間の風景へ変わる。ロック史の入口に置かれた歌手を、殿堂はその生涯と音楽、文化的な影響をたどる個展であらためて紹介したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jimi-hendrix--james-bond',
+      createdAt: '2026-12-21T08:51:12.310Z',
+      updatedAt: '2026-12-21T08:51:12.310Z',
+      a: W.gJimiHendrix,
+      b: W.gJamesBond,
+      context: {
+        routeName: 'ロンドンの目撃談',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'エッチンガムの証言',
+        score: [4, 3, 3, 2],
+        headline: 'ボンドに見えたのは\n救けに入った二人',
+        slug: 'jimi-hendrix--james-bond',
+        relation: 'ジミ・ヘンドリックス ── エッチンガムの証言 ── ジェームズ・ボンド',
+        leftStation: 'ジミ・ヘンドリックス',
+        rightStation: 'ジェームズ・ボンド',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>ヘンドリックスを止めたジョン・レノンとポール・マッカートニーを、恋人のキャシー・エッチンガムは「ジェームズ・ボンドみたい」と振り返った。</strong></p>' +
+          '<p>日本語版ウィキペディアによれば、クラブのロビーで電話中のエッチンガムをめぐり、ヘンドリックスが誤解から彼女に乱暴したという。そこへ偶然通りかかったレノンとマッカートニーが二人を引き離し、ヘンドリックスを落ち着かせたとされる。</p>' +
+          '<p>彼女の比喩が指したのは、華やかな登場ではなく、危うい場面に割って入る二人の姿だった。ジェームズ・ボンドは1953年刊の『カジノ・ロワイヤル』で世に出た英国の秘密情報部員であり、後年の象徴的な姿がこの一場面の言葉に重ねられている。</p>'
       }
     }
   ];
