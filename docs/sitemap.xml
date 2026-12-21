@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/saigo-takamori--kabayama-sukenori/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/lost-in-translation--shibuya-scramble-crossing/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/goichigo-jiken--naikaku-sori-daijin-kantei/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/oliver-stone--edward-snowden/</loc><lastmod>2026-12-22</lastmod></url>
@@ -93,7 +94,7 @@
   <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--steven-spielberg/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--sun-yat-sen/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tatsuya-nakadai--toshiro-mifune/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/saigo-takamori--gessho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/saigo-takamori--gessho/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hagiwara-kenichi--ashikaga-yoshimasa/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/thomas-mann--hayao-miyazaki/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/heart-of-darkness--orson-welles/</loc><lastmod>2026-12-20</lastmod></url>
@@ -101,7 +102,7 @@
   <url><loc>https://beautifulcontext.com/c/anthony-hopkins--kazuo-ishiguro/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wim-wenders--tokyo-story-1953/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/cats--phantom-of-the-opera-musical/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/yukio-mishima--saigo-takamori/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/yukio-mishima--saigo-takamori/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/johnny-depp--tim-burton/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/william-shakespeare--peter-brook/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--yamazaki-toyoko/</loc><lastmod>2026-12-20</lastmod></url>
@@ -417,6 +418,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kabayama-sukenori/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/lost-in-translation/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shibuya-scramble-crossing/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/goichigo-jiken/</loc><lastmod>2026-12-22</lastmod></url>
@@ -567,7 +570,6 @@
   <url><loc>https://beautifulcontext.com/w/madeleine/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-war-of-the-worlds/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/toshiro-mifune/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hagiwara-kenichi/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ashikaga-yoshimasa/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/thomas-mann/</loc><lastmod>2026-12-20</lastmod></url>
@@ -763,10 +765,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>

@@ -2374,6 +2374,13 @@
       credit: '作者 Kakidai／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:2018_Shibuya_Crossing.jpg',
       summary: '東京都渋谷区、渋谷駅前にある歩行者用のスクランブル交差点。大勢の人が行き交う東京の風景として知られる。'
+    },
+    gKabayamaSukenori: {
+      title: '樺山資紀', type: '人物', year: '1837', creator: '陸軍・海軍軍人、政治家（1837–1922）',
+      slug: 'kabayama-sukenori', order: 342, image: 'img/works/kabayama-sukenori.jpg',
+      credit: '樺山資紀の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kabayama_Sukenori.jpg',
+      summary: '薩摩藩士の家に生まれ、陸海軍の軍人と政治家を務めた。1891年の「蛮勇演説」でも知られる。'
     }
   };
 
@@ -13812,6 +13819,34 @@
           '<p><strong>『ロスト・イン・トランスレーション』でシャーロットが傘を差して渡る渋谷の交差点は、別の場面の準備中に降り出した雨をきっかけに撮られた。</strong></p>' +
           '<p>2003年公開の映画は、東京の街を登場人物の孤独や出会いの背景に置いた。渋谷駅前の交差点もその一つで、撮影は少人数で短時間に行うゲリラ方式だったと映画解説サイトCINEMOREは記している。</p>' +
           '<p>2026年、ソフィア・コッポラ監督はガーディアンのインタビューで、交差点を見下ろす映像は近くのスターバックスから撮ったと振り返った。交差点を映画の「舞台」として映しただけでなく、その眺めを得るための撮影の工夫まで、場所と作品を結ぶ具体的な記録として残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-saigo-takamori--kabayama-sukenori',
+      createdAt: '2026-12-21T18:55:35.632Z',
+      updatedAt: '2026-12-21T18:55:35.632Z',
+      a: W.gSaigoTakamori,
+      b: W.gKabayamaSukenori,
+      context: {
+        routeName: '温泉の聞き書き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '樺山資紀文書',
+        score: [4, 4, 4, 4],
+        headline: '温泉の記憶を、\n樺山が書き留めた。',
+        slug: 'saigo-takamori--kabayama-sukenori',
+        relation: '西郷隆盛 ── 樺山資紀文書 ── 樺山資紀',
+        leftStation: '西郷隆盛',
+        rightStation: '樺山資紀',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1874年、鰻温泉に約一か月滞在した西郷隆盛の記憶は、1907年に樺山資紀の聞き書きとして残された。</strong></p>' +
+          '<p>西郷は鰻温泉の福村市左衛門宅に滞在し、温泉に入り、昼は猟に出たという。指宿市の文化財マップによれば、樺山は1907年に指宿温泉を訪れた際、福村の妻と長男の依頼を受け、西郷の滞在の経緯を聞き書きした。</p>' +
+          '<p>その記録は「樺山資紀文書」と呼ばれ、西郷の滞在中の暮らしや、江藤新平が訪ねた際の状況を伝える。1891年12月22日、樺山は海軍大臣として帝国議会で、のちに「蛮勇演説」と呼ばれる発言をした。議会の速記録に残る公の演説と、鰻温泉で人づてに集めた西郷の記録。樺山の名は、異なる二つの記録の場に刻まれている。</p>'
       }
     }
   ];

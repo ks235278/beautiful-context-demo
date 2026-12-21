@@ -10468,5 +10468,31 @@ window.BC_SOURCES = {
    "url": "https://www.tmpc.or.jp/Portals/0/images/02_about-us/trmag/trmag_61.pdf#page=5",
    "primary": false
   }
+ ],
+ "saigo-takamori--kabayama-sukenori": [
+  {
+   "title": "指宿まるごと博物館文化財マップ 鰻池エリア",
+   "site": "文化遺産オンライン（文化庁）",
+   "url": "https://sitereports.nabunken.go.jp/files/attach/34/34953/65274_1_%E6%8C%87%E5%AE%BF%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%96%87%E5%8C%96%E8%B2%A1%E3%83%9E%E3%83%83%E3%83%97%E9%B0%BB%E6%B1%A0%E3%82%A8%E3%83%AA%E3%82%A2.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "ゆかりの地",
+   "site": "いぶすき西郷どん",
+   "url": "https://www.ibusuki.or.jp/segodon/location/",
+   "primary": true
+  },
+  {
+   "title": "樺山資紀｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/58",
+   "primary": true
+  },
+  {
+   "title": "第2回帝国議会 衆議院 本会議 第20号 明治24年12月22日",
+   "site": "帝国議会会議録検索システム（国立国会図書館）",
+   "url": "https://teikokugikai-i.ndl.go.jp/simple/detail?minId=000213242X02018911222&spkNum=0",
+   "primary": true
+  }
  ]
 };
