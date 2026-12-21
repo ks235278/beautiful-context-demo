@@ -9654,5 +9654,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AD%E3%83%8E%E3%83%BB%E3%83%B4%E3%82%A3%E3%82%B9%E3%82%B3%E3%83%B3%E3%83%86%E3%82%A3",
    "primary": false
   }
+ ],
+ "the-sinking-of-the-titanic--encyclopedia-titanica": [
+  {
+   "title": "a portrait",
+   "site": "Gavin Bryars（公式サイト）",
+   "url": "https://gavinbryars.com/post/a-portrait",
+   "primary": true
+  },
+  {
+   "title": "Sinking Of The Titanic, by Gavin Bryars",
+   "site": "Gavin Bryars（Bandcamp）",
+   "url": "https://gavinbryars.bandcamp.com/album/sinking-of-the-titanic",
+   "primary": true
+  },
+  {
+   "title": "The Sinking of the Titanic",
+   "site": "Encyclopedia Titanica",
+   "url": "https://www.encyclopedia-titanica.org/store/product/the-sinking-of-the-titanic-rebecca-aldridge/",
+   "primary": true
+  }
  ]
 };
