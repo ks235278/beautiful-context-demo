@@ -2430,6 +2430,13 @@
       credit: '二・二六事件の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:2_26_Incident.jpg',
       summary: '1936年2月、東京で陸軍の青年将校らが起こしたクーデター未遂事件。'
+    },
+    gGeorgeEliot: {
+      title: 'ジョージ・エリオット', type: '人物', year: '1819', creator: '小説家（1819–1880）',
+      slug: 'george-eliot', order: 350, image: 'img/works/george-eliot.jpg',
+      credit: '作者 replica by François D’Albert Durade (1804–1886)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Eliot,_por_Fran%C3%A7ois_D%27Albert_Durade.jpg',
+      summary: '本名メアリー・アン・エヴァンズ。『牧師館物語』『アダム・ビード』『ミドルマーチ』などで知られるヴィクトリア朝の小説家。'
     }
   };
 
@@ -14148,6 +14155,34 @@
           '<p><strong>二・二六事件の首謀者の一人、磯部浅一は、処刑後に回向院へ葬られた。事件と寺を結ぶのは、磯部の墓である。</strong></p>' +
           '<p>1936年2月、陸軍の青年将校らが東京で反乱を起こした。事件後に処刑された磯部は、1937年8月19日に刑を執行され、回向院内に墓所があると記録されている。</p>' +
           '<p>他の処刑者の遺体は郷里に引き取られた一方、磯部は本人の遺志で回向院に葬られたとされる。事件をたどると、政治・軍事の記録だけでなく、その後どこに葬られたかという選択にも行き着く。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vincent-van-gogh--george-eliot',
+      createdAt: '2026-12-21T23:08:13.296Z',
+      updatedAt: '2026-12-21T23:08:13.296Z',
+      a: W.lVangogh,
+      b: W.gGeorgeEliot,
+      context: {
+        routeName: '本から伝道へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『牧師館物語』『アダム・ビード』',
+        score: [4, 4, 4, 3],
+        headline: '小説が灯した、\n伝道師への志。',
+        slug: 'vincent-van-gogh--george-eliot',
+        relation: 'フィンセント・ファン・ゴッホ ── 『牧師館物語』『アダム・ビード』 ── ジョージ・エリオット',
+        leftStation: 'ゴッホ',
+        rightStation: 'エリオット',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>1876年、ジョージ・エリオットの小説を読んだことが、ゴッホの伝道師になりたいという希望に火を付けた。</strong></p>' +
+          '<p>ゴッホはイギリスで教師として働いたのち、労働者や貧しい人々の間で働く伝道師を志し、少年たちに聖書を教えたり牧師を手伝ったりした。その時期に読んだのが、エリオットの『牧師館物語』と『アダム・ビード』だったとされる。</p>' +
+          '<p>1877年1月21日付の弟テオ宛ての手紙には、父への贈り物として『牧師館物語』の翻訳版と『アダム・ビード』を贈ろうとする記述がある。エリオットは1880年12月22日に没した。作品を読んだ記録とその後の贈り物の話から、二人を結ぶのは、ゴッホの志が揺れていた時期に手元にあった小説である。</p>'
       }
     }
   ];

@@ -10698,5 +10698,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E5%90%91%E9%99%A2",
    "primary": false
   }
+ ],
+ "vincent-van-gogh--george-eliot": [
+  {
+   "title": "フィンセント・ファン・ゴッホ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%83%B3%E3%83%BB%E3%82%B4%E3%83%83%E3%83%9B",
+   "primary": false
+  },
+  {
+   "title": "ジョージ・エリオット",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%A8%E3%83%AA%E3%82%AA%E3%83%83%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "Vincent van Gogh to Theo van Gogh: 21 January 1877",
+   "site": "WebExhibits",
+   "url": "https://www.webexhibits.org/vangogh/letter/5/084.htm",
+   "primary": true
+  },
+  {
+   "title": "Adam Bede",
+   "site": "Penguin Random House Higher Education",
+   "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780140436648",
+   "primary": true
+  }
  ]
 };
