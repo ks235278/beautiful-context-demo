@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/laurens-van-der-post--alfred-hitchcock/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawa--wes-anderson/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/goethe-faust--hector-berlioz/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/saigo-takamori--kabayama-sukenori/</loc><lastmod>2026-12-22</lastmod></url>
@@ -132,9 +133,9 @@
   <url><loc>https://beautifulcontext.com/c/marcel-proust--lohengrin/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yakusho-koji--tatsuya-nakadai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--showa-emperor/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-seed-and-the-sower--laurens-van-der-post/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-seed-and-the-sower--laurens-van-der-post/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--instant-ramen/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--laurens-van-der-post/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--laurens-van-der-post/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/natsume-soseki--masaoka-shiki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--fukuda-tsuneari/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/h-g-wells--jonathan-swift/</loc><lastmod>2026-12-22</lastmod></url>
@@ -420,6 +421,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/laurens-van-der-post/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/alfred-hitchcock/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-kurosawa/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/wes-anderson/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/goethe-faust/</loc><lastmod>2026-12-22</lastmod></url>
@@ -615,7 +618,6 @@
   <url><loc>https://beautifulcontext.com/w/the-old-man-and-the-sea/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yakusho-koji/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-seed-and-the-sower/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/laurens-van-der-post/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/instant-ramen/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/masaoka-shiki/</loc><lastmod>2026-12-19</lastmod></url>

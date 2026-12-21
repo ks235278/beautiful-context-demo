@@ -10546,5 +10546,25 @@ window.BC_SOURCES = {
    "url": "https://goldenglobes.com/person/wes-anderson/",
    "primary": true
   }
+ ],
+ "laurens-van-der-post--alfred-hitchcock": [
+  {
+   "title": "Hitchcock's Fifth Film For Paramount Is Set",
+   "site": "Boxoffice（Yumpu所収）",
+   "url": "https://www.yumpu.com/en/document/view/27024492/boxofficemay141955",
+   "primary": true
+  },
+  {
+   "title": "The 10 best Alfred Hitchcock films never made",
+   "site": "BFI",
+   "url": "https://www.bfi.org.uk/lists/10-best-films-alfred-hitchcock-never-made",
+   "primary": false
+  },
+  {
+   "title": "Catalogue of Sir Laurens van der Post Papers",
+   "site": "Durham University Library Archives & Special Collections",
+   "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2v979v306r.xml",
+   "primary": true
+  }
  ]
 };

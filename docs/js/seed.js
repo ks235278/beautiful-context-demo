@@ -2395,6 +2395,13 @@
       credit: '作者 Diana Ringo／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Wes_Anderson_at_the_2018_Berlin_Film_Festival.jpg',
       summary: '米国の映画監督、脚本家。『犬ヶ島』など、独自の美術設計を生かした映画を手がける。'
+    },
+    gAlfredHitchcock: {
+      title: 'アルフレッド・ヒッチコック', type: '人物', year: '1899', creator: '映画製作者（1899–1980）',
+      slug: 'alfred-hitchcock', order: 345, image: 'img/works/alfred-hitchcock.jpg',
+      credit: '作者 Ante Brkan／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg',
+      summary: 'イギリス生まれの映画製作者。サスペンス映画の演出で知られる。'
     }
   };
 
@@ -13917,6 +13924,34 @@
           '<p><strong>2018年の『犬ヶ島』で、ウェス・アンダーソンは黒澤明を「この作品の師」と呼び、映画づくりの大きな手本にした。</strong></p>' +
           '<p>ベルリン国際映画祭でのインタビューで、アンダーソンは黒澤の映画を1940年代から80年代まで見てきたと語った。黒澤が俳優たちと繰り返し仕事をし、静けさのある作品から英雄的な作品まで幅広く撮ったことに惹かれたという。</p>' +
           '<p>影響は尊敬の表明にとどまらない。アンダーソンは、共同で物語を作る黒澤の仕事ぶりに学び、自分も同じように協働していると思うと話した。『犬ヶ島』では、黒澤が実写で撮る場面を想像したとも述べている。東京の映画人が築いた制作の姿勢は、海を越え、ストップモーションの日本を描く米国映画監督の現場に届いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-laurens-van-der-post--alfred-hitchcock',
+      createdAt: '2026-12-21T20:11:37.577Z',
+      updatedAt: '2026-12-21T20:11:37.577Z',
+      a: W.gLaurensVanDerPost,
+      b: W.gAlfredHitchcock,
+      context: {
+        routeName: '幻の映画化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『フラミンゴの羽根』',
+        score: [4, 3, 4, 3],
+        headline: '南アフリカへ向かった\nヒッチコックの企画',
+        slug: 'laurens-van-der-post--alfred-hitchcock',
+        relation: 'ローレンス・ヴァン・デル・ポスト ── 『フラミンゴの羽根』 ── アルフレッド・ヒッチコック',
+        leftStation: 'ヴァン・デル・ポスト',
+        rightStation: 'ヒッチコック',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>ヒッチコックは1950年代半ば、ヴァン・デル・ポストの小説『フラミンゴの羽根』を映画化しようとし、南アフリカまで撮影地を調べに行った。</strong></p>' +
+          '<p>パラマウントは1955年、同作の映画化権を取得したと業界紙『Boxoffice』が報じている。アフリカを舞台にした小説は、冒険譚としてヒッチコックの関心を引いたが、現地視察の後、撮影の実現性や企画への関心をめぐる問題から計画は進まなかった。</p>' +
+          '<p>ダラム大学図書館のヴァン・デル・ポスト文書目録には、この小説に基づく映画制作関係の契約書や書簡などが記録され、作品は製作されなかったとある。残ったのは完成した映画ではなく、原作と映画監督が一時交差した記録、そして映画にならなかった企画の痕跡である。</p>'
       }
     }
   ];
