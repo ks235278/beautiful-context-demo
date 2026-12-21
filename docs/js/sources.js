@@ -10626,5 +10626,25 @@ window.BC_SOURCES = {
    "url": "https://fondazioneumbertoeco.org/en/lebiblioteche",
    "primary": true
   }
+ ],
+ "noda-kogo--ozu-yasujiro": [
+  {
+   "title": "野田高梧の歩み",
+   "site": "蓼科高原映画祭・野田高梧記念蓼科シナリオ研究所",
+   "url": "https://noda-tateshina.jp/p03nodakogo.php?bunki03=sakuhin&lang=jpn",
+   "primary": true
+  },
+  {
+   "title": "野田 高梧〜函館ゆかりの人物伝",
+   "site": "函館市文化・スポーツ振興財団",
+   "url": "https://www.zaidan-hakodate.com/jimbutsu/05_na/05-nodakou.html",
+   "primary": false
+  },
+  {
+   "title": "小津安二郎監督作品",
+   "site": "小津安二郎記念・蓼科高原映画祭",
+   "url": "https://ozueigasai1998.com/lineup2025/lineup2023_1/movieslineup/",
+   "primary": true
+  }
  ]
 };
