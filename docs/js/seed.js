@@ -2290,6 +2290,13 @@
       credit: '野田高梧の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:The-Screenplay-Collections-by-Japanese-Writers-Volume-7-1.jpg',
       summary: '松竹を代表する脚本家。小津安二郎と共同で『東京物語』などの脚本を手がけた。'
+    },
+    gNikitaKhrushchev: {
+      title: 'ニキータ・フルシチョフ', type: '人物', year: '1894', creator: '政治家（1894–1971）',
+      slug: 'nikita-khrushchev', order: 330, image: 'img/works/nikita-khrushchev.jpg',
+      credit: '作者 TASS／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg',
+      summary: 'ソビエト連邦の政治家。1953年から1964年まで同国の最高指導者を務めた。'
     }
   };
 
@@ -13392,6 +13399,34 @@
           '<p><strong>『東京物語』の脚本は、小津安二郎と野田高梧が茅ヶ崎館で共同執筆した。</strong></p>' +
           '<p>茅ヶ崎市美術館によれば、小津の定宿だった茅ヶ崎館で、二人は『晩春』『麦秋』に続いて本作の脚本を書いた。松竹の作品紹介でも、脚本欄には野田と小津の名が並ぶ。</p>' +
           '<p>執筆は1953年2月に構想から始まり、4月8日に脚本を書きはじめ、5月28日に脱稿したと記録されている。完成作の静かな家族の物語の背後には、宿に滞在して構想を重ねた二人の脚本家の仕事がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-disneyland-anaheim--nikita-khrushchev',
+      createdAt: '2026-12-21T12:38:41.397Z',
+      updatedAt: '2026-12-21T12:38:41.397Z',
+      a: W.gDisneylandAnaheim,
+      b: W.gNikitaKhrushchev,
+      context: {
+        routeName: '行けなかった園',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1959年の訪米',
+        score: [4, 3, 4, 3],
+        headline: '冷戦の首脳、\n行き先は夢の国',
+        slug: 'disneyland-anaheim--nikita-khrushchev',
+        relation: 'ディズニーランド ── 1959年の訪米 ── ニキータ・フルシチョフ',
+        leftStation: 'ディズニーランド',
+        rightStation: 'フルシチョフ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>1959年、訪米中のフルシチョフはディズニーランド行きを望んだが、安全を保証できないとして訪問は取り消された。</strong></p>' +
+          '<p>訪問予定が消えたのは、ロサンゼルス滞在中のことだ。PBSの年表によれば、昼食会の最中に中止を知ったフルシチョフは、案内役のヘンリー・キャボット・ロッジへ「大いに不満」と伝えた。</p>' +
+          '<p>その日の夕方、20世紀フォックスでの歓迎会で、彼は予定にあったディズニーランドへ行けないと公の場で訴えた。本人の演説記録にも、米側が安全を保証できないと告げたこと、アメリカ人の余暇を見たかったことが残る。夢の国をめぐる一件は、冷戦下の首脳訪問が、観光の希望ひとつにも警備の現実を持ち込んだ場面だった。</p>'
       }
     }
   ];

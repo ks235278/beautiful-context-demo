@@ -10192,5 +10192,31 @@ window.BC_SOURCES = {
    "url": "https://id.ndl.go.jp/auth/ndlna/00056005",
    "primary": true
   }
+ ],
+ "disneyland-anaheim--nikita-khrushchev": [
+  {
+   "title": "Khrushchev's Trip Itinerary",
+   "site": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/cold-war-roadshow-nikita-khrushchevs-trip-itinerary/",
+   "primary": true
+  },
+  {
+   "title": "To Help Soviet People Through ARA, Whose Work You Have Just Mentioned",
+   "site": "Marxists Internet Archive（フルシチョフ演説記録）",
+   "url": "https://www.marxists.org/archive/khrushchev/1959/to-live-in-peace.pdf#page=122",
+   "primary": true
+  },
+  {
+   "title": "ディズニーランド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "Khrushchev, Nikita",
+   "site": "D23（The Walt Disney Company）",
+   "url": "https://d23.com/a-to-z/khrushchev-nikita/",
+   "primary": true
+  }
  ]
 };
