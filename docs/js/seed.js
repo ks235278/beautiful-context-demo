@@ -2283,6 +2283,13 @@
       credit: '作者 Tokyo Asahi Shimbun／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuyoshi_Inukai_May_15_Incident_Asahi_Shimbun.png',
       summary: '1932年5月15日に東京で起きた反乱事件。海軍青年将校らが首相官邸などを襲撃した。'
+    },
+    gNodaKogo: {
+      title: '野田高梧', type: '人物', year: '1893', creator: '脚本家（1893–1968）',
+      slug: 'noda-kogo', order: 329, image: 'img/works/noda-kogo.jpg',
+      credit: '野田高梧の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:The-Screenplay-Collections-by-Japanese-Writers-Volume-7-1.jpg',
+      summary: '松竹を代表する脚本家。小津安二郎と共同で『東京物語』などの脚本を手がけた。'
     }
   };
 
@@ -13357,6 +13364,34 @@
           '<p><strong>五・一五事件の余波が広がる陸軍士官学校で、辻政信は後年、生徒隊中隊長としてクーデター計画の内偵と通報に関わった。</strong></p>' +
           '<p>辻は1934年、陸軍士官学校本科の生徒隊中隊長に任命された。国立国会図書館の展示によれば、五・一五事件の実行者には陸軍士官学校の本科生も含まれていた。事件と辻を結ぶのは、同じ軍学校が一方では事件の実行者を出し、他方ではその後の辻の勤務先となった点である。</p>' +
           '<p>辻の記事は、事件の影響で士官学校に国家革新を目指す思想が広まり、辻が生徒の報告を受けて内偵を命じ、情報を軍上層部へ伝えたと記す。つまり事件は、辻が赴任した学校の空気を形づくる背景として語られている。ただし、辻が五・一五事件そのものに関与したという意味ではない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tokyo-story-1953--noda-kogo',
+      createdAt: '2026-12-21T12:13:07.647Z',
+      updatedAt: '2026-12-21T12:13:07.647Z',
+      a: W.gTokyoStory1953,
+      b: W.gNodaKogo,
+      context: {
+        routeName: '共同執筆',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '茅ヶ崎館での共同執筆',
+        score: [3, 4, 4, 5],
+        headline: '海辺の宿で練った\n東京の家族の物語',
+        slug: 'tokyo-story-1953--noda-kogo',
+        relation: '小津安二郎『東京物語』 ── 茅ヶ崎館での共同執筆 ── 野田高梧',
+        leftStation: '東京物語',
+        rightStation: '野田高梧',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『東京物語』の脚本は、小津安二郎と野田高梧が茅ヶ崎館で共同執筆した。</strong></p>' +
+          '<p>茅ヶ崎市美術館によれば、小津の定宿だった茅ヶ崎館で、二人は『晩春』『麦秋』に続いて本作の脚本を書いた。松竹の作品紹介でも、脚本欄には野田と小津の名が並ぶ。</p>' +
+          '<p>執筆は1953年2月に構想から始まり、4月8日に脚本を書きはじめ、5月28日に脱稿したと記録されている。完成作の静かな家族の物語の背後には、宿に滞在して構想を重ねた二人の脚本家の仕事がある。</p>'
       }
     }
   ];

@@ -10166,5 +10166,31 @@ window.BC_SOURCES = {
    "url": "https://www.archives.go.jp/ayumi/kobetsu/s07_1932_02.html",
    "primary": true
   }
+ ],
+ "tokyo-story-1953--noda-kogo": [
+  {
+   "title": "東京物語",
+   "site": "松竹映画100年の100選",
+   "url": "https://movies.shochiku.co.jp/100th/tokyomonogatari/",
+   "primary": true
+  },
+  {
+   "title": "プレスリリース「小津安二郎の審美眼」",
+   "site": "茅ヶ崎市美術館",
+   "url": "https://www.chigasaki-museum.jp/cms/wp-content/uploads/2023/10/ozu202309_press.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "東京物語",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E7%89%A9%E8%AA%9E",
+   "primary": false
+  },
+  {
+   "title": "野田, 高梧, 1893-1968",
+   "site": "国立国会図書館典拠データ",
+   "url": "https://id.ndl.go.jp/auth/ndlna/00056005",
+   "primary": true
+  }
  ]
 };
