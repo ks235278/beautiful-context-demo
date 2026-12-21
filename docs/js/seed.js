@@ -2388,6 +2388,13 @@
       credit: '作者 cabinet card, stamped "Franck, Phot(ographer)" (Paris); Fran／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hector_Berlioz_Crop.jpg',
       summary: 'フランスの作曲家。ゲーテの『ファウスト』に基づく作品を若き日から晩年まで手がけた。'
+    },
+    gWesAnderson: {
+      title: 'ウェス・アンダーソン', type: '人物', year: '1969', creator: '映画監督（1969–）',
+      slug: 'wes-anderson', order: 344, image: 'img/works/wes-anderson.jpg',
+      credit: '作者 Diana Ringo／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Wes_Anderson_at_the_2018_Berlin_Film_Festival.jpg',
+      summary: '米国の映画監督、脚本家。『犬ヶ島』など、独自の美術設計を生かした映画を手がける。'
     }
   };
 
@@ -13882,6 +13889,34 @@
           '<p><strong>ゲーテの『ファウスト』を読んだベルリオーズは、1829年に八つの場面を歌と音楽に移し、のちにその素材を『ファウストの劫罰』へ育てた。</strong></p>' +
           '<p>ベルリオーズが出会ったのは、ジェラール・ド・ネルヴァルによるフランス語訳だった。若い作曲家はそこから『ファウストからの八つの情景』を作り、復活祭の歌やメフィストフェレスの歌など、物語の断片を声と管弦楽に託した。</p>' +
           '<p>この初期作は一度退けられたが、音楽の種は消えなかった。1846年、ベルリオーズは八つの情景を広げ、独唱、合唱、管弦楽による『ファウストの劫罰』として発表する。書物の場面が、合唱のうねりや歌の輪郭をまとい、別の大きさの物語として響き直したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-kurosawa--wes-anderson',
+      createdAt: '2026-12-21T19:46:14.755Z',
+      updatedAt: '2026-12-21T19:46:14.755Z',
+      a: W.gAkiraKurosawa,
+      b: W.gWesAnderson,
+      context: {
+        routeName: '海を越えた師',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『犬ヶ島』への影響',
+        score: [4, 3, 4, 4],
+        headline: '東京の巨匠が、\n海の向こうの犬島へ。',
+        slug: 'akira-kurosawa--wes-anderson',
+        relation: '黒澤明 ── 『犬ヶ島』への影響 ── ウェス・アンダーソン',
+        leftStation: '黒澤明',
+        rightStation: 'ウェス・アンダーソン',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>2018年の『犬ヶ島』で、ウェス・アンダーソンは黒澤明を「この作品の師」と呼び、映画づくりの大きな手本にした。</strong></p>' +
+          '<p>ベルリン国際映画祭でのインタビューで、アンダーソンは黒澤の映画を1940年代から80年代まで見てきたと語った。黒澤が俳優たちと繰り返し仕事をし、静けさのある作品から英雄的な作品まで幅広く撮ったことに惹かれたという。</p>' +
+          '<p>影響は尊敬の表明にとどまらない。アンダーソンは、共同で物語を作る黒澤の仕事ぶりに学び、自分も同じように協働していると思うと話した。『犬ヶ島』では、黒澤が実写で撮る場面を想像したとも述べている。東京の映画人が築いた制作の姿勢は、海を越え、ストップモーションの日本を描く米国映画監督の現場に届いた。</p>'
       }
     }
   ];

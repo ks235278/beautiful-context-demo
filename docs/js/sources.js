@@ -10520,5 +10520,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Huit_sc%C3%A8nes_de_Faust_de_Berlioz.jpg",
    "primary": false
   }
+ ],
+ "akira-kurosawa--wes-anderson": [
+  {
+   "title": "Interview: Wes Anderson talks about crafting the doggos with the cast of Isle of Dogs",
+   "site": "The AU Review",
+   "url": "https://www.theaureview.com/watch/interview-wes-anderson-talks-about-crafting-the-doggos-with-the-cast-of-isle-of-dogs/",
+   "primary": false
+  },
+  {
+   "title": "From Texas to Tokyo: An Interview with Wes Anderson About His New Film, Isle of Dogs",
+   "site": "JAPAN Forward",
+   "url": "https://japan-forward.com/from-texas-to-tokyo-an-interview-with-wes-anderson-about-his-new-film-isle-of-dogs/",
+   "primary": false
+  },
+  {
+   "title": "Isle of Dogs",
+   "site": "Berlinale",
+   "url": "https://www.berlinale.de/en/2018/programme/201819628.html",
+   "primary": true
+  },
+  {
+   "title": "Wes Anderson",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/person/wes-anderson/",
+   "primary": true
+  }
  ]
 };
