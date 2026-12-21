@@ -2222,6 +2222,13 @@
       credit: 'エドワード・エルガーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Elgar.jpg',
       summary: 'イギリスの作曲家、編曲家、指揮者。『エニグマ変奏曲』や行進曲『威風堂々』などで知られる。'
+    },
+    gGeorgeV: {
+      title: 'ジョージ5世', type: '人物', year: '1865', creator: 'イギリス国王（1865–1936）',
+      slug: 'george-v', order: 320, image: 'img/works/george-v.jpg',
+      credit: '作者 Bassano Ltd／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg',
+      summary: 'ウィンザー朝初代のイギリス国王。1910年から1936年まで在位した。'
     }
   };
 
@@ -13044,6 +13051,34 @@
           '<p><strong>キップリングが海の戦いを詠んだ四つの詩に、エルガーは四人のバリトンと管弦楽のための歌曲集『The Fringes of the Fleet』を書いた。</strong></p>' +
           '<p>詩の題材は、武装した漁船や掃海艇、潜水艦など、海軍の周縁で働く船と人々である。エルガーの歌曲集は1917年6月にロンドンのコロシアム劇場で初演され、作曲者自身が指揮した。</p>' +
           '<p>キップリングの言葉は、海の現場を文章と詩で描き、エルガーの音楽はその詩を複数の低い声とオーケストラに乗せた。戦時の海をめぐる作品群は、紙の上の観察を舞台の響きへ移し、港や海軍の仕事を聴衆の前に立ち上げたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-showa-emperor--george-v',
+      createdAt: '2026-12-21T07:10:35.268Z',
+      updatedAt: '2026-12-21T07:10:35.268Z',
+      a: W.gShowaEmperor,
+      b: W.gGeorgeV,
+      context: {
+        routeName: '英国訪問',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1921年の英国訪問',
+        score: [4, 4, 4, 3],
+        headline: '横浜を出た皇太子に\n英国王が手渡したもの',
+        slug: 'showa-emperor--george-v',
+        relation: '昭和天皇 ── 1921年の英国訪問 ── ジョージ5世',
+        leftStation: '昭和天皇',
+        rightStation: 'ジョージ5世',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>1921年5月、英国を訪れた皇太子裕仁を、ロンドンのヴィクトリア駅でジョージ5世が迎えた。</strong></p>' +
+          '<p>裕仁は3月に横浜を出航し、約半年にわたる欧州訪問の最初の長い滞在先として英国へ向かった。日英同盟の時代、英国は未来の天皇が立憲君主制を学ぶ場としても見られていた。</p>' +
+          '<p>ジョージ5世と過ごした時間について、昭和天皇は後年、英国王から立憲君主制について聞いたことが生涯の考えの根になったと振り返ったと伝わる。訪問は歓迎の儀礼にとどまらず、海を越えた王室の交わりが、君主の役割を考える手がかりにもなった。</p>'
       }
     }
   ];

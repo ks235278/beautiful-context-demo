@@ -9956,5 +9956,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%89%E3%83%A4%E3%83%BC%E3%83%89%E3%83%BB%E3%82%AD%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0",
    "primary": false
   }
+ ],
+ "showa-emperor--george-v": [
+  {
+   "title": "Keepsake 1921",
+   "site": "Sainsbury Institute for the Study of Japanese Arts and Cultures",
+   "url": "https://www.sainsbury-institute.org/library-treasures/keepsake-1921/",
+   "primary": true
+  },
+  {
+   "title": "Royal Ties Underpin New Anglo-Japanese Alliance",
+   "site": "Nippon.com",
+   "url": "https://www.nippon.com/en/articles/-/14845",
+   "primary": false
+  },
+  {
+   "title": "ジョージ5世 (イギリス王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B85%E4%B8%96_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };
