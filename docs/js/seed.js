@@ -2339,6 +2339,13 @@
       credit: '小津安二郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yasujiro_Ozu_01.jpg',
       summary: '日本映画を代表する映画監督、脚本家。家族の日常や世代の移り変わりを描いた作品で知られる。'
+    },
+    gSakanoueTamuramaro: {
+      title: '坂上田村麻呂', type: '人物', year: '758', creator: '武将・公卿（758–811）',
+      slug: 'sakanoue-tamuramaro', order: 337, image: 'img/works/sakanoue-tamuramaro.jpg',
+      credit: '坂上田村麻呂の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakanoue_Tamuramaro_sw.jpg',
+      summary: '平安時代初期の武将・公卿。征夷大将軍として蝦夷征討に功績をあげた。'
     }
   };
 
@@ -13637,6 +13644,34 @@
           '<p><strong>小津安二郎が脚本執筆に通った茅ヶ崎館で、是枝裕和も映画の脚本を書いた。二人を結ぶのは、同じ宿の同じ部屋である。</strong></p>' +
           '<p>映画研究者・伊藤弘了によれば、茅ヶ崎館は小津が脚本執筆の際に定宿とした旅館で、是枝は映画『海街diary』の脚本を書くとき、小津が使ったのと同じ部屋に泊まった。是枝はこの作品に「小津っぽい」ところがあるとも語っている。</p>' +
           '<p>ただし、是枝は小津の影響を一方向に受け継いだ監督としてだけ語られるわけではない。是枝自身は小津を意識して仕事をすることはあまりないと話し、批評家からの比較には距離を置く。小津の宿に身を置いた経験と、映画の作り方への本人の距離。その両方が、この継承の輪郭をつくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kiyomizu-dera--sakanoue-tamuramaro',
+      createdAt: '2026-12-21T16:49:28.271Z',
+      updatedAt: '2026-12-21T16:49:28.271Z',
+      a: W.gKiyomizuDera,
+      b: W.gSakanoueTamuramaro,
+      context: {
+        routeName: '音羽山の縁起',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '清水寺の創建伝承',
+        score: [3, 4, 4, 5],
+        headline: '鹿狩りの山で、\n寺の願いに出会う。',
+        slug: 'kiyomizu-dera--sakanoue-tamuramaro',
+        relation: '清水寺 ── 清水寺の創建伝承 ── 坂上田村麻呂',
+        leftStation: '清水寺',
+        rightStation: '坂上田村麻呂',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>清水寺の創建を語る縁起では、鹿狩りに音羽山を訪れた坂上田村麻呂が、瀧のほとりで僧・賢心と出会い、寺院建立に協力したとされる。</strong></p>' +
+          '<p>清水寺の公式史によれば、賢心は奈良で修行した僧で、夢のお告げに従って音羽山へ来た人物である。田村麻呂は賢心を聖賢と仰ぎ、妻の三善高子とともに十一面千手観世音菩薩を本尊とする寺を建立し、音羽の瀧にちなみ清水寺と名付けたという。</p>' +
+          '<p>ただし、これは寺の始まりを記した『清水寺縁起』に基づく由緒である。国立国会図書館の解説も、縁起類に田村麻呂の建立が見える一方、正確な創建年は不明としている。街の高みに張り出す舞台を見上げるとき、その足元には武人と僧が出会ったという、寺自身が伝えてきた物語がある。</p>'
       }
     }
   ];

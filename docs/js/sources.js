@@ -10356,5 +10356,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B4%A5%E5%AE%89%E4%BA%8C%E9%83%8E",
    "primary": false
   }
+ ],
+ "kiyomizu-dera--sakanoue-tamuramaro": [
+  {
+   "title": "歴史",
+   "site": "音羽山 清水寺",
+   "url": "https://www.kiyomizudera.or.jp/history/",
+   "primary": true
+  },
+  {
+   "title": "清水寺",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/en/landmarks/column/kiyomizudera",
+   "primary": true
+  },
+  {
+   "title": "坂上田村麻呂",
+   "site": "コトバンク（小学館 デジタル大辞泉）",
+   "url": "https://kotobank.jp/word/%E5%9D%82%E4%B8%8A%E7%94%B0%E6%9D%91%E9%BA%BB%E5%91%82-68533",
+   "primary": true
+  }
  ]
 };
