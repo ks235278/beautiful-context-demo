@@ -10330,5 +10330,31 @@ window.BC_SOURCES = {
    "url": "https://note.com/giallo_kobunsha/n/nc6740e73b20d",
    "primary": true
   }
+ ],
+ "koreeda-hirokazu--ozu-yasujiro": [
+  {
+   "title": "小津安二郎を再発見するために／伊藤弘了",
+   "site": "有隣堂・Web版 有鄰",
+   "url": "https://www.yurindo.co.jp/yurin/article/588",
+   "primary": false
+  },
+  {
+   "title": "Tribeca Takes: Kore-eda Talks with Gray and Kim about Still Walking",
+   "site": "Tribeca",
+   "url": "https://tribecafilm.com/news/512c17a21c7d76d9a90009f4-tribeca-takes-kore-eda-ta",
+   "primary": true
+  },
+  {
+   "title": "映画『海街diary』公式サイト",
+   "site": "ギャガ",
+   "url": "https://umimachi.gaga.ne.jp/",
+   "primary": true
+  },
+  {
+   "title": "小津安二郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B4%A5%E5%AE%89%E4%BA%8C%E9%83%8E",
+   "primary": false
+  }
  ]
 };

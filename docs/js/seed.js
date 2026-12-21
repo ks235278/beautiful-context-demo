@@ -2332,6 +2332,13 @@
       credit: '江戸川乱歩の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rampo_Edogawa_02.jpg',
       summary: '日本の小説家。探偵小説を中心に執筆し、評論や随筆も残した。'
+    },
+    gOzuYasujiro: {
+      title: '小津安二郎', type: '人物', year: '1903', creator: '映画監督・脚本家（1903–1963）',
+      slug: 'ozu-yasujiro', order: 336, image: 'img/works/ozu-yasujiro.jpg',
+      credit: '小津安二郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yasujiro_Ozu_01.jpg',
+      summary: '日本映画を代表する映画監督、脚本家。家族の日常や世代の移り変わりを描いた作品で知られる。'
     }
   };
 
@@ -13602,6 +13609,34 @@
           '<p><strong>ロシアの『罪と罰』を読み返した江戸川乱歩は、その着想を1925年の短編「心理試験」に借りたと自ら記している。</strong></p>' +
           '<p>東京で探偵小説を書いた乱歩が手がかりにしたのは、ラスコーリニコフが老婆殺しの後、予審判事との会話で動揺する場面だった。乱歩は随筆「楽屋噺」で、その場面の工夫を「そっくり拝借した」と明かしている。</p>' +
           '<p>「心理試験」では、犯罪を犯した青年が心理試験を受ける。1925年の日本で生まれたこの短編には、ドストエフスキーの小説を読む行為が、犯罪者の内面を測ろうとする探偵小説の仕掛けへ移された経路が残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-koreeda-hirokazu--ozu-yasujiro',
+      createdAt: '2026-12-21T15:58:55.406Z',
+      updatedAt: '2026-12-21T15:58:55.406Z',
+      a: W.koreeda,
+      b: W.gOzuYasujiro,
+      context: {
+        routeName: '脚本の宿',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '茅ヶ崎館',
+        score: [4, 4, 4, 4],
+        headline: '小津の定宿で、\n是枝も脚本を書いた。',
+        slug: 'koreeda-hirokazu--ozu-yasujiro',
+        relation: '是枝裕和 ── 茅ヶ崎館 ── 小津安二郎',
+        leftStation: '是枝裕和',
+        rightStation: '小津安二郎',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>小津安二郎が脚本執筆に通った茅ヶ崎館で、是枝裕和も映画の脚本を書いた。二人を結ぶのは、同じ宿の同じ部屋である。</strong></p>' +
+          '<p>映画研究者・伊藤弘了によれば、茅ヶ崎館は小津が脚本執筆の際に定宿とした旅館で、是枝は映画『海街diary』の脚本を書くとき、小津が使ったのと同じ部屋に泊まった。是枝はこの作品に「小津っぽい」ところがあるとも語っている。</p>' +
+          '<p>ただし、是枝は小津の影響を一方向に受け継いだ監督としてだけ語られるわけではない。是枝自身は小津を意識して仕事をすることはあまりないと話し、批評家からの比較には距離を置く。小津の宿に身を置いた経験と、映画の作り方への本人の距離。その両方が、この継承の輪郭をつくる。</p>'
       }
     }
   ];
