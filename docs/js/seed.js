@@ -2161,6 +2161,13 @@
       title: '桃中軒雲右衛門', type: '人物', year: '1873', creator: '浪曲師（1873–1916）',
       slug: 'touchuken-kumoemon', order: 310, image: '',
       summary: '明治・大正期の浪曲師。浪曲の台本や演出を整え、浪曲の社会的地位を高めた。'
+    },
+    gKitaojiRosanjin: {
+      title: '北大路魯山人', type: '人物', year: '1883', creator: '芸術家（1883–1959）',
+      slug: 'kitaoji-rosanjin', order: 311, image: 'img/works/kitaoji-rosanjin.jpg',
+      credit: '作者 Bungei Shunjū／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rosanjin_Kita%C5%8Dji_1954.jpg',
+      summary: '書、篆刻、陶芸、料理など幅広い分野で活動した日本の芸術家。東京・赤坂の星岡茶寮を運営した。'
     }
   };
 
@@ -12703,6 +12710,34 @@
           '<p><strong>宮崎滔天は1902年、浪曲師・桃中軒雲右衛門に弟子入りし、桃中軒牛右衛門の名を得た。</strong></p>' +
           '<p>福岡大学の研究論文によれば、滔天は同年3月に雲右衛門を訪ね、浪曲師になりたいと申し出た。入門後の10月には『三十三年之夢』の出版記念を兼ねた公演を行っている。</p>' +
           '<p>革命運動の人脈をつないだ滔天が、師匠の名を冠する芸名で高座に立つ。九州に戻った後は師匠と別れ、革命思想を広める浪曲を目指したという。二人の接点は、弟子入りだけでなく、政治の志を声に乗せる表現へと広がった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-charles-chaplin--kitaoji-rosanjin',
+      createdAt: '2026-12-21T02:09:50.969Z',
+      updatedAt: '2026-12-21T02:09:50.969Z',
+      a: W.gCharlesChaplin,
+      b: W.gKitaojiRosanjin,
+      context: {
+        routeName: '茶寮の席画',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '星岡茶寮の席画',
+        score: [4, 3, 5, 4],
+        headline: '茶寮に残った\n二枚の席画',
+        slug: 'charles-chaplin--kitaoji-rosanjin',
+        relation: 'チャールズ・チャップリン ── 星岡茶寮の席画 ── 北大路魯山人',
+        leftStation: 'チャップリン',
+        rightStation: '魯山人',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1932年6月1日、チャールズ・チャップリンは東京・星岡茶寮を訪れ、富士山と大きな靴を描いた二枚の席画を残した。魯山人はその筆を高く評価した。</strong></p>' +
+          '<p>星岡茶寮は、魯山人が料理と器を手がけた料亭である。チャップリンが訪れたのは初来日の最中で、東京市長・永田秀次郎の案内を受け、日本料理でもてなされたと記録されている。</p>' +
+          '<p>魯山人は映画に通じていなかったが、席画を見てチャップリンの筆の線に美を認めた。その感想は、魯山人自身が編集・発行した雑誌『星岡』第十九号の「チャップリンの絵」に載る。魯山人の命日は1959年12月21日。日付をたどると、二人を結んだ一日の場面に戻る。</p>'
       }
     }
   ];

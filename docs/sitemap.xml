@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/charles-chaplin--kitaoji-rosanjin/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/miyazaki-toten--touchuken-kumoemon/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-masabumi--toya-maru-disaster/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-sinking-of-the-titanic--encyclopedia-titanica/</loc><lastmod>2026-12-21</lastmod></url>
@@ -127,7 +128,7 @@
   <url><loc>https://beautifulcontext.com/c/peter-brook--a-midsummer-nights-dream/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yamamoto-isoroku--kyuurokushiki-rikujou-kougekiki/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/king-lear--peter-brook/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/h-g-wells--charles-chaplin/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/h-g-wells--charles-chaplin/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/matsuda-seiko--disneyland-anaheim/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/martin-scorsese--michael-jackson/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--ueno-station/</loc><lastmod>2026-12-20</lastmod></url>
@@ -385,6 +386,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/charles-chaplin/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kitaoji-rosanjin/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/miyazaki-toten/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/touchuken-kumoemon/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hosono-masabumi/</loc><lastmod>2026-12-21</lastmod></url>
@@ -563,7 +566,6 @@
   <url><loc>https://beautifulcontext.com/w/blade-runner/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blade-runner-2099/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kyuurokushiki-rikujou-kougekiki/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/charles-chaplin/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsuda-seiko/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/disneyland-anaheim/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/martin-scorsese/</loc><lastmod>2026-12-18</lastmod></url>
@@ -702,9 +704,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

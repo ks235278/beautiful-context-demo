@@ -9720,5 +9720,31 @@ window.BC_SOURCES = {
    "url": "https://www.seinenza.com/information/detail/id=420",
    "primary": true
   }
+ ],
+ "charles-chaplin--kitaoji-rosanjin": [
+  {
+   "title": "チャールズ・チャップリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%83%81%E3%83%A3%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "星岡 第十九号",
+   "site": "プロジェクトページ",
+   "url": "https://www.prop.or.jp/works/rosanjin/hoshigaoka19.htm",
+   "primary": true
+  },
+  {
+   "title": "北大路魯山人｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6175/",
+   "primary": true
+  },
+  {
+   "title": "File:Rosanjin Kitaōji 1954.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rosanjin_Kita%C5%8Dji_1954.jpg",
+   "primary": false
+  }
  ]
 };
