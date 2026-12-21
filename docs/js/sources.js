@@ -10580,5 +10580,25 @@ window.BC_SOURCES = {
    "url": "https://nfad.nfaj.go.jp/det.php?data_id=1346&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=1448",
    "primary": true
   }
+ ],
+ "instant-ramen--asama-sanso-incident": [
+  {
+   "title": "インスタントラーメン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "1972.2 あさま山荘事件で機動隊に「カップヌードル」が配られた",
+   "site": "日清食品グループ",
+   "url": "https://www.nissin.com/jp/about/history/topics/817",
+   "primary": true
+  },
+  {
+   "title": "あさま山荘事件余話",
+   "site": "本の話（文藝春秋）",
+   "url": "https://books.bunshun.jp/articles/-/1860",
+   "primary": false
+  }
  ]
 };

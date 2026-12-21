@@ -2402,6 +2402,13 @@
       credit: '作者 Ante Brkan／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg',
       summary: 'イギリス生まれの映画製作者。サスペンス映画の演出で知られる。'
+    },
+    gAsamaSansoIncident: {
+      title: 'あさま山荘事件', type: '出来事', year: '1972', creator: '連合赤軍',
+      slug: 'asama-sanso-incident', order: 346, image: 'img/works/asama-sanso-incident.jpg',
+      credit: '作者 nattou／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Asama_sansou.jpg',
+      summary: '1972年2月、連合赤軍のメンバーが長野県軽井沢町のあさま山荘に人質を取って立てこもった事件。'
     }
   };
 
@@ -13980,6 +13987,34 @@
           '<p><strong>小津安二郎は『東京物語』の監督であり、野田高梧とともに脚本も手がけた。</strong></p>' +
           '<p>1953年公開のこの映画では、小津の名前が監督欄と脚本欄の両方に記されている。国立映画アーカイブの所蔵記録にも、監督として、また脚本家として小津の名が残る。</p>' +
           '<p>監督と脚本を兼ねたことは、画面を組み立てる仕事と物語を書く仕事が、一人の作り手の中で交わったことを示す。ただし脚本は野田高梧との共同名義であり、『東京物語』の作者を小津一人に還元することはできない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-instant-ramen--asama-sanso-incident',
+      createdAt: '2026-12-21T21:02:20.655Z',
+      updatedAt: '2026-12-21T21:02:20.655Z',
+      a: W.gInstantRamen,
+      b: W.gAsamaSansoIncident,
+      context: {
+        routeName: '山荘の湯気',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'カップヌードルのテレビ中継',
+        score: [4, 3, 5, 2],
+        headline: '山荘を包む寒さに\nカップの湯気が映った',
+        slug: 'instant-ramen--asama-sanso-incident',
+        relation: 'インスタントラーメン ── カップヌードルのテレビ中継 ── あさま山荘事件',
+        leftStation: 'インスタントラーメン',
+        rightStation: 'あさま山荘事件',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1972年のあさま山荘事件で、包囲する警察官に配られたカップヌードルを食べる姿がテレビに映り、商品はその後よく売れるようになった。</strong></p>' +
+          '<p>長野県軽井沢町の山荘を包囲する機動隊員たち。日清食品の社史は、非常用食料としてカップヌードルが配られ、食べる様子が中継で繰り返し映ったと記す。カップの湯気は、事件のニュース映像に入り込んだ。</p>' +
+          '<p>事件当時、カップヌードルは発売から半年ほど。事件を機に売れ行きが伸びたという記録は、即席麺が食卓の外、現場の食事として見られた瞬間でもある。軽井沢の山荘から茶の間へ、商品名が届いた道筋がここにある。</p>'
       }
     }
   ];
