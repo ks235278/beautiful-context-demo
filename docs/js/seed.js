@@ -2486,6 +2486,13 @@
       credit: '作者 Ogata Kōrin／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Go-Mizunoo3.jpg',
       summary: '日本の第108代天皇。江戸幕府との緊張が深まるなか、1629年に譲位した。'
+    },
+    gHansZimmer: {
+      title: 'ハンス・ジマー', type: '人物', year: '1957', creator: '映画音楽作曲家（1957–）',
+      slug: 'hans-zimmer', order: 358, image: 'img/works/hans-zimmer.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sound007RAH041022_(43_of_69)_(52406449433)_(cropped).jpg',
+      summary: 'ドイツ生まれの映画音楽作曲家。『インセプション』や『ダンケルク』など、クリストファー・ノーラン監督作にも楽曲を提供してきた。'
     }
   };
 
@@ -14428,6 +14435,34 @@
           '<p><strong>1985年7月12日、昭和天皇は、記録の確かな歴代天皇の長寿で後水尾天皇に並んだ。</strong></p>' +
           '<p>昭和天皇は翌13日に最長寿となる日数を迎えたが、本人の意向で長寿を祝う行事は行われなかった。『昭和天皇実録』の記述によれば、その日の昼食には侍従らから鰻重が献上され、天皇と皇后が一同と食事をともにした。</p>' +
           '<p>長寿記録の相手となった後水尾天皇は1596年生まれの第108代天皇である。1629年12月22日、紫衣事件などをめぐる幕府との緊張のなか、明正天皇に譲位した。年を隔てた二人を結ぶのは、記録に残る日数と、その記録が動いた日付である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-christopher-nolan--hans-zimmer',
+      createdAt: '2026-12-22T03:47:14.299Z',
+      updatedAt: '2026-12-22T03:47:14.299Z',
+      a: W.nolan,
+      b: W.gHansZimmer,
+      context: {
+        routeName: '音と映像の境界',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ダンケルク』の音楽',
+        score: [3, 4, 5, 5],
+        headline: '時計の刻みを、\n波と足音に溶かす。',
+        slug: 'christopher-nolan--hans-zimmer',
+        relation: 'クリストファー・ノーラン ── 『ダンケルク』の音楽 ── ハンス・ジマー',
+        leftStation: 'ノーラン',
+        rightStation: 'ジマー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>『ダンケルク』でノーランは、音楽と現実の音を結び、ジマーのチームは「終わりなく上がり続ける」音の仕組みで全編のスコアを作った。</strong></p>' +
+          '<p>ノーランは脚本の段階から、音響効果と音楽を結びつけたいと考えていたという。カンヌ国際映画祭のインタビューでは、船のエンジンや走る兵士の音に、途切れず進む時計のような響きが重なり、緊張を生んだと説明している。</p>' +
+          '<p>この音楽の作り方は、二人の仕事の距離も映している。ジマーは、譜面が映像に寄り添うだけでなく、音と画がひとつの体験になることをノーランと目指してきたと語った。画面の外で鳴る刻みが、波音や足音に混ざり、映画の時間そのものを押し進める。</p>'
       }
     }
   ];
