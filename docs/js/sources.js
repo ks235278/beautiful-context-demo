@@ -11472,5 +11472,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%8F%A3%E5%A4%A7%E5%AD%B8",
    "primary": false
   }
+ ],
+ "alfred-hitchcock--edgar-allan-poe": [
+  {
+   "title": "アルフレッド・ヒッチコック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "エドガー・アラン・ポー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%AC%E3%83%BC%E3%83%BB%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%9D%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Edgar Allan Poe’s Biography",
+   "site": "The Poe Museum",
+   "url": "https://poemuseum.org/edgar-allan-poe/",
+   "primary": true
+  },
+  {
+   "title": "10 great films that influenced Alfred Hitchcock",
+   "site": "BFI",
+   "url": "https://www.bfi.org.uk/lists/10-great-films-influenced-alfred-hitchcock",
+   "primary": false
+  }
  ]
 };

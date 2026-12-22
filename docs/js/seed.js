@@ -2664,6 +2664,13 @@
       credit: '堀口大學の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Horiguchi_Daigaku_01.jpg',
       summary: 'フランス文学の翻訳紹介で知られる詩人。コクトーの作品を日本に紹介し、その来日時には東京を案内した。'
+    },
+    gEdgarAllanPoe: {
+      title: 'エドガー・アラン・ポー', type: '人物', year: '1809', creator: '小説家・詩人・評論家（1809–1849）',
+      slug: 'edgar-allan-poe', order: 384, image: 'img/works/edgar-allan-poe.jpg',
+      credit: 'エドガー・アラン・ポーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg',
+      summary: 'アメリカの小説家、詩人、評論家。ゴシック小説や推理小説、詩で知られる。'
     }
   };
 
@@ -15390,6 +15397,34 @@
           '<p><strong>1936年5月、世界一周旅行で東京に来たジャン・コクトーを、訳者の堀口大學が5日間案内した。</strong></p>' +
           '<p>二人の接点は来日の夜だけではない。堀口は大正期にコクトーの詩を日本へ紹介し、1936年の東京では藤田嗣治とともに通訳を務めた。歌舞伎や相撲の見物に同行し、コクトーが訪れた展覧会の様子も文章に残している。</p>' +
           '<p>海の向こうの詩人を日本語に移した翻訳者が、来日した本人を東京の文化へ導く。翻訳によって先に生まれていた関係が、1936年の東京で対面の案内へと続いた。新潮社の『コクトー詩集』にも、コクトー著・堀口訳と記され、両者の仕事のつながりが現在の書誌に残る。</p>'
+      }
+    },
+
+    {
+      id: 'seed-alfred-hitchcock--edgar-allan-poe',
+      createdAt: '2026-12-22T22:53:53.414Z',
+      updatedAt: '2026-12-22T22:53:53.414Z',
+      a: W.gAlfredHitchcock,
+      b: W.gEdgarAllanPoe,
+      context: {
+        routeName: 'サスペンスの源流',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ポーの小説',
+        score: [4, 3, 4, 5],
+        headline: '小説の緊張を、\n映画へ受け継ぐ',
+        slug: 'alfred-hitchcock--edgar-allan-poe',
+        relation: 'アルフレッド・ヒッチコック ── ポーの小説 ── エドガー・アラン・ポー',
+        leftStation: 'ヒッチコック',
+        rightStation: 'エドガー・アラン・ポー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>ヒッチコックは、愛読したポーの小説がサスペンス映画を撮りはじめるうえで大きな影響を与えたと語っている。</strong></p>' +
+          '<p>日本語版ウィキペディアに引かれた発言では、映画で自分が試みたことと、ポーが小説で行ったことを比べたくなるという。ポーの物語をそのまま映画化したという話ではなく、先行する小説の作り方を意識した関係である。</p>' +
+          '<p>ポーは1809年生まれのアメリカの小説家、詩人、評論家であり、ヒッチコックは映画監督として観客の緊張を映像で組み立てた。媒体は変わっても、物語を通じて不安を持続させることへの関心が、読書から映画へ渡っている。</p>'
       }
     }
   ];
