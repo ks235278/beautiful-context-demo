@@ -11380,5 +11380,31 @@ window.BC_SOURCES = {
    "url": "https://ele-king.net/features/interview/001816/index-2.php",
    "primary": false
   }
+ ],
+ "hayao-miyazaki--gedo-senki-2006": [
+  {
+   "title": "ゲド戦記 - スタジオジブリ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/ged/",
+   "primary": true
+  },
+  {
+   "title": "雑誌『インビテーション』4月号採録「鈴木プロデューサー ゲド戦記を語る（1）」",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/storage/000457/",
+   "primary": true
+  },
+  {
+   "title": "第五十二回 この絵柄でいくと、腹をくくる",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/ged_02/20director/000349.html",
+   "primary": true
+  },
+  {
+   "title": "ゲド戦記 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%89%E6%88%A6%E8%A8%98_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };
