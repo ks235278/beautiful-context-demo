@@ -10884,5 +10884,25 @@ window.BC_SOURCES = {
    "url": "https://hans-zimmer.com/product/inception/",
    "primary": true
   }
+ ],
+ "eiji-tsuburaya--godzilla-raids-again": [
+  {
+   "title": "特撮文化",
+   "site": "須賀川市公式ホームページ",
+   "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013434/index.html",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲",
+   "site": "国立映画アーカイブ 所蔵映画フィルム検索システム",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=74177",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲",
+   "site": "ゴジラ・ストア Online（東宝）",
+   "url": "https://tohoentertainmentonline.com/shop/e/eGS102/",
+   "primary": true
+  }
  ]
 };

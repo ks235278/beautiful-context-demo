@@ -2493,6 +2493,13 @@
       credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sound007RAH041022_(43_of_69)_(52406449433)_(cropped).jpg',
       summary: 'ドイツ生まれの映画音楽作曲家。『インセプション』や『ダンケルク』など、クリストファー・ノーラン監督作にも楽曲を提供してきた。'
+    },
+    gGodzillaRaidsAgain: {
+      title: '『ゴジラの逆襲』', type: '映画', year: '1955', creator: '監督：小田基義、特技監督：円谷英二',
+      slug: 'godzilla-raids-again', order: 359, image: 'img/works/godzilla-raids-again.jpg',
+      credit: '作者 Toho Company Ltd. (東宝株式会社, Tōhō Kabushiki-kaisha), © 1955／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gojira_no_gyakushu_poster.jpg',
+      summary: '1955年公開の東宝映画。ゴジラに加え、新怪獣アンギラスが登場するシリーズ第2作。'
     }
   };
 
@@ -14463,6 +14470,34 @@
           '<p><strong>『ダンケルク』でノーランは、音楽と現実の音を結び、ジマーのチームは「終わりなく上がり続ける」音の仕組みで全編のスコアを作った。</strong></p>' +
           '<p>ノーランは脚本の段階から、音響効果と音楽を結びつけたいと考えていたという。カンヌ国際映画祭のインタビューでは、船のエンジンや走る兵士の音に、途切れず進む時計のような響きが重なり、緊張を生んだと説明している。</p>' +
           '<p>この音楽の作り方は、二人の仕事の距離も映している。ジマーは、譜面が映像に寄り添うだけでなく、音と画がひとつの体験になることをノーランと目指してきたと語った。画面の外で鳴る刻みが、波音や足音に混ざり、映画の時間そのものを押し進める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-eiji-tsuburaya--godzilla-raids-again',
+      createdAt: '2026-12-22T04:37:28.078Z',
+      updatedAt: '2026-12-22T04:37:28.078Z',
+      a: W.gEijiTsuburaya,
+      b: W.gGodzillaRaidsAgain,
+      context: {
+        routeName: '肩書の誕生',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '特技監督の初クレジット',
+        score: [4, 3, 4, 4],
+        headline: '続編で変わった\n円谷の肩書',
+        slug: 'eiji-tsuburaya--godzilla-raids-again',
+        relation: '円谷英二 ── 特技監督の初クレジット ── 『ゴジラの逆襲』',
+        leftStation: '円谷英二',
+        rightStation: 'ゴジラの逆襲',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>『ゴジラの逆襲』は、円谷英二に「特技監督」の肩書が初めて冠された作品である。</strong></p>' +
+          '<p>前作『ゴジラ』では、円谷の担当は「特殊技術」と記されていた。続編で肩書が変わったことは、怪獣映画の制作を支えた特撮の仕事が、作品の監督職として名指された節目でもある。</p>' +
+          '<p>須賀川市は、この作品で円谷が日本映画界初の「特技監督」という名称を冠したと紹介している。映画そのものは小田基義が監督し、東宝の公式作品情報も円谷を特技監督として記載する。特撮の技術を担ってきた人に、続編で職名がついたのである。</p>'
       }
     }
   ];
