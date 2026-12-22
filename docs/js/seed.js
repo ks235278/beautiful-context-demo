@@ -2582,6 +2582,13 @@
       title: 'ジャン・コクトー', type: '人物', year: '1889', creator: 'フランスの芸術家（1889–1963）',
       slug: 'jean-cocteau', order: 371, image: '',
       summary: '詩人、小説家、劇作家、映画監督、画家として活動したフランスの芸術家。詩集や戯曲、映画など幅広い作品を残した。'
+    },
+    gJorgeLuisBorges: {
+      title: 'ホルヘ・ルイス・ボルヘス', type: '人物', year: '1899', creator: '作家（1899–1986）',
+      slug: 'jorge-luis-borges', order: 372, image: 'img/works/jorge-luis-borges.jpg',
+      credit: '作者 Grete Stern／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jorge_Luis_Borges_1951,_by_Grete_Stern_(full).jpg',
+      summary: 'アルゼンチンの作家。短編集『エル・アレフ』などで知られ、幻想と哲学を交差させた物語を書いた。'
     }
   };
 
@@ -14944,6 +14951,34 @@
           '<p><strong>プルーストとコクトーは、1913年11月に手紙を交わしている。二人の交流は、名前が同じ社交界の一文に並ぶだけではない。</strong></p>' +
           '<p>米イリノイ大学アーバナ・シャンペーン校の図書館には、1913年11月21日付のプルーストからコクトー宛ての手紙が所蔵されている。書簡は二人の関係を具体的に示す記録だ。</p>' +
           '<p>フランス学士院の略歴によれば、コクトーは1909年に初の詩を発表し、プルーストも出入りしたパリのサロンで知られる存在になった。華やかな詩人と、手紙で応じる小説家。二人の接点は、社交の場から書簡へと続いていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-h-g-wells--jorge-luis-borges',
+      createdAt: '2026-12-22T17:01:21.413Z',
+      updatedAt: '2026-12-22T17:01:21.413Z',
+      a: W.lWells,
+      b: W.gJorgeLuisBorges,
+      context: {
+        routeName: '結晶の影響',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『水晶の卵』',
+        score: [4, 4, 5, 4],
+        headline: '水晶の卵から、\n無限の一点へ。',
+        slug: 'h-g-wells--jorge-luis-borges',
+        relation: 'H・G・ウェルズ ── 『水晶の卵』 ── ホルヘ・ルイス・ボルヘス',
+        leftStation: 'H・G・ウェルズ',
+        rightStation: 'ホルヘ・ルイス・ボルヘス',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>ボルヘスは『エル・アレフ』の後記で、ウェルズの短編『水晶の卵』から影響を受けたと記している。</strong></p>' +
+          '<p>『水晶の卵』では、結晶の中に遠い別世界が見える。ボルヘスは自作『エル・アレフ』に加え、『ザーヒル』にも同作の影響を感じる、と後記で述べた。</p>' +
+          '<p>卵の中に異世界を映すウェルズの着想は、ボルヘスの物語では一点に宇宙全体が現れるイメージへつながる。本人の控えめな「影響を感じる」という言葉が、二人の作品を結ぶ確かな手がかりだ。</p>'
       }
     }
   ];

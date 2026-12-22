@@ -11188,5 +11188,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%BB%E3%82%B3%E3%82%AF%E3%83%88%E3%83%BC",
    "primary": false
   }
+ ],
+ "h-g-wells--jorge-luis-borges": [
+  {
+   "title": "Edith Nesbit y Jorge Luis Borges",
+   "site": "Estudios Ingleses de la Universidad Complutense",
+   "url": "https://revistas.ucm.es/index.php/EIUC/en/article/download/43275/40995#page=18",
+   "primary": false
+  },
+  {
+   "title": "La metaliteratura en algunos textos de Jorge Luis Borges",
+   "site": "Universidad Nacional Autónoma de México",
+   "url": "https://tesiunamdocumentos.dgb.unam.mx/ptd2016/enero/0739979/0739979.pdf#page=152",
+   "primary": false
+  },
+  {
+   "title": "ホルヘ・ルイス・ボルヘス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AB%E3%83%98%E3%83%BB%E3%83%AB%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%9C%E3%83%AB%E3%83%98%E3%82%B9",
+   "primary": false
+  }
  ]
 };
