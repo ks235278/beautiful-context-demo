@@ -2542,6 +2542,13 @@
       credit: 'レフ・トロツキーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B2_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87_%D0%A2%D1%80%D0%BE%D1%86%D0%BA%D0%B8%D0%B9.jpg',
       summary: 'ロシア帝国領ウクライナ生まれの政治家、革命家。ソ連を追われ、1937年からメキシコに亡命した。'
+    },
+    gCharlesGounod: {
+      title: 'シャルル・グノー', type: '人物', year: '1818', creator: '作曲家（1818–1893）',
+      slug: 'charles-gounod', order: 366, image: 'img/works/charles-gounod.jpg',
+      credit: 'シャルル・グノーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gounod._%D0%93%D1%83%D0%BD%D0%BE_%D0%A8%D0%B0%D1%80%D0%BB%D1%8C_%D0%A4%D1%80%D0%B0%D0%BD%D1%81%D1%83%D0%B0,_%D1%84%D1%80.%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_1880%D0%B5_4513_e1fW.jpg',
+      summary: 'フランスの作曲家。ゲーテ『ファウスト』第1部に基づく同名オペラで知られる。'
     }
   };
 
@@ -14736,6 +14743,34 @@
           '<p><strong>1930年代後半、メキシコに亡命していたレフ・トロツキーを満州へ招く構想が、安彦良和『虹色のトロツキー』の筋を動かす。</strong></p>' +
           '<p>満州国とメキシコは、地図の上では遠い。だが漫画の中では、建国大学の客員教授としてトロツキーを迎える計画が、石原莞爾の対ソ連策として掲げられ、辻少佐が実現に向けた特命を受ける。中央公論新社の紹介文も、その招請構想を物語の軸として記す。</p>' +
           '<p>史実のトロツキーは、トルコ、フランス、ノルウェーを経て1937年にメキシコへ移り、亡命生活を送った。漫画はその海の向こうの現実を満州の政治劇へ引き寄せる。実際に招請があったという記録ではなく、遠隔地の革命家をめぐる構想を物語に組み込んだ接続である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-goethe-faust--charles-gounod',
+      createdAt: '2026-12-22T14:28:48.272Z',
+      updatedAt: '2026-12-22T14:28:48.272Z',
+      a: W.gGoetheFaust,
+      b: W.gCharlesGounod,
+      context: {
+        routeName: '戯曲からオペラ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第1部をオペラ化',
+        score: [3, 3, 5, 4],
+        headline: '知の問いは舞台を降り、\n恋の物語が前へ出る。',
+        slug: 'goethe-faust--charles-gounod',
+        relation: '『ファウスト』 ── 第1部をオペラ化 ── シャルル・グノー',
+        leftStation: 'ゲーテ『ファウスト』',
+        rightStation: 'シャルル・グノー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>グノーのオペラ『ファウスト』は、ゲーテの戯曲第1部をもとに、恋の物語を軸に組み立て直した作品である。</strong></p>' +
+          '<p>台本を書いたジュール・バルビエとミシェル・カレは、カレの戯曲『ファウストとマルグリット』と、ジェラール・ド・ネルヴァルによるゲーテ作品の仏訳を介して素材を舞台へ移した。オペラは1859年3月、パリのテアトル・リリックで初演された。</p>' +
+          '<p>ゲーテの原作が知や人間の欲望を広く問うのに対し、シュトゥットガルト州立歌劇場の解説は、グノー版ではファウストが恋を求める孤独な男として描かれ、ファウストとグレートヒェンの恋に焦点が当たると説明する。原作の人物と悪魔との取り引きは残りながら、舞台ではマルグリットをめぐる感情が前景に置かれた。</p>'
       }
     }
   ];

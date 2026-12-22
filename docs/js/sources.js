@@ -11062,5 +11062,25 @@ window.BC_SOURCES = {
    "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/trotsky/chrono.html",
    "primary": true
   }
+ ],
+ "goethe-faust--charles-gounod": [
+  {
+   "title": "ファウスト (ゲーテ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A6%E3%82%B9%E3%83%88_(%E3%82%B2%E3%83%BC%E3%83%86)",
+   "primary": false
+  },
+  {
+   "title": "Notice de titre musical [Faust. CG 4]",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb139126234",
+   "primary": true
+  },
+  {
+   "title": "Faust, by Charles Gounod",
+   "site": "シュトゥットガルト州立歌劇場",
+   "url": "https://www.staatsoper-stuttgart.de/en/schedule/a-z/faust-gounod/",
+   "primary": true
+  }
  ]
 };
