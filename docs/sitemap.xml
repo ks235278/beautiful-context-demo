@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/non--risa-wataya/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/der-zauberberg--sigmund-freud/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--ota-dokan/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/interstellar--hans-zimmer/</loc><lastmod>2026-12-22</lastmod></url>
@@ -93,7 +94,7 @@
   <url><loc>https://beautifulcontext.com/c/phantom-of-the-opera-musical--gaston-leroux/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/louis-philippe--victoria/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/victor-hugo--louis-philippe/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/non--sakana-kun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/non--sakana-kun/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vincent-van-gogh--absinthe/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--john-lasseter/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/interstellar--andrei-tarkovsky/</loc><lastmod>2026-12-22</lastmod></url>
@@ -135,7 +136,7 @@
   <url><loc>https://beautifulcontext.com/c/rock-and-roll-hall-of-fame--nat-king-cole/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/michael-jackson--elizabeth-taylor/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/breaking-bad--bryan-cranston/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--non/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--non/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--encyclopedia-titanica/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/apocalypse-now--f-5/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tengoku-book--katsura-morimura/</loc><lastmod>2026-12-21</lastmod></url>
@@ -440,6 +441,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/non/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/risa-wataya/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/der-zauberberg/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sigmund-freud/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-22</lastmod></url>
@@ -588,7 +591,6 @@
   <url><loc>https://beautifulcontext.com/w/louis-philippe/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/victoria/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/victor-hugo/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/non/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakana-kun/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/absinthe/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/andrei-tarkovsky/</loc><lastmod>2026-12-20</lastmod></url>
@@ -805,10 +807,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-22</lastmod></url>

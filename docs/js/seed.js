@@ -2514,6 +2514,13 @@
       credit: '作者 Max Halberstadt／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg',
       summary: 'オーストリアの精神科医、精神分析学の創始者。無意識や夢の研究を通じ、精神医学や人文科学に影響を与えた。'
+    },
+    gRisaWataya: {
+      title: '綿矢りさ', type: '人物', year: '1984', creator: '小説家（1984–）',
+      slug: 'risa-wataya', order: 362, image: 'img/works/risa-wataya.jpg',
+      credit: '作者 Japanese Ministry of Foreign Affairs, Embassy of Japan in Po／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Risa_Wataya_(%E7%B6%BF%E7%9F%A2%E3%82%8A%E3%81%95)_at_Embassy_of_Japan_in_Poland_in_2013.jpg',
+      summary: '京都府出身の小説家。2001年に『インストール』でデビューし、『蹴りたい背中』で芥川賞を受賞した。'
     }
   };
 
@@ -14596,6 +14603,34 @@
           '<p><strong>『魔の山』の精神科医クロコフスキーには、ジークムント・フロイトの考えが刻まれている。1924年の小説は、精神分析が広がる時代の心の不合理な力を、療養所の診察室へ持ち込んだ。</strong></p>' +
           '<p>2022年、英国精神医学雑誌に載った論考は、クロコフスキーをフロイトらの思想を体現する人物と読む。彼は症状を愛の力の隠れた現れとみなし、無意識に光を当てようとする。マンは当時の先端的な精神医学を小説に取り込みながら、その医師を神秘主義へ傾く姿として描き、距離も置いた。</p>' +
           '<p>このつながりは、作中人物を通じて現実の思想家が小説へ入る「一つ先」の関係である。フロイト本人とマンの交流は後年に始まるが、クロコフスキーの診療には、無意識を探る精神分析の時代が先に映っていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-non--risa-wataya',
+      createdAt: '2026-12-22T12:50:18.865Z',
+      updatedAt: '2026-12-22T12:50:18.865Z',
+      a: W.gNon,
+      b: W.gRisaWataya,
+      context: {
+        routeName: '原作と主演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『私をくいとめて』',
+        score: [3, 4, 4, 3],
+        headline: '小説から映画へ\n原作と主演が交わる',
+        slug: 'non--risa-wataya',
+        relation: 'のん ── 映画『私をくいとめて』 ── 綿矢りさ',
+        leftStation: 'のん',
+        rightStation: '綿矢りさ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>綿矢りさの小説『私をくいとめて』は、のんが主演する同名映画になった。</strong></p>' +
+          '<p>映画公式サイトは、綿矢りさを原作、のんを出演者として記し、監督・脚本を大九明子が務めたと紹介している。映画は2020年12月18日公開で、原作の作者と主演俳優が一本の作品を通じてつながる。</p>' +
+          '<p>作品の中心にいるのは、脳内の相談役「A」と暮らす31歳の黒田みつ子だ。のんは、ひとりの生活を楽しみながら年下の営業マンに恋をするみつ子を演じた。小説の内面の声を、映画では俳優の身体と声が担う形になった。</p>'
       }
     }
   ];

@@ -10964,5 +10964,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A0%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%83%AD%E3%82%A4%E3%83%88",
    "primary": false
   }
+ ],
+ "non--risa-wataya": [
+  {
+   "title": "綿矢りさ原作の小説「私をくいとめて」が、のん主演で実写映画化されることが決定しました！",
+   "site": "のん 公式サイト",
+   "url": "https://nondesu.jp/9325/",
+   "primary": true
+  },
+  {
+   "title": "映画『私をくいとめて』",
+   "site": "映画公式サイト",
+   "url": "https://kuitomete.jp/",
+   "primary": true
+  },
+  {
+   "title": "JFDB - 私をくいとめて",
+   "site": "Japan Film Database（ユニジャパン）",
+   "url": "https://jfdb.jp/title/9253",
+   "primary": false
+  }
  ]
 };
