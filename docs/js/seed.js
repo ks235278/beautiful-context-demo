@@ -2631,6 +2631,13 @@
       credit: '作者 KAMO CHOMEI／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hojyoki_codex_Daifukukohji.jpg',
       summary: '鴨長明が鎌倉時代に記した随筆。災厄の記録と、日野の草庵での暮らしを通じて世の無常を描く。'
+    },
+    gKeithEmerson: {
+      title: 'キース・エマーソン', type: '人物', year: '1944', creator: '音楽家、キーボード奏者、作曲家（1944–2016）',
+      slug: 'keith-emerson', order: 379, image: 'img/works/keith-emerson.jpg',
+      credit: '作者 Mari Kawaguchi／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Keith_Emerson_standing_desert_mari_kawaguchi_(cropped).jpg',
+      summary: 'イギリスのキーボード奏者、作曲家。エマーソン、レイク＆パーマーなどで活動した。'
     }
   };
 
@@ -15217,6 +15224,34 @@
           '<p><strong>1891年、東京帝国大学英文科の学生だった夏目漱石は、師ジェームズ・メイン・ディクソンの依頼で『方丈記』を部分的に英訳した。</strong></p>' +
           '<p>『方丈記』は鴨長明が鎌倉時代に記した随筆で、末尾の記述から1212年に書かれたとされる。漱石が訳したのは、作家として名を得る前、大学二年の時期にあたる。</p>' +
           '<p>この翻訳は、教室の課題だけにとどまらなかった。ディクソンは漱石の訳をもとに手を加え、1893年に英語論文「A Description of My Hut」として発表し、冒頭で夏目金之助の原稿と助力への謝意を記した。古典の小さな草庵の記録は、師弟の仕事を通じて英語圏へ渡りはじめた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isao-tomita--keith-emerson',
+      createdAt: '2026-12-22T20:47:50.233Z',
+      updatedAt: '2026-12-22T20:47:50.233Z',
+      a: W.gIsaoTomita,
+      b: W.gKeithEmerson,
+      context: {
+        routeName: '税関の一枚',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'キースの演奏写真',
+        score: [5, 4, 4, 4],
+        headline: '音楽を証明したのは、\n鍵盤奏者の一枚。',
+        slug: 'isao-tomita--keith-emerson',
+        relation: '冨田勲 ── キースの演奏写真 ── キース・エマーソン',
+        leftStation: '冨田勲',
+        rightStation: 'キース',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>冨田勲のシンセサイザーを税関から出したのは、キース・エマーソンが演奏する写真だった。</strong></p>' +
+          '<p>1972年、冨田はモーグ・シンセサイザーを購入した。鍵盤のない機材を税関で楽器と認めてもらえず、演奏写真を取り寄せることになった。慶應義塾の対談で冨田は、エマーソンの写真を見せて通関したと振り返っている。</p>' +
+          '<p>この一枚は、ロックの舞台でシンセを弾くキースの姿を、日本の税関にとっての「楽器の証拠」に変えた。音楽家同士の共演ではない。それでも、異なる場所で新しい電子音を切り開いた二人の活動が、輸入機材をめぐる実務の場で交差した記録である。</p>'
       }
     }
   ];

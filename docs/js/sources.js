@@ -11360,5 +11360,25 @@ window.BC_SOURCES = {
    "url": "https://www.todaishimbun.org/hojokikohenn_20230821/",
    "primary": false
   }
+ ],
+ "isao-tomita--keith-emerson": [
+  {
+   "title": "音楽家になるなら慶應へ行こう",
+   "site": "慶應義塾（三田評論）",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/3-person-chat/201512-1/",
+   "primary": true
+  },
+  {
+   "title": "Who was Isao Tomita?",
+   "site": "Ars Electronica Blog",
+   "url": "https://ars.electronica.art/aeblog/en/2021/03/09/who-was-isao-tomita/",
+   "primary": false
+  },
+  {
+   "title": "interview with Isao Tomita - 音に色を塗る",
+   "site": "ele-king",
+   "url": "https://ele-king.net/features/interview/001816/index-2.php",
+   "primary": false
+  }
  ]
 };
