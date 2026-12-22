@@ -10984,5 +10984,31 @@ window.BC_SOURCES = {
    "url": "https://jfdb.jp/title/9253",
    "primary": false
   }
+ ],
+ "jonathan-demme--roger-corman": [
+  {
+   "title": "Caged Heat",
+   "site": "Turner Classic Movies",
+   "url": "https://www.tcm.com/articles/535329/caged-heat",
+   "primary": false
+  },
+  {
+   "title": "Jonathan DEMME",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/p/jonathan-demme/",
+   "primary": true
+  },
+  {
+   "title": "Roger Corman",
+   "site": "Academy of Motion Picture Arts and Sciences",
+   "url": "https://www.oscars.org/governors-awards/roger-corman",
+   "primary": true
+  },
+  {
+   "title": "ジョナサン・デミ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%BB%E3%83%87%E3%83%9F",
+   "primary": false
+  }
  ]
 };

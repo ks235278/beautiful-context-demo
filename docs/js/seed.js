@@ -2521,6 +2521,13 @@
       credit: '作者 Japanese Ministry of Foreign Affairs, Embassy of Japan in Po／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Risa_Wataya_(%E7%B6%BF%E7%9F%A2%E3%82%8A%E3%81%95)_at_Embassy_of_Japan_in_Poland_in_2013.jpg',
       summary: '京都府出身の小説家。2001年に『インストール』でデビューし、『蹴りたい背中』で芥川賞を受賞した。'
+    },
+    gRogerCorman: {
+      title: 'ロジャー・コーマン', type: '人物', year: '1926', creator: '映画監督・プロデューサー（1926–2024）',
+      slug: 'roger-corman', order: 363, image: 'img/works/roger-corman.jpg',
+      credit: '作者 Angela George／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RogerCormanHWOFOct2012.jpg',
+      summary: 'アメリカの映画監督、プロデューサー。低予算映画を数多く手がけ、若い映画人に機会を与えた。'
     }
   };
 
@@ -14631,6 +14638,34 @@
           '<p><strong>綿矢りさの小説『私をくいとめて』は、のんが主演する同名映画になった。</strong></p>' +
           '<p>映画公式サイトは、綿矢りさを原作、のんを出演者として記し、監督・脚本を大九明子が務めたと紹介している。映画は2020年12月18日公開で、原作の作者と主演俳優が一本の作品を通じてつながる。</p>' +
           '<p>作品の中心にいるのは、脳内の相談役「A」と暮らす31歳の黒田みつ子だ。のんは、ひとりの生活を楽しみながら年下の営業マンに恋をするみつ子を演じた。小説の内面の声を、映画では俳優の身体と声が担う形になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jonathan-demme--roger-corman',
+      createdAt: '2026-12-22T13:14:06.891Z',
+      updatedAt: '2026-12-22T13:14:06.891Z',
+      a: W.demme,
+      b: W.gRogerCorman,
+      context: {
+        routeName: '監督への扉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『Caged Heat』',
+        score: [3, 4, 5, 4],
+        headline: '2月22日の誕生日から\nコーマンの現場へ',
+        slug: 'jonathan-demme--roger-corman',
+        relation: 'ジョナサン・デミ ── 『Caged Heat』 ── ロジャー・コーマン',
+        leftStation: 'ジョナサン・デミ',
+        rightStation: 'ロジャー・コーマン',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>2月22日生まれのジョナサン・デミは、ロジャー・コーマンの会社で宣伝を担当したのち、1974年に監督デビュー作『Caged Heat』を撮った。</strong></p>' +
+          '<p>デミがコーマンと出会ったきっかけは、コーマン監督作『Von Richthofen and Brown』（1971）の宣伝だった。コーマンはデミに脚本執筆の機会を与え、バイカー映画『Angels Hard as They Come』（1971）で共同執筆へと進ませた。</p>' +
+          '<p>次にデミが望んだのは監督の機会だった。コーマンは女性刑務所映画を書くよう求め、その企画が『Caged Heat』になった。コーマンの会社ニュー・ワールド・ピクチャーズが製作したこの一本は、雇用主と新人監督の関係を、デミ自身の初監督作という形に刻んでいる。</p>'
       }
     }
   ];
