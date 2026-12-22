@@ -11162,5 +11162,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B0%E3%82%B9%E3%82%BF%E3%83%95%E3%83%BB%E3%83%A6%E3%83%B3%E3%82%B0",
    "primary": false
   }
+ ],
+ "marcel-proust--jean-cocteau": [
+  {
+   "title": "Proust, Marcel to Cocteau, Jean",
+   "site": "Rare Book & Manuscript Library, University of Illinois at Urbana-Champaign",
+   "url": "https://archon.library.illinois.edu/rbml/index.php?id=1445&p=digitallibrary%2Fdigitalcontent",
+   "primary": true
+  },
+  {
+   "title": "Jean COCTEAU",
+   "site": "Académie française",
+   "url": "https://www.academie-francaise.fr/les-immortels/jean-cocteau",
+   "primary": true
+  },
+  {
+   "title": "マルセル・プルースト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%BB%E3%83%AB%E3%83%BB%E3%83%97%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "ジャン・コクトー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%BB%E3%82%B3%E3%82%AF%E3%83%88%E3%83%BC",
+   "primary": false
+  }
  ]
 };
