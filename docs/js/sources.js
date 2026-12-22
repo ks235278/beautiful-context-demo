@@ -11406,5 +11406,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%89%E6%88%A6%E8%A8%98_(%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "kong-skull-island-2017--game-boy": [
+  {
+   "title": "『キングコング：髑髏島の巨神』監督来日イベント「モンスターの登場を待たせる映画は好きじゃない」王道怪獣映画宣言！",
+   "site": "THE RIVER",
+   "url": "https://theriver.jp/kong-footage-event/",
+   "primary": true
+  },
+  {
+   "title": "A timeline of Game Boy's record-breaking history as iconic console celebrates 30 years",
+   "site": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/news/2019/4/a-timeline-of-game-boys-record-breaking-history-as-iconic-console-celebrates-30-565921",
+   "primary": false
+  },
+  {
+   "title": "Kong: Skull Island",
+   "site": "Legendary",
+   "url": "https://www.legendary.com/film/kong-skull-island/",
+   "primary": true
+  }
  ]
 };

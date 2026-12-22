@@ -2643,6 +2643,13 @@
       title: '『ゲド戦記』', type: '映画', year: '2006', creator: '宮崎吾朗',
       slug: 'gedo-senki-2006', order: 380, image: '',
       summary: 'スタジオジブリ制作の長編アニメーション映画。ル＝グウィンの小説を原作とし、宮崎駿の『シュナの旅』を原案に加えている。'
+    },
+    gGameBoy: {
+      title: 'ゲームボーイ', type: 'ゲーム機', year: '1989', creator: '任天堂',
+      slug: 'game-boy', order: 381, image: 'img/works/game-boy.jpg',
+      credit: '作者 Transfrom JPEG version and remove white background. Original／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png',
+      summary: '任天堂が発売した携帯型ゲーム機。1989年に日本で発売された。'
     }
   };
 
@@ -15285,6 +15292,34 @@
           '<p><strong>宮崎駿は『ゲド戦記』の映画化を望み、実現した映画では原案を担い、監督の吾朗に絵の発想も渡した。</strong></p>' +
           '<p>スタジオジブリの作品情報では、2006年公開の映画『ゲド戦記』は宮崎吾朗が監督し、宮崎駿が原案に名を連ねる。鈴木敏夫プロデューサーの回想によれば、駿と鈴木は以前から映画化を考えていたが、ル＝グウィン側の許諾が得られず、いったん断念していた。</p>' +
           '<p>原作者側から映画化の提案が届いた時、駿は『ハウルの動く城』を制作中だった。鈴木のインタビューでは、吾朗を監督に据える判断に駿は反対した一方、竜と少年の絵の構図には助言したと語られている。吾朗自身も監督日誌で、イメージボードを描くと自然に父の絵柄に似たと記した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kong-skull-island-2017--game-boy',
+      createdAt: '2026-12-22T21:38:04.231Z',
+      updatedAt: '2026-12-22T21:38:04.231Z',
+      a: W.gKongSkullIsland2017,
+      b: W.gGameBoy,
+      context: {
+        routeName: '名前の引用',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'グンペイ・イカリ',
+        score: [4, 3, 4, 3],
+        headline: '髑髏島に残る名は、\n携帯機の開発者から。',
+        slug: 'kong-skull-island-2017--game-boy',
+        relation: '『キングコング:髑髏島の巨神』 ── グンペイ・イカリ ── ゲームボーイ',
+        leftStation: '髑髏島の巨神',
+        rightStation: 'ゲームボーイ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>ゲームボーイ開発者の横井軍平の名は、映画『キングコング:髑髏島の巨神』に登場する日本兵「グンペイ・イカリ」に刻まれている。</strong></p>' +
+          '<p>映画ナタリーの来日イベント記事で、監督のジョーダン・ヴォート＝ロバーツは、役名の「グンペイ」は横井軍平から取ったと語った。さらに「イカリ・グンペイ」という名はゲームボーイのクリエイターと『新世紀エヴァンゲリオン』に着想を得たという。</p>' +
+          '<p>ゲームボーイは1989年に発売された任天堂の携帯型ゲーム機である。2017年公開の映画が、戦時中の兵士にその開発者の名を託したことで、携帯機の歴史が髑髏島の人物名に結びついた。</p>'
       }
     }
   ];
