@@ -10804,5 +10804,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E4%BB%81",
    "primary": false
   }
+ ],
+ "kremlin--catherine-ii": [
+  {
+   "title": "Assumption Cathedral",
+   "site": "モスクワ・クレムリン博物館",
+   "url": "https://kreml.ru/en/museums/uspenskii-sobor/o-muzee-4",
+   "primary": true
+  },
+  {
+   "title": "Коронационный чин: детали церемонии",
+   "site": "モスクワ・クレムリン博物館",
+   "url": "https://kreml.ru/storage/mediafiles/files/researches/26043/naykabiblmatisst10sbor26.pdf",
+   "primary": true
+  },
+  {
+   "title": "Catherine the Great",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+   "primary": false
+  }
  ]
 };

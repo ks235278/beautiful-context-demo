@@ -2465,6 +2465,13 @@
       credit: '作者 Presidencia de Guatemala／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Naruhito_20250611_(54582524056,_cropped).jpg',
       summary: '日本の第126代天皇。オックスフォード留学中に18世紀のテムズ川水運史を研究した。'
+    },
+    gCatherineIi: {
+      title: 'エカチェリーナ2世', type: '人物', year: '1729', creator: 'ロシア皇帝（1729–1796）',
+      slug: 'catherine-ii', order: 355, image: 'img/works/catherine-ii.jpg',
+      credit: '作者 After Alexander Roslin／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg',
+      summary: 'ロシア帝国の女帝。1762年から1796年まで在位し、エカチェリーナ大帝とも呼ばれる。'
     }
   };
 
@@ -14323,6 +14330,34 @@
           '<p><strong>徳仁はオックスフォード留学中、18世紀のテムズ川で船がどう行き交い、何を運んだかを研究した。</strong></p>' +
           '<p>川沿いの町を歩くと、橋や水門が流れを人の暮らしへつなぎ直してきたことに気づく。徳仁が調べたのは、まさにその水路の使われ方だった。1983年からオックスフォード大学で学び、上流テムズの航行と交通をテーマにした論文をまとめたと、学んだマートン・カレッジが記している。</p>' +
           '<p>2006年の世界水フォーラム講演では、18世紀のテムズ水路と運河が産業革命やロンドンの拡大に寄与したこと、水門や運ばれた品物、船の往来を調べたと本人が振り返った。話は日本へ戻り、江戸の水運へ続く。川の研究は、土地の成り立ちと物流の記録を読む仕事でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kremlin--catherine-ii',
+      createdAt: '2026-12-22T02:05:51.436Z',
+      updatedAt: '2026-12-22T02:05:51.436Z',
+      a: W.gKremlin,
+      b: W.gCatherineIi,
+      context: {
+        routeName: '戴冠の舞台',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウスペンスキー大聖堂での戴冠',
+        score: [3, 4, 4, 5],
+        headline: 'モスクワの聖堂で\n女帝の冠を戴く',
+        slug: 'kremlin--catherine-ii',
+        relation: 'クレムリン ── ウスペンスキー大聖堂での戴冠 ── エカチェリーナ2世',
+        leftStation: 'クレムリン',
+        rightStation: 'エカチェリーナ2世',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>1762年、エカチェリーナ2世はモスクワのクレムリン内にあるウスペンスキー大聖堂で戴冠した。</strong></p>' +
+          '<p>彼女が皇帝の地位を得たのは、夫ピョートル3世の退位後である。戴冠式は1762年9月、当時のロシア暦で22日に行われた。即位の宣言だけでなく、古くから君主の戴冠が営まれてきた大聖堂で儀礼を行うことが、新たな統治者の地位を公に示した。</p>' +
+          '<p>モスクワ・クレムリン博物館によれば、ウスペンスキー大聖堂はロシアの大公やツァーリ、皇帝の戴冠の場だった。博物館所蔵資料の論考には、エカチェリーナ2世の戴冠時の聖油塗布を描いた版画も紹介されている。城壁と宮殿だけでなく、その内側の聖堂が王権を承認する儀礼の舞台となったのである。</p>'
       }
     }
   ];
