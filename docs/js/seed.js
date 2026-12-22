@@ -2657,6 +2657,13 @@
       credit: '作者 Tony Barnard, Los Angeles Times／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Lennon,_1974_(restored_cropped).jpg',
       summary: 'ビートルズのメンバーとして知られるイングランドのミュージシャン。ソロでも政治や平和をめぐる曲を発表した。'
+    },
+    gDaigakuHoriguchi: {
+      title: '堀口大學', type: '人物', year: '1892', creator: '詩人・歌人・フランス文学者（1892–1981）',
+      slug: 'daigaku-horiguchi', order: 383, image: 'img/works/daigaku-horiguchi.jpg',
+      credit: '堀口大學の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Horiguchi_Daigaku_01.jpg',
+      summary: 'フランス文学の翻訳紹介で知られる詩人。コクトーの作品を日本に紹介し、その来日時には東京を案内した。'
     }
   };
 
@@ -15355,6 +15362,34 @@
           '<p><strong>ビートルズの「レボリューション」で、ジョン・レノンは毛主席の写真を掲げる人に触れ、革命の方法を問いかけた。</strong></p>' +
           '<p>1968年に発表されたこの曲は、世界を変えたいという願いを受け止めながら、暴力を伴う革命への距離も歌う。毛沢東はここで、革命をめぐる議論の中に置かれた肖像として現れる。</p>' +
           '<p>その後、レノンは政治的な歌をさらに前へ押し出した。1972年の『サムタイム・イン・ニューヨーク・シティ』は、北アイルランドや刑務所での暴動など時事を扱い、新聞のような装丁を持つ作品となった。音楽が政治を説明しきるのではなく、ざらついたギターと短い言葉で、同じ問いを街へ運んだのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-cocteau--daigaku-horiguchi',
+      createdAt: '2026-12-22T22:28:46.162Z',
+      updatedAt: '2026-12-22T22:28:46.162Z',
+      a: W.gJeanCocteau,
+      b: W.gDaigakuHoriguchi,
+      context: {
+        routeName: '翻訳者の来日案内',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1936年の東京滞在',
+        score: [4, 4, 5, 4],
+        headline: '訳者が東京を案内\n詩人が日本を歩く',
+        slug: 'jean-cocteau--daigaku-horiguchi',
+        relation: 'ジャン・コクトー ── 1936年の東京滞在 ── 堀口大學',
+        leftStation: 'コクトー',
+        rightStation: '堀口大學',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1936年5月、世界一周旅行で東京に来たジャン・コクトーを、訳者の堀口大學が5日間案内した。</strong></p>' +
+          '<p>二人の接点は来日の夜だけではない。堀口は大正期にコクトーの詩を日本へ紹介し、1936年の東京では藤田嗣治とともに通訳を務めた。歌舞伎や相撲の見物に同行し、コクトーが訪れた展覧会の様子も文章に残している。</p>' +
+          '<p>海の向こうの詩人を日本語に移した翻訳者が、来日した本人を東京の文化へ導く。翻訳によって先に生まれていた関係が、1936年の東京で対面の案内へと続いた。新潮社の『コクトー詩集』にも、コクトー著・堀口訳と記され、両者の仕事のつながりが現在の書誌に残る。</p>'
       }
     }
   ];

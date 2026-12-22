@@ -11446,5 +11446,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
    "primary": false
   }
+ ],
+ "jean-cocteau--daigaku-horiguchi": [
+  {
+   "title": "〖学芸ノートB版〗2025-8 堀口大學直筆原稿《コクトオ口伝》",
+   "site": "新潟県立万代島美術館",
+   "url": "https://banbi.pref.niigata.lg.jp/topics/noteb-2025_8/",
+   "primary": true
+  },
+  {
+   "title": "コクトー詩集",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/217801",
+   "primary": true
+  },
+  {
+   "title": "Cocteau, Horiguchi, Fujita and Mishima",
+   "site": "CiNii Research",
+   "url": "https://cir.nii.ac.jp/crid/1390013972160699008",
+   "primary": false
+  },
+  {
+   "title": "堀口大學",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%8F%A3%E5%A4%A7%E5%AD%B8",
+   "primary": false
+  }
  ]
 };
