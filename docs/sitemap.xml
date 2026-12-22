@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/sigmund-freud--carl-gustav-jung/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/guinness-world-records--yoshida-saori/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--keio-university-hospital/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--inoue-shinichiro/</loc><lastmod>2026-12-22</lastmod></url>
@@ -10,7 +11,7 @@
   <url><loc>https://beautifulcontext.com/c/rite-of-spring--coco-chanel/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jonathan-demme--roger-corman/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/non--risa-wataya/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/der-zauberberg--sigmund-freud/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/der-zauberberg--sigmund-freud/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--ota-dokan/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/interstellar--hans-zimmer/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/eiji-tsuburaya--godzilla-raids-again/</loc><lastmod>2026-12-22</lastmod></url>
@@ -448,6 +449,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/sigmund-freud/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/carl-gustav-jung/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/guinness-world-records/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yoshida-saori/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujiko-f-fujio/</loc><lastmod>2026-12-23</lastmod></url>
@@ -465,7 +468,6 @@
   <url><loc>https://beautifulcontext.com/w/non/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/risa-wataya/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/der-zauberberg/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/sigmund-freud/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ota-dokan/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/interstellar/</loc><lastmod>2026-12-22</lastmod></url>
@@ -819,8 +821,8 @@
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-22</lastmod></url>

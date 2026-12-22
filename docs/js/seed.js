@@ -2570,6 +2570,13 @@
       credit: '作者 Marcello Farina／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Saori_Yoshida_(cropped).jpg',
       summary: '日本の女子レスリング選手。五輪3連覇と世界選手権13連覇を含む世界大会16連覇を記録した。'
+    },
+    gCarlGustavJung: {
+      title: 'カール・グスタフ・ユング', type: '人物', year: '1875', creator: 'スイスの精神科医・心理学者（1875–1961）',
+      slug: 'carl-gustav-jung', order: 370, image: 'img/works/carl-gustav-jung.jpg',
+      credit: 'カール・グスタフ・ユングの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:CGJung.jpg',
+      summary: 'スイスの精神科医・心理学者。精神分析に関わったのち、分析心理学を展開した。'
     }
   };
 
@@ -14876,6 +14883,34 @@
           '<p><strong>吉田沙保里の五輪・世界選手権を通じた13大会連続世界一は、本人の申請を待たず、ギネス側の働き掛けで認定された。</strong></p>' +
           '<p>2002年の世界選手権初優勝から、アテネ、北京、ロンドンの五輪3連覇を挟み、2012年9月の世界選手権で10連覇。計13大会連続の世界一となり、男子のアレクサンドル・カレリンが持っていた12大会連続の記録を更新した。</p>' +
           '<p>同年10月、名古屋のイベントで吉田は認定証を受け取った。記録は達成者からの申請が原則とされるなか、今回はギネス側から働き掛けたと報じられている。世界記録を並べる書籍の名は、このとき記録を探し出し、認定する組織の名としても彼女の競技史に刻まれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sigmund-freud--carl-gustav-jung',
+      createdAt: '2026-12-22T16:09:26.340Z',
+      updatedAt: '2026-12-22T16:09:26.340Z',
+      a: W.gSigmundFreud,
+      b: W.gCarlGustavJung,
+      context: {
+        routeName: '夢判断と対話',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1907年ウィーンでの初対面',
+        score: [4, 5, 4, 5],
+        headline: '夢の本をめぐり\n始まった長い対話',
+        slug: 'sigmund-freud--carl-gustav-jung',
+        relation: 'ジークムント・フロイト ── 1907年ウィーンでの初対面 ── カール・グスタフ・ユング',
+        leftStation: 'フロイト',
+        rightStation: 'ユング',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1907年3月3日、ウィーンで初めて会ったフロイトとユングは、フロイトの書斎で十三時間にわたり心理学を語り合った。</strong></p>' +
+          '<p>二人の接点は、その場かぎりではなかった。米国議会図書館の展示資料によれば、ユングはフロイトの著作や書簡を交わした後に訪問し、1907年から1912年まで親しい協力者として精神分析運動に加わった。</p>' +
+          '<p>1909年には、米マサチューセッツ州ウースターのクラーク大学創立記念会議に二人そろって招かれた。フロイトが精神分析について五回講演し、ユングは児童心理学について三回講演した記録は、二人の協力が国際的な舞台へ広がったことを示す。</p>'
       }
     }
   ];

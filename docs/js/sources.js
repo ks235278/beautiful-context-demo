@@ -11142,5 +11142,25 @@ window.BC_SOURCES = {
    "url": "https://www.guinnessworldrecords.com/news/icons/saori-yoshida-the-greatest-female-wrestler-of-all-time",
    "primary": true
   }
+ ],
+ "sigmund-freud--carl-gustav-jung": [
+  {
+   "title": "Before the Red Book",
+   "site": "米国議会図書館",
+   "url": "https://www.loc.gov/exhibits/red-book-of-carl-jung/before-the-red-book.html",
+   "primary": true
+  },
+  {
+   "title": "ジークムント・フロイト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A0%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%83%AD%E3%82%A4%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "カール・グスタフ・ユング",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B0%E3%82%B9%E3%82%BF%E3%83%95%E3%83%BB%E3%83%A6%E3%83%B3%E3%82%B0",
+   "primary": false
+  }
  ]
 };
