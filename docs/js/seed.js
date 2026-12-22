@@ -2624,6 +2624,13 @@
       credit: '作者 Noukei314／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kihei_Maekawa_2024-10-20(2)_(cropped).jpg',
       summary: '文部省（現・文部科学省）に入り、文部科学事務次官などを務めた元官僚。退職後は教育行政について発信している。'
+    },
+    gHojoki: {
+      title: '『方丈記』', type: '書籍', year: '1212', creator: '鴨長明',
+      slug: 'hojoki', order: 378, image: 'img/works/hojoki.jpg',
+      credit: '作者 KAMO CHOMEI／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hojyoki_codex_Daifukukohji.jpg',
+      summary: '鴨長明が鎌倉時代に記した随筆。災厄の記録と、日野の草庵での暮らしを通じて世の無常を描く。'
     }
   };
 
@@ -15182,6 +15189,34 @@
           '<p><strong>前川喜平は文部科学省で役職を重ね、2016年6月から2017年1月まで事務次官を務めた。</strong></p>' +
           '<p>文部省に入省した前川は、初等中等教育局教職員課長、大臣官房総括審議官、官房長、初等中等教育局長、文部科学審議官を経て、同省の事務方トップに就いた。役職の並びは、教育行政の現場から省全体の調整へと移った歩みでもある。</p>' +
           '<p>2017年1月、文科省の再就職あっせん問題をめぐる調査が公表され、前川は同月20日付で依願退職した。省の歴代次官一覧では、その在任期間の終わりが後任の就任日と重なる。肩書の記録をたどると、個人の経歴と省の組織史が同じ日付の上に並ぶ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-natsume-soseki--hojoki',
+      createdAt: '2026-12-22T20:22:12.609Z',
+      updatedAt: '2026-12-22T20:22:12.609Z',
+      a: W.soseki,
+      b: W.gHojoki,
+      context: {
+        routeName: '英訳の出発点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1891年の部分英訳',
+        score: [4, 4, 5, 3],
+        headline: '古典を英語へ運ぶ\n学生時代の漱石',
+        slug: 'natsume-soseki--hojoki',
+        relation: '夏目漱石 ── 1891年の部分英訳 ── 方丈記',
+        leftStation: '夏目漱石',
+        rightStation: '方丈記',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>1891年、東京帝国大学英文科の学生だった夏目漱石は、師ジェームズ・メイン・ディクソンの依頼で『方丈記』を部分的に英訳した。</strong></p>' +
+          '<p>『方丈記』は鴨長明が鎌倉時代に記した随筆で、末尾の記述から1212年に書かれたとされる。漱石が訳したのは、作家として名を得る前、大学二年の時期にあたる。</p>' +
+          '<p>この翻訳は、教室の課題だけにとどまらなかった。ディクソンは漱石の訳をもとに手を加え、1893年に英語論文「A Description of My Hut」として発表し、冒頭で夏目金之助の原稿と助力への謝意を記した。古典の小さな草庵の記録は、師弟の仕事を通じて英語圏へ渡りはじめた。</p>'
       }
     }
   ];

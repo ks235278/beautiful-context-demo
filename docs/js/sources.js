@@ -11334,5 +11334,31 @@ window.BC_SOURCES = {
    "url": "https://forbesjapan.com/articles/detail/40583/page2",
    "primary": false
   }
+ ],
+ "natsume-soseki--hojoki": [
+  {
+   "title": "夏目漱石",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3",
+   "primary": false
+  },
+  {
+   "title": "方丈記",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E4%B8%88%E8%A8%98",
+   "primary": false
+  },
+  {
+   "title": "James Main Dixon’s Stay in Japan From 1880 to 1892",
+   "site": "Shinshu University Repository",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/2000825/files/vol.16_2-4.pdf#page=3",
+   "primary": true
+  },
+  {
+   "title": "〖後編〗「最古の災害文学」「最古の論文」読み継がれる『方丈記』の魅力に迫る",
+   "site": "東大新聞オンライン",
+   "url": "https://www.todaishimbun.org/hojokikohenn_20230821/",
+   "primary": false
+  }
  ]
 };
