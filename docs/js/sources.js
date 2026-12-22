@@ -11082,5 +11082,25 @@ window.BC_SOURCES = {
    "url": "https://www.staatsoper-stuttgart.de/en/schedule/a-z/faust-gounod/",
    "primary": true
   }
+ ],
+ "the-wind-rises--inoue-shinichiro": [
+  {
+   "title": "『風立ちぬ』試写会の反応",
+   "site": "ジブリのせかい",
+   "url": "https://ghibli.jpn.org/kazetachinu-8/",
+   "primary": false
+  },
+  {
+   "title": "風立ちぬ (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%AB%8B%E3%81%A1%E3%81%AC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "井上 伸一郎",
+   "site": "コンテンツ産業史アーカイブ研究センター（ZEN大学）",
+   "url": "https://zen.ac.jp/harc/archives/modern_history/oral_history/interviewers/inue",
+   "primary": true
+  }
  ]
 };

@@ -2549,6 +2549,13 @@
       credit: 'シャルル・グノーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gounod._%D0%93%D1%83%D0%BD%D0%BE_%D0%A8%D0%B0%D1%80%D0%BB%D1%8C_%D0%A4%D1%80%D0%B0%D0%BD%D1%81%D1%83%D0%B0,_%D1%84%D1%80.%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_1880%D0%B5_4513_e1fW.jpg',
       summary: 'フランスの作曲家。ゲーテ『ファウスト』第1部に基づく同名オペラで知られる。'
+    },
+    gInoueShinichiro: {
+      title: '井上伸一郎', type: '人物', year: '1959', creator: '編集者・実業家（1959–）',
+      slug: 'inoue-shinichiro', order: 367, image: 'img/works/inoue-shinichiro.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Inoue_Shinichiro_from_%22Japanese_Animation_The_Evolution_of_Japanese_Animation_VFX%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013730801).jpg',
+      summary: '雑誌・書籍の編集者、アニメ・実写映画のプロデューサーを歴任した実業家。『月刊ニュータイプ』の創刊にも副編集長として参加した。'
     }
   };
 
@@ -14771,6 +14778,34 @@
           '<p><strong>グノーのオペラ『ファウスト』は、ゲーテの戯曲第1部をもとに、恋の物語を軸に組み立て直した作品である。</strong></p>' +
           '<p>台本を書いたジュール・バルビエとミシェル・カレは、カレの戯曲『ファウストとマルグリット』と、ジェラール・ド・ネルヴァルによるゲーテ作品の仏訳を介して素材を舞台へ移した。オペラは1859年3月、パリのテアトル・リリックで初演された。</p>' +
           '<p>ゲーテの原作が知や人間の欲望を広く問うのに対し、シュトゥットガルト州立歌劇場の解説は、グノー版ではファウストが恋を求める孤独な男として描かれ、ファウストとグレートヒェンの恋に焦点が当たると説明する。原作の人物と悪魔との取り引きは残りながら、舞台ではマルグリットをめぐる感情が前景に置かれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-wind-rises--inoue-shinichiro',
+      createdAt: '2026-12-22T14:53:47.711Z',
+      updatedAt: '2026-12-22T14:53:47.711Z',
+      a: W.xKazetachinu,
+      b: W.gInoueShinichiro,
+      context: {
+        routeName: '編集者の批評',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '井上伸一郎の映画評',
+        score: [3, 3, 3, 4],
+        headline: '青春と純愛の先に\n反戦を読んだ編集者',
+        slug: 'the-wind-rises--inoue-shinichiro',
+        relation: '宮崎駿『風立ちぬ』 ── 井上伸一郎の映画評 ── 井上伸一郎',
+        leftStation: '風立ちぬ',
+        rightStation: '井上伸一郎',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>編集者・井上伸一郎は、宮崎駿の『風立ちぬ』を青春映画、純愛映画、そして反戦映画として評した。</strong></p>' +
+          '<p>この評は、映画紹介記事に転載された試写後の感想として残っている。井上は、劇中に反戦を明言する台詞がほとんどないことを添えながら、作品に反戦の読みを見いだした。</p>' +
+          '<p>さらに、主人公を演じた庵野秀明とヒロイン役の瀧本美織の、抑制の効いた演技も作品に合っていたと記す。飛行機を設計する仕事への情熱と、恋人との時間をめぐる物語を、井上は青春と純愛、反戦という三つの面から捉えたのである。</p>'
       }
     }
   ];
