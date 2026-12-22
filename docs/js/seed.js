@@ -2610,6 +2610,13 @@
       credit: '作者 Johann Gottlieb Becker (1720-1782)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg',
       summary: 'プロイセンの哲学者。道徳の原理を理性から考え、『道徳形而上学の基礎づけ』などを著した。'
+    },
+    gFrankFrazetta: {
+      title: 'フランク・フラゼッタ', type: '人物', year: '1928', creator: '画家・イラストレーター（1928–2010）',
+      slug: 'frank-frazetta', order: 376, image: 'img/works/frank-frazetta.jpg',
+      credit: '作者 Eleanor Frazetta was photographer／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Eastwood_Locke_Frazetta_(cropped).jpg',
+      summary: 'アメリカの画家・イラストレーター。躍動感ある構図や劇的な光を生かしたファンタジー挿絵で知られる。'
     }
   };
 
@@ -15084,6 +15091,34 @@
           '<p><strong>2014年、日本で放送が始まったアニメ『寄生獣 セイの格率』は、岩明均の漫画をカント哲学の語を含む副題で海の向こうの思想へ接続した。</strong></p>' +
           '<p>『寄生獣』は1989年に連載が始まり、人間と寄生生物の生存がぶつかる物語を描いた。アニメ公式の作品紹介も、作中でパラサイトと人間それぞれの価値観が揺らぐことを前面に置く。</p>' +
           '<p>副題の「格率」は、カントの倫理学で行為の原則を指す語である。カントは1724年、プロイセンのケーニヒスベルクに生まれ、理性と道徳の結びつきを論じた。副題は「セイ」に複数の意味を重ねた造語だとされ、漫画の問いを単純にカントの教説へ還元するものではない。それでも、何を行動の原則とするかという問いが、作品の対立に薄く響いている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yasuhiko-yoshikazu--frank-frazetta',
+      createdAt: '2026-12-22T18:41:34.057Z',
+      updatedAt: '2026-12-22T18:41:34.057Z',
+      a: W.yasuhiko,
+      b: W.gFrankFrazetta,
+      context: {
+        routeName: '絵の受け継ぎ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '画風の模索',
+        score: [4, 3, 4, 4],
+        headline: '一枚絵の物語が、\nアニメーターの線へ。',
+        slug: 'yasuhiko-yoshikazu--frank-frazetta',
+        relation: '安彦良和 ── 画風の模索 ── フランク・フラゼッタ',
+        leftStation: '安彦良和',
+        rightStation: 'フランク・フラゼッタ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>安彦良和は画風を探るなかで、フランク・フラゼッタの一枚絵が物語を伝える表現に注目した。</strong></p>' +
+          '<p>安彦は『勇者ライディーン』の時代から、劇画調とも手塚治虫の画風とも異なる描き方を模索していた。その過程でフラゼッタから影響を受けたと語っている。</p>' +
+          '<p>漫画へ活動を広げた時期には、フラゼッタの油彩独特のタッチも研究したという。フラゼッタの絵は、物語の一場面を一枚に凝縮する挿絵として広く知られる。安彦が受け取ったのは題材そのものではなく、一枚の画面で物語を立ち上げる方法だった。</p>'
       }
     }
   ];

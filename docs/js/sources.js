@@ -11274,5 +11274,31 @@ window.BC_SOURCES = {
    "url": "https://plato.stanford.edu/entries/kant-moral/",
    "primary": false
   }
+ ],
+ "yasuhiko-yoshikazu--frank-frazetta": [
+  {
+   "title": "安彦良和",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%BD%A6%E8%89%AF%E5%92%8C",
+   "primary": false
+  },
+  {
+   "title": "Frank Frazetta | SFFHOF Inductee",
+   "site": "Museum of Pop Culture",
+   "url": "https://www.mopop.org/sffhof/frank-frazetta",
+   "primary": true
+  },
+  {
+   "title": "Frank Frazetta",
+   "site": "Society of Illustrators",
+   "url": "https://societyillustrators.org/award-winners/frank-frazetta/",
+   "primary": true
+  },
+  {
+   "title": "Bio",
+   "site": "Frazetta Girls",
+   "url": "https://www.frazettagirls.com/pages/frank-frazetta-bio",
+   "primary": true
+  }
  ]
 };
