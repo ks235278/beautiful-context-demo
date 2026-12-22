@@ -11010,5 +11010,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%BB%E3%83%87%E3%83%9F",
    "primary": false
   }
+ ],
+ "rite-of-spring--coco-chanel": [
+  {
+   "title": "From the Margins to the Core of Haute Couture: The Entrepreneurial Journey of Coco Chanel",
+   "site": "Cambridge Core（Enterprise & Society）",
+   "url": "https://www.cambridge.org/core/journals/enterprise-and-society/article/from-the-margins-to-the-core-of-haute-couture-the-entrepreneurial-journey-of-coco-chanel/2EB663E94E9C67F6CB3B9CF962242FAD",
+   "primary": false
+  },
+  {
+   "title": "Diaghilev and the Ballets Russes",
+   "site": "National Gallery of Art",
+   "url": "https://www.nga.gov/content/dam/ngaweb/research/gallery-archives/PressReleases/2012-2010/2013/14A11_74094_20130111.pdf",
+   "primary": true
+  },
+  {
+   "title": "The Rite of Spring",
+   "site": "Los Angeles Philharmonic",
+   "url": "https://www.laphil.com/works/the-rite-of-spring",
+   "primary": true
+  },
+  {
+   "title": "春の祭典",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E3%81%AE%E7%A5%AD%E5%85%B8",
+   "primary": false
+  }
  ]
 };

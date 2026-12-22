@@ -2528,6 +2528,13 @@
       credit: '作者 Angela George／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:RogerCormanHWOFOct2012.jpg',
       summary: 'アメリカの映画監督、プロデューサー。低予算映画を数多く手がけ、若い映画人に機会を与えた。'
+    },
+    gCocoChanel: {
+      title: 'ココ・シャネル', type: '人物', year: '1883', creator: 'ファッションデザイナー（1883–1971）',
+      slug: 'coco-chanel', order: 364, image: 'img/works/coco-chanel.jpg',
+      credit: '作者 Los Angeles Times／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg',
+      summary: 'フランスのファッションデザイナー。本名はガブリエル・シャネルで、20世紀の服飾に大きな影響を与えた。'
     }
   };
 
@@ -14666,6 +14673,34 @@
           '<p><strong>2月22日生まれのジョナサン・デミは、ロジャー・コーマンの会社で宣伝を担当したのち、1974年に監督デビュー作『Caged Heat』を撮った。</strong></p>' +
           '<p>デミがコーマンと出会ったきっかけは、コーマン監督作『Von Richthofen and Brown』（1971）の宣伝だった。コーマンはデミに脚本執筆の機会を与え、バイカー映画『Angels Hard as They Come』（1971）で共同執筆へと進ませた。</p>' +
           '<p>次にデミが望んだのは監督の機会だった。コーマンは女性刑務所映画を書くよう求め、その企画が『Caged Heat』になった。コーマンの会社ニュー・ワールド・ピクチャーズが製作したこの一本は、雇用主と新人監督の関係を、デミ自身の初監督作という形に刻んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rite-of-spring--coco-chanel',
+      createdAt: '2026-12-22T13:39:09.063Z',
+      updatedAt: '2026-12-22T13:39:09.063Z',
+      a: W.gRiteOfSpring,
+      b: W.gCocoChanel,
+      context: {
+        routeName: '再演を支えた音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1920年の再演資金',
+        score: [4, 3, 4, 3],
+        headline: '音を鳴らすため、\nシャネルが支えた。',
+        slug: 'rite-of-spring--coco-chanel',
+        relation: '『春の祭典』 ── 1920年の再演資金 ── ココ・シャネル',
+        leftStation: '春の祭典',
+        rightStation: 'ココ・シャネル',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1920年、ココ・シャネルはディアギレフに資金を提供し、『春の祭典』の再演を支えた。</strong></p>' +
+          '<p>初演は1913年。ストラヴィンスキーの大編成の音楽とニジンスキーの振付で幕を開けたバレエは、七年後に再び舞台へ向かう。その再演を可能にしたのが、服飾デザイナーのシャネルによる資金援助だった。</p>' +
+          '<p>シャネルは匿名を条件にしたと、自身の回想を引く研究論文は記す。金額は資料によって異なり、同論文は30万フランとする一方、別の研究書を紹介する資料には20万フランという記録もある。確かなのは、彼女の支援が作品の再演に結びついたことだ。舞台裏の資金が、打楽器のうねりをもう一度客席へ届けたのである。</p>'
       }
     }
   ];
