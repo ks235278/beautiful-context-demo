@@ -11314,5 +11314,25 @@ window.BC_SOURCES = {
    "url": "https://upittpress.org/wp-content/uploads/2022/02/9780822963356exr.pdf#page=4",
    "primary": false
   }
+ ],
+ "ministry-of-education-culture-sports-science-and-technology--maekawa-kihei": [
+  {
+   "title": "歴代文部科学事務次官",
+   "site": "文部科学省",
+   "url": "https://www.mext.go.jp/b_menu/soshiki/rekidai/jimujikan.htm",
+   "primary": true
+  },
+  {
+   "title": "文部科学省における再就職等問題に係る調査報告（最終まとめ）",
+   "site": "文部科学省",
+   "url": "https://www.mext.go.jp/component/a_menu/other/detail/__icsFiles/afieldfile/2017/04/19/1382987_04.pdf#page=3",
+   "primary": true
+  },
+  {
+   "title": "前川喜平元次官に聞く。文理を超えた「学際的学び」は今なぜ重要か",
+   "site": "Forbes JAPAN",
+   "url": "https://forbesjapan.com/articles/detail/40583/page2",
+   "primary": false
+  }
  ]
 };

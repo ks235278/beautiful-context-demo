@@ -2617,6 +2617,13 @@
       credit: '作者 Eleanor Frazetta was photographer／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Eastwood_Locke_Frazetta_(cropped).jpg',
       summary: 'アメリカの画家・イラストレーター。躍動感ある構図や劇的な光を生かしたファンタジー挿絵で知られる。'
+    },
+    gMaekawaKihei: {
+      title: '前川喜平', type: '人物', year: '1955', creator: '文部・文科官僚（1955–）',
+      slug: 'maekawa-kihei', order: 377, image: 'img/works/maekawa-kihei.jpg',
+      credit: '作者 Noukei314／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kihei_Maekawa_2024-10-20(2)_(cropped).jpg',
+      summary: '文部省（現・文部科学省）に入り、文部科学事務次官などを務めた元官僚。退職後は教育行政について発信している。'
     }
   };
 
@@ -15147,6 +15154,34 @@
           '<p><strong>『バベルの図書館』は、ホルヘ・ルイス・ボルヘスが書いた短編である。1941年の短編集に初めて収められ、のちに『フィクションズ』へ再録された。</strong></p>' +
           '<p>この短編が最初に刊行されたのは、ブエノスアイレスの出版社SURから出た『分岐する庭の小道』である。1944年には同書が『フィクションズ』に収録され、作品は短編集をまたいで読まれることになった。</p>' +
           '<p>図書館を宇宙のかたちにした物語は、作者自身の書誌にも図書館のような広がりを持つ。1941年の初出と1944年の再録をたどると、一篇がボルヘスの短編集の中で位置を変えながら読者に届いたことが見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ministry-of-education-culture-sports-science-and-technology--maekawa-kihei',
+      createdAt: '2026-12-22T19:31:47.903Z',
+      updatedAt: '2026-12-22T19:31:47.903Z',
+      a: W.gMinistryOfEducationCultureSportsScienceAndTechnology,
+      b: W.gMaekawaKihei,
+      context: {
+        routeName: '省内の歩み',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '文部科学事務次官',
+        score: [2, 3, 3, 4],
+        headline: '省の頂点に立った\n教育官僚の足跡',
+        slug: 'ministry-of-education-culture-sports-science-and-technology--maekawa-kihei',
+        relation: '文部科学省 ── 文部科学事務次官 ── 前川喜平',
+        leftStation: '文科省',
+        rightStation: '前川喜平',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>前川喜平は文部科学省で役職を重ね、2016年6月から2017年1月まで事務次官を務めた。</strong></p>' +
+          '<p>文部省に入省した前川は、初等中等教育局教職員課長、大臣官房総括審議官、官房長、初等中等教育局長、文部科学審議官を経て、同省の事務方トップに就いた。役職の並びは、教育行政の現場から省全体の調整へと移った歩みでもある。</p>' +
+          '<p>2017年1月、文科省の再就職あっせん問題をめぐる調査が公表され、前川は同月20日付で依願退職した。省の歴代次官一覧では、その在任期間の終わりが後任の就任日と重なる。肩書の記録をたどると、個人の経歴と省の組織史が同じ日付の上に並ぶ。</p>'
       }
     }
   ];
