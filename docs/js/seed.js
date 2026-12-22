@@ -2650,6 +2650,13 @@
       credit: '作者 Transfrom JPEG version and remove white background. Original／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png',
       summary: '任天堂が発売した携帯型ゲーム機。1989年に日本で発売された。'
+    },
+    gJohnLennon: {
+      title: 'ジョン・レノン', type: '人物', year: '1940', creator: 'ミュージシャン（1940–1980）',
+      slug: 'john-lennon', order: 382, image: 'img/works/john-lennon.jpg',
+      credit: '作者 Tony Barnard, Los Angeles Times／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Lennon,_1974_(restored_cropped).jpg',
+      summary: 'ビートルズのメンバーとして知られるイングランドのミュージシャン。ソロでも政治や平和をめぐる曲を発表した。'
     }
   };
 
@@ -15320,6 +15327,34 @@
           '<p><strong>ゲームボーイ開発者の横井軍平の名は、映画『キングコング:髑髏島の巨神』に登場する日本兵「グンペイ・イカリ」に刻まれている。</strong></p>' +
           '<p>映画ナタリーの来日イベント記事で、監督のジョーダン・ヴォート＝ロバーツは、役名の「グンペイ」は横井軍平から取ったと語った。さらに「イカリ・グンペイ」という名はゲームボーイのクリエイターと『新世紀エヴァンゲリオン』に着想を得たという。</p>' +
           '<p>ゲームボーイは1989年に発売された任天堂の携帯型ゲーム機である。2017年公開の映画が、戦時中の兵士にその開発者の名を託したことで、携帯機の歴史が髑髏島の人物名に結びついた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mao-zedong--john-lennon',
+      createdAt: '2026-12-22T22:02:49.506Z',
+      updatedAt: '2026-12-22T22:02:49.506Z',
+      a: W.gMaoZedong,
+      b: W.gJohnLennon,
+      context: {
+        routeName: '革命の歌声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「レボリューション」',
+        score: [4, 3, 4, 4],
+        headline: '革命を歌う声に、\n毛主席の肖像が映る。',
+        slug: 'mao-zedong--john-lennon',
+        relation: '毛沢東 ── 「レボリューション」 ── ジョン・レノン',
+        leftStation: '毛沢東',
+        rightStation: 'ジョン・レノン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>ビートルズの「レボリューション」で、ジョン・レノンは毛主席の写真を掲げる人に触れ、革命の方法を問いかけた。</strong></p>' +
+          '<p>1968年に発表されたこの曲は、世界を変えたいという願いを受け止めながら、暴力を伴う革命への距離も歌う。毛沢東はここで、革命をめぐる議論の中に置かれた肖像として現れる。</p>' +
+          '<p>その後、レノンは政治的な歌をさらに前へ押し出した。1972年の『サムタイム・イン・ニューヨーク・シティ』は、北アイルランドや刑務所での暴動など時事を扱い、新聞のような装丁を持つ作品となった。音楽が政治を説明しきるのではなく、ざらついたギターと短い言葉で、同じ問いを街へ運んだのである。</p>'
       }
     }
   ];

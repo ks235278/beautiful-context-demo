@@ -11426,5 +11426,25 @@ window.BC_SOURCES = {
    "url": "https://www.legendary.com/film/kong-skull-island/",
    "primary": true
   }
+ ],
+ "mao-zedong--john-lennon": [
+  {
+   "title": "Revolution",
+   "site": "The Beatles Bible",
+   "url": "https://www.beatlesbible.com/songs/revolution/",
+   "primary": false
+  },
+  {
+   "title": "Sometime In New York City",
+   "site": "John Lennon公式サイト",
+   "url": "https://www.johnlennon.com/music/albums/sometime-in-new-york-city-2/",
+   "primary": true
+  },
+  {
+   "title": "毛沢東",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
+   "primary": false
+  }
  ]
 };
