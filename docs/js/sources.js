@@ -11524,5 +11524,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC_2049",
    "primary": false
   }
+ ],
+ "kamakura--hojoki": [
+  {
+   "title": "方丈記 | 書物で見る日本古典文学史",
+   "site": "国文学研究資料館",
+   "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail03-01_009.html",
+   "primary": true
+  },
+  {
+   "title": "第3章 7 古典に残る災害を読んでみよう",
+   "site": "文部科学省",
+   "url": "https://anzenkyouiku.mext.go.jp/todoufuken/data/49sendai-shi/49-01/49-01-3.pdf",
+   "primary": true
+  },
+  {
+   "title": "京都大学所蔵資料でたどる文学史年表: 方丈記",
+   "site": "京都大学貴重資料デジタルアーカイブ",
+   "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00012503/explanation/hojoki",
+   "primary": true
+  }
  ]
 };
