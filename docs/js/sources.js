@@ -10784,5 +10784,25 @@ window.BC_SOURCES = {
    "url": "https://lisztmuseum.hu/research/about-franz-liszt-119943",
    "primary": true
   }
+ ],
+ "thames-river--naruhito": [
+  {
+   "title": "Emperor Naruhito and Empress Masako visit Merton College",
+   "site": "Merton College, University of Oxford",
+   "url": "https://www.merton.ox.ac.uk/news/emperor-naruhito-empress-masako-visit-merton-college",
+   "primary": true
+  },
+  {
+   "title": "The keynote lecture at the 4th World Water Forum by His Imperial Highness the Crown Prince of Japan",
+   "site": "宮内庁",
+   "url": "https://www.kunaicho.go.jp/e-okotoba/02/address/koen-h18az-mizuforum4th.html",
+   "primary": true
+  },
+  {
+   "title": "徳仁",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E4%BB%81",
+   "primary": false
+  }
  ]
 };

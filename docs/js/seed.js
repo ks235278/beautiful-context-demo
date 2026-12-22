@@ -2458,6 +2458,13 @@
       credit: '作者 Franz Hanfstaengl／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Liszt.png',
       summary: 'ハンガリー生まれのピアニスト、作曲家。ヴァイマルで宮廷楽長を務め、『ローエングリン』の初演を実現させた。'
+    },
+    gNaruhito: {
+      title: '徳仁', type: '人物', year: '1960', creator: '天皇（1960–）',
+      slug: 'naruhito', order: 354, image: 'img/works/naruhito.jpg',
+      credit: '作者 Presidencia de Guatemala／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Naruhito_20250611_(54582524056,_cropped).jpg',
+      summary: '日本の第126代天皇。オックスフォード留学中に18世紀のテムズ川水運史を研究した。'
     }
   };
 
@@ -14288,6 +14295,34 @@
           '<p><strong>上演の機会を失っていた『ローエングリン』を、ヴァイマルで初演へ導いたのは、当時宮廷楽長だったフランツ・リストである。</strong></p>' +
           '<p>ワーグナーは1848年の革命とドレスデンの騒乱を経て、1849年に同地を離れた。予定されていたドレスデンでの上演は立ち消えとなり、翌1850年8月28日、リストの働きかけによってヴァイマルで世界初演が実現した。</p>' +
           '<p>ここでリストは、ワーグナー作品を自分の鍵盤に移す編曲者にとどまらない。舞台にかける場を整え、作品が聴衆と出会う道を開いたのである。後年、リスト自身も『タンホイザーとローエングリンからの2つの小品』に『ローエングリン』のピアノ編曲を収めた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-thames-river--naruhito',
+      createdAt: '2026-12-22T01:15:25.378Z',
+      updatedAt: '2026-12-22T01:15:25.378Z',
+      a: W.gThamesRiver,
+      b: W.gNaruhito,
+      context: {
+        routeName: '川と水運史',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '18世紀のテムズ川水運研究',
+        score: [3, 4, 4, 5],
+        headline: '川を調べた皇太子、\n水運史を語る天皇。',
+        slug: 'thames-river--naruhito',
+        relation: 'テムズ川 ── 18世紀の水運史研究 ── 徳仁',
+        leftStation: 'テムズ川',
+        rightStation: '徳仁',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>徳仁はオックスフォード留学中、18世紀のテムズ川で船がどう行き交い、何を運んだかを研究した。</strong></p>' +
+          '<p>川沿いの町を歩くと、橋や水門が流れを人の暮らしへつなぎ直してきたことに気づく。徳仁が調べたのは、まさにその水路の使われ方だった。1983年からオックスフォード大学で学び、上流テムズの航行と交通をテーマにした論文をまとめたと、学んだマートン・カレッジが記している。</p>' +
+          '<p>2006年の世界水フォーラム講演では、18世紀のテムズ水路と運河が産業革命やロンドンの拡大に寄与したこと、水門や運ばれた品物、船の往来を調べたと本人が振り返った。話は日本へ戻り、江戸の水運へ続く。川の研究は、土地の成り立ちと物流の記録を読む仕事でもあった。</p>'
       }
     }
   ];
