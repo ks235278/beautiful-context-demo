@@ -2671,6 +2671,13 @@
       credit: 'エドガー・アラン・ポーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg',
       summary: 'アメリカの小説家、詩人、評論家。ゴシック小説や推理小説、詩で知られる。'
+    },
+    gHamptonFancher: {
+      title: 'ハンプトン・ファンチャー', type: '人物', year: '1938', creator: '脚本家・映画プロデューサー（1938–）',
+      slug: 'hampton-fancher', order: 385, image: 'img/works/hampton-fancher.jpg',
+      credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hampton_Fancher_by_Gage_Skidmore.jpg',
+      summary: 'アメリカの脚本家、映画プロデューサー。『ブレードランナー』シリーズの脚本に携わった。'
     }
   };
 
@@ -15425,6 +15432,34 @@
           '<p><strong>ヒッチコックは、愛読したポーの小説がサスペンス映画を撮りはじめるうえで大きな影響を与えたと語っている。</strong></p>' +
           '<p>日本語版ウィキペディアに引かれた発言では、映画で自分が試みたことと、ポーが小説で行ったことを比べたくなるという。ポーの物語をそのまま映画化したという話ではなく、先行する小説の作り方を意識した関係である。</p>' +
           '<p>ポーは1809年生まれのアメリカの小説家、詩人、評論家であり、ヒッチコックは映画監督として観客の緊張を映像で組み立てた。媒体は変わっても、物語を通じて不安を持続させることへの関心が、読書から映画へ渡っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner-2049--hampton-fancher',
+      createdAt: '2026-12-22T23:18:48.708Z',
+      updatedAt: '2026-12-22T23:18:48.708Z',
+      a: W.br2049,
+      b: W.gHamptonFancher,
+      context: {
+        routeName: '原案から撮影稿',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『ブレードランナー 2049』の原案・脚本',
+        score: [3, 4, 4, 5],
+        headline: '続編の出発点は、\nファンチャーの処理稿。',
+        slug: 'blade-runner-2049--hampton-fancher',
+        relation: 'ヴィルヌーヴ『ブレードランナー 2049』 ── 『ブレードランナー 2049』の原案・脚本 ── ハンプトン・ファンチャー',
+        leftStation: 'ヴィルヌーヴ版',
+        rightStation: 'ファンチャー',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>『ブレードランナー 2049』の物語の出発点には、ハンプトン・ファンチャーが書いた約80ページの処理稿があった。ドゥニ・ヴィルヌーヴ監督の映画は、その稿を起点にマイケル・グリーンが撮影稿を仕上げている。</strong></p>' +
+          '<p>ファンチャーは1982年の『ブレードランナー』を共同執筆した脚本家である。続編では、完成した脚本を単独で書いたというより、物語の骨組みを先に組み立て、グリーンへ引き継いだ役割が確認できる。</p>' +
+          '<p>本人は、未来の街では「何でも起こりうる」という単純な考えから書き始めたと語る。また、ヴィルヌーヴは技術描写を地に足のついたものにし、ミニチュアを使わない方針だったという。別々の持ち場にいた二人の仕事は、脚本の出発点と映画の映像設計として一本の作品に重なる。</p>'
       }
     }
   ];

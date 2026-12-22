@@ -11498,5 +11498,31 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/lists/10-great-films-influenced-alfred-hitchcock",
    "primary": false
   }
+ ],
+ "blade-runner-2049--hampton-fancher": [
+  {
+   "title": "The Blade Runner 2049 Screenwriters on Replicants, Sequels and More",
+   "site": "Den of Geek",
+   "url": "https://www.denofgeek.com/movies/the-blade-runner-2049-screenwriters-on-replicants-sequels-and-more/",
+   "primary": false
+  },
+  {
+   "title": "Sloan Science & Film | Interview with Writer Hampton Fancher of Blade Runner",
+   "site": "Museum of the Moving Image / Sloan Science & Film",
+   "url": "https://scienceandfilm.org/articles/interview-with-writer-hampton-fancher-of-blade-runner/",
+   "primary": true
+  },
+  {
+   "title": "How do you follow up a sci-fi classic without cloning it? If it's 'Blade Runner,' you rewrite its DNA",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/entertainment/envelope/la-en-mn-denis-villeneuve-20170104-story.html",
+   "primary": false
+  },
+  {
+   "title": "ブレードランナー 2049",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC_2049",
+   "primary": false
+  }
  ]
 };
