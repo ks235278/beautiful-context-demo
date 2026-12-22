@@ -2472,6 +2472,13 @@
       credit: '作者 After Alexander Roslin／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg',
       summary: 'ロシア帝国の女帝。1762年から1796年まで在位し、エカチェリーナ大帝とも呼ばれる。'
+    },
+    gFriedrichNietzsche: {
+      title: 'フリードリヒ・ニーチェ', type: '人物', year: '1844', creator: '哲学者（1844–1900）',
+      slug: 'friedrich-nietzsche', order: 356, image: 'img/works/friedrich-nietzsche.jpg',
+      credit: '作者 Gustav-Adolf Schultze (d. 1897)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg',
+      summary: 'ドイツの哲学者。音楽にも関心を持ち、若い時期にはワーグナーを熱烈に支持した。'
     }
   };
 
@@ -14358,6 +14365,34 @@
           '<p><strong>1762年、エカチェリーナ2世はモスクワのクレムリン内にあるウスペンスキー大聖堂で戴冠した。</strong></p>' +
           '<p>彼女が皇帝の地位を得たのは、夫ピョートル3世の退位後である。戴冠式は1762年9月、当時のロシア暦で22日に行われた。即位の宣言だけでなく、古くから君主の戴冠が営まれてきた大聖堂で儀礼を行うことが、新たな統治者の地位を公に示した。</p>' +
           '<p>モスクワ・クレムリン博物館によれば、ウスペンスキー大聖堂はロシアの大公やツァーリ、皇帝の戴冠の場だった。博物館所蔵資料の論考には、エカチェリーナ2世の戴冠時の聖油塗布を描いた版画も紹介されている。城壁と宮殿だけでなく、その内側の聖堂が王権を承認する儀礼の舞台となったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-richard-wagner--friedrich-nietzsche',
+      createdAt: '2026-12-22T02:57:48.486Z',
+      updatedAt: '2026-12-22T02:57:48.486Z',
+      a: W.gRichardWagner,
+      b: W.gFriedrichNietzsche,
+      context: {
+        routeName: '師弟のゆくえ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1868年の対面と親交',
+        score: [3, 5, 4, 5],
+        headline: '熱烈な支持者は、\nやがて批判者へ。',
+        slug: 'richard-wagner--friedrich-nietzsche',
+        relation: 'リヒャルト・ワーグナー ── 1868年の対面と親交 ── フリードリヒ・ニーチェ',
+        leftStation: 'ワーグナー',
+        rightStation: 'ニーチェ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>ニーチェは1868年、ライプツィヒでワーグナーと初めて対面し、熱心な支持者から後年の批判者へと移っていった。</strong></p>' +
+          '<p>音楽に強い関心を持っていたニーチェは、ワーグナーの芸術を支持し、バーゼルへ移った後もスイスのトリプシェンにあるワーグナーの邸宅をたびたび訪ねた。1872年の著作『悲劇の誕生』では、ワーグナーを好意的に論じている。</p>' +
+          '<p>転機の一つは1876年のバイロイト音楽祭だった。ニーチェはワーグナーとの隔たりを感じ、その後、1878年の『人間的な、あまりにも人間的な』を機に公然と批判を始めた。最初の対面から決別まで、二人の関係は約十年で大きく姿を変えた。</p>'
       }
     }
   ];

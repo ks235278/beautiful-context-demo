@@ -10824,5 +10824,25 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Catherine_the_Great",
    "primary": false
   }
+ ],
+ "richard-wagner--friedrich-nietzsche": [
+  {
+   "title": "Nietzsche komponiert.",
+   "site": "ドイツデジタル図書館（ヴァイマル古典財団所蔵資料）",
+   "url": "https://ausstellungen.deutsche-digitale-bibliothek.de/nietzsche-komponiert",
+   "primary": true
+  },
+  {
+   "title": "フリードリヒ・ニーチェ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%81%E3%82%A7",
+   "primary": false
+  },
+  {
+   "title": "リヒャルト・ワーグナー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%92%E3%83%A3%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AF%E3%83%BC%E3%82%B0%E3%83%8A%E3%83%BC",
+   "primary": false
+  }
  ]
 };
