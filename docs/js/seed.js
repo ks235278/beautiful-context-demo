@@ -2451,6 +2451,13 @@
       credit: '田村正和の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Masakazu_Tamura1966.jpg',
       summary: '時代劇や現代劇で活躍した俳優。『古畑任三郎』の主演で広く知られる。'
+    },
+    gFranzLiszt: {
+      title: 'フランツ・リスト', type: '人物', year: '1811', creator: 'ピアニスト・作曲家（1811–1886）',
+      slug: 'franz-liszt', order: 353, image: 'img/works/franz-liszt.jpg',
+      credit: '作者 Franz Hanfstaengl／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Liszt.png',
+      summary: 'ハンガリー生まれのピアニスト、作曲家。ヴァイマルで宮廷楽長を務め、『ローエングリン』の初演を実現させた。'
     }
   };
 
@@ -14253,6 +14260,34 @@
           '<p><strong>2000年代のニューヨーク、ホテルの宿泊客専用クラブで、ピーター・フォークと田村正和は偶然、同じ空間に居合わせた。</strong></p>' +
           '<p>田村がフジテレビのインタビューで語ったところでは、『新ニューヨーク恋物語』の撮影で滞在中、妻とホテルのクラブに座っていた。妻の目配せで振り返ると、斜め後ろにフォークがいたという。</p>' +
           '<p>田村は「古畑」と「刑事コロンボ」が並んだ光景に笑い、部屋に戻ってからも可笑しさと感激を覚えたと話した。倒叙ミステリーの先輩を演じた俳優と、その日本版を思わせる刑事を演じた俳優が、広いニューヨークのホテルで隣り合わせになる。作品の系譜が、ふと現実の一室に重なった出来事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lohengrin--franz-liszt',
+      createdAt: '2026-12-22T00:50:05.351Z',
+      updatedAt: '2026-12-22T00:50:05.351Z',
+      a: W.gLohengrin,
+      b: W.gFranzLiszt,
+      context: {
+        routeName: '初演を導く手',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ヴァイマル初演',
+        score: [4, 3, 4, 4],
+        headline: '亡命中の作曲家を\n舞台へ導いたリスト',
+        slug: 'lohengrin--franz-liszt',
+        relation: '『ローエングリン』 ── ヴァイマル初演 ── フランツ・リスト',
+        leftStation: 'ローエングリン',
+        rightStation: 'フランツ・リスト',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>上演の機会を失っていた『ローエングリン』を、ヴァイマルで初演へ導いたのは、当時宮廷楽長だったフランツ・リストである。</strong></p>' +
+          '<p>ワーグナーは1848年の革命とドレスデンの騒乱を経て、1849年に同地を離れた。予定されていたドレスデンでの上演は立ち消えとなり、翌1850年8月28日、リストの働きかけによってヴァイマルで世界初演が実現した。</p>' +
+          '<p>ここでリストは、ワーグナー作品を自分の鍵盤に移す編曲者にとどまらない。舞台にかける場を整え、作品が聴衆と出会う道を開いたのである。後年、リスト自身も『タンホイザーとローエングリンからの2つの小品』に『ローエングリン』のピアノ編曲を収めた。</p>'
       }
     }
   ];

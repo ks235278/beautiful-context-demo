@@ -10764,5 +10764,25 @@ window.BC_SOURCES = {
    "url": "https://thetv.jp/news/detail/1205242/",
    "primary": false
   }
+ ],
+ "lohengrin--franz-liszt": [
+  {
+   "title": "Lohengrin（Klavierauszug 前書き）",
+   "site": "Schott Music",
+   "url": "https://schott-production.s3.eu-central-1.amazonaws.com/public_content/element/232386/dl/Lohengrin.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "ローエングリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "About Franz Liszt",
+   "site": "Liszt Ferenc Memorial Museum and Research Centre",
+   "url": "https://lisztmuseum.hu/research/about-franz-liszt-119943",
+   "primary": true
+  }
  ]
 };
