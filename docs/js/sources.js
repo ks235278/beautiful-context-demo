@@ -11102,5 +11102,25 @@ window.BC_SOURCES = {
    "url": "https://zen.ac.jp/harc/archives/modern_history/oral_history/interviewers/inue",
    "primary": true
   }
+ ],
+ "fujiko-f-fujio--keio-university-hospital": [
+  {
+   "title": "ミュージアムへようこそ",
+   "site": "川崎市 藤子・F・不二雄ミュージアム",
+   "url": "https://fujiko-museum.com/welcome/",
+   "primary": true
+  },
+  {
+   "title": "1996 平成8年9月23日(月)　藤子・F・不二雄さん死去",
+   "site": "１年前のきょうのこと",
+   "url": "https://sonohino.com/1996/08-0923",
+   "primary": false
+  },
+  {
+   "title": "沿革（当院のあゆみ）",
+   "site": "慶應義塾大学病院",
+   "url": "https://www.hosp.keio.ac.jp/about/ayumi/",
+   "primary": true
+  }
  ]
 };

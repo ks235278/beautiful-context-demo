@@ -2556,6 +2556,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Inoue_Shinichiro_from_%22Japanese_Animation_The_Evolution_of_Japanese_Animation_VFX%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013730801).jpg',
       summary: '雑誌・書籍の編集者、アニメ・実写映画のプロデューサーを歴任した実業家。『月刊ニュータイプ』の創刊にも副編集長として参加した。'
+    },
+    gKeioUniversityHospital: {
+      title: '慶應義塾大学病院', type: '場所', year: '1920', creator: '慶應義塾',
+      slug: 'keio-university-hospital', order: 368, image: 'img/works/keio-university-hospital.jpg',
+      credit: '作者 Niveous Johann／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Keio_Univ._Hospital.jpg',
+      summary: '東京都新宿区信濃町にある大学病院。1920年に医学部とともに開院した。'
     }
   };
 
@@ -14806,6 +14813,34 @@
           '<p><strong>編集者・井上伸一郎は、宮崎駿の『風立ちぬ』を青春映画、純愛映画、そして反戦映画として評した。</strong></p>' +
           '<p>この評は、映画紹介記事に転載された試写後の感想として残っている。井上は、劇中に反戦を明言する台詞がほとんどないことを添えながら、作品に反戦の読みを見いだした。</p>' +
           '<p>さらに、主人公を演じた庵野秀明とヒロイン役の瀧本美織の、抑制の効いた演技も作品に合っていたと記す。飛行機を設計する仕事への情熱と、恋人との時間をめぐる物語を、井上は青春と純愛、反戦という三つの面から捉えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fujiko-f-fujio--keio-university-hospital',
+      createdAt: '2026-12-22T15:18:38.686Z',
+      updatedAt: '2026-12-22T15:18:38.686Z',
+      a: W.vFujiko,
+      b: W.gKeioUniversityHospital,
+      context: {
+        routeName: '信濃町の搬送先',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1996年の搬送と死去',
+        score: [3, 3, 2, 2],
+        headline: '机を離れた漫画家\n信濃町の病院へ',
+        slug: 'fujiko-f-fujio--keio-university-hospital',
+        relation: '藤子・F・不二雄 ── 1996年の搬送と死去 ── 慶應義塾大学病院',
+        leftStation: '藤子・F・不二雄',
+        rightStation: '慶應義塾大学病院',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>1996年9月、執筆中に倒れた藤子・F・不二雄は、慶應義塾大学病院へ運ばれ、同院で亡くなった。</strong></p>' +
+          '<p>藤子・F・不二雄ミュージアムの年譜には、9月23日に62年の生涯を閉じたとある。1996年当日の報道を転載した記録では、20日午後8時ごろ自宅で執筆中に倒れ、病院に運ばれたと記されている。</p>' +
+          '<p>行き先は新宿区信濃町の慶應義塾大学病院だった。病院の沿革を開くと、その開院は1920年。漫画家の仕事机から救急搬送先へ、個人の年譜に記された最終日が、信濃町の病院の歴史と交差する。</p>'
       }
     }
   ];
