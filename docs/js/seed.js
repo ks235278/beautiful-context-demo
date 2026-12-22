@@ -2603,6 +2603,13 @@
       credit: '作者 Gabriele Gemelli／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Louis_Cole_musician2.jpg',
       summary: '米国のドラマー、作曲家、プロデューサー。ジェネヴィーヴ・アルターディとユニットKNOWERを組み、ファンクやジャズ、電子音楽を横断する。'
+    },
+    gImmanuelKant: {
+      title: 'イマヌエル・カント', type: '人物', year: '1724', creator: '哲学者（1724–1804）',
+      slug: 'immanuel-kant', order: 375, image: 'img/works/immanuel-kant.jpg',
+      credit: '作者 Johann Gottlieb Becker (1720-1782)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg',
+      summary: 'プロイセンの哲学者。道徳の原理を理性から考え、『道徳形而上学の基礎づけ』などを著した。'
     }
   };
 
@@ -15049,6 +15056,34 @@
           '<p><strong>フォークスは後世、反逆の象徴として何度も姿を変えた。ルイス・コールは、ジャンルの境界を越える音で、ひとつの場に収まらない。</strong></p>' +
           '<p>1605年、ガイ・フォークスは国会議事堂を爆破する火薬陰謀事件に加わり、火薬の点火役を担った。計画は阻止されたが、その名と姿は、のちに小説や『Vフォー・ヴェンデッタ』を経て、抗議のマスクへと変わっていく。</p>' +
           '<p>一方、コールの音にはファンク、ジャズ、電子音楽が入り交じる。レーベルの紹介によれば、彼はひとつの音や場面に自分を縛らず、複雑さと感情の近さを並べてきた。火薬が権力の秩序を揺さぶろうとしたフォークスと、音の境界を揺さぶるコール。反逆の手段は違えど、既存の枠を越えようとする世界観が響き合う。</p>'
+      }
+    },
+
+    {
+      id: 'seed-parasyte--immanuel-kant',
+      createdAt: '2026-12-22T18:17:05.092Z',
+      updatedAt: '2026-12-22T18:17:05.092Z',
+      a: W.kiseiju,
+      b: W.gImmanuelKant,
+      context: {
+        routeName: '格率の海越え',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'アニメ『寄生獣 セイの格率』',
+        score: [4, 3, 4, 4],
+        headline: '異形の共生を描く漫画、\nカントの語を副題に。',
+        slug: 'parasyte--immanuel-kant',
+        relation: '岩明均『寄生獣』 ── アニメ『寄生獣 セイの格率』 ── イマヌエル・カント',
+        leftStation: '寄生獣',
+        rightStation: 'カント',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>2014年、日本で放送が始まったアニメ『寄生獣 セイの格率』は、岩明均の漫画をカント哲学の語を含む副題で海の向こうの思想へ接続した。</strong></p>' +
+          '<p>『寄生獣』は1989年に連載が始まり、人間と寄生生物の生存がぶつかる物語を描いた。アニメ公式の作品紹介も、作中でパラサイトと人間それぞれの価値観が揺らぐことを前面に置く。</p>' +
+          '<p>副題の「格率」は、カントの倫理学で行為の原則を指す語である。カントは1724年、プロイセンのケーニヒスベルクに生まれ、理性と道徳の結びつきを論じた。副題は「セイ」に複数の意味を重ねた造語だとされ、漫画の問いを単純にカントの教説へ還元するものではない。それでも、何を行動の原則とするかという問いが、作品の対立に薄く響いている。</p>'
       }
     }
   ];

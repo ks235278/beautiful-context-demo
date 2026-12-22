@@ -11254,5 +11254,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9",
    "primary": false
   }
+ ],
+ "parasyte--immanuel-kant": [
+  {
+   "title": "アニメ『寄生獣 セイの格率』作品紹介",
+   "site": "VAP",
+   "url": "https://www.vap.co.jp/kiseiju/intro/",
+   "primary": true
+  },
+  {
+   "title": "Kant, Immanuel",
+   "site": "Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/gnd118559796.html?language=en",
+   "primary": true
+  },
+  {
+   "title": "Kant’s Moral Philosophy",
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/kant-moral/",
+   "primary": false
+  }
  ]
 };
