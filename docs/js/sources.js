@@ -11300,5 +11300,19 @@ window.BC_SOURCES = {
    "url": "https://www.frazettagirls.com/pages/frank-frazetta-bio",
    "primary": true
   }
+ ],
+ "library-of-babel--jorge-luis-borges": [
+  {
+   "title": "18-4-23 AG Web - Lecturas dramatizadas y presentación de libro - Ficciones - Borges",
+   "site": "Instituto Cervantes（ニューデリー）",
+   "url": "https://nuevadelhi.cervantes.es/imagenes/File/18_4_23_Ficciones_Borges.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "A Journey through Philosophy in 101 Anecdotes（抜粋）",
+   "site": "University of Pittsburgh Press",
+   "url": "https://upittpress.org/wp-content/uploads/2022/02/9780822963356exr.pdf#page=4",
+   "primary": false
+  }
  ]
 };
