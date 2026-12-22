@@ -10844,5 +10844,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%92%E3%83%A3%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AF%E3%83%BC%E3%82%B0%E3%83%8A%E3%83%BC",
    "primary": false
   }
+ ],
+ "showa-emperor--go-mizunoo-emperor": [
+  {
+   "title": "上皇陛下が記録の確かな歴代天皇の中で最長寿となられた",
+   "site": "高森明勅 公式サイト",
+   "url": "https://www.a-takamori.com/post/210906",
+   "primary": false
+  },
+  {
+   "title": "後水尾天皇",
+   "site": "ジャパンナレッジ（国史大辞典・世界大百科事典）",
+   "url": "https://japanknowledge.com/introduction/keyword.html?i=1113",
+   "primary": false
+  },
+  {
+   "title": "上皇さま歴代最長寿に　昭和天皇に並ぶ　好物のうなぎ出前で祝った昭和の侍従【皇室ちょっといい話】(35)",
+   "site": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=bsWQ85gZRIY",
+   "primary": false
+  }
  ]
 };

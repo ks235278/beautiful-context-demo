@@ -2479,6 +2479,13 @@
       credit: '作者 Gustav-Adolf Schultze (d. 1897)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg',
       summary: 'ドイツの哲学者。音楽にも関心を持ち、若い時期にはワーグナーを熱烈に支持した。'
+    },
+    gGoMizunooEmperor: {
+      title: '後水尾天皇', type: '人物', year: '1596', creator: '天皇（1596–1680）',
+      slug: 'go-mizunoo-emperor', order: 357, image: 'img/works/go-mizunoo-emperor.jpg',
+      credit: '作者 Ogata Kōrin／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Go-Mizunoo3.jpg',
+      summary: '日本の第108代天皇。江戸幕府との緊張が深まるなか、1629年に譲位した。'
     }
   };
 
@@ -14393,6 +14400,34 @@
           '<p><strong>ニーチェは1868年、ライプツィヒでワーグナーと初めて対面し、熱心な支持者から後年の批判者へと移っていった。</strong></p>' +
           '<p>音楽に強い関心を持っていたニーチェは、ワーグナーの芸術を支持し、バーゼルへ移った後もスイスのトリプシェンにあるワーグナーの邸宅をたびたび訪ねた。1872年の著作『悲劇の誕生』では、ワーグナーを好意的に論じている。</p>' +
           '<p>転機の一つは1876年のバイロイト音楽祭だった。ニーチェはワーグナーとの隔たりを感じ、その後、1878年の『人間的な、あまりにも人間的な』を機に公然と批判を始めた。最初の対面から決別まで、二人の関係は約十年で大きく姿を変えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-showa-emperor--go-mizunoo-emperor',
+      createdAt: '2026-12-22T03:21:39.919Z',
+      updatedAt: '2026-12-22T03:21:39.919Z',
+      a: W.gShowaEmperor,
+      b: W.gGoMizunooEmperor,
+      context: {
+        routeName: '長寿の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '歴代天皇の長寿記録',
+        score: [4, 3, 4, 4],
+        headline: '最長寿の記録で\n並んだ二人の天皇',
+        slug: 'showa-emperor--go-mizunoo-emperor',
+        relation: '昭和天皇 ── 歴代天皇の長寿記録 ── 後水尾天皇',
+        leftStation: '昭和天皇',
+        rightStation: '後水尾天皇',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1985年7月12日、昭和天皇は、記録の確かな歴代天皇の長寿で後水尾天皇に並んだ。</strong></p>' +
+          '<p>昭和天皇は翌13日に最長寿となる日数を迎えたが、本人の意向で長寿を祝う行事は行われなかった。『昭和天皇実録』の記述によれば、その日の昼食には侍従らから鰻重が献上され、天皇と皇后が一同と食事をともにした。</p>' +
+          '<p>長寿記録の相手となった後水尾天皇は1596年生まれの第108代天皇である。1629年12月22日、紫衣事件などをめぐる幕府との緊張のなか、明正天皇に譲位した。年を隔てた二人を結ぶのは、記録に残る日数と、その記録が動いた日付である。</p>'
       }
     }
   ];
