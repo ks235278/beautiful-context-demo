@@ -10944,5 +10944,25 @@ window.BC_SOURCES = {
    "url": "https://visit-chiyoda.tokyo/app/history/detail/19",
    "primary": true
   }
+ ],
+ "der-zauberberg--sigmund-freud": [
+  {
+   "title": "Reascending the magic mountain: Thomas Mann's Dr Krokowski and modern psychiatry – psychiatry in history",
+   "site": "The British Journal of Psychiatry / Cambridge University Press",
+   "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/reascending-the-magic-mountain-thomas-manns-dr-krokowski-and-modern-psychiatry-psychiatry-in-history/72D1801375B30F3F3FE2E02DA8E3CBEF",
+   "primary": true
+  },
+  {
+   "title": "魔の山",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E3%81%AE%E5%B1%B1",
+   "primary": false
+  },
+  {
+   "title": "ジークムント・フロイト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A0%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%83%AD%E3%82%A4%E3%83%88",
+   "primary": false
+  }
  ]
 };

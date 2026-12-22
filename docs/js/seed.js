@@ -2507,6 +2507,13 @@
       credit: '作者 Ōta Sukenobu／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Outa_Doukan.jpg',
       summary: '室町時代の武将。扇谷上杉氏の家宰として関東で活動し、江戸城を築いたことで知られる。'
+    },
+    gSigmundFreud: {
+      title: 'ジークムント・フロイト', type: '人物', year: '1856', creator: '精神科医（1856–1939）',
+      slug: 'sigmund-freud', order: 361, image: 'img/works/sigmund-freud.jpg',
+      credit: '作者 Max Halberstadt／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg',
+      summary: 'オーストリアの精神科医、精神分析学の創始者。無意識や夢の研究を通じ、精神医学や人文科学に影響を与えた。'
     }
   };
 
@@ -14561,6 +14568,34 @@
           '<p><strong>鎌倉の英勝寺は、太田道灌が住んだ屋敷跡に建てられたと伝わる尼寺である。</strong></p>' +
           '<p>英勝寺の境内に入る前、扇ガ谷の道を歩けば、寺の土地が道灌の名と結びついてきたことが見えてくる。日本遺産ポータルは、鎌倉市観光課の文責で、徳川家康の側室お勝の方が道灌の屋敷跡に寺を建立させたと紹介している。</p>' +
           '<p>道灌は扇谷上杉氏に仕え、江戸城を築いた武将として知られる。鎌倉の史跡碑にも、扇谷上杉家の屋敷と道灌の名が刻まれている。江戸の築城者を、鎌倉では寺の敷地と屋敷跡の伝承からたどれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-der-zauberberg--sigmund-freud',
+      createdAt: '2026-12-22T11:57:10.703Z',
+      updatedAt: '2026-12-22T11:57:10.703Z',
+      a: W.lZauberberg,
+      b: W.gSigmundFreud,
+      context: {
+        routeName: '診察室の山道',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'エドヒン・クロコフスキー',
+        score: [4, 4, 4, 5],
+        headline: '山の医師に宿る\nフロイトの思考',
+        slug: 'der-zauberberg--sigmund-freud',
+        relation: 'トーマス・マン『魔の山』 ── エドヒン・クロコフスキー ── ジークムント・フロイト',
+        leftStation: '『魔の山』',
+        rightStation: 'フロイト',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>『魔の山』の精神科医クロコフスキーには、ジークムント・フロイトの考えが刻まれている。1924年の小説は、精神分析が広がる時代の心の不合理な力を、療養所の診察室へ持ち込んだ。</strong></p>' +
+          '<p>2022年、英国精神医学雑誌に載った論考は、クロコフスキーをフロイトらの思想を体現する人物と読む。彼は症状を愛の力の隠れた現れとみなし、無意識に光を当てようとする。マンは当時の先端的な精神医学を小説に取り込みながら、その医師を神秘主義へ傾く姿として描き、距離も置いた。</p>' +
+          '<p>このつながりは、作中人物を通じて現実の思想家が小説へ入る「一つ先」の関係である。フロイト本人とマンの交流は後年に始まるが、クロコフスキーの診療には、無意識を探る精神分析の時代が先に映っていた。</p>'
       }
     }
   ];
