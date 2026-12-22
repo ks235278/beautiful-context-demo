@@ -10904,5 +10904,25 @@ window.BC_SOURCES = {
    "url": "https://tohoentertainmentonline.com/shop/e/eGS102/",
    "primary": true
   }
+ ],
+ "interstellar--hans-zimmer": [
+  {
+   "title": "A Life in Pictures: Christopher Nolan",
+   "site": "BAFTA",
+   "url": "https://www.bafta.org/media-centre/press-releases/a-life-in-pictures-christopher-nolan/",
+   "primary": true
+  },
+  {
+   "title": "Interstellar",
+   "site": "Hans Zimmer公式サイト",
+   "url": "https://hans-zimmer.com/product/interstellar/",
+   "primary": true
+  },
+  {
+   "title": "Interstellar – Original Motion Picture Soundtrack [Expanded Edition]",
+   "site": "WaterTower Music",
+   "url": "https://www.watertower-music.com/release/interstellar-original-motion-picture-soundtrack-expanded-edition/",
+   "primary": true
+  }
  ]
 };
