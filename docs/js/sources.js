@@ -11122,5 +11122,25 @@ window.BC_SOURCES = {
    "url": "https://www.hosp.keio.ac.jp/about/ayumi/",
    "primary": true
   }
+ ],
+ "guinness-world-records--yoshida-saori": [
+  {
+   "title": "Ｖ13吉田沙保里にギネス認定証",
+   "site": "日刊スポーツ",
+   "url": "https://www.nikkansports.com/sports/news/f-sp-tp0-20121014-1032494.html",
+   "primary": false
+  },
+  {
+   "title": "吉田 沙保里",
+   "site": "YOSHIDA SAORI OFFICIAL",
+   "url": "https://yoshidasaori.jp/",
+   "primary": true
+  },
+  {
+   "title": "Saori Yoshida: The greatest female wrestler of all time",
+   "site": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/news/icons/saori-yoshida-the-greatest-female-wrestler-of-all-time",
+   "primary": true
+  }
  ]
 };

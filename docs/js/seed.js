@@ -2563,6 +2563,13 @@
       credit: '作者 Niveous Johann／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Keio_Univ._Hospital.jpg',
       summary: '東京都新宿区信濃町にある大学病院。1920年に医学部とともに開院した。'
+    },
+    gYoshidaSaori: {
+      title: '吉田沙保里', type: '人物', year: '1982', creator: 'レスリング選手（1982–）',
+      slug: 'yoshida-saori', order: 369, image: 'img/works/yoshida-saori.jpg',
+      credit: '作者 Marcello Farina／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Saori_Yoshida_(cropped).jpg',
+      summary: '日本の女子レスリング選手。五輪3連覇と世界選手権13連覇を含む世界大会16連覇を記録した。'
     }
   };
 
@@ -14841,6 +14848,34 @@
           '<p><strong>1996年9月、執筆中に倒れた藤子・F・不二雄は、慶應義塾大学病院へ運ばれ、同院で亡くなった。</strong></p>' +
           '<p>藤子・F・不二雄ミュージアムの年譜には、9月23日に62年の生涯を閉じたとある。1996年当日の報道を転載した記録では、20日午後8時ごろ自宅で執筆中に倒れ、病院に運ばれたと記されている。</p>' +
           '<p>行き先は新宿区信濃町の慶應義塾大学病院だった。病院の沿革を開くと、その開院は1920年。漫画家の仕事机から救急搬送先へ、個人の年譜に記された最終日が、信濃町の病院の歴史と交差する。</p>'
+      }
+    },
+
+    {
+      id: 'seed-guinness-world-records--yoshida-saori',
+      createdAt: '2026-12-22T15:44:02.918Z',
+      updatedAt: '2026-12-22T15:44:02.918Z',
+      a: W.gGuinnessWorldRecords,
+      b: W.gYoshidaSaori,
+      context: {
+        routeName: '記録の認定',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '13大会連続世界一の認定',
+        score: [4, 4, 4, 3],
+        headline: '申請を待たずに\n記録を認定',
+        slug: 'guinness-world-records--yoshida-saori',
+        relation: '『ギネス世界記録』 ── 13大会連続世界一の認定 ── 吉田沙保里',
+        leftStation: 'ギネス世界記録',
+        rightStation: '吉田沙保里',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>吉田沙保里の五輪・世界選手権を通じた13大会連続世界一は、本人の申請を待たず、ギネス側の働き掛けで認定された。</strong></p>' +
+          '<p>2002年の世界選手権初優勝から、アテネ、北京、ロンドンの五輪3連覇を挟み、2012年9月の世界選手権で10連覇。計13大会連続の世界一となり、男子のアレクサンドル・カレリンが持っていた12大会連続の記録を更新した。</p>' +
+          '<p>同年10月、名古屋のイベントで吉田は認定証を受け取った。記録は達成者からの申請が原則とされるなか、今回はギネス側から働き掛けたと報じられている。世界記録を並べる書籍の名は、このとき記録を探し出し、認定する組織の名としても彼女の競技史に刻まれた。</p>'
       }
     }
   ];
