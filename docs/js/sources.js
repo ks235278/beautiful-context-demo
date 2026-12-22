@@ -11036,5 +11036,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E3%81%AE%E7%A5%AD%E5%85%B8",
    "primary": false
   }
+ ],
+ "niji-iro-no-trotsky--lev-trotsky": [
+  {
+   "title": "虹色のトロツキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E8%89%B2%E3%81%AE%E3%83%88%E3%83%AD%E3%83%84%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "虹色のトロツキー②",
+   "site": "中央公論新社",
+   "url": "https://www.chuko.co.jp/bunko/2000/03/203625.html",
+   "primary": true
+  },
+  {
+   "title": "レフ・トロツキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%95%E3%83%BB%E3%83%88%E3%83%AD%E3%83%84%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Leon Trotsky: Chronology of Trotsky's Life",
+   "site": "グラスゴー大学図書館",
+   "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/trotsky/chrono.html",
+   "primary": true
+  }
  ]
 };

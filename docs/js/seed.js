@@ -2535,6 +2535,13 @@
       credit: '作者 Los Angeles Times／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg',
       summary: 'フランスのファッションデザイナー。本名はガブリエル・シャネルで、20世紀の服飾に大きな影響を与えた。'
+    },
+    gLevTrotsky: {
+      title: 'レフ・トロツキー', type: '人物', year: '1879', creator: '政治家・革命家（1879–1940）',
+      slug: 'lev-trotsky', order: 365, image: 'img/works/lev-trotsky.jpg',
+      credit: 'レフ・トロツキーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B2_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87_%D0%A2%D1%80%D0%BE%D1%86%D0%BA%D0%B8%D0%B9.jpg',
+      summary: 'ロシア帝国領ウクライナ生まれの政治家、革命家。ソ連を追われ、1937年からメキシコに亡命した。'
     }
   };
 
@@ -14701,6 +14708,34 @@
           '<p><strong>1920年、ココ・シャネルはディアギレフに資金を提供し、『春の祭典』の再演を支えた。</strong></p>' +
           '<p>初演は1913年。ストラヴィンスキーの大編成の音楽とニジンスキーの振付で幕を開けたバレエは、七年後に再び舞台へ向かう。その再演を可能にしたのが、服飾デザイナーのシャネルによる資金援助だった。</p>' +
           '<p>シャネルは匿名を条件にしたと、自身の回想を引く研究論文は記す。金額は資料によって異なり、同論文は30万フランとする一方、別の研究書を紹介する資料には20万フランという記録もある。確かなのは、彼女の支援が作品の再演に結びついたことだ。舞台裏の資金が、打楽器のうねりをもう一度客席へ届けたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-niji-iro-no-trotsky--lev-trotsky',
+      createdAt: '2026-12-22T14:04:46.669Z',
+      updatedAt: '2026-12-22T14:04:46.669Z',
+      a: W.trotsky,
+      b: W.gLevTrotsky,
+      context: {
+        routeName: '満州招聘計画',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'トロツキー計画',
+        score: [4, 3, 4, 4],
+        headline: '満州へ招く計画は、\n亡命者の現実を借りた。',
+        slug: 'niji-iro-no-trotsky--lev-trotsky',
+        relation: '安彦良和『虹色のトロツキー』 ── トロツキー計画 ── レフ・トロツキー',
+        leftStation: '虹色のトロツキー',
+        rightStation: 'レフ・トロツキー',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1930年代後半、メキシコに亡命していたレフ・トロツキーを満州へ招く構想が、安彦良和『虹色のトロツキー』の筋を動かす。</strong></p>' +
+          '<p>満州国とメキシコは、地図の上では遠い。だが漫画の中では、建国大学の客員教授としてトロツキーを迎える計画が、石原莞爾の対ソ連策として掲げられ、辻少佐が実現に向けた特命を受ける。中央公論新社の紹介文も、その招請構想を物語の軸として記す。</p>' +
+          '<p>史実のトロツキーは、トルコ、フランス、ノルウェーを経て1937年にメキシコへ移り、亡命生活を送った。漫画はその海の向こうの現実を満州の政治劇へ引き寄せる。実際に招請があったという記録ではなく、遠隔地の革命家をめぐる構想を物語に組み込んだ接続である。</p>'
       }
     }
   ];
