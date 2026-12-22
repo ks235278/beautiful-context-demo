@@ -10924,5 +10924,25 @@ window.BC_SOURCES = {
    "url": "https://www.watertower-music.com/release/interstellar-original-motion-picture-soundtrack-expanded-edition/",
    "primary": true
   }
+ ],
+ "kamakura--ota-dokan": [
+  {
+   "title": "英勝寺",
+   "site": "日本遺産ポータルサイト（文化庁）",
+   "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1870/",
+   "primary": true
+  },
+  {
+   "title": "鎌倉史跡碑事典（扇谷上杉管領屋敷遺迹）",
+   "site": "鎌倉市民ネット",
+   "url": "https://www.kcn-net.org/sisekihi/ougi.htm",
+   "primary": false
+  },
+  {
+   "title": "千代田の人々（太田道灌）",
+   "site": "千代田区観光協会",
+   "url": "https://visit-chiyoda.tokyo/app/history/detail/19",
+   "primary": true
+  }
  ]
 };

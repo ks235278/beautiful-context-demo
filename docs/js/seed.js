@@ -2500,6 +2500,13 @@
       credit: '作者 Toho Company Ltd. (東宝株式会社, Tōhō Kabushiki-kaisha), © 1955／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gojira_no_gyakushu_poster.jpg',
       summary: '1955年公開の東宝映画。ゴジラに加え、新怪獣アンギラスが登場するシリーズ第2作。'
+    },
+    gOtaDokan: {
+      title: '太田道灌', type: '人物', year: '1432', creator: '武将（1432–1486）',
+      slug: 'ota-dokan', order: 360, image: 'img/works/ota-dokan.jpg',
+      credit: '作者 Ōta Sukenobu／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Outa_Doukan.jpg',
+      summary: '室町時代の武将。扇谷上杉氏の家宰として関東で活動し、江戸城を築いたことで知られる。'
     }
   };
 
@@ -14526,6 +14533,34 @@
           '<p><strong>ノーランは脚本を書く前、物語の感情的な核を記した手紙をジマーに渡し、その日のうちに返ってきた音楽を『インターステラー』のスコアの土台にした。</strong></p>' +
           '<p>BAFTAのインタビューでノーランは、ジマーにジャンルや宇宙のイメージを伝えず、「物語の背後にある寓話」と感情の話だけを手紙にしたと語る。ジマーには一日だけ与え、そこで書いたものを聴かせてもらう約束だった。</p>' +
           '<p>その一日の成果をノーランは、映画のほぼ全体に通じるスコアのようだったと振り返る。彼はその音楽を脚本執筆中に繰り返し聴き、後からSF映画だと明かした。映画の公式クレジットはジマーを音楽担当とし、サウンドトラックのクレジットにはノーランもプロデューサーとして並ぶ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kamakura--ota-dokan',
+      createdAt: '2026-12-22T05:27:52.184Z',
+      updatedAt: '2026-12-22T05:27:52.184Z',
+      a: W.gKamakura,
+      b: W.gOtaDokan,
+      context: {
+        routeName: '英勝寺の屋敷跡',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '英勝寺',
+        score: [3, 4, 3, 4],
+        headline: '鎌倉の尼寺に、\n道灌の屋敷跡。',
+        slug: 'kamakura--ota-dokan',
+        relation: '鎌倉 ── 英勝寺 ── 太田道灌',
+        leftStation: '鎌倉',
+        rightStation: '太田道灌',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>鎌倉の英勝寺は、太田道灌が住んだ屋敷跡に建てられたと伝わる尼寺である。</strong></p>' +
+          '<p>英勝寺の境内に入る前、扇ガ谷の道を歩けば、寺の土地が道灌の名と結びついてきたことが見えてくる。日本遺産ポータルは、鎌倉市観光課の文責で、徳川家康の側室お勝の方が道灌の屋敷跡に寺を建立させたと紹介している。</p>' +
+          '<p>道灌は扇谷上杉氏に仕え、江戸城を築いた武将として知られる。鎌倉の史跡碑にも、扇谷上杉家の屋敷と道灌の名が刻まれている。江戸の築城者を、鎌倉では寺の敷地と屋敷跡の伝承からたどれる。</p>'
       }
     }
   ];
