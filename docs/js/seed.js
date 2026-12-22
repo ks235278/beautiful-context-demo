@@ -2596,6 +2596,13 @@
       credit: '作者 George Dawe／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Alexander_I_of_Russia_by_G.Dawe_(c._1818-1825,_Royal_coll._of_UK)_(cropped).jpg',
       summary: 'ロシア帝国の皇帝。1801年から1825年まで在位し、ナポレオン戦争期のロシアを率いた。'
+    },
+    gLouisCole: {
+      title: 'ルイス・コール', type: '人物', year: '1986', creator: '音楽家（1986–）',
+      slug: 'louis-cole', order: 374, image: 'img/works/louis-cole.jpg',
+      credit: '作者 Gabriele Gemelli／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Louis_Cole_musician2.jpg',
+      summary: '米国のドラマー、作曲家、プロデューサー。ジェネヴィーヴ・アルターディとユニットKNOWERを組み、ファンクやジャズ、電子音楽を横断する。'
     }
   };
 
@@ -15014,6 +15021,34 @@
           '<p><strong>1819年6月24日、ロシア皇帝アレクサンドル1世は、のちの英国女王ヴィクトリアの洗礼で代父となった。</strong></p>' +
           '<p>アレクサンドル1世本人は式に出席せず、ヨーク公が代理を務めた。洗礼名「アレクサンドリナ」は皇帝の名にちなみ、ヴィクトリアの名と並んで彼女の正式名に残った。</p>' +
           '<p>1777年12月23日生まれの皇帝と、1819年生まれの王女。二人の接点は、年齢を超えた宮廷外交の儀礼にある。彼の誕生日を記す日に、ヴィクトリアの名の由来をたどると、幼い王女の洗礼にはロシア皇帝の名も刻まれていたことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-guy-fawkes--louis-cole',
+      createdAt: '2026-12-22T17:51:11.410Z',
+      updatedAt: '2026-12-22T17:51:11.410Z',
+      a: W.gGuyFawkes,
+      b: W.gLouisCole,
+      context: {
+        routeName: '反逆の音像',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '反体制の表現',
+        score: [4, 3, 4, 5],
+        headline: '火薬の反逆者、\n音で境界を越える。',
+        slug: 'guy-fawkes--louis-cole',
+        relation: 'ガイ・フォークス ── 反体制の表現 ── ルイス・コール',
+        leftStation: 'ガイ・フォークス',
+        rightStation: 'ルイス・コール',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>フォークスは後世、反逆の象徴として何度も姿を変えた。ルイス・コールは、ジャンルの境界を越える音で、ひとつの場に収まらない。</strong></p>' +
+          '<p>1605年、ガイ・フォークスは国会議事堂を爆破する火薬陰謀事件に加わり、火薬の点火役を担った。計画は阻止されたが、その名と姿は、のちに小説や『Vフォー・ヴェンデッタ』を経て、抗議のマスクへと変わっていく。</p>' +
+          '<p>一方、コールの音にはファンク、ジャズ、電子音楽が入り交じる。レーベルの紹介によれば、彼はひとつの音や場面に自分を縛らず、複雑さと感情の近さを並べてきた。火薬が権力の秩序を揺さぶろうとしたフォークスと、音の境界を揺さぶるコール。反逆の手段は違えど、既存の枠を越えようとする世界観が響き合う。</p>'
       }
     }
   ];

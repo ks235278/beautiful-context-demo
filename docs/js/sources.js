@@ -11228,5 +11228,31 @@ window.BC_SOURCES = {
    "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/alexander-i/",
    "primary": false
   }
+ ],
+ "guy-fawkes--louis-cole": [
+  {
+   "title": "The symbolism of Guy Fawkes",
+   "site": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/symbolism-of-guy-fawkes/",
+   "primary": true
+  },
+  {
+   "title": "Louis Cole / Artist / Ninja Tune",
+   "site": "Ninja Tune",
+   "url": "https://ninjatune.net/artist/louis-cole",
+   "primary": true
+  },
+  {
+   "title": "BIOGRAPHY",
+   "site": "ユニバーサル ミュージック ジャパン",
+   "url": "https://www.universal-music.co.jp/knower/biography/",
+   "primary": true
+  },
+  {
+   "title": "ガイ・フォークス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9",
+   "primary": false
+  }
  ]
 };
