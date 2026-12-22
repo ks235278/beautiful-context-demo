@@ -11208,5 +11208,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AB%E3%83%98%E3%83%BB%E3%83%AB%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%9C%E3%83%AB%E3%83%98%E3%82%B9",
    "primary": false
   }
+ ],
+ "victoria--alexander-i-of-russia": [
+  {
+   "title": "‘Dear Uncle King’: George IV and Princess Victoria",
+   "site": "Royal Central",
+   "url": "https://royalcentral.co.uk/features/dear-uncle-king-george-iv-and-princess-victoria-117899/",
+   "primary": false
+  },
+  {
+   "title": "A Royal Birthday",
+   "site": "Canterbury Museum",
+   "url": "https://www.canterburymuseum.com/explore/our-stories/a-royal-birthday",
+   "primary": true
+  },
+  {
+   "title": "Alexander I",
+   "site": "Fondation Napoléon",
+   "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/alexander-i/",
+   "primary": false
+  }
  ]
 };

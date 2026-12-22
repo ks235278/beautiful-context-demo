@@ -2589,6 +2589,13 @@
       credit: '作者 Grete Stern／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jorge_Luis_Borges_1951,_by_Grete_Stern_(full).jpg',
       summary: 'アルゼンチンの作家。短編集『エル・アレフ』などで知られ、幻想と哲学を交差させた物語を書いた。'
+    },
+    gAlexanderIOfRussia: {
+      title: 'アレクサンドル1世', type: '人物', year: '1777', creator: 'ロシア皇帝（1777–1825）',
+      slug: 'alexander-i-of-russia', order: 373, image: 'img/works/alexander-i-of-russia.jpg',
+      credit: '作者 George Dawe／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Alexander_I_of_Russia_by_G.Dawe_(c._1818-1825,_Royal_coll._of_UK)_(cropped).jpg',
+      summary: 'ロシア帝国の皇帝。1801年から1825年まで在位し、ナポレオン戦争期のロシアを率いた。'
     }
   };
 
@@ -14979,6 +14986,34 @@
           '<p><strong>ボルヘスは『エル・アレフ』の後記で、ウェルズの短編『水晶の卵』から影響を受けたと記している。</strong></p>' +
           '<p>『水晶の卵』では、結晶の中に遠い別世界が見える。ボルヘスは自作『エル・アレフ』に加え、『ザーヒル』にも同作の影響を感じる、と後記で述べた。</p>' +
           '<p>卵の中に異世界を映すウェルズの着想は、ボルヘスの物語では一点に宇宙全体が現れるイメージへつながる。本人の控えめな「影響を感じる」という言葉が、二人の作品を結ぶ確かな手がかりだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-victoria--alexander-i-of-russia',
+      createdAt: '2026-12-22T17:26:17.021Z',
+      updatedAt: '2026-12-22T17:26:17.021Z',
+      a: W.gVictoria,
+      b: W.gAlexanderIOfRussia,
+      context: {
+        routeName: '洗礼と誕生日',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1819年の洗礼式',
+        score: [4, 4, 4, 3],
+        headline: '名づけ親はロシア皇帝\n誕生日は12月23日',
+        slug: 'victoria--alexander-i-of-russia',
+        relation: 'ヴィクトリア ── 1819年の洗礼式 ── アレクサンドル1世',
+        leftStation: 'ヴィクトリア',
+        rightStation: 'アレクサンドル1世',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1819年6月24日、ロシア皇帝アレクサンドル1世は、のちの英国女王ヴィクトリアの洗礼で代父となった。</strong></p>' +
+          '<p>アレクサンドル1世本人は式に出席せず、ヨーク公が代理を務めた。洗礼名「アレクサンドリナ」は皇帝の名にちなみ、ヴィクトリアの名と並んで彼女の正式名に残った。</p>' +
+          '<p>1777年12月23日生まれの皇帝と、1819年生まれの王女。二人の接点は、年齢を超えた宮廷外交の儀礼にある。彼の誕生日を記す日に、ヴィクトリアの名の由来をたどると、幼い王女の洗礼にはロシア皇帝の名も刻まれていたことが見えてくる。</p>'
       }
     }
   ];
