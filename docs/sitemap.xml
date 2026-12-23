@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/yoshida-shoin--shokasonjuku/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/crime-and-punishment--uchida-roan/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/katsura-morimura--sayuri-yoshinaga/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jean-cocteau--edith-piaf/</loc><lastmod>2026-12-24</lastmod></url>
@@ -163,11 +164,11 @@
   <url><loc>https://beautifulcontext.com/c/fyodor-dostoevsky--ayn-rand/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/alan-moore--guy-fawkes/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-grapes-of-wrath--john-ford/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/yoshida-shoin--ekoin/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/yoshida-shoin--ekoin/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--matsue-tetsuaki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/natsume-soseki--tower-of-london/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/peter-gabriel--rosanna-arquette/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--yoshida-shoin/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--yoshida-shoin/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hannah-arendt--albert-einstein/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--steven-spielberg/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/francis-ford-coppola--spike-jonze/</loc><lastmod>2026-12-20</lastmod></url>
@@ -500,6 +501,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yoshida-shoin/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/shokasonjuku/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/crime-and-punishment/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/uchida-roan/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/katsura-morimura/</loc><lastmod>2026-12-24</lastmod></url>
@@ -735,7 +738,6 @@
   <url><loc>https://beautifulcontext.com/w/alan-moore/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-grapes-of-wrath/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/john-ford/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/yoshida-shoin/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kono-sekai-no-katasumi-ni/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/matsue-tetsuaki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-gabriel/</loc><lastmod>2026-12-20</lastmod></url>
@@ -912,7 +914,7 @@
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-23</lastmod></url>

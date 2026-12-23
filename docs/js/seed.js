@@ -2856,6 +2856,13 @@
       credit: '作者 Roan Uchida ( 内田魯庵 )／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Uchida-Roan.jpg',
       summary: '明治期の評論家、翻訳家、小説家。本名は貢で、魯庵や不知庵などの名で活動した。'
+    },
+    gShokasonjuku: {
+      title: '松下村塾', type: '場所', year: '1842', creator: '玉木文之進',
+      slug: 'shokasonjuku', order: 412, image: 'img/works/shokasonjuku.jpg',
+      credit: '作者 ぽこるん／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%B8%8B%E6%9D%91%E5%A1%BE.jpg',
+      summary: '萩城下の松本村に始まった私塾。吉田松陰が主宰した時期の塾舎は、現在も萩の松陰神社境内に残る。'
     }
   };
 
@@ -16618,6 +16625,34 @@
           '<p><strong>明治25年、内田魯庵は英訳をもとに『罪と罰』の前半を訳し、日本で初めてドストエフスキー作品を紹介した。</strong></p>' +
           '<p>魯庵の訳は全編ではなく、原作の半分までで刊行が止まった。国文学研究資料館の復刻書誌は、明治25年刊の巻之一と明治26年刊の巻之二を挙げ、英訳本を用いた部分訳と説明している。</p>' +
           '<p>この翻訳には二葉亭四迷も協力し、国立国会図書館の展示解説は、二人の協同訳とも言われると記す。魯庵がロシア語の語感を再現しようとした仕事は、異国の小説を明治の日本語へ渡す試みでもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yoshida-shoin--shokasonjuku',
+      createdAt: '2026-12-23T17:07:25.723Z',
+      updatedAt: '2026-12-23T17:07:25.723Z',
+      a: W.gYoshidaShoin,
+      b: W.gShokasonjuku,
+      context: {
+        routeName: '萩の学び舎',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '松下村塾での学び',
+        score: [2, 4, 4, 5],
+        headline: '幼い松陰も通った\n名を継いだ学び舎',
+        slug: 'yoshida-shoin--shokasonjuku',
+        relation: '吉田松陰 ── 松下村塾での学び ── 松下村塾',
+        leftStation: '吉田松陰',
+        rightStation: '松下村塾',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>松下村塾は、松陰が教えた場所であると同時に、幼い松陰自身が通った学び舎でもあった。</strong></p>' +
+          '<p>萩市の略年譜によれば、叔父の玉木文之進が自宅に塾を創始したのは1842年。松陰は兄の梅太郎らとそこに学んだ。塾は松陰が開いたものと思われがちだが、萩の松陰神社は、文之進が始めた私塾に名を付けたのが起こりだと説明する。</p>' +
+          '<p>その後、松陰の外叔・久保五郎左衛門が開いた塾へ名称が引き継がれ、松陰が主宰したのは1857年に杉家隣の小屋を塾舎にしてからである。現在、萩の松陰神社境内に残る塾舎は、この時期のものだ。城下の家で始まった小さな学びの場は、教える人と建物を変えながら、同じ名をつないでいった。</p>'
       }
     }
   ];

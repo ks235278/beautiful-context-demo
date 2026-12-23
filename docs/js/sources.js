@@ -12266,5 +12266,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
    "primary": false
   }
+ ],
+ "yoshida-shoin--shokasonjuku": [
+  {
+   "title": "吉田松陰・文 略年譜",
+   "site": "萩市",
+   "url": "https://www.city.hagi.lg.jp/site/humi-hanamoyu/h9366.html",
+   "primary": true
+  },
+  {
+   "title": "松下村塾（世界遺産）｜御由緒・松下村塾",
+   "site": "松陰神社（山口県萩市）",
+   "url": "https://showin-jinja.or.jp/about/syokasonjuku/index",
+   "primary": true
+  }
  ]
 };
