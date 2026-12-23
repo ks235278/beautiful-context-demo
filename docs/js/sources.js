@@ -12126,5 +12126,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC",
    "primary": false
   }
+ ],
+ "blade-runner--minority-report-2002": [
+  {
+   "title": "Blade Runner: anatomy of a classic",
+   "site": "英国映画協会（BFI）",
+   "url": "https://www.bfi.org.uk/features/blade-runner",
+   "primary": false
+  },
+  {
+   "title": "Minority Report",
+   "site": "Experimental",
+   "url": "https://experimental.design/work/minority-report",
+   "primary": true
+  }
  ]
 };
