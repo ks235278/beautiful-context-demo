@@ -11716,5 +11716,31 @@ window.BC_SOURCES = {
    "url": "https://30rou.asa10eiga.jp/",
    "primary": true
   }
+ ],
+ "elvis-presley--elvis-sandwich": [
+  {
+   "title": "エルヴィスサンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%B9%E3%82%B5%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "Food & Drink | August 2016",
+   "site": "Wacoan",
+   "url": "https://www.wacoan.com/food-drink-august-2016/",
+   "primary": false
+  },
+  {
+   "title": "This Elvis Sandwich Would've Been Fit for the King",
+   "site": "Epicurious",
+   "url": "https://www.epicurious.com/recipes-menus/elvis-sandwich-recipe-peanut-butter-banana-bacon-article",
+   "primary": false
+  },
+  {
+   "title": "Breakfast of champions: Elvis Presley’s breakfast sandwich",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/lifeandstyle/2015/apr/11/elvis-presley-sandwich-breakfast-of-champions",
+   "primary": false
+  }
  ]
 };
