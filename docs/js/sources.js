@@ -12280,5 +12280,25 @@ window.BC_SOURCES = {
    "url": "https://showin-jinja.or.jp/about/syokasonjuku/index",
    "primary": true
   }
+ ],
+ "gustave-flaubert--the-sorrows-of-young-werther": [
+  {
+   "title": "Flaubert et ses lectures",
+   "site": "フランス国立高等図書館学校（ENSSIB）",
+   "url": "https://www.enssib.fr/bibliotheque-numerique/documents/63404-flaubert-et-ses-lectures.pdf#page=25",
+   "primary": true
+  },
+  {
+   "title": "Gustave Flaubert: Romane und Erzählungen. Acht Bände",
+   "site": "Suhrkamp/Insel Verlag",
+   "url": "https://www.suhrkamp.de/werkausgabe/gustave-flaubert-romane-und-erzaehlungen-acht-baende-w-31",
+   "primary": true
+  },
+  {
+   "title": "Timeline: Goethe",
+   "site": "Metropolitan Opera",
+   "url": "https://www.metopera.org/discover/education/educator-guides/werther/timeline-goethe/",
+   "primary": false
+  }
  ]
 };

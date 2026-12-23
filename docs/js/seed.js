@@ -2863,6 +2863,13 @@
       credit: '作者 ぽこるん／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%B8%8B%E6%9D%91%E5%A1%BE.jpg',
       summary: '萩城下の松本村に始まった私塾。吉田松陰が主宰した時期の塾舎は、現在も萩の松陰神社境内に残る。'
+    },
+    gTheSorrowsOfYoungWerther: {
+      title: '『若きウェルテルの悩み』', type: '小説', year: '1774', creator: 'ヨハン・ヴォルフガング・フォン・ゲーテ',
+      slug: 'the-sorrows-of-young-werther', order: 413, image: 'img/works/the-sorrows-of-young-werther.jpg',
+      credit: '作者 Foto H.-P.Haack.／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Goethe_1774.JPG',
+      summary: 'ゲーテが1774年に発表した書簡体小説。若者ウェルテルの恋と内面を手紙を通して描く。'
     }
   };
 
@@ -16653,6 +16660,34 @@
           '<p><strong>松下村塾は、松陰が教えた場所であると同時に、幼い松陰自身が通った学び舎でもあった。</strong></p>' +
           '<p>萩市の略年譜によれば、叔父の玉木文之進が自宅に塾を創始したのは1842年。松陰は兄の梅太郎らとそこに学んだ。塾は松陰が開いたものと思われがちだが、萩の松陰神社は、文之進が始めた私塾に名を付けたのが起こりだと説明する。</p>' +
           '<p>その後、松陰の外叔・久保五郎左衛門が開いた塾へ名称が引き継がれ、松陰が主宰したのは1857年に杉家隣の小屋を塾舎にしてからである。現在、萩の松陰神社境内に残る塾舎は、この時期のものだ。城下の家で始まった小さな学びの場は、教える人と建物を変えながら、同じ名をつないでいった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-gustave-flaubert--the-sorrows-of-young-werther',
+      createdAt: '2026-12-23T17:33:11.653Z',
+      updatedAt: '2026-12-23T17:33:11.653Z',
+      a: W.gGustaveFlaubert,
+      b: W.gTheSorrowsOfYoungWerther,
+      context: {
+        routeName: '青春小説',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『十一月』への着想',
+        score: [4, 4, 4, 5],
+        headline: 'ウェルテルの影が\nフローベールの初期作に',
+        slug: 'gustave-flaubert--the-sorrows-of-young-werther',
+        relation: 'ギュスターヴ・フローベール ── 『十一月』への着想 ── 『若きウェルテルの悩み』',
+        leftStation: 'フローベール',
+        rightStation: '若きウェルテル',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>フローベールは1842年に書いた小説『十一月』で、ゲーテの『若きウェルテルの悩み』から着想を得ていた。</strong></p>' +
+          '<p>フローベールはパリで法律を学んでいた時期に『十一月』を執筆し、1842年10月に完成させたとされる。フランス国立高等図書館学校の研究論文は、この作品にウェルテルの影響が感じられると記している。</p>' +
+          '<p>『若きウェルテルの悩み』は1774年刊。ゲーテが若き日に経験した出来事をもとにした小説で、ヨーロッパ各地で読まれた。後のフローベールは、若い語り手の感情を描く自作に、先行する小説の影を重ねた。影響は単なる同時代の読書ではなく、作品を形づくる文学的な継承として確かめられる。</p>'
       }
     }
   ];
