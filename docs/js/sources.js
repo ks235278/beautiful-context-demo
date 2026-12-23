@@ -12020,5 +12020,31 @@ window.BC_SOURCES = {
    "url": "https://archives-etat-ge.ch/page_de_base/expositions-rousseau-genevois-chronologie-de-vie-de-jean-jacques-rousseau/",
    "primary": true
   }
+ ],
+ "wim-wenders--ryu-chishu": [
+  {
+   "title": "Tokyo-Ga",
+   "site": "IDFA Archive",
+   "url": "https://www.idfa.nl/en/film/33f14ba6-1b20-4195-a421-8affa468f2b2/tokyo-ga/",
+   "primary": false
+  },
+  {
+   "title": "Tokyo-Ga",
+   "site": "HanWay Films",
+   "url": "https://www.hanwayfilms.com/tokyo-ga",
+   "primary": true
+  },
+  {
+   "title": "笠智衆",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%99%BA%E8%A1%86",
+   "primary": false
+  },
+  {
+   "title": "ヴィム・ヴェンダース",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B9",
+   "primary": false
+  }
  ]
 };

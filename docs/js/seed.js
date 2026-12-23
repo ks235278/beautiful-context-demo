@@ -2793,6 +2793,13 @@
       credit: '作者 Maurice Quentin de La Tour／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg',
       summary: 'ジュネーヴ生まれの哲学者・著述家・作曲家。『社会契約論』や『エミール』を著し、音楽論や作曲にも取り組んだ。'
+    },
+    gRyuChishu: {
+      title: '笠智衆', type: '人物', year: '1904', creator: '俳優（1904–1993）',
+      slug: 'ryu-chishu', order: 403, image: 'img/works/ryu-chishu.jpg',
+      credit: '作者 東京朝日新聞社・大阪朝日新聞社 Tokyo Asahi Shinbun & Osaka Asahi Shinbun.／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Chishu_Ryu_1940_IMG_20201231_0001_(grayscale).jpg',
+      summary: '熊本県生まれの俳優。小津安二郎監督の作品に数多く出演し、『東京物語』などで知られる。'
     }
   };
 
@@ -16219,6 +16226,34 @@
           '<p><strong>ルソーの思想は、カントの道徳哲学に深く影響したとされる。カントが『エミール』を読みふけり、日課の散歩を忘れたという逸話も伝わる。</strong></p>' +
           '<p>二人を結ぶのは、思想の近さだけではない。『社会契約論』でルソーが論じた、共同体全体の意志と法のあり方は、カントの道徳哲学における普遍的な法則の考えにも響いたと、スタンフォード哲学百科事典は解説する。</p>' +
           '<p>カントの家に飾られていた唯一の肖像画がルソーだったという話も、同百科事典に記されている。歩みを刻む散歩の時間を止めた読書の逸話とともに、ルソーの思想がカントの思索の深いところまで届いていたことを伝える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-wim-wenders--ryu-chishu',
+      createdAt: '2026-12-23T11:04:15.954Z',
+      updatedAt: '2026-12-23T11:04:15.954Z',
+      a: W.wenders,
+      b: W.gRyuChishu,
+      context: {
+        routeName: '東京での対話',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『東京画』',
+        score: [3, 4, 4, 5],
+        headline: '遠い東京を探した監督\n小津の俳優に会う',
+        slug: 'wim-wenders--ryu-chishu',
+        relation: 'ヴィム・ヴェンダース ── 『東京画』 ── 笠智衆',
+        leftStation: 'ヴェンダース',
+        rightStation: '笠智衆',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1985年の東京で、ヴィム・ヴェンダースは小津安二郎の映画をたどり、笠智衆に話を聞いた。</strong></p>' +
+          '<p>ヴェンダースが日本を訪れたのは、小津が描いた東京の痕跡を探すためだった。ドキュメンタリー『東京画』で、彼は小津作品の主演俳優だった笠と、撮影監督の厚田雄春に会い、長年の共同作業について語りを記録する。</p>' +
+          '<p>鎌倉の墓を訪ねる旅は、映画の中に残る東京を探す旅でもある。スクリーンで小津の家族を演じた笠の声が、海の向こうから来た監督に、作品の背後にいた人々の記憶を渡した。『東京画』は、その出会いを映像として留めている。</p>'
       }
     }
   ];
