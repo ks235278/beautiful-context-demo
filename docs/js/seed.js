@@ -2800,6 +2800,13 @@
       credit: '作者 東京朝日新聞社・大阪朝日新聞社 Tokyo Asahi Shinbun & Osaka Asahi Shinbun.／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Chishu_Ryu_1940_IMG_20201231_0001_(grayscale).jpg',
       summary: '熊本県生まれの俳優。小津安二郎監督の作品に数多く出演し、『東京物語』などで知られる。'
+    },
+    gIsabelIiSpain: {
+      title: 'イサベル2世', type: '人物', year: '1830', creator: 'スペイン女王（1830–1904）',
+      slug: 'isabel-ii-spain', order: 404, image: 'img/works/isabel-ii-spain.jpg',
+      credit: '作者 Jean Laurent／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg',
+      summary: '1830年生まれのスペイン女王。在位は1833年から1868年まで。'
     }
   };
 
@@ -16254,6 +16261,34 @@
           '<p><strong>1985年の東京で、ヴィム・ヴェンダースは小津安二郎の映画をたどり、笠智衆に話を聞いた。</strong></p>' +
           '<p>ヴェンダースが日本を訪れたのは、小津が描いた東京の痕跡を探すためだった。ドキュメンタリー『東京画』で、彼は小津作品の主演俳優だった笠と、撮影監督の厚田雄春に会い、長年の共同作業について語りを記録する。</p>' +
           '<p>鎌倉の墓を訪ねる旅は、映画の中に残る東京を探す旅でもある。スクリーンで小津の家族を演じた笠の声が、海の向こうから来た監督に、作品の背後にいた人々の記憶を渡した。『東京画』は、その出会いを映像として留めている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-louis-philippe--isabel-ii-spain',
+      createdAt: '2026-12-23T11:30:39.204Z',
+      updatedAt: '2026-12-23T11:30:39.204Z',
+      a: W.gLouisPhilippe,
+      b: W.gIsabelIiSpain,
+      context: {
+        routeName: '王家の婚姻',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1846年の二重婚',
+        score: [4, 3, 4, 4],
+        headline: '王女の婚姻が\n欧州を動かす',
+        slug: 'louis-philippe--isabel-ii-spain',
+        relation: 'ルイ・フィリップ ── 1846年の二重婚 ── イサベル2世',
+        leftStation: 'ルイ・フィリップ',
+        rightStation: 'イサベル2世',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1846年、ルイ・フィリップの外交が関わる二つの婚姻が同日に結ばれた。スペイン女王イサベル2世は従兄のフランシスコ・デ・アシスと、妹ルイサ・フェルナンダはルイ・フィリップの息子モンパンシエ公と結婚した。</strong></p>' +
+          '<p>当時、フランスとイギリスは、スペイン王室の婚姻がどちらの勢力を強めるかを警戒していた。スペイン王室コレクションの解説によれば、両国はイサベルの相手をフェリペ5世の子孫に限ることで合意し、候補の絞り込みを経てフランシスコ・デ・アシスが選ばれた。</p>' +
+          '<p>同じ1846年10月10日、妹の結婚相手にはフランス王の末子アントワーヌが選ばれた。ルイ・フィリップにとっては息子の縁組でスペインとの結びつきを強める機会となり、イサベルにとっては、周辺国の思惑が交差するなかで決まった王室の婚姻だった。</p>'
       }
     }
   ];

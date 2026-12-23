@@ -12046,5 +12046,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B9",
    "primary": false
   }
+ ],
+ "louis-philippe--isabel-ii-spain": [
+  {
+   "title": "Isabel II [Isabella II]",
+   "site": "Banco de España コレクション",
+   "url": "https://coleccion.bde.es/wca/en/secciones/coleccion/obras/isabel-ii-p_55.html",
+   "primary": true
+  },
+  {
+   "title": "Léonce de Lavergne, économiste, homme politique et homme de lettres",
+   "site": "Conseil d’État",
+   "url": "https://www.conseil-etat.fr/Media/actualites/documents/actes-et-colloques-pdf/hm-10-conferences-vincent-wright-et-colloque-leon-blum#page=31",
+   "primary": true
+  },
+  {
+   "title": "ルイ・フィリップ (フランス王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };
