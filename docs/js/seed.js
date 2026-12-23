@@ -2772,6 +2772,13 @@
       credit: '作者 Tamago Moffle／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:HeijokyusekiDaigokuden.jpg',
       summary: '古代宮城の中心に置かれた正殿。飛鳥浄御原宮では、エビノコ郭の正殿が『日本書紀』に見える大極殿にあたるとする説がある。'
+    },
+    gReinholdMessner: {
+      title: 'ラインホルト・メスナー', type: '人物', year: '1944', creator: '登山家（1944–）',
+      slug: 'reinhold-messner', order: 400, image: 'img/works/reinhold-messner.jpg',
+      credit: '作者 A.Savin／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Reinhold_Messner_in_Koeln_2009.jpg',
+      summary: 'イタリア・南チロル出身の登山家、冒険家、作家。1986年に人類初の8000メートル峰全14座登頂を達成した。'
     }
   };
 
@@ -16114,6 +16121,34 @@
           '<p><strong>天武天皇は681年、飛鳥浄御原宮の大極殿に諸臣を集め、律令制定に着手した。発掘されたエビノコ郭の正殿は、その記録に登場する殿舎とみられている。</strong></p>' +
           '<p>エビノコ郭は飛鳥宮の内郭の東南に加えられた区画で、中央には飛鳥宮跡で最大級の正殿があった。国立歴史民俗博物館の研究論文は、この建物を『日本書紀』の天武10年（681）条に記された「大極殿」とみたい、と慎重に述べている。</p>' +
           '<p>奈良県の解説によれば、天武天皇は同年に飛鳥浄御原令の制定に着手した。後世の宮城では朝堂院の正殿として儀式や政務の舞台となる大極殿。その呼び名の早い例が、天武の国づくりと結びつく飛鳥宮に見える。建物の比定には説があるが、政治の場を整える動きは、宮の空間にも刻まれていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-werner-herzog--reinhold-messner',
+      createdAt: '2026-12-23T09:49:21.442Z',
+      updatedAt: '2026-12-23T09:49:21.442Z',
+      a: W.gWernerHerzog,
+      b: W.gReinholdMessner,
+      context: {
+        routeName: '山から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『彼方へ』',
+        score: [3, 4, 4, 4],
+        headline: '登山家の着想が\n山岳映画になった',
+        slug: 'werner-herzog--reinhold-messner',
+        relation: 'ヴェルナー・ヘルツォーク ── 『彼方へ』 ── ラインホルト・メスナー',
+        leftStation: 'ヘルツォーク',
+        rightStation: 'メスナー',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1991年、ヴェルナー・ヘルツォークはラインホルト・メスナーの着想をもとに、パタゴニアのセロ・トーレを舞台にした映画『彼方へ』を発表した。</strong></p>' +
+          '<p>映画は、セロ・トーレ登頂をめぐるプロ登山家とフリークライマーの競争を描く。メスナーの着想は、山を登る本人の経験から、山をめぐる人間の対立を描く物語へ移された。</p>' +
+          '<p>作品の原題は『Cerro Torre: Schrei aus Stein』。映画配給元の紹介によれば、物語は1959年のセロ・トーレ初登頂をめぐる歴史的要素も取り込んでいる。登山家の名が企画の出発点にあり、監督ヘルツォークの映画として結実した一本である。</p>'
       }
     }
   ];

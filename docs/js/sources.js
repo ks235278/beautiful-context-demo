@@ -11948,5 +11948,25 @@ window.BC_SOURCES = {
    "url": "https://www.takenaka.co.jp/ja/majorworks/41909982010.html",
    "primary": true
   }
+ ],
+ "werner-herzog--reinhold-messner": [
+  {
+   "title": "ヴェルナー・ヘルツォーク",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%BB%E3%83%98%E3%83%AB%E3%83%84%E3%82%A9%E3%83%BC%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "Schrei aus Stein",
+   "site": "ARTHAUS（STUDIOCANAL）",
+   "url": "https://www.arthaus.de/schrei_aus_stein_1991",
+   "primary": true
+  },
+  {
+   "title": "ラインホルト・メスナー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%9B%E3%83%AB%E3%83%88%E3%83%BB%E3%83%A1%E3%82%B9%E3%83%8A%E3%83%BC",
+   "primary": false
+  }
  ]
 };
