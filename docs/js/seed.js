@@ -2685,6 +2685,13 @@
       credit: '作者 Published by Macmillan Publishers (For jurisdictions that do／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gone_with_the_Wind_(1936,_first_edition_cover).jpg',
       summary: 'マーガレット・ミッチェルが1936年に刊行した長編小説。南北戦争期のジョージア州を舞台に、スカーレット・オハラの人生を描く。'
+    },
+    gFelixMendelssohn: {
+      title: 'フェリックス・メンデルスゾーン', type: '人物', year: '1809', creator: '作曲家（1809–1847）',
+      slug: 'felix-mendelssohn', order: 387, image: 'img/works/felix-mendelssohn.jpg',
+      credit: '作者 Eduard Magnus／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_(1846).jpg',
+      summary: 'ドイツの作曲家、指揮者、ピアニスト。歌曲や『夏の夜の夢』などを残した。'
     }
   };
 
@@ -15523,6 +15530,34 @@
           '<p><strong>ヴィヴィアン・リーはマーガレット・ミッチェルの小説を読み、映画化を進めていたデヴィッド・O・セルズニックに面会を求めた。やがて彼女は、映画版でスカーレット・オハラを演じることになる。</strong></p>' +
           '<p>小説は1936年に刊行された。出版社の紹介によれば、南北戦争と再建期のジョージアを舞台に、スカーレットの物語を描き、1937年にピューリッツァー賞を受けた作品である。リーが読んだ本は、映画の企画を動かす一冊であると同時に、彼女が演じる人物との最初の接点でもあった。</p>' +
           '<p>リーは1939年の映画でスカーレット役を演じ、その演技でアカデミー主演女優賞を受賞した。読者として映画化を意識したリーが、作品の顔となる役にたどり着いた経緯には、本から舞台へ、さらに映画へと物語が渡る時代の流れが刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-franz-liszt--felix-mendelssohn',
+      createdAt: '2026-12-23T01:00:16.284Z',
+      updatedAt: '2026-12-23T01:00:16.284Z',
+      a: W.gFranzLiszt,
+      b: W.gFelixMendelssohn,
+      context: {
+        routeName: '歌曲の鍵盤化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '《メンデルスゾーンの歌曲》S.547',
+        score: [3, 3, 4, 4],
+        headline: '歌声を鍵盤へ\nリストの編曲術',
+        slug: 'franz-liszt--felix-mendelssohn',
+        relation: 'フランツ・リスト ── 《メンデルスゾーンの歌曲》S.547 ── フェリックス・メンデルスゾーン',
+        leftStation: 'フランツ・リスト',
+        rightStation: 'メンデルスゾーン',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>メンデルスゾーンの歌曲は、リストの手で、歌声のないピアノ独奏曲へ姿を変えた。</strong></p>' +
+          '<p>1840年に刊行された《メンデルスゾーンの歌曲》S.547は、メンデルスゾーンの歌曲七曲をリストがピアノ独奏用に編曲した曲集である。「歌の翼に」や「新しい恋」も含まれる。</p>' +
+          '<p>原曲では詩の言葉と声が旋律を支える。リストはその旋律を鍵盤に移し、伴奏にも手を加えた。二人は友人としても知られるが、ここで残ったのは、相手の歌曲を別の楽器と演奏様式へ渡す仕事だった。</p>'
       }
     }
   ];

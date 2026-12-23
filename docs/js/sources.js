@@ -11570,5 +11570,31 @@ window.BC_SOURCES = {
    "url": "https://www.oscars.org/oscars/ceremonies/1940/memorable-moments",
    "primary": true
   }
+ ],
+ "franz-liszt--felix-mendelssohn": [
+  {
+   "title": "Mendelssohns Lieder, S.547 (Liszt, Franz)",
+   "site": "IMSLP",
+   "url": "https://imslp.org/wiki/Mendelssohns_Lieder,_S.547_(Liszt,_Franz)",
+   "primary": false
+  },
+  {
+   "title": "Mendelssohns Lieder, S547 (Mendelssohn/Liszt)",
+   "site": "Hyperion Records",
+   "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W11147_66481",
+   "primary": true
+  },
+  {
+   "title": "フランツ・リスト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "フェリックス・メンデルスゾーン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3",
+   "primary": false
+  }
  ]
 };
