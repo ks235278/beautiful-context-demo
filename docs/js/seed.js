@@ -2821,6 +2821,13 @@
       credit: '作者 Original cover illustration by Francis Cugat (1893–1981) and／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Great_Gatsby_Cover_1925_Retouched.jpg',
       summary: 'F・スコット・フィッツジェラルドが1925年に発表した小説。富と成功を求める人々を、語り手ニックの視点から描く。'
+    },
+    gDiana: {
+      title: 'ダイアナ', type: '人物', year: '1961', creator: '英国の元皇太子妃（1961–1997）',
+      slug: 'diana', order: 407, image: 'img/works/diana.jpg',
+      credit: '作者 John Mathew Smith & www.celebrity-photos.com from Laurel Mar／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2).jpg',
+      summary: '英国の元皇太子妃。1981年にチャールズ皇太子と結婚し、慈善活動や公務を通じて広く知られた。'
     }
   };
 
@@ -16443,6 +16450,34 @@
           '<p><strong>2010年に復原された平城宮跡の第一次大極殿は、文部科学省が設計・監理を担った建物である。</strong></p>' +
           '<p>大極殿正殿は、天皇の即位式など国家的な儀式に使われた平城宮の中核施設だった。遺構がほとんど残らないなか、奈良文化財研究所が発掘調査や同時代建築の研究を重ね、復原案をまとめた。</p>' +
           '<p>その案を形にする事業で、設計・監理欄に記されるのが文部科学省と文化財建造物保存技術協会だ。木造の伝統的な姿を再現しつつ、基壇に免震装置を組み込み、現代の建築基準法に適合させた。古代の儀礼空間は、調査と行政、建築技術が交わって現在の建物になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edward-elgar--diana',
+      createdAt: '2026-12-23T14:03:11.240Z',
+      updatedAt: '2026-12-23T14:03:11.240Z',
+      a: W.gEdwardElgar,
+      b: W.gDiana,
+      context: {
+        routeName: '追悼の音楽',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2007年の追悼礼拝',
+        score: [3, 4, 4, 3],
+        headline: '追悼礼拝に響いた\nエルガーの曲',
+        slug: 'edward-elgar--diana',
+        relation: 'エドワード・エルガー ── 2007年の追悼礼拝 ── ダイアナ',
+        leftStation: 'エルガー',
+        rightStation: 'ダイアナ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>2007年、ダイアナの没後10年を記念する礼拝で、エルガーの「ニムロッド」が演奏された。</strong></p>' +
+          '<p>礼拝の式次第には、エルガーの『エニグマ変奏曲』から「ニムロッド」を、アンドルー・ガント編曲でイントロイトとして演奏すると記されている。礼拝前の音楽にも、エルガーの弦楽セレナードが含まれていた。</p>' +
+          '<p>二人を結んだのは、同時代の交流ではなく、ダイアナを追悼する公の場で選ばれた音楽だった。エルガーの作品は、英国の作曲家の曲が並ぶ式次第の中で、礼拝の導入を担った。</p>'
       }
     }
   ];

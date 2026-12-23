@@ -12154,5 +12154,19 @@ window.BC_SOURCES = {
    "url": "https://www.kkr.mlit.go.jp/plan/happyou/thesises/2020/ol9a8v000004c2iz-att/ino2-16.pdf#page=1",
    "primary": true
   }
+ ],
+ "edward-elgar--diana": [
+  {
+   "title": "Diana memorial: order of service",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/uk/2007/aug/31/monarchy",
+   "primary": false
+  },
+  {
+   "title": "Princess Diana ballet",
+   "site": "The Standard",
+   "url": "https://www.standard.co.uk/culture/theatre/princess-diana-ballet-7295855.html",
+   "primary": false
+  }
  ]
 };
