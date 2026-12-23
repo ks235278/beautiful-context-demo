@@ -12340,5 +12340,31 @@ window.BC_SOURCES = {
    "url": "https://enpaku.w.waseda.jp/book-matsuokakazukoten-top/book-matsuokakazukoten4/",
    "primary": true
   }
+ ],
+ "gessho--shimazu-nariakira": [
+  {
+   "title": "月照",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E7%85%A7",
+   "primary": false
+  },
+  {
+   "title": "2012年3月 月照上人遺跡の碑（鹿児島市金生町）",
+   "site": "鹿児島商工会議所",
+   "url": "https://www.kagoshima-cci.or.jp/?page_id=23530",
+   "primary": true
+  },
+  {
+   "title": "2018年1月 月照の墓（鹿児島市南林寺町）",
+   "site": "鹿児島商工会議所",
+   "url": "https://www.kagoshima-cci.or.jp/?page_id=15557",
+   "primary": true
+  },
+  {
+   "title": "西郷隆盛｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/85/",
+   "primary": true
+  }
  ]
 };

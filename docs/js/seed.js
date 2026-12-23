@@ -2877,6 +2877,13 @@
       credit: '坪内逍遥の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shoyo_Tsubouchi_cropped.jpg',
       summary: '明治から昭和にかけて活動した小説家・評論家・翻訳家・劇作家。シェイクスピア作品の全訳を手がけた。'
+    },
+    gShimazuNariakira: {
+      title: '島津斉彬', type: '人物', year: '1809', creator: '薩摩藩主（1809–1858）',
+      slug: 'shimazu-nariakira', order: 415, image: 'img/works/shimazu-nariakira.jpg',
+      credit: '作者 Hannah／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shimazu_Nariakira.jpg',
+      summary: '幕末の薩摩藩主。西郷隆盛らを登用し、藩の近代化を進めた。'
     }
   };
 
@@ -16751,6 +16758,34 @@
           '<p><strong>坪内逍遥は『夏の夜の夢』を「真夏の夜の夢」と訳し、この題が日本で広く使われるきっかけをつくった。原題の midsummer night が指す季節を、日本語でどう表すかが訳題の違いにつながっている。</strong></p>' +
           '<p>坪内訳の『眞夏の夜乃夢』は早稲田大学出版部から刊行された。逍遥はシェイクスピアの翻訳を「わが国劇の向上に資するため」と位置づけ、英文学の紹介にとどめず、舞台で演じられる脚本を目指した。訳語の選択にも、作品を日本の劇場へ届けようとする姿勢が表れている。</p>' +
           '<p>一方、1940年に土居光知は「夏の夜の夢」と訳した。日本語版の解説によれば、英国の夏至の夜は日本で「真夏」と聞いて想像される季節感とは異なるため、土居は「夏の夜」を選んだという。同じ midsummer night を「真夏」とするか「夏」とするかで、題名が描く夜の印象も変わる。二つの訳題は、翻訳者が季節の言葉をどう受け止めたかを伝えている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-gessho--shimazu-nariakira',
+      createdAt: '2026-12-23T19:16:21.787Z',
+      updatedAt: '2026-12-23T19:16:21.787Z',
+      a: W.gGessho,
+      b: W.gShimazuNariakira,
+      context: {
+        routeName: '斉彬と月照',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '斉彬の死と月照保護',
+        score: [3, 4, 4, 5],
+        headline: '斉彬の死が、\n月照を薩摩へ導く。',
+        slug: 'gessho--shimazu-nariakira',
+        relation: '月照 ── 斉彬の死と月照保護 ── 島津斉彬',
+        leftStation: '月照',
+        rightStation: '島津斉彬',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>安政5年（1858年）に島津斉彬が急死すると、月照は安政の大獄の弾圧を逃れ、斉彬の命で京都にいた西郷隆盛を頼って薩摩へ向かった。</strong></p>' +
+          '<p>月照は清水寺成就院の僧で、将軍継嗣問題では一橋派に加わった。斉彬も一橋慶喜を次期将軍に推しており、月照は斉彬の幕政改革にも協力していたとされる。</p>' +
+          '<p>斉彬の死後、藩の方針は変わり、薩摩藩庁は月照の保護を拒んで日向送りを命じた。斉彬の死は、月照を薩摩へ向かわせた契機であると同時に、彼の身を守るはずだった土地を危険な場所へ変えた。</p>'
       }
     }
   ];
