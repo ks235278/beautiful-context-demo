@@ -11888,5 +11888,25 @@ window.BC_SOURCES = {
    "url": "https://www.kaldi.co.jp/recipe/elvis-sandwich.html",
    "primary": true
   }
+ ],
+ "kojiki--temmu-tenno": [
+  {
+   "title": "古事記",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BA%8B%E8%A8%98",
+   "primary": false
+  },
+  {
+   "title": "1.古事記 - 歴史と物語",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/01.html",
+   "primary": true
+  },
+  {
+   "title": "天武天皇",
+   "site": "奈良県観光公式サイト（奈良県ビジターズビューロー）",
+   "url": "https://yamatoji.nara-kankou.or.jp/artifact/0000000072",
+   "primary": false
+  }
  ]
 };

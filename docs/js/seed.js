@@ -2758,6 +2758,13 @@
       credit: '作者 Ice Man from France／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Lexus_2054_Minority_Report_concept1.jpg',
       summary: 'フィリップ・K・ディックの短編をもとにしたSF映画。予知を使って犯罪を防ぐ近未来の警察組織を描く。'
+    },
+    gTemmuTenno: {
+      title: '天武天皇', type: '人物', year: '686', creator: '天皇（生年不詳–686）',
+      slug: 'temmu-tenno', order: 398, image: 'img/works/temmu-tenno.jpg',
+      credit: '作者 Xwdgtpwga／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%AD%A6%E5%A4%A9%E7%9A%87%E5%BE%A1%E5%BD%B1%E3%80%81%E9%87%91%E5%89%9B%E5%B1%B1%E5%AF%BA%E6%89%80%E8%94%B5.jpg',
+      summary: '飛鳥時代の第40代天皇。672年の壬申の乱を経て即位し、古代国家の制度整備を進めた。'
     }
   };
 
@@ -16016,6 +16023,34 @@
           '<p><strong>エルヴィスサンドとパンは、具を挟む関係にあるだけではない。日本の店では、ふっくらした食パンが南部生まれの料理を支えている。</strong></p>' +
           '<p>ドールのインタビューで、ロカビリー歌手のビリー諸川は、エルヴィスサンドをピーナッツバター、ソテーしたバナナ、ベーコンをパンに挟むアメリカ南部の料理と説明する。エルヴィスの好物として広まり、その名で呼ばれるようになったという。</p>' +
           '<p>諸川が営む東京の店では、メアリー・ジェンキンスのレシピブックをもとにしながら、パンには日本人が好むふっくらした食パンを使う。ドール掲載の作り方でも、食パンを軽くトーストし、具を挟んでからバターで表面を焼く。パンは具の土台であり、焼き目を受け止める外側でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kojiki--temmu-tenno',
+      createdAt: '2026-12-23T08:32:57.060Z',
+      updatedAt: '2026-12-23T08:32:57.060Z',
+      a: W.gKojiki,
+      b: W.gTemmuTenno,
+      context: {
+        routeName: '記憶から史書へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '帝紀と旧辞の誦習',
+        score: [3, 4, 4, 5],
+        headline: '天皇の命は、\n記憶を史書にした。',
+        slug: 'kojiki--temmu-tenno',
+        relation: '『古事記』 ── 帝紀と旧辞の誦習 ── 天武天皇',
+        leftStation: '古事記',
+        rightStation: '天武天皇',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『古事記』の序によれば、天武天皇は稗田阿礼に帝紀と旧辞を誦習させ、その計画は崩御後、太安万侶の筆録を経て712年に結実した。</strong></p>' +
+          '<p>天武が問題にしたのは、諸氏族に伝わる記録の誤りや食い違いだった。稗田阿礼が伝承を記憶し、後に太安万侶が書き留めるという、声と文字をつなぐ工程が『古事記』の成立譚に刻まれている。</p>' +
+          '<p>ただし、天武の時代に完成した本ではない。国立公文書館の解説によれば、天武の死で事業はいったん中断し、元明天皇の命で再開され、和銅5年（712）に進呈された。始まりを命じた天皇と、完成した書物のあいだには、世代をまたぐ時間がある。</p>'
       }
     }
   ];
