@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--kawai-hayao/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/senda-koreya--kobayashi-takiji/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/gedo-senki-2006--the-wind-rises/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elvis-presley--elvis-sandwich/</loc><lastmod>2026-12-23</lastmod></url>
@@ -444,9 +445,9 @@
   <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--war-of-the-worlds-2005/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--interstellar/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/interstellar--spaceship-earth/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--jidai-no-kishimi/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--jidai-no-kishimi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jidai-no-kishimi--hannah-arendt/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--homme-less/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--homme-less/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/do-androids-dream--blade-runner/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/isaac-asimov--do-androids-dream/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/greg-egan--blade-runner-2049/</loc><lastmod>2026-12-23</lastmod></url>
@@ -477,6 +478,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/washida-kiyokazu/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kawai-hayao/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/senda-koreya/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kobayashi-takiji/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gedo-senki-2006/</loc><lastmod>2026-12-23</lastmod></url>
@@ -858,7 +861,6 @@
   <url><loc>https://beautifulcontext.com/w/nineteen-eighty-four/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/better-call-saul/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/spaceship-earth/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/washida-kiyokazu/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jidai-no-kishimi/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/greg-egan/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/foundation/</loc><lastmod>2026-11-04</lastmod></url>
@@ -875,10 +877,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-23</lastmod></url>

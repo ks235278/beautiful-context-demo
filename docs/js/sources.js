@@ -11788,5 +11788,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C",
    "primary": false
   }
+ ],
+ "washida-kiyokazu--kawai-hayao": [
+  {
+   "title": "臨床とことば 心理学と哲学のあわいに探る臨床の知",
+   "site": "CEメディアハウス",
+   "url": "https://books.cccmh.co.jp/list/detail/877/",
+   "primary": true
+  },
+  {
+   "title": "臨床とことば : 心理学と哲学のあわいに探る臨床の知",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004052871",
+   "primary": true
+  },
+  {
+   "title": "河合隼雄の誕生日に～この一年で出版された本たち＋α～（2026年6月23日）",
+   "site": "河合隼雄財団",
+   "url": "https://www.kawaihayao.jp/ja/information/3922.html",
+   "primary": true
+  }
  ]
 };
