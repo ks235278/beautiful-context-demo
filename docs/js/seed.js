@@ -2807,6 +2807,13 @@
       credit: '作者 Jean Laurent／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg',
       summary: '1830年生まれのスペイン女王。在位は1833年から1868年まで。'
+    },
+    gJissenJoshiDaigaku: {
+      title: '実践女子大学', type: '場所', year: '1985', creator: '実践女子大学',
+      slug: 'jissen-joshi-daigaku', order: 405, image: 'img/works/jissen-joshi-daigaku.jpg',
+      credit: '作者 Jinn0306／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jissen_Women%27s_University_Osakaue_Campus02.jpg',
+      summary: '近代作家の草稿や原稿、書簡を収集・保存し、研究や展示に活用する東京の大学。'
     }
   };
 
@@ -16317,6 +16324,34 @@
           '<p><strong>『東京物語』で笠智衆は、尾道から東京へ向かう老父・周吉を演じた。</strong></p>' +
           '<p>松竹の作品紹介は、1953年公開、上映時間135分の映画として記録し、監督を小津安二郎、出演者の一人を笠智衆と記す。小津安二郎の作品一覧もキャストに笠の名を挙げており、二人の接点は作品のクレジットに明確に残る。</p>' +
           '<p>英語圏のCriterion Collectionは笠の役名を「Shukichi」と記載する。老夫婦の旅を描く物語のなかで、笠は家族を訪ねる父親の役を担った。監督と俳優という肩書きだけでなく、この一作の役名が二人を結ぶ具体的な線である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akutagawa-ryunosuke--jissen-joshi-daigaku',
+      createdAt: '2026-12-23T12:21:02.082Z',
+      updatedAt: '2026-12-23T12:21:02.082Z',
+      a: W.gAkutagawaRyunosuke,
+      b: W.gJissenJoshiDaigaku,
+      context: {
+        routeName: '佐藤春夫の手紙',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '佐藤春夫宛の書簡',
+        score: [3, 4, 4, 5],
+        headline: 'ライバルへ送った手紙\n大学が読み継ぐ',
+        slug: 'akutagawa-ryunosuke--jissen-joshi-daigaku',
+        relation: '芥川龍之介 ── 佐藤春夫宛の書簡 ── 実践女子大学',
+        leftStation: '芥川龍之介',
+        rightStation: '実践女子大学',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>芥川龍之介が佐藤春夫に送った書簡は、実践女子大学が収集・保存し、翻刻や展示を通じて読み継いでいる。</strong></p>' +
+          '<p>二人は文学上のライバルであり、互いを深く尊敬する親友でもあった。東京大学の河野龍也准教授による紹介では、芥川の書簡から芸術談義がうかがえ、1926年の書簡も実践女子大学に関わる資料として取り上げられている。</p>' +
+          '<p>実践女子大学文学部国文学科は芥川や佐藤ら近代作家の直筆資料を収集・保存し、研究や授業、公開講座に活用する。手紙の筆跡と文面を紹介するウェブ展示もあり、二人の文壇での交友は、いま大学の資料のなかで読める。</p>'
       }
     }
   ];

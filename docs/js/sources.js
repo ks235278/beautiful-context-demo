@@ -12086,5 +12086,25 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/films/284-tokyo-story",
    "primary": false
   }
+ ],
+ "akutagawa-ryunosuke--jissen-joshi-daigaku": [
+  {
+   "title": "近代文学関連貴重資料（草稿・原稿・書簡類）",
+   "site": "実践女子大学",
+   "url": "https://www.jissen.ac.jp/learning/bungaku/kokubun/learning/modern_literature/index.html",
+   "primary": true
+  },
+  {
+   "title": "知られざる佐藤春夫の軌跡",
+   "site": "東京大学 UTokyo BiblioPlaza",
+   "url": "https://www.u-tokyo.ac.jp/biblioplaza/ja/J_00057.html",
+   "primary": true
+  },
+  {
+   "title": "文豪の筆跡 －実践女子大学所蔵・近代作家資料－",
+   "site": "実践女子大学",
+   "url": "https://www.jissen.ac.jp/learning/bungaku/kokubun/learning/bungo.html/akutagawa/akutagawa_honkoku.html",
+   "primary": true
+  }
  ]
 };
