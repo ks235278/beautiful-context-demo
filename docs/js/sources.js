@@ -12106,5 +12106,25 @@ window.BC_SOURCES = {
    "url": "https://www.jissen.ac.jp/learning/bungaku/kokubun/learning/bungo.html/akutagawa/akutagawa_honkoku.html",
    "primary": true
   }
+ ],
+ "joseph-conrad--the-great-gatsby": [
+  {
+   "title": "Richard Lehan | Interview | American Masters Digital Archive",
+   "site": "PBS",
+   "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/richard-lehan/",
+   "primary": true
+  },
+  {
+   "title": "Artistic expression in the modern world",
+   "site": "Crossref-it.info",
+   "url": "https://crossref-it.info/textguide/the-great-gatsby/34/2399",
+   "primary": false
+  },
+  {
+   "title": "グレート・ギャツビー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC",
+   "primary": false
+  }
  ]
 };

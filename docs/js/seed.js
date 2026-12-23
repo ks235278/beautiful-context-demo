@@ -2814,6 +2814,13 @@
       credit: '作者 Jinn0306／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jissen_Women%27s_University_Osakaue_Campus02.jpg',
       summary: '近代作家の草稿や原稿、書簡を収集・保存し、研究や展示に活用する東京の大学。'
+    },
+    gTheGreatGatsby: {
+      title: '『グレート・ギャツビー』', type: '小説', year: '1925', creator: 'F・スコット・フィッツジェラルド',
+      slug: 'the-great-gatsby', order: 406, image: 'img/works/the-great-gatsby.jpg',
+      credit: '作者 Original cover illustration by Francis Cugat (1893–1981) and／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Great_Gatsby_Cover_1925_Retouched.jpg',
+      summary: 'F・スコット・フィッツジェラルドが1925年に発表した小説。富と成功を求める人々を、語り手ニックの視点から描く。'
     }
   };
 
@@ -16352,6 +16359,34 @@
           '<p><strong>芥川龍之介が佐藤春夫に送った書簡は、実践女子大学が収集・保存し、翻刻や展示を通じて読み継いでいる。</strong></p>' +
           '<p>二人は文学上のライバルであり、互いを深く尊敬する親友でもあった。東京大学の河野龍也准教授による紹介では、芥川の書簡から芸術談義がうかがえ、1926年の書簡も実践女子大学に関わる資料として取り上げられている。</p>' +
           '<p>実践女子大学文学部国文学科は芥川や佐藤ら近代作家の直筆資料を収集・保存し、研究や授業、公開講座に活用する。手紙の筆跡と文面を紹介するウェブ展示もあり、二人の文壇での交友は、いま大学の資料のなかで読める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-joseph-conrad--the-great-gatsby',
+      createdAt: '2026-12-23T12:46:34.454Z',
+      updatedAt: '2026-12-23T12:46:34.454Z',
+      a: W.conrad,
+      b: W.gTheGreatGatsby,
+      context: {
+        routeName: '語りの継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『闇の奥』',
+        score: [4, 3, 4, 4],
+        headline: 'コンラッドの語りが\nギャツビーへ渡る',
+        slug: 'joseph-conrad--the-great-gatsby',
+        relation: 'ジョセフ・コンラッド ── 『闇の奥』 ── 『グレート・ギャツビー』',
+        leftStation: 'コンラッド',
+        rightStation: 'グレート・ギャツビー',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>フィッツジェラルドは『グレート・ギャツビー』で、コンラッドの小説から得た語りの手法を自作へ取り入れたと論じられている。</strong></p>' +
+          '<p>『闇の奥』では、船乗りマーロウが自ら見聞きした出来事を後から語る。『グレート・ギャツビー』でも、物語の中心人物ではないニックが、ギャツビーについて知ったことを語り手として組み立てる。</p>' +
+          '<p>PBSのインタビューで文学研究者リチャード・レハンは、コンラッドの作品がフィッツジェラルドに与えた影響を指摘し、両作に貪欲さとその帰結をめぐる主題の響き合いも見ている。遠い土地の暗部を語るマーロウと、富の輝きの陰を見つめるニック。語り手を一歩引かせることで、二作は主人公の夢をそのまま信じずに読む距離をつくる。</p>'
       }
     }
   ];
