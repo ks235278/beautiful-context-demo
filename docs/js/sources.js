@@ -11742,5 +11742,25 @@ window.BC_SOURCES = {
    "url": "https://www.theguardian.com/lifeandstyle/2015/apr/11/elvis-presley-sandwich-breakfast-of-champions",
    "primary": false
   }
+ ],
+ "gedo-senki-2006--the-wind-rises": [
+  {
+   "title": "前口上　父は反対だった",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/ged_02/10maekoujyou/000112.html",
+   "primary": true
+  },
+  {
+   "title": "ゲド戦記",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/ged/",
+   "primary": true
+  },
+  {
+   "title": "風立ちぬ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  }
  ]
 };
