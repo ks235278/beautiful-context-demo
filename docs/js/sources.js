@@ -11762,5 +11762,31 @@ window.BC_SOURCES = {
    "url": "https://www.ghibli.jp/works/kazetachinu/",
    "primary": true
   }
+ ],
+ "senda-koreya--kobayashi-takiji": [
+  {
+   "title": "千田是也",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E6%98%AF%E4%B9%9F",
+   "primary": false
+  },
+  {
+   "title": "多喜二の死後",
+   "site": "小樽商科大学『商学討究』",
+   "url": "https://barrel.repo.nii.ac.jp/records/962",
+   "primary": true
+  },
+  {
+   "title": "一九二八年三月十五日",
+   "site": "ブックマルシェ",
+   "url": "https://takiji-library.jp/march151928/",
+   "primary": false
+  },
+  {
+   "title": "小林多喜二",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C",
+   "primary": false
+  }
  ]
 };

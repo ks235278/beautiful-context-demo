@@ -2732,6 +2732,13 @@
       title: 'エルヴィスサンド', type: '料理', year: '1970', creator: 'グラディス・プレスリー',
       slug: 'elvis-sandwich', order: 393, image: '',
       summary: 'ピーナッツバター、バナナ、ベーコンをパンに挟み、焼いて食べるホットサンド。エルヴィス・プレスリーの名と結びついて広く知られる。'
+    },
+    gKobayashiTakiji: {
+      title: '小林多喜二', type: '人物', year: '1903', creator: '小説家（1903–1933）',
+      slug: 'kobayashi-takiji', order: 394, image: 'img/works/kobayashi-takiji.jpg',
+      credit: '小林多喜二の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Takiji_Kobayashi.JPG',
+      summary: '『蟹工船』『一九二八年三月十五日』などを発表したプロレタリア文学の小説家。'
     }
   };
 
@@ -15822,6 +15829,34 @@
           '<p><strong>2005年、宮崎駿は息子・吾朗が『ゲド戦記』を監督することに反対した。八年後、駿は自ら『風立ちぬ』の原作・脚本・監督を担った。</strong></p>' +
           '<p>宮崎吾朗は2005年12月の監督日誌で、父の反対を記した。『ゲド戦記』は翌2006年7月29日に公開され、作品情報には宮崎駿が「原案」としても記載されている。</p>' +
           '<p>スタジオジブリの作品記録によれば、『風立ちぬ』は2013年7月20日公開で、宮崎駿が原作・脚本・監督を務めた。父が息子の初監督作に反対したという記録と、後年の自身の監督作。その間にあるのは、同じジブリで作品に関わった父子それぞれの立場の違いである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-senda-koreya--kobayashi-takiji',
+      createdAt: '2026-12-23T05:39:12.093Z',
+      updatedAt: '2026-12-23T05:39:12.093Z',
+      a: W.gSendaKoreya,
+      b: W.gKobayashiTakiji,
+      context: {
+        routeName: 'デスマスクの縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '小林多喜二のデスマスク',
+        score: [4, 4, 4, 5],
+        headline: '作家の死を、\n演劇人が型にした。',
+        slug: 'senda-koreya--kobayashi-takiji',
+        relation: '千田是也 ── 小林多喜二のデスマスク ── 小林多喜二',
+        leftStation: '千田是也',
+        rightStation: '小林多喜二',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>千田是也は、小林多喜二の遺骸を引き取り、デスマスクを製作したと記録されている。</strong></p>' +
+          '<p>二人を結ぶのは、作品の翻訳だけではない。千田はベルリン反帝グループの一員として、多喜二の『一九二八年三月十五日』などをドイツ語に訳した。帰国後、多喜二が築地警察署で拷問死した1933年には、その遺骸をめぐる記録にも名を残す。</p>' +
+          '<p>遺体を写した写真や岡本唐貴、岩松淳の絵が残されるなか、千田が作ったのは顔の型だった。小樽商科大学の研究論文が紹介する原泉の証言では、千田らは石膏を用意して小林家へ向かい、型を取ったものの、固まる前に剥がしたため数片に割れたという。文学を別の言語へ渡した演劇人は、死者の顔を記録する側にもいた。</p>'
       }
     }
   ];
