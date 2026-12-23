@@ -11696,5 +11696,25 @@ window.BC_SOURCES = {
    "url": "https://30rou.asa10eiga.jp/",
    "primary": true
   }
+ ],
+ "yojimbo--akira-kurosawa": [
+  {
+   "title": "用心棒",
+   "site": "武蔵野美術大学 美術館・図書館 イメージライブラリー所蔵 映像作品データベース",
+   "url": "https://img-lib.musabi.ac.jp/search/document/detail/10358",
+   "primary": true
+  },
+  {
+   "title": "JFDB - 黒澤明",
+   "site": "日本映画データベース（JFDB）",
+   "url": "https://jfdb.jp/person/1372",
+   "primary": true
+  },
+  {
+   "title": "『用心棒』＆『椿三十郎』4Kデジタルリマスター版 特設サイト",
+   "site": "午前十時の映画祭／東宝",
+   "url": "https://30rou.asa10eiga.jp/",
+   "primary": true
+  }
  ]
 };
