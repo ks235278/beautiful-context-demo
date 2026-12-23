@@ -2842,6 +2842,13 @@
       credit: '作者 Studio Harcourt／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Piaf_Harcourt_1939.jpg',
       summary: 'フランスの歌手。舞台や映画にも出演し、コクトーが彼女のために書いた一幕劇にも立った。'
+    },
+    gSayuriYoshinaga: {
+      title: '吉永小百合', type: '人物', year: '1945', creator: '俳優（1945–）',
+      slug: 'sayuri-yoshinaga', order: 410, image: 'img/works/sayuri-yoshinaga.jpg',
+      credit: '作者 国際情報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshinaga-Sayuri-1.jpg',
+      summary: '1945年生まれの日本の俳優。映画やテレビドラマなどに出演し、歌手としても活動する。'
     }
   };
 
@@ -16548,6 +16555,34 @@
           '<p><strong>1940年、ジャン・コクトーはエディット・ピアフのために一幕劇『Le Bel Indifférent』を書いた。歌う女の切実な声を、相手役の沈黙が受け止める舞台である。</strong></p>' +
           '<p>ピアフは歌手として知られる一方、この作品では舞台の女を演じた。ホテルの一室で、彼女は帰りの遅い恋人を問い詰め、愛情や不安を言葉にする。男は新聞を読み、ひと言も返さない。</p>' +
           '<p>コクトーが用意したのは、歌声の華やかさとは別の、聞き手のいない独白だった。国立図書館の録音資料には、コクトーが作者、ピアフが声の出演者として記録されている。二人の接点は、書き手と歌手が一つの舞台で、声と沈黙を並べたところにある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-katsura-morimura--sayuri-yoshinaga',
+      createdAt: '2026-12-23T16:16:46.258Z',
+      updatedAt: '2026-12-23T16:16:46.258Z',
+      a: W.gKatsuraMorimura,
+      b: W.gSayuriYoshinaga,
+      context: {
+        routeName: '原作から銀幕へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『私、違っているかしら』',
+        score: [3, 4, 4, 3],
+        headline: '森村桂の青春小説が\n吉永小百合主演映画へ',
+        slug: 'katsura-morimura--sayuri-yoshinaga',
+        relation: '森村桂 ── 『私、違っているかしら』 ── 吉永小百合',
+        leftStation: '森村桂',
+        rightStation: '吉永小百合',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>森村桂の『違っているかしら』は、翌1966年、吉永小百合主演の映画『私、違っているかしら』になった。</strong></p>' +
+          '<p>原作は1965年に刊行されたエッセイで、森村のデビュー作でもある。映画では吉永が、出版社への就職を目指して壁にぶつかる大学生・白石桂を演じた。</p>' +
+          '<p>日活の作品紹介は、社会や現実の壁にぶつかりながら成長する娘の姿を軸に据える。原作の題から一字加わった映画題には、主人公の名も重なる。森村の就職体験を土台にした文章が、吉永の演じる青春像として銀幕に移された。</p>'
       }
     }
   ];

@@ -12214,5 +12214,31 @@ window.BC_SOURCES = {
    "url": "https://www.cdbm.org/wp-content/uploads/2021/06/dossier-de-presse-bel-indifferent-compresse.pdf#page=5",
    "primary": false
   }
+ ],
+ "katsura-morimura--sayuri-yoshinaga": [
+  {
+   "title": "森村桂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9D%91%E6%A1%82",
+   "primary": false
+  },
+  {
+   "title": "JFDB - 私、違っているかしら",
+   "site": "日本映画データベース（JFDB）",
+   "url": "https://jfdb.jp/title/7432",
+   "primary": false
+  },
+  {
+   "title": "私、違っているかしら | 映画 | 日活",
+   "site": "日活",
+   "url": "https://www.nikkatsu.com/movie/20944.html",
+   "primary": true
+  },
+  {
+   "title": "吉永小百合 | パーソナリティ一覧",
+   "site": "TBSラジオ",
+   "url": "https://www.tbsradio.jp/personality/yoshinaga-sayuri/",
+   "primary": false
+  }
  ]
 };
