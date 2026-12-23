@@ -2835,6 +2835,13 @@
       credit: '阿川弘之の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroyuki-Agawa-1.jpg',
       summary: '小説家、評論家。海軍での経験を題材にした作品や、近代日本の人物を描く評伝で知られる。'
+    },
+    gEdithPiaf: {
+      title: 'エディット・ピアフ', type: '人物', year: '1915', creator: '歌手（1915–1963）',
+      slug: 'edith-piaf', order: 409, image: 'img/works/edith-piaf.jpg',
+      credit: '作者 Studio Harcourt／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Piaf_Harcourt_1939.jpg',
+      summary: 'フランスの歌手。舞台や映画にも出演し、コクトーが彼女のために書いた一幕劇にも立った。'
     }
   };
 
@@ -16513,6 +16520,34 @@
           '<p><strong>1994年12月9日、福田恆存の葬儀で、阿川弘之は弔辞を述べた。</strong></p>' +
           '<p>福田の葬儀を訪れた一人の記録によれば、会場は青山斎場で、阿川のほか、元東京大学総長の林健太郎も弔辞や挨拶に立った。肩書きだけが並ぶ関係ではなく、阿川は福田を送る場で言葉を託されたのである。</p>' +
           '<p>12月24日は、阿川弘之が1920年に生まれた日でもある。誕生日を示す日付から福田の葬儀へ目を移すと、二人の接点は、阿川が福田の最期を見送る役を担ったという、記録に残る一場面に結ばれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-cocteau--edith-piaf',
+      createdAt: '2026-12-23T15:26:30.313Z',
+      updatedAt: '2026-12-23T15:26:30.313Z',
+      a: W.gJeanCocteau,
+      b: W.gEdithPiaf,
+      context: {
+        routeName: '歌と独白',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『Le Bel Indifférent』',
+        score: [3, 4, 5, 5],
+        headline: '歌姫の声に\n沈黙の相手',
+        slug: 'jean-cocteau--edith-piaf',
+        relation: 'ジャン・コクトー ── 『Le Bel Indifférent』 ── エディット・ピアフ',
+        leftStation: 'コクトー',
+        rightStation: 'ピアフ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1940年、ジャン・コクトーはエディット・ピアフのために一幕劇『Le Bel Indifférent』を書いた。歌う女の切実な声を、相手役の沈黙が受け止める舞台である。</strong></p>' +
+          '<p>ピアフは歌手として知られる一方、この作品では舞台の女を演じた。ホテルの一室で、彼女は帰りの遅い恋人を問い詰め、愛情や不安を言葉にする。男は新聞を読み、ひと言も返さない。</p>' +
+          '<p>コクトーが用意したのは、歌声の華やかさとは別の、聞き手のいない独白だった。国立図書館の録音資料には、コクトーが作者、ピアフが声の出演者として記録されている。二人の接点は、書き手と歌手が一つの舞台で、声と沈黙を並べたところにある。</p>'
       }
     }
   ];

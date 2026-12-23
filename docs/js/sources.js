@@ -12194,5 +12194,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%B7%9D%E5%BC%98%E4%B9%8B",
    "primary": false
   }
+ ],
+ "jean-cocteau--edith-piaf": [
+  {
+   "title": "Piaf/Cocteau, une journée particulière",
+   "site": "Philharmonie de Paris",
+   "url": "https://philharmoniedeparis.fr/fr/activite/serie-limitee/15469-piafcocteau-une-journee-particuliere",
+   "primary": true
+  },
+  {
+   "title": "Notice bibliographique Le bel indifférent",
+   "site": "Bibliothèque nationale de France",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb39053263t",
+   "primary": true
+  },
+  {
+   "title": "Dossier de presse Bel Indifférent",
+   "site": "Centre des Bords de Marne",
+   "url": "https://www.cdbm.org/wp-content/uploads/2021/06/dossier-de-presse-bel-indifferent-compresse.pdf#page=5",
+   "primary": false
+  }
  ]
 };
