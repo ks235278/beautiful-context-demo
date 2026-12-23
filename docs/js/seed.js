@@ -2699,6 +2699,13 @@
       credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64205.jpg',
       summary: 'アメリカのファッションモデル、女優。『ユーフォリア／EUPHORIA』などに出演し、『ブレードランナー 2099』ではコーラを演じる。'
+    },
+    gMarcelloMastroianni: {
+      title: 'マルチェロ・マストロヤンニ', type: '人物', year: '1924', creator: '俳優（1924–1996）',
+      slug: 'marcello-mastroianni', order: 389, image: 'img/works/marcello-mastroianni.jpg',
+      credit: '作者 Gorup de Besanez／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Marcello_Mastroianni_01.jpg',
+      summary: 'イタリアの俳優。映画と舞台で活動し、ルキノ・ヴィスコンティの演出でプロの舞台に立った。'
     }
   };
 
@@ -15593,6 +15600,34 @@
           '<p><strong>『ブレードランナー 2099』でハンター・シェイファーが演じるコーラは、逃亡者からブレードランナーへと身分を変える人物である。</strong></p>' +
           '<p>Prime Videoの公式紹介では、コーラは逃亡者からブレードランナーとなり、オルウェンと組んで逃亡者を追う。シェイファーはそのコーラ役を担い、作品の中心に「逃げる者が追う側へ移る」という変化を置いた。</p>' +
           '<p>二人の接点は、単に出演者として名前が並ぶことではない。シェイファーの役柄そのものが、シリーズ名にもなった職業を引き受ける筋立てを動かす。2024年6月の出演報道では役名は伏せられていたが、現在の公式作品紹介でコーラ役と物語上の位置づけを確かめられる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-luchino-visconti--marcello-mastroianni',
+      createdAt: '2026-12-23T01:50:25.509Z',
+      updatedAt: '2026-12-23T01:50:25.509Z',
+      a: W.gLuchinoVisconti,
+      b: W.gMarcelloMastroianni,
+      context: {
+        routeName: '映画の誕生日',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『異邦人』（1967）',
+        score: [3, 4, 5, 4],
+        headline: '1924年に生まれ、\n1967年に交わる。',
+        slug: 'luchino-visconti--marcello-mastroianni',
+        relation: 'ルキノ・ヴィスコンティ ── 『異邦人』（1967） ── マルチェロ・マストロヤンニ',
+        leftStation: 'ヴィスコンティ',
+        rightStation: 'マストロヤンニ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1924年9月26日に生まれたマルチェロ・マストロヤンニは、1967年、ルキノ・ヴィスコンティ監督の映画『異邦人』に出演した。</strong></p>' +
+          '<p>ヴェネツィア・ビエンナーレの映画記録には、『異邦人』が1967年のコンペティション作品として記載され、ヴィスコンティが監督・脚本、マストロヤンニが出演者として並ぶ。二人の名を結ぶのは、映画のクレジットという具体的な記録である。</p>' +
+          '<p>映画はアルベール・カミュの小説をもとにした作品で、マストロヤンニは主演の一人として名を連ねた。彼の生誕から43年後、ヴィスコンティが小説を映画へ移す仕事のなかで、二人の歩みがスクリーン上で交差した。</p>'
       }
     }
   ];

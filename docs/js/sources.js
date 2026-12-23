@@ -11616,5 +11616,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%95%E3%82%A1%E3%83%BC",
    "primary": false
   }
+ ],
+ "luchino-visconti--marcello-mastroianni": [
+  {
+   "title": "Lo STRANIERO (1967)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/1b674ffc-8bb3-59aa-b67d-9b98bc793578/lo-straniero",
+   "primary": true
+  },
+  {
+   "title": "Scheda film: Lo straniero",
+   "site": "La Biennale di Venezia・ASAC",
+   "url": "https://asac.labiennale.org/attivita/cinema/5061",
+   "primary": true
+  },
+  {
+   "title": "100 anni di Marcello Mastroianni",
+   "site": "Rai Teche",
+   "url": "https://www.teche.rai.it/2024/09/marcello-mastroianni/",
+   "primary": true
+  }
  ]
 };
