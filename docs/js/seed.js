@@ -2896,6 +2896,13 @@
       title: 'ベルモット', type: '酒類', year: '1786', creator: 'Antonio Benedetto Carpano',
       slug: 'vermouth', order: 417, image: '',
       summary: 'ワインにニガヨモギなどのハーブやスパイスで香味をつけたフレーバードワイン。食前酒やカクテルの材料として飲まれる。'
+    },
+    gMacbethShakespeare: {
+      title: '『マクベス』', type: '戯曲', year: '1606', creator: 'ウィリアム・シェイクスピア',
+      slug: 'macbeth-shakespeare', order: 418, image: 'img/works/macbeth-shakespeare.jpg',
+      credit: '作者 Théodore Chassériau／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MacbethAndBanquo-Witches.jpg',
+      summary: 'シェイクスピアが1606年頃に書いた悲劇。スコットランドの将軍マクベスが、予言と野心に揺れる物語である。'
     }
   };
 
@@ -16882,6 +16889,34 @@
           '<p><strong>石井桃子の回想によれば、井伏鱒二と太宰治が突然自宅を訪ね、井伏はベランダでベルモットを所望した。</strong></p>' +
           '<p>石井のエッセイ「太宰さん」には、晩春か初夏、緑の葉が見えるベランダで井伏たちがベルモットを飲んだ光景が記されている。酒を飲まない家にベルモットがあったという話も伝わるが、本人の回想で確かめられるのは、訪問と一杯を求める井伏の声だ。</p>' +
           '<p>ベルモットはワインをベースに、ニガヨモギなどのハーブやスパイスで香味をつける酒である。石井の記憶に残ったのは酒の銘柄や味の評ではなく、緑を背にして客人が飲む、その短い景色だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-orson-welles--macbeth-shakespeare',
+      createdAt: '2026-12-23T21:46:26.645Z',
+      updatedAt: '2026-12-23T21:46:26.645Z',
+      a: W.gOrsonWelles,
+      b: W.gMacbethShakespeare,
+      context: {
+        routeName: '舞台を移す',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ヴードゥー・マクベス',
+        score: [4, 3, 5, 4],
+        headline: 'スコットランドから\nハイチの王宮へ',
+        slug: 'orson-welles--macbeth-shakespeare',
+        relation: 'オーソン・ウェルズ ── ヴードゥー・マクベス ── 『マクベス』',
+        leftStation: 'オーソン・ウェルズ',
+        rightStation: 'マクベス',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>1936年、オーソン・ウェルズはシェイクスピアの『マクベス』を、19世紀のハイチに舞台を移して演出した。</strong></p>' +
+          '<p>ニューヨークの連邦劇場計画で生まれたこの上演は、「ヴードゥー・マクベス」と呼ばれた。舞台はスコットランドからハイチへ移され、魔女たちは呪術医に置き換えられた。</p>' +
+          '<p>これは作品名が並ぶだけの関係ではない。ウェルズは戯曲の骨格を保ちながら、舞台の歴史と土地を変え、当時のアフリカ系アメリカ人俳優たちが古典劇の役を演じる場を作った。後年の1948年には、ウェルズ自身が映画版『マクベス』も監督している。</p>'
       }
     }
   ];

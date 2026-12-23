@@ -12426,5 +12426,25 @@ window.BC_SOURCES = {
    "url": "https://www.museotorino.it/view/s/4aad57ffd8ed405e9eb33cefca6ec132",
    "primary": true
   }
+ ],
+ "orson-welles--macbeth-shakespeare": [
+  {
+   "title": "Classics - Coast to Coast: The Federal Theatre Project, 1935-1939",
+   "site": "米国議会図書館",
+   "url": "https://wwws.loc.gov/exhibits/federal-theatre-project/classics.html",
+   "primary": true
+  },
+  {
+   "title": "マクベス (シェイクスピア)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%99%E3%82%B9_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
+   "primary": false
+  },
+  {
+   "title": "Macbeth (1948)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/25626-MACBETH",
+   "primary": true
+  }
  ]
 };
