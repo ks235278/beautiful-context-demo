@@ -11908,5 +11908,19 @@ window.BC_SOURCES = {
    "url": "https://yamatoji.nara-kankou.or.jp/artifact/0000000072",
    "primary": false
   }
+ ],
+ "do-androids-dream--minority-report-2002": [
+  {
+   "title": "Do Androids Dream of Electric Sheep?",
+   "site": "Cornell University Library",
+   "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep",
+   "primary": false
+  },
+  {
+   "title": "Minority Report (2002) - Steven Spielberg, Director",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/minority-report/",
+   "primary": true
+  }
  ]
 };
