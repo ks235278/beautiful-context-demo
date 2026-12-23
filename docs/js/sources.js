@@ -11636,5 +11636,25 @@ window.BC_SOURCES = {
    "url": "https://www.teche.rai.it/2024/09/marcello-mastroianni/",
    "primary": true
   }
+ ],
+ "teresa-teng--shibuya-public-hall": [
+  {
+   "title": "＜イベントレポート＞テレサ・テン没後20年メモリアルコンサート",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/teresa-teng/news/2015-05-25_report/",
+   "primary": true
+  },
+  {
+   "title": "アジアの歌姫 テレサ・テン 没後２０年メモリアルコンサート",
+   "site": "BSテレ東",
+   "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201506/23662_201506132100.html",
+   "primary": true
+  },
+  {
+   "title": "渋谷公会堂、50年の歴史に幕　建て替えに向け閉館、ラスト公演は沢田研二さん",
+   "site": "シブヤ経済新聞",
+   "url": "https://www.shibukei.com/headline/11120/",
+   "primary": false
+  }
  ]
 };
