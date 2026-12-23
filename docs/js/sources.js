@@ -12168,5 +12168,31 @@ window.BC_SOURCES = {
    "url": "https://www.standard.co.uk/culture/theatre/princess-diana-ballet-7295855.html",
    "primary": false
   }
+ ],
+ "fukuda-tsuneari--agawa-hiroyuki": [
+  {
+   "title": "書籍づくりの現場からの報告 12　福田恆存②ー人間が世界創造したもう一つの自然",
+   "site": "note（敦煌菩薩）",
+   "url": "https://note.com/lucid_fish3429/n/nc0f350423ab8",
+   "primary": false
+  },
+  {
+   "title": "阿川 弘之（広島文学資料目録）",
+   "site": "広島市立中央図書館",
+   "url": "https://www.library.city.hiroshima.jp/assets/pdf/hiroshima/literature/room/person/agawa.pdf",
+   "primary": true
+  },
+  {
+   "title": "福田恆存",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E6%81%86%E5%AD%98",
+   "primary": false
+  },
+  {
+   "title": "阿川弘之",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%B7%9D%E5%BC%98%E4%B9%8B",
+   "primary": false
+  }
  ]
 };

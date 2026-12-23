@@ -2828,6 +2828,13 @@
       credit: '作者 John Mathew Smith & www.celebrity-photos.com from Laurel Mar／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2).jpg',
       summary: '英国の元皇太子妃。1981年にチャールズ皇太子と結婚し、慈善活動や公務を通じて広く知られた。'
+    },
+    gAgawaHiroyuki: {
+      title: '阿川弘之', type: '人物', year: '1920', creator: '小説家・評論家（1920–2015）',
+      slug: 'agawa-hiroyuki', order: 408, image: 'img/works/agawa-hiroyuki.jpg',
+      credit: '阿川弘之の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroyuki-Agawa-1.jpg',
+      summary: '小説家、評論家。海軍での経験を題材にした作品や、近代日本の人物を描く評伝で知られる。'
     }
   };
 
@@ -16478,6 +16485,34 @@
           '<p><strong>2007年、ダイアナの没後10年を記念する礼拝で、エルガーの「ニムロッド」が演奏された。</strong></p>' +
           '<p>礼拝の式次第には、エルガーの『エニグマ変奏曲』から「ニムロッド」を、アンドルー・ガント編曲でイントロイトとして演奏すると記されている。礼拝前の音楽にも、エルガーの弦楽セレナードが含まれていた。</p>' +
           '<p>二人を結んだのは、同時代の交流ではなく、ダイアナを追悼する公の場で選ばれた音楽だった。エルガーの作品は、英国の作曲家の曲が並ぶ式次第の中で、礼拝の導入を担った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fukuda-tsuneari--agawa-hiroyuki',
+      createdAt: '2026-12-23T15:02:54.203Z',
+      updatedAt: '2026-12-23T15:02:54.203Z',
+      a: W.gFukudaTsuneari,
+      b: W.gAgawaHiroyuki,
+      context: {
+        routeName: '葬送の言葉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '福田恆存の葬儀',
+        score: [3, 4, 3, 4],
+        headline: '十二月の葬送に、\n阿川が弔辞を述べた。',
+        slug: 'fukuda-tsuneari--agawa-hiroyuki',
+        relation: '福田恆存 ── 福田恆存の葬儀 ── 阿川弘之',
+        leftStation: '福田恆存',
+        rightStation: '阿川弘之',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1994年12月9日、福田恆存の葬儀で、阿川弘之は弔辞を述べた。</strong></p>' +
+          '<p>福田の葬儀を訪れた一人の記録によれば、会場は青山斎場で、阿川のほか、元東京大学総長の林健太郎も弔辞や挨拶に立った。肩書きだけが並ぶ関係ではなく、阿川は福田を送る場で言葉を託されたのである。</p>' +
+          '<p>12月24日は、阿川弘之が1920年に生まれた日でもある。誕生日を示す日付から福田の葬儀へ目を移すと、二人の接点は、阿川が福田の最期を見送る役を担ったという、記録に残る一場面に結ばれる。</p>'
       }
     }
   ];
