@@ -2713,6 +2713,13 @@
       credit: '作者 江戸村のとくぞう／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shibuya_Public_Hall_191229a.jpg',
       summary: '東京都渋谷区にある公会堂。1964年に東京オリンピックの重量挙げ会場として竣工し、翌年に公会堂として開館した。'
+    },
+    gShoheiImamura: {
+      title: '今村昌平', type: '人物', year: '1926', creator: '映画監督（1926–2006）',
+      slug: 'shohei-imamura', order: 391, image: 'img/works/shohei-imamura.jpg',
+      credit: '今村昌平の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shohei_Imamura.jpg',
+      summary: '東京生まれの映画監督。『豚と軍艦』『楢山節考』『うなぎ』などを手がけた。'
     }
   };
 
@@ -15663,6 +15670,34 @@
           '<p><strong>2015年5月23日、渋谷公会堂の舞台に、テレサ・テンの歌声が立体映像とともに戻った。</strong></p>' +
           '<p>没後20年の追悼チャリティ音楽会には、五木ひろしや夏川りみらが出演し、「つぐない」「愛人」「時の流れに身をまかせ」などを歌い継いだ。テレサ本人の3D映像も登場し、中国語の「時の流れに身をまかせ」を披露した。</p>' +
           '<p>1964年に東京オリンピックの重量挙げ会場として竣工した渋谷公会堂は、翌年から音楽や式典の舞台となった。閉館を控えた2015年、そのホールに集まった観客は、歌手たちの声と映像のテレサを同じステージに迎えた。録音の向こうにいた歌声が、その晩だけ舞台の光の中に立ち上がったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-martin-scorsese--shohei-imamura',
+      createdAt: '2026-12-23T02:40:08.012Z',
+      updatedAt: '2026-12-23T02:40:08.012Z',
+      a: W.gMartinScorsese,
+      b: W.gShoheiImamura,
+      context: {
+        routeName: '映画の海を渡る',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '今村映画との出会い',
+        score: [4, 5, 4, 4],
+        headline: 'NYUで出会った映画が\nスコセッシの血肉に',
+        slug: 'martin-scorsese--shohei-imamura',
+        relation: 'マーティン・スコセッシ ── 今村映画との出会い ── 今村昌平',
+        leftStation: 'スコセッシ',
+        rightStation: '今村昌平',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ニューヨーク大学で今村昌平の映画を見たマーティン・スコセッシは、その作品が自分の血となり肉となったと語っている。</strong></p>' +
+          '<p>今村の映画は、東京からニューヨークへ渡り、若い映画学生の目に届いた。『豚と軍艦』を含む複数の監督作を見て共感したという逸話は、二人のつながりを単なる賛辞ではなく、作品を介した出会いとして残す。</p>' +
+          '<p>スコセッシは後年、日本映画を通じて日本文化に出会ったと振り返り、その監督たちの一人として今村を挙げた。海を越えた作品の受容は、映画の見方そのものを変える入口にもなったのである。</p>'
       }
     }
   ];

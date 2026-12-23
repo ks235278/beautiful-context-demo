@@ -11656,5 +11656,25 @@ window.BC_SOURCES = {
    "url": "https://www.shibukei.com/headline/11120/",
    "primary": false
   }
+ ],
+ "martin-scorsese--shohei-imamura": [
+  {
+   "title": "マーティン・スコセッシ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%B9%E3%82%B3%E3%82%BB%E3%83%83%E3%82%B7",
+   "primary": false
+  },
+  {
+   "title": "今村昌平",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%9D%91%E6%98%8C%E5%B9%B3",
+   "primary": false
+  },
+  {
+   "title": "“The Maturity of Faith”: An Interview with Martin Scorsese",
+   "site": "JAPAN Forward",
+   "url": "https://japan-forward.com/the-maturity-of-faith-an-interview-with-martin-scorsese/",
+   "primary": true
+  }
  ]
 };
