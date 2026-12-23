@@ -12240,5 +12240,31 @@ window.BC_SOURCES = {
    "url": "https://www.tbsradio.jp/personality/yoshinaga-sayuri/",
    "primary": false
   }
+ ],
+ "crime-and-punishment--uchida-roan": [
+  {
+   "title": "リプリント日本近代文学",
+   "site": "国文学研究資料館",
+   "url": "https://www.nijl.ac.jp/publication/reprint/",
+   "primary": true
+  },
+  {
+   "title": "口語体による翻訳へ | 知識を世界に求めて",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/en/d_exhibitions/honyaku/451",
+   "primary": true
+  },
+  {
+   "title": "内田魯庵",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E9%AD%AF%E5%BA%B5",
+   "primary": false
+  },
+  {
+   "title": "罪と罰",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
+   "primary": false
+  }
  ]
 };

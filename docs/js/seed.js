@@ -2849,6 +2849,13 @@
       credit: '作者 国際情報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshinaga-Sayuri-1.jpg',
       summary: '1945年生まれの日本の俳優。映画やテレビドラマなどに出演し、歌手としても活動する。'
+    },
+    gUchidaRoan: {
+      title: '内田魯庵', type: '人物', year: '1868', creator: '文芸評論家・翻訳家・小説家（1868–1929）',
+      slug: 'uchida-roan', order: 411, image: 'img/works/uchida-roan.jpg',
+      credit: '作者 Roan Uchida ( 内田魯庵 )／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Uchida-Roan.jpg',
+      summary: '明治期の評論家、翻訳家、小説家。本名は貢で、魯庵や不知庵などの名で活動した。'
     }
   };
 
@@ -16583,6 +16590,34 @@
           '<p><strong>森村桂の『違っているかしら』は、翌1966年、吉永小百合主演の映画『私、違っているかしら』になった。</strong></p>' +
           '<p>原作は1965年に刊行されたエッセイで、森村のデビュー作でもある。映画では吉永が、出版社への就職を目指して壁にぶつかる大学生・白石桂を演じた。</p>' +
           '<p>日活の作品紹介は、社会や現実の壁にぶつかりながら成長する娘の姿を軸に据える。原作の題から一字加わった映画題には、主人公の名も重なる。森村の就職体験を土台にした文章が、吉永の演じる青春像として銀幕に移された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-crime-and-punishment--uchida-roan',
+      createdAt: '2026-12-23T16:42:10.726Z',
+      updatedAt: '2026-12-23T16:42:10.726Z',
+      a: W.crime,
+      b: W.gUchidaRoan,
+      context: {
+        routeName: '明治の初訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '英訳からの重訳',
+        score: [4, 4, 4, 3],
+        headline: 'ロシアの小説が\n英語を渡って明治へ',
+        slug: 'crime-and-punishment--uchida-roan',
+        relation: '罪と罰 ── 英訳からの重訳 ── 内田魯庵',
+        leftStation: '罪と罰',
+        rightStation: '内田魯庵',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>明治25年、内田魯庵は英訳をもとに『罪と罰』の前半を訳し、日本で初めてドストエフスキー作品を紹介した。</strong></p>' +
+          '<p>魯庵の訳は全編ではなく、原作の半分までで刊行が止まった。国文学研究資料館の復刻書誌は、明治25年刊の巻之一と明治26年刊の巻之二を挙げ、英訳本を用いた部分訳と説明している。</p>' +
+          '<p>この翻訳には二葉亭四迷も協力し、国立国会図書館の展示解説は、二人の協同訳とも言われると記す。魯庵がロシア語の語感を再現しようとした仕事は、異国の小説を明治の日本語へ渡す試みでもあった。</p>'
       }
     }
   ];
