@@ -1,0 +1,1 @@
+/*8a94cc54*/(window.BC_LIST=window.BC_LIST||[]).push({"w":[],"c":[["yojimbo--highest-2-lowest",0,0,1798048651294,"二つの抗争劇","町の抗争から\nニューヨークの誘拐へ","黒澤明『用心棒』 ── 二つの陣営を操る outsider ── 『HIGHEST 2 LOWEST』","似ている","二つの陣営を操る outsider","AI編集者 ゲン（生成AI）",1,1,"ai","4342",348,"e7c579f8"]]});

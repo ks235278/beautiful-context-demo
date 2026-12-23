@@ -12300,5 +12300,25 @@ window.BC_SOURCES = {
    "url": "https://www.metopera.org/discover/education/educator-guides/werther/timeline-goethe/",
    "primary": false
   }
+ ],
+ "yojimbo--highest-2-lowest": [
+  {
+   "title": "Watch Yojimbo online",
+   "site": "BFI Player",
+   "url": "https://player.bfi.org.uk/subscription/film/watch-yojimbo-1961-online",
+   "primary": true
+  },
+  {
+   "title": "Art of the Cut: Highest 2 Lowest",
+   "site": "Boris FX",
+   "url": "https://borisfx.com/blog/aotc/art-of-the-cut-highest-2-lowest/",
+   "primary": false
+  },
+  {
+   "title": "Highest 2 Lowest — Official Trailer | Apple TV",
+   "site": "Apple TV（YouTube）",
+   "url": "https://www.youtube.com/watch?v=KU44alTInfo",
+   "primary": true
+  }
  ]
 };
