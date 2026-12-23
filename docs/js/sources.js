@@ -12140,5 +12140,19 @@ window.BC_SOURCES = {
    "url": "https://experimental.design/work/minority-report",
    "primary": true
   }
+ ],
+ "daigokuden--ministry-of-education-culture-sports-science-and-technology": [
+  {
+   "title": "特別史跡平城宮跡 第一次大極殿",
+   "site": "竹中工務店",
+   "url": "https://www.takenaka.co.jp/majorworks/41909982010.html",
+   "primary": true
+  },
+  {
+   "title": "平城宮跡歴史公園第一次大極殿院南門復原整備における伝統技術と現代技術の融合について",
+   "site": "国土交通省近畿地方整備局",
+   "url": "https://www.kkr.mlit.go.jp/plan/happyou/thesises/2020/ol9a8v000004c2iz-att/ino2-16.pdf#page=1",
+   "primary": true
+  }
  ]
 };

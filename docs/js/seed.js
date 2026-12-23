@@ -16416,6 +16416,34 @@
           '<p>『ブレードランナー』のロサンゼルスは、工業的で陰影の濃い都市として設計された。英国映画協会は、その都市景観が後続の映画に影響し、フィリップ・K・ディック原作の映画化作品として『マイノリティ・リポート』もその流れに位置づけられると記している。</p>' +
           '<p>一方、後者のプロダクションデザイナー、アレックス・マクダウェルは、スピルバーグや未来学者との会議を経て、MITメディアラボやDARPAなどを訪ね、建築、交通、都市計画の兆しを調べた。暗い未来都市を映画の想像力で築いた作品から、現実にある研究や設計を取り込み未来を組み立てる作品へ。同じディック作品の映画化でも、未来を描く手つきが変わった。</p>'
       }
+    },
+
+    {
+      id: 'seed-daigokuden--ministry-of-education-culture-sports-science-and-technology',
+      createdAt: '2026-12-23T13:36:09.472Z',
+      updatedAt: '2026-12-23T13:36:09.472Z',
+      a: W.gDaigokuden,
+      b: W.gMinistryOfEducationCultureSportsScienceAndTechnology,
+      context: {
+        routeName: '復原の担当',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第一次大極殿の復原整備',
+        score: [3, 3, 4, 2],
+        headline: '千年の建築を\n現代の省が設計',
+        slug: 'daigokuden--ministry-of-education-culture-sports-science-and-technology',
+        relation: '大極殿 ── 第一次大極殿の復原整備 ── 文部科学省',
+        leftStation: '大極殿',
+        rightStation: '文部科学省',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>2010年に復原された平城宮跡の第一次大極殿は、文部科学省が設計・監理を担った建物である。</strong></p>' +
+          '<p>大極殿正殿は、天皇の即位式など国家的な儀式に使われた平城宮の中核施設だった。遺構がほとんど残らないなか、奈良文化財研究所が発掘調査や同時代建築の研究を重ね、復原案をまとめた。</p>' +
+          '<p>その案を形にする事業で、設計・監理欄に記されるのが文部科学省と文化財建造物保存技術協会だ。木造の伝統的な姿を再現しつつ、基壇に免震装置を組み込み、現代の建築基準法に適合させた。古代の儀礼空間は、調査と行政、建築技術が交わって現在の建物になった。</p>'
+      }
     }
   ];
 
