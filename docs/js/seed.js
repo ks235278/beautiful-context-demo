@@ -2910,6 +2910,13 @@
       credit: '作者 Yves Tennevin／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tetsuo_Hara_-_Dimanche_-_Japan_Expo_2013_-_P1670527.jpg',
       summary: '『北斗の拳』などを手がける日本の漫画家。力強い人物描写で知られる。'
+    },
+    gRyuichiSakamoto: {
+      title: '坂本龍一', type: '人物', year: '1952', creator: '音楽家（1952–2023）',
+      slug: 'ryuichi-sakamoto', order: 420, image: 'img/works/ryuichi-sakamoto.jpg',
+      credit: '作者 KAB America／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ryuichi_Sakamoto_side.jpg',
+      summary: '東京生まれの音楽家、作曲家、ピアニスト。YMOでの活動や映画音楽など、幅広い分野で作品を残した。'
     }
   };
 
@@ -16980,6 +16987,34 @@
           '<p><strong>原哲夫は『北斗の拳』の絵を描く際、フランク・フラゼッタの挿絵を参考にしたと語っている。</strong></p>' +
           '<p>2000年の対談で原は、作品の参考にした画家としてフラゼッタとニール・アダムスを挙げた。さらに、黒王号の仕事は「全部フラゼッタのおかげ」と話している。</p>' +
           '<p>原がフラゼッタに出会ったのは、高校時代に洋書店で探しものをしていたときだったという。探していたニール・アダムスの本は見つからず、棚で偶然見つけたフラゼッタの絵を研究しはじめた。その影響は、ただの憧れで終わらず、『北斗の拳』の人物や馬の描写へつながった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-david-bowie--ryuichi-sakamoto',
+      createdAt: '2026-12-23T23:03:17.562Z',
+      updatedAt: '2026-12-23T23:03:17.562Z',
+      a: W.bowie,
+      b: W.gRyuichiSakamoto,
+      context: {
+        routeName: '誌面の対話',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1979年の雑誌対談',
+        score: [4, 4, 4, 4],
+        headline: 'スターと教授、\n誌面で向き合う',
+        slug: 'david-bowie--ryuichi-sakamoto',
+        relation: 'デヴィッド・ボウイ ── 1979年の雑誌対談 ── 坂本龍一',
+        leftStation: 'デヴィッド・ボウイ',
+        rightStation: '坂本龍一',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>1979年、坂本龍一は雑誌『ニューミュージック・マガジン』でデヴィッド・ボウイにインタビューした。</strong></p>' +
+          '<p>当時、坂本は前年にソロアルバム『千のナイフ』を発表したばかりだった。対談では音楽や文学、ボウイのアルバム『ロウ』などが話題になり、坂本がブライアン・イーノへの関心を口にすると、ボウイはイーノの発想力やシンセサイザーについて語った。</p>' +
+          '<p>二人の接点は、1983年公開の映画『戦場のメリークリスマス』で共演するより前に、誌面の聞き手と話し手として生まれていた。のちに同じ映画の現場で過ごす二人を知ってから読むと、この対談はその交流の早い記録として見えてくる。</p>'
       }
     }
   ];

@@ -12492,5 +12492,31 @@ window.BC_SOURCES = {
    "url": "https://haratetsuo.com/",
    "primary": true
   }
+ ],
+ "david-bowie--ryuichi-sakamoto": [
+  {
+   "title": "Ziggy Stardust in Exile in LA: Ryuichi Sakamoto Interviews David Bowie",
+   "site": "Between Thought and Expression",
+   "url": "https://lysisme.art.blog/2021/02/26/ziggy-stardust-in-exile-in-la-ryuichi-sakamoto-interviews-david-bowie/",
+   "primary": false
+  },
+  {
+   "title": "「スターってすごいな…」坂本龍一が恐怖すら感じた、「同じ釜の飯を食った」デヴィッド・ボウイとの再会",
+   "site": "ダイヤモンド・オンライン",
+   "url": "https://diamond.jp/articles/-/345839?page=2",
+   "primary": false
+  },
+  {
+   "title": "BIOGRAPHY - 坂本龍一",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/sakamoto-ryuichi/biography/",
+   "primary": true
+  },
+  {
+   "title": "坂本龍一 (SAKAMOTO Ryūichi)",
+   "site": "アートプラットフォームジャパン",
+   "url": "https://artplatform.go.jp/ja/artists/A1413",
+   "primary": true
+  }
  ]
 };
