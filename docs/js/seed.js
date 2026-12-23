@@ -2692,6 +2692,13 @@
       credit: '作者 Eduard Magnus／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_(1846).jpg',
       summary: 'ドイツの作曲家、指揮者、ピアニスト。歌曲や『夏の夜の夢』などを残した。'
+    },
+    gHunterSchafer: {
+      title: 'ハンター・シェイファー', type: '人物', year: '1998', creator: 'ファッションモデル、女優（1998–）',
+      slug: 'hunter-schafer', order: 388, image: 'img/works/hunter-schafer.jpg',
+      credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64205.jpg',
+      summary: 'アメリカのファッションモデル、女優。『ユーフォリア／EUPHORIA』などに出演し、『ブレードランナー 2099』ではコーラを演じる。'
     }
   };
 
@@ -15558,6 +15565,34 @@
           '<p><strong>メンデルスゾーンの歌曲は、リストの手で、歌声のないピアノ独奏曲へ姿を変えた。</strong></p>' +
           '<p>1840年に刊行された《メンデルスゾーンの歌曲》S.547は、メンデルスゾーンの歌曲七曲をリストがピアノ独奏用に編曲した曲集である。「歌の翼に」や「新しい恋」も含まれる。</p>' +
           '<p>原曲では詩の言葉と声が旋律を支える。リストはその旋律を鍵盤に移し、伴奏にも手を加えた。二人は友人としても知られるが、ここで残ったのは、相手の歌曲を別の楽器と演奏様式へ渡す仕事だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner-2099--hunter-schafer',
+      createdAt: '2026-12-23T01:26:30.152Z',
+      updatedAt: '2026-12-23T01:26:30.152Z',
+      a: W.br2099,
+      b: W.gHunterSchafer,
+      context: {
+        routeName: '逃亡者の正体',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'コーラ役',
+        score: [3, 4, 4, 4],
+        headline: '逃げる人が、\n追う側になる。',
+        slug: 'blade-runner-2099--hunter-schafer',
+        relation: '『ブレードランナー 2099』 ── コーラ役 ── ハンター・シェイファー',
+        leftStation: 'ブレードランナー2099',
+        rightStation: 'ハンター・シェイファー',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>『ブレードランナー 2099』でハンター・シェイファーが演じるコーラは、逃亡者からブレードランナーへと身分を変える人物である。</strong></p>' +
+          '<p>Prime Videoの公式紹介では、コーラは逃亡者からブレードランナーとなり、オルウェンと組んで逃亡者を追う。シェイファーはそのコーラ役を担い、作品の中心に「逃げる者が追う側へ移る」という変化を置いた。</p>' +
+          '<p>二人の接点は、単に出演者として名前が並ぶことではない。シェイファーの役柄そのものが、シリーズ名にもなった職業を引き受ける筋立てを動かす。2024年6月の出演報道では役名は伏せられていたが、現在の公式作品紹介でコーラ役と物語上の位置づけを確かめられる。</p>'
       }
     }
   ];

@@ -11596,5 +11596,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3",
    "primary": false
   }
+ ],
+ "blade-runner-2099--hunter-schafer": [
+  {
+   "title": "Blade Runner 2099",
+   "site": "Prime Video",
+   "url": "https://www.primevideo.com/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF?tr=im",
+   "primary": true
+  },
+  {
+   "title": "Hunter Schafer Joins ‘Blade Runner 2099’ TV Series at Amazon Alongside Michelle Yeoh",
+   "site": "Variety（Yahoo!転載）",
+   "url": "https://www.yahoo.com/entertainment/hunter-schafer-joins-blade-runner-160000880.html",
+   "primary": false
+  },
+  {
+   "title": "ハンター・シェイファー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%95%E3%82%A1%E3%83%BC",
+   "primary": false
+  }
  ]
 };
