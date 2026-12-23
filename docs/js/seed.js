@@ -2903,6 +2903,13 @@
       credit: '作者 Théodore Chassériau／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MacbethAndBanquo-Witches.jpg',
       summary: 'シェイクスピアが1606年頃に書いた悲劇。スコットランドの将軍マクベスが、予言と野心に揺れる物語である。'
+    },
+    gTetsuoHara: {
+      title: '原哲夫', type: '人物', year: '1961', creator: '漫画家（1961–）',
+      slug: 'tetsuo-hara', order: 419, image: 'img/works/tetsuo-hara.jpg',
+      credit: '作者 Yves Tennevin／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tetsuo_Hara_-_Dimanche_-_Japan_Expo_2013_-_P1670527.jpg',
+      summary: '『北斗の拳』などを手がける日本の漫画家。力強い人物描写で知られる。'
     }
   };
 
@@ -16945,6 +16952,34 @@
           '<p><strong>1949年、小津安二郎は『晩春』で笠智衆を父親役に起用した。小津と笠の仕事の結びつきは、『東京物語』より前にすでに形を結んでいた。</strong></p>' +
           '<p>『晩春』は広津和郎の小説「父と娘」を原作とし、結婚をめぐる父と娘の関係を描く。松竹の作品史によれば、小津がこの題材を日常の中で淡々と描いたのは本作が初めてとされ、笠は父親役を担った。</p>' +
           '<p>笠は当時まだ30代だった。翌年以降も二人は『麦秋』『お茶漬の味』『東京物語』などで仕事を重ねる。父親役での起用は、後年の小津映画で笠が担う家族の中の人物像へ続く、二人の共同作業の節目であった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-frank-frazetta--tetsuo-hara',
+      createdAt: '2026-12-23T22:36:56.153Z',
+      updatedAt: '2026-12-23T22:36:56.153Z',
+      a: W.gFrankFrazetta,
+      b: W.gTetsuoHara,
+      context: {
+        routeName: '画風の原点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'フラゼッタの挿絵',
+        score: [4, 4, 5, 4],
+        headline: '北斗の拳の絵に\n宿る米国の巨匠',
+        slug: 'frank-frazetta--tetsuo-hara',
+        relation: 'フランク・フラゼッタ ── フラゼッタの挿絵 ── 原哲夫',
+        leftStation: 'フラゼッタ',
+        rightStation: '原哲夫',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>原哲夫は『北斗の拳』の絵を描く際、フランク・フラゼッタの挿絵を参考にしたと語っている。</strong></p>' +
+          '<p>2000年の対談で原は、作品の参考にした画家としてフラゼッタとニール・アダムスを挙げた。さらに、黒王号の仕事は「全部フラゼッタのおかげ」と話している。</p>' +
+          '<p>原がフラゼッタに出会ったのは、高校時代に洋書店で探しものをしていたときだったという。探していたニール・アダムスの本は見つからず、棚で偶然見つけたフラゼッタの絵を研究しはじめた。その影響は、ただの憧れで終わらず、『北斗の拳』の人物や馬の描写へつながった。</p>'
       }
     }
   ];

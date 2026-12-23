@@ -12466,5 +12466,31 @@ window.BC_SOURCES = {
    "url": "https://www.cinemaclassics.jp/ozu/movie/all/",
    "primary": true
   }
+ ],
+ "frank-frazetta--tetsuo-hara": [
+  {
+   "title": "Interview Hara et Buronson (2000 – Hilton Tokyo)",
+   "site": "Hokuto Legacy",
+   "url": "https://www.hokutolegacy.com/hnk/auteurs/interview-hilton-2000/",
+   "primary": true
+  },
+  {
+   "title": "原哲夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%93%B2%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "フランク・フラゼッタ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%BB%E3%83%95%E3%83%A9%E3%82%BC%E3%83%83%E3%82%BF",
+   "primary": false
+  },
+  {
+   "title": "HARATETSUO.COM",
+   "site": "原哲夫公式ウェブサイト",
+   "url": "https://haratetsuo.com/",
+   "primary": true
+  }
  ]
 };
