@@ -11874,5 +11874,19 @@ window.BC_SOURCES = {
    "url": "https://amblin.com/steven-spielberg/",
    "primary": true
   }
+ ],
+ "elvis-sandwich--bread": [
+  {
+   "title": "〖エルヴィスサンド〗スーパースターが生涯愛した伝説のレシピ",
+   "site": "Dole（ドールジャパン）",
+   "url": "https://www.dole.co.jp/magazine/0031",
+   "primary": true
+  },
+  {
+   "title": "甘じょっぱさがクセになる！「エルビスサンド」",
+   "site": "カルディコーヒーファーム公式サイト",
+   "url": "https://www.kaldi.co.jp/recipe/elvis-sandwich.html",
+   "primary": true
+  }
  ]
 };
