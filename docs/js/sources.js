@@ -11860,5 +11860,19 @@ window.BC_SOURCES = {
    "url": "https://www.hachette.co.uk/titles/philip-k-dick/minority-report/9781473223394/",
    "primary": true
   }
+ ],
+ "minority-report-2002--steven-spielberg": [
+  {
+   "title": "Minority Report (2002) - Steven Spielberg, Director",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/minority-report/",
+   "primary": true
+  },
+  {
+   "title": "Steven Spielberg",
+   "site": "Amblin",
+   "url": "https://amblin.com/steven-spielberg/",
+   "primary": true
+  }
  ]
 };
