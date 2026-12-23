@@ -11676,5 +11676,25 @@ window.BC_SOURCES = {
    "url": "https://japan-forward.com/the-maturity-of-faith-an-interview-with-martin-scorsese/",
    "primary": true
   }
+ ],
+ "high-and-low--yojimbo": [
+  {
+   "title": "天国と地獄 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9B%BD%E3%81%A8%E5%9C%B0%E7%8D%84_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "[NFAJ]所蔵映画フィルム検索システム",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=98701",
+   "primary": true
+  },
+  {
+   "title": "『用心棒』＆『椿三十郎』4Kデジタルリマスター版 特設サイト",
+   "site": "午前十時の映画祭／東宝",
+   "url": "https://30rou.asa10eiga.jp/",
+   "primary": true
+  }
  ]
 };

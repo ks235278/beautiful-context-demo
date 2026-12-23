@@ -2720,6 +2720,13 @@
       credit: '今村昌平の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shohei_Imamura.jpg',
       summary: '東京生まれの映画監督。『豚と軍艦』『楢山節考』『うなぎ』などを手がけた。'
+    },
+    gYojimbo: {
+      title: '黒澤明『用心棒』', type: '映画', year: '1961', creator: '黒澤明',
+      slug: 'yojimbo', order: 392, image: 'img/works/yojimbo.jpg',
+      credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1961-April-special-1.jpg',
+      summary: '黒澤明監督による1961年の時代劇。荒れた宿場町に来た浪人・桑畑三十郎が、対立する二つの勢力に関わる。'
     }
   };
 
@@ -15698,6 +15705,34 @@
           '<p><strong>ニューヨーク大学で今村昌平の映画を見たマーティン・スコセッシは、その作品が自分の血となり肉となったと語っている。</strong></p>' +
           '<p>今村の映画は、東京からニューヨークへ渡り、若い映画学生の目に届いた。『豚と軍艦』を含む複数の監督作を見て共感したという逸話は、二人のつながりを単なる賛辞ではなく、作品を介した出会いとして残す。</p>' +
           '<p>スコセッシは後年、日本映画を通じて日本文化に出会ったと振り返り、その監督たちの一人として今村を挙げた。海を越えた作品の受容は、映画の見方そのものを変える入口にもなったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-high-and-low--yojimbo',
+      createdAt: '2026-12-23T03:05:06.262Z',
+      updatedAt: '2026-12-23T03:05:06.262Z',
+      a: HIGHLOW,
+      b: W.gYojimbo,
+      context: {
+        routeName: '時代劇から現代劇へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '黒澤明の次回作構想',
+        score: [3, 3, 4, 4],
+        headline: '時代劇を二作送り、\n次は現代劇へ。',
+        slug: 'high-and-low--yojimbo',
+        relation: '黒澤明『天国と地獄』 ── 黒澤明の次回作構想 ── 黒澤明『用心棒』',
+        leftStation: '天国と地獄',
+        rightStation: '用心棒',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>黒澤明は『用心棒』などの時代劇を送り出した後、次回作に現代劇を構想し、エド・マクベインの小説に触発されて『天国と地獄』を映画化した。</strong></p>' +
+          '<p>二作の間にあるのは、同じ監督の作品というだけではない。『用心棒』は1961年公開の時代劇であり、その後に黒澤が手がけた『天国と地獄』は、誘拐事件をめぐる現代劇である。</p>' +
+          '<p>原作となったのは、エド・マクベインの『キングの身代金』。『用心棒』の荒れた宿場町から、横浜の会社経営者をめぐる事件へ。時代もジャンルも移るが、黒澤は娯楽作の次に、現代社会を舞台とする推理劇へ進んだ。</p>'
       }
     }
   ];
