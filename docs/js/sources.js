@@ -12392,5 +12392,19 @@ window.BC_SOURCES = {
    "url": "https://www.dannyelfman.com/elfman-burton/pee-wees-big-adventure",
    "primary": true
   }
+ ],
+ "king-lear--tsubouchi-shoyo": [
+  {
+   "title": "リヤ王",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970586434932112717",
+   "primary": true
+  },
+  {
+   "title": "当館について",
+   "site": "早稲田大学演劇博物館",
+   "url": "https://enpaku.w.waseda.jp/about/",
+   "primary": true
+  }
  ]
 };
