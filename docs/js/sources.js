@@ -11808,5 +11808,31 @@ window.BC_SOURCES = {
    "url": "https://www.kawaihayao.jp/ja/information/3922.html",
    "primary": true
   }
+ ],
+ "miura-jun--charles-bronson": [
+  {
+   "title": "チャールズ・ブロンソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%83%96%E3%83%AD%E3%83%B3%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "『ブロンソンならこう言うね』みうらじゅん",
+   "site": "筑摩書房",
+   "url": "https://chikumashobo.co.jp/product/9784480423627/",
+   "primary": true
+  },
+  {
+   "title": "みうらじゅん「マンダム塗ればヒゲが生えてくると思ってた」",
+   "site": "NEWSポストセブン（週刊ポスト）",
+   "url": "https://www.news-postseven.com/archives/20180909_753862.html?DETAIL=&from=imagepage_f-h1",
+   "primary": false
+  },
+  {
+   "title": "みうらじゅん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%86%E3%82%89%E3%81%98%E3%82%85%E3%82%93",
+   "primary": false
+  }
  ]
 };

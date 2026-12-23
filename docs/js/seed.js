@@ -2744,6 +2744,13 @@
       title: '河合隼雄', type: '人物', year: '1928', creator: '臨床心理学者・心理療法家（1928–2007）',
       slug: 'kawai-hayao', order: 395, image: '',
       summary: '心理学者・心理療法家。ユング心理学をはじめ、心理学や教育、社会問題について幅広く著作・提言を行った。'
+    },
+    gCharlesBronson: {
+      title: 'チャールズ・ブロンソン', type: '人物', year: '1921', creator: '俳優（1921–2003）',
+      slug: 'charles-bronson', order: 396, image: 'img/works/charles-bronson.jpg',
+      credit: '作者 Herald American／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Charles_Bronson_-_1966.JPG',
+      summary: 'アメリカ合衆国出身の映画俳優。『荒野の七人』『大脱走』などに出演した。'
     }
   };
 
@@ -15890,6 +15897,34 @@
           '<p><strong>12月23日は河合隼雄の誕生日である。鷲田清一との接点は、二人が2003年2月に共著『臨床とことば』を刊行したことだ。</strong></p>' +
           '<p>出版社の紹介によれば、本書は二人が「臨床」を手がかりに語り合った対話である。目次には「聴くことの重さ」「臨床における『距離』」などが並び、河合は「臨床心理学と臨床哲学」のまえがきを、鷲田は「『語り』と『声』について」のあとがきを担った。</p>' +
           '<p>同じ本のなかで、心理療法家と哲学者は、言葉や他者との距離、聴くことをそれぞれの臨床から考えた。河合の誕生日に確かめられるのは、誕生日の記録だけでなく、異なる専門をもつ二人が一冊の対話を形にした事実でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-miura-jun--charles-bronson',
+      createdAt: '2026-12-23T06:51:39.063Z',
+      updatedAt: '2026-12-23T06:51:39.063Z',
+      a: W.gMiuraJun,
+      b: W.gCharlesBronson,
+      context: {
+        routeName: '男気の海路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ブロンソンズ',
+        score: [4, 4, 4, 3],
+        headline: '米俳優の男気が、\n日本の相談室になる。',
+        slug: 'miura-jun--charles-bronson',
+        relation: 'みうらじゅん ── ブロンソンズ ── チャールズ・ブロンソン',
+        leftStation: 'みうらじゅん',
+        rightStation: 'チャールズ・ブロンソン',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1994年、みうらじゅんはチャールズ・ブロンソンの男気に憧れ、田口トモロヲと「ブロンソンズ」を結成した。</strong></p>' +
+          '<p>舞台は日本。ブロンソン本人が来日して二人と会ったのではなく、彼の映画やマンダムのCMを通して届いた像が、二人の活動の核となった。『STUDIO VOICE』では人生相談「ブロンソンに聞け」を連載し、のちにその連載をまとめた本も刊行した。</p>' +
+          '<p>相談に答えるのはブロンソン本人ではない。「もしブロンソンならこう言うね」と想像し、二人が悩みに返事をする仕組みである。海の向こうの俳優は、日本でまねされるだけでなく、人生相談の声を借りるための名前になった。</p>'
       }
     }
   ];
