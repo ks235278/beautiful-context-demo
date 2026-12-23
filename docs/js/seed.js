@@ -2884,6 +2884,13 @@
       credit: '作者 Hannah／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shimazu_Nariakira.jpg',
       summary: '幕末の薩摩藩主。西郷隆盛らを登用し、藩の近代化を進めた。'
+    },
+    gDannyElfman: {
+      title: 'ダニー・エルフマン', type: '人物', year: '1953', creator: '作曲家（1953–）',
+      slug: 'danny-elfman', order: 416, image: 'img/works/danny-elfman.jpg',
+      credit: '作者 Sachyn／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:20220610_dannyelfman_by_sachynmital_(cropped).jpg',
+      summary: 'アメリカの作曲家、歌手。ロックバンド、オインゴ・ボインゴのリーダーを務め、映画音楽を中心に活動する。'
     }
   };
 
@@ -16786,6 +16793,34 @@
           '<p><strong>安政5年（1858年）に島津斉彬が急死すると、月照は安政の大獄の弾圧を逃れ、斉彬の命で京都にいた西郷隆盛を頼って薩摩へ向かった。</strong></p>' +
           '<p>月照は清水寺成就院の僧で、将軍継嗣問題では一橋派に加わった。斉彬も一橋慶喜を次期将軍に推しており、月照は斉彬の幕政改革にも協力していたとされる。</p>' +
           '<p>斉彬の死後、藩の方針は変わり、薩摩藩庁は月照の保護を拒んで日向送りを命じた。斉彬の死は、月照を薩摩へ向かわせた契機であると同時に、彼の身を守るはずだった土地を危険な場所へ変えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tim-burton--danny-elfman',
+      createdAt: '2026-12-23T19:40:57.360Z',
+      updatedAt: '2026-12-23T19:40:57.360Z',
+      a: W.gTimBurton,
+      b: W.gDannyElfman,
+      context: {
+        routeName: '歪んだ映画音楽',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ピーウィーの大冒険』',
+        score: [3, 4, 5, 5],
+        headline: '奇妙な映像に、\n音の居場所を作る。',
+        slug: 'tim-burton--danny-elfman',
+        relation: 'ティム・バートン ── 『ピーウィーの大冒険』 ── ダニー・エルフマン',
+        leftStation: 'ティム・バートン',
+        rightStation: 'ダニー・エルフマン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>ティム・バートンとダニー・エルフマンは、1985年の『ピーウィーの大冒険』から、映画の奇妙な世界を音で組み立てる共同作業を始めた。</strong></p>' +
+          '<p>エルフマンは当時、オインゴ・ボインゴのリーダーだった。映画音楽の基礎やオーケストレーションに不安があったが、バンド仲間で編曲家のスティーブ・バーテックに助けられ、バートン監督作の音楽を担当することになった。</p>' +
+          '<p>エルフマンは後年、この作品で初めて映像に合わせて自由に音楽を作り、他人の目を気にせず楽しめたと振り返っている。やがて二人の仕事は『ビートルジュース』や『バットマン』へ続き、作品ごとに、歪んだおとぎ話のような映像と、弾むリズムや大きくうねる管弦楽が出会うことになる。</p>'
       }
     }
   ];

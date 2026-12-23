@@ -12366,5 +12366,31 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/85/",
    "primary": true
   }
+ ],
+ "tim-burton--danny-elfman": [
+  {
+   "title": "ティム・バートン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%90%E3%83%BC%E3%83%88%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "ダニー・エルフマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8B%E3%83%BC%E3%83%BB%E3%82%A8%E3%83%AB%E3%83%95%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "About — Danny Elfman",
+   "site": "Danny Elfman公式サイト",
+   "url": "https://www.dannyelfman.com/about",
+   "primary": true
+  },
+  {
+   "title": "1. Pee-wee’s Big Adventure",
+   "site": "Danny Elfman公式サイト",
+   "url": "https://www.dannyelfman.com/elfman-burton/pee-wees-big-adventure",
+   "primary": true
+  }
  ]
 };
