@@ -11544,5 +11544,31 @@ window.BC_SOURCES = {
    "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00012503/explanation/hojoki",
    "primary": true
   }
+ ],
+ "vivien-leigh--gone-with-the-wind-novel": [
+  {
+   "title": "ヴィヴィアン・リー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "風と共に去りぬ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E3%81%A8%E5%85%B1%E3%81%AB%E5%8E%BB%E3%82%8A%E3%81%AC",
+   "primary": false
+  },
+  {
+   "title": "Gone With the Wind | Book by Margaret Mitchell | Official Publisher Page",
+   "site": "Simon & Schuster",
+   "url": "https://www.simonandschuster.com/books/Gone-With-the-Wind/Margaret-Mitchell/9780684830681",
+   "primary": true
+  },
+  {
+   "title": "The 12th Academy Awards Memorable Moments",
+   "site": "Academy of Motion Picture Arts and Sciences",
+   "url": "https://www.oscars.org/oscars/ceremonies/1940/memorable-moments",
+   "primary": true
+  }
  ]
 };

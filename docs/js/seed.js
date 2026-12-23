@@ -2678,6 +2678,13 @@
       credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hampton_Fancher_by_Gage_Skidmore.jpg',
       summary: 'アメリカの脚本家、映画プロデューサー。『ブレードランナー』シリーズの脚本に携わった。'
+    },
+    gGoneWithTheWindNovel: {
+      title: '『風と共に去りぬ』', type: '小説', year: '1936', creator: 'マーガレット・ミッチェル',
+      slug: 'gone-with-the-wind-novel', order: 386, image: 'img/works/gone-with-the-wind-novel.jpg',
+      credit: '作者 Published by Macmillan Publishers (For jurisdictions that do／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gone_with_the_Wind_(1936,_first_edition_cover).jpg',
+      summary: 'マーガレット・ミッチェルが1936年に刊行した長編小説。南北戦争期のジョージア州を舞台に、スカーレット・オハラの人生を描く。'
     }
   };
 
@@ -15488,6 +15495,34 @@
           '<p><strong>鎌倉時代の随筆『方丈記』は、1185年の元暦の大地震を記し、地震が都や人々に及ぼした被害を伝える。</strong></p>' +
           '<p>鎌倉を歩くと、寺社や古い町並みの背後に、都が京都から移り、武家政権が形づくられていった時代が見えてくる。『方丈記』もその時代に書かれた作品だが、舞台は鎌倉ではなく京都周辺である。</p>' +
           '<p>作品が描く災厄のひとつが、元暦二年（一一八五）の地震だ。波打ち際の船や道を行く馬まで揺れに惑い、都の寺や塔も被害を受けたと記す。鎌倉と『方丈記』を結ぶのは、同じ時代を生きた土地と、災害の記憶を書き留めた一冊である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vivien-leigh--gone-with-the-wind-novel',
+      createdAt: '2026-12-23T00:09:31.773Z',
+      updatedAt: '2026-12-23T00:09:31.773Z',
+      a: W.gVivienLeigh,
+      b: W.gGoneWithTheWindNovel,
+      context: {
+        routeName: '本から役へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'スカーレット・オハラ役',
+        score: [4, 4, 5, 4],
+        headline: '読んだ小説が、\n彼女の役になった。',
+        slug: 'vivien-leigh--gone-with-the-wind-novel',
+        relation: 'ヴィヴィアン・リー ── スカーレット・オハラ役 ── 『風と共に去りぬ』',
+        leftStation: 'ヴィヴィアン・リー',
+        rightStation: '風と共に去りぬ',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>ヴィヴィアン・リーはマーガレット・ミッチェルの小説を読み、映画化を進めていたデヴィッド・O・セルズニックに面会を求めた。やがて彼女は、映画版でスカーレット・オハラを演じることになる。</strong></p>' +
+          '<p>小説は1936年に刊行された。出版社の紹介によれば、南北戦争と再建期のジョージアを舞台に、スカーレットの物語を描き、1937年にピューリッツァー賞を受けた作品である。リーが読んだ本は、映画の企画を動かす一冊であると同時に、彼女が演じる人物との最初の接点でもあった。</p>' +
+          '<p>リーは1939年の映画でスカーレット役を演じ、その演技でアカデミー主演女優賞を受賞した。読者として映画化を意識したリーが、作品の顔となる役にたどり着いた経緯には、本から舞台へ、さらに映画へと物語が渡る時代の流れが刻まれている。</p>'
       }
     }
   ];
