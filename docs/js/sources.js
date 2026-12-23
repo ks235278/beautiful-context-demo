@@ -11922,5 +11922,31 @@ window.BC_SOURCES = {
    "url": "https://amblin.com/movie/minority-report/",
    "primary": true
   }
+ ],
+ "temmu-tenno--daigokuden": [
+  {
+   "title": "天武天皇ストーリー",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/narakikimanyo/2855.html",
+   "primary": true
+  },
+  {
+   "title": "古代宮都と郡山遺跡・多賀城",
+   "site": "国立歴史民俗博物館研究報告",
+   "url": "https://rekihaku.repo.nii.ac.jp/record/1888/files/kenkyuhokoku_163_03.pdf#page=15",
+   "primary": true
+  },
+  {
+   "title": "上京の埋蔵文化財―大極殿出土の瓦―",
+   "site": "京都市上京区役所",
+   "url": "https://www.city.kyoto.lg.jp/kamigyo/cmsfiles/contents/0000083/83714/No.33.pdf#page=8",
+   "primary": true
+  },
+  {
+   "title": "特別史跡平城宮跡 第一次大極殿",
+   "site": "竹中工務店",
+   "url": "https://www.takenaka.co.jp/ja/majorworks/41909982010.html",
+   "primary": true
+  }
  ]
 };

@@ -2765,6 +2765,13 @@
       credit: '作者 Xwdgtpwga／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%AD%A6%E5%A4%A9%E7%9A%87%E5%BE%A1%E5%BD%B1%E3%80%81%E9%87%91%E5%89%9B%E5%B1%B1%E5%AF%BA%E6%89%80%E8%94%B5.jpg',
       summary: '飛鳥時代の第40代天皇。672年の壬申の乱を経て即位し、古代国家の制度整備を進めた。'
+    },
+    gDaigokuden: {
+      title: '大極殿', type: '場所', year: '2010', creator: '奈良文化財研究所、文部科学省、（財）文化財建造物保存技術協会、竹中工務店JV',
+      slug: 'daigokuden', order: 399, image: 'img/works/daigokuden.jpg',
+      credit: '作者 Tamago Moffle／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:HeijokyusekiDaigokuden.jpg',
+      summary: '古代宮城の中心に置かれた正殿。飛鳥浄御原宮では、エビノコ郭の正殿が『日本書紀』に見える大極殿にあたるとする説がある。'
     }
   };
 
@@ -16079,6 +16086,34 @@
           '<p><strong>1968年の長編小説と、2002年の映画は、フィリップ・K・ディックの別々の作品から生まれた。</strong></p>' +
           '<p>『アンドロイドは電気羊の夢を見るか？』は、ディックが1968年に発表した小説である。コーネル大学図書館の展示は、初版をニューヨーク州ガーデンシティのダブルデイ刊と記録している。</p>' +
           '<p>スピルバーグ監督の『マイノリティ・リポート』は、ディックの短編をもとにした映画だと、制作会社アンブリンの作品紹介が記す。つまり二作は、ひとりの作家の長編と短編を、それぞれ別の時代に別の形で映像文化へ運んだ作品である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-temmu-tenno--daigokuden',
+      createdAt: '2026-12-23T09:23:24.187Z',
+      updatedAt: '2026-12-23T09:23:24.187Z',
+      a: W.gTemmuTenno,
+      b: W.gDaigokuden,
+      context: {
+        routeName: '律令国家の宮',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '飛鳥浄御原宮の大極殿',
+        score: [4, 3, 4, 4],
+        headline: '新しい国づくりは\n宮の新しい殿から',
+        slug: 'temmu-tenno--daigokuden',
+        relation: '天武天皇 ── 飛鳥浄御原宮の大極殿 ── 大極殿',
+        leftStation: '天武天皇',
+        rightStation: '大極殿',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>天武天皇は681年、飛鳥浄御原宮の大極殿に諸臣を集め、律令制定に着手した。発掘されたエビノコ郭の正殿は、その記録に登場する殿舎とみられている。</strong></p>' +
+          '<p>エビノコ郭は飛鳥宮の内郭の東南に加えられた区画で、中央には飛鳥宮跡で最大級の正殿があった。国立歴史民俗博物館の研究論文は、この建物を『日本書紀』の天武10年（681）条に記された「大極殿」とみたい、と慎重に述べている。</p>' +
+          '<p>奈良県の解説によれば、天武天皇は同年に飛鳥浄御原令の制定に着手した。後世の宮城では朝堂院の正殿として儀式や政務の舞台となる大極殿。その呼び名の早い例が、天武の国づくりと結びつく飛鳥宮に見える。建物の比定には説があるが、政治の場を整える動きは、宮の空間にも刻まれていた。</p>'
       }
     }
   ];
