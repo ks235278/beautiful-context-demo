@@ -12406,5 +12406,25 @@ window.BC_SOURCES = {
    "url": "https://enpaku.w.waseda.jp/about/",
    "primary": true
   }
+ ],
+ "momoko-ishii--vermouth": [
+  {
+   "title": "『太宰さん』抜粋（『石井桃子集 7』所収）",
+   "site": "note（個人投稿、岩波書店刊を出典として記載）",
+   "url": "https://note.com/soranitikaiiro/n/n376076f00264",
+   "primary": false
+  },
+  {
+   "title": "本蔵-知る司書ぞ知る（56号）",
+   "site": "大阪府立図書館",
+   "url": "https://www.library.pref.osaka.jp/site/central/bonkura056.html",
+   "primary": true
+  },
+  {
+   "title": "Antonio Benedetto Carpano (Bioglio 24 novembre 1751 - Torino 1815)",
+   "site": "MuseoTorino",
+   "url": "https://www.museotorino.it/view/s/4aad57ffd8ed405e9eb33cefca6ec132",
+   "primary": true
+  }
  ]
 };
