@@ -2786,6 +2786,13 @@
       credit: '作者 Primebaseball／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Momoko_Ishii.jpg',
       summary: '児童文学作家、翻訳家、編集者。『クマのプーさん』をはじめ、欧米の児童文学を日本語に訳した。'
+    },
+    gJeanJacquesRousseau: {
+      title: 'ジャン＝ジャック・ルソー', type: '人物', year: '1712', creator: '哲学者・著述家・作曲家（1712–1778）',
+      slug: 'jean-jacques-rousseau', order: 402, image: 'img/works/jean-jacques-rousseau.jpg',
+      credit: '作者 Maurice Quentin de La Tour／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg',
+      summary: 'ジュネーヴ生まれの哲学者・著述家・作曲家。『社会契約論』や『エミール』を著し、音楽論や作曲にも取り組んだ。'
     }
   };
 
@@ -16184,6 +16191,34 @@
           '<p><strong>1940年12月、石井桃子訳の『熊のプーさん』が岩波書店から刊行された。今日の『クマのプーさん』につながる、日本語での最初の一冊である。</strong></p>' +
           '<p>石井は1933年のクリスマス・イブ、犬養家で続編『プー横丁にたった家』の原書に出会い、子どもたちに読み聞かせた。心を動かされて少しずつ訳し始めたことが、プーとの縁の起点となった。</p>' +
           '<p>刊行時の題は「熊のプーさん」。岩波書店は石井を訳者として紹介し、ミルンの物語を日本の読者へ手渡した。今日の題名と表記は異なるが、訳者としての石井が二つを結んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-immanuel-kant--jean-jacques-rousseau',
+      createdAt: '2026-12-23T10:38:50.577Z',
+      updatedAt: '2026-12-23T10:38:50.577Z',
+      a: W.gImmanuelKant,
+      b: W.gJeanJacquesRousseau,
+      context: {
+        routeName: '思想の余韻',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ルソーの思想的影響',
+        score: [3, 4, 4, 5],
+        headline: '散歩を忘れた哲学者\n読んでいたのはルソー',
+        slug: 'immanuel-kant--jean-jacques-rousseau',
+        relation: 'イマヌエル・カント ── ルソーの思想的影響 ── ジャン＝ジャック・ルソー',
+        leftStation: 'カント',
+        rightStation: 'ルソー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>ルソーの思想は、カントの道徳哲学に深く影響したとされる。カントが『エミール』を読みふけり、日課の散歩を忘れたという逸話も伝わる。</strong></p>' +
+          '<p>二人を結ぶのは、思想の近さだけではない。『社会契約論』でルソーが論じた、共同体全体の意志と法のあり方は、カントの道徳哲学における普遍的な法則の考えにも響いたと、スタンフォード哲学百科事典は解説する。</p>' +
+          '<p>カントの家に飾られていた唯一の肖像画がルソーだったという話も、同百科事典に記されている。歩みを刻む散歩の時間を止めた読書の逸話とともに、ルソーの思想がカントの思索の深いところまで届いていたことを伝える。</p>'
       }
     }
   ];

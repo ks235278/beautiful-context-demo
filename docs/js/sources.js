@@ -11994,5 +11994,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%9E%E3%81%AE%E3%83%97%E3%83%BC%E3%81%95%E3%82%93",
    "primary": false
   }
+ ],
+ "immanuel-kant--jean-jacques-rousseau": [
+  {
+   "title": "Jean Jacques Rousseau",
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/rousseau/",
+   "primary": false
+  },
+  {
+   "title": "イマヌエル・カント",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%9E%E3%83%8C%E3%82%A8%E3%83%AB%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "ジャン＝ジャック・ルソー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AB%E3%82%BD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Chronologie de la vie de Jean-Jacques Rousseau",
+   "site": "Archives d'Etat de Genève",
+   "url": "https://archives-etat-ge.ch/page_de_base/expositions-rousseau-genevois-chronologie-de-vie-de-jean-jacques-rousseau/",
+   "primary": true
+  }
  ]
 };
