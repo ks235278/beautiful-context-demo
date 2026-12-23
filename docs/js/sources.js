@@ -12446,5 +12446,25 @@ window.BC_SOURCES = {
    "url": "https://catalog.afi.com/Film/25626-MACBETH",
    "primary": true
   }
+ ],
+ "ozu-yasujiro--ryu-chishu": [
+  {
+   "title": "松竹の映画製作の歴史 Part10 〈小津調〉",
+   "site": "松竹",
+   "url": "https://www.shochiku.co.jp/cinema/history/archive/shochiku-history10/",
+   "primary": true
+  },
+  {
+   "title": "生誕110年・没後50年記念 映画監督 小津安二郎 上映作品リスト",
+   "site": "神保町シアター（小学館）",
+   "url": "https://www.shogakukan.co.jp/jinbocho-theater/archive/program/ozu2_list.html",
+   "primary": false
+  },
+  {
+   "title": "作品一覧｜映画監督 小津安二郎",
+   "site": "松竹シネマクラシックス",
+   "url": "https://www.cinemaclassics.jp/ozu/movie/all/",
+   "primary": true
+  }
  ]
 };
