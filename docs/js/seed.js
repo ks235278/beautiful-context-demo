@@ -2870,6 +2870,13 @@
       credit: '作者 Foto H.-P.Haack.／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Goethe_1774.JPG',
       summary: 'ゲーテが1774年に発表した書簡体小説。若者ウェルテルの恋と内面を手紙を通して描く。'
+    },
+    gTsubouchiShoyo: {
+      title: '坪内逍遥', type: '人物', year: '1859', creator: '小説家・評論家・翻訳家・劇作家（1859–1935）',
+      slug: 'tsubouchi-shoyo', order: 414, image: 'img/works/tsubouchi-shoyo.jpg',
+      credit: '坪内逍遥の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shoyo_Tsubouchi_cropped.jpg',
+      summary: '明治から昭和にかけて活動した小説家・評論家・翻訳家・劇作家。シェイクスピア作品の全訳を手がけた。'
     }
   };
 
@@ -16716,6 +16723,34 @@
           '<p><strong>『用心棒』と『HIGHEST 2 LOWEST』は、対立する二つの勢力の狭間に外から来た男を置く構図を共有する。</strong></p>' +
           '<p>1961年の『用心棒』では、浪人・桑畑三十郎が二つのやくざ勢力に割れた町へ流れ着き、両者を互いに争わせる。英国映画協会（BFI）は、この筋立てを作品紹介で説明している。</p>' +
           '<p>2025年の『HIGHEST 2 LOWEST』は、ニューヨークの音楽業界人が誘拐事件に巻き込まれる物語で、黒澤明『天国と地獄』の再解釈として発表された。共通するのは、共同体の内部にいる者ではなく、外から抗争のただ中に置かれた人物を軸に緊張を組み立てる点である。前者は二つのギャング、後者は身代金事件をめぐる人々と警察を中心に据える。両作に直接の制作上の関係があるとは確認できず、ここでは構図の重なりを結び目とする。</p>'
+      }
+    },
+
+    {
+      id: 'seed-a-midsummer-nights-dream--tsubouchi-shoyo',
+      createdAt: '2026-12-23T18:51:59.787Z',
+      updatedAt: '2026-12-23T18:51:59.787Z',
+      a: W.gAMidsummerNightsDream,
+      b: W.gTsubouchiShoyo,
+      context: {
+        routeName: '訳題のうつり変わり',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '「真夏の夜の夢」訳',
+        score: [3, 4, 4, 3],
+        headline: '夏至の夜が、\n日本で真夏になった。',
+        slug: 'a-midsummer-nights-dream--tsubouchi-shoyo',
+        relation: '『夏の夜の夢』 ── 「真夏の夜の夢」訳 ── 坪内逍遥',
+        leftStation: '夏の夜の夢',
+        rightStation: '坪内逍遥',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>坪内逍遥は『夏の夜の夢』を「真夏の夜の夢」と訳し、この題が日本で広く使われるきっかけをつくった。原題の midsummer night が指す季節を、日本語でどう表すかが訳題の違いにつながっている。</strong></p>' +
+          '<p>坪内訳の『眞夏の夜乃夢』は早稲田大学出版部から刊行された。逍遥はシェイクスピアの翻訳を「わが国劇の向上に資するため」と位置づけ、英文学の紹介にとどめず、舞台で演じられる脚本を目指した。訳語の選択にも、作品を日本の劇場へ届けようとする姿勢が表れている。</p>' +
+          '<p>一方、1940年に土居光知は「夏の夜の夢」と訳した。日本語版の解説によれば、英国の夏至の夜は日本で「真夏」と聞いて想像される季節感とは異なるため、土居は「夏の夜」を選んだという。同じ midsummer night を「真夏」とするか「夏」とするかで、題名が描く夜の印象も変わる。二つの訳題は、翻訳者が季節の言葉をどう受け止めたかを伝えている。</p>'
       }
     }
   ];

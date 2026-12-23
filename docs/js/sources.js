@@ -12320,5 +12320,25 @@ window.BC_SOURCES = {
    "url": "https://www.youtube.com/watch?v=KU44alTInfo",
    "primary": true
   }
+ ],
+ "a-midsummer-nights-dream--tsubouchi-shoyo": [
+  {
+   "title": "夏の夜の夢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A4%A2",
+   "primary": false
+  },
+  {
+   "title": "眞夏の夜乃夢",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BN09413504",
+   "primary": true
+  },
+  {
+   "title": "enpaku 早稲田大学演劇博物館 | 冬木ひろみ",
+   "site": "早稲田大学演劇博物館",
+   "url": "https://enpaku.w.waseda.jp/book-matsuokakazukoten-top/book-matsuokakazukoten4/",
+   "primary": true
+  }
  ]
 };
