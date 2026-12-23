@@ -2779,6 +2779,13 @@
       credit: '作者 A.Savin／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Reinhold_Messner_in_Koeln_2009.jpg',
       summary: 'イタリア・南チロル出身の登山家、冒険家、作家。1986年に人類初の8000メートル峰全14座登頂を達成した。'
+    },
+    gMomokoIshii: {
+      title: '石井桃子', type: '人物', year: '1907', creator: '児童文学作家・翻訳家（1907–2008）',
+      slug: 'momoko-ishii', order: 401, image: 'img/works/momoko-ishii.jpg',
+      credit: '作者 Primebaseball／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Momoko_Ishii.jpg',
+      summary: '児童文学作家、翻訳家、編集者。『クマのプーさん』をはじめ、欧米の児童文学を日本語に訳した。'
     }
   };
 
@@ -16149,6 +16156,34 @@
           '<p><strong>1991年、ヴェルナー・ヘルツォークはラインホルト・メスナーの着想をもとに、パタゴニアのセロ・トーレを舞台にした映画『彼方へ』を発表した。</strong></p>' +
           '<p>映画は、セロ・トーレ登頂をめぐるプロ登山家とフリークライマーの競争を描く。メスナーの着想は、山を登る本人の経験から、山をめぐる人間の対立を描く物語へ移された。</p>' +
           '<p>作品の原題は『Cerro Torre: Schrei aus Stein』。映画配給元の紹介によれば、物語は1959年のセロ・トーレ初登頂をめぐる歴史的要素も取り込んでいる。登山家の名が企画の出発点にあり、監督ヘルツォークの映画として結実した一本である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-winnie-the-pooh-1926--momoko-ishii',
+      createdAt: '2026-12-23T10:13:59.343Z',
+      updatedAt: '2026-12-23T10:13:59.343Z',
+      a: W.gWinnieThePooh1926,
+      b: W.gMomokoIshii,
+      context: {
+        routeName: '十二月の翻訳',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '1940年12月の刊行',
+        score: [3, 5, 4, 5],
+        headline: '十二月、プーは\n日本語を得た。',
+        slug: 'winnie-the-pooh-1926--momoko-ishii',
+        relation: '『クマのプーさん』 ── 1940年12月の刊行 ── 石井桃子',
+        leftStation: 'クマのプーさん',
+        rightStation: '石井桃子',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>1940年12月、石井桃子訳の『熊のプーさん』が岩波書店から刊行された。今日の『クマのプーさん』につながる、日本語での最初の一冊である。</strong></p>' +
+          '<p>石井は1933年のクリスマス・イブ、犬養家で続編『プー横丁にたった家』の原書に出会い、子どもたちに読み聞かせた。心を動かされて少しずつ訳し始めたことが、プーとの縁の起点となった。</p>' +
+          '<p>刊行時の題は「熊のプーさん」。岩波書店は石井を訳者として紹介し、ミルンの物語を日本の読者へ手渡した。今日の題名と表記は異なるが、訳者としての石井が二つを結んでいる。</p>'
       }
     }
   ];

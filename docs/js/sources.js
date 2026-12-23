@@ -11968,5 +11968,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%9B%E3%83%AB%E3%83%88%E3%83%BB%E3%83%A1%E3%82%B9%E3%83%8A%E3%83%BC",
    "primary": false
   }
+ ],
+ "winnie-the-pooh-1926--momoko-ishii": [
+  {
+   "title": "平成22年度児童文学連続講座－石井桃子さんの仕事",
+   "site": "国際子ども図書館",
+   "url": "https://www.kodomo.go.jp/about/publications/outline/pdf/kodera_booklist.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "クマのプーさん／A．A．ミルン, 石井 桃子",
+   "site": "岩波書店",
+   "url": "https://www.iwanami.co.jp/book/b269483.html",
+   "primary": true
+  },
+  {
+   "title": "石井桃子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E6%A1%83%E5%AD%90",
+   "primary": false
+  },
+  {
+   "title": "クマのプーさん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%9E%E3%81%AE%E3%83%97%E3%83%BC%E3%81%95%E3%82%93",
+   "primary": false
+  }
  ]
 };
