@@ -12066,5 +12066,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "tokyo-story-1953--ryu-chishu": [
+  {
+   "title": "東京物語",
+   "site": "松竹映画100年の100選",
+   "url": "https://movies.shochiku.co.jp/100th/tokyomonogatari/",
+   "primary": true
+  },
+  {
+   "title": "東京物語｜作品一覧",
+   "site": "映画監督 小津安二郎",
+   "url": "https://www.cinemaclassics.jp/ozu/movie/2851/",
+   "primary": true
+  },
+  {
+   "title": "Tokyo Story (1953)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/284-tokyo-story",
+   "primary": false
+  }
  ]
 };
