@@ -2751,6 +2751,13 @@
       credit: '作者 Herald American／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Charles_Bronson_-_1966.JPG',
       summary: 'アメリカ合衆国出身の映画俳優。『荒野の七人』『大脱走』などに出演した。'
+    },
+    gMinorityReport2002: {
+      title: 'スティーヴン・スピルバーグ『マイノリティ・リポート』', type: '映画', year: '2002', creator: 'スティーヴン・スピルバーグ',
+      slug: 'minority-report-2002', order: 397, image: 'img/works/minority-report-2002.jpg',
+      credit: '作者 Ice Man from France／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Lexus_2054_Minority_Report_concept1.jpg',
+      summary: 'フィリップ・K・ディックの短編をもとにしたSF映画。予知を使って犯罪を防ぐ近未来の警察組織を描く。'
     }
   };
 
@@ -15925,6 +15932,34 @@
           '<p><strong>1994年、みうらじゅんはチャールズ・ブロンソンの男気に憧れ、田口トモロヲと「ブロンソンズ」を結成した。</strong></p>' +
           '<p>舞台は日本。ブロンソン本人が来日して二人と会ったのではなく、彼の映画やマンダムのCMを通して届いた像が、二人の活動の核となった。『STUDIO VOICE』では人生相談「ブロンソンに聞け」を連載し、のちにその連載をまとめた本も刊行した。</p>' +
           '<p>相談に答えるのはブロンソン本人ではない。「もしブロンソンならこう言うね」と想像し、二人が悩みに返事をする仕組みである。海の向こうの俳優は、日本でまねされるだけでなく、人生相談の声を借りるための名前になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-philip-k-dick--minority-report-2002',
+      createdAt: '2026-12-23T07:17:06.903Z',
+      updatedAt: '2026-12-23T07:17:06.903Z',
+      a: W.gPhilipKDick,
+      b: W.gMinorityReport2002,
+      context: {
+        routeName: '短編から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '短編『マイノリティ・リポート』',
+        score: [3, 4, 5, 4],
+        headline: '予知する警察の原点は、\n1956年の短編小説。',
+        slug: 'philip-k-dick--minority-report-2002',
+        relation: 'フィリップ・K・ディック ── 短編『マイノリティ・リポート』 ── スティーヴン・スピルバーグ『マイノリティ・リポート』',
+        leftStation: 'フィリップ・K・ディック',
+        rightStation: 'マイノリティ・リポート',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>2002年の映画『マイノリティ・リポート』は、ディックが1956年に発表した同名の短編小説を原作とする。</strong></p>' +
+          '<p>映画の舞台は2054年。予知能力者の見た未来を手がかりに、犯罪が起きる前に容疑者を逮捕する「プリコグ」の制度が物語を動かす。ディックの短編にも、未来の犯罪を予測する警察組織と、その予測をめぐる疑念が置かれている。</p>' +
+          '<p>ただし、映画は短編をそのまま映像に移したものではない。ディックの紹介ページは、映画版のプロットが原作とかなり異なり、アクション場面も加わったと記す。短編の問いを受け継ぎながら、スピルバーグと脚本家たちは長編映画の時間と動きに合わせて組み替えたのである。</p>'
       }
     }
   ];

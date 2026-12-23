@@ -11834,5 +11834,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%86%E3%82%89%E3%81%98%E3%82%85%E3%82%93",
    "primary": false
   }
+ ],
+ "philip-k-dick--minority-report-2002": [
+  {
+   "title": "Minority Report (2002) - Steven Spielberg, Director",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/minority-report/",
+   "primary": true
+  },
+  {
+   "title": "マイノリティ・リポート",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%83%8E%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BB%E3%83%AA%E3%83%9D%E3%83%BC%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "フィリップ・K・ディック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BBK%E3%83%BB%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "Minority Report by Philip K Dick",
+   "site": "Hachette UK",
+   "url": "https://www.hachette.co.uk/titles/philip-k-dick/minority-report/9781473223394/",
+   "primary": true
+  }
  ]
 };
