@@ -3147,6 +3147,13 @@
       credit: '作者 Nicolas de Largillière／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg',
       summary: 'フランスの哲学者、作家、文学者、歴史家。本名はフランソワ＝マリー・アルエで、啓蒙主義を代表する人物とされる。'
+    },
+    gTeradayaJiken1862: {
+      title: '寺田屋事件', type: '出来事', year: '1862', creator: '島津久光',
+      slug: 'teradaya-jiken-1862', order: 455, image: 'img/works/teradaya-jiken-1862.jpg',
+      credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Terada-ya,_gaikan.jpg',
+      summary: '1862年、伏見の寺田屋に集まった薩摩藩尊攘派志士が、藩主島津久光の命を受けた藩士と衝突し、殺傷された事件。'
     }
   };
 
@@ -18421,6 +18428,34 @@
           '<p><strong>1893年、東京で内田魯庵はヴォルテールの作品『巨人談』を訳し、雑誌『三籟』に発表した。</strong></p>' +
           '<p>魯庵は『罪と罰』の翻訳で知られるが、明治二十年代後半には欧米の文学を幅広く日本語へ移していた。国立国会図書館の書誌は、ヴォルテール著・内田魯庵訳の『巨人談』を収録した翻訳文学全集を記録している。</p>' +
           '<p>大空社の明治翻訳文学年表によれば、『巨人談』は明治26年4月に発表され、同年7月まで続いた。パリ生まれのヴォルテールの作品が、明治期の日本で魯庵の訳文を通り、読者に届く経路がここに見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sakamoto-ryoma--teradaya-jiken-1862',
+      createdAt: '2026-12-24T19:12:36.694Z',
+      updatedAt: '2026-12-24T19:12:36.694Z',
+      a: W.gSakamotoRyoma,
+      b: W.gTeradayaJiken1862,
+      context: {
+        routeName: '銃が結ぶ寺田屋',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'S&WⅡ型拳銃',
+        score: [4, 3, 4, 3],
+        headline: '贈られた銃が、\n寺田屋に残る。',
+        slug: 'sakamoto-ryoma--teradaya-jiken-1862',
+        relation: '坂本龍馬 ── S&WⅡ型拳銃 ── 寺田屋事件',
+        leftStation: '坂本龍馬',
+        rightStation: '寺田屋事件',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>高杉晋作から龍馬に贈られたと伝わるS&amp;WⅡ型拳銃は、1866年の寺田屋襲撃で龍馬が持ち、現場に残したとされる。</strong></p>' +
+          '<p>ここでいう寺田屋事件は、1862年の薩摩藩士粛清事件ではない。龍馬が襲われたのは1866年の別の事件で、同じ伏見の宿が、四年後には幕府役人の襲撃の舞台となった。</p>' +
+          '<p>高知県立坂本龍馬記念館によれば、龍馬が高杉から受け取った銃と同型の実物を同館が所蔵する。龍馬の銃そのものは、伏見奉行所に襲われた際に捨ててきたため現存しないという。贈り物の銃は、寺田屋での一夜を物語る品として記憶されている。</p>'
       }
     }
   ];

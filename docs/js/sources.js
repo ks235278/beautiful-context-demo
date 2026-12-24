@@ -13448,5 +13448,31 @@ window.BC_SOURCES = {
    "url": "https://www.ozorasha.co.jp/nada/page027.html",
    "primary": true
   }
+ ],
+ "sakamoto-ryoma--teradaya-jiken-1862": [
+  {
+   "title": "所蔵品",
+   "site": "高知県立坂本龍馬記念館",
+   "url": "https://ryoma-kinenkan.jp/document/",
+   "primary": true
+  },
+  {
+   "title": "寺田屋事件",
+   "site": "鹿児島県",
+   "url": "https://www.pref.kagoshima.jp/ab23/pr/gaiyou/rekishi/bakumatu/teradaya.html",
+   "primary": true
+  },
+  {
+   "title": "寺田屋事件",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%B1%8B%E4%BA%8B%E4%BB%B6",
+   "primary": false
+  },
+  {
+   "title": "坂本龍馬",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E9%BE%8D%E9%A6%AC",
+   "primary": false
+  }
  ]
 };
