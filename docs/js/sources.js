@@ -13034,5 +13034,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%94%B9%E9%80%A0%E7%A4%BE",
    "primary": false
   }
+ ],
+ "yamada-futaro--jin-ping-mei": [
+  {
+   "title": "人間は愚かであり、その人間が生み出した社会も間違っている｜杉江松恋・日本の犯罪小説 Persona Non Grata〖第11回〗",
+   "site": "光文社 文芸/文庫編集部",
+   "url": "https://note.com/giallo_kobunsha/n/n9a943f020d21",
+   "primary": false
+  },
+  {
+   "title": "妖異金瓶梅 山田風太郎ベストコレクション",
+   "site": "KADOKAWA",
+   "url": "https://www.kadokawa.co.jp/product/321205000201/",
+   "primary": true
+  },
+  {
+   "title": "金瓶梅",
+   "site": "龍谷大学図書館",
+   "url": "https://opac.ryukoku.ac.jp/iwjs0005opc/lib/img/tenkan_shihou/2017_monogataru.pdf#page=50",
+   "primary": true
+  }
  ]
 };

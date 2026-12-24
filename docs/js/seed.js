@@ -3042,6 +3042,13 @@
       credit: '作者 Tennen-Gas／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaizo-sya_001.jpg',
       summary: '1919年に山本実彦が創業した出版社。雑誌『改造』や文学全集を刊行し、現在は書店として営業している。'
+    },
+    gJinPingMei: {
+      title: '『金瓶梅』', type: '小説', year: '1610', creator: '笑笑生（伝称）',
+      slug: 'jin-ping-mei', order: 440, image: 'img/works/jin-ping-mei.jpg',
+      credit: '『金瓶梅』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jin_ping_mei_chapt17.jpg',
+      summary: '明代に成立したとされる中国の口語体長編小説。西門慶と彼を取り巻く人々を通して、当時の社会風俗や欲望を描く。'
     }
   };
 
@@ -17812,6 +17819,34 @@
           '<p><strong>芥川龍之介の児童文学『白』は、改造社が出版した雑誌『女性改造』に載った。初出は1923年8月号である。</strong></p>' +
           '<p>『白』は、犬を主人公にした作品だ。群馬県立土屋文明記念文学館の資料は、掲載号を『女性改造』第2巻第8号、1923年8月1日と記す。青空文庫の作品カードも初出を同年同誌としている。</p>' +
           '<p>国立国会図書館の書誌では、『女性改造』の著者と出版者はいずれも改造社で、刊行期間は1922年から1924年。会社の歩みをたどると、改造社は1919年に山本実彦が創業し、同年に総合雑誌『改造』を創刊した。芥川の犬の物語は、その出版社が手がけた女性誌の誌面に現れたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamada-futaro--jin-ping-mei',
+      createdAt: '2026-12-24T11:39:14.675Z',
+      updatedAt: '2026-12-24T11:39:14.675Z',
+      a: W.gYamadaFutaro,
+      b: W.gJinPingMei,
+      context: {
+        routeName: '稿料から奇書へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『妖異金瓶梅』',
+        score: [5, 4, 5, 4],
+        headline: '稿料代わりの本が、\n忍法帖の踏み石に。',
+        slug: 'yamada-futaro--jin-ping-mei',
+        relation: '山田風太郎 ── 『妖異金瓶梅』 ── 『金瓶梅』',
+        leftStation: '山田風太郎',
+        rightStation: '金瓶梅',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>原稿料の代わりに手にした『金瓶梅』は、山田風太郎にとって、ミステリと忍法帖をつなぐ踏み石となった。</strong></p>' +
+          '<p>山田は、雑誌に載せた小説の稿料がなかなか支払われず、催促に通った末に『金瓶梅』の訳本を受け取ったと書き残している。その本を「手品のたね」として推理小説から忍法帖へ移る重要な踏み石にした、と後年の随筆で振り返った。</p>' +
+          '<p>その間に生まれたのが、原典の登場人物を事件の関係者に配した連作ミステリ『妖異金瓶梅』である。明代の長編小説で四大奇書の一つとされる原典は、山田の手で探偵小説の舞台となり、さらに『水滸伝』を経由して忍法帖の発想へと連なった。</p>'
       }
     }
   ];
