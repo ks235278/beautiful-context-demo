@@ -3140,6 +3140,13 @@
       credit: '作者 Mitsukuni Sato／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Distant_view_of_Rikuzentakata.jpg',
       summary: '2011年3月11日の東北地方太平洋沖地震と津波などによって生じた災害。政府はこの災害を「東日本大震災」と呼称した。'
+    },
+    gVoltaire: {
+      title: 'ヴォルテール', type: '人物', year: '1694', creator: '哲学者・作家・文学者・歴史家（1694–1778）',
+      slug: 'voltaire', order: 454, image: 'img/works/voltaire.jpg',
+      credit: '作者 Nicolas de Largillière／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg',
+      summary: 'フランスの哲学者、作家、文学者、歴史家。本名はフランソワ＝マリー・アルエで、啓蒙主義を代表する人物とされる。'
     }
   };
 
@@ -18386,6 +18393,34 @@
           '<p><strong>東日本大震災の報に触れたキース・エマーソンは、2011年3月11日に曲「日出ずる国へ」を作曲・録音し、被災した人々に捧げた。</strong></p>' +
           '<p>その日、英国でニュースを見ながら書かれた旋律は、ピアノの音と本人のメッセージを添えてYouTubeに公開された。動画は無料で提供され、エマーソンは日本や世界の被災地への寄付を呼びかけた。</p>' +
           '<p>地震そのものは三陸沖で発生し、気象庁は「平成23年（2011年）東北地方太平洋沖地震」と命名した。その地震や津波、原発事故による災害を政府は「東日本大震災」と呼ぶ。遠い英国の鍵盤から届いた曲は、災害の記録に、誰かがその日に返した音として結びついている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-uchida-roan--voltaire',
+      createdAt: '2026-12-24T18:46:51.679Z',
+      updatedAt: '2026-12-24T18:46:51.679Z',
+      a: W.gUchidaRoan,
+      b: W.gVoltaire,
+      context: {
+        routeName: '翻訳の海路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『巨人談』',
+        score: [4, 4, 4, 3],
+        headline: 'パリの思想家が、\n明治の訳文に来た。',
+        slug: 'uchida-roan--voltaire',
+        relation: '内田魯庵 ── 『巨人談』 ── ヴォルテール',
+        leftStation: '内田魯庵',
+        rightStation: 'ヴォルテール',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>1893年、東京で内田魯庵はヴォルテールの作品『巨人談』を訳し、雑誌『三籟』に発表した。</strong></p>' +
+          '<p>魯庵は『罪と罰』の翻訳で知られるが、明治二十年代後半には欧米の文学を幅広く日本語へ移していた。国立国会図書館の書誌は、ヴォルテール著・内田魯庵訳の『巨人談』を収録した翻訳文学全集を記録している。</p>' +
+          '<p>大空社の明治翻訳文学年表によれば、『巨人談』は明治26年4月に発表され、同年7月まで続いた。パリ生まれのヴォルテールの作品が、明治期の日本で魯庵の訳文を通り、読者に届く経路がここに見える。</p>'
       }
     }
   ];

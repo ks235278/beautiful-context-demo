@@ -13422,5 +13422,31 @@ window.BC_SOURCES = {
    "url": "https://www.jma.go.jp/jma/menu/jishin-portal.html",
    "primary": true
   }
+ ],
+ "uchida-roan--voltaire": [
+  {
+   "title": "内田魯庵",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E9%AD%AF%E5%BA%B5",
+   "primary": false
+  },
+  {
+   "title": "ヴォルテール",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%BC%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "明治翻訳文学全集 : 翻訳家編 13 内田魯庵・嵯峨の屋お室集",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I2611B10523113",
+   "primary": true
+  },
+  {
+   "title": "明治翻訳文学全集《翻訳家編》",
+   "site": "大空社",
+   "url": "https://www.ozorasha.co.jp/nada/page027.html",
+   "primary": true
+  }
  ]
 };
