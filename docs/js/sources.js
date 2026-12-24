@@ -12816,5 +12816,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%A9%E3%83%97%E3%83%88%E3%83%B3",
    "primary": false
   }
+ ],
+ "tetsuo-hara--sakigake-otokojuku": [
+  {
+   "title": "『魁!!男塾』３５周年、わしが漫画家・宮下あきらである！「江田島のワクワクする感じ、まさに『男塾』を象徴するキャラだよ」",
+   "site": "週プレNEWS",
+   "url": "https://wpb.shueisha.co.jp/news/entertainment/20201018-112225/",
+   "primary": true
+  },
+  {
+   "title": "原哲夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%93%B2%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "魁!!男塾",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AD%81%21%21%E7%94%B7%E5%A1%BE",
+   "primary": false
+  }
  ]
 };
