@@ -12902,5 +12902,25 @@ window.BC_SOURCES = {
    "url": "https://j-dac.jp/MIKI/miki_mokuroku.pdf#page=437",
    "primary": true
   }
+ ],
+ "ishiro-honda--akira-ifukube": [
+  {
+   "title": "伊福部昭と怪獣映画",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/honda_essay_013/",
+   "primary": true
+  },
+  {
+   "title": "伊福部 昭 音楽資料室",
+   "site": "音更町",
+   "url": "https://www.town.otofuke.hokkaido.jp/files/00005600/00005628/20211202195452.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "ゴジラ｜東宝特撮Blu-rayセレクション",
+   "site": "東宝",
+   "url": "https://www.toho-a-park.com/tokusatsu-bd/monokuro.html",
+   "primary": true
+  }
  ]
 };
