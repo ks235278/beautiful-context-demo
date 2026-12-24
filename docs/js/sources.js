@@ -13140,5 +13140,25 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/minoberyokichi_tokyosenkyokankei",
    "primary": true
   }
+ ],
+ "sanada-hiroyuki--takada-kokichi": [
+  {
+   "title": "真田広之",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%BA%83%E4%B9%8B",
+   "primary": false
+  },
+  {
+   "title": "高田浩吉プロフィール",
+   "site": "日本コロムビア",
+   "url": "https://columbia.jp/artist-info/takadakoukichi/prof.html",
+   "primary": true
+  },
+  {
+   "title": "「歌う映画スター第一号」高田浩吉、没後20年。娘が父の愛妻家ぶりを明かす",
+   "site": "テレ朝POST",
+   "url": "https://post.tv-asahi.co.jp/post-60141/",
+   "primary": true
+  }
  ]
 };

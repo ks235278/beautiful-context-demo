@@ -3070,6 +3070,13 @@
       credit: '作者 The Asahi Shimbun／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Governor_Ryokichi_Minobe_(3x4_cropped).jpg',
       summary: '経済学者・政治家。東京都知事を3期務め、のちに参議院議員となった。'
+    },
+    gTakadaKokichi: {
+      title: '高田浩吉', type: '人物', year: '1911', creator: '俳優・歌手（1911–1998）',
+      slug: 'takada-kokichi', order: 444, image: 'img/works/takada-kokichi.jpg',
+      credit: '高田浩吉の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kokichi_Takada_Scan10012.jpg',
+      summary: '松竹で時代劇スターとして活躍し、映画の中で歌声も披露した俳優・歌手。「大江戸出世小唄」で歌手デビューし、「歌う映画スター」と呼ばれた。'
     }
   };
 
@@ -17980,6 +17987,34 @@
           '<p><strong>1971年11月、美濃部亮吉は訪中時に、自由民主党幹事長・保利茂から周恩来宛ての書簡を託された。</strong></p>' +
           '<p>書簡の日付は同年10月25日。保利は美濃部を通じて周恩来に渡そうとし、日中関係の正常化に向け、両政府間の話し合いを望む立場を記した。美濃部は、都知事として北京へ向かうその経路を担った。</p>' +
           '<p>書簡は周恩来に受け取りを拒まれたと、法政大学大原社会問題研究所の年表は記す。美濃部は1984年12月24日に死去した。国立国会図書館の記録は、保利の原書簡と、美濃部が周恩来に面会する予定だったことを今に伝えている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sanada-hiroyuki--takada-kokichi',
+      createdAt: '2026-12-24T13:45:00.754Z',
+      updatedAt: '2026-12-24T13:45:00.754Z',
+      a: W.gSanadaHiroyuki,
+      b: W.gTakadaKokichi,
+      context: {
+        routeName: '歌声の縁',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '高田浩吉の住むマンション',
+        score: [4, 3, 3, 4],
+        headline: '名優の住む部屋から\n子役の道がひらいた',
+        slug: 'sanada-hiroyuki--takada-kokichi',
+        relation: '真田広之 ── 高田浩吉の住むマンション ── 高田浩吉',
+        leftStation: '真田広之',
+        rightStation: '高田浩吉',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>真田広之が子役として芸能界に入るきっかけは、歌う映画スター・高田浩吉が住むマンションにあったと伝えられる。</strong></p>' +
+          '<p>真田は五歳のころ、同じマンションに住む高田の息子と遊んでいた。その姿を見た芸能関係者に声をかけられ、幼児向け雑誌のモデルなどを経て、1965年に劇団ひまわりへ入団したという。</p>' +
+          '<p>高田は映画俳優として銀幕に立つ一方、1935年に「大江戸出世小唄」で歌手デビューし、映画の中でも声を響かせた。二人が同じ作品に出演した記録を示す資料は見当たらないが、ひとつ屋根の近さが、のちの名優の出発点へつながった。</p>'
       }
     }
   ];
