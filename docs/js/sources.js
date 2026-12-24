@@ -12968,5 +12968,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AA%E6%9D%A5%E4%B8%96%E7%B4%80%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB",
    "primary": false
   }
+ ],
+ "jean-jacques-rousseau--david-hume": [
+  {
+   "title": "ジャン＝ジャック・ルソー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AB%E3%82%BD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "デイヴィッド・ヒューム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "Four letters of David Hume to Horace Walpole on Hume’s philosophical dispute with Jean-Jacques Rousseau",
+   "site": "Friends of the National Libraries",
+   "url": "https://grants.fnl.org.uk/four-letters-david-hume-horace-walpole-humes-philosophical-dispute-jean-jacques-rousseau",
+   "primary": true
+  }
  ]
 };

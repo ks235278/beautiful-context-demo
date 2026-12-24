@@ -3028,6 +3028,13 @@
       credit: '作者 Not mentioned on poster／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Vintage_Potemkin.jpg',
       summary: '1905年の戦艦ポチョムキンの反乱を描く、ソビエト連邦のサイレント映画。「オデッサの階段」の場面で知られる。'
+    },
+    gDavidHume: {
+      title: 'デイヴィッド・ヒューム', type: '人物', year: '1711', creator: '哲学者（1711–1776）',
+      slug: 'david-hume', order: 438, image: 'img/works/david-hume.jpg',
+      credit: '作者 Allan Ramsay／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Hume.jpg',
+      summary: 'スコットランドの哲学者。経験論を代表する思想家で、『人間本性論』などを著した。'
     }
   };
 
@@ -17714,6 +17721,34 @@
           '<p><strong>『未来世紀ブラジル』の床磨き機が階段を下る場面は、『戦艦ポチョムキン』の「オデッサの階段」を意識して作られた。</strong></p>' +
           '<p>『戦艦ポチョムキン』は1925年公開のサイレント映画で、撃たれた母親の手を離れた乳母車が階段を落ちていく場面で知られる。階段を進む兵士たちと、制御を失って落ちる乳母車。その動きの組み合わせは、後の映画にも引用されてきた。</p>' +
           '<p>ギリアムは撮影時の工夫を振り返り、清掃員が撃たれた後に清掃機が階段を転がり落ちる場面を「ポチョムキンのように」と説明している。乳母車が業務用の機械に置き換わっても、階段を下るものの不安定な運動と、周囲の暴力を並べる構図が残る。映画史の記憶を、ギリアムは日々の仕事道具で引き継いだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-jacques-rousseau--david-hume',
+      createdAt: '2026-12-24T10:22:56.414Z',
+      updatedAt: '2026-12-24T10:22:56.414Z',
+      a: W.gJeanJacquesRousseau,
+      b: W.gDavidHume,
+      context: {
+        routeName: '友情と決裂',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1766年の英国滞在と決裂',
+        score: [4, 4, 5, 4],
+        headline: '亡命を助けた哲学者\n友情は一年で決裂',
+        slug: 'jean-jacques-rousseau--david-hume',
+        relation: 'ジャン＝ジャック・ルソー ── 1766年の英国滞在と決裂 ── デイヴィッド・ヒューム',
+        leftStation: 'ルソー',
+        rightStation: 'ヒューム',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>ルソーの英国亡命を助けたヒュームは、住まい探しや年金の手配まで担ったが、二人は1766年に決裂した。</strong></p>' +
+          '<p>ルソーは迫害を逃れてイギリスへ渡ることになり、ヒュームはその受け入れを整えた。二人は1765年12月、パリで出会い、翌年1月にはヒュームに伴われてロンドンへ向かった。</p>' +
+          '<p>ヒュームはルソーの住居を手配し、国王に年金を求めるなど支援を続けた。一方、ウォルポールのルソーをからかう偽書簡をめぐる対応などから、ルソーはヒュームへの不信を強め、6月23日に絶交を宣言した。親切を積み重ねても、相手にどう受け取られるかは別の問題だったのである。</p>'
       }
     }
   ];
