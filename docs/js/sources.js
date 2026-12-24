@@ -13258,5 +13258,31 @@ window.BC_SOURCES = {
    "url": "https://www.alconent.com/news/blade-runner-2099-sequel-series-sets-late-fall-prime-video-premiere-first-trailer-lifts-off-at-comic-con",
    "primary": true
   }
+ ],
+ "james-bond--martini-cocktail": [
+  {
+   "title": "STRAIGHT UP（『カジノ・ロワイヤル』抜粋とドライ・マティーニ解説）",
+   "site": "Ian Fleming Publications",
+   "url": "https://ianfleming.com/wp-content/uploads/2025/09/Shaken_preview.pdf",
+   "primary": true
+  },
+  {
+   "title": "A Guide To The MARTINI Cocktail",
+   "site": "MARTINI",
+   "url": "https://www.martini.com/a-guide-to-martini-cocktail/",
+   "primary": true
+  },
+  {
+   "title": "ジェームズ・ボンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "The Martini | The Oxford Companion to Spirits & Cocktails",
+   "site": "Spirits & Distilling",
+   "url": "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-361",
+   "primary": false
+  }
  ]
 };

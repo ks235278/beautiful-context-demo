@@ -3105,6 +3105,13 @@
       credit: '作者 Friendlyentertainmentindustryeditor／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MichaelGreenPhoto.jpg',
       summary: 'アメリカの脚本家、プロデューサー。『ブレードランナー 2049』など映画やテレビの脚本を手がける。'
+    },
+    gMartiniCocktail: {
+      title: 'マティーニ', type: 'カクテル', year: '1884', creator: '不詳',
+      slug: 'martini-cocktail', order: 449, image: 'img/works/martini-cocktail.jpg',
+      credit: '作者 Ralf Roletschek／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0084.jpg',
+      summary: 'ジンまたはウォッカとベルモットを合わせるカクテル。オリーブやレモンピールを添えることが多い。'
     }
   };
 
@@ -18155,6 +18162,34 @@
           '<p><strong>『ブレードランナー 2049』の共同脚本家マイケル・グリーンは、続編ドラマ『ブレードランナー 2099』で製作総指揮を務める。</strong></p>' +
           '<p>グリーンの関わりは脚本から製作へと移った。『2099』は『2049』から50年後を舞台にするシリーズで、Amazonの案内ではグリーンは製作総指揮の一人として記載されている。</p>' +
           '<p>ただし、これは脚本執筆への参加を意味しない。シリーズ発表時の報道では「脚本を書かない製作総指揮」と明記されていた。前作で物語を組み立てた書き手が、次の時代の物語では制作側に名を連ねる。その役割の変化が、二作をつなぐ線である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-bond--martini-cocktail',
+      createdAt: '2026-12-24T15:51:11.662Z',
+      updatedAt: '2026-12-24T15:51:11.662Z',
+      a: W.gJamesBond,
+      b: W.gMartiniCocktail,
+      context: {
+        routeName: 'バーの注文',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'シェイクして、ステアせず',
+        score: [3, 5, 4, 5],
+        headline: '氷の音を変えた、\nボンドのひと言。',
+        slug: 'james-bond--martini-cocktail',
+        relation: 'ジェームズ・ボンド ── シェイクして、ステアせず ── マティーニ',
+        leftStation: 'ジェームズ・ボンド',
+        rightStation: 'マティーニ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>ジェームズ・ボンドは小説『カジノ・ロワイヤル』で、ジンとウォッカを使う独自のマティーニをシェイクで注文した。</strong></p>' +
+          '<p>1953年刊の『カジノ・ロワイヤル』では、ボンドはドライ・マティーニにゴードンのジン、ウォッカ、キナ・リレを指定し、「氷のように冷たくなるまでよくシェイク」と頼む。定番句の印象は映画で広まったが、注文の型は小説にも記されている。</p>' +
+          '<p>マティーニはジンまたはウォッカとベルモットを合わせるカクテルで、配合や作り方に幅がある。一般にステアは澄んだ口当たりに、シェイクは空気を含んだ濁りと希釈につながる。グラスの中身だけでなく、作り方まで指定する。そのひと言が、酒場でのボンド像を形づくった。</p>'
       }
     }
   ];
