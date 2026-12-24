@@ -2943,6 +2943,13 @@
       title: 'ブリジット・フォンダ', type: '人物', year: '1964', creator: '女優（1964–）',
       slug: 'bridget-fonda', order: 424, image: '',
       summary: 'アメリカの女優。『ゴッドファーザー PART III』『ジャッキー・ブラウン』『シンプル・プラン』などに出演した。'
+    },
+    gGenmeiTenno: {
+      title: '元明天皇', type: '人物', year: '661', creator: '天皇（661–721）',
+      slug: 'genmei-tenno', order: 425, image: 'img/works/genmei-tenno.jpg',
+      credit: '作者 Published by 三英舎 (San\'ei-sha)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Gemmei.jpg',
+      summary: '日本の第43代天皇。711年に太安万侶へ『古事記』の編纂を命じ、712年に献上を受けた。'
     }
   };
 
@@ -17181,6 +17188,34 @@
           '<p><strong>作曲家ダニー・エルフマンと女優ブリジット・フォンダは、2003年に結婚した。</strong></p>' +
           '<p>結婚の発表を伝えた2003年12月の記事によれば、式はロサンゼルス近郊で行われ、披露宴は市内のレストランだった。発表したのはフォンダの広報担当者である。</p>' +
           '<p>記事はフォンダを『シングル・ホワイト・フィメール』や『ジャッキー・ブラウン』の出演者として紹介し、エルフマンをオインゴ・ボインゴの元フロントマンで、『スパイダーマン』などの映画音楽を手がけた作曲家として伝える。映画の音をつくる人と、画面に立つ人。その二人の接点は、作品のクレジットではなく結婚の知らせに記録された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kojiki--genmei-tenno',
+      createdAt: '2026-12-24T02:22:48.324Z',
+      updatedAt: '2026-12-24T02:22:48.324Z',
+      a: W.gKojiki,
+      b: W.gGenmeiTenno,
+      context: {
+        routeName: '編纂の勅命',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '711年の編纂命令',
+        score: [3, 3, 4, 5],
+        headline: '語り継がれた記録を、\n天皇の命で一冊に。',
+        slug: 'kojiki--genmei-tenno',
+        relation: '『古事記』 ── 711年の編纂命令 ── 元明天皇',
+        leftStation: '『古事記』',
+        rightStation: '元明天皇',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>元明天皇は711年、太安万侶に稗田阿礼が伝えた内容の筆録を命じ、翌年に『古事記』の献上を受けた。</strong></p>' +
+          '<p>この書の編纂は、元明天皇の時代に突然始まったわけではない。国立公文書館の解説によれば、天武天皇が稗田阿礼に記録を誦習させたところから始まり、天武の死で中断した事業を、元明天皇の命を受けた太安万侶が引き継いだ。</p>' +
+          '<p>奈良県の解説は、元明天皇が和銅4年（711）に選録を命じ、翌年に献上されたとする。『古事記』の序文にも、和銅5年正月二十八日の日付と、三巻を献上する旨が記される。古い伝承を文字にまとめる仕事を、元明天皇は命じ、完成した書を受け取ったのである。</p>'
       }
     }
   ];

@@ -12618,5 +12618,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%80",
    "primary": false
   }
+ ],
+ "kojiki--genmei-tenno": [
+  {
+   "title": "1.古事記",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/01.html",
+   "primary": true
+  },
+  {
+   "title": "歩く前に聞いておきたい基礎知識｜記紀・万葉でたどる奈良",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/miryoku/aruku/kikimanyo/basic_knowledge/index.html",
+   "primary": true
+  },
+  {
+   "title": "古事記",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BA%8B%E8%A8%98",
+   "primary": false
+  },
+  {
+   "title": "元明天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E6%98%8E%E5%A4%A9%E7%9A%87",
+   "primary": false
+  }
  ]
 };
