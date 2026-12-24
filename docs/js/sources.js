@@ -13186,5 +13186,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%81%A5%E4%B8%89%E9%83%8E",
    "primary": false
   }
+ ],
+ "quentin-tarantino--sergio-leone": [
+  {
+   "title": "クエンティン・タランティーノ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%BF%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8E",
+   "primary": false
+  },
+  {
+   "title": "セルジオ・レオーネ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%82%B8%E3%82%AA%E3%83%BB%E3%83%AC%E3%82%AA%E3%83%BC%E3%83%8D",
+   "primary": false
+  },
+  {
+   "title": "Master Class: Quentin Tarantino",
+   "site": "Festival de Cannes",
+   "url": "https://www.festival-cannes.com/en/2008/master-class-quentin-tarantino/",
+   "primary": true
+  },
+  {
+   "title": "Quentin Tarantino talks Inglourious Basterds – RT Interview",
+   "site": "Rotten Tomatoes",
+   "url": "https://editorial.rottentomatoes.com/article/quentin-tarantino-talks-inglourious-basterds-rt-interview",
+   "primary": true
+  }
  ]
 };

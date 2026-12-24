@@ -3084,6 +3084,13 @@
       credit: '作者 河出書房新社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gendai-no-Bungaku-1.jpg',
       summary: '愛媛県出身の小説家。故郷の伝承や核時代などを主題に作品を書き、1994年にノーベル文学賞を受賞した。'
+    },
+    gSergioLeone: {
+      title: 'セルジオ・レオーネ', type: '人物', year: '1929', creator: '映画監督（1929–1989）',
+      slug: 'sergio-leone', order: 446, image: 'img/works/sergio-leone.jpg',
+      credit: '作者 Obbino／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sergio_Leone,_crop.jpg',
+      summary: 'イタリアの映画監督。『荒野の用心棒』などのマカロニ・ウェスタンで知られる。'
     }
   };
 
@@ -18050,6 +18057,34 @@
           '<p><strong>1989年11月、東京で大江健三郎と対談したカズオ・イシグロは、初期二作に描いた日本が、記憶と想像から組み立てたものだと語った。</strong></p>' +
           '<p>イシグロは幼少期に長崎からイングランドへ移り、いつか戻るつもりで日本を思い描きながら育った。大江が『浮世の画家』の日本の風景や建物について尋ねると、彼はその日本が自分だけの想像上の国だったと答えた。</p>' +
           '<p>大江もまた、故郷・四国の伝承を東京で思い出し、記憶と創作が重なりはじめたことを小説を書く理由として語る。海の向こうから戻った作家と、故郷を離れて書いた作家。二人の対話は、土地を描くことが、そこにいた時間だけで決まるわけではないと示している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-quentin-tarantino--sergio-leone',
+      createdAt: '2026-12-24T14:35:37.278Z',
+      updatedAt: '2026-12-24T14:35:37.278Z',
+      a: W.gQuentinTarantino,
+      b: W.gSergioLeone,
+      context: {
+        routeName: '受け継ぐ演出',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'レオーネの映画美学',
+        score: [3, 4, 5, 4],
+        headline: '西部劇の巨匠から\n別ジャンルへ継承',
+        slug: 'quentin-tarantino--sergio-leone',
+        relation: 'クエンティン・タランティーノ ── レオーネの映画美学 ── セルジオ・レオーネ',
+        leftStation: 'タランティーノ',
+        rightStation: 'レオーネ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>タランティーノは、セルジオ・レオーネを「自分に大きな影響を与えた監督」と語り、レオーネが築いたスタイルを別のジャンルに応用していると説明した。</strong></p>' +
+          '<p>カンヌ国際映画祭のマスタークラスでは、若い頃に自身の美学を形づくった監督の一人としてレオーネを挙げた。さらに『ウエスタン』を見返したとき、レオーネがチャールズ・ブロンソンを画面に出し入れする演出を読み取れるようになり、自分のショットを構成する手がかりになったと振り返っている。</p>' +
+          '<p>受け継いだのは西部劇の物語そのものではなく、画面の使い方や演出の感覚である。タランティーノはレオーネのスタイルを別ジャンルに移せば異なる映画になると述べた。レオーネの映画美学は、後の監督にとってジャンルを越えて学び直せる方法として残った。</p>'
       }
     }
   ];
