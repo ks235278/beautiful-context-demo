@@ -2917,6 +2917,13 @@
       credit: '作者 KAB America／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ryuichi_Sakamoto_side.jpg',
       summary: '東京生まれの音楽家、作曲家、ピアニスト。YMOでの活動や映画音楽など、幅広い分野で作品を残した。'
+    },
+    gMotherTeresa: {
+      title: 'マザー・テレサ', type: '人物', year: '1910', creator: 'カトリック教会の修道女（1910–1997）',
+      slug: 'mother-teresa', order: 421, image: 'img/works/mother-teresa.jpg',
+      credit: '作者 Túrelio／CC BY-SA 2.0 de／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg',
+      summary: 'スコピエ生まれの修道女。コルカタで貧しい人々に仕え、神の愛の宣教者会を創設し、2016年に聖人に列せられた。'
     }
   };
 
@@ -17015,6 +17022,34 @@
           '<p><strong>1979年、坂本龍一は雑誌『ニューミュージック・マガジン』でデヴィッド・ボウイにインタビューした。</strong></p>' +
           '<p>当時、坂本は前年にソロアルバム『千のナイフ』を発表したばかりだった。対談では音楽や文学、ボウイのアルバム『ロウ』などが話題になり、坂本がブライアン・イーノへの関心を口にすると、ボウイはイーノの発想力やシンセサイザーについて語った。</p>' +
           '<p>二人の接点は、1983年公開の映画『戦場のメリークリスマス』で共演するより前に、誌面の聞き手と話し手として生まれていた。のちに同じ映画の現場で過ごす二人を知ってから読むと、この対談はその交流の早い記録として見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-teresa-teng--mother-teresa',
+      createdAt: '2026-12-24T00:16:52.039Z',
+      updatedAt: '2026-12-24T00:16:52.039Z',
+      a: W.gTeresaTeng,
+      b: W.gMotherTeresa,
+      context: {
+        routeName: '海を越えた名',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: 'テレサという名',
+        score: [4, 3, 3, 4],
+        headline: '歌手と修道女\n重なる洗礼名',
+        slug: 'teresa-teng--mother-teresa',
+        relation: 'テレサ・テン ── テレサという名 ── マザー・テレサ',
+        leftStation: 'テレサ・テン',
+        rightStation: 'マザー・テレサ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>テレサ・テンとマザー・テレサは、ともにカトリックに結びつく「テレサ」の名を持つが、その名の由来は同じではない。</strong></p>' +
+          '<p>テレサ・テンの英語名「Teresa」は、マザー・テレサにちなんだとも、教会に通っていた頃のクリスチャンネームを用いたとも伝えられてきた。取材を続けてきたノンフィクション作家の平野久美子は、祖母の墓に刻まれた聖名などを手がかりに、後者の可能性を記している。</p>' +
+          '<p>マザー・テレサは1910年、スコピエにアグネス・ゴンジャとして生まれた。カトリック中央協議会の略歴によれば、1929年にダージリンで修練を始めた際、修道名をテレサとした。二人を結ぶのは確認できる面識や影響関係ではなく、異なる道筋で名乗られた同じ名である。</p>'
       }
     }
   ];

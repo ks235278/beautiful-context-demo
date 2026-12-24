@@ -12518,5 +12518,31 @@ window.BC_SOURCES = {
    "url": "https://artplatform.go.jp/ja/artists/A1413",
    "primary": true
   }
+ ],
+ "teresa-teng--mother-teresa": [
+  {
+   "title": "25回忌に寄せて――歴史の申し子、テレサ・テン",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/ja/japan-topics/g00878/",
+   "primary": false
+  },
+  {
+   "title": "マザー・テレサ",
+   "site": "カトリック中央協議会",
+   "url": "https://www.cbcj.catholic.jp/catholic/saintbeato/mother/",
+   "primary": true
+  },
+  {
+   "title": "テレサ・テン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%AC%E3%82%B5%E3%83%BB%E3%83%86%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "マザー・テレサ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%BC%E3%83%BB%E3%83%86%E3%83%AC%E3%82%B5",
+   "primary": false
+  }
  ]
 };
