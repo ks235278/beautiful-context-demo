@@ -12744,5 +12744,31 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/imaitakeo/index_imaitakeo.pdf#page=357",
    "primary": true
   }
+ ],
+ "yukio-mishima--manyoshu": [
+  {
+   "title": "三島由紀夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "防人歌",
+   "site": "コトバンク（日本大百科全書）",
+   "url": "https://kotobank.jp/word/%E9%98%B2%E4%BA%BA%E6%AD%8C-68647",
+   "primary": false
+  },
+  {
+   "title": "万葉集",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E9%9B%86",
+   "primary": false
+  },
+  {
+   "title": "三島事件の心的機序の研究",
+   "site": "東京国際大学論叢",
+   "url": "https://www.tiu.ac.jp/about/research_promotion/ronsou/pdf/1_interdisciplinary_all.pdf#page=36",
+   "primary": false
+  }
  ]
 };

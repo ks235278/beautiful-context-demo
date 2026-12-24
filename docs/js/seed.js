@@ -2976,6 +2976,13 @@
       credit: '作者 B. Nagakiya／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Zhangzuolin.jpg',
       summary: '北洋政府期の中国で奉天派を率い、1927年に陸海軍大元帥に就任した軍人・政治家。張学良の父。'
+    },
+    gManyoshu: {
+      title: '『万葉集』', type: '書籍', year: '780', creator: '編者未詳',
+      slug: 'manyoshu', order: 430, image: 'img/works/manyoshu.jpg',
+      credit: '『万葉集』の画像／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Genryaku_Manyosyu.JPG',
+      summary: '奈良時代に成立した、日本に現存する最古の和歌集。天皇から庶民まで幅広い人々の歌を収める。'
     }
   };
 
@@ -17382,6 +17389,34 @@
           '<p><strong>1937年5月、奉天郊外の寺に安置されていた張作霖の葬儀を、辻政信は満洲国協和会の名で執り行った。</strong></p>' +
           '<p>張作霖は1928年に死去し、遺体は長く葬られずに置かれていた。満洲を拠点に権勢を築いた人物の死後の時間に、関東軍参謀として奉天にいた辻が関わる。二人の接点は、生前の政治や軍事ではなく、遅れてきた葬儀だった。</p>' +
           '<p>辻はこの時期、満洲国協和会の理念づくりにも関与していた。葬儀を協和会の名で営むという形式は、張作霖の遺体を弔う場が、当時の満洲の政治的な枠組みの中にも置かれたことを示す。奉天という場所には、張のかつての勢力と、彼の死後に形づくられた秩序が重なっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yukio-mishima--manyoshu',
+      createdAt: '2026-12-24T05:20:21.963Z',
+      updatedAt: '2026-12-24T05:20:21.963Z',
+      a: W.gYukioMishima,
+      b: W.gManyoshu,
+      context: {
+        routeName: '防人歌の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '防人歌4373番',
+        score: [4, 3, 4, 4],
+        headline: '古代の防人歌が、\n隊の名になった。',
+        slug: 'yukio-mishima--manyoshu',
+        relation: '三島由紀夫 ── 防人歌4373番 ── 『万葉集』',
+        leftStation: '三島由紀夫',
+        rightStation: '万葉集',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>三島由紀夫は1968年、隊の名称を『万葉集』巻二十の防人歌にちなみ「楯の会」と改めた。</strong></p>' +
+          '<p>歌番号4373の歌は、下野国から筑紫へ向かう防人が「大君の醜の御楯」として出立する心を詠んだものだ。『万葉集』には防人やその家族の歌が収められ、家族との別れや故郷への思いを伝える歌も多い。</p>' +
+          '<p>三島が古歌から取り出した「楯」は、古代の一首を近代の組織名へ移す選択だった。歌の言葉は残りながら、家族と故郷を離れる防人の歌が、三島の隊の掲げる名として新たな文脈を得た。</p>'
       }
     }
   ];
