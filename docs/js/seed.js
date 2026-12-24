@@ -3119,6 +3119,13 @@
       credit: '作者 © Foto H.-P.Haack／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kafka_Der_Prozess_1925.jpg',
       summary: 'フランツ・カフカが1914〜15年に執筆し、死後に刊行された未完の長編小説。理由を知らされぬまま訴追されたヨーゼフ・Kを描く。'
+    },
+    gMinamotoNoYoritomo: {
+      title: '源頼朝', type: '人物', year: '1147', creator: '武将・公卿（1147–1199）',
+      slug: 'minamoto-no-yoritomo', order: 451, image: 'img/works/minamoto-no-yoritomo.jpg',
+      credit: '作者 氏子／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E6%A2%A8%E7%B8%A3%E7%94%B2%E5%BA%9C%E5%B8%82%E5%96%84%E5%85%89%E5%AF%BA%E6%BA%90%E8%B3%B4%E6%9C%9D%E6%9C%A8%E5%83%8F.jpg',
+      summary: '平安時代末期に挙兵し、鎌倉幕府を開いた武将・公卿。'
     }
   };
 
@@ -18281,6 +18288,34 @@
           '<p><strong>ドラマの主人公はロンドンのグローブ座で『リア王』の主演を務め、坪内逍遥はその戯曲を日本語に訳した。</strong></p>' +
           '<p>Netflixの作品紹介は、高瀬川玄がグローブ座で日本人初の主演を飾った俳優だと記す。劇中で彼が演じるのが『リア王』であり、王の役から物語が動き出す。</p>' +
           '<p>国立国会図書館によれば、逍遥はシェイクスピア劇の翻訳を続け、日本で最初の全集完訳を果たした。青空文庫の作品一覧には、逍遥訳『リヤ王』が1934年刊行の全集第三十巻として載る。ドラマが舞台上で演じる王を、逍遥は日本語の劇として読める形にした。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hojoki--minamoto-no-yoritomo',
+      createdAt: '2026-12-24T17:32:43.495Z',
+      updatedAt: '2026-12-24T17:32:43.495Z',
+      a: W.gHojoki,
+      b: W.gMinamotoNoYoritomo,
+      context: {
+        routeName: '飢饉と争乱',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '養和の飢饉',
+        score: [3, 4, 4, 3],
+        headline: '飢饉の記録に、\n頼朝の挙兵が響く。',
+        slug: 'hojoki--minamoto-no-yoritomo',
+        relation: '『方丈記』 ── 養和の飢饉 ── 源頼朝',
+        leftStation: '方丈記',
+        rightStation: '源頼朝',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>『方丈記』が記した養和の飢饉は、源頼朝らの挙兵とその追討が広がる争乱のさなかに起きた。</strong></p>' +
+          '<p>頼朝は治承4年（1180）に挙兵し、翌年には各地で源氏方の蜂起が続いた。青森県史が収録する『吾妻鏡』養和元年8月条には、頼朝（武衛）を追討する命令が記されている。</p>' +
+          '<p>国立公文書館のジャパンサーチは、『方丈記』が養和の大飢饉を含む平安末期の混乱を描いたと紹介する。一方、頼朝の挙兵や追討が飢饉を拡大させた面は、作品本文には記されない。災厄を描く随筆と、同じ時代の軍事記録を並べると、飢饉の背後にあった争乱も見えてくる。</p>'
       }
     }
   ];

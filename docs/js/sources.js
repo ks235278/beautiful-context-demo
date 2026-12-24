@@ -13350,5 +13350,31 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/index_pages/list_inp141_1.html",
    "primary": false
   }
+ ],
+ "hojoki--minamoto-no-yoritomo": [
+  {
+   "title": "方丈記",
+   "site": "ジャパンサーチ（国立公文書館）",
+   "url": "https://jpsearch.go.jp/gallery/ndl-JRO9d9d7B0r",
+   "primary": true
+  },
+  {
+   "title": "05_青森県史資料編古代1",
+   "site": "青森県史デジタルアーカイブス",
+   "url": "https://kenshi-archives.pref.aomori.lg.jp/il/meta_pub/G0000004txt_Anci-1-2-2038a",
+   "primary": true
+  },
+  {
+   "title": "源頼朝",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%BA%90%E9%A0%BC%E6%9C%9D",
+   "primary": false
+  },
+  {
+   "title": "方丈記",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E4%B8%88%E8%A8%98",
+   "primary": false
+  }
  ]
 };
