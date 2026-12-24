@@ -12684,5 +12684,25 @@ window.BC_SOURCES = {
    "url": "https://exhibits.uflib.ufl.edu/Einstein/index.html",
    "primary": true
   }
+ ],
+ "risa-wataya--blossom-2026": [
+  {
+   "title": "朝ドラ「ブラッサム」主題歌はYOASOBI＆主題歌の原作小説は綿矢りさ　2026年度後期放送",
+   "site": "ステラnet（NHK財団）",
+   "url": "https://www.steranet.jp/articles/121769",
+   "primary": true
+  },
+  {
+   "title": "ブラッサム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "綿矢りさ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B6%BF%E7%9F%A2%E3%82%8A%E3%81%95",
+   "primary": false
+  }
  ]
 };

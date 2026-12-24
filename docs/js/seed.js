@@ -2957,6 +2957,11 @@
       credit: '作者 Ministry of the Imperial Household／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Taish%C5%8D.jpg',
       summary: '日本の第123代天皇。1912年に即位し、1926年に崩御した。'
+    },
+    gBlossom2026: {
+      title: '『ブラッサム』', type: 'ドラマ', year: '2026', creator: 'NHK',
+      slug: 'blossom-2026', order: 427, image: '',
+      summary: '宇野千代をモデルに、明治から昭和を生きた作家の姿を描く連続テレビ小説。'
     }
   };
 
@@ -17279,6 +17284,34 @@
           '<p><strong>1922年の日本滞在中、アインシュタインは大正天皇に謁見した。世界的な物理学者と第123代天皇は、訪日中の一度の面会でつながる。</strong></p>' +
           '<p>アインシュタイン夫妻は改造社社長・山本実彦に招かれ、1922年11月に来日した。講演旅行を組んだ山本は、天皇・皇后との面会も手配していたと、フロリダ大学図書館の展示資料は説明している。</p>' +
           '<p>訪日は43日間に及び、東京をはじめ各地で講演が行われた。訪問の話題が科学者の講壇にとどまらず宮廷にも届いたことは、当時のアインシュタインの国際的な名声と、歓迎の広がりを示す接点である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-risa-wataya--blossom-2026',
+      createdAt: '2026-12-24T04:04:52.090Z',
+      updatedAt: '2026-12-24T04:04:52.090Z',
+      a: W.gRisaWataya,
+      b: W.gBlossom2026,
+      context: {
+        routeName: '主題歌の原作',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '主題歌の原作小説',
+        score: [4, 4, 5, 4],
+        headline: '朝ドラの歌に、\n小説家が原作を。',
+        slug: 'risa-wataya--blossom-2026',
+        relation: '綿矢りさ ── 主題歌の原作小説 ── ブラッサム',
+        leftStation: '綿矢りさ',
+        rightStation: 'ブラッサム',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>2026年7月23日、綿矢りさが『ブラッサム』の主題歌の原作小説を書き下ろしたと発表された。</strong></p>' +
+          '<p>『ブラッサム』は、宇野千代をモデルにした2026年度後期の連続テレビ小説である。ドラマ自体に原作はないが、主題歌を制作するYOASOBIのため、綿矢が別に小説を書いた。</p>' +
+          '<p>綿矢は、宇野の尽きない生命力を桜の木になぞらえて書いたとコメントしている。ドラマの物語をそのまま小説化したのではなく、主題歌が生まれる手前に一篇の小説を置く。朝の連続テレビ小説と、物語から音楽を作るユニットの接点を、綿矢の書き下ろしが担った。</p>'
       }
     }
   ];
