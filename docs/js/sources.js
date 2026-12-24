@@ -13514,5 +13514,25 @@ window.BC_SOURCES = {
    "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1851/",
    "primary": true
   }
+ ],
+ "temmu-tenno--ise-jingu": [
+  {
+   "title": "斎宮とは？",
+   "site": "斎宮歴史博物館（三重県）",
+   "url": "https://www.bunka.pref.mie.lg.jp/saiku/50284036117.htm",
+   "primary": true
+  },
+  {
+   "title": "専門家後編",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/narakikimanyo/2840.html",
+   "primary": true
+  },
+  {
+   "title": "皇大神宮（内宮）",
+   "site": "伊勢神宮",
+   "url": "https://www.isejingu.or.jp/about/naiku/",
+   "primary": true
+  }
  ]
 };
