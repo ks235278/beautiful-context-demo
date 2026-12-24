@@ -12598,5 +12598,25 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/an-introduction-to-this-text/",
    "primary": true
   }
+ ],
+ "danny-elfman--bridget-fonda": [
+  {
+   "title": "Fonda marries composer Elfman",
+   "site": "Irish Examiner",
+   "url": "https://www.irishexaminer.com/lifestyle/arid-30124530.html",
+   "primary": false
+  },
+  {
+   "title": "Hollywood composer Danny Elfman still has something to prove",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/entertainment-arts/music/story/2021-06-08/danny-elfman-solo-album-tim-burton",
+   "primary": false
+  },
+  {
+   "title": "ブリジット・フォンダ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%80",
+   "primary": false
+  }
  ]
 };
