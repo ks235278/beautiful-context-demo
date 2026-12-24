@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/masaoka-shiki--yamada-futaro/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kobayashi-takiji--sabu/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/teresa-teng--mother-teresa/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/david-bowie--ryuichi-sakamoto/</loc><lastmod>2026-12-24</lastmod></url>
@@ -229,7 +230,7 @@
   <url><loc>https://beautifulcontext.com/c/the-seed-and-the-sower--laurens-van-der-post/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujiko-f-fujio--instant-ramen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--laurens-van-der-post/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/natsume-soseki--masaoka-shiki/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/natsume-soseki--masaoka-shiki/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--fukuda-tsuneari/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/h-g-wells--jonathan-swift/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--hayao-miyazaki/</loc><lastmod>2026-12-23</lastmod></url>
@@ -514,6 +515,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/masaoka-shiki/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yamada-futaro/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kobayashi-takiji/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sabu/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/teresa-teng/</loc><lastmod>2026-12-24</lastmod></url>
@@ -809,7 +812,6 @@
   <url><loc>https://beautifulcontext.com/w/edward-gorey/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-old-man-and-the-sea/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-seed-and-the-sower/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/masaoka-shiki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/t-s-eliot/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jonathan-swift/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/british-museum/</loc><lastmod>2026-12-19</lastmod></url>
@@ -948,4 +950,5 @@
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

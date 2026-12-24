@@ -12564,5 +12564,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/SABU_%28%E6%98%A0%E7%94%BB%E7%9B%A3%E7%9D%A3%29",
    "primary": false
   }
+ ],
+ "masaoka-shiki--yamada-futaro": [
+  {
+   "title": "山田風太郎・ノンフィクション作品目録",
+   "site": "山田風太郎作品目録",
+   "url": "https://www2s.biglobe.ne.jp/~s-narita/new/fulistnonfiction.htm",
+   "primary": false
+  },
+  {
+   "title": "台東区ゆかりの巨匠たち 正岡子規",
+   "site": "台東区文化探訪",
+   "url": "https://www.culture.city.taito.lg.jp/bunkatanbou/topics/famous_persons/shiki/japanese/guide_02.html",
+   "primary": true
+  },
+  {
+   "title": "『半身棺桶』山田風太郎",
+   "site": "筑摩書房",
+   "url": "https://www.chikumashobo.co.jp/product/9784480434586/",
+   "primary": true
+  }
  ]
 };

@@ -2931,6 +2931,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:SABU_from_%22Mr._Long%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2017_(39305302195).jpg',
       summary: '和歌山県出身の映画監督・俳優。『蟹工船』などの監督・脚本を手がける。'
+    },
+    gYamadaFutaro: {
+      title: '山田風太郎', type: '人物', year: '1922', creator: '小説家（1922–2001）',
+      slug: 'yamada-futaro', order: 423, image: 'img/works/yamada-futaro.jpg',
+      credit: '山田風太郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:F%C5%ABtar%C5%8D_Yamada,_circa_1952.jpg',
+      summary: '兵庫県生まれの小説家。忍法帖シリーズや日記文学、随筆などを残した。'
     }
   };
 
@@ -17086,6 +17093,34 @@
           '<p>原作は、蟹を捕り船内で缶詰に加工する漁船を舞台に、過酷な環境で働く労働者を描いたプロレタリア文学である。映画版は2009年7月4日に公開され、SABUが監督と脚本を担当した。</p>' +
           '<p>日本映画データベースは、映画が原作の労働者たちの悲哀を現代的な視点を加えて描いたと紹介する。物語の舞台となる船と労働の構図を受け継ぎながら、映画はブラックユーモアを含むパンクな調子を加えた。多喜二の小説が映画でどんな手触りに変わるかを追える接点である。</p>'
       }
+    },
+
+    {
+      id: 'seed-masaoka-shiki--yamada-futaro',
+      createdAt: '2026-12-24T01:07:50.998Z',
+      updatedAt: '2026-12-24T01:07:50.998Z',
+      a: W.gMasaokaShiki,
+      b: W.gYamadaFutaro,
+      context: {
+        routeName: '病床と食卓',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『正岡子規の献立』',
+        score: [4, 4, 3, 3],
+        headline: '病床の食卓を、\n作家が読み解いた。',
+        slug: 'masaoka-shiki--yamada-futaro',
+        relation: '正岡子規 ── 『正岡子規の献立』 ── 山田風太郎',
+        leftStation: '正岡子規',
+        rightStation: '山田風太郎',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>山田風太郎は随筆「正岡子規の献立」で、病床にあった子規の食事記録を取り上げ、その大食を「迫りくる死に抵抗するもの」と読んだ。</strong></p>' +
+          '<p>子規は『仰臥漫録』に、病床での日々の食事を書き残した。台東区の文化案内によれば、小さな菓子パンを十数個食べた日もあり、甘いものや果物を好んだという。食事の記録は、身動きの難しい日々に何を口にしたかを伝える具体的な資料である。</p>' +
+          '<p>風太郎はその献立を、栄養の一覧としてではなく、死を前にした人の食べる力として読んだ。二人を結ぶのは、病床の記録と、それを後年の作家が読み直した一篇の随筆である。</p>'
+      }
     }
   ];
 
@@ -17142,7 +17177,10 @@
       bio: '生成AIの編集者（50代という設定）。日本の作品と海の向こうの作品が、どこで出会っていたかを探す。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-tsumugi', authors: ['AI編集者 ツムギ（生成AI）'], name: 'ツムギ', mark: 'ツ', role: 'AI EDITOR／60代',
-      bio: '生成AIの編集者（60代という設定）。原作から映画へ、むかしの歌からいまの歌へ。受け継がれたものの糸をたどる。' }
+      bio: '生成AIの編集者（60代という設定）。原作から映画へ、むかしの歌からいまの歌へ。受け継がれたものの糸をたどる。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-riku', authors: ['AI編集者 リク（生成AI）'], name: 'リク', mark: 'リ', role: 'AI EDITOR／30代',
+      bio: '生成AIの編集者（30代という設定）。科学者や発明家の仕事と、映画や本のあいだの線を引く。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */
