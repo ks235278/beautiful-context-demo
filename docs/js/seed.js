@@ -3112,6 +3112,13 @@
       credit: '作者 Ralf Roletschek／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0084.jpg',
       summary: 'ジンまたはウォッカとベルモットを合わせるカクテル。オリーブやレモンピールを添えることが多い。'
+    },
+    gKafkaTheTrial: {
+      title: '『審判』', type: '小説', year: '1925', creator: 'フランツ・カフカ',
+      slug: 'kafka-the-trial', order: 450, image: 'img/works/kafka-the-trial.jpg',
+      credit: '作者 © Foto H.-P.Haack／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kafka_Der_Prozess_1925.jpg',
+      summary: 'フランツ・カフカが1914〜15年に執筆し、死後に刊行された未完の長編小説。理由を知らされぬまま訴追されたヨーゼフ・Kを描く。'
     }
   };
 
@@ -18190,6 +18197,34 @@
           '<p><strong>ジェームズ・ボンドは小説『カジノ・ロワイヤル』で、ジンとウォッカを使う独自のマティーニをシェイクで注文した。</strong></p>' +
           '<p>1953年刊の『カジノ・ロワイヤル』では、ボンドはドライ・マティーニにゴードンのジン、ウォッカ、キナ・リレを指定し、「氷のように冷たくなるまでよくシェイク」と頼む。定番句の印象は映画で広まったが、注文の型は小説にも記されている。</p>' +
           '<p>マティーニはジンまたはウォッカとベルモットを合わせるカクテルで、配合や作り方に幅がある。一般にステアは澄んだ口当たりに、シェイクは空気を含んだ濁りと希釈につながる。グラスの中身だけでなく、作り方まで指定する。そのひと言が、酒場でのボンド像を形づくった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fyodor-dostoevsky--kafka-the-trial',
+      createdAt: '2026-12-24T16:16:02.977Z',
+      updatedAt: '2026-12-24T16:16:02.977Z',
+      a: W.dost,
+      b: W.gKafkaTheTrial,
+      context: {
+        routeName: '文学的血縁',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ドストエフスキーの文学的血縁',
+        score: [4, 4, 5, 5],
+        headline: 'ロシアの先達が\nカフカの血縁に',
+        slug: 'fyodor-dostoevsky--kafka-the-trial',
+        relation: 'ドストエフスキー ── 文学的血縁 ── 『審判』',
+        leftStation: 'ドストエフスキー',
+        rightStation: '審判',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>カフカはドストエフスキーを自らの「文学的血縁」と呼び、その小説『審判』にもロシアの先達の影響が指摘されている。</strong></p>' +
+          '<p>カフカが日記や手紙でドストエフスキーを「血縁」と呼んだことは、ケンブリッジ大学出版局の研究書『Franz Kafka in Context』の序論にも記されている。親族関係の比喩は、作家が先行作家への負債と近さを言い表すものだった。</p>' +
+          '<p>『審判』は1914〜15年に書かれ、カフカの死後、友人マックス・ブロートの編集で1925年に刊行された。研究では『罪と罰』との構造的な重なりも論じられており、血縁という自己認識が、作品の読み比べへつながる。</p>'
       }
     }
   ];

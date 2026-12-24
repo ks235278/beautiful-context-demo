@@ -13284,5 +13284,31 @@ window.BC_SOURCES = {
    "url": "https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-361",
    "primary": false
   }
+ ],
+ "fyodor-dostoevsky--kafka-the-trial": [
+  {
+   "title": "Introduction",
+   "site": "Cambridge University Press『Franz Kafka in Context』",
+   "url": "https://assets.cambridge.org/97811070/85497/excerpt/9781107085497_excerpt.pdf",
+   "primary": true
+  },
+  {
+   "title": "審判 (小説)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%A9%E5%88%A4_(%E5%B0%8F%E8%AA%AC)",
+   "primary": false
+  },
+  {
+   "title": "フョードル・ドストエフスキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A7%E3%83%BC%E3%83%89%E3%83%AB%E3%83%BB%E3%83%89%E3%82%B9%E3%83%88%E3%82%A8%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Dostoyevsky and Kafka",
+   "site": "University of Warwick, Constellations",
+   "url": "https://warwick.ac.uk/fac/arts/english/constellations/dostoyevsky_and_kafka/",
+   "primary": false
+  }
  ]
 };
