@@ -3154,6 +3154,11 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Terada-ya,_gaikan.jpg',
       summary: '1862年、伏見の寺田屋に集まった薩摩藩尊攘派志士が、藩主島津久光の命を受けた藩士と衝突し、殺傷された事件。'
+    },
+    gTeradaTorahiko: {
+      title: '寺田寅彦', type: '人物', year: '1878', creator: '物理学者・随筆家（1878–1935）',
+      slug: 'terada-torahiko', order: 456, image: '',
+      summary: '物理学者で、随筆家・俳人としても活動した。第五高等学校時代に夏目漱石と出会い、英語と俳句を学んだ。'
     }
   };
 
@@ -18456,6 +18461,34 @@
           '<p><strong>高杉晋作から龍馬に贈られたと伝わるS&amp;WⅡ型拳銃は、1866年の寺田屋襲撃で龍馬が持ち、現場に残したとされる。</strong></p>' +
           '<p>ここでいう寺田屋事件は、1862年の薩摩藩士粛清事件ではない。龍馬が襲われたのは1866年の別の事件で、同じ伏見の宿が、四年後には幕府役人の襲撃の舞台となった。</p>' +
           '<p>高知県立坂本龍馬記念館によれば、龍馬が高杉から受け取った銃と同型の実物を同館が所蔵する。龍馬の銃そのものは、伏見奉行所に襲われた際に捨ててきたため現存しないという。贈り物の銃は、寺田屋での一夜を物語る品として記憶されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-natsume-soseki--terada-torahiko',
+      createdAt: '2026-12-24T19:37:07.035Z',
+      updatedAt: '2026-12-24T19:37:07.035Z',
+      a: W.soseki,
+      b: W.gTeradaTorahiko,
+      context: {
+        routeName: '科学と俳句',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第五高等学校',
+        score: [3, 4, 4, 5],
+        headline: '物理学者の師は、\n俳句を教えた漱石。',
+        slug: 'natsume-soseki--terada-torahiko',
+        relation: '夏目漱石 ── 第五高等学校 ── 寺田寅彦',
+        leftStation: '夏目漱石',
+        rightStation: '寺田寅彦',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>第五高等学校で英語を教えた夏目漱石は、物理学を学ぶ寺田寅彦に英語と俳句を教えた。</strong></p>' +
+          '<p>二人を結んだのは、熊本の五高での師弟関係である。国立国会図書館によれば、寅彦は五高時代に漱石と出会い、その紹介で正岡子規や高浜虚子とも交流し、俳句や写生文を雑誌『ホトトギス』に寄せた。</p>' +
+          '<p>寅彦は物理学者としてX線による結晶構造の解析を論じる一方、随筆や俳諧も残した。科学の対象を観察する目と、俳句で言葉を選ぶ目。その二つの入口の一方を、漱石が五高で開いたのである。</p>'
       }
     }
   ];

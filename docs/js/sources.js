@@ -13474,5 +13474,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E9%BE%8D%E9%A6%AC",
    "primary": false
   }
+ ],
+ "natsume-soseki--terada-torahiko": [
+  {
+   "title": "寺田寅彦｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6078/",
+   "primary": true
+  },
+  {
+   "title": "寺田寅彦(てらだ とらひこ)",
+   "site": "文京区",
+   "url": "https://www.city.bunkyo.lg.jp/b014/p003936.html",
+   "primary": true
+  },
+  {
+   "title": "夏目漱石",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3",
+   "primary": false
+  },
+  {
+   "title": "寺田寅彦",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6",
+   "primary": false
+  }
  ]
 };
