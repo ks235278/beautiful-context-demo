@@ -12644,5 +12644,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E6%98%8E%E5%A4%A9%E7%9A%87",
    "primary": false
   }
+ ],
+ "minority-report-2002--war-of-the-worlds-2005": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "Minority Report",
+   "site": "Experimental Design",
+   "url": "https://experimental.design/work/minority-report",
+   "primary": true
+  },
+  {
+   "title": "Minority Report (2002)",
+   "site": "American Film Institute Catalog",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/67118",
+   "primary": true
+  }
  ]
 };
