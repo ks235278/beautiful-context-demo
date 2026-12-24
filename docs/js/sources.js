@@ -13310,5 +13310,25 @@ window.BC_SOURCES = {
    "url": "https://warwick.ac.uk/fac/arts/english/constellations/dostoyevsky_and_kafka/",
    "primary": false
   }
+ ],
+ "william-shakespeare--tsubouchi-shoyo": [
+  {
+   "title": "演劇博物館へようこそ！〖Museum Week 2023〗",
+   "site": "早稲田文化",
+   "url": "https://www.waseda.jp/culture/news/2023/04/18/20373/",
+   "primary": true
+  },
+  {
+   "title": "演劇博物館　100年の物語",
+   "site": "早稲田大学演劇博物館100周年記念サイト",
+   "url": "https://enpaku100th.w.waseda.jp/story/",
+   "primary": true
+  },
+  {
+   "title": "シェークスピヤ全集",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000964348",
+   "primary": true
+  }
  ]
 };
