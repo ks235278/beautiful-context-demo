@@ -12948,5 +12948,25 @@ window.BC_SOURCES = {
    "url": "https://adk.de/bertolt-brecht",
    "primary": true
   }
+ ],
+ "brazil--battleship-potemkin": [
+  {
+   "title": "Welcome to Brazil",
+   "site": "Directors Guild of America",
+   "url": "https://www.dga.org/craft/dgaq/issues/0603-fall-2006/shot-to-remember-brazil",
+   "primary": true
+  },
+  {
+   "title": "戦艦ポチョムキン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E8%89%A6%E3%83%9D%E3%83%81%E3%83%A7%E3%83%A0%E3%82%AD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "未来世紀ブラジル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%AA%E6%9D%A5%E4%B8%96%E7%B4%80%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB",
+   "primary": false
+  }
  ]
 };

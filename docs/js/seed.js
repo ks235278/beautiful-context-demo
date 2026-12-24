@@ -3021,6 +3021,13 @@
       credit: '作者 Kolbe, Jörg／CC BY-SA 3.0 de／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0409-300,_Bertolt_Brecht.jpg',
       summary: 'ドイツの劇作家、詩人、演出家。叙事的演劇を提唱し、『三文オペラ』『ガリレイの生涯』などを残した。'
+    },
+    gBattleshipPotemkin: {
+      title: 'セルゲイ・エイゼンシュテイン『戦艦ポチョムキン』', type: '映画', year: '1925', creator: 'セルゲイ・エイゼンシュテイン',
+      slug: 'battleship-potemkin', order: 437, image: 'img/works/battleship-potemkin.jpg',
+      credit: '作者 Not mentioned on poster／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Vintage_Potemkin.jpg',
+      summary: '1905年の戦艦ポチョムキンの反乱を描く、ソビエト連邦のサイレント映画。「オデッサの階段」の場面で知られる。'
     }
   };
 
@@ -17679,6 +17686,34 @@
           '<p><strong>ベルリンに学んだ千田是也は、帰国後、ブレヒトの戯曲を日本語に移し、俳優座の舞台にかけた。</strong></p>' +
           '<p>千田は1927年にドイツへ渡り、ベルリンのラインハルト演劇学校で演劇を学んだ。帰国後の1932年には、ブレヒトの『三文オペラ』を翻案した『乞食芝居』を上演している。ドイツでの学びが、ブレヒト作品との接点を運んだ。</p>' +
           '<p>戦後、千田は俳優座でブレヒト劇を繰り返し演出した。劇団の公演記録には、1967年の『肝っ玉おっ母とその子供たち』、1968年の『コーカサスの白墨の輪』などが並ぶ。翻訳紹介から舞台上演へ、千田はドイツの劇作家の作品を日本の演劇現場につないだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-brazil--battleship-potemkin',
+      createdAt: '2026-12-24T09:57:20.163Z',
+      updatedAt: '2026-12-24T09:57:20.163Z',
+      a: W.brazil,
+      b: W.gBattleshipPotemkin,
+      context: {
+        routeName: '階段の引用',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'オデッサの階段',
+        score: [4, 3, 4, 4],
+        headline: '乳母車は床磨き機へ\n階段の場面を受け継ぐ',
+        slug: 'brazil--battleship-potemkin',
+        relation: 'テリー・ギリアム『未来世紀ブラジル』 ── オデッサの階段 ── セルゲイ・エイゼンシュテイン『戦艦ポチョムキン』',
+        leftStation: '未来世紀ブラジル',
+        rightStation: '戦艦ポチョムキン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>『未来世紀ブラジル』の床磨き機が階段を下る場面は、『戦艦ポチョムキン』の「オデッサの階段」を意識して作られた。</strong></p>' +
+          '<p>『戦艦ポチョムキン』は1925年公開のサイレント映画で、撃たれた母親の手を離れた乳母車が階段を落ちていく場面で知られる。階段を進む兵士たちと、制御を失って落ちる乳母車。その動きの組み合わせは、後の映画にも引用されてきた。</p>' +
+          '<p>ギリアムは撮影時の工夫を振り返り、清掃員が撃たれた後に清掃機が階段を転がり落ちる場面を「ポチョムキンのように」と説明している。乳母車が業務用の機械に置き換わっても、階段を下るものの不安定な運動と、周囲の暴力を並べる構図が残る。映画史の記憶を、ギリアムは日々の仕事道具で引き継いだ。</p>'
       }
     }
   ];
