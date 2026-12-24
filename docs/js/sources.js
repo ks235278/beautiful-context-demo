@@ -13562,5 +13562,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.kumamoto.jp/nishi/kiji00373160/index.html",
    "primary": true
   }
+ ],
+ "blossom-2026--uno-chiyo": [
+  {
+   "title": "作家・宇野千代をモデルに描く朝ドラ「ブラッサム」主演の石橋静河がクランクイン！ 舞台地・山口県岩国市でロケ",
+   "site": "ステラnet（NHK財団）",
+   "url": "https://www.steranet.jp/articles/113442",
+   "primary": true
+  },
+  {
+   "title": "宇野千代について",
+   "site": "宇野千代 公式ホームページ",
+   "url": "https://unochiyo.site/about/",
+   "primary": true
+  },
+  {
+   "title": "朝ドラ「ブラッサム」のモデル・宇野千代と岩国――文学少女を育んだふるさと（前編）",
+   "site": "ステラnet（NHK財団）",
+   "url": "https://www.steranet.jp/articles/125916",
+   "primary": false
+  },
+  {
+   "title": "ブラッサム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0",
+   "primary": false
+  }
  ]
 };
