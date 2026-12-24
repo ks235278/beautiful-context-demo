@@ -12704,5 +12704,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%B6%BF%E7%9F%A2%E3%82%8A%E3%81%95",
    "primary": false
   }
+ ],
+ "tatsuya-nakadai--tetsuro-tanba": [
+  {
+   "title": "生誕百年記念 丹波哲郎祭 死んでも生きられる",
+   "site": "シネ・ヌーヴォ",
+   "url": "https://www.cinenouveau.com/sakuhin/tanbatetsurou2023/tanbatetsurou2023.html",
+   "primary": false
+  },
+  {
+   "title": "特別寄稿 役者を生きるために生まれてきた男の12月13日、93歳の誕生日に捧げる讃歌 仲代達矢",
+   "site": "コモレバWEB",
+   "url": "https://www.conex-eco.co.jp/serial/idol/164908/",
+   "primary": false
+  }
  ]
 };

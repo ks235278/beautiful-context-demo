@@ -2962,6 +2962,13 @@
       title: '『ブラッサム』', type: 'ドラマ', year: '2026', creator: 'NHK',
       slug: 'blossom-2026', order: 427, image: '',
       summary: '宇野千代をモデルに、明治から昭和を生きた作家の姿を描く連続テレビ小説。'
+    },
+    gTetsuroTanba: {
+      title: '丹波哲郎', type: '人物', year: '1922', creator: '俳優・心霊研究家（1922–2006）',
+      slug: 'tetsuro-tanba', order: 428, image: 'img/works/tetsuro-tanba.jpg',
+      credit: '丹波哲郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tanba_Tetsuro.jpg',
+      summary: '日本の俳優。映画やテレビで幅広く活躍し、死後の世界についての著作や講演も行った。'
     }
   };
 
@@ -17312,6 +17319,34 @@
           '<p><strong>2026年7月23日、綿矢りさが『ブラッサム』の主題歌の原作小説を書き下ろしたと発表された。</strong></p>' +
           '<p>『ブラッサム』は、宇野千代をモデルにした2026年度後期の連続テレビ小説である。ドラマ自体に原作はないが、主題歌を制作するYOASOBIのため、綿矢が別に小説を書いた。</p>' +
           '<p>綿矢は、宇野の尽きない生命力を桜の木になぞらえて書いたとコメントしている。ドラマの物語をそのまま小説化したのではなく、主題歌が生まれる手前に一篇の小説を置く。朝の連続テレビ小説と、物語から音楽を作るユニットの接点を、綿矢の書き下ろしが担った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tatsuya-nakadai--tetsuro-tanba',
+      createdAt: '2026-12-24T04:29:17.753Z',
+      updatedAt: '2026-12-24T04:29:17.753Z',
+      a: W.gTatsuyaNakadai,
+      b: W.gTetsuroTanba,
+      context: {
+        routeName: '時代劇の火花',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '五社英雄『御用金』',
+        score: [3, 4, 4, 5],
+        headline: '真剣の緊張から\n神隠しの謎へ',
+        slug: 'tatsuya-nakadai--tetsuro-tanba',
+        relation: '仲代達矢 ── 五社英雄『御用金』 ── 丹波哲郎',
+        leftStation: '仲代達矢',
+        rightStation: '丹波哲郎',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。</strong></p>' +
+          '<p>仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力をめぐる対決へと姿を変える。</p>' +
+          '<p>二人の共演はこれが初めてではない。仲代が主演した小林正樹『切腹』では、丹波との決闘場面に真剣が使われたと紹介されている。刃の間合いをめぐる緊張を経て、『御用金』では二人の世界が、藩と漁村を覆う謎のなかで再びぶつかる。</p>'
       }
     }
   ];

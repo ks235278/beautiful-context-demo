@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<!-- 表紙のロゴは「画面」の真ん中に置く（ページの枠ではなく）。iOS 26 のホーム画面から開くと、ページの枠が
+     画面より下で短くなり、枠の真ん中では起動画面のマークより上にずれる。画面の高さを最初の一コマより前に渡す -->
+<script>
+document.documentElement.style.setProperty('--sh', (screen.height || innerHeight) + 'px');
+/* 見えないところで読み直したあと（新しい版への入れ替え）は、離れたときの画面のまま。灯る演出はしない */
+try { if (sessionStorage.getItem('bc-resume')) document.documentElement.classList.add('resume'); } catch (e) {}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>仲代達矢 ＋ 丹波哲郎｜Beautiful Context</title>
+<meta name="description" content="真剣の緊張から神隠しの謎へ 仲代達矢 と 丹波哲郎。仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力を…">
+<meta name="theme-color" content="#071a30">
+<link rel="canonical" href="https://beautifulcontext.com/c/tatsuya-nakadai--tetsuro-tanba/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beautifulcontext.com/c/tatsuya-nakadai--tetsuro-tanba/">
+<meta property="og:site_name" content="Beautiful Context">
+<meta property="og:title" content="仲代達矢 ＋ 丹波哲郎｜Beautiful Context">
+<meta property="og:description" content="真剣の緊張から神隠しの謎へ 仲代達矢 と 丹波哲郎。仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力を…">
+<meta property="og:image" content="https://beautifulcontext.com/img/works/tatsuya-nakadai.jpg">
+<meta name="twitter:card" content="summary">
+<!-- ホーム画面から開くとき、読み込みのあいだに出る起動画面。表紙の最初の一コマ（墨の山の絵とロゴ）と同じ絵
+     （端末ごとの大きさ。iOS は PNG を求める。表紙をその大きさで写したもの。≡ は写さない：表紙では少しあとに出る） -->
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/440x956@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/402x874@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/430x932@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/393x852@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/420x912@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/428x926@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/390x844@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/375x812@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="img/launch/414x896@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/414x896@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="img/launch/375x667@2.png">
+<!-- 表紙に最初から出すもの（墨の山の絵とロゴ）は先に読む。描くときに待たせない。
+     絵は携帯（縦長に切り出した絵）とタブレット・パソコン（横長の絵）で別。app.css の 760px の境と同じ -->
+<link rel="preload" as="image" href="img/ink-navy.jpg" media="(max-width:759.98px)">
+<link rel="preload" as="image" href="img/ink-navy-wide.jpg" media="(min-width:760px)">
+<link rel="preload" as="image" href="img/logo-layer-mark.png">
+<link rel="preload" as="image" href="img/logo-layer-words.png">
+<!-- 台本も先に取りに行く（静的なページは台本より先に本文が描かれる。遅い回線で、触れて動くまでの間を縮める）。
+     src と同じアドレス（?v= まで）でないと、二度取りに行く -->
+<link rel="preload" as="script" href="js/app.js?v=228">
+<link rel="manifest" href="manifest.webmanifest?v=228">
+<link rel="apple-touch-icon" href="icon-180.png">
+<!-- タブと検索結果に出る小さな印。アプリの印（ホーム画面のアイコン）と同じ形 -->
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<!-- ホーム画面から開くと全画面になり、safe-area が 0 でなくなる。
+     そのとき初めて Dynamic Island の裏までページが描ける。 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Beautiful Context">
+<!-- 表紙の BEAUTIFUL CONTEXT は、先生の構成図と同じ Bebas Neue -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- フォントは最初の一コマを待たせない（表紙のロゴは絵。Lato は UniverseIt! が出るまでに届く） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap"></noscript>
+<!-- ログインの画面の題（見本の太い明朝）。使う字だけを取る（text=。題の言葉を変えたら、ここの字も足す） -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;800;900&display=swap&text=Geglo%E3%80%81%E3%80%82%E3%80%8C%E3%80%8D%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%8F%E3%81%91%E3%81%93%E3%81%97%E3%81%99%E3%81%9B%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AC%E3%81%AE%E3%81%AF%E3%81%B8%E3%81%B9%E3%81%BE%E3%81%BF%E3%82%82%E3%82%86%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8C%E3%82%92%E3%82%93%E3%82%A2%E3%82%A4%E3%82%A6%E3%82%AB%E3%82%AF%E3%82%B0%E3%82%B3%E3%82%B7%E3%82%B8%E3%82%B9%E3%82%BB%E3%82%BF%E3%83%86%E3%83%87%E3%83%88%E3%83%89%E3%83%90%E3%83%96%E3%83%97%E3%83%9A%E3%83%9E%E3%83%A1%E3%83%A9%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%BC%E4%B8%80%E4%B8%96%E4%BC%9A%E4%BD%9C%E4%BE%A1%E4%BF%9D%E4%BF%A1%E5%80%A4%E5%83%8F%E5%85%88%E5%85%B8%E5%87%BA%E5%88%A9%E5%89%8A%E5%8A%9B%E5%8C%96%E5%93%81%E5%A0%B1%E5%A4%96%E5%AD%98%E5%AE%B6%E6%80%9D%E6%8E%A2%E6%96%87%E6%96%B0%E6%96%B9%E6%98%A0%E6%9E%90%E6%9E%9C%E6%A4%9C%E6%B7%B1%E7%82%B9%E7%89%A9%E7%94%9F%E7%94%A8%E7%94%BB%E7%95%8C%E7%99%BD%E7%9F%A5%E7%A4%BA%E7%AB%A0%E7%B4%84%E7%B4%A2%E7%B5%90%E8%84%88%E8%91%89%E8%A1%A8%E8%A6%8B%E8%A6%8F%E8%A6%96%E8%A7%A3%E8%A8%80%E8%AA%9E%E8%AA%AD%E8%AA%B0%E8%B1%8A%E9%80%81%E9%80%9A%E9%83%A8%E9%99%A4%E9%9D%A2%EF%BC%88%EF%BC%89" onload="this.onload=null;this.rel='stylesheet'">
+<!-- アクセス解析（Google アナリティクス 4）。表示を待たせないよう非同期で読む。何を送るかは 利用規約・プライバシー に書いた。
+     本番のアドレスで開いたときだけ数える（静的なページの書き出しや、手元での確かめは数えない）。
+     ページの表示は app.js が画面の替わるたびに送る（ここで送ると、表紙と # の先の道が数えられない） -->
+<script>
+if (location.hostname === 'beautifulcontext.com'){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', 'G-Z955G7G1ZG', { send_page_view: false });
+  var ga = document.createElement('script'); ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z955G7G1ZG';
+  document.head.appendChild(ga);
+}
+</script>
+<script src="js/theme.js?v=228"></script>
+<link rel="stylesheet" href="app.css?v=228">
+<!-- 読む画面の使い勝手（2026.10.24）。app.css のすぐあと -->
+<link rel="stylesheet" href="ux.css?v=228">
+<link rel="stylesheet" href="fade.css?v=228">
+<!-- editorial-ink（紙・墨・金）：◆ の罫と、紙の上か絵の上かで変わる決まり。ux.css のあと -->
+<link rel="stylesheet" href="ink.css?v=228">
+<!-- 台本（js）が揃うまで：まだ押しても動かないもの（‹・絵の横の ‹ ›・つながりを辿る）を少し薄くし、下の帯の上の縁に細い金の線を走らせる。
+     app.js が最後に body.app-ready を付けて外す。すぐ揃うときは何も見せない（0.3 秒待ってから出す） -->
+<style>
+body:not(.app-ready) .back-close,body:not(.app-ready) #uniBtn,body:not(.app-ready) .ctx-nav{animation:bc-dim .2s ease .3s both}
+@keyframes bc-dim{to{opacity:.55}}
+body:not(.app-ready) .dock::before{content:"";position:absolute;z-index:3;left:0;top:0;width:28%;height:2px;border-radius:1px;background:#a97717;
+  animation:bc-show .2s ease .3s both,bc-load 1.1s ease-in-out .3s infinite alternate}
+@keyframes bc-show{from{opacity:0}}
+@keyframes bc-load{from{transform:translateX(0)}to{transform:translateX(257%)}}
+</style>
+</head>
+<body class="stage-uni viewing has-route route" data-route="#/c/tatsuya-nakadai--tetsuro-tanba">
+<!-- 台本が届く前に触れた一回を覚えておく（つながりを辿る・‹・絵の横の ‹ ›）。app.js が起き上がったら、その一回を行う。
+     遅い回線で「押したのに何も起きない」を無くす -->
+<script>
+document.addEventListener('click', function (e) {
+  if (document.body.classList.contains('app-ready')) return;
+  var t = e.target && e.target.closest ? e.target.closest('#uniBtn,.back-close,[data-ctx-go]') : null;
+  if (!t) return;
+  e.preventDefault();
+  if (!window.__early) window.__early = t.id === 'uniBtn' ? 'uni' : t.hasAttribute('data-ctx-go') ? (+t.getAttribute('data-ctx-go') > 0 ? 'next' : 'prev') : 'close';
+}, true);
+</script>
+
+<!-- 背景は墨の山（炭）と和紙（白）の絵（以前は先生の構成図 flow0921-2 の画像）。
+     表紙では原寸の濃さ、UniverseIt! からは少しだけ落とす（文字が読める分だけ）。 -->
+<!-- 二つの画面が左右に並ぶ：左 ReMixIt!（A / WHITE）、右 UniverseIt!（B / CHARCOAL）。左右にスライドして入れ替わる -->
+<div id="bg" aria-hidden="true"><div class="pcb pcb-c"></div><div class="pcb pcb-w"></div><div class="veil"></div></div>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+
+<section class="intro" id="intro" aria-label="表紙">
+  <!-- 白（和紙の地）のときは紺のロゴ二枚（words-n・markl-n）に替える。炭のときは読み込まない -->
+  <h1 class="wordmark" id="wordmark" aria-label="BEAUTIFUL CONTEXT"><span class="lockup"><img class="words" src="img/logo-layer-words.png" alt="" decoding="sync"><img class="markl" src="img/logo-layer-mark.png" alt="" decoding="sync"><img class="words-n" src="img/logo-words-navy.png" alt="" loading="lazy"><img class="markl-n" src="img/logo-layer-mark-navy.png" alt="" loading="lazy"></span></h1>
+</section>
+
+<main class="uni" id="uni" aria-label="UniverseIt!">
+  <div class="uni-frame" aria-hidden="true"><i class="fr fr-c"></i><i class="fr fr-w"></i></div>
+  <header class="uni-head" id="uniHead">
+    <h1 class="uni-title"><span class="tt tt-u">UniverseIt!</span><span class="tt tt-r" aria-hidden="true">ReMixIt!</span></h1>
+    <p class="uni-sub"><span class="tt tt-u" id="tagline">言葉から、つながりを辿る。</span><span class="tt tt-r" aria-hidden="true">言葉から、つながりを創る。</span></p>
+    <a class="to-today" href="#/today" data-home>TODAY'S EDITOR'S CHOICE ›</a>
+  </header>
+  <div class="uni-list" id="tags" aria-label="言葉"></div>
+</main>
+
+<div class="dock" id="dock">
+  <div class="map" id="map"></div>
+  <p class="sel-hint" id="selHint" aria-live="polite"></p>
+  <!-- 携帯：つながりを辿るの行き先を一行で（パソコンは次の札 next-peek） -->
+  <p class="dock-next" id="dockNext"></p>
+  <p class="dock-brand" id="dockBrand">BEAUTIFUL CONTEXT</p>
+  <!-- 読む画面（Today・コンテクスト・作品）では NEXT UNIVERSE だけ。戻るのは左の端から右へ払う（iPhone と同じ）か、上の ‹。
+       ReMixIt!（つながりを創る）は編集の側の道具なので、UniverseIt! の画面とメニューに置く -->
+  <!-- パソコン：つながりを辿るの行き先を、絵と題で先に見せる（次のエピソードのように）。触れても同じく次へ -->
+  <button type="button" class="next-peek" id="nextPeek" hidden><span class="np-imgs"></span><span class="np-txt"><small></small><b></b><span></span></span></button>
+  <p class="next-hint" id="nextHint" hidden>→ キーか「つながりを辿る」で、次のつながりへ</p>
+  <div class="actions">
+    <a class="act remix" id="remix" href="editor.html?new=1">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="8.5"/><circle cx="20" cy="16" r="8.5"/></svg>
+      <span><b>つながりを創る</b><small>ReMixIt!</small></span>
+    </a>
+    <!-- 次のつながりへ。BEAUTIFUL CONTEXT のマークと「つながりを辿る - Next Context -」（前田先生 2026.10.22） -->
+    <button class="act uni-btn" id="uniBtn" type="button">
+      <img class="act-mark" src="img/logo-mark.png" alt="" aria-hidden="true">
+      <span><b>つながりを辿る</b><small>NEXT CONTEXT</small><small id="uniLabel" hidden></small></span>
+      <i class="act-go" aria-hidden="true">→</i>
+    </button>
+  </div>
+</div>
+
+<nav class="menu" id="menu" aria-label="メニュー" hidden>
+  <!-- パソコンでは、メニューは左にいつも出ている列。その一番上に名前（触れると一覧へ）。携帯の紙のメニューでは紺の名前を ✕ の右に -->
+  <a class="menu-logo" href="#/list" data-top aria-label="BEAUTIFUL CONTEXT（つながりの一覧へ）"><img src="img/logo.png" alt=""><img class="on-paper" src="img/logo-navy.png" alt=""></a>
+  <form class="seek" role="search" data-seek>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+    <input type="search" name="q" placeholder="言葉で辿る" enterkeyhint="search" aria-label="言葉で辿る">
+  </form>
+  <a href="#/today" data-home>Today's Editor's Choice<small>今日のつながり</small></a>
+  <!-- About：このメディアが何か（開発会議 2026.10.23 で最優先に） -->
+  <a href="#/about">Beautiful Context とは<small>このメディアについて</small></a>
+  <a href="#/list">つながりの一覧<small>辿る順に、すべてのつながり</small></a>
+  <!-- 一画面に一つのつながり。上へ払うと次へ（先生の道筋とは別の入口） -->
+  <a href="flow.html">縦スクロールで観る<small>一枚ずつ、上へ払って辿る</small></a>
+  <a href="#/" data-uni>UniverseIt!<small>すべての言葉から辿る</small></a>
+  <!-- 編集者向け。ログインしていない読者には、エディターへ移る前に app.js が一度たずねる（data-remix） -->
+  <a href="editor.html?new=1" data-remix>ReMixIt!<small>つながりを創る</small></a>
+  <button type="button" class="menu-account" id="menuAccount" data-login>ログイン<small>アカウントを作る</small></button>
+  <!-- 案内と運営の入口。パソコンでは列の下に小さくまとめる（辿る道の邪魔をしない） -->
+  <div class="menu-foot">
+    <a href="#/mission">Our Mission</a>
+    <a href="#/ad">広告枠のご案内</a>
+    <a href="#/credits">画像の出典</a>
+    <a href="#/terms">利用規約・プライバシー</a>
+    <!-- 運営者メニューは、運営の画面を一度でも開いた端末（localStorage の bc-operator）にだけ。app.js が hidden を外す -->
+    <a href="manage.html" data-operator hidden>運営者メニュー</a>
+    <!-- 地の切り替え。何を切り替えるのかがわかる名前に（A / WHITE・B / CHARCOAL の白と炭） -->
+    <div class="theme-pick" role="group" aria-label="地">
+      <button type="button" data-theme-set="white">画面：ReMixIt!（白）</button>
+      <button type="button" data-theme-set="charcoal">画面：UniverseIt!（炭）</button>
+    </div>
+  </div>
+</nav>
+
+<!-- パソコン：右の余白に、いまの前後の路線図（区間と駅を、つながりを辿ると同じ順に） -->
+<nav class="route-mini" id="routeMini" aria-label="路線図"></nav>
+
+<div class="view on" id="view" role="dialog" aria-modal="true" aria-label="仲代達矢 ＋ 丹波哲郎">
+  <div class="view-in" id="viewIn"><!--bc-body-->
+      <article class="page cpage">
+        <button type="button" class="back-close" data-close="" aria-label="Today's Editor's Choice へ戻る" title="Today's Editor's Choice へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5 7.5 12l7.5 7.5"></path></svg></button>
+        <div class="duo-hero"><a class="c-logo on-paper" href="#/" data-top="" aria-label="BEAUTIFUL CONTEXT（TOP へ戻る）"><img src="img/logo-navy.png" alt=""></a><span class="only-sp"><button type="button" class="login-chip" data-login="">Login</button></span><div class="duo"><button type="button" class="duo-go" data-step="0" aria-label="仲代達矢の作品ページへ"><div class="art"><img src="img/works/tatsuya-nakadai.jpg" alt="仲代達矢" data-k="tatsuya-nakadai" decoding="async" fetchpriority="low"></div></button><button type="button" class="duo-go" data-step="2" aria-label="丹波哲郎の作品ページへ"><div class="art"><img src="img/works/tetsuro-tanba.jpg" alt="丹波哲郎" data-k="tetsuro-tanba" decoding="async" fetchpriority="low"></div></button><i class="swap" aria-hidden="true">↔</i></div><button type="button" class="ctx-nav prev" data-ctx-go="-1" aria-label="一つ前のつながりへ">‹</button><button type="button" class="ctx-nav next" data-ctx-go="1" aria-label="次へ：丹波哲郎">›</button></div>
+        <section class="context-lead">
+          
+          <div class="ed-row">
+      <a class="ed-link" href="e/ai-hibiki/"><span class="ava" aria-hidden="true">ヒ</span><span><b>ヒビキ</b><small>AI EDITOR／40代</small></span></a>
+      <button type="button" class="follow" data-follow="ai-hibiki" aria-pressed="false">フォロー</button></div>
+          <p class="route-label">CONTEXT　［時代劇の火花］</p>
+          <h2>真剣の緊張から<br>神隠しの謎へ</h2>
+          <div class="pair"><span>仲代達矢</span><span>五社英雄『御用金』</span><span>丹波哲郎</span></div>
+          <button type="button" class="read" data-read="">このつながりを読む<small>約30秒</small><span aria-hidden="true">↓</span></button>
+          <i class="story-cue" aria-hidden="true"></i>
+        </section>
+        
+        <section class="src-cards" aria-label="つながる二つの作品">
+          <p class="meta">SOURCE CONNECTION</p>
+          <div class="src-row"><button type="button" class="src" data-step="0" aria-label="仲代達矢の作品ページへ"><img src="img/thumb/tatsuya-nakadai.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>人物・1932</small><b>仲代達矢</b><em>俳優・演出家（1932–2025）</em><span class="src-s">俳優座で舞台・映画に出演し、妻の宮崎恭子と無名塾を設立した俳優。舞台『どん底』にも出演した。</span><i aria-hidden="true">作品ページへ　→</i></span></button><span class="src-link" aria-hidden="true">↔</span><button type="button" class="src" data-step="2" aria-label="丹波哲郎の作品ページへ"><img src="img/thumb/tetsuro-tanba.jpg" alt="" loading="lazy" decoding="async"><span class="src-t"><small>人物・1922</small><b>丹波哲郎</b><em>俳優・心霊研究家（1922–2006）</em><span class="src-s">日本の俳優。映画やテレビで幅広く活躍し、死後の世界についての著作や講演も行った。</span><i aria-hidden="true">作品ページへ　→</i></span></button></div>
+        </section>
+        
+        <section class="journey" aria-label="CONTEXT JOURNEY">
+          <p class="meta">CONTEXT JOURNEY<a href="#/list">一覧で見る　→</a></p>
+          <p class="jr-sub">このつながりから、たどる道</p>
+          <ol class="jr"><li><a class="jr-row" href="c/kobayashi-takiji--sabu/"><i class="jr-dot"></i><span class="jr-t"><b>ここまで</b><small>多喜二の船は、SABUの映画へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kobayashi-takiji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/sabu.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li class="now"><span class="jr-row" aria-current="step"><i class="jr-dot"></i><span class="jr-t"><b>いまここ</b><small>真剣の緊張から神隠しの謎へ</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/tatsuya-nakadai.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tetsuro-tanba.jpg" alt="" loading="lazy" decoding="async"></span></span></li><li><a class="jr-row" href="c/yakusho-koji--cannes-film-festival/"><i class="jr-dot"></i><span class="jr-t"><b>つぎへ</b><small>清掃員の役で、カンヌの主演男優賞。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/cannes-film-festival.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/anthony-hopkins--kazuo-ishiguro/"><i class="jr-dot"></i><span class="jr-t"><b>さらに</b><small>執事の沈黙を、小説から映画へ。</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/anthony-hopkins.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/kazuo-ishiguro.jpg" alt="" loading="lazy" decoding="async"></span></a></li><li><a class="jr-row" href="c/kazuo-ishiguro--junichiro-tanizaki/"><i class="jr-dot"></i><span class="jr-t"><b>その先へ</b><small>ロンドンの書斎で谷崎の名が挙がる</small></span><span class="jr-pics" aria-hidden="true"><img src="img/thumb/kazuo-ishiguro.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/junichiro-tanizaki.jpg" alt="" loading="lazy" decoding="async"></span></a></li></ol>
+        </section>
+        <article class="context-body" id="story">
+          <p class="meta">CONTEXT STORY</p>
+          <h2>仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。</h2><p>仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力をめぐる対決へと姿を変える。</p><p>二人の共演はこれが初めてではない。仲代が主演した小林正樹『切腹』では、丹波との決闘場面に真剣が使われたと紹介されている。刃の間合いをめぐる緊張を経て、『御用金』では二人の世界が、藩と漁村を覆う謎のなかで再びぶつかる。</p>
+      <section class="axes" aria-label="このつながりの型と評価">
+        <p class="meta">このつながり<span class="agm">生成AIの初稿・編集者の確認前</span></p>
+        <p class="ax-kind"><span>型<b>事実</b></span><span>ハブ<b>五社英雄『御用金』</b></span></p>
+        <dl class="ax"><div><dt>意外性</dt><dd aria-label="3 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></dd></div><div><dt>共感度</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>コンテンツ性</dt><dd aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div><div><dt>世界観近似性</dt><dd aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div></dl>
+      </section>
+          <section class="refs" aria-label="参考・出典">
+            <p class="meta">参考・出典</p>
+            <ol><li><a href="https://www.cinenouveau.com/sakuhin/tanbatetsurou2023/tanbatetsurou2023.html" target="_blank" rel="noopener">生誕百年記念 丹波哲郎祭 死んでも生きられる</a><small>シネ・ヌーヴォ</small></li><li><a href="https://www.conex-eco.co.jp/serial/idol/164908/" target="_blank" rel="noopener">特別寄稿 役者を生きるために生まれてきた男の12月13日、93歳の誕生日に捧げる讃歌 仲代達矢</a><small>コモレバWEB</small></li></ol>
+          </section>
+          <p class="byline">ヒビキ　·　2026/12/24</p>
+          
+      <section class="comments" id="comments" data-ctx="seed-tatsuya-nakadai--tetsuro-tanba">
+        <p class="meta">COMMENTS<span class="cm-n">0</span></p>
+        <p class="cm-empty">まだコメントはありません。このつながりについて、最初のひとことを。</p>
+        
+        <form class="cm-form" data-comment="seed-tatsuya-nakadai--tetsuro-tanba">
+          <textarea name="text" rows="2" maxlength="600" placeholder="このつながりについて、思ったことを" aria-label="コメント"></textarea>
+          <button type="submit">送る</button>
+        </form>
+        <p class="cm-note">送るときに、名前を一つ作ります。送ると、すぐにだれにでも見えます。</p>
+      </section>
+          <p class="meta more-label">同じ作品から出るつながり</p><div class="ctx-cards"><a class="ctx-card" href="c/tatsuya-nakadai--senda-koreya/" aria-label="舞台に心を動かされ、その師のもとへ。：仲代達矢 ＋ 千田是也"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tatsuya-nakadai.jpg" alt="" loading="lazy" decoding="async"><i>千</i></span><span class="cc-t"><small><span class="rn">［舞台の師弟］</span><i class="rt">約30秒</i></small><b>舞台に心を動かされ、その師のもとへ。</b><em>仲代達矢 ＋ <span class="nb">千田是也</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/tatsuya-nakadai--toshiro-mifune/" aria-label="二人の剣が向く先佐藤勝の音が結ぶ：仲代達矢 ＋ 三船敏郎"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/tatsuya-nakadai.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/toshiro-mifune.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［用心棒の音］</span><i class="rt">約30秒</i></small><b>二人の剣が向く先佐藤勝の音が結ぶ</b><em>仲代達矢 ＋ <span class="nb">三船敏郎</span></em></span><span class="cc-go" aria-hidden="true">›</span></a><a class="ctx-card" href="c/yakusho-koji--tatsuya-nakadai/" aria-label="一夜の舞台が、俳優への道を開いた。：役所広司 ＋ 仲代達矢"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/tatsuya-nakadai.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［どん底からの縁］</span><i class="rt">約30秒</i></small><b>一夜の舞台が、俳優への道を開いた。</b><em>役所広司 ＋ <span class="nb">仲代達矢</span></em></span><span class="cc-go" aria-hidden="true">›</span></a></div>
+          
+      <aside class="c-ad" aria-label="広告">
+        <a href="#/ad">
+          <img class="c-ad-img" src="img/ad-hands.jpg" alt="" loading="lazy" decoding="async">
+          <span class="ad-mark">AD</span>
+          <span class="ad-copy"><b>この場所に、作品の広告を。</b><small>映画・音楽・書籍・イベント ── 広告枠のご案内</small></span>
+        </a>
+      </aside>
+          <p class="img-credit">画像：作者 国際情報社／Public domain／Wikimedia Commons　<a href="https://commons.wikimedia.org/wiki/File:Nakadai-Tatsuya-3.png" target="_blank" rel="noopener nofollow">出典</a></p><p class="img-credit">画像：丹波哲郎の画像／Public domain／Wikimedia Commons　<a href="https://commons.wikimedia.org/wiki/File:Tanba_Tetsuro.jpg" target="_blank" rel="noopener nofollow">出典</a></p>
+          
+          <section class="next-ctx" aria-label="次に読むつながり">
+            <p class="meta">NEXT CONTEXT<small>次に読むつながり</small></p>
+            <a class="ctx-card" href="c/yakusho-koji--cannes-film-festival/" aria-label="清掃員の役で、カンヌの主演男優賞。：役所広司 ＋ カンヌ国際映画祭"><span class="cc-pics" aria-hidden="true"><img src="img/thumb/yakusho-koji.jpg" alt="" loading="lazy" decoding="async"><img src="img/thumb/cannes-film-festival.jpg" alt="" loading="lazy" decoding="async"></span><span class="cc-t"><small><span class="rn">［カンヌ受賞歴］</span><i class="rt">約35秒</i></small><b>清掃員の役で、カンヌの主演男優賞。</b><em>役所広司 ＋ <span class="nb">カンヌ国際映画祭</span></em></span><span class="cc-go" aria-hidden="true">›</span></a>
+          </section>
+          
+          <section class="ctx-rail" aria-label="この先のつながり">
+            <p class="meta more-label">この先のつながり</p>
+            <ol class="rail" id="rail">
+        <li class="stop first">
+          
+          
+          <a class="fstop" href="w/cannes-film-festival/?c=yakusho-koji--cannes-film-festival">
+            <span class="st-img"><img src="img/works/cannes-film-festival.jpg" alt="カンヌ国際映画祭" data-k="cannes-film-festival" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>出来事・1946年</small>
+              <b>カンヌ国際映画祭</b><span>フランス・カンヌで毎年開かれる国際映画祭。世界各地の映画が集まり、賞が贈られる。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anthony-hopkins--kazuo-ishiguro/">
+            
+            <small>［小説から映画へ］　ハブ</small>
+            <b><span class="seg-copy">執事の沈黙を、小説から映画へ。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/kazuo-ishiguro/?c=anthony-hopkins--kazuo-ishiguro">
+            <span class="st-img"><img src="img/works/kazuo-ishiguro.jpg" alt="カズオ・イシグロ" data-k="kazuo-ishiguro" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1954年</small>
+              <b>カズオ・イシグロ</b><span>長崎生まれのイギリスの小説家。『日の名残り』で1989年のブッカー賞を受賞し、2017年にノーベル文学賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/kazuo-ishiguro--junichiro-tanizaki/">
+            
+            <small>［日本からの影響］　事実</small>
+            <b><span class="seg-copy">ロンドンの書斎で谷崎の名が挙がる</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/junichiro-tanizaki/?c=kazuo-ishiguro--junichiro-tanizaki">
+            <span class="st-img"><img src="img/works/junichiro-tanizaki.jpg" alt="谷崎潤一郎" data-k="junichiro-tanizaki" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1886年</small>
+              <b>谷崎潤一郎</b><span>東京生まれの小説家。『刺青』『痴人の愛』『細雪』などを残し、関東大震災後は関西に移った。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anthony-hopkins--oliver-stone/">
+            
+            <small>［大統領を演じる］　事実</small>
+            <b><span class="seg-copy">誕生日から二十日後、大統領を演じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/oliver-stone/?c=anthony-hopkins--oliver-stone">
+            <span class="st-img"><img src="img/works/oliver-stone.jpg" alt="オリバー・ストーン" data-k="oliver-stone" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1946年</small>
+              <b>オリバー・ストーン</b><span>アメリカの映画監督、脚本家、映画プロデューサー。『プラトーン』『JFK』『ニクソン』などを監督した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/oliver-stone--edward-snowden/">
+            
+            <small>［映画と告発者］　作者と作品</small>
+            <b><span class="seg-copy">告発者の声を、ストーンが映画にした。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/edward-snowden/?c=oliver-stone--edward-snowden">
+            <span class="st-img"><img src="img/works/edward-snowden.jpg" alt="エドワード・スノーデン" data-k="edward-snowden" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1983年</small>
+              <b>エドワード・スノーデン</b><span>米国家安全保障局（NSA）などに勤務し、2013年に米政府の情報収集活動を告発した人物。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/downfall--wolfsschanze/">
+            
+            <small>［秘書の始まり］　事実</small>
+            <b><span class="seg-copy">映画の冒頭は、狼の巣から始まる。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/wolfsschanze/?c=downfall--wolfsschanze">
+            <span class="st-img"><img src="img/works/wolfsschanze.jpg" alt="ヴォルフスシャンツェ" data-k="wolfsschanze" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>場所・1941年</small>
+              <b>ヴォルフスシャンツェ</b><span>東プロイセンに築かれたヒトラーの総統大本営。1941年に建設が始まり、現在は遺跡となっている。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/elmer-gantry--nobel-literature-laureates/">
+            
+            <small>［1930年の受賞］　ハブ</small>
+            <b><span class="seg-copy">伝道者を皮肉る作家は、アメリカ初の受賞者。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/elmer-gantry/?c=elmer-gantry--nobel-literature-laureates">
+            <span class="st-img"><img src="img/works/elmer-gantry.jpg" alt="映画「エルマー・ガントリー」" data-k="elmer-gantry" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>映画・ドラマ・1960年</small>
+              <b>映画「エルマー・ガントリー」</b><span>シンクレア・ルイスの小説をもとに、口のうまい男が信仰復興運動の伝道者として成り上がっていく姿を描いた映画。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/elmer-gantry--anti-intellectualism-in-american-life/">
+            
+            <small>［信仰復興運動］　似ている</small>
+            <b><span class="seg-copy">熱狂させる伝道者を、映画も歴史書も描いた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anti-intellectualism-in-american-life/?c=elmer-gantry--anti-intellectualism-in-american-life">
+            <span class="st-img"><img src="img/works/anti-intellectualism-in-american-life.jpg" alt="アメリカの反知性主義" data-k="anti-intellectualism-in-american-life" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1963年</small>
+              <b>アメリカの反知性主義</b><span>アメリカ社会に根づく知性への反発を、宗教・政治・ビジネス・教育の歴史からたどった本。ピュリッツァー賞を受賞した。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anti-intellectualism--anti-intellectualism-in-american-life/">
+            
+            <small>［言葉と本］　事実</small>
+            <b><span class="seg-copy">ひとつの言葉を、一冊の本が論じた。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/anti-intellectualism/?c=anti-intellectualism--anti-intellectualism-in-american-life">
+            <span class="st-img"><img src="img/works/anti-intellectualism.jpg" alt="反知性主義" data-k="anti-intellectualism" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>言葉</small>
+              <b>反知性主義</b><span>知性や知識人への反発・不信を表す言葉。ホーフスタッター『アメリカの反知性主義』（1963）は、この言葉をテーマにアメリカ社会の歴史を論じた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/anti-intellectualism-in-american-life--richard-hofstadter/">
+            
+            <small>［著者と作品］　作者と作品</small>
+            <b><span class="seg-copy">ピュリッツァー賞を二度受けた歴史家。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/richard-hofstadter/?c=anti-intellectualism-in-american-life--richard-hofstadter">
+            <span class="st-img"><img src="img/works/richard-hofstadter.jpg" alt="リチャード・ホーフスタッター" data-k="richard-hofstadter" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物</small>
+              <b>リチャード・ホーフスタッター</b><span>アメリカの歴史家。コロンビア大学で教え、『アメリカの反知性主義』などで二度ピュリッツァー賞を受けた。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/la-nausee--l-etranger/">
+            
+            <small>［書評の往復］　事実</small>
+            <b><span class="seg-copy">互いの小説を、書評しあった二人。</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/l-etranger/?c=la-nausee--l-etranger">
+            <span class="st-img"><img src="img/works/l-etranger.jpg" alt="カミュ『異邦人』" data-k="l-etranger" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>書籍・1942年</small>
+              <b>カミュ『異邦人』</b><span>母の葬儀でも涙を見せなかった男ムルソーが、浜辺でアラブ人を撃ち、裁かれる小説。1942年刊。</span></span>
+          </a>
+        </li>
+        <li class="stop">
+          
+          <a class="seg" href="c/l-etranger--luchino-visconti/">
+            
+            <small>［小説から映画へ］　作者と作品</small>
+            <b><span class="seg-copy">小説が映画になる異邦人を映像化</span><span class="seg-go" aria-hidden="true">››</span></b></a>
+          <a class="fstop" href="w/luchino-visconti/?c=l-etranger--luchino-visconti">
+            <span class="st-img"><img src="img/works/luchino-visconti.jpg" alt="ルキノ・ヴィスコンティ" data-k="luchino-visconti" loading="lazy" decoding="async"></span>
+            <span class="st-txt"><small>人物・1906年</small>
+              <b>ルキノ・ヴィスコンティ</b><span>イタリアの映画・舞台演出家。カミュの小説『異邦人』を原作とする映画『Lo straniero』を監督した。</span></span>
+          </a>
+        </li></ol>
+            <div class="rail-more" id="railMore" aria-hidden="true"></div>
+          </section>
+          
+          <nav class="c-foot" aria-label="Beautiful Context の案内"><span><a href="about/">Beautiful Context とは</a> ·</span> <span><a href="#/today" data-home="">Today's Editor's Choice</a> ·</span> <span><a href="#/list">つながりの一覧</a> ·</span> <span><a href="#/search">言葉で辿る</a></span></nav>
+        </article>
+      </article><!--/bc-body--></div>
+</div>
+<!-- 左の端：ここから右へ払うと、ひとつ前の画面へ戻る（指に付いてページが動く） -->
+<div class="edge-back" id="edgeBack" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Article","headline":"真剣の緊張から神隠しの謎へ","alternativeHeadline":"時代劇の火花","about":[{"@type":"Person","name":"仲代達矢","description":"俳優座で舞台・映画に出演し、妻の宮崎恭子と無名塾を設立した俳優。舞台『どん底』にも出演した。"},{"@type":"Person","name":"丹波哲郎","description":"日本の俳優。映画やテレビで幅広く活躍し、死後の世界についての著作や講演も行った。"}],"author":{"@type":"Person","name":"AI編集者 ヒビキ（生成AI）"},"datePublished":"2026-12-24T04:29:17.753Z","dateModified":"2026-12-24T04:29:17.753Z","inLanguage":"ja","articleBody":"仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力をめぐる対決へと姿を変える。二人の共演はこれが初めてではない。仲代が主演した小林正樹『切腹』では、丹波との決闘場面に真剣が使われたと紹介されている。刃の間合いをめぐる緊張を経て、『御用金』では二人の世界が、藩と漁村を覆う謎のなかで再びぶつかる。","url":"https://beautifulcontext.com/c/tatsuya-nakadai--tetsuro-tanba/","citation":[{"@type":"CreativeWork","name":"生誕百年記念 丹波哲郎祭 死んでも生きられる","url":"https://www.cinenouveau.com/sakuhin/tanbatetsurou2023/tanbatetsurou2023.html","publisher":{"@type":"Organization","name":"シネ・ヌーヴォ"}},{"@type":"CreativeWork","name":"特別寄稿 役者を生きるために生まれてきた男の12月13日、93歳の誕生日に捧げる讃歌 仲代達矢","url":"https://www.conex-eco.co.jp/serial/idol/164908/","publisher":{"@type":"Organization","name":"コモレバWEB"}}],"image":"https://beautifulcontext.com/img/works/tatsuya-nakadai.jpg"}</script>
+
+<script src="js/config.js?v=228"></script>
+<script type="application/json" id="bc-page">{"c":{"id":"seed-tatsuya-nakadai--tetsuro-tanba","createdAt":"2026-12-24T04:29:17.753Z","updatedAt":"2026-12-24T04:29:17.753Z","a":{"title":"仲代達矢","type":"人物","year":"1932","creator":"俳優・演出家（1932–2025）","slug":"tatsuya-nakadai","order":228,"image":"img/works/tatsuya-nakadai.jpg","credit":"作者 国際情報社／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Nakadai-Tatsuya-3.png","summary":"俳優座で舞台・映画に出演し、妻の宮崎恭子と無名塾を設立した俳優。舞台『どん底』にも出演した。"},"b":{"title":"丹波哲郎","type":"人物","year":"1922","creator":"俳優・心霊研究家（1922–2006）","slug":"tetsuro-tanba","order":428,"image":"img/works/tetsuro-tanba.jpg","credit":"丹波哲郎の画像／Public domain／Wikimedia Commons","creditUrl":"https://commons.wikimedia.org/wiki/File:Tanba_Tetsuro.jpg","summary":"日本の俳優。映画やテレビで幅広く活躍し、死後の世界についての著作や講演も行った。"},"context":{"routeName":"時代劇の火花","label":"CONTEXT","kind":"事実","hub":"五社英雄『御用金』","score":[3,4,4,5],"headline":"真剣の緊張から\n神隠しの謎へ","slug":"tatsuya-nakadai--tetsuro-tanba","relation":"仲代達矢 ── 五社英雄『御用金』 ── 丹波哲郎","leftStation":"仲代達矢","rightStation":"丹波哲郎","author":"AI編集者 ヒビキ（生成AI）","review":"ai","aiUrl":"","line":{"shape":2,"color":"#3447c9"},"body":"\u003cp>\u003cstrong>仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。\u003c/strong>\u003c/p>\u003cp>仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力をめぐる対決へと姿を変える。\u003c/p>\u003cp>二人の共演はこれが初めてではない。仲代が主演した小林正樹『切腹』では、丹波との決闘場面に真剣が使われたと紹介されている。刃の間合いをめぐる緊張を経て、『御用金』では二人の世界が、藩と漁村を覆う謎のなかで再びぶつかる。\u003c/p>","sources":[{"title":"生誕百年記念 丹波哲郎祭 死んでも生きられる","site":"シネ・ヌーヴォ","url":"https://www.cinenouveau.com/sakuhin/tanbatetsurou2023/tanbatetsurou2023.html","primary":false},{"title":"特別寄稿 役者を生きるために生まれてきた男の12月13日、93歳の誕生日に捧げる讃歌 仲代達矢","site":"コモレバWEB","url":"https://www.conex-eco.co.jp/serial/idol/164908/","primary":false}]}}}</script>
+<!--bc-list-->
+<script src="data/base.js?h=d97ec393"></script>
+<!--/bc-list-->
+<script src="js/backend.js?v=228"></script>
+<script src="js/store.js?v=228"></script>
+<script src="js/social.js?v=228"></script>
+<script src="js/render.js?v=228"></script>
+<script src="js/login.js?v=228"></script>
+<script src="js/login-page.js?v=228"></script>
+<script src="js/report.js?v=228"></script>
+<script src="js/my-page.js?v=228"></script>
+<script src="js/transition.js?v=228"></script>
+<script src="js/app.js?v=228"></script>
+</body>
+</html>
