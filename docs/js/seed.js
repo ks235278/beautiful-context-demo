@@ -3014,6 +3014,13 @@
       title: '伊福部昭', type: '人物', year: '1914', creator: '作曲家（1914–2006）',
       slug: 'akira-ifukube', order: 435, image: '',
       summary: '日本の作曲家。管弦楽曲に加え、『ゴジラ』をはじめとする映画音楽を手がけた。'
+    },
+    gBertoltBrecht: {
+      title: 'ベルトルト・ブレヒト', type: '人物', year: '1898', creator: '劇作家（1898–1956）',
+      slug: 'bertolt-brecht', order: 436, image: 'img/works/bertolt-brecht.jpg',
+      credit: '作者 Kolbe, Jörg／CC BY-SA 3.0 de／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0409-300,_Bertolt_Brecht.jpg',
+      summary: 'ドイツの劇作家、詩人、演出家。叙事的演劇を提唱し、『三文オペラ』『ガリレイの生涯』などを残した。'
     }
   };
 
@@ -17644,6 +17651,34 @@
           '<p><strong>本多猪四郎と伊福部昭は、1954年の『ゴジラ』で出会い、以後も複数のゴジラ映画をともに作った。</strong></p>' +
           '<p>本多は1975年の文章で、初回の打ち合わせでは怪獣の姿も音もまだつかみにくかったと振り返る。伊福部は撮影された画を見て作曲すると答え、やがて映画のテーマ音楽が生まれた。</p>' +
           '<p>本多が耳を澄ませたのは、轟音の外側ではなく、その底だった。ビルの倒壊やジェット機の音が鳴る場面でも、伊福部の音楽は要所で効果音と響き合い、厚い音の層から観客へ届く。怪獣の巨大さを画面だけでなく、音の重なりで立ち上げる二人の仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-senda-koreya--bertolt-brecht',
+      createdAt: '2026-12-24T09:32:49.089Z',
+      updatedAt: '2026-12-24T09:32:49.089Z',
+      a: W.gSendaKoreya,
+      b: W.gBertoltBrecht,
+      context: {
+        routeName: '翻訳から舞台へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ブレヒト作品の翻訳・上演',
+        score: [4, 4, 5, 4],
+        headline: 'ベルリン発の戯曲が\n東京の舞台に立った。',
+        slug: 'senda-koreya--bertolt-brecht',
+        relation: '千田是也 ── ブレヒト作品の翻訳・上演 ── ベルトルト・ブレヒト',
+        leftStation: '千田是也',
+        rightStation: 'ベルトルト・ブレヒト',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>ベルリンに学んだ千田是也は、帰国後、ブレヒトの戯曲を日本語に移し、俳優座の舞台にかけた。</strong></p>' +
+          '<p>千田は1927年にドイツへ渡り、ベルリンのラインハルト演劇学校で演劇を学んだ。帰国後の1932年には、ブレヒトの『三文オペラ』を翻案した『乞食芝居』を上演している。ドイツでの学びが、ブレヒト作品との接点を運んだ。</p>' +
+          '<p>戦後、千田は俳優座でブレヒト劇を繰り返し演出した。劇団の公演記録には、1967年の『肝っ玉おっ母とその子供たち』、1968年の『コーカサスの白墨の輪』などが並ぶ。翻訳紹介から舞台上演へ、千田はドイツの劇作家の作品を日本の演劇現場につないだ。</p>'
       }
     }
   ];

@@ -12922,5 +12922,31 @@ window.BC_SOURCES = {
    "url": "https://www.toho-a-park.com/tokusatsu-bd/monokuro.html",
    "primary": true
   }
+ ],
+ "senda-koreya--bertolt-brecht": [
+  {
+   "title": "千田是也",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E6%98%AF%E4%B9%9F",
+   "primary": false
+  },
+  {
+   "title": "1967〜1980年 | 過去の公演",
+   "site": "劇団俳優座",
+   "url": "https://haiyuza.net/past-performances/1967-1980/",
+   "primary": true
+  },
+  {
+   "title": "1.表紙（論文掲載PDF）",
+   "site": "東京外国語大学",
+   "url": "https://www.tufs.ac.jp/common/fs/ics/journals/ics_all_pdf/ics11all.pdf#page=84",
+   "primary": false
+  },
+  {
+   "title": "Bertolt Brecht",
+   "site": "Akademie der Künste",
+   "url": "https://adk.de/bertolt-brecht",
+   "primary": true
+  }
  ]
 };
