@@ -13376,5 +13376,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E4%B8%88%E8%A8%98",
    "primary": false
   }
+ ],
+ "elton-john--george-michael": [
+  {
+   "title": "Diamond Moments: ‘Don’t Let The Sun Go Down On Me’",
+   "site": "Elton John公式サイト",
+   "url": "https://www.eltonjohn.com/stories/diamond-moments:-dont-let-the-sun-go-down-on-me",
+   "primary": true
+  },
+  {
+   "title": "In Honour of George Michael (1963-2016)",
+   "site": "Elton John公式サイト",
+   "url": "https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016",
+   "primary": true
+  },
+  {
+   "title": "George Michael",
+   "site": "The Recording Academy（GRAMMY.com）",
+   "url": "https://www.grammy.com/artists/george-michael/12041/",
+   "primary": false
+  },
+  {
+   "title": "12月25日",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/12%E6%9C%8825%E6%97%A5",
+   "primary": false
+  }
  ]
 };

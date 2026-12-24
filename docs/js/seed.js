@@ -3126,6 +3126,13 @@
       credit: '作者 氏子／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E6%A2%A8%E7%B8%A3%E7%94%B2%E5%BA%9C%E5%B8%82%E5%96%84%E5%85%89%E5%AF%BA%E6%BA%90%E8%B3%B4%E6%9C%9D%E6%9C%A8%E5%83%8F.jpg',
       summary: '平安時代末期に挙兵し、鎌倉幕府を開いた武将・公卿。'
+    },
+    gGeorgeMichael: {
+      title: 'ジョージ・マイケル', type: '人物', year: '1963', creator: '歌手（1963–2016）',
+      slug: 'george-michael', order: 452, image: 'img/works/george-michael.jpg',
+      credit: '作者 University of Houston Digital Library／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Michael.jpeg',
+      summary: 'ワム!のメンバーとして注目され、ソロでも成功したイギリスの歌手、ソングライター。'
     }
   };
 
@@ -18316,6 +18323,34 @@
           '<p><strong>『方丈記』が記した養和の飢饉は、源頼朝らの挙兵とその追討が広がる争乱のさなかに起きた。</strong></p>' +
           '<p>頼朝は治承4年（1180）に挙兵し、翌年には各地で源氏方の蜂起が続いた。青森県史が収録する『吾妻鏡』養和元年8月条には、頼朝（武衛）を追討する命令が記されている。</p>' +
           '<p>国立公文書館のジャパンサーチは、『方丈記』が養和の大飢饉を含む平安末期の混乱を描いたと紹介する。一方、頼朝の挙兵や追討が飢饉を拡大させた面は、作品本文には記されない。災厄を描く随筆と、同じ時代の軍事記録を並べると、飢饉の背後にあった争乱も見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elton-john--george-michael',
+      createdAt: '2026-12-24T17:57:03.912Z',
+      updatedAt: '2026-12-24T17:57:03.912Z',
+      a: W.gEltonJohn,
+      b: W.gGeorgeMichael,
+      context: {
+        routeName: '冬の日のデュエット',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「Don’t Let the Sun Go Down on Me」',
+        score: [4, 5, 5, 4],
+        headline: '聖夜に去った歌手と\n二人で歌った曲',
+        slug: 'elton-john--george-michael',
+        relation: 'エルトン・ジョン ── 「Don’t Let the Sun Go Down on Me」 ── ジョージ・マイケル',
+        leftStation: 'エルトン・ジョン',
+        rightStation: 'ジョージ・マイケル',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1991年、ジョージ・マイケルはエルトン・ジョンの曲「Don’t Let the Sun Go Down on Me」をライブで共演し、その録音は二人のデュエットとしてシングルになった。</strong></p>' +
+          '<p>原曲はエルトンが1974年に発表した曲である。ジョージは1991年のツアーでこの曲を歌い、3月23日のウェンブリー・アリーナ公演ではエルトンをステージに招いた。その公演の録音が、同年11月にシングルとして発売された。</p>' +
+          '<p>このシングルは英国と米国を含む複数の国で1位を記録した。ジョージ・マイケルは2016年12月25日に亡くなり、エルトンはその後、この曲を友人への追悼として演奏した。曲の持ち主と歌い手の声が重なった記録は、二人の長い交流を一曲に結びとめている。</p>'
       }
     }
   ];
