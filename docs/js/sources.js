@@ -12876,5 +12876,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8E%9F%E6%9C%94%E5%A4%AA%E9%83%8E",
    "primary": false
   }
+ ],
+ "eisaku-sato--sohachi-yamaoka": [
+  {
+   "title": "佐藤栄作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%A0%84%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "山岡荘八",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B2%A1%E8%8D%98%E5%85%AB",
+   "primary": false
+  },
+  {
+   "title": "［座談会］ベストセラーは世相の鏡",
+   "site": "有隣堂",
+   "url": "https://www.yurindo.co.jp/yurin/article/422",
+   "primary": true
+  },
+  {
+   "title": "「オンライン版　三木武夫関係資料」件名目録",
+   "site": "Japan Digital Archives Center",
+   "url": "https://j-dac.jp/MIKI/miki_mokuroku.pdf#page=437",
+   "primary": true
+  }
  ]
 };

@@ -3002,6 +3002,13 @@
       credit: '萩原朔太郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ketteiban-Showashi-volume4-6.jpg',
       summary: '『月に吠える』『青猫』などで知られる日本の詩人。大正期の近代詩に新しい地平を開いた。'
+    },
+    gSohachiYamaoka: {
+      title: '山岡荘八', type: '人物', year: '1907', creator: '小説家（1907–1978）',
+      slug: 'sohachi-yamaoka', order: 434, image: 'img/works/sohachi-yamaoka.jpg',
+      credit: '山岡荘八の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sohachi-Yamaoka-3.jpg',
+      summary: '『徳川家康』などの歴史小説で知られる小説家。戦後の大衆読書を代表する作家の一人である。'
     }
   };
 
@@ -17576,6 +17583,34 @@
           '<p><strong>映画『ゲド戦記』の挿入歌「テルーの唄」は、萩原朔太郎の詩「こころ」に着想を得て生まれた。</strong></p>' +
           '<p>制作準備中、プロデューサーの鈴木敏夫は手嶌葵のデモテープを聴き、朔太郎の「こころ」を思い出したという。鈴木から詩を聞いた宮崎吾朗監督は、翌日に詞を書き上げ、谷山浩子が曲をつけた。</p>' +
           '<p>二つをつなぐのは、作品の背景にある孤独の感触だ。ジブリの説明によれば、この歌はテルーの人物像だけでなく、物語全体にも影響した。朔太郎の詩は映画の中で歌に姿を変え、物語を支える一片になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-eisaku-sato--sohachi-yamaoka',
+      createdAt: '2026-12-24T08:19:02.755Z',
+      updatedAt: '2026-12-24T08:19:02.755Z',
+      a: W.gEisakuSato,
+      b: W.gSohachiYamaoka,
+      context: {
+        routeName: '家康を読む政治',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『徳川家康』への言及',
+        score: [3, 3, 4, 3],
+        headline: '首相が推した家康を\n作家が弔った',
+        slug: 'eisaku-sato--sohachi-yamaoka',
+        relation: '佐藤栄作 ── 『徳川家康』への言及 ── 山岡荘八',
+        leftStation: '佐藤栄作',
+        rightStation: '山岡荘八',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>佐藤栄作は山岡荘八の小説『徳川家康』を称賛し、のちに山岡は佐藤の国民葬で友人代表として追悼の辞を述べた。</strong></p>' +
+          '<p>いま二人の名が結び直される入口は、弔辞だけではない。山岡が1950年から連載した『徳川家康』は、経営者たちにも読まれた作品で、出版関係者らの座談会記録によれば、佐藤は1963年の『新刊展望』で「政治、軍略、経済から宗教まで」問題を網羅すると評した。</p>' +
+          '<p>1975年6月16日、日本武道館で佐藤の国民葬が営まれ、山岡は友人代表として追悼の辞を述べた。小説への評価と葬儀での言葉は別々の記録に残るが、政治家と作家の間にあった接点を、作品と人物の両側からたどることができる。</p>'
       }
     }
   ];
