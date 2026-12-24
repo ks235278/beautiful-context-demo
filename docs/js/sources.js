@@ -13160,5 +13160,31 @@ window.BC_SOURCES = {
    "url": "https://post.tv-asahi.co.jp/post-60141/",
    "primary": true
   }
+ ],
+ "kazuo-ishiguro--kenzaburo-oe": [
+  {
+   "title": "El novelista en el mundo de hoy",
+   "site": "Evaristo Cultural",
+   "url": "https://evaristocultural.com.ar/2017/10/06/el-novelista-en-el-mundo-de-hoy-conversacion-entre-kazuo-ishiguro-y-kenzaburo-oe/",
+   "primary": false
+  },
+  {
+   "title": "Conversations with Kazuo Ishiguro",
+   "site": "University of British Columbia Press",
+   "url": "https://www.ubcpress.ca/conversations-with-kazuo-ishiguro",
+   "primary": true
+  },
+  {
+   "title": "カズオ・イシグロ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BA%E3%82%AA%E3%83%BB%E3%82%A4%E3%82%B7%E3%82%B0%E3%83%AD",
+   "primary": false
+  },
+  {
+   "title": "大江健三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%81%A5%E4%B8%89%E9%83%8E",
+   "primary": false
+  }
  ]
 };

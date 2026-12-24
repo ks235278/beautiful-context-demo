@@ -3077,6 +3077,13 @@
       credit: '高田浩吉の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kokichi_Takada_Scan10012.jpg',
       summary: '松竹で時代劇スターとして活躍し、映画の中で歌声も披露した俳優・歌手。「大江戸出世小唄」で歌手デビューし、「歌う映画スター」と呼ばれた。'
+    },
+    gKenzaburoOe: {
+      title: '大江健三郎', type: '人物', year: '1935', creator: '小説家（1935–2023）',
+      slug: 'kenzaburo-oe', order: 445, image: 'img/works/kenzaburo-oe.jpg',
+      credit: '作者 河出書房新社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gendai-no-Bungaku-1.jpg',
+      summary: '愛媛県出身の小説家。故郷の伝承や核時代などを主題に作品を書き、1994年にノーベル文学賞を受賞した。'
     }
   };
 
@@ -18015,6 +18022,34 @@
           '<p><strong>真田広之が子役として芸能界に入るきっかけは、歌う映画スター・高田浩吉が住むマンションにあったと伝えられる。</strong></p>' +
           '<p>真田は五歳のころ、同じマンションに住む高田の息子と遊んでいた。その姿を見た芸能関係者に声をかけられ、幼児向け雑誌のモデルなどを経て、1965年に劇団ひまわりへ入団したという。</p>' +
           '<p>高田は映画俳優として銀幕に立つ一方、1935年に「大江戸出世小唄」で歌手デビューし、映画の中でも声を響かせた。二人が同じ作品に出演した記録を示す資料は見当たらないが、ひとつ屋根の近さが、のちの名優の出発点へつながった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kazuo-ishiguro--kenzaburo-oe',
+      createdAt: '2026-12-24T14:10:28.739Z',
+      updatedAt: '2026-12-24T14:10:28.739Z',
+      a: W.gKazuoIshiguro,
+      b: W.gKenzaburoOe,
+      context: {
+        routeName: '想像の日本',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1989年の東京対談',
+        score: [4, 4, 5, 5],
+        headline: '海を越えた日本へ\n東京で交わす記憶',
+        slug: 'kazuo-ishiguro--kenzaburo-oe',
+        relation: 'カズオ・イシグロ ── 1989年の東京対談 ── 大江健三郎',
+        leftStation: 'イシグロ',
+        rightStation: '大江',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1989年11月、東京で大江健三郎と対談したカズオ・イシグロは、初期二作に描いた日本が、記憶と想像から組み立てたものだと語った。</strong></p>' +
+          '<p>イシグロは幼少期に長崎からイングランドへ移り、いつか戻るつもりで日本を思い描きながら育った。大江が『浮世の画家』の日本の風景や建物について尋ねると、彼はその日本が自分だけの想像上の国だったと答えた。</p>' +
+          '<p>大江もまた、故郷・四国の伝承を東京で思い出し、記憶と創作が重なりはじめたことを小説を書く理由として語る。海の向こうから戻った作家と、故郷を離れて書いた作家。二人の対話は、土地を描くことが、そこにいた時間だけで決まるわけではないと示している。</p>'
       }
     }
   ];
