@@ -13548,5 +13548,19 @@ window.BC_SOURCES = {
    "url": "https://media.suhrkamp.de/mediadelivery/asset/11bb09a9c1874bdebb62e64d15563ede/der-prozess_9783518456699_leseprobe.pdf?contentdisposition=inline#page=5",
    "primary": true
   }
+ ],
+ "terada-torahiko--kusamakura": [
+  {
+   "title": "俳句から小説へ――小説家漱石の弟子としての寅彦",
+   "site": "夏目漱石離熊百二十年記念展示",
+   "url": "https://soseki-kumamoto-anniversary.com/info/%E4%BF%B3%E5%8F%A5%E3%81%8B%E3%82%89%E5%B0%8F%E8%AA%AC%E3%81%B8%E2%80%95%E2%80%95%E5%B0%8F%E8%AA%AC%E5%AE%B6%E6%BC%B1%E7%9F%B3%E3%81%AE%E5%BC%9F%E5%AD%90%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%AF%85/",
+   "primary": true
+  },
+  {
+   "title": "熊本の漱石",
+   "site": "熊本市公式サイト",
+   "url": "https://www.city.kumamoto.jp/nishi/kiji00373160/index.html",
+   "primary": true
+  }
  ]
 };

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/terada-torahiko--kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kafka-the-trial--franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/temmu-tenno--ise-jingu/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
@@ -459,17 +460,17 @@
   <url><loc>https://beautifulcontext.com/c/iris--tsurunoyu/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kanyoro--nurungji/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--high-and-low/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/glenn-gould--kusamakura/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/glenn-gould--kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kanyoro--zhou-tokyo-diary/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/high-and-low--kings-ransom/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kusamakura--nakoikan/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kusamakura--nakoikan/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--kings-ransom/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/glenn-gould--goldberg-variations/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/goldberg-variations--brad-mehldau/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kusamakura--natsume-soseki/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/natsume-soseki--zhou-tokyo-diary/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--zhou-tokyo-diary/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tanaka-isson--kusamakura/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tanaka-isson--kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kotringo--kanashikute-yarikirenai/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kanashikute-yarikirenai--kono-sekai-no-katasumi-ni/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--kure/</loc><lastmod>2026-12-20</lastmod></url>
@@ -559,6 +560,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/terada-torahiko/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kafka-the-trial/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/temmu-tenno/</loc><lastmod>2026-12-25</lastmod></url>
@@ -566,7 +569,6 @@
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/natsume-soseki/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/terada-torahiko/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakamoto-ryoma/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/teradaya-jiken-1862/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/uchida-roan/</loc><lastmod>2026-12-25</lastmod></url>
@@ -980,7 +982,6 @@
   <url><loc>https://beautifulcontext.com/w/iris/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsurunoyu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nurungji/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/kusamakura/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/goldberg-variations/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brad-mehldau/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kanashikute-yarikirenai/</loc><lastmod>2026-12-09</lastmod></url>
@@ -1018,8 +1019,8 @@
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-25</lastmod></url>
