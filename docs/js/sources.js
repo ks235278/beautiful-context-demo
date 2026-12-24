@@ -13114,5 +13114,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%90%E3%83%83%E3%83%89",
    "primary": false
   }
+ ],
+ "zhou-enlai--minobe-ryokichi": [
+  {
+   "title": "保利茂関係文書（その1）",
+   "site": "国立国会図書館リサーチ・ナビ",
+   "url": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/horishigeru",
+   "primary": true
+  },
+  {
+   "title": "資料詳細（解説標題：保利書簡）",
+   "site": "法政大学大原社会問題研究所 大原クロニカ",
+   "url": "https://oisr-org.ws.hosei.ac.jp/search2/detail/?db=4_large_chronology&db_title_show=&id=4-013-9024264&no=96",
+   "primary": false
+  },
+  {
+   "title": "保利書簡",
+   "site": "データベース「世界と日本」",
+   "url": "https://worldjpn.net/documents/texts/JPCH/19711025.O1J.html",
+   "primary": true
+  },
+  {
+   "title": "美濃部亮吉東京都選挙関係資料（東京自治研究センター旧蔵）",
+   "site": "国立国会図書館リサーチ・ナビ",
+   "url": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/minoberyokichi_tokyosenkyokankei",
+   "primary": true
+  }
  ]
 };

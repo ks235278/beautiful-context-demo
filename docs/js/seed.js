@@ -3063,6 +3063,13 @@
       credit: '作者 Kolby Ari／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hideo_Kojima_2025_SXSW.jpg',
       summary: '日本のビデオゲームデザイナー。『メタルギア』シリーズなどを手がけた。'
+    },
+    gMinobeRyokichi: {
+      title: '美濃部亮吉', type: '人物', year: '1904', creator: '経済学者・政治家（1904–1984）',
+      slug: 'minobe-ryokichi', order: 443, image: 'img/works/minobe-ryokichi.jpg',
+      credit: '作者 The Asahi Shimbun／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Governor_Ryokichi_Minobe_(3x4_cropped).jpg',
+      summary: '経済学者・政治家。東京都知事を3期務め、のちに参議院議員となった。'
     }
   };
 
@@ -17945,6 +17952,34 @@
           '<p><strong>小島秀夫は『ブレイキング・バッド』を見て、「自分がこの物語を思いつかなかった」ことに悔しさを覚えたと語っている。</strong></p>' +
           '<p>2014年のGame Informerのインタビューで、小島はシーズン2まで見終えたところだと話した。ドラマが扱う題材と、それを画面に表現する方法に惹かれ、自分が似た内容のゲームを企画しても社内の承認は難しいだろうと考えたという。</p>' +
           '<p>彼がうらやんだのは、物語の着想だけではない。挑戦的な企画を形にし、商業的な成功にもつなげた制作のあり方だった。多くの映画や小説から着想を得てきたゲームデザイナーにとって、このドラマは鑑賞する作品であると同時に、ゲームでどこまで語れるかを考える鏡でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--minobe-ryokichi',
+      createdAt: '2026-12-24T13:20:25.917Z',
+      updatedAt: '2026-12-24T13:20:25.917Z',
+      a: W.zhou,
+      b: W.gMinobeRyokichi,
+      context: {
+        routeName: '保利書簡の道',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '保利書簡',
+        score: [4, 3, 4, 3],
+        headline: '都知事が運んだ\n周恩来への書簡',
+        slug: 'zhou-enlai--minobe-ryokichi',
+        relation: '周恩来 ── 保利書簡 ── 美濃部亮吉',
+        leftStation: '周恩来',
+        rightStation: '美濃部亮吉',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1971年11月、美濃部亮吉は訪中時に、自由民主党幹事長・保利茂から周恩来宛ての書簡を託された。</strong></p>' +
+          '<p>書簡の日付は同年10月25日。保利は美濃部を通じて周恩来に渡そうとし、日中関係の正常化に向け、両政府間の話し合いを望む立場を記した。美濃部は、都知事として北京へ向かうその経路を担った。</p>' +
+          '<p>書簡は周恩来に受け取りを拒まれたと、法政大学大原社会問題研究所の年表は記す。美濃部は1984年12月24日に死去した。国立国会図書館の記録は、保利の原書簡と、美濃部が周恩来に面会する予定だったことを今に伝えている。</p>'
       }
     }
   ];
