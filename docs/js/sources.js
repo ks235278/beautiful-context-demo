@@ -13238,5 +13238,25 @@ window.BC_SOURCES = {
    "url": "https://zaidan-hakodate.com/jimbutsu/02_ka/02-kurimoto.html",
    "primary": true
   }
+ ],
+ "blade-runner-2099--michael-green": [
+  {
+   "title": "How to watch 'Blade Runner 2099,' the new sci-fi series streaming now on Prime Video",
+   "site": "About Amazon",
+   "url": "https://www.aboutamazon.com/news/entertainment/blade-runner-2099-prime-video",
+   "primary": true
+  },
+  {
+   "title": "Live-Action Blade Runner Series From EP Ridley Scott Ordered At Amazon",
+   "site": "TVLine",
+   "url": "https://www.tvline.com/news/blade-runner-2099-tv-show-live-action-series-order-amazon-1234872318/",
+   "primary": false
+  },
+  {
+   "title": "‘Blade Runner 2099’ Sequel Series Sets Late Fall Prime Video Premiere; First Trailer Lifts Off At Comic-Con",
+   "site": "Alcon Entertainment",
+   "url": "https://www.alconent.com/news/blade-runner-2099-sequel-series-sets-late-fall-prime-video-premiere-first-trailer-lifts-off-at-comic-con",
+   "primary": true
+  }
  ]
 };

@@ -3098,6 +3098,13 @@
       credit: '栗本鋤雲の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kurimoto_Joun.jpg',
       summary: '幕末に箱館医学所や薬園の設立に関わり、明治以後は新聞の主筆として活動した人物。'
+    },
+    gMichaelGreen: {
+      title: 'マイケル・グリーン', type: '人物', year: '1973', creator: '脚本家・プロデューサー（1973–）',
+      slug: 'michael-green', order: 448, image: 'img/works/michael-green.jpg',
+      credit: '作者 Friendlyentertainmentindustryeditor／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MichaelGreenPhoto.jpg',
+      summary: 'アメリカの脚本家、プロデューサー。『ブレードランナー 2049』など映画やテレビの脚本を手がける。'
     }
   };
 
@@ -18120,6 +18127,34 @@
           '<p><strong>栗本鋤雲が主筆を務めた郵便報知新聞で、犬養毅は記者として働いた。二人は幕末の幕臣と若い新聞記者という立場で、同じ新聞の現場につながる。</strong></p>' +
           '<p>栗本は1822年生まれの幕臣で、箱館では医学所や薬園の設立に関わった。明治に入るとジャーナリストに転じ、1873年に郵便報知新聞の主筆となった。</p>' +
           '<p>国立国会図書館は、栗本が編集を務めた同紙の執筆陣に犬養の名を挙げている。犬養自身も同紙の記者として西南戦争に従軍した。紙面を束ねる主筆と、現場に出る記者。科学・医学に関わった経験を持つ栗本が率いた新聞が、のちの政治家・犬養の出発点の一つとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner-2099--michael-green',
+      createdAt: '2026-12-24T15:25:51.142Z',
+      updatedAt: '2026-12-24T15:25:51.142Z',
+      a: W.br2099,
+      b: W.gMichaelGreen,
+      context: {
+        routeName: '続編の設計者',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ブレードランナーの継承',
+        score: [3, 3, 4, 5],
+        headline: '脚本家から\nシリーズの製作総指揮へ',
+        slug: 'blade-runner-2099--michael-green',
+        relation: '『ブレードランナー 2099』 ── ブレードランナーの継承 ── マイケル・グリーン',
+        leftStation: 'ブレードランナー 2099',
+        rightStation: 'マイケル・グリーン',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>『ブレードランナー 2049』の共同脚本家マイケル・グリーンは、続編ドラマ『ブレードランナー 2099』で製作総指揮を務める。</strong></p>' +
+          '<p>グリーンの関わりは脚本から製作へと移った。『2099』は『2049』から50年後を舞台にするシリーズで、Amazonの案内ではグリーンは製作総指揮の一人として記載されている。</p>' +
+          '<p>ただし、これは脚本執筆への参加を意味しない。シリーズ発表時の報道では「脚本を書かない製作総指揮」と明記されていた。前作で物語を組み立てた書き手が、次の時代の物語では制作側に名を連ねる。その役割の変化が、二作をつなぐ線である。</p>'
       }
     }
   ];
