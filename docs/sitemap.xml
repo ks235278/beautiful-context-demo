@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kings-ransom--yojimbo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tetsuo-hara--sakigake-otokojuku/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rock-and-roll-hall-of-fame--eric-clapton/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--ryuichi-sakamoto/</loc><lastmod>2026-12-24</lastmod></url>
@@ -429,7 +430,7 @@
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--high-and-low/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/glenn-gould--kusamakura/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kanyoro--zhou-tokyo-diary/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/high-and-low--kings-ransom/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/high-and-low--kings-ransom/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kusamakura--nakoikan/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/highest-2-lowest--kings-ransom/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/glenn-gould--goldberg-variations/</loc><lastmod>2026-12-12</lastmod></url>
@@ -527,6 +528,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kings-ransom/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yojimbo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tetsuo-hara/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakigake-otokojuku/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rock-and-roll-hall-of-fame/</loc><lastmod>2026-12-24</lastmod></url>
@@ -570,7 +573,6 @@
   <url><loc>https://beautifulcontext.com/w/gessho/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shimazu-nariakira/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/a-midsummer-nights-dream/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/yojimbo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/highest-2-lowest/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gustave-flaubert/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-sorrows-of-young-werther/</loc><lastmod>2026-12-24</lastmod></url>
@@ -921,7 +923,6 @@
   <url><loc>https://beautifulcontext.com/w/tsurunoyu/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nurungji/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kusamakura/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/kings-ransom/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/goldberg-variations/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brad-mehldau/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kanashikute-yarikirenai/</loc><lastmod>2026-12-09</lastmod></url>
@@ -961,8 +962,8 @@
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-24</lastmod></url>

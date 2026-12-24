@@ -12836,5 +12836,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%AD%81%21%21%E7%94%B7%E5%A1%BE",
    "primary": false
   }
+ ],
+ "kings-ransom--yojimbo": [
+  {
+   "title": "Yojimbo",
+   "site": "Turner Classic Movies",
+   "url": "https://www.tcm.com/articles/59947/yojimbo",
+   "primary": false
+  },
+  {
+   "title": "High and Low",
+   "site": "Turner Classic Movies",
+   "url": "https://www.tcm.com/articles/290051/high-and-low",
+   "primary": false
+  },
+  {
+   "title": "Spike Lee, Denzel Washington reuniting for adaptation of Kurosawa’s ‘High and Low’",
+   "site": "Associated Press",
+   "url": "https://apnews.com/article/spike-lee-denzel-washington-high-low-783da088f561ecfb3988d090450ab0b5",
+   "primary": true
+  }
  ]
 };
