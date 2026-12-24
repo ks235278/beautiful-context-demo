@@ -13074,5 +13074,25 @@ window.BC_SOURCES = {
    "url": "https://www.ntticc.or.jp/ja/archive/participants/sakamoto-ryuichi/",
    "primary": false
   }
+ ],
+ "sohachi-yamaoka--hideo-itokawa": [
+  {
+   "title": "山岡荘八",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B2%A1%E8%8D%98%E5%85%AB",
+   "primary": false
+  },
+  {
+   "title": "日本の宇宙開発の父 糸川英夫 生誕100年記念サイト",
+   "site": "宇宙科学研究所（JAXA）",
+   "url": "https://www.isas.jaxa.jp/j/special/2012/prof.itokawa/index.html",
+   "primary": true
+  },
+  {
+   "title": "糸川英夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B7%9D%E8%8B%B1%E5%A4%AB",
+   "primary": false
+  }
  ]
 };

@@ -3049,6 +3049,13 @@
       credit: '『金瓶梅』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jin_ping_mei_chapt17.jpg',
       summary: '明代に成立したとされる中国の口語体長編小説。西門慶と彼を取り巻く人々を通して、当時の社会風俗や欲望を描く。'
+    },
+    gHideoItokawa: {
+      title: '糸川英夫', type: '人物', year: '1912', creator: '航空宇宙工学者（1912–1999）',
+      slug: 'hideo-itokawa', order: 441, image: 'img/works/hideo-itokawa.jpg',
+      credit: '糸川英夫の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hideo_Itokawa_circa_1961.jpg',
+      summary: '航空工学からロケット開発へと研究を広げ、日本のロケット研究を切り開いた工学者。ペンシルロケットの試射から始まる宇宙開発を率いた。'
     }
   };
 
@@ -17875,6 +17882,34 @@
           '<p><strong>1978年、坂本龍一はソロデビューと同じ年に、細野晴臣、高橋幸宏とイエロー・マジック・オーケストラを結成した。</strong></p>' +
           '<p>坂本の公式プロフィールは、アルバム『千のナイフ』でのソロデビューと、同年のYMO結成を記す。YMOの公式プロフィールも、細野、高橋、坂本の三人によるグループで、1978年に結成・アルバムデビューしたと確認している。</p>' +
           '<p>ひとりの名義で作品を出した年に、三人のグループも動き出した。翌1979年、YMOは『ソリッド・ステイト・サヴァイヴァー』のヒットをきっかけに、米国を含む各国で人気を得た。坂本とYMOの線は、同じ年に始まった二つの活動を結んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sohachi-yamaoka--hideo-itokawa',
+      createdAt: '2026-12-24T12:30:03.664Z',
+      updatedAt: '2026-12-24T12:30:03.664Z',
+      a: W.gSohachiYamaoka,
+      b: W.gHideoItokawa,
+      context: {
+        routeName: '首相のブレーン',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1965年の『週刊現代』記事',
+        score: [4, 3, 3, 2],
+        headline: '家康を書く人と\nロケットを飛ばす人',
+        slug: 'sohachi-yamaoka--hideo-itokawa',
+        relation: '山岡荘八 ── 1965年の『週刊現代』記事 ── 糸川英夫',
+        leftStation: '山岡荘八',
+        rightStation: '糸川英夫',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>1965年、『週刊現代』は山岡荘八と糸川英夫を、佐藤首相の「側近クラス」と並べて紹介した。</strong></p>' +
+          '<p>二人は作家と航空宇宙工学者。接点を伝えるのは、首相に知恵や資金を貸す人々を取り上げた雑誌記事である。山岡は歴史小説『徳川家康』で知られ、糸川はペンシルロケットから日本のロケット研究を始めた人物だった。</p>' +
+          '<p>小説家とロケット博士が、同じ首相の周辺にいる文化人として見られていた。記事は二人の具体的な助言内容までは示さない。それでも、政治のそばにいた知識人の顔ぶれが、文学と最先端の科学を横断していたことは見えてくる。</p>'
       }
     }
   ];
