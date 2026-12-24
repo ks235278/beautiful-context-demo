@@ -12790,5 +12790,31 @@ window.BC_SOURCES = {
    "url": "https://shop.zen-on.co.jp/item/detail/190300/",
    "primary": true
   }
+ ],
+ "rock-and-roll-hall-of-fame--eric-clapton": [
+  {
+   "title": "Eric Clapton",
+   "site": "Rock & Roll Hall of Fame",
+   "url": "https://rockhall.com/inductees/eric-clapton/",
+   "primary": true
+  },
+  {
+   "title": "ROCK & ROLL | Details: Eric Clapton Collection",
+   "site": "Rock & Roll Hall of Fame Library and Archives",
+   "url": "https://catalog.rockhall.com/rrhof-ais/Details/archive/110000150",
+   "primary": true
+  },
+  {
+   "title": "ロックの殿堂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E6%AE%BF%E5%A0%82",
+   "primary": false
+  },
+  {
+   "title": "エリック・クラプトン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%A9%E3%83%97%E3%83%88%E3%83%B3",
+   "primary": false
+  }
  ]
 };

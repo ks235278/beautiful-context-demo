@@ -2983,6 +2983,13 @@
       credit: '『万葉集』の画像／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Genryaku_Manyosyu.JPG',
       summary: '奈良時代に成立した、日本に現存する最古の和歌集。天皇から庶民まで幅広い人々の歌を収める。'
+    },
+    gEricClapton: {
+      title: 'エリック・クラプトン', type: '人物', year: '1945', creator: 'シンガーソングライター、ギタリスト（1945–）',
+      slug: 'eric-clapton', order: 431, image: 'img/works/eric-clapton.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JeffBeckTribute1RAH220523_(106_of_136)_(52920038844)_(Eric_Clapton).jpg',
+      summary: 'イングランド生まれのシンガーソングライター、ギタリスト。ヤードバーズやクリームで活動し、ソロでも作品を発表してきた。'
     }
   };
 
@@ -17445,6 +17452,34 @@
           '<p><strong>坂本龍一は、大島渚『戦場のメリークリスマス』で初めて映画音楽を手がけた。映画では作曲に加え、ヨノイ大尉も演じている。</strong></p>' +
           '<p>国立映画アーカイブは、本作を坂本が初めて映画音楽に取り組んだ作品と紹介し、それが転機になったと本人が語ったことも記している。1983年の作品情報では、坂本の担当として音楽とヨノイ大尉の名が並ぶ。</p>' +
           '<p>全音楽譜出版社の刊行情報によれば、公開年の1983年8月には、坂本自身が映画音楽を全面的にピアノ用にした楽譜集が発売された。映画のために書かれた音楽が、公開と同じ年にピアノ独奏の形でも届けられたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rock-and-roll-hall-of-fame--eric-clapton',
+      createdAt: '2026-12-24T06:36:15.496Z',
+      updatedAt: '2026-12-24T06:36:15.496Z',
+      a: W.gRockAndRollHallOfFame,
+      b: W.gEricClapton,
+      context: {
+        routeName: '三度の殿堂入り',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ヤードバーズ、クリーム、ソロ',
+        score: [3, 4, 4, 5],
+        headline: '三度くぐった殿堂の扉\n三つの名義で',
+        slug: 'rock-and-roll-hall-of-fame--eric-clapton',
+        relation: 'ロックの殿堂 ── ヤードバーズ、クリーム、ソロ ── エリック・クラプトン',
+        leftStation: 'ロックの殿堂',
+        rightStation: 'エリック・クラプトン',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>エリック・クラプトンは、ヤードバーズ、クリーム、ソロの三つの名義でロックの殿堂入りした唯一のアーティストである。</strong></p>' +
+          '<p>クリーブランドの湖畔に建つ殿堂は、ロックの歴史を記録する博物館でもある。クラプトンの名は、一人のギタリストの歩みとしてだけでなく、異なる編成で残した仕事ごとに殿堂の記録へ刻まれている。</p>' +
+          '<p>最初はヤードバーズの一員として1992年、翌年はクリーム、そして2000年にはソロ活動で選ばれた。バンドの一員からソロへと、同じ人物のキャリアを三つの入口からたどれるところに、この殿堂とのつながりの面白さがある。</p>'
       }
     }
   ];
