@@ -12544,5 +12544,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%BC%E3%83%BB%E3%83%86%E3%83%AC%E3%82%B5",
    "primary": false
   }
+ ],
+ "kobayashi-takiji--sabu": [
+  {
+   "title": "蟹工船",
+   "site": "C&I entertainment",
+   "url": "https://ci-e.co.jp/movie/movie-447.php",
+   "primary": true
+  },
+  {
+   "title": "JFDB - 蟹工船",
+   "site": "日本映画データベース（JFDB／ユニジャパン）",
+   "url": "https://jfdb.jp/title/1561",
+   "primary": false
+  },
+  {
+   "title": "SABU (映画監督)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/SABU_%28%E6%98%A0%E7%94%BB%E7%9B%A3%E7%9D%A3%29",
+   "primary": false
+  }
  ]
 };

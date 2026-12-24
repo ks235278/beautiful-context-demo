@@ -2924,6 +2924,13 @@
       credit: '作者 Túrelio／CC BY-SA 2.0 de／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg',
       summary: 'スコピエ生まれの修道女。コルカタで貧しい人々に仕え、神の愛の宣教者会を創設し、2016年に聖人に列せられた。'
+    },
+    gSabu: {
+      title: 'SABU', type: '人物', year: '1964', creator: '映画監督（1964–）',
+      slug: 'sabu', order: 422, image: 'img/works/sabu.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SABU_from_%22Mr._Long%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2017_(39305302195).jpg',
+      summary: '和歌山県出身の映画監督・俳優。『蟹工船』などの監督・脚本を手がける。'
     }
   };
 
@@ -17050,6 +17057,34 @@
           '<p><strong>テレサ・テンとマザー・テレサは、ともにカトリックに結びつく「テレサ」の名を持つが、その名の由来は同じではない。</strong></p>' +
           '<p>テレサ・テンの英語名「Teresa」は、マザー・テレサにちなんだとも、教会に通っていた頃のクリスチャンネームを用いたとも伝えられてきた。取材を続けてきたノンフィクション作家の平野久美子は、祖母の墓に刻まれた聖名などを手がかりに、後者の可能性を記している。</p>' +
           '<p>マザー・テレサは1910年、スコピエにアグネス・ゴンジャとして生まれた。カトリック中央協議会の略歴によれば、1929年にダージリンで修練を始めた際、修道名をテレサとした。二人を結ぶのは確認できる面識や影響関係ではなく、異なる道筋で名乗られた同じ名である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kobayashi-takiji--sabu',
+      createdAt: '2026-12-24T00:42:13.625Z',
+      updatedAt: '2026-12-24T00:42:13.625Z',
+      a: W.gKobayashiTakiji,
+      b: W.gSabu,
+      context: {
+        routeName: '原作から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '映画『蟹工船』',
+        score: [3, 3, 4, 4],
+        headline: '多喜二の船は、\nSABUの映画へ。',
+        slug: 'kobayashi-takiji--sabu',
+        relation: '小林多喜二 ── 映画『蟹工船』 ── SABU',
+        leftStation: '小林多喜二',
+        rightStation: 'SABU',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>小林多喜二の小説『蟹工船』を、SABUは脚本も兼ねて2009年に映画化した。</strong></p>' +
+          '<p>原作は、蟹を捕り船内で缶詰に加工する漁船を舞台に、過酷な環境で働く労働者を描いたプロレタリア文学である。映画版は2009年7月4日に公開され、SABUが監督と脚本を担当した。</p>' +
+          '<p>日本映画データベースは、映画が原作の労働者たちの悲哀を現代的な視点を加えて描いたと紹介する。物語の舞台となる船と労働の構図を受け継ぎながら、映画はブラックユーモアを含むパンクな調子を加えた。多喜二の小説が映画でどんな手触りに変わるかを追える接点である。</p>'
       }
     }
   ];
