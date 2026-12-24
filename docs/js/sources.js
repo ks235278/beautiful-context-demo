@@ -13402,5 +13402,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/12%E6%9C%8825%E6%97%A5",
    "primary": false
   }
+ ],
+ "keith-emerson--higashi-nihon-daishinsai": [
+  {
+   "title": "キース・エマーソン、日本を励ますために曲をYouTubeで公開「日出ずる国へ」",
+   "site": "INTERNET Watch",
+   "url": "https://internet.watch.impress.co.jp/docs/news/434248.html",
+   "primary": false
+  },
+  {
+   "title": "アーティストの方々から皆様に寄せられた応援メッセージ",
+   "site": "ビクターエンタテインメント",
+   "url": "https://www.jvcmusic.co.jp/tohoku2011/",
+   "primary": true
+  },
+  {
+   "title": "東日本大震災 ～東北地方太平洋沖地震～ 関連ポータルサイト",
+   "site": "気象庁",
+   "url": "https://www.jma.go.jp/jma/menu/jishin-portal.html",
+   "primary": true
+  }
  ]
 };

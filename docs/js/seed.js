@@ -3133,6 +3133,13 @@
       credit: '作者 University of Houston Digital Library／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Michael.jpeg',
       summary: 'ワム!のメンバーとして注目され、ソロでも成功したイギリスの歌手、ソングライター。'
+    },
+    gHigashiNihonDaishinsai: {
+      title: '東日本大震災', type: '出来事', year: '2011', creator: '2011年3月11日の東北地方太平洋沖地震による災害',
+      slug: 'higashi-nihon-daishinsai', order: 453, image: 'img/works/higashi-nihon-daishinsai.jpg',
+      credit: '作者 Mitsukuni Sato／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Distant_view_of_Rikuzentakata.jpg',
+      summary: '2011年3月11日の東北地方太平洋沖地震と津波などによって生じた災害。政府はこの災害を「東日本大震災」と呼称した。'
     }
   };
 
@@ -18351,6 +18358,34 @@
           '<p><strong>1991年、ジョージ・マイケルはエルトン・ジョンの曲「Don’t Let the Sun Go Down on Me」をライブで共演し、その録音は二人のデュエットとしてシングルになった。</strong></p>' +
           '<p>原曲はエルトンが1974年に発表した曲である。ジョージは1991年のツアーでこの曲を歌い、3月23日のウェンブリー・アリーナ公演ではエルトンをステージに招いた。その公演の録音が、同年11月にシングルとして発売された。</p>' +
           '<p>このシングルは英国と米国を含む複数の国で1位を記録した。ジョージ・マイケルは2016年12月25日に亡くなり、エルトンはその後、この曲を友人への追悼として演奏した。曲の持ち主と歌い手の声が重なった記録は、二人の長い交流を一曲に結びとめている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-keith-emerson--higashi-nihon-daishinsai',
+      createdAt: '2026-12-24T18:21:30.102Z',
+      updatedAt: '2026-12-24T18:21:30.102Z',
+      a: W.gKeithEmerson,
+      b: W.gHigashiNihonDaishinsai,
+      context: {
+        routeName: '震災への旋律',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「日出ずる国へ」',
+        score: [4, 4, 4, 5],
+        headline: '震災の日に生まれた\nピアノのエール',
+        slug: 'keith-emerson--higashi-nihon-daishinsai',
+        relation: 'キース・エマーソン ── 「日出ずる国へ」 ── 東日本大震災',
+        leftStation: 'キース・エマーソン',
+        rightStation: '東日本大震災',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>東日本大震災の報に触れたキース・エマーソンは、2011年3月11日に曲「日出ずる国へ」を作曲・録音し、被災した人々に捧げた。</strong></p>' +
+          '<p>その日、英国でニュースを見ながら書かれた旋律は、ピアノの音と本人のメッセージを添えてYouTubeに公開された。動画は無料で提供され、エマーソンは日本や世界の被災地への寄付を呼びかけた。</p>' +
+          '<p>地震そのものは三陸沖で発生し、気象庁は「平成23年（2011年）東北地方太平洋沖地震」と命名した。その地震や津波、原発事故による災害を政府は「東日本大震災」と呼ぶ。遠い英国の鍵盤から届いた曲は、災害の記録に、誰かがその日に返した音として結びついている。</p>'
       }
     }
   ];
