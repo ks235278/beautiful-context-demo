@@ -13500,5 +13500,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6",
    "primary": false
   }
+ ],
+ "kamakura--minamoto-no-yoritomo": [
+  {
+   "title": "40 鶴岡八幡宮",
+   "site": "鎌倉市",
+   "url": "https://www.city.kamakura.kanagawa.jp/keikan/100sen/rekisi/40.html",
+   "primary": true
+  },
+  {
+   "title": "鶴岡八幡宮",
+   "site": "日本遺産ポータルサイト（文化庁）",
+   "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1851/",
+   "primary": true
+  }
  ]
 };
