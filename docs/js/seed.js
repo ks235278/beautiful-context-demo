@@ -3035,6 +3035,13 @@
       credit: '作者 Allan Ramsay／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Hume.jpg',
       summary: 'スコットランドの哲学者。経験論を代表する思想家で、『人間本性論』などを著した。'
+    },
+    gKaizosha: {
+      title: '改造社', type: '出版社', year: '1919', creator: '山本実彦',
+      slug: 'kaizosha', order: 439, image: 'img/works/kaizosha.jpg',
+      credit: '作者 Tennen-Gas／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaizo-sya_001.jpg',
+      summary: '1919年に山本実彦が創業した出版社。雑誌『改造』や文学全集を刊行し、現在は書店として営業している。'
     }
   };
 
@@ -17777,6 +17784,34 @@
           '<p><strong>坂本龍一は『MINAMATA』のラフカットを見て、作品の音楽を引き受けた。</strong></p>' +
           '<p>映画の公式サイトは、坂本を「音楽」としてクレジットし、2021年9月23日の日本公開を案内している。東京都写真美術館の作品紹介によれば、坂本は産業公害に関心を持ち、ラフカットを見て同じ志を持つ者として参加を決めた。</p>' +
           '<p>米国のレーベル、ミラン・レコードが掲載するサウンドトラック情報でも、音楽は坂本龍一作曲とされる。監督アンドリュー・レヴィタスは、映画音楽が人間の最善と最悪の双方を表す必要があったと語っている。坂本の仕事は、映画の完成後に添えられた音ではなく、未完成の映像を見た段階から始まっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akutagawa-ryunosuke--kaizosha',
+      createdAt: '2026-12-24T11:13:20.340Z',
+      updatedAt: '2026-12-24T11:13:20.340Z',
+      a: W.gAkutagawaRyunosuke,
+      b: W.gKaizosha,
+      context: {
+        routeName: '雑誌の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『女性改造』',
+        score: [3, 4, 4, 4],
+        headline: '犬の童話が載った\n改造社の雑誌',
+        slug: 'akutagawa-ryunosuke--kaizosha',
+        relation: '芥川龍之介 ── 『女性改造』 ── 改造社',
+        leftStation: '芥川龍之介',
+        rightStation: '改造社',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>芥川龍之介の児童文学『白』は、改造社が出版した雑誌『女性改造』に載った。初出は1923年8月号である。</strong></p>' +
+          '<p>『白』は、犬を主人公にした作品だ。群馬県立土屋文明記念文学館の資料は、掲載号を『女性改造』第2巻第8号、1923年8月1日と記す。青空文庫の作品カードも初出を同年同誌としている。</p>' +
+          '<p>国立国会図書館の書誌では、『女性改造』の著者と出版者はいずれも改造社で、刊行期間は1922年から1924年。会社の歩みをたどると、改造社は1919年に山本実彦が創業し、同年に総合雑誌『改造』を創刊した。芥川の犬の物語は、その出版社が手がけた女性誌の誌面に現れたのである。</p>'
       }
     }
   ];

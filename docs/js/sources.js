@@ -13008,5 +13008,31 @@ window.BC_SOURCES = {
    "url": "https://www.milanrecords.com/release/minamata/",
    "primary": true
   }
+ ],
+ "akutagawa-ryunosuke--kaizosha": [
+  {
+   "title": "図書カード：白",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000879/card149.html",
+   "primary": true
+  },
+  {
+   "title": "紙芝居で楽しむ文学",
+   "site": "群馬県立土屋文明記念文学館",
+   "url": "https://bungaku.pref.gunma.jp/cms/wp-content/uploads/2020/01/fa1f39bfaafbcc38b39412ea420fcee4.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "女性改造 | NDLサーチ",
+   "site": "国立国会図書館",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000011748",
+   "primary": true
+  },
+  {
+   "title": "改造社",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%94%B9%E9%80%A0%E7%A4%BE",
+   "primary": false
+  }
  ]
 };
