@@ -12988,5 +12988,25 @@ window.BC_SOURCES = {
    "url": "https://grants.fnl.org.uk/four-letters-david-hume-horace-walpole-humes-philosophical-dispute-jean-jacques-rousseau",
    "primary": true
   }
+ ],
+ "minamata--ryuichi-sakamoto": [
+  {
+   "title": "映画『MINAMATA―ミナマター』公式サイト",
+   "site": "ロングライド",
+   "url": "https://longride.jp/minamata/",
+   "primary": true
+  },
+  {
+   "title": "MINAMATA ―ミナマタ―",
+   "site": "東京都写真美術館",
+   "url": "https://topmuseum.jp/movie/5406/",
+   "primary": true
+  },
+  {
+   "title": "Ryuichi Sakamoto: Minamata - Soundtrack",
+   "site": "Milan Records",
+   "url": "https://www.milanrecords.com/release/minamata/",
+   "primary": true
+  }
  ]
 };
