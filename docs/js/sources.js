@@ -13330,5 +13330,25 @@ window.BC_SOURCES = {
    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000964348",
    "primary": true
   }
+ ],
+ "did-someone-happen-to-mention-me--tsubouchi-shoyo": [
+  {
+   "title": "俺のこと、なんか言ってた？ を観る",
+   "site": "Netflix",
+   "url": "https://www.netflix.com/jp/title/81915623",
+   "primary": true
+  },
+  {
+   "title": "純文学の翻訳の始まり",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/en/d_exhibitions/honyaku/431",
+   "primary": true
+  },
+  {
+   "title": "作業中 作家別作品一覧：坪内逍遥",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/index_pages/list_inp141_1.html",
+   "primary": false
+  }
  ]
 };
