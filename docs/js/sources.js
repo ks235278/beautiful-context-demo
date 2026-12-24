@@ -13054,5 +13054,25 @@ window.BC_SOURCES = {
    "url": "https://opac.ryukoku.ac.jp/iwjs0005opc/lib/img/tenkan_shihou/2017_monogataru.pdf#page=50",
    "primary": true
   }
+ ],
+ "ryuichi-sakamoto--yellow-magic-orchestra": [
+  {
+   "title": "BIOGRAPHY - 坂本龍一",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/sakamoto-ryuichi/biography/",
+   "primary": true
+  },
+  {
+   "title": "BIOGRAPHY - YMO",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/ymo/biography/",
+   "primary": true
+  },
+  {
+   "title": "坂本龍一",
+   "site": "NTTインターコミュニケーション・センター（ICC）",
+   "url": "https://www.ntticc.or.jp/ja/archive/participants/sakamoto-ryuichi/",
+   "primary": false
+  }
  ]
 };
