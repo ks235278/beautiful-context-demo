@@ -12770,5 +12770,25 @@ window.BC_SOURCES = {
    "url": "https://www.tiu.ac.jp/about/research_promotion/ronsou/pdf/1_interdisciplinary_all.pdf#page=36",
    "primary": false
   }
+ ],
+ "merry-christmas-mr-lawrence--ryuichi-sakamoto": [
+  {
+   "title": "逝ける映画人を偲んで 2023-2024-28",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/program/yukeru202512-28/",
+   "primary": true
+  },
+  {
+   "title": "Merry Christmas Mr. Lawrence (1983)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/27512",
+   "primary": false
+  },
+  {
+   "title": "坂本龍一：Avec Piano「戦場のメリー・クリスマス」",
+   "site": "全音楽譜出版社",
+   "url": "https://shop.zen-on.co.jp/item/detail/190300/",
+   "primary": true
+  }
  ]
 };
