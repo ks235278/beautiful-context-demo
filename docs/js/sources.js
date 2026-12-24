@@ -13588,5 +13588,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0",
    "primary": false
   }
+ ],
+ "tetsuo-hara--kazuo-koike": [
+  {
+   "title": "原哲夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%93%B2%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "小池一夫プロフィール",
+   "site": "NTT西日本",
+   "url": "https://www.ntt-west.co.jp/news/0103/010323_1.html",
+   "primary": true
+  },
+  {
+   "title": "小池一夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B1%A0%E4%B8%80%E5%A4%AB",
+   "primary": false
+  }
  ]
 };
