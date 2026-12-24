@@ -2969,6 +2969,13 @@
       credit: '丹波哲郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tanba_Tetsuro.jpg',
       summary: '日本の俳優。映画やテレビで幅広く活躍し、死後の世界についての著作や講演も行った。'
+    },
+    gZhangZuolin: {
+      title: '張作霖', type: '人物', year: '1875', creator: '軍人・政治家（1875–1928）',
+      slug: 'zhang-zuolin', order: 429, image: 'img/works/zhang-zuolin.jpg',
+      credit: '作者 B. Nagakiya／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Zhangzuolin.jpg',
+      summary: '北洋政府期の中国で奉天派を率い、1927年に陸海軍大元帥に就任した軍人・政治家。張学良の父。'
     }
   };
 
@@ -17347,6 +17354,34 @@
           '<p><strong>仲代達矢と丹波哲郎は、五社英雄監督の時代劇『御用金』で、神隠しの謎をはさみ対峙した。</strong></p>' +
           '<p>仲代が演じる浪人・孫兵衞は、漁村から漁民が一夜にして消えた出来事の秘密を知る。丹波が演じる家老・六郷帯刀らは、その前に立ちはだかる。静かな海辺の失踪が、藩の権力をめぐる対決へと姿を変える。</p>' +
           '<p>二人の共演はこれが初めてではない。仲代が主演した小林正樹『切腹』では、丹波との決闘場面に真剣が使われたと紹介されている。刃の間合いをめぐる緊張を経て、『御用金』では二人の世界が、藩と漁村を覆う謎のなかで再びぶつかる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsuji-masanobu--zhang-zuolin',
+      createdAt: '2026-12-24T04:54:57.889Z',
+      updatedAt: '2026-12-24T04:54:57.889Z',
+      a: W.gTsujiMasanobu,
+      b: W.gZhangZuolin,
+      context: {
+        routeName: '奉天の葬儀',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '張作霖の葬儀',
+        score: [4, 2, 4, 4],
+        headline: '死後九年、奉天で\n辻政信が葬儀を営む',
+        slug: 'tsuji-masanobu--zhang-zuolin',
+        relation: '辻政信 ── 張作霖の葬儀 ── 張作霖',
+        leftStation: '辻政信',
+        rightStation: '張作霖',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>1937年5月、奉天郊外の寺に安置されていた張作霖の葬儀を、辻政信は満洲国協和会の名で執り行った。</strong></p>' +
+          '<p>張作霖は1928年に死去し、遺体は長く葬られずに置かれていた。満洲を拠点に権勢を築いた人物の死後の時間に、関東軍参謀として奉天にいた辻が関わる。二人の接点は、生前の政治や軍事ではなく、遅れてきた葬儀だった。</p>' +
+          '<p>辻はこの時期、満洲国協和会の理念づくりにも関与していた。葬儀を協和会の名で営むという形式は、張作霖の遺体を弔う場が、当時の満洲の政治的な枠組みの中にも置かれたことを示す。奉天という場所には、張のかつての勢力と、彼の死後に形づくられた秩序が重なっていた。</p>'
       }
     }
   ];

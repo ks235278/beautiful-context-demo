@@ -12718,5 +12718,31 @@ window.BC_SOURCES = {
    "url": "https://www.conex-eco.co.jp/serial/idol/164908/",
    "primary": false
   }
+ ],
+ "tsuji-masanobu--zhang-zuolin": [
+  {
+   "title": "辻政信",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%94%BF%E4%BF%A1",
+   "primary": false
+  },
+  {
+   "title": "辻政信の真実",
+   "site": "小学館",
+   "url": "https://www.shogakukan.co.jp/books/09825401",
+   "primary": true
+  },
+  {
+   "title": "張作霖",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BC%B5%E4%BD%9C%E9%9C%96",
+   "primary": false
+  },
+  {
+   "title": "今井武夫関係文書（寄託）目録",
+   "site": "国立国会図書館",
+   "url": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/imaitakeo/index_imaitakeo.pdf#page=357",
+   "primary": true
+  }
  ]
 };
