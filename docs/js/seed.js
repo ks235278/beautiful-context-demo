@@ -2995,6 +2995,13 @@
       title: '『魁!!男塾』', type: '漫画', year: '1985', creator: '宮下あきら',
       slug: 'sakigake-otokojuku', order: 432, image: '',
       summary: '宮下あきらによる漫画。男塾を舞台に、塾生たちの鍛錬や友情、戦いを描く。'
+    },
+    gHagiwaraSakutaro: {
+      title: '萩原朔太郎', type: '人物', year: '1886', creator: '詩人（1886–1942）',
+      slug: 'hagiwara-sakutaro', order: 433, image: 'img/works/hagiwara-sakutaro.jpg',
+      credit: '萩原朔太郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ketteiban-Showashi-volume4-6.jpg',
+      summary: '『月に吠える』『青猫』などで知られる日本の詩人。大正期の近代詩に新しい地平を開いた。'
     }
   };
 
@@ -17541,6 +17548,34 @@
           '<p><strong>黒澤明は『キングの身代金』を『天国と地獄』に映画化し、その二年前には『用心棒』を監督していた。</strong></p>' +
           '<p>『用心棒』は1961年4月に公開された。黒澤は、二つの暴力団が支配する町に現れる浪人を描き、西部劇を含むジャンルの約束事を取り入れた。</p>' +
           '<p>続いて黒澤は東宝に『キングの身代金』の映画化権を買わせ、1962年後半に撮影、1963年3月に『天国と地獄』として公開した。誘拐をめぐる小説と、宿場町の浪人を描く映画は、同じ監督の仕事を介してつながる。黒澤が小説を映画化した記録はあるが、『用心棒』が小説から影響を受けたという根拠は確認できない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-gedo-senki-2006--hagiwara-sakutaro',
+      createdAt: '2026-12-24T07:51:59.502Z',
+      updatedAt: '2026-12-24T07:51:59.502Z',
+      a: W.gGedoSenki2006,
+      b: W.gHagiwaraSakutaro,
+      context: {
+        routeName: '詩から歌へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '「テルーの唄」',
+        score: [4, 4, 5, 4],
+        headline: '百年前の詩が、\n映画の歌になる。',
+        slug: 'gedo-senki-2006--hagiwara-sakutaro',
+        relation: '『ゲド戦記』 ── 「テルーの唄」 ── 萩原朔太郎',
+        leftStation: 'ゲド戦記',
+        rightStation: '萩原朔太郎',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>映画『ゲド戦記』の挿入歌「テルーの唄」は、萩原朔太郎の詩「こころ」に着想を得て生まれた。</strong></p>' +
+          '<p>制作準備中、プロデューサーの鈴木敏夫は手嶌葵のデモテープを聴き、朔太郎の「こころ」を思い出したという。鈴木から詩を聞いた宮崎吾朗監督は、翌日に詞を書き上げ、谷山浩子が曲をつけた。</p>' +
+          '<p>二つをつなぐのは、作品の背景にある孤独の感触だ。ジブリの説明によれば、この歌はテルーの人物像だけでなく、物語全体にも影響した。朔太郎の詩は映画の中で歌に姿を変え、物語を支える一片になった。</p>'
       }
     }
   ];

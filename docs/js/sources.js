@@ -12856,5 +12856,25 @@ window.BC_SOURCES = {
    "url": "https://apnews.com/article/spike-lee-denzel-washington-high-low-783da088f561ecfb3988d090450ab0b5",
    "primary": true
   }
+ ],
+ "gedo-senki-2006--hagiwara-sakutaro": [
+  {
+   "title": "「テルーの唄」の歌詞の表記の問題について",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/info/003477/",
+   "primary": true
+  },
+  {
+   "title": "テルーの唄 | 手嶌 葵",
+   "site": "ヤマハミュージックコミュニケーションズ",
+   "url": "https://www.yamahamusic.co.jp/s/ymc/discography/65?ima=0000&link=ROBO004",
+   "primary": true
+  },
+  {
+   "title": "萩原朔太郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8E%9F%E6%9C%94%E5%A4%AA%E9%83%8E",
+   "primary": false
+  }
  ]
 };
