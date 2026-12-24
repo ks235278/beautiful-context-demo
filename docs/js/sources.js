@@ -12664,5 +12664,25 @@ window.BC_SOURCES = {
    "url": "https://catalog.afi.com/Catalog/MovieDetails/67118",
    "primary": true
   }
+ ],
+ "albert-einstein--taisho-emperor": [
+  {
+   "title": "アルベルト・アインシュタイン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "大正天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "Science is the Religion of our Time: Einstein in Japan",
+   "site": "University of Florida Libraries",
+   "url": "https://exhibits.uflib.ufl.edu/Einstein/index.html",
+   "primary": true
+  }
  ]
 };

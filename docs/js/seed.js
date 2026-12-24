@@ -2950,6 +2950,13 @@
       credit: '作者 Published by 三英舎 (San\'ei-sha)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Gemmei.jpg',
       summary: '日本の第43代天皇。711年に太安万侶へ『古事記』の編纂を命じ、712年に献上を受けた。'
+    },
+    gTaishoEmperor: {
+      title: '大正天皇', type: '人物', year: '1879', creator: '天皇（1879–1926）',
+      slug: 'taisho-emperor', order: 426, image: 'img/works/taisho-emperor.jpg',
+      credit: '作者 Ministry of the Imperial Household／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Taish%C5%8D.jpg',
+      summary: '日本の第123代天皇。1912年に即位し、1926年に崩御した。'
     }
   };
 
@@ -17244,6 +17251,34 @@
           '<p><strong>2002年の『マイノリティ・リポート』と2005年の『宇宙戦争』は、スピルバーグが9・11後の世界をSF映画の形で見つめた二作である。</strong></p>' +
           '<p>『マイノリティ・リポート』では、未来の犯罪を予知する制度を通して、監視や自由の問題が描かれる。制作デザイナーのアレックス・マクダウェルは、脚本より先に未来世界を設計し、スピルバーグや未来学者、MITメディアラボなどと議論を重ねたと記している。</p>' +
           '<p>一方『宇宙戦争』は、H・G・ウェルズの小説を現代に置き換え、異星からの攻撃に遭う一家を通して危機を描く。制作会社アンブリンは、この二作を「9・11後の世界」をジャンル映画で考えるスピルバーグの作品として並べている。予測で危機を防ごうとする未来と、突如として危機に襲われる現在。その違いを挟んで、二作は同じ時代への問いを共有する。</p>'
+      }
+    },
+
+    {
+      id: 'seed-albert-einstein--taisho-emperor',
+      createdAt: '2026-12-24T03:40:59.709Z',
+      updatedAt: '2026-12-24T03:40:59.709Z',
+      a: W.gAlbertEinstein,
+      b: W.gTaishoEmperor,
+      context: {
+        routeName: '皇室謁見',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1922年の訪日謁見',
+        score: [4, 3, 3, 2],
+        headline: '相対性理論の人、\n天皇に謁見する。',
+        slug: 'albert-einstein--taisho-emperor',
+        relation: 'アルベルト・アインシュタイン ── 1922年の訪日謁見 ── 大正天皇',
+        leftStation: 'アインシュタイン',
+        rightStation: '大正天皇',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1922年の日本滞在中、アインシュタインは大正天皇に謁見した。世界的な物理学者と第123代天皇は、訪日中の一度の面会でつながる。</strong></p>' +
+          '<p>アインシュタイン夫妻は改造社社長・山本実彦に招かれ、1922年11月に来日した。講演旅行を組んだ山本は、天皇・皇后との面会も手配していたと、フロリダ大学図書館の展示資料は説明している。</p>' +
+          '<p>訪日は43日間に及び、東京をはじめ各地で講演が行われた。訪問の話題が科学者の講壇にとどまらず宮廷にも届いたことは、当時のアインシュタインの国際的な名声と、歓迎の広がりを示す接点である。</p>'
       }
     }
   ];
