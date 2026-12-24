@@ -12584,5 +12584,19 @@ window.BC_SOURCES = {
    "url": "https://www.chikumashobo.co.jp/product/9784480434586/",
    "primary": true
   }
+ ],
+ "macbeth-shakespeare--william-shakespeare": [
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "An Introduction to This Text: Macbeth",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/an-introduction-to-this-text/",
+   "primary": true
+  }
  ]
 };
