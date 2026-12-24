@@ -13094,5 +13094,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B7%9D%E8%8B%B1%E5%A4%AB",
    "primary": false
   }
+ ],
+ "breaking-bad--hideo-kojima": [
+  {
+   "title": "Hideo Kojima Discusses His Career, MGS V's Story, And More",
+   "site": "Game Informer",
+   "url": "https://gameinformer.com/b/features/archive/2015/07/09/hideo-kojima-the-full-interview",
+   "primary": true
+  },
+  {
+   "title": "スネークの復讐は，プレイヤー自身の復讐。「METAL GEAR SOLID V: GROUND ZEROES」小島秀夫監督への単独インタビューを掲載",
+   "site": "4Gamer.net",
+   "url": "https://www.4gamer.net/games/239/G023930/20140313105/",
+   "primary": true
+  },
+  {
+   "title": "ブレイキング・バッド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%90%E3%83%83%E3%83%89",
+   "primary": false
+  }
  ]
 };

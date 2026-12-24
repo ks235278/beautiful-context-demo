@@ -3056,6 +3056,13 @@
       credit: '糸川英夫の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hideo_Itokawa_circa_1961.jpg',
       summary: '航空工学からロケット開発へと研究を広げ、日本のロケット研究を切り開いた工学者。ペンシルロケットの試射から始まる宇宙開発を率いた。'
+    },
+    gHideoKojima: {
+      title: '小島秀夫', type: '人物', year: '1963', creator: 'ゲームデザイナー（1963–）',
+      slug: 'hideo-kojima', order: 442, image: 'img/works/hideo-kojima.jpg',
+      credit: '作者 Kolby Ari／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hideo_Kojima_2025_SXSW.jpg',
+      summary: '日本のビデオゲームデザイナー。『メタルギア』シリーズなどを手がけた。'
     }
   };
 
@@ -17910,6 +17917,34 @@
           '<p><strong>1965年、『週刊現代』は山岡荘八と糸川英夫を、佐藤首相の「側近クラス」と並べて紹介した。</strong></p>' +
           '<p>二人は作家と航空宇宙工学者。接点を伝えるのは、首相に知恵や資金を貸す人々を取り上げた雑誌記事である。山岡は歴史小説『徳川家康』で知られ、糸川はペンシルロケットから日本のロケット研究を始めた人物だった。</p>' +
           '<p>小説家とロケット博士が、同じ首相の周辺にいる文化人として見られていた。記事は二人の具体的な助言内容までは示さない。それでも、政治のそばにいた知識人の顔ぶれが、文学と最先端の科学を横断していたことは見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-breaking-bad--hideo-kojima',
+      createdAt: '2026-12-24T12:56:41.449Z',
+      updatedAt: '2026-12-24T12:56:41.449Z',
+      a: W.bb,
+      b: W.gHideoKojima,
+      context: {
+        routeName: '創作の嫉妬',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'Game Informerのインタビュー',
+        score: [4, 4, 5, 3],
+        headline: 'あのドラマに、\n小島秀夫は嫉妬した。',
+        slug: 'breaking-bad--hideo-kojima',
+        relation: 'ドラマ『ブレイキング・バッド』 ── Game Informerのインタビュー ── 小島秀夫',
+        leftStation: 'ブレイキング・バッド',
+        rightStation: '小島秀夫',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>小島秀夫は『ブレイキング・バッド』を見て、「自分がこの物語を思いつかなかった」ことに悔しさを覚えたと語っている。</strong></p>' +
+          '<p>2014年のGame Informerのインタビューで、小島はシーズン2まで見終えたところだと話した。ドラマが扱う題材と、それを画面に表現する方法に惹かれ、自分が似た内容のゲームを企画しても社内の承認は難しいだろうと考えたという。</p>' +
+          '<p>彼がうらやんだのは、物語の着想だけではない。挑戦的な企画を形にし、商業的な成功にもつなげた制作のあり方だった。多くの映画や小説から着想を得てきたゲームデザイナーにとって、このドラマは鑑賞する作品であると同時に、ゲームでどこまで語れるかを考える鏡でもあった。</p>'
       }
     }
   ];
