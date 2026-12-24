@@ -13212,5 +13212,31 @@ window.BC_SOURCES = {
    "url": "https://editorial.rottentomatoes.com/article/quentin-tarantino-talks-inglourious-basterds-rt-interview",
    "primary": true
   }
+ ],
+ "inukai-tsuyoshi--kurimoto-joun": [
+  {
+   "title": "明治初期に創刊された新聞に関わった人々",
+   "site": "国立国会図書館・近代日本人の肖像",
+   "url": "https://www.ndl.go.jp/portrait/pickup/030",
+   "primary": true
+  },
+  {
+   "title": "犬養毅",
+   "site": "国立国会図書館・近代日本人の肖像",
+   "url": "https://www.ndl.go.jp/portrait/datas/17/index.html",
+   "primary": true
+  },
+  {
+   "title": "栗本鋤雲",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9C%AC%E9%8B%A4%E9%9B%B2",
+   "primary": false
+  },
+  {
+   "title": "栗本鋤雲〜函館ゆかりの人物伝",
+   "site": "函館市文化・スポーツ振興財団",
+   "url": "https://zaidan-hakodate.com/jimbutsu/02_ka/02-kurimoto.html",
+   "primary": true
+  }
  ]
 };

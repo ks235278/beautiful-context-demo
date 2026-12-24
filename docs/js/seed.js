@@ -3091,6 +3091,13 @@
       credit: '作者 Obbino／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sergio_Leone,_crop.jpg',
       summary: 'イタリアの映画監督。『荒野の用心棒』などのマカロニ・ウェスタンで知られる。'
+    },
+    gKurimotoJoun: {
+      title: '栗本鋤雲', type: '人物', year: '1822', creator: '幕臣・思想家・ジャーナリスト（1822–1897）',
+      slug: 'kurimoto-joun', order: 447, image: 'img/works/kurimoto-joun.jpg',
+      credit: '栗本鋤雲の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kurimoto_Joun.jpg',
+      summary: '幕末に箱館医学所や薬園の設立に関わり、明治以後は新聞の主筆として活動した人物。'
     }
   };
 
@@ -18085,6 +18092,34 @@
           '<p><strong>タランティーノは、セルジオ・レオーネを「自分に大きな影響を与えた監督」と語り、レオーネが築いたスタイルを別のジャンルに応用していると説明した。</strong></p>' +
           '<p>カンヌ国際映画祭のマスタークラスでは、若い頃に自身の美学を形づくった監督の一人としてレオーネを挙げた。さらに『ウエスタン』を見返したとき、レオーネがチャールズ・ブロンソンを画面に出し入れする演出を読み取れるようになり、自分のショットを構成する手がかりになったと振り返っている。</p>' +
           '<p>受け継いだのは西部劇の物語そのものではなく、画面の使い方や演出の感覚である。タランティーノはレオーネのスタイルを別ジャンルに移せば異なる映画になると述べた。レオーネの映画美学は、後の監督にとってジャンルを越えて学び直せる方法として残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-inukai-tsuyoshi--kurimoto-joun',
+      createdAt: '2026-12-24T15:00:19.869Z',
+      updatedAt: '2026-12-24T15:00:19.869Z',
+      a: W.gInukaiTsuyoshi,
+      b: W.gKurimotoJoun,
+      context: {
+        routeName: '報知新聞の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '郵便報知新聞',
+        score: [3, 3, 4, 2],
+        headline: '幕臣の主筆が\n若き犬養を迎えた',
+        slug: 'inukai-tsuyoshi--kurimoto-joun',
+        relation: '犬養毅 ── 郵便報知新聞 ── 栗本鋤雲',
+        leftStation: '犬養毅',
+        rightStation: '栗本鋤雲',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>栗本鋤雲が主筆を務めた郵便報知新聞で、犬養毅は記者として働いた。二人は幕末の幕臣と若い新聞記者という立場で、同じ新聞の現場につながる。</strong></p>' +
+          '<p>栗本は1822年生まれの幕臣で、箱館では医学所や薬園の設立に関わった。明治に入るとジャーナリストに転じ、1873年に郵便報知新聞の主筆となった。</p>' +
+          '<p>国立国会図書館は、栗本が編集を務めた同紙の執筆陣に犬養の名を挙げている。犬養自身も同紙の記者として西南戦争に従軍した。紙面を束ねる主筆と、現場に出る記者。科学・医学に関わった経験を持つ栗本が率いた新聞が、のちの政治家・犬養の出発点の一つとなった。</p>'
       }
     }
   ];
