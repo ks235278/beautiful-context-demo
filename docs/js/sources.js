@@ -13534,5 +13534,19 @@ window.BC_SOURCES = {
    "url": "https://www.isejingu.or.jp/about/naiku/",
    "primary": true
   }
+ ],
+ "kafka-the-trial--franz-kafka": [
+  {
+   "title": "Franz Kafka. The entire Trial",
+   "site": "Berliner Festspiele / Martin-Gropius-Bau",
+   "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2017/ausstellungen/franz-kafka-der-ganze-prozess",
+   "primary": true
+  },
+  {
+   "title": "Franz Kafka: Der Prozeß",
+   "site": "Suhrkamp Verlag",
+   "url": "https://media.suhrkamp.de/mediadelivery/asset/11bb09a9c1874bdebb62e64d15563ede/der-prozess_9783518456699_leseprobe.pdf?contentdisposition=inline#page=5",
+   "primary": true
+  }
  ]
 };
