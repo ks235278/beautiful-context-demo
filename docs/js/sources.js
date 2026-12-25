@@ -14012,5 +14012,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3",
    "primary": false
   }
+ ],
+ "kazuo-koike--frank-miller": [
+  {
+   "title": "小池一夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B1%A0%E4%B8%80%E5%A4%AB",
+   "primary": false
+  },
+  {
+   "title": "フランク・ミラー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%BB%E3%83%9F%E3%83%A9%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Dark Horse Manga Reader’s Guide 2013: Lone Wolf and Cub",
+   "site": "Dark Horse Comics",
+   "url": "https://images.darkhorse.com/common/salestools/catalogs/DHManga_Readers_Guide_2013.pdf",
+   "primary": true
+  },
+  {
+   "title": "Writer & Artist: Kazuo Koike & Goseki Kojima",
+   "site": "Comics Interview（転載PDF）",
+   "url": "https://www.benzilla.com/uploads/2024/04/Miller-LW-and-Cub_sm.pdf",
+   "primary": false
+  }
  ]
 };

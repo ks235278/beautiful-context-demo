@@ -3281,6 +3281,13 @@
       credit: '作者 Moritz Daniel Oppenheim／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Heinrich_Heine-Oppenheim.jpg',
       summary: 'ドイツの詩人・作家。詩集『歌の本』で知られ、その詩はメンデルスゾーンら多くの作曲家に歌として作曲された。'
+    },
+    gFrankMiller: {
+      title: 'フランク・ミラー', type: '人物', year: '1957', creator: '漫画家（1957–）',
+      slug: 'frank-miller', order: 475, image: 'img/works/frank-miller.jpg',
+      credit: '作者 FrankMillerSanDiego.jpg : pinguino k from North Hollywood, U／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:FrankMillerSanDiego_crop.jpg',
+      summary: 'アメリカのコミックライター、アーティスト。『シン・シティ』や『バットマン：ダークナイト・リターンズ』などで知られる。'
     }
   };
 
@@ -19311,6 +19318,34 @@
           '<p><strong>ハイネの詩「歌の翼に」に、メンデルスゾーンは歌曲の旋律を与えた。詩の言葉が、ピアノに支えられた歌声となって広がる。</strong></p>' +
           '<p>詩はハイネの詩集『歌の本』に収められ、メンデルスゾーンの歌曲は1837年に出版された。ベルリン州立図書館が所蔵する自筆譜には、1835年4月22日の日付があり、歌声の旋律を練り直した跡も残る。</p>' +
           '<p>図書館の解説によれば、初めの旋律は大きく起伏していたが、メンデルスゾーンの修正で揺れるような流れが生まれた。詩に描かれる翼の羽ばたきを思わせる音の運びである。ハイネの言葉は、紙の上の詩にとどまらず、息をする歌になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kazuo-koike--frank-miller',
+      createdAt: '2026-12-25T08:40:30.311Z',
+      updatedAt: '2026-12-25T08:40:30.311Z',
+      a: W.gKazuoKoike,
+      b: W.gFrankMiller,
+      context: {
+        routeName: '海を渡る表紙',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『子連れ狼』米国版',
+        score: [4, 4, 4, 5],
+        headline: '江戸の父子を、\n米国の表紙に。',
+        slug: 'kazuo-koike--frank-miller',
+        relation: '小池一夫 ── 『子連れ狼』米国版 ── フランク・ミラー',
+        leftStation: '小池一夫',
+        rightStation: 'フランク・ミラー',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1970年に日本で始まった小池一夫の『子連れ狼』は、米国版でフランク・ミラーの表紙を得た。</strong></p>' +
+          '<p>舞台は江戸、読者は海の向こうへ。ダークホース・コミックスは2013年の販売案内で、ミラーが英語版の表紙を描き、小池の希望でその原画が日本版にも使われたと記している。翻訳は物語の言葉を渡す。表紙は、渡った先から作者のもとへも戻る。</p>' +
+          '<p>ミラーは作品の愛読者として、小池と作画の小島剛夕にインタビューの質問を送った。1987年の米国コミック誌掲載インタビューで、彼は『子連れ狼』を「masterful work」と呼び、米国の漫画家にとって日本の仕事や出版慣行が刺激になると書いている。読者であること、質問者であること、そして表紙を描くこと。太平洋を渡る関係は、読むところから本の顔を描くところまで続いた。</p>'
       }
     }
   ];
