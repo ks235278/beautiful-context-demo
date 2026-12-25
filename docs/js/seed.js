@@ -3358,6 +3358,13 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Heian-jingu,_keidai-1.jpg',
       summary: '京都市左京区にある神社。1895年、平安遷都1100年を記念して創建された。'
+    },
+    gOtaHikari: {
+      title: '太田光', type: '人物', year: '1965', creator: 'お笑いタレント・司会者・文筆家（1965–）',
+      slug: 'ota-hikari', order: 486, image: 'img/works/ota-hikari.jpg',
+      credit: '作者 環境省COOL CHOICE／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:COOL_CHOICE_LEADERS_AWARD%E8%A1%A8%E5%BD%B0%E5%BC%8F17%E5%A4%AA%E7%94%B0.png',
+      summary: '爆笑問題のメンバー。小説やエッセイも執筆し、テレビ・ラジオで活動する。'
     }
   };
 
@@ -19837,6 +19844,34 @@
           '<p><strong>平安神宮の大極殿は、古代の平安宮大極殿院を模して建てられた。名前だけでなく、朝廷の正殿を明治の京都に建築としてよみがえらせたつながりだ。</strong></p>' +
           '<p>平安神宮は1895年、平安遷都1100年を記念する事業の一環として造営された。社殿群は平安宮の朝堂院を実物の五分の八の規模で模し、中央の大極殿は現在、神社の拝殿として使われている。</p>' +
           '<p>大極殿の前庭には龍尾壇が東西に延びる。古代の宮殿建築を伝える配置や意匠を、祭祀の場として今も境内で見ることができる。平安神宮は、失われた都の中心を記念するだけでなく、その空間を縮尺つきで組み直した場所なのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kurt-vonnegut--ota-hikari',
+      createdAt: '2026-12-25T17:33:12.811Z',
+      updatedAt: '2026-12-25T17:33:12.811Z',
+      a: W.gKurtVonnegut,
+      b: W.gOtaHikari,
+      context: {
+        routeName: '小説の影響線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『笑って人類！』',
+        score: [3, 4, 5, 5],
+        headline: '時事を笑いに変える\nヴォネガットの影響',
+        slug: 'kurt-vonnegut--ota-hikari',
+        relation: 'カート・ヴォネガット ── 『笑って人類！』 ── 太田光',
+        leftStation: 'ヴォネガット',
+        rightStation: '太田光',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>12月26日、太田光は新作小説『笑って人類！』について、カート・ヴォネガットから大きな影響を受けたと語った。</strong></p>' +
+          '<p>2023年3月刊のこの小説は、極東の小国の首相が世界平和に向けて動く物語である。太田は、ヴォネガットの小説がSFに社会や政治を織り込み、茶化していく世界観を持つと説明し、自作にもその影響があると述べた。</p>' +
+          '<p>さらに太田は、漫才やコント、小説を通じて、現実に起きていることをナンセンスに変える発想を語っている。ヴォネガットの作品を読む読者にとって、『笑って人類！』は、その影響が現在の日本の時事感覚とどう交わるかをたどる入口になる。</p>'
       }
     }
   ];

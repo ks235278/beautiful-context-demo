@@ -14356,5 +14356,31 @@ window.BC_SOURCES = {
    "url": "https://www.heianjingu.com/party/program/index.html",
    "primary": true
   }
+ ],
+ "kurt-vonnegut--ota-hikari": [
+  {
+   "title": "太田光、爆笑問題“結成35周年”も最前線に立ち続ける矜持「大御所とは思っていない」",
+   "site": "WEBザテレビジョン",
+   "url": "https://thetv.jp/news/detail/1125713/",
+   "primary": true
+  },
+  {
+   "title": "爆笑問題",
+   "site": "TITAN公式サイト",
+   "url": "https://www.titan-net.co.jp/category/info/bakusyomondai-info/",
+   "primary": true
+  },
+  {
+   "title": "Biography - Kurt Vonnegut Museum and Library",
+   "site": "Kurt Vonnegut Museum and Library",
+   "url": "https://www.vonnegutlibrary.org/biography/",
+   "primary": true
+  },
+  {
+   "title": "カート・ヴォネガット",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%8D%E3%82%AC%E3%83%83%E3%83%88",
+   "primary": false
+  }
  ]
 };
