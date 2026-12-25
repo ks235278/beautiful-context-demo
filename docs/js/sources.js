@@ -14336,5 +14336,25 @@ window.BC_SOURCES = {
    "url": "https://www.pref.kagoshima.jp/af23/documents/71317_20190322183444-1.pdf#page=28",
    "primary": true
   }
+ ],
+ "daigokuden--heian-jingu": [
+  {
+   "title": "大極殿",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A5%B5%E6%AE%BF",
+   "primary": false
+  },
+  {
+   "title": "平安神宮（大極殿ほか）",
+   "site": "京都府教育委員会 文化財保護課",
+   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=4452",
+   "primary": true
+  },
+  {
+   "title": "観光案内｜平安神宮会館",
+   "site": "平安神宮会館",
+   "url": "https://www.heianjingu.com/party/program/index.html",
+   "primary": true
+  }
  ]
 };

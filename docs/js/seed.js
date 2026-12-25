@@ -3351,6 +3351,13 @@
       credit: '作者 Acme Newspictures／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Howard_Hughes_1938.jpg',
       summary: 'アメリカの実業家、映画製作者、飛行家。航空機の開発や航空会社の経営にも関わった。'
+    },
+    gHeianJingu: {
+      title: '平安神宮', type: '場所', year: '1895', creator: '平安神宮',
+      slug: 'heian-jingu', order: 485, image: 'img/works/heian-jingu.jpg',
+      credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Heian-jingu,_keidai-1.jpg',
+      summary: '京都市左京区にある神社。1895年、平安遷都1100年を記念して創建された。'
     }
   };
 
@@ -19802,6 +19809,34 @@
           '<p><strong>1854年、島津斉彬は西郷隆盛を江戸行きに従わせ、側近として登用した。藩主と下級武士のこの関わりが、二人を結ぶ確かな線である。</strong></p>' +
           '<p>西郷は薩摩藩の役人として藩政に関する意見書を提出し、それが認められて斉彬の江戸行きに同行した。国立国会図書館の歴史事典は、1854年に西郷が斉彬の側近として活動したと記す。</p>' +
           '<p>鹿児島県の歴史資料も、斉彬が御小姓組の西郷を抜擢し、薫陶して藩外にも通用する人材に育てたと説明する。月照を介する縁とは別に、斉彬自身が西郷を登用し、育てたという直接の関係がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-daigokuden--heian-jingu',
+      createdAt: '2026-12-25T16:42:38.564Z',
+      updatedAt: '2026-12-25T16:42:38.564Z',
+      a: W.gDaigokuden,
+      b: W.gHeianJingu,
+      context: {
+        routeName: '古代建築の再現',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '平安宮大極殿院の復元',
+        score: [4, 3, 4, 5],
+        headline: '古代の大極殿を、\n明治の神社が復元。',
+        slug: 'daigokuden--heian-jingu',
+        relation: '大極殿 ── 平安宮大極殿院の復元 ── 平安神宮',
+        leftStation: '大極殿',
+        rightStation: '平安神宮',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>平安神宮の大極殿は、古代の平安宮大極殿院を模して建てられた。名前だけでなく、朝廷の正殿を明治の京都に建築としてよみがえらせたつながりだ。</strong></p>' +
+          '<p>平安神宮は1895年、平安遷都1100年を記念する事業の一環として造営された。社殿群は平安宮の朝堂院を実物の五分の八の規模で模し、中央の大極殿は現在、神社の拝殿として使われている。</p>' +
+          '<p>大極殿の前庭には龍尾壇が東西に延びる。古代の宮殿建築を伝える配置や意匠を、祭祀の場として今も境内で見ることができる。平安神宮は、失われた都の中心を記念するだけでなく、その空間を縮尺つきで組み直した場所なのである。</p>'
       }
     }
   ];
