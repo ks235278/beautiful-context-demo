@@ -3330,6 +3330,13 @@
       credit: '作者 Raph_PH／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Paul_Thomas_Anderson_in_2025.jpg',
       summary: 'アメリカの映画監督・脚本家。『ブギーナイツ』『マグノリア』『ゼア・ウィル・ビー・ブラッド』などを手がけた。'
+    },
+    gKeanuReeves: {
+      title: 'キアヌ・リーブス', type: '人物', year: '1964', creator: '俳優（1964–）',
+      slug: 'keanu-reeves', order: 482, image: 'img/works/keanu-reeves.jpg',
+      credit: '作者 Gabriel Hutchinson／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg',
+      summary: 'レバノン生まれ、カナダで育った俳優。『マトリックス』『ジョン・ウィック』などの主演で知られる。'
     }
   };
 
@@ -19641,6 +19648,34 @@
           '<p><strong>『マグノリア』の来日記者会見で、ポール・トーマス・アンダーソンは、十代の音楽の影響を尋ねられ、ダニー・エルフマンのポップ音楽と映画音楽が大好きだと語った。</strong></p>' +
           '<p>会見記録によれば、彼はエイミー・マンのデモを聴いたことから『マグノリア』の考えがまとまり、曲や歌が作品の大きな位置を占めたと説明している。そこへ、十代に聴いた音楽の話としてエルフマンの名が現れる。映画の内側を形づくった歌と、監督自身が聴き込んだ映画音楽が、ひとつの会見の場で交差した。</p>' +
           '<p>画面の外では、監督はエルフマンの音を聴くファンだった。画面の中では、複数の人物の人生が絡み合う『マグノリア』に、エイミー・マンの歌が深く入り込む。ひとりの監督の耳をたどると、映画の物語と、映画音楽への憧れが同じ場所に響いている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shinichi-chiba--keanu-reeves',
+      createdAt: '2026-12-25T13:22:04.559Z',
+      updatedAt: '2026-12-25T13:22:04.559Z',
+      a: W.gShinichiChiba,
+      b: W.gKeanuReeves,
+      context: {
+        routeName: '海を越えた憧れ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2015年の日本のテレビ番組',
+        score: [4, 5, 4, 4],
+        headline: '画面の向こうの師に、\n日本で会った。',
+        slug: 'shinichi-chiba--keanu-reeves',
+        relation: '千葉真一 ── 2015年の日本のテレビ番組 ── キアヌ・リーブス',
+        leftStation: '千葉真一',
+        rightStation: 'キアヌ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>2015年10月、東京のテレビ番組で、キアヌ・リーブスは千葉真一への敬意を語り、その場で本人と初対面した。</strong></p>' +
+          '<p>リーブスは映画『ジョン・ウィック』の日本公開に合わせて番組に出演し、千葉の演技にある情熱や才能を称賛した。話の最中に千葉が登場すると、二人は挨拶を交わし、蹴りの動きを見せ合った。</p>' +
+          '<p>千葉のアクション映画は海の向こうでも見られ、リーブスにとってはスクリーン越しの手本だった。2015年の対面は、作品から受け取った敬意が、東京のスタジオで本人へ届いた場面として記録されている。</p>'
       }
     }
   ];

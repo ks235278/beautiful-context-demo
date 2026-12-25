@@ -14224,5 +14224,25 @@ window.BC_SOURCES = {
    "url": "https://www.dannyelfman.com/about",
    "primary": true
   }
+ ],
+ "shinichi-chiba--keanu-reeves": [
+  {
+   "title": "When Keanu met Sonny Chiba: Veteran action actor surprises John Wick star on Japanese TV",
+   "site": "SoraNews24",
+   "url": "https://soranews24.com/2015/10/08/when-keanu-met-sonny-chiba-veteran-action-actor-surprises-john-wick-star-on-japanese-tv/",
+   "primary": false
+  },
+  {
+   "title": "Sonny Chiba: 1939-2021",
+   "site": "RogerEbert.com",
+   "url": "https://www.rogerebert.com/tributes/sonny-chiba-tribute",
+   "primary": false
+  },
+  {
+   "title": "Sonny Chiba, martial-arts film star known for 'Kill Bill,' dies at 82 from COVID-19",
+   "site": "ABC7 Los Angeles / AP",
+   "url": "https://abc7.com/amp/post/sonny-chiba-shinichi-kill-bill-martial-arts/10962664/",
+   "primary": false
+  }
  ]
 };
