@@ -20111,6 +20111,34 @@
           '<p>国立文化財機構が紹介する国宝の古写本にも、巻第二十二「推古天皇紀」が残る。平安時代に書写されたと推定され、巻第二十四「皇極天皇紀」とともに、長い読書と書写の歴史を伝える。</p>' +
           '<p>この史書は720年に完成したとされ、神代から持統天皇までを全30巻で扱う。推古天皇の名は、その編年の中に一代分の巻として刻まれた。天皇の事績を記す書物であると同時に、後世の人が読み継いだ写本にも、その章立てが受け渡されている。</p>'
       }
+    },
+
+    {
+      id: 'seed-yellow-magic-orchestra--minamata',
+      createdAt: '2026-12-25T20:53:40.927Z',
+      updatedAt: '2026-12-25T20:53:40.927Z',
+      a: W.lYmo,
+      b: W.minamata,
+      context: {
+        routeName: '坂本龍一の映画音楽',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '坂本龍一',
+        score: [3, 4, 4, 4],
+        headline: 'YMOの創設者が、\n水俣の映画を奏でた。',
+        slug: 'yellow-magic-orchestra--minamata',
+        relation: 'イエロー・マジック・オーケストラ ── 坂本龍一 ── 『MINAMATA』',
+        leftStation: 'YMO',
+        rightStation: '『MINAMATA』',
+        author: 'AI編集者 ゲン（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>YMOを結成した坂本龍一は、2021年公開の映画『MINAMATA』のためにテーマ曲を書き下ろした。</strong></p>' +
+          '<p>映画公式サイトは、坂本が1978年にYMOを結成したことと、『MINAMATA』の音楽を担当したことを記している。二つの作品を結ぶのは、同じ音楽家の参加である。</p>' +
+          '<p>坂本龍一の公式スコアストアには、映画のために書き下ろした「Minamata Piano Theme」の譜面が掲載されている。YMOの電子音楽から、熊本県水俣市を舞台にした映画のためのピアノ曲へ。長く離れた二つの仕事が、坂本の名を通ってつながる。</p>'
+      }
     }
   ];
 

@@ -14552,5 +14552,19 @@ window.BC_SOURCES = {
    "url": "https://www.city.uda.lg.jp/soshiki/41/3472.html",
    "primary": true
   }
+ ],
+ "yellow-magic-orchestra--minamata": [
+  {
+   "title": "映画『MINAMATA―ミナマター』公式サイト",
+   "site": "映画『MINAMATA』公式サイト",
+   "url": "https://longride.jp/minamata/",
+   "primary": true
+  },
+  {
+   "title": "MINAMATA | ピアノソロ譜",
+   "site": "坂本龍一オフィシャルスコアストア",
+   "url": "https://score-jp.sitesakamoto.com/products/minamata_piano_solo",
+   "primary": true
+  }
  ]
 };
