@@ -3178,6 +3178,13 @@
       credit: '作者 VinCubed／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kozuo_Koike.jpg',
       summary: '漫画原作や脚本に加え、映画の主題歌の作詞も手がけた。劇画村塾を開き、後進の作家を育てた。'
+    },
+    gIsaacNewton: {
+      title: 'アイザック・ニュートン', type: '人物', year: '1642', creator: '物理学者・数学者（1642–1727）',
+      slug: 'isaac-newton', order: 460, image: 'img/works/isaac-newton.jpg',
+      credit: '作者 Godfrey Kneller／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg',
+      summary: '万有引力の法則や光学、数学の研究で知られるイングランドの自然哲学者・物理学者。『自然哲学の数学的諸原理』を著した。'
     }
   };
 
@@ -18676,6 +18683,34 @@
           '<p><strong>原哲夫は小池一夫の劇画村塾に通い、小池は漫画原作だけでなく映画の主題歌も作詞した。二人を結ぶ師塾の向こうには、物語を絵と音へ渡す仕事がある。</strong></p>' +
           '<p>原の劇画調の画風には、小池が原作を担った『I・餓男』が影響したと本人が語っている。中学時代にその漫画を読み、池上遼一の絵や構図を模写し、やがて小池の塾へ通ったという。</p>' +
           '<p>小池は1971年、『子連れ狼』の映画化に際して脚本と主題歌の作詞を行った。人物の生きざまをコマに刻む原と、物語を映画の歌へ運んだ小池。劇画村塾は、原の線が生まれる場所であると同時に、漫画の物語が音にもひらくことを思わせる接点だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-voltaire--isaac-newton',
+      createdAt: '2026-12-25T00:14:23.976Z',
+      updatedAt: '2026-12-25T00:14:23.976Z',
+      a: W.gVoltaire,
+      b: W.gIsaacNewton,
+      context: {
+        routeName: '思想の伝達',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ニュートン自然哲学',
+        score: [4, 3, 5, 4],
+        headline: '宇宙の法則を、\nフランス語圏へ運ぶ。',
+        slug: 'voltaire--isaac-newton',
+        relation: 'ヴォルテール ── ニュートン自然哲学 ── アイザック・ニュートン',
+        leftStation: 'ヴォルテール',
+        rightStation: 'ニュートン',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>ヴォルテールは、ニュートンの自然哲学をフランス語圏に紹介し、広める役を担った。二人を結んだのは、ロンドン滞在中に知った科学の考え方である。</strong></p>' +
+          '<p>ヴォルテールは1726年からイギリスに滞在し、ニュートンが1727年に没した時もロンドンにいた。本人と会った記録は確認できないが、ニュートンの業績に強い関心を寄せ、後に『哲学書簡』の複数の書簡で万有引力や光学などを紹介した。</p>' +
+          '<p>さらに1738年には『ニュートン哲学要綱』を刊行し、複雑な自然哲学を読み手に伝わる形に整えた。宇宙の運動を数学と観察で説明するニュートンの仕事を、ヴォルテールはフランスの読者へ渡す案内役となったのである。</p>'
       }
     }
   ];

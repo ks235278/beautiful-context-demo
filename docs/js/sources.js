@@ -13608,5 +13608,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B1%A0%E4%B8%80%E5%A4%AB",
    "primary": false
   }
+ ],
+ "voltaire--isaac-newton": [
+  {
+   "title": "ヴォルテール",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%BC%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "Lettres Newtonianism",
+   "site": "Voltaire Foundation（オックスフォード大学）",
+   "url": "https://voltaire.ox.ac.uk/lettres-newtonianism/",
+   "primary": true
+  },
+  {
+   "title": "Sir Isaac Newton",
+   "site": "Westminster Abbey",
+   "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+   "primary": true
+  },
+  {
+   "title": "Voltaire",
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/voltaire/",
+   "primary": false
+  }
  ]
 };
