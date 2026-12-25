@@ -14112,5 +14112,19 @@ window.BC_SOURCES = {
    "url": "https://ci.nii.ac.jp/ncid/BN05148070",
    "primary": false
   }
+ ],
+ "a-midsummer-nights-dream--macbeth-shakespeare": [
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+   "primary": true
+  }
  ]
 };
