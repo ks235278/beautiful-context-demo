@@ -3400,6 +3400,13 @@
       credit: '作者 Kamemaru2000／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jigenji_temple_sugamo.JPG',
       summary: '東京都豊島区巣鴨にある日蓮宗の寺院。芥川龍之介らの墓所がある。'
+    },
+    gNihonShoki: {
+      title: '『日本書紀』', type: '書籍', year: '0720', creator: '舎人親王ら',
+      slug: 'nihon-shoki', order: 492, image: 'img/works/nihon-shoki.jpg',
+      credit: '『日本書紀』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nihonshoki_tanaka_version.jpg',
+      summary: '神代から持統天皇までの歴史を記した、全30巻の勅撰国史。720年に完成したとされる。'
     }
   };
 
@@ -20075,6 +20082,34 @@
           '<p><strong>芥川龍之介の墓所は、東京都豊島区巣鴨の慈眼寺にある。</strong></p>' +
           '<p>寺の名を確かめるなら、豊島区の街歩き記事にも手がかりがある。区の案内人と歩くツアーの記録は、慈眼寺で芥川と谷崎潤一郎の墓を見たと記す。街の寺を訪ねる道が、そのまま文学者の墓所へ続いている。</p>' +
           '<p>芥川は1927年、田端の自宅で没した。田端の記念館を運営する北区文化振興財団は、没後90年の河童忌に、孫の芥川耿子と慈眼寺へ案内する催しを開いた。巣鴨駅から寺へ向かう行程も記され、墓所が命日を機に訪ねられる場所として受け継がれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-suiko-tenno--nihon-shoki',
+      createdAt: '2026-12-25T20:28:38.854Z',
+      updatedAt: '2026-12-25T20:28:38.854Z',
+      a: W.gSuikoTenno,
+      b: W.gNihonShoki,
+      context: {
+        routeName: '巻二十二の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '巻第二十二・推古天皇紀',
+        score: [2, 4, 4, 5],
+        headline: '天皇の治世が、\n一巻の名になった。',
+        slug: 'suiko-tenno--nihon-shoki',
+        relation: '推古天皇 ── 巻第二十二・推古天皇紀 ── 『日本書紀』',
+        leftStation: '推古天皇',
+        rightStation: '日本書紀',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>『日本書紀』は全30巻のうち巻第二十二を「推古天皇紀」とし、推古天皇の治世を年月順に記録している。</strong></p>' +
+          '<p>国立文化財機構が紹介する国宝の古写本にも、巻第二十二「推古天皇紀」が残る。平安時代に書写されたと推定され、巻第二十四「皇極天皇紀」とともに、長い読書と書写の歴史を伝える。</p>' +
+          '<p>この史書は720年に完成したとされ、神代から持統天皇までを全30巻で扱う。推古天皇の名は、その編年の中に一代分の巻として刻まれた。天皇の事績を記す書物であると同時に、後世の人が読み継いだ写本にも、その章立てが受け渡されている。</p>'
       }
     }
   ];

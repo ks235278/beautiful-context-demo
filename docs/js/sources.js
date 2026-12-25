@@ -14532,5 +14532,25 @@ window.BC_SOURCES = {
    "url": "https://kitabunka.or.jp/tabata/news/5634/",
    "primary": true
   }
+ ],
+ "suiko-tenno--nihon-shoki": [
+  {
+   "title": "2.日本書紀",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/02.html",
+   "primary": true
+  },
+  {
+   "title": "日本書紀　巻第二十二　巻第二十四",
+   "site": "e国宝（国立文化財機構）",
+   "url": "https://emuseum.nich.go.jp/detail?content_base_id=101085",
+   "primary": true
+  },
+  {
+   "title": "日本書紀",
+   "site": "宇陀市公式ホームページ",
+   "url": "https://www.city.uda.lg.jp/soshiki/41/3472.html",
+   "primary": true
+  }
  ]
 };
