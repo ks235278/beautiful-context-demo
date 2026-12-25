@@ -13794,5 +13794,25 @@ window.BC_SOURCES = {
    "url": "https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i",
    "primary": true
   }
+ ],
+ "kenzaburo-oe--francis-bacon": [
+  {
+   "title": "日曜美術館 日美５０特別アンコール「私とベイコン 大江健三郎」",
+   "site": "NHKオンデマンド",
+   "url": "https://www.nhk-ondemand.jp/goods/G2026155500SA000/",
+   "primary": true
+  },
+  {
+   "title": "常設展示作品《椅子から立ち上る男》（フランシス・ベーコン）がNHK番組で紹介されました",
+   "site": "公益財団法人池田20世紀美術館",
+   "url": "https://ikeda20.or.jp/archive/4969/",
+   "primary": true
+  },
+  {
+   "title": "フランシス・ベーコン (芸術家)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B3%E3%83%B3_(%E8%8A%B8%E8%A1%93%E5%AE%B6)",
+   "primary": false
+  }
  ]
 };

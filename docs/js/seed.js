@@ -3225,6 +3225,13 @@
       credit: '作者 Carl Pietzner／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Joseph_I_of_Austria.1910_(cropped).jpg',
       summary: 'オーストリア皇帝として1848年に即位し、ハンガリー国王も務めたハプスブルク家の君主。'
+    },
+    gFrancisBacon: {
+      title: 'フランシス・ベーコン', type: '人物', year: '1909', creator: '画家（1909–1992）',
+      slug: 'francis-bacon', order: 467, image: 'img/works/francis-bacon.jpg',
+      credit: '作者 Reginald Gray／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bacon_by_Gray_257.jpg',
+      summary: 'アイルランド生まれの画家。20世紀を代表する画家の一人として知られる。'
     }
   };
 
@@ -18975,6 +18982,34 @@
           '<p><strong>1859年、フランツ・ヨーゼフ1世はフランツ・リストにオーストリアの騎士位を授けた。</strong></p>' +
           '<p>鍵盤の上を駆ける名手に、皇帝から届いたのは勲章だけではない。ドイツ歴史博物館の年譜によれば、リストは自らの申請によってオーストリアの貴族位を得て、「フランツ・リッター・フォン・リスト」と名乗れるようになった。</p>' +
           '<p>ただし、日本語版ウィキペディアは、リスト自身が公の場でその名を使ったことはなかったと記す。皇帝の名が音楽家の肩書に刻まれた一方、本人はその称号を前に出さなかった。華やかな演奏家の姿と、称号を遠ざけた距離が、ひとつの年に並んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kenzaburo-oe--francis-bacon',
+      createdAt: '2026-12-25T04:02:09.253Z',
+      updatedAt: '2026-12-25T04:02:09.253Z',
+      a: W.gKenzaburoOe,
+      b: W.gFrancisBacon,
+      context: {
+        routeName: '海を越えた絵',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1980年「私とベイコン」',
+        score: [4, 4, 4, 2],
+        headline: 'ロンドンから遠く、\n絵は東京に来た。',
+        slug: 'kenzaburo-oe--francis-bacon',
+        relation: '大江健三郎 ── 1980年「私とベイコン」 ── フランシス・ベーコン',
+        leftStation: '大江健三郎',
+        rightStation: 'フランシス・ベーコン',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1980年9月、東京のNHKスタジオで、大江健三郎はフランシス・ベーコンの絵と向き合った。</strong></p>' +
+          '<p>大江は若い頃からベーコンに関心を寄せていたが、当時はまだ絵を見る準備ができていないと感じていたという。その距離を抱えたまま出演した番組が、NHK「日曜美術館」の「私とベイコン」だった。</p>' +
+          '<p>ベーコンはアイルランド生まれで、ロンドンを拠点に活動した画家である。海の向こうの画家をめぐる大江の関心は、1980年の放送で、実物の絵を前にした言葉になった。以来、二人を結ぶ場面は、絵とそれを見る人が同じスタジオにいた記録として残っている。</p>'
       }
     }
   ];
