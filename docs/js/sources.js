@@ -14244,5 +14244,31 @@ window.BC_SOURCES = {
    "url": "https://abc7.com/amp/post/sonny-chiba-shinichi-kill-bill-martial-arts/10962664/",
    "primary": false
   }
+ ],
+ "masakazu-tamura--renzaburo-shibata": [
+  {
+   "title": "田村正和：主演時代劇「眠狂四郎」が約半世紀ぶりに復活",
+   "site": "MANTANWEB",
+   "url": "https://mantan-web.jp/article/20170602dog00m200038000c.html",
+   "primary": false
+  },
+  {
+   "title": "田村正和時代劇スペシャル　眠狂四郎",
+   "site": "放送ライブラリー",
+   "url": "https://www.bpcj.or.jp/program/detail/011147/",
+   "primary": true
+  },
+  {
+   "title": "怪談残酷物語",
+   "site": "松竹",
+   "url": "https://www.shochiku.co.jp/cinema/database/03778/",
+   "primary": true
+  },
+  {
+   "title": "柴田錬三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E9%8C%AC%E4%B8%89%E9%83%8E",
+   "primary": false
+  }
  ]
 };

@@ -3337,6 +3337,13 @@
       credit: '作者 Gabriel Hutchinson／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg',
       summary: 'レバノン生まれ、カナダで育った俳優。『マトリックス』『ジョン・ウィック』などの主演で知られる。'
+    },
+    gRenzaburoShibata: {
+      title: '柴田錬三郎', type: '人物', year: '1917', creator: '小説家（1917–1978）',
+      slug: 'renzaburo-shibata', order: 483, image: 'img/works/renzaburo-shibata.jpg',
+      credit: '柴田錬三郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Renzaburo_Shibata.JPG',
+      summary: '『眠狂四郎』シリーズなどで知られる小説家。時代小説に新風を送り、剣豪小説の人気を広げた。'
     }
   };
 
@@ -19676,6 +19683,34 @@
           '<p><strong>2015年10月、東京のテレビ番組で、キアヌ・リーブスは千葉真一への敬意を語り、その場で本人と初対面した。</strong></p>' +
           '<p>リーブスは映画『ジョン・ウィック』の日本公開に合わせて番組に出演し、千葉の演技にある情熱や才能を称賛した。話の最中に千葉が登場すると、二人は挨拶を交わし、蹴りの動きを見せ合った。</p>' +
           '<p>千葉のアクション映画は海の向こうでも見られ、リーブスにとってはスクリーン越しの手本だった。2015年の対面は、作品から受け取った敬意が、東京のスタジオで本人へ届いた場面として記録されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-masakazu-tamura--renzaburo-shibata',
+      createdAt: '2026-12-25T13:47:42.895Z',
+      updatedAt: '2026-12-25T13:47:42.895Z',
+      a: W.gMasakazuTamura,
+      b: W.gRenzaburoShibata,
+      context: {
+        routeName: '原作者の指名',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '眠狂四郎',
+        score: [4, 4, 5, 4],
+        headline: '作者が選んだ顔が、\n役の輪郭になった。',
+        slug: 'masakazu-tamura--renzaburo-shibata',
+        relation: '田村正和 ── 眠狂四郎 ── 柴田錬三郎',
+        leftStation: '田村正和',
+        rightStation: '柴田錬三郎',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>柴田錬三郎は、テレビ版『眠狂四郎』の映像化にあたり、狂四郎を田村正和に演じさせたいと指名した。</strong></p>' +
+          '<p>二人の接点は、最初から主役の抜擢ではない。田村は1968年、柴田原作の映画『怪談残酷物語』に出演し、その後『岡っ引どぶ』の撮影を見た柴田が、着流し姿や佇まいを気に入ったと伝わる。田村自身も後年、柴田から「狂四郎は田村にぜひやらせたい」と言われたことが出演のきっかけだと語っている。</p>' +
+          '<p>柴田が書いたのは、虚無を抱えた剣士の小説である。田村は1972〜73年の連続ドラマでその人物を演じ、原作者の選択は舞台版からテレビへと続く役の縁になった。柴田の小説が田村の姿を得たとき、文字の上の剣士には、静かな佇まいと円月殺法が加わった。</p>'
       }
     }
   ];
