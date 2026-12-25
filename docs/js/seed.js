@@ -3379,6 +3379,13 @@
       credit: '作者 朝日新聞社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hori_Shigeru.JPG',
       summary: '佐賀県生まれの政治家。自民党幹事長、衆議院議長などを務めた。'
+    },
+    gSeanConnery: {
+      title: 'ショーン・コネリー', type: '人物', year: '1930', creator: '俳優（1930–2020）',
+      slug: 'sean-connery', order: 489, image: 'img/works/sean-connery.jpg',
+      credit: '作者 Stuart Crawford at https://www.flickr.com/photos/potatojunki／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SeanConneryJune08.jpg',
+      summary: 'スコットランド出身の俳優。映画『薔薇の名前』では、修道士ウィリアム役を演じた。'
     }
   };
 
@@ -19942,6 +19949,34 @@
           '<p><strong>1971年10月、東京から北京へ向かう美濃部亮吉に、保利茂は周恩来宛ての書簡を託した。二人の名を結ぶのは、国交正常化前の一通である。</strong></p>' +
           '<p>当時、自民党幹事長だった保利は、書簡で中国を代表する政府を中華人民共和国と認め、両国関係を早く正常化する必要を説いた。さらに、政府間の話し合いに先立ち、自ら党を代表して訪中し、周恩来らと率直に話したいと願い出ている。</p>' +
           '<p>書簡の日付は10月25日。国立国会図書館が所蔵する原資料の目録にも、保利から周恩来宛ての墨書書簡二通として記録されている。海を隔てた二人の間に届いたのは、外交の扉を開こうとする日本側政治家の言葉だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-umberto-eco--sean-connery',
+      createdAt: '2026-12-25T18:48:00.123Z',
+      updatedAt: '2026-12-25T18:48:00.123Z',
+      a: W.gUmbertoEco,
+      b: W.gSeanConnery,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '映画『薔薇の名前』',
+        score: [3, 4, 5, 3],
+        headline: '迷宮の小説が、\nコネリーの映画へ。',
+        slug: 'umberto-eco--sean-connery',
+        relation: 'ウンベルト・エーコ ── 映画『薔薇の名前』 ── ショーン・コネリー',
+        leftStation: 'ウンベルト・エーコ',
+        rightStation: 'ショーン・コネリー',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>ウンベルト・エーコの小説『薔薇の名前』は、1986年、ショーン・コネリー主演で映画化された。</strong></p>' +
+          '<p>小説は1980年刊。14世紀の修道院を舞台に、修道士ウィリアムが連続殺人を調べる物語である。エーコは中世研究の知識を織り込み、神学論争や異端審問を、専門知識のない読者にも届く謎解きへと組み立てた。</p>' +
+          '<p>映画でコネリーが演じたのは、ウィリアム・オブ・バスカヴィル。共演はクリスチャン・スレーター、監督はジャン＝ジャック・アノーである。文字をたどる読者の推理は、俳優の顔と声、修道院の映像を通じた推理へ移された。コネリーはこの役で英国アカデミー賞の主演男優賞を受けている。</p>'
       }
     }
   ];

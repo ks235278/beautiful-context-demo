@@ -14434,5 +14434,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E5%88%A9%E8%8C%82",
    "primary": false
   }
+ ],
+ "umberto-eco--sean-connery": [
+  {
+   "title": "ウンベルト・エーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  },
+  {
+   "title": "The Name of the Rose",
+   "site": "Goldcrest Films",
+   "url": "https://goldcrestfilms.com/sales-distribution/the-name-of-the-rose/",
+   "primary": true
+  },
+  {
+   "title": "The Name of the Rose",
+   "site": "Constantin Film",
+   "url": "https://constantin.film/en/watch/the-name-of-the-rose",
+   "primary": true
+  },
+  {
+   "title": "Sean Connery",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/person/sean-connery/",
+   "primary": false
+  },
+  {
+   "title": "Awards Search",
+   "site": "BAFTA",
+   "url": "https://www.bafta.org/awards/search/?award-year=1988&search=Leading+Actor&type=",
+   "primary": true
+  }
  ]
 };
