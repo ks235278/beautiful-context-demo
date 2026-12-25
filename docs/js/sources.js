@@ -14704,5 +14704,31 @@ window.BC_SOURCES = {
    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/biography/",
    "primary": true
   }
+ ],
+ "albert-einstein--edwin-hubble": [
+  {
+   "title": "Universe is Expanding",
+   "site": "NASA Imagine the Universe!",
+   "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/1929/expanding.html",
+   "primary": true
+  },
+  {
+   "title": "Biography of Edwin Powell Hubble (1889 - 1953)",
+   "site": "NASA Goddard Space Flight Center",
+   "url": "https://lhea.gsfc.nasa.gov/archive/hubble/overview/hubble_bio.html",
+   "primary": true
+  },
+  {
+   "title": "アルベルト・アインシュタイン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "エドウィン・ハッブル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%83%E3%83%96%E3%83%AB",
+   "primary": false
+  }
  ]
 };

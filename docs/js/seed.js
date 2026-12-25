@@ -3442,6 +3442,13 @@
       credit: '作者 BBC／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George-orwell-BBC.jpg',
       summary: 'イギリスの作家、ジャーナリスト。本名はエリック・アーサー・ブレアで、『動物農場』『1984年』などを著した。'
+    },
+    gEdwinHubble: {
+      title: 'エドウィン・ハッブル', type: '人物', year: '1889', creator: '天文学者（1889–1953）',
+      slug: 'edwin-hubble', order: 498, image: 'img/works/edwin-hubble.jpg',
+      credit: '作者 Johan Hagemeyer／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG',
+      summary: 'アメリカの天文学者。銀河までの距離と後退速度の関係を示し、宇宙膨張の理解を広げた。'
     }
   };
 
@@ -20341,6 +20348,34 @@
           '<p><strong>『未来世紀ブラジル』の仮題「1984½」は、ジョージ・オーウェルの『1984年』とフェデリコ・フェリーニの『8½』を重ねたものだった。</strong></p>' +
           '<p>英国映画協会（BFI）は、この題が二つの影響を示すと記している。ギリアムは2025年のBFIインタビューで、『8½』は見ていたが『1984年』は読んでいなかったと語った。小説の翻案ではなく、題名と全体主義的な世界像にオーウェルの影を引き受けた映画である。</p>' +
           '<p>オーウェルの小説は1949年刊。党が過去を書き換える真理省や、監視を象徴するビッグ・ブラザーを通じて、権力と情報統制を描く。1985年の映画は、巨大な官僚機構に翻弄される個人を、ギリアム独自の幻想的な映像と風刺で組み立てた。受け継いだのは監視と官僚制への警戒であり、変わったのはそれを語る調子と形式だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-albert-einstein--edwin-hubble',
+      createdAt: '2026-12-25T23:51:14.348Z',
+      updatedAt: '2026-12-25T23:51:14.348Z',
+      a: W.gAlbertEinstein,
+      b: W.gEdwinHubble,
+      context: {
+        routeName: '宇宙の膨張',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '宇宙膨張の観測',
+        score: [4, 3, 5, 5],
+        headline: '方程式が示した宇宙を、\n望遠鏡が確かめた。',
+        slug: 'albert-einstein--edwin-hubble',
+        relation: 'アルベルト・アインシュタイン ── 宇宙膨張の観測 ── エドウィン・ハッブル',
+        leftStation: 'アインシュタイン',
+        rightStation: 'ハッブル',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>アインシュタインの一般相対性理論が許す宇宙の膨張を、ハッブルは銀河の観測データで裏づけ、宇宙観を静止から変化へ動かした。</strong></p>' +
+          '<p>アインシュタインは静的な宇宙を想定し、一般相対性理論の方程式に宇宙定数を加えた。一方、方程式からは膨張する宇宙も導かれ、フリードマンはそのモデルを示していた。理論の中にあった可能性を、観測で確かめる段階が残されていた。</p>' +
+          '<p>ハッブルは銀河までの距離と、その光の赤方偏移からわかる後退速度を比べ、遠い銀河ほど速く遠ざかる関係を示した。NASAの解説によれば、このデータは1929年に発表され、宇宙膨張をめぐる科学界の理解を後押しした。理論が描いた道筋に、望遠鏡が測った数字が重なったのである。</p>'
       }
     }
   ];
