@@ -14184,5 +14184,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B8%E3%83%A9_(1954%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "yukio-mishima--shinichiro-nakamura": [
+  {
+   "title": "国立映画アーカイブ所蔵映画フィルム検索システム：潮騒",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=880&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=887",
+   "primary": true
+  },
+  {
+   "title": "中村, 真一郎, 1918-1997",
+   "site": "国立国会図書館典拠データ",
+   "url": "https://id.ndl.go.jp/auth/ndlna/00051953",
+   "primary": true
+  },
+  {
+   "title": "潮騒",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/FC/NFC_Calendar/1999-06-08/kaisetsu.html",
+   "primary": false
+  }
  ]
 };

@@ -3316,6 +3316,13 @@
       credit: '作者 Toho Company Ltd. (東宝株式会社)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gojira_1954_Japanese_poster.jpg',
       summary: '1954年公開の東宝映画。水爆実験の影響で現れた巨大生物ゴジラを描く、シリーズ第1作である。'
+    },
+    gShinichiroNakamura: {
+      title: '中村真一郎', type: '人物', year: '1918', creator: '小説家・文芸評論家・詩人（1918–1997）',
+      slug: 'shinichiro-nakamura', order: 480, image: 'img/works/shinichiro-nakamura.jpg',
+      credit: '作者 朝日新聞社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakamura_Shin%27ichiro.JPG',
+      summary: '小説家、文芸評論家、詩人。三島由紀夫の小説『潮騒』を原作とする最初の映画で、脚本を担当した。'
     }
   };
 
@@ -19571,6 +19578,34 @@
           '<p>この一本が気になるのは、世界に広がった怪獣映画の出発点を、作品のクレジットからたどれるからだ。国立映画アーカイブの記録は、監督を本多猪四郎、製作を田中友幸と記す。</p>' +
           '<p>文化庁の調査報告書によると、海外との合作企画が頓挫した後の代作として進んだ『ゴジラ』は、社内に否定的な空気もあるなか、田中と森岩雄が強く推して実現した。田中は単に完成作に名を連ねたのではなく、特撮映画の企画を成立へ押し進めたのである。</p>' +
           '<p>同報告書は、着ぐるみの怪獣がミニチュアの街を壊す撮影法が、この作品で確立したと位置づける。ひとつの企画判断が、特撮映画のジャンルと、その後のゴジラシリーズへ道を開いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yukio-mishima--shinichiro-nakamura',
+      createdAt: '2026-12-25T12:31:09.789Z',
+      updatedAt: '2026-12-25T12:31:09.789Z',
+      a: W.gYukioMishima,
+      b: W.gShinichiroNakamura,
+      context: {
+        routeName: '映画脚本',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『潮騒』（1954）',
+        score: [4, 4, 4, 4],
+        headline: '小説の潮騒が\n映画で交わる',
+        slug: 'yukio-mishima--shinichiro-nakamura',
+        relation: '三島由紀夫 ── 映画『潮騒』（1954） ── 中村真一郎',
+        leftStation: '三島由紀夫',
+        rightStation: '中村真一郎',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1997年12月25日に没した中村真一郎は、三島由紀夫の小説『潮騒』を原作とする1954年の映画で、谷口千吉とともに脚本を担った。</strong></p>' +
+          '<p>小説『潮騒』は1954年に刊行され、同年、谷口監督による映画になった。三島の物語を映画の台詞へ移す仕事に中村が加わったことは、国立映画アーカイブの作品情報にも記録されている。</p>' +
+          '<p>二人の接点は、同じ文学の時代を生きたというだけではない。三島の小説が映画へ渡るその場で、中村は脚本家として原作とスクリーンをつないだ。</p>'
       }
     }
   ];
