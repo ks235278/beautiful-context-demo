@@ -3197,6 +3197,13 @@
       title: '『幸福な王子』', type: '小説', year: '1888', creator: 'オスカー・ワイルド',
       slug: 'the-happy-prince', order: 462, image: '',
       summary: 'オスカー・ワイルドが1888年に刊行した短編小説。短編集『幸福な王子その他の物語』に収録された。'
+    },
+    gTheGreatGatsby2013: {
+      title: '『華麗なるギャツビー』', type: '映画', year: '2013', creator: 'バズ・ラーマン',
+      slug: 'the-great-gatsby-2013', order: 463, image: 'img/works/the-great-gatsby-2013.jpg',
+      credit: '作者 Eva Rinaldi／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Joel_Edgerton,_Baz_Luhrmann,_Elizabeth_Debicki,_Carey_Mulligan,_Tobey_Maguire_and_Catherine_Martin.jpg',
+      summary: 'F・スコット・フィッツジェラルドの小説をバズ・ラーマンが映画化。レオナルド・ディカプリオらが出演する。'
     }
   };
 
@@ -18835,6 +18842,34 @@
           '<p><strong>小津安二郎の映画に動かされ、ヴィム・ヴェンダースは1983〜85年に東京を訪ね、ドキュメンタリー『東京画』を撮った。</strong></p>' +
           '<p>ヴェンダースは小津の死から約20年後、作品に残る東京の面影や、そこにいた人々がまだ見つかるかを確かめようとした。小津の映画を「聖なる宝」にたとえつつ、旅は巡礼ではないとも語っている。</p>' +
           '<p>1985年公開の92分の映画には、小津作品で主演を務めた笠智衆と、撮影監督の厚田雄春が登場する。ヴェンダースとカメラマンのエド・ラックマンが東京を歩き、二人から小津との仕事について話を聞いた。小津を敬愛する監督が、東京の現在と映画の記憶を重ねて記録した一本である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-great-gatsby--the-great-gatsby-2013',
+      createdAt: '2026-12-25T02:21:10.538Z',
+      updatedAt: '2026-12-25T02:21:10.538Z',
+      a: W.gTheGreatGatsby,
+      b: W.gTheGreatGatsby2013,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: 'フィッツジェラルドの小説',
+        score: [2, 4, 5, 5],
+        headline: '小説の名は、\n映画の看板に。',
+        slug: 'the-great-gatsby--the-great-gatsby-2013',
+        relation: '『グレート・ギャツビー』 ── フィッツジェラルドの小説 ── 『華麗なるギャツビー』',
+        leftStation: '小説',
+        rightStation: '2013年映画',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>2013年の『華麗なるギャツビー』は、1925年に刊行されたフィッツジェラルドの小説をスクリーンへ移した作品だ。</strong></p>' +
+          '<p>原作の舞台は1922年のニューヨーク近郊。中西部から来たニック・キャラウェイが、隣人で大富豪のジェイ・ギャツビーの華やかな世界に引き寄せられていく。映画もその小説をもとに、バズ・ラーマンが監督と脚本を担った。</p>' +
+          '<p>邦題が『グレート・ギャツビー』ではなく『華麗なるギャツビー』となったことで、同じ物語が別の棚に並ぶ。小説の題が「偉大さ」を掲げる一方、映画の題はまず豪華さを前面に出す。題の違いを入口に、原作と映像化の見せ方を比べられる。</p>'
       }
     }
   ];

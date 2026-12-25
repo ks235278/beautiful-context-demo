@@ -13702,5 +13702,31 @@ window.BC_SOURCES = {
    "url": "https://www.idfa.nl/en/film/33f14ba6-1b20-4195-a421-8affa468f2b2/tokyo-ga/",
    "primary": false
   }
+ ],
+ "the-great-gatsby--the-great-gatsby-2013": [
+  {
+   "title": "グレート・ギャツビー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Great Gatsby, The",
+   "site": "Screen Australia",
+   "url": "https://www.screenaustralia.gov.au/screen-guide/great-gatsby-the-30106/",
+   "primary": true
+  },
+  {
+   "title": "華麗なるギャツビー (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "The Great Gatsby | Book by F. Scott Fitzgerald | Official Publisher Page",
+   "site": "Simon & Schuster",
+   "url": "https://www.simonandschuster.net/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780684830421",
+   "primary": true
+  }
  ]
 };
