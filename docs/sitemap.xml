@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hideo-itokawa--ki-44-shoki/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--francis-bacon/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-liszt--franz-joseph-i/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/senda-koreya--osanai-kaoru/</loc><lastmod>2026-12-25</lastmod></url>
@@ -35,7 +36,7 @@
   <url><loc>https://beautifulcontext.com/c/sanada-hiroyuki--takada-kokichi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--minobe-ryokichi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/breaking-bad--hideo-kojima/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/sohachi-yamaoka--hideo-itokawa/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/sohachi-yamaoka--hideo-itokawa/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ryuichi-sakamoto--yellow-magic-orchestra/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yamada-futaro--jin-ping-mei/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akutagawa-ryunosuke--kaizosha/</loc><lastmod>2026-12-24</lastmod></url>
@@ -572,6 +573,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/hideo-itokawa/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/ki-44-shoki/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kenzaburo-oe/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/francis-bacon/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/franz-liszt/</loc><lastmod>2026-12-25</lastmod></url>
@@ -632,7 +635,6 @@
   <url><loc>https://beautifulcontext.com/w/breaking-bad/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hideo-kojima/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sohachi-yamaoka/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/hideo-itokawa/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ryuichi-sakamoto/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yellow-magic-orchestra/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yamada-futaro/</loc><lastmod>2026-12-24</lastmod></url>

@@ -3232,6 +3232,13 @@
       credit: '作者 Reginald Gray／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Bacon_by_Gray_257.jpg',
       summary: 'アイルランド生まれの画家。20世紀を代表する画家の一人として知られる。'
+    },
+    gKi44Shoki: {
+      title: '二式単座戦闘機 鍾馗', type: '乗り物', year: '1940', creator: '中島飛行機',
+      slug: 'ki-44-shoki', order: 468, image: 'img/works/ki-44-shoki.jpg',
+      credit: '二式単座戦闘機 鍾馗の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakajima_Ki-44-II_Otsu_at_Clark_1945.jpg',
+      summary: '旧日本陸軍の単座戦闘機。大型エンジンを搭載して速度を追求し、戦争後半には高速爆撃機の迎撃に使われた。'
     }
   };
 
@@ -19010,6 +19017,34 @@
           '<p><strong>1980年9月、東京のNHKスタジオで、大江健三郎はフランシス・ベーコンの絵と向き合った。</strong></p>' +
           '<p>大江は若い頃からベーコンに関心を寄せていたが、当時はまだ絵を見る準備ができていないと感じていたという。その距離を抱えたまま出演した番組が、NHK「日曜美術館」の「私とベイコン」だった。</p>' +
           '<p>ベーコンはアイルランド生まれで、ロンドンを拠点に活動した画家である。海の向こうの画家をめぐる大江の関心は、1980年の放送で、実物の絵を前にした言葉になった。以来、二人を結ぶ場面は、絵とそれを見る人が同じスタジオにいた記録として残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hideo-itokawa--ki-44-shoki',
+      createdAt: '2026-12-25T04:51:59.450Z',
+      updatedAt: '2026-12-25T04:51:59.450Z',
+      a: W.gHideoItokawa,
+      b: W.gKi44Shoki,
+      context: {
+        routeName: '鍾馗の設計線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '二式単座戦闘機「鍾馗」の設計',
+        score: [3, 3, 4, 4],
+        headline: 'ロケットの人が\n鍾馗を設計した',
+        slug: 'hideo-itokawa--ki-44-shoki',
+        relation: '糸川英夫 ── 二式単座戦闘機「鍾馗」の設計 ── 二式単座戦闘機 鍾馗',
+        leftStation: '糸川英夫',
+        rightStation: '二式単座戦闘機',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>糸川英夫は、後に日本のロケット開発を率いる前、中島飛行機で二式単座戦闘機「鍾馗」の設計に関わった。</strong></p>' +
+          '<p>国分寺市の解説によれば、糸川は1935年に中島飛行機へ入り、九七式戦闘機に続いて「隼」や「鍾馗」を手がけた。鍾馗は1940年に初飛行した機体で、旧日本陸軍最初の重戦闘機とされる。</p>' +
+          '<p>鍾馗は大きなエンジンを積み、速度を重視した。広島市交通科学館の収蔵資料では、最大速度は二型丙で時速605キロとされ、大戦後半には高速爆撃機の迎撃に使われたという。糸川自身も戦後の著書で、鍾馗を自分の最高傑作と記したと伝わる。後年のロケット研究から振り返ると、空を飛ぶ技術者としての出発点がこの機体にも刻まれている。</p>'
       }
     }
   ];

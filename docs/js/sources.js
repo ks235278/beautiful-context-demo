@@ -13814,5 +13814,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B3%E3%83%B3_(%E8%8A%B8%E8%A1%93%E5%AE%B6)",
    "primary": false
   }
+ ],
+ "hideo-itokawa--ki-44-shoki": [
+  {
+   "title": "ペンシルロケットと糸川英夫",
+   "site": "国分寺市",
+   "url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/machi/1007398/1018232.html",
+   "primary": true
+  },
+  {
+   "title": "資料詳細",
+   "site": "広島市交通科学館",
+   "url": "https://www.vehicle.city.hiroshima.jp/hyperbook_web/model/detail?id=29563",
+   "primary": true
+  },
+  {
+   "title": "糸川英夫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B7%9D%E8%8B%B1%E5%A4%AB",
+   "primary": false
+  }
  ]
 };
