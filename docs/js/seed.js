@@ -3288,6 +3288,13 @@
       credit: '作者 FrankMillerSanDiego.jpg : pinguino k from North Hollywood, U／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:FrankMillerSanDiego_crop.jpg',
       summary: 'アメリカのコミックライター、アーティスト。『シン・シティ』や『バットマン：ダークナイト・リターンズ』などで知られる。'
+    },
+    gBrothersKaramazov: {
+      title: '『カラマーゾフの兄弟』', type: '小説', year: '1879', creator: 'フョードル・ドストエフスキー',
+      slug: 'brothers-karamazov', order: 476, image: 'img/works/brothers-karamazov.jpg',
+      credit: '作者 Russkii Vestnik／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Dostoevsky-Brothers_Karamazov.jpg',
+      summary: 'ドストエフスキー最後の長編小説。1879年から雑誌連載され、1880年に単行本として刊行された。'
     }
   };
 
@@ -19346,6 +19353,34 @@
           '<p><strong>1970年に日本で始まった小池一夫の『子連れ狼』は、米国版でフランク・ミラーの表紙を得た。</strong></p>' +
           '<p>舞台は江戸、読者は海の向こうへ。ダークホース・コミックスは2013年の販売案内で、ミラーが英語版の表紙を描き、小池の希望でその原画が日本版にも使われたと記している。翻訳は物語の言葉を渡す。表紙は、渡った先から作者のもとへも戻る。</p>' +
           '<p>ミラーは作品の愛読者として、小池と作画の小島剛夕にインタビューの質問を送った。1987年の米国コミック誌掲載インタビューで、彼は『子連れ狼』を「masterful work」と呼び、米国の漫画家にとって日本の仕事や出版慣行が刺激になると書いている。読者であること、質問者であること、そして表紙を描くこと。太平洋を渡る関係は、読むところから本の顔を描くところまで続いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-crime-and-punishment--brothers-karamazov',
+      createdAt: '2026-12-25T09:06:06.063Z',
+      updatedAt: '2026-12-25T09:06:06.063Z',
+      a: W.crime,
+      b: W.gBrothersKaramazov,
+      context: {
+        routeName: '罪と責任',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '殺人と責任',
+        score: [3, 4, 5, 5],
+        headline: '殺人のあとを、\n罪と責任が追う。',
+        slug: 'crime-and-punishment--brothers-karamazov',
+        relation: '罪と罰 ── 殺人と責任 ── カラマーゾフの兄弟',
+        leftStation: '罪と罰',
+        rightStation: 'カラマーゾフ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『罪と罰』と『カラマーゾフの兄弟』は、殺人をめぐる物語を通して、行為の責任がどこまで及ぶのかを問う。</strong></p>' +
+          '<p>『罪と罰』では、ラスコーリニコフの犯罪と、その後の心理的・道徳的な葛藤が物語の軸となる。後年の『カラマーゾフの兄弟』では、父親殺しをめぐる事件が複数の兄弟の動機や考え方と結びつき、責任は実際に手を下すことだけでなく、意図や共謀、黙認にも広がっていく。</p>' +
+          '<p>デイトン大学の展示解説は、後作が前作で扱われた倫理・神学上の問いをさらに展開すると説明し、両作の犯罪をめぐる責任の描き方も比較している。前者では一人の罪を抱える心に焦点が寄り、後者では家族の関係を通じて責任の境界が複雑になる。結末を知らずとも、問いの広がりに二作のつながりが見える。</p>'
       }
     }
   ];

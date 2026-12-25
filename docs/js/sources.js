@@ -14038,5 +14038,25 @@ window.BC_SOURCES = {
    "url": "https://www.benzilla.com/uploads/2024/04/Miller-LW-and-Cub_sm.pdf",
    "primary": false
   }
+ ],
+ "crime-and-punishment--brothers-karamazov": [
+  {
+   "title": "罪と罰",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
+   "primary": false
+  },
+  {
+   "title": "カラマーゾフの兄弟",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%9E%E3%83%BC%E3%82%BE%E3%83%95%E3%81%AE%E5%85%84%E5%BC%9F",
+   "primary": false
+  },
+  {
+   "title": "Dostoevsky: ‘Brothers Karamazov’ · Imprints and Impressions: Milestones in Human Progress",
+   "site": "University of Dayton Roesch Library Exhibits",
+   "url": "https://exhibits.udayton.edu/s/rosebook/page/dostoevsky",
+   "primary": true
+  }
  ]
 };
