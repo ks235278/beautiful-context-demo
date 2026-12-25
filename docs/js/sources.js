@@ -14058,5 +14058,19 @@ window.BC_SOURCES = {
    "url": "https://exhibits.udayton.edu/s/rosebook/page/dostoevsky",
    "primary": true
   }
+ ],
+ "brothers-karamazov--fyodor-dostoevsky": [
+  {
+   "title": "カラマーゾフの兄弟(カラマーゾフノキョウダイ)とは？ 意味や使い方",
+   "site": "コトバンク（日本大百科全書）",
+   "url": "https://kotobank.jp/word/%E3%81%8B%E3%82%89%E3%81%BE%E3%83%BC%E3%81%9E%E3%81%B5%E3%81%AE%E5%85%84%E5%BC%9F-3147853",
+   "primary": false
+  },
+  {
+   "title": "『カラマーゾフの兄弟〔上〕』 ドストエフスキー、原卓也／訳",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/201010/",
+   "primary": true
+  }
  ]
 };
