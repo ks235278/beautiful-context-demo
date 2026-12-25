@@ -3274,6 +3274,13 @@
       credit: '作者 Ellocharlie at English Wikipedia／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Westminster_Abbey_-_West_Door.jpg',
       summary: 'ロンドンにあるイングランド国教会の教会。戴冠式や著名人の埋葬・顕彰の場でもある。'
+    },
+    gHeinrichHeine: {
+      title: 'ハインリヒ・ハイネ', type: '人物', year: '1797', creator: '詩人・作家（1797–1856）',
+      slug: 'heinrich-heine', order: 474, image: 'img/works/heinrich-heine.jpg',
+      credit: '作者 Moritz Daniel Oppenheim／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Heinrich_Heine-Oppenheim.jpg',
+      summary: 'ドイツの詩人・作家。詩集『歌の本』で知られ、その詩はメンデルスゾーンら多くの作曲家に歌として作曲された。'
     }
   };
 
@@ -19276,6 +19283,34 @@
           '<p><strong>1727年3月28日、アイザック・ニュートンはウェストミンスター寺院に埋葬された。</strong></p>' +
           '<p>寺院の公式記録によれば、葬儀の前には遺体がディーンの居所にあるエルサレム室に安置され、王立協会の会員の多くが棺に付き添った。墓は身廊の聖歌隊席仕切りの前にあり、近くにはニュートンの記念碑も立つ。</p>' +
           '<p>12月25日という日付は、別の出来事でも寺院に結びつく。1950年12月25日、戴冠式の椅子に納められていたスクーンの石がスコットランド人学生たちに持ち去られた。ニュートンの墓と石の事件は、寺院が科学者を記念する場所であると同時に、王権の儀礼を支える場所でもあったことを示している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-felix-mendelssohn--heinrich-heine',
+      createdAt: '2026-12-25T08:14:22.050Z',
+      updatedAt: '2026-12-25T08:14:22.050Z',
+      a: W.gFelixMendelssohn,
+      b: W.gHeinrichHeine,
+      context: {
+        routeName: '詩から歌曲へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '「歌の翼に」',
+        score: [3, 4, 4, 5],
+        headline: '詩の翼に、\n声が宿る。',
+        slug: 'felix-mendelssohn--heinrich-heine',
+        relation: 'フェリックス・メンデルスゾーン ── 「歌の翼に」 ── ハインリヒ・ハイネ',
+        leftStation: 'メンデルスゾーン',
+        rightStation: 'ハイネ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>ハイネの詩「歌の翼に」に、メンデルスゾーンは歌曲の旋律を与えた。詩の言葉が、ピアノに支えられた歌声となって広がる。</strong></p>' +
+          '<p>詩はハイネの詩集『歌の本』に収められ、メンデルスゾーンの歌曲は1837年に出版された。ベルリン州立図書館が所蔵する自筆譜には、1835年4月22日の日付があり、歌声の旋律を練り直した跡も残る。</p>' +
+          '<p>図書館の解説によれば、初めの旋律は大きく起伏していたが、メンデルスゾーンの修正で揺れるような流れが生まれた。詩に描かれる翼の羽ばたきを思わせる音の運びである。ハイネの言葉は、紙の上の詩にとどまらず、息をする歌になった。</p>'
       }
     }
   ];

@@ -13992,5 +13992,25 @@ window.BC_SOURCES = {
    "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/the-middle-ages/anglosaxon-royal-palace/",
    "primary": false
   }
+ ],
+ "felix-mendelssohn--heinrich-heine": [
+  {
+   "title": "Felix verleiht Flügel! – Eine bisher unbekannte Quelle zu einem bekannten Mendelssohn-Lied",
+   "site": "ベルリン州立図書館",
+   "url": "https://blog.staatsbibliothek-berlin.de/de/felix-verleiht-fluegel-eine-bisher-unbekannte-quelle-zu-einem-bekannten-mendelssohn-lied",
+   "primary": true
+  },
+  {
+   "title": "Über Heinrich Heine – Leben, Werk & Wirkung im Überblick",
+   "site": "ハインリヒ・ハイネ研究所",
+   "url": "https://heine-institut.de/ueber-heinrich-heine/heinrich-heine-institut-leben-werk",
+   "primary": true
+  },
+  {
+   "title": "フェリックス・メンデルスゾーン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3",
+   "primary": false
+  }
  ]
 };
