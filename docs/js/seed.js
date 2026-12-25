@@ -3295,6 +3295,13 @@
       credit: '作者 Russkii Vestnik／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Dostoevsky-Brothers_Karamazov.jpg',
       summary: 'ドストエフスキー最後の長編小説。1879年から雑誌連載され、1880年に単行本として刊行された。'
+    },
+    gDakotaHouse: {
+      title: 'ダコタ・ハウス', type: '場所', year: '1884', creator: 'ヘンリー・J・ハーデンバーフ設計',
+      slug: 'dakota-house', order: 477, image: 'img/works/dakota-house.jpg',
+      credit: '作者 David Shankbone／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:1_West_72nd_Street_(The_Dakota)_by_David_Shankbone.jpg',
+      summary: 'マンハッタンのアッパー・ウエスト・サイドに建つ高級集合住宅。1880年に着工し、1884年に完成した。'
     }
   };
 
@@ -19409,6 +19416,34 @@
           '<p><strong>『カラマーゾフの兄弟』は、ドストエフスキーが生涯の最後に発表した長編小説である。</strong></p>' +
           '<p>作品は1879年から1880年にかけて発表され、『ロシア報知』に掲載された。小学館の日本大百科全書は、作者が長く思索してきた思想的・宗教的問題や人間の本質を集大成した作品と位置づけている。</p>' +
           '<p>新潮社の書誌でも、ドストエフスキーの著作として記され、著者プロフィールは『罪と罰』『白痴』『悪霊』『未成年』に続けて本作を挙げる。作品の中心には、父と息子たちをめぐる葛藤と、神や人間性を問う思想がある。作者をたどると、代表作の列の終端でこの長編に行き着く。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-lennon--dakota-house',
+      createdAt: '2026-12-25T10:21:55.502Z',
+      updatedAt: '2026-12-25T10:21:55.502Z',
+      a: W.gJohnLennon,
+      b: W.gDakotaHouse,
+      context: {
+        routeName: '72丁目の玄関',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1980年12月8日の一日',
+        score: [3, 5, 4, 5],
+        headline: '朝は写真と声を残し、\n夜、玄関前に帰った。',
+        slug: 'john-lennon--dakota-house',
+        relation: 'ジョン・レノン ── 1980年12月8日の一日 ── ダコタ・ハウス',
+        leftStation: 'ジョン・レノン',
+        rightStation: 'ダコタ・ハウス',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>1980年12月8日、ジョン・レノンは自宅のダコタ・ハウスで写真撮影とラジオインタビューに応じ、その夜、建物の前で銃撃された。</strong></p>' +
+          '<p>セントラル・パーク西側、72丁目の角に立つダコタは、1880年に着工し1884年に完成した高級アパートである。ニューヨーク市ランドマーク保存委員会の記録は、設計者をヘンリー・ジェイネウェイ・ハーデンバーフと記し、市内最初の高級アパートと紹介している。</p>' +
+          '<p>その玄関は、レノンにとって住まいへの出入り口であると同時に、最後の日の舞台にもなった。スミソニアン誌の記録によれば、午前にはアニー・リーボヴィッツが夫妻を撮影し、続いてRKOラジオの取材を受けた。夜、レコード・プラントから戻ったレノンは、ダコタの前で撃たれた。</p>'
       }
     }
   ];

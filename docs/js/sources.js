@@ -14072,5 +14072,31 @@ window.BC_SOURCES = {
    "url": "https://www.shinchosha.co.jp/book/201010/",
    "primary": true
   }
+ ],
+ "john-lennon--dakota-house": [
+  {
+   "title": "What Happened on John Lennon’s Last Day",
+   "site": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/what-happened-john-lennons-last-day-180976410/",
+   "primary": false
+  },
+  {
+   "title": "The Dakota Apartments",
+   "site": "New York City Landmarks Preservation Commission",
+   "url": "https://s-media.nyc.gov/agencies/lpc/lp/0280.pdf",
+   "primary": true
+  },
+  {
+   "title": "ダコタ・ハウス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%B3%E3%82%BF%E3%83%BB%E3%83%8F%E3%82%A6%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "ジョン・レノン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%8E%E3%83%B3",
+   "primary": false
+  }
  ]
 };
