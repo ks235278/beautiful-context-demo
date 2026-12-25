@@ -14296,5 +14296,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA",
    "primary": false
   }
+ ],
+ "late-spring-1949--ozu-yasujiro": [
+  {
+   "title": "[NFAJ]所蔵映画フィルム検索システム",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=20460",
+   "primary": true
+  },
+  {
+   "title": "晩春",
+   "site": "松竹シネマプラス",
+   "url": "https://cinemaplus.shochiku.co.jp/titles/detail/88/",
+   "primary": true
+  },
+  {
+   "title": "小津安二郎｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6200/index.html",
+   "primary": true
+  }
  ]
 };
