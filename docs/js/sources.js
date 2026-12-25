@@ -14658,5 +14658,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%90%E3%83%A9%E5%A4%A7%E5%AD%A6",
    "primary": false
   }
+ ],
+ "akira-kurosawa--star-wars-the-force-awakens": [
+  {
+   "title": "黒澤明",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E6%BE%A4%E6%98%8E",
+   "primary": false
+  },
+  {
+   "title": "J.J. Abrams Cites Influence Of Terrence Malick, John Ford, And Akira Kurosawa On ‘Star Wars: The Force Awakens’",
+   "site": "The Playlist",
+   "url": "https://theplaylist.net/j-j-abrams-cites-influence-of-terrence-malick-john-ford-and-akira-kurosawa-on-star-wars-the-force-awakens-20151128/",
+   "primary": false
+  },
+  {
+   "title": "Star Wars: The Force Awakens (Episode VII) | Film",
+   "site": "StarWars.com",
+   "url": "https://www.starwars.com/films/star-wars-episode-vii-the-force-awakens/",
+   "primary": true
+  }
  ]
 };

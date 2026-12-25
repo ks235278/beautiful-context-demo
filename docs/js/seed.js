@@ -3428,6 +3428,13 @@
       credit: '作者 LWYang from USA／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_(24923171570).jpg',
       summary: 'スコットランドの首都にある大学。1839年、ジョン・リードの遺贈をもとに音楽理論の教授職が設けられた。'
+    },
+    gStarWarsTheForceAwakens: {
+      title: '『スター・ウォーズ／フォースの覚醒』', type: '映画', year: '2015', creator: 'J・J・エイブラムス',
+      slug: 'star-wars-the-force-awakens', order: 496, image: 'img/works/star-wars-the-force-awakens.jpg',
+      credit: '作者 User:Wiki Erudito／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Star_Wars_The_Force_Awakens.jpg',
+      summary: 'J・J・エイブラムス監督による、スター・ウォーズ続三部作の第1作。砂漠の廃品回収人レイらが銀河の争いに巻き込まれる。'
     }
   };
 
@@ -20271,6 +20278,34 @@
           '<p><strong>1829年、エディンバラで出会った作曲家ジョン・トムソンを、メンデルスゾーンはのちにエディンバラ大学の音楽教授に推薦した。</strong></p>' +
           '<p>大学の音楽史によれば、教授職はジョン・リードの遺贈を受けて1839年に設けられ、トムソンが初代教授となった。旅先で交わった二人の音楽家の縁が、大学に新設された音楽の席へと続いていく。</p>' +
           '<p>大学図書館には、1838年にライプツィヒからトムソンへ送られたメンデルスゾーン自筆の手紙が残る。トムソンの作品を称え、推薦状としての役割を果たしたと記録されている。エディンバラの出会いは、遠く離れた場所でも続く音楽家同士の信頼を伝えている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-kurosawa--star-wars-the-force-awakens',
+      createdAt: '2026-12-25T23:00:30.695Z',
+      updatedAt: '2026-12-25T23:00:30.695Z',
+      a: W.gAkiraKurosawa,
+      b: W.gStarWarsTheForceAwakens,
+      context: {
+        routeName: '構図の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『天国と地獄』の構図',
+        score: [4, 3, 4, 3],
+        headline: '東京の構図が、\n銀河へ渡った。',
+        slug: 'akira-kurosawa--star-wars-the-force-awakens',
+        relation: '黒澤明 ── 『天国と地獄』の構図 ── 『スター・ウォーズ／フォースの覚醒』',
+        leftStation: '黒澤明',
+        rightStation: 'フォースの覚醒',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>東京で撮られた黒澤明の『天国と地獄』を、J・J・エイブラムスは2015年の『フォースの覚醒』準備中に見直し、場面の振付と構図を学んだ。</strong></p>' +
+          '<p>エイブラムスが見たのは、黒澤作品のなかでも『天国と地獄』である。2015年11月、米誌『Empire』の発言として紹介された記事で、彼は同作の「場面の振付と構図」を「信じがたい」と評し、普段なら『スター・ウォーズ』に結びつけて考えなかった作品だとも語った。</p>' +
+          '<p>ここで渡ったのは物語の筋ではなく、画面をどう組み、人物をどう動かすかという映画の技法だった。横浜を舞台にした日本映画の見方が、遠い銀河を描くハリウッド作品の準備に持ち込まれたのである。</p>'
       }
     }
   ];
