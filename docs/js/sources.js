@@ -14566,5 +14566,19 @@ window.BC_SOURCES = {
    "url": "https://score-jp.sitesakamoto.com/products/minamata_piano_solo",
    "primary": true
   }
+ ],
+ "daigokuden--nihon-shoki": [
+  {
+   "title": "難波宮跡",
+   "site": "日本遺産ポータルサイト（文化庁）",
+   "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3099/",
+   "primary": true
+  },
+  {
+   "title": "大極殿は日本最大の建物",
+   "site": "橿原市公式ホームページ",
+   "url": "https://www.city.kashihara.nara.jp/kanko_bunka_sports/rekishi_bunkazai/6/5/1/4/1/11176.html",
+   "primary": true
+  }
  ]
 };
