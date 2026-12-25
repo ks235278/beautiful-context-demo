@@ -13972,5 +13972,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E6%A9%8B",
    "primary": false
   }
+ ],
+ "isaac-newton--westminster-abbey": [
+  {
+   "title": "Sir Isaac Newton",
+   "site": "Westminster Abbey",
+   "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+   "primary": true
+  },
+  {
+   "title": "The Coronation Chair",
+   "site": "Westminster Abbey",
+   "url": "https://www.westminster-abbey.org/history/explore-our-history/the-coronation-chair",
+   "primary": true
+  },
+  {
+   "title": "Anglo-Saxon origins",
+   "site": "UK Parliament",
+   "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/the-middle-ages/anglosaxon-royal-palace/",
+   "primary": false
+  }
  ]
 };

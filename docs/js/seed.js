@@ -3267,6 +3267,13 @@
       credit: '作者 Jordiferrer／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Views_to_the_south_from_20_Fenchurch_Street_-_006.jpg',
       summary: 'ロンドン中心部でテムズ川を渡り、シティとサザークを結ぶ橋。歴史のなかで何度も架け替えられ、現在の橋は1973年に開通した。'
+    },
+    gWestminsterAbbey: {
+      title: 'ウェストミンスター寺院', type: '場所', year: '1065', creator: 'エドワード懺悔王',
+      slug: 'westminster-abbey', order: 473, image: 'img/works/westminster-abbey.jpg',
+      credit: '作者 Ellocharlie at English Wikipedia／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Westminster_Abbey_-_West_Door.jpg',
+      summary: 'ロンドンにあるイングランド国教会の教会。戴冠式や著名人の埋葬・顕彰の場でもある。'
     }
   };
 
@@ -19241,6 +19248,34 @@
           '<p><strong>旧ロンドン橋の橋脚はテムズ川の流れを速め、1825年に着工した新橋はアーチを減らして流れを遅くした。</strong></p>' +
           '<p>ロンドン橋は、ロンドン中心部でテムズ川を渡る橋である。石造の旧橋には19本の橋脚があり、川の通り道を狭めたため、水が速く流れた。その強い流れは橋の基礎を削り、侵食を進めたという。</p>' +
           '<p>維持費がかさみ、架け替えが決まる。ジョン・レニー設計の新橋は1825年に最初の石が置かれ、1831年に開通した。旧橋よりアーチを大きく減らした設計によって、テムズ川の流れは以前より遅くなった。橋の形を変えることが、川の流れにも手を入れることになったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-newton--westminster-abbey',
+      createdAt: '2026-12-25T07:50:38.960Z',
+      updatedAt: '2026-12-25T07:50:38.960Z',
+      a: W.gIsaacNewton,
+      b: W.gWestminsterAbbey,
+      context: {
+        routeName: '墓所の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ニュートンの埋葬',
+        score: [2, 3, 3, 3],
+        headline: '科学者の墓は、\n寺院の身廊にある。',
+        slug: 'isaac-newton--westminster-abbey',
+        relation: 'アイザック・ニュートン ── ニュートンの埋葬 ── ウェストミンスター寺院',
+        leftStation: 'ニュートン',
+        rightStation: 'ウェストミンスター寺院',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1727年3月28日、アイザック・ニュートンはウェストミンスター寺院に埋葬された。</strong></p>' +
+          '<p>寺院の公式記録によれば、葬儀の前には遺体がディーンの居所にあるエルサレム室に安置され、王立協会の会員の多くが棺に付き添った。墓は身廊の聖歌隊席仕切りの前にあり、近くにはニュートンの記念碑も立つ。</p>' +
+          '<p>12月25日という日付は、別の出来事でも寺院に結びつく。1950年12月25日、戴冠式の椅子に納められていたスクーンの石がスコットランド人学生たちに持ち去られた。ニュートンの墓と石の事件は、寺院が科学者を記念する場所であると同時に、王権の儀礼を支える場所でもあったことを示している。</p>'
       }
     }
   ];
