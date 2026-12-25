@@ -3421,6 +3421,13 @@
       credit: '作者 National Archives and Records Administration. Office of Pres／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg',
       summary: 'アメリカ合衆国第33代大統領。第二次世界大戦終結時に大統領を務めた。'
+    },
+    gUniversityOfEdinburgh: {
+      title: 'エディンバラ大学', type: '場所', year: '1583', creator: 'エディンバラ大学',
+      slug: 'university-of-edinburgh', order: 495, image: 'img/works/university-of-edinburgh.jpg',
+      credit: '作者 LWYang from USA／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_(24923171570).jpg',
+      summary: 'スコットランドの首都にある大学。1839年、ジョン・リードの遺贈をもとに音楽理論の教授職が設けられた。'
     }
   };
 
@@ -20236,6 +20243,34 @@
           '<p><strong>1945年9月6日、トルーマンは日本の天皇と政府の統治権を連合国最高司令官マッカーサーの権限に従属させる通達を承認した。</strong></p>' +
           '<p>通達は、日本の管理を日本政府を通じて行う一方、必要ならマッカーサーが直接行動し、武力も用いられると定めた。昭和天皇の戦後の立場は、天皇自身だけでなく、占領を指揮する側の権限を定めた文書にも記されている。</p>' +
           '<p>この通達を承認したトルーマンは、1972年12月26日に没した。日付からたどると、彼の名は昭和天皇とマッカーサーの会見写真をめぐる記述にも現れる。だが、両者を結ぶ確かな線は、写真の場面より先に、占領の権限を定めた1945年の文書に引かれていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-felix-mendelssohn--university-of-edinburgh',
+      createdAt: '2026-12-25T22:36:10.253Z',
+      updatedAt: '2026-12-25T22:36:10.253Z',
+      a: W.gFelixMendelssohn,
+      b: W.gUniversityOfEdinburgh,
+      context: {
+        routeName: '推薦の響き',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ジョン・トムソン',
+        score: [4, 3, 4, 5],
+        headline: '旅先の出会いが、\n大学の音楽席へ。',
+        slug: 'felix-mendelssohn--university-of-edinburgh',
+        relation: 'フェリックス・メンデルスゾーン ── ジョン・トムソン ── エディンバラ大学',
+        leftStation: 'メンデルスゾーン',
+        rightStation: 'エディンバラ大学',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1829年、エディンバラで出会った作曲家ジョン・トムソンを、メンデルスゾーンはのちにエディンバラ大学の音楽教授に推薦した。</strong></p>' +
+          '<p>大学の音楽史によれば、教授職はジョン・リードの遺贈を受けて1839年に設けられ、トムソンが初代教授となった。旅先で交わった二人の音楽家の縁が、大学に新設された音楽の席へと続いていく。</p>' +
+          '<p>大学図書館には、1838年にライプツィヒからトムソンへ送られたメンデルスゾーン自筆の手紙が残る。トムソンの作品を称え、推薦状としての役割を果たしたと記録されている。エディンバラの出会いは、遠く離れた場所でも続く音楽家同士の信頼を伝えている。</p>'
       }
     }
   ];

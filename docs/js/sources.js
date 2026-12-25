@@ -14632,5 +14632,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BBS%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3",
    "primary": false
   }
+ ],
+ "felix-mendelssohn--university-of-edinburgh": [
+  {
+   "title": "フェリックス・メンデルスゾーン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%87%E3%83%AB%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Music at the University of Edinburgh: a short history",
+   "site": "Reid Concerts, University of Edinburgh",
+   "url": "https://www.reidconcerts.music.ed.ac.uk/content/music-university-edinburgh-short-history.html",
+   "primary": true
+  },
+  {
+   "title": "Thomson, John, 1805-1841",
+   "site": "Reid Concerts, University of Edinburgh",
+   "url": "https://www.reidconcerts.music.ed.ac.uk/node/14.html",
+   "primary": true
+  },
+  {
+   "title": "エディンバラ大学",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%90%E3%83%A9%E5%A4%A7%E5%AD%A6",
+   "primary": false
+  }
  ]
 };
