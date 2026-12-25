@@ -3218,6 +3218,13 @@
       credit: '小山内薫の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaoru_Osanai.jpg',
       summary: '明治末から昭和初期にかけて活動した劇作家、演出家。土方与志らと築地小劇場を設立し、新劇の基礎を築いた。'
+    },
+    gFranzJosephI: {
+      title: 'フランツ・ヨーゼフ1世', type: '人物', year: '1830', creator: 'オーストリア皇帝・ハンガリー国王（1830–1916）',
+      slug: 'franz-joseph-i', order: 466, image: 'img/works/franz-joseph-i.jpg',
+      credit: '作者 Carl Pietzner／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Joseph_I_of_Austria.1910_(cropped).jpg',
+      summary: 'オーストリア皇帝として1848年に即位し、ハンガリー国王も務めたハプスブルク家の君主。'
     }
   };
 
@@ -18940,6 +18947,34 @@
           '<p><strong>1924年、築地小劇場で千田是也は第一期研究生となり、小山内薫は土方与志らと劇場を設立した。</strong></p>' +
           '<p>千田が初舞台を踏んだのは、同劇場の第1回公演『海戦』だった。小山内は開場後、演出家としてこの劇場の初回公演を担い、新劇の演出や俳優を育てる場を築いた。</p>' +
           '<p>小山内の没日は1928年12月25日。国立国会図書館はその生没年と、1924年に築地小劇場を設立した経歴を記録している。二人を結ぶのは、同じ劇場の創設と、そこで始まった千田の俳優人生である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-franz-liszt--franz-joseph-i',
+      createdAt: '2026-12-25T03:36:32.934Z',
+      updatedAt: '2026-12-25T03:36:32.934Z',
+      a: W.gFranzLiszt,
+      b: W.gFranzJosephI,
+      context: {
+        routeName: '皇帝の名と音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1859年の騎士叙任',
+        score: [4, 3, 4, 4],
+        headline: '皇帝が授けた\nピアノの騎士号',
+        slug: 'franz-liszt--franz-joseph-i',
+        relation: 'フランツ・リスト ── 1859年の騎士叙任 ── フランツ・ヨーゼフ1世',
+        leftStation: 'リスト',
+        rightStation: '皇帝',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>1859年、フランツ・ヨーゼフ1世はフランツ・リストにオーストリアの騎士位を授けた。</strong></p>' +
+          '<p>鍵盤の上を駆ける名手に、皇帝から届いたのは勲章だけではない。ドイツ歴史博物館の年譜によれば、リストは自らの申請によってオーストリアの貴族位を得て、「フランツ・リッター・フォン・リスト」と名乗れるようになった。</p>' +
+          '<p>ただし、日本語版ウィキペディアは、リスト自身が公の場でその名を使ったことはなかったと記す。皇帝の名が音楽家の肩書に刻まれた一方、本人はその称号を前に出さなかった。華やかな演奏家の姿と、称号を遠ざけた距離が、ひとつの年に並んでいる。</p>'
       }
     }
   ];

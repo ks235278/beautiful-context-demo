@@ -13774,5 +13774,25 @@ window.BC_SOURCES = {
    "url": "https://www.sdda.jatdt.or.jp/theaters/1",
    "primary": false
   }
+ ],
+ "franz-liszt--franz-joseph-i": [
+  {
+   "title": "LeMO Biografie - Franz Liszt",
+   "site": "ドイツ歴史博物館",
+   "url": "https://www.dhm.de/lemo/biografie/franz-liszt",
+   "primary": true
+  },
+  {
+   "title": "フランツ・リスト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "Franz Joseph I",
+   "site": "Die Welt der Habsburger",
+   "url": "https://www.habsburger.net/en/persons/habsburg-emperor/franz-joseph-i",
+   "primary": true
+  }
  ]
 };
