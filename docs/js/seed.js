@@ -3365,6 +3365,13 @@
       credit: '作者 環境省COOL CHOICE／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:COOL_CHOICE_LEADERS_AWARD%E8%A1%A8%E5%BD%B0%E5%BC%8F17%E5%A4%AA%E7%94%B0.png',
       summary: '爆笑問題のメンバー。小説やエッセイも執筆し、テレビ・ラジオで活動する。'
+    },
+    gYamaguchiYoshiko: {
+      title: '山口淑子', type: '人物', year: '1920', creator: '歌手・俳優（1920–2014）',
+      slug: 'yamaguchi-yoshiko', order: 487, image: 'img/works/yamaguchi-yoshiko.jpg',
+      credit: '山口淑子の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Li_Xianglan.jpg',
+      summary: '李香蘭の名で戦前に活躍し、戦後は山口淑子として映画界に復帰した歌手・俳優。'
     }
   };
 
@@ -19872,6 +19879,34 @@
           '<p><strong>12月26日、太田光は新作小説『笑って人類！』について、カート・ヴォネガットから大きな影響を受けたと語った。</strong></p>' +
           '<p>2023年3月刊のこの小説は、極東の小国の首相が世界平和に向けて動く物語である。太田は、ヴォネガットの小説がSFに社会や政治を織り込み、茶化していく世界観を持つと説明し、自作にもその影響があると述べた。</p>' +
           '<p>さらに太田は、漫才やコント、小説を通じて、現実に起きていることをナンセンスに変える発想を語っている。ヴォネガットの作品を読む読者にとって、『笑って人類！』は、その影響が現在の日本の時事感覚とどう交わるかをたどる入口になる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kitaoji-rosanjin--yamaguchi-yoshiko',
+      createdAt: '2026-12-25T17:57:07.097Z',
+      updatedAt: '2026-12-25T17:57:07.097Z',
+      a: W.gKitaojiRosanjin,
+      b: W.gYamaguchiYoshiko,
+      context: {
+        routeName: '窯辺の歌声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '北鎌倉・星岡窯',
+        score: [4, 4, 4, 5],
+        headline: 'スターの歌声が\n魯山人の窯辺へ',
+        slug: 'kitaoji-rosanjin--yamaguchi-yoshiko',
+        relation: '北大路魯山人 ── 北鎌倉・星岡窯 ── 山口淑子',
+        leftStation: '魯山人',
+        rightStation: '山口淑子',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>魯山人は、結婚した山口淑子とイサム・ノグチに北鎌倉の住まいを提供し、二人はその敷地内で暮らした。</strong></p>' +
+          '<p>山口は李香蘭の名で映画と歌の両方で知られ、戦後は本名で日本映画界に戻った。歌手として録音した「何日君再来」などの音源は、後年のレコードにも収められている。</p>' +
+          '<p>大分県立美術館の展覧会解説によれば、1951年にノグチと結婚した山口は、魯山人が提供した北鎌倉の古い農家に同居した。窯のある暮らしの近くに、銀幕とレコードから届く歌声の持ち主が住んだ。その同じ場所が、彫刻家ノグチと魯山人を結ぶ仕事場でもあった。</p>'
       }
     }
   ];

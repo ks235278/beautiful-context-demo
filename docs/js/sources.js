@@ -14382,5 +14382,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%8D%E3%82%AC%E3%83%83%E3%83%88",
    "primary": false
   }
+ ],
+ "kitaoji-rosanjin--yamaguchi-yoshiko": [
+  {
+   "title": "20世紀の総合芸術家 イサム・ノグチ",
+   "site": "大分県立美術館",
+   "url": "https://www.opam.jp/exhibitions/detail/057a5245-ef48-45c1-a8ef-726efff55eed",
+   "primary": true
+  },
+  {
+   "title": "オムニバス［何日君再来 / 山口淑子（李香蘭）：TECE-3304］",
+   "site": "テイチクレコード",
+   "url": "https://www.teichiku.co.jp/catalog/teichiku/2015/TECE-3304.html",
+   "primary": true
+  },
+  {
+   "title": "北大路魯山人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E8%B7%AF%E9%AD%AF%E5%B1%B1%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "山口淑子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E6%B7%91%E5%AD%90",
+   "primary": false
+  }
  ]
 };
