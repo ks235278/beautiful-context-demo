@@ -13634,5 +13634,19 @@ window.BC_SOURCES = {
    "url": "https://plato.stanford.edu/entries/voltaire/",
    "primary": false
   }
+ ],
+ "blade-runner-2049--michael-green": [
+  {
+   "title": "Blade Runner 2049",
+   "site": "British Film Institute（BFI）",
+   "url": "https://bfidatadigipres.github.io/pdf/2021-09-04-blade-runner-2049.pdf#page=3",
+   "primary": true
+  },
+  {
+   "title": "Denis Villeneuve: The Path to Dune — Blade Runner 2049",
+   "site": "Sight & Sound（BFI）",
+   "url": "https://bfidatadigipres.github.io/pdf/2021-09-04-blade-runner-2049.pdf#page=1",
+   "primary": true
+  }
  ]
 };
