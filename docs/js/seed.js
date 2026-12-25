@@ -3372,6 +3372,13 @@
       credit: '山口淑子の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Li_Xianglan.jpg',
       summary: '李香蘭の名で戦前に活躍し、戦後は山口淑子として映画界に復帰した歌手・俳優。'
+    },
+    gHoriShigeru: {
+      title: '保利茂', type: '人物', year: '1901', creator: '政治家（1901–1979）',
+      slug: 'hori-shigeru', order: 488, image: 'img/works/hori-shigeru.jpg',
+      credit: '作者 朝日新聞社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hori_Shigeru.JPG',
+      summary: '佐賀県生まれの政治家。自民党幹事長、衆議院議長などを務めた。'
     }
   };
 
@@ -19907,6 +19914,34 @@
           '<p><strong>魯山人は、結婚した山口淑子とイサム・ノグチに北鎌倉の住まいを提供し、二人はその敷地内で暮らした。</strong></p>' +
           '<p>山口は李香蘭の名で映画と歌の両方で知られ、戦後は本名で日本映画界に戻った。歌手として録音した「何日君再来」などの音源は、後年のレコードにも収められている。</p>' +
           '<p>大分県立美術館の展覧会解説によれば、1951年にノグチと結婚した山口は、魯山人が提供した北鎌倉の古い農家に同居した。窯のある暮らしの近くに、銀幕とレコードから届く歌声の持ち主が住んだ。その同じ場所が、彫刻家ノグチと魯山人を結ぶ仕事場でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--hori-shigeru',
+      createdAt: '2026-12-25T18:22:31.806Z',
+      updatedAt: '2026-12-25T18:22:31.806Z',
+      a: W.zhou,
+      b: W.gHoriShigeru,
+      context: {
+        routeName: '海を渡る書簡',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '保利書簡',
+        score: [4, 4, 4, 3],
+        headline: '東京から北京へ、\n一通の書簡が渡る',
+        slug: 'zhou-enlai--hori-shigeru',
+        relation: '周恩来 ── 保利書簡 ── 保利茂',
+        leftStation: '周恩来',
+        rightStation: '保利茂',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1971年10月、東京から北京へ向かう美濃部亮吉に、保利茂は周恩来宛ての書簡を託した。二人の名を結ぶのは、国交正常化前の一通である。</strong></p>' +
+          '<p>当時、自民党幹事長だった保利は、書簡で中国を代表する政府を中華人民共和国と認め、両国関係を早く正常化する必要を説いた。さらに、政府間の話し合いに先立ち、自ら党を代表して訪中し、周恩来らと率直に話したいと願い出ている。</p>' +
+          '<p>書簡の日付は10月25日。国立国会図書館が所蔵する原資料の目録にも、保利から周恩来宛ての墨書書簡二通として記録されている。海を隔てた二人の間に届いたのは、外交の扉を開こうとする日本側政治家の言葉だった。</p>'
       }
     }
   ];

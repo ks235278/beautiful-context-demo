@@ -14408,5 +14408,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E6%B7%91%E5%AD%90",
    "primary": false
   }
+ ],
+ "zhou-enlai--hori-shigeru": [
+  {
+   "title": "保利茂関係文書目録",
+   "site": "国立国会図書館憲政資料室",
+   "url": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/horishigeru/index_horishigeru.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "保利書簡",
+   "site": "データベース「世界と日本」",
+   "url": "https://worldjpn.net/documents/texts/JPCH/19711025.O1J.html",
+   "primary": false
+  },
+  {
+   "title": "保利茂関係文書（その1）",
+   "site": "国立国会図書館リサーチ・ナビ",
+   "url": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/horishigeru",
+   "primary": true
+  },
+  {
+   "title": "保利茂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E5%88%A9%E8%8C%82",
+   "primary": false
+  }
  ]
 };
