@@ -14678,5 +14678,31 @@ window.BC_SOURCES = {
    "url": "https://www.starwars.com/films/star-wars-episode-vii-the-force-awakens/",
    "primary": true
   }
+ ],
+ "brazil--george-orwell": [
+  {
+   "title": "Brazil (1985)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/bb840dfa-f69d-576b-bd99-dfa28efd4595/brazil",
+   "primary": false
+  },
+  {
+   "title": "“Hollywood has been very timid these days”: Terry Gilliam on his 50-year directing career",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/interviews/terry-gilliam-his-50-year-directing-career",
+   "primary": true
+  },
+  {
+   "title": "Nineteen Eighty-Four",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+   "primary": true
+  },
+  {
+   "title": "Biography",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/biography/",
+   "primary": true
+  }
  ]
 };

@@ -3435,6 +3435,13 @@
       credit: '作者 User:Wiki Erudito／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Star_Wars_The_Force_Awakens.jpg',
       summary: 'J・J・エイブラムス監督による、スター・ウォーズ続三部作の第1作。砂漠の廃品回収人レイらが銀河の争いに巻き込まれる。'
+    },
+    gGeorgeOrwell: {
+      title: 'ジョージ・オーウェル', type: '人物', year: '1903', creator: '作家・ジャーナリスト（1903–1950）',
+      slug: 'george-orwell', order: 497, image: 'img/works/george-orwell.jpg',
+      credit: '作者 BBC／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George-orwell-BBC.jpg',
+      summary: 'イギリスの作家、ジャーナリスト。本名はエリック・アーサー・ブレアで、『動物農場』『1984年』などを著した。'
     }
   };
 
@@ -20306,6 +20313,34 @@
           '<p><strong>東京で撮られた黒澤明の『天国と地獄』を、J・J・エイブラムスは2015年の『フォースの覚醒』準備中に見直し、場面の振付と構図を学んだ。</strong></p>' +
           '<p>エイブラムスが見たのは、黒澤作品のなかでも『天国と地獄』である。2015年11月、米誌『Empire』の発言として紹介された記事で、彼は同作の「場面の振付と構図」を「信じがたい」と評し、普段なら『スター・ウォーズ』に結びつけて考えなかった作品だとも語った。</p>' +
           '<p>ここで渡ったのは物語の筋ではなく、画面をどう組み、人物をどう動かすかという映画の技法だった。横浜を舞台にした日本映画の見方が、遠い銀河を描くハリウッド作品の準備に持ち込まれたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-brazil--george-orwell',
+      createdAt: '2026-12-25T23:26:02.504Z',
+      updatedAt: '2026-12-25T23:26:02.504Z',
+      a: W.brazil,
+      b: W.gGeorgeOrwell,
+      context: {
+        routeName: 'ディストピアの継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『1984年』',
+        score: [3, 4, 4, 5],
+        headline: '『1984年』の影は\n題名にも宿る',
+        slug: 'brazil--george-orwell',
+        relation: 'テリー・ギリアム『未来世紀ブラジル』 ── 『1984年』 ── ジョージ・オーウェル',
+        leftStation: '未来世紀ブラジル',
+        rightStation: 'ジョージ・オーウェル',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『未来世紀ブラジル』の仮題「1984½」は、ジョージ・オーウェルの『1984年』とフェデリコ・フェリーニの『8½』を重ねたものだった。</strong></p>' +
+          '<p>英国映画協会（BFI）は、この題が二つの影響を示すと記している。ギリアムは2025年のBFIインタビューで、『8½』は見ていたが『1984年』は読んでいなかったと語った。小説の翻案ではなく、題名と全体主義的な世界像にオーウェルの影を引き受けた映画である。</p>' +
+          '<p>オーウェルの小説は1949年刊。党が過去を書き換える真理省や、監視を象徴するビッグ・ブラザーを通じて、権力と情報統制を描く。1985年の映画は、巨大な官僚機構に翻弄される個人を、ギリアム独自の幻想的な映像と風刺で組み立てた。受け継いだのは監視と官僚制への警戒であり、変わったのはそれを語る調子と形式だ。</p>'
       }
     }
   ];
