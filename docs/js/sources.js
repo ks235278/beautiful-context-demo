@@ -13880,5 +13880,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
    "primary": false
   }
+ ],
+ "kojiki--suiko-tenno": [
+  {
+   "title": "1.古事記",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/01.html",
+   "primary": true
+  },
+  {
+   "title": "『古事記』あらすじ",
+   "site": "國學院大學 古典文化学事業",
+   "url": "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/",
+   "primary": false
+  },
+  {
+   "title": "古事記（下巻）",
+   "site": "国立国会図書館デジタルコレクション（Wikimedia Commons掲載資料）",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/NDL1055532_%E5%8F%A4%E4%BA%8B%E8%A8%98_part2.pdf#page=56",
+   "primary": true
+  },
+  {
+   "title": "推古天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%8E%A8%E5%8F%A4%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "File:Empress Suiko by Tosa Mitsuyoshi 1726 Eifukuji Osaka.png",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Empress_Suiko_by_Tosa_Mitsuyoshi_1726_Eifukuji_Osaka.png",
+   "primary": false
+  }
  ]
 };

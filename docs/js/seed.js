@@ -3253,6 +3253,13 @@
       credit: '古賀峯一の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Koga_Mineichi_3.jpg',
       summary: '佐賀県生まれの海軍軍人。連合艦隊司令長官を務め、1944年に殉職した。'
+    },
+    gSuikoTenno: {
+      title: '推古天皇', type: '人物', year: '0554', creator: '天皇（554–628）',
+      slug: 'suiko-tenno', order: 471, image: 'img/works/suiko-tenno.jpg',
+      credit: '作者 Tosa Mitsuyoshi／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Suiko_by_Tosa_Mitsuyoshi_1726_Eifukuji_Osaka.png',
+      summary: '日本の第33代天皇。『古事記』では豊御食炊屋比売命と記され、同書の最後にその治世が置かれる。'
     }
   };
 
@@ -19115,6 +19122,34 @@
           '<p><strong>多磨霊園の著名人墓所案内には、古賀峯一の墓所が「7区・特・1側・3番」と記されている。</strong></p>' +
           '<p>園内を歩く人にとって、区・種・側・番は墓所を探すための道しるべだ。都の案内図は古賀を「海軍元帥」と記し、7区の特種、1側3番に位置を示している。</p>' +
           '<p>古賀は1885年生まれの海軍軍人で、連合艦隊司令長官を務めた。名誉霊域という呼び名だけでなく、公式の墓所案内に残る区画番号までたどると、多磨霊園の地図は軍人の経歴を土地に結びつける索引にもなる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kojiki--suiko-tenno',
+      createdAt: '2026-12-25T06:09:10.336Z',
+      updatedAt: '2026-12-25T06:09:10.336Z',
+      a: W.gKojiki,
+      b: W.gSuikoTenno,
+      context: {
+        routeName: '書の終着点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '推古天皇代',
+        score: [3, 3, 4, 5],
+        headline: '神話から始まる書は、\n推古の代で閉じる。',
+        slug: 'kojiki--suiko-tenno',
+        relation: '『古事記』 ── 推古天皇代 ── 推古天皇',
+        leftStation: '『古事記』',
+        rightStation: '推古天皇',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>神代の創世神話から始まる『古事記』は、推古天皇の治世を記して筆を置く。</strong></p>' +
+          '<p>下巻の末尾で、彼女は「豊御食炊屋比賣命」と記され、小治田宮で天下を治めた年数と陵の移転が簡潔に記される。國學院大學の解説も、推古天皇代の記述をもって『古事記』が終わると確認している。</p>' +
+          '<p>この接点は、後世の呼び名と書中の名の違いにも表れる。現在一般に用いられる「推古天皇」という名に対し、『古事記』本文は豊御食炊屋比賣命と記し、女性天皇の治世を古代の物語と系譜の連なりの最後に置いた。</p>'
       }
     }
   ];
