@@ -14316,5 +14316,25 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/6200/index.html",
    "primary": true
   }
+ ],
+ "shimazu-nariakira--saigo-takamori": [
+  {
+   "title": "西郷隆盛｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/85/",
+   "primary": true
+  },
+  {
+   "title": "西郷 隆盛（さいごう たかもり）｜人物編",
+   "site": "国立国会図書館 国際子ども図書館",
+   "url": "https://www.kodomo.go.jp/yareki/person/person_14.html",
+   "primary": true
+  },
+  {
+   "title": "4 薩摩藩の組織体制",
+   "site": "鹿児島県",
+   "url": "https://www.pref.kagoshima.jp/af23/documents/71317_20190322183444-1.pdf#page=28",
+   "primary": true
+  }
  ]
 };
