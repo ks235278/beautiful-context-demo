@@ -13728,5 +13728,25 @@ window.BC_SOURCES = {
    "url": "https://www.simonandschuster.net/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780684830421",
    "primary": true
   }
+ ],
+ "alfred-hitchcock--salvador-dali": [
+  {
+   "title": "Spellbound. 1945. Directed by Alfred Hitchcock",
+   "site": "MoMA",
+   "url": "https://www.moma.org/interactives/exhibitions/1999/hitchcock/film_listings4.html",
+   "primary": true
+  },
+  {
+   "title": "Discovering Dalí in Book Illustrations, Part 3",
+   "site": "Salvador Dalí Museum",
+   "url": "https://thedali.org/exhibit/discovering-dali-in-book-illustrations-part-3/",
+   "primary": true
+  },
+  {
+   "title": "アルフレッド・ヒッチコック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF",
+   "primary": false
+  }
  ]
 };

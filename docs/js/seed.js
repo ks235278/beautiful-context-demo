@@ -3204,6 +3204,13 @@
       credit: '作者 Eva Rinaldi／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Joel_Edgerton,_Baz_Luhrmann,_Elizabeth_Debicki,_Carey_Mulligan,_Tobey_Maguire_and_Catherine_Martin.jpg',
       summary: 'F・スコット・フィッツジェラルドの小説をバズ・ラーマンが映画化。レオナルド・ディカプリオらが出演する。'
+    },
+    gSalvadorDali: {
+      title: 'サルバドール・ダリ', type: '人物', year: '1904', creator: '画家（1904–1989）',
+      slug: 'salvador-dali', order: 464, image: 'img/works/salvador-dali.jpg',
+      credit: '作者 Van Vechten, Carl, 1880-1964.／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg',
+      summary: 'スペイン出身の画家。シュルレアリスムを代表する作家の一人で、映画や舞台の仕事にも関わった。'
     }
   };
 
@@ -18870,6 +18877,34 @@
           '<p><strong>2013年の『華麗なるギャツビー』は、1925年に刊行されたフィッツジェラルドの小説をスクリーンへ移した作品だ。</strong></p>' +
           '<p>原作の舞台は1922年のニューヨーク近郊。中西部から来たニック・キャラウェイが、隣人で大富豪のジェイ・ギャツビーの華やかな世界に引き寄せられていく。映画もその小説をもとに、バズ・ラーマンが監督と脚本を担った。</p>' +
           '<p>邦題が『グレート・ギャツビー』ではなく『華麗なるギャツビー』となったことで、同じ物語が別の棚に並ぶ。小説の題が「偉大さ」を掲げる一方、映画の題はまず豪華さを前面に出す。題の違いを入口に、原作と映像化の見せ方を比べられる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-alfred-hitchcock--salvador-dali',
+      createdAt: '2026-12-25T02:48:03.678Z',
+      updatedAt: '2026-12-25T02:48:03.678Z',
+      a: W.gAlfredHitchcock,
+      b: W.gSalvadorDali,
+      context: {
+        routeName: '夢の設計図',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『白い恐怖』の夢の場面',
+        score: [4, 4, 5, 5],
+        headline: '夢を描いた画家\n映画に現れた。',
+        slug: 'alfred-hitchcock--salvador-dali',
+        relation: 'アルフレッド・ヒッチコック ── 『白い恐怖』の夢の場面 ── サルバドール・ダリ',
+        leftStation: 'ヒッチコック',
+        rightStation: 'サルバドール・ダリ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>ヒッチコックは映画『白い恐怖』の夢の場面を、サルバドール・ダリにデザインさせた。</strong></p>' +
+          '<p>1945年公開のこの映画では、記憶を失った男と、彼を診る精神分析医の物語が展開する。MoMAによれば、ヒッチコックがダリに求めたのは、夢を映画でよくあるぼやけた映像ではなく、明晰で鋭いイメージとして見せることだった。</p>' +
+          '<p>ダリのデザインは、映画の中で夢を物語る場面に結びついた。ダリ美術館も、彼が映画のセット、とくに夢の場面の制作に関わったと記している。絵画のシュルレアリスムが、ハリウッド映画の夢の視覚表現に持ち込まれた仕事である。</p>'
       }
     }
   ];
