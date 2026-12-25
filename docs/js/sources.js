@@ -14606,5 +14606,31 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/240/",
    "primary": true
   }
+ ],
+ "showa-emperor--harry-s-truman": [
+  {
+   "title": "連合国最高司令官の権限に関するマッカーサーへの通達 1945年9月6日",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/constitution/shiryo/01/023shoshi.html",
+   "primary": true
+  },
+  {
+   "title": "Message Approved by the President Concerning the Extent of General MacArthur's Authority in Japan",
+   "site": "Harry S. Truman Library",
+   "url": "https://www.trumanlibrary.gov/library/public-papers/145/message-approved-president-concerning-extent-general-macarthurs-authority",
+   "primary": true
+  },
+  {
+   "title": "昭和天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "ハリー・S・トルーマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BBS%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  }
  ]
 };

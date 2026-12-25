@@ -3414,6 +3414,13 @@
       credit: '作者 益本重雄, 藤沢音吉／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Uchimura_Kanzo.jpg',
       summary: '聖書研究を柱に、既存の教派によらない無教会主義を唱えた思想家。『聖書之研究』を創刊し、日露戦争時には非戦論を主張した。'
+    },
+    gHarrySTruman: {
+      title: 'ハリー・S・トルーマン', type: '人物', year: '1884', creator: 'アメリカ合衆国大統領（1884–1972）',
+      slug: 'harry-s-truman', order: 494, image: 'img/works/harry-s-truman.jpg',
+      credit: '作者 National Archives and Records Administration. Office of Pres／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg',
+      summary: 'アメリカ合衆国第33代大統領。第二次世界大戦終結時に大統領を務めた。'
     }
   };
 
@@ -20201,6 +20208,34 @@
           '<p><strong>小山内薫は高校時代に内村鑑三に入門し、内村の夏期講談会にも参加した。後に新劇の革新を担う演出家が、青年期には聖書研究の場にいた。</strong></p>' +
           '<p>内村は『東京独立雑誌』の廃刊後、1900年に第一回夏期講談会を開いた。小山内は青山士や荻原碌山らとともに参加し、内村の主宰する雑誌の編集も手伝ったと記されている。</p>' +
           '<p>講談会は翌年以降も続き、1902年の第三回には小山内も出席した。国立国会図書館は内村を思想家・宗教家として紹介し、聖書研究を柱に無教会主義を唱えたと記す。小山内が後に築地小劇場などで進めた演劇革新とは異なる領域だが、その出発前に二人を結んだのは、聖書を学ぶ青年たちの集まりだった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-showa-emperor--harry-s-truman',
+      createdAt: '2026-12-25T22:11:19.232Z',
+      updatedAt: '2026-12-25T22:11:19.232Z',
+      a: W.gShowaEmperor,
+      b: W.gHarrySTruman,
+      context: {
+        routeName: '占領の指令線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'マッカーサーへの権限通達',
+        score: [4, 3, 4, 4],
+        headline: '天皇の権限を従属させた\n差出人はトルーマン',
+        slug: 'showa-emperor--harry-s-truman',
+        relation: '昭和天皇 ── マッカーサーへの権限通達 ── ハリー・S・トルーマン',
+        leftStation: '昭和天皇',
+        rightStation: 'トルーマン',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1945年9月6日、トルーマンは日本の天皇と政府の統治権を連合国最高司令官マッカーサーの権限に従属させる通達を承認した。</strong></p>' +
+          '<p>通達は、日本の管理を日本政府を通じて行う一方、必要ならマッカーサーが直接行動し、武力も用いられると定めた。昭和天皇の戦後の立場は、天皇自身だけでなく、占領を指揮する側の権限を定めた文書にも記されている。</p>' +
+          '<p>この通達を承認したトルーマンは、1972年12月26日に没した。日付からたどると、彼の名は昭和天皇とマッカーサーの会見写真をめぐる記述にも現れる。だが、両者を結ぶ確かな線は、写真の場面より先に、占領の権限を定めた1945年の文書に引かれていた。</p>'
       }
     }
   ];
