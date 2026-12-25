@@ -14492,5 +14492,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%8A%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%88",
    "primary": false
   }
+ ],
+ "godzilla-1954--ishiro-honda": [
+  {
+   "title": "ゴジラ / Godzilla",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/godzilla/",
+   "primary": true
+  },
+  {
+   "title": "[NFAJ]所蔵映画フィルム検索システム：ゴジラ",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=15118&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=121292",
+   "primary": true
+  }
  ]
 };
