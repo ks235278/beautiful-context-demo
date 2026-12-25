@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tama-cemetery--koga-mineichi/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/godzilla-raids-again--tomoyuki-tanaka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hideo-itokawa--ki-44-shoki/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--francis-bacon/</loc><lastmod>2026-12-25</lastmod></url>
@@ -176,7 +177,7 @@
   <url><loc>https://beautifulcontext.com/c/haruki-murakami--kurt-vonnegut/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jackie-chan--teresa-teng/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--werner-herzog/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tama-cemetery--togo-heihachiro/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tama-cemetery--togo-heihachiro/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jimi-hendrix--james-bond/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rock-and-roll-hall-of-fame--elvis-presley/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/phantom-of-the-opera-musical--frederick-forsyth/</loc><lastmod>2026-12-21</lastmod></url>
@@ -320,7 +321,7 @@
   <url><loc>https://beautifulcontext.com/c/matsuda-seiko--disneyland-anaheim/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/martin-scorsese--michael-jackson/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--ueno-station/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tama-cemetery--yamamoto-isoroku/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tama-cemetery--yamamoto-isoroku/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--broadway-manhattan/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/terry-gilliam--johnny-depp/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/norwegian-wood--haruki-murakami/</loc><lastmod>2026-12-21</lastmod></url>
@@ -348,7 +349,7 @@
   <url><loc>https://beautifulcontext.com/c/downfall--wolfsschanze/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hosono-haruomi--titanic-1997/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--hosono-masabumi/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/hosono-masabumi--tama-cemetery/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hosono-masabumi--tama-cemetery/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner--philip-k-dick/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner-2049--vladimir-nabokov/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--nishiwaki-junzaburo/</loc><lastmod>2026-12-21</lastmod></url>
@@ -574,6 +575,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/tama-cemetery/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/koga-mineichi/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/godzilla-raids-again/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tomoyuki-tanaka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hideo-itokawa/</loc><lastmod>2026-12-25</lastmod></url>
@@ -828,7 +831,6 @@
   <url><loc>https://beautifulcontext.com/w/haruki-murakami/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kurt-vonnegut/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jackie-chan/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/tama-cemetery/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/togo-heihachiro/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jimi-hendrix/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/phantom-of-the-opera-musical/</loc><lastmod>2026-12-21</lastmod></url>

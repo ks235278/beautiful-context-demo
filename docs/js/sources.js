@@ -13860,5 +13860,25 @@ window.BC_SOURCES = {
    "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari12.pdf#page=24",
    "primary": true
   }
+ ],
+ "tama-cemetery--koga-mineichi": [
+  {
+   "title": "東京都多磨霊園案内",
+   "site": "東京都公園協会",
+   "url": "https://www.tokyo-park.or.jp/reien/tama/assets/files/tama_map.pdf?date=20260414204007#page=2",
+   "primary": true
+  },
+  {
+   "title": "古賀峯一",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%B3%80%E5%B3%AF%E4%B8%80",
+   "primary": false
+  },
+  {
+   "title": "多磨霊園",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%A3%A8%E9%9C%8A%E5%9C%92",
+   "primary": false
+  }
  ]
 };

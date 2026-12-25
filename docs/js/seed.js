@@ -3246,6 +3246,13 @@
       credit: '田中友幸の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tomoyuki_Tanaka.jpg',
       summary: '東宝を中心に活動した映画プロデューサー。『ゴジラ』シリーズをはじめ、数多くの映画を手がけた。'
+    },
+    gKogaMineichi: {
+      title: '古賀峯一', type: '人物', year: '1885', creator: '海軍軍人（1885–1944）',
+      slug: 'koga-mineichi', order: 470, image: 'img/works/koga-mineichi.jpg',
+      credit: '古賀峯一の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Koga_Mineichi_3.jpg',
+      summary: '佐賀県生まれの海軍軍人。連合艦隊司令長官を務め、1944年に殉職した。'
     }
   };
 
@@ -19080,6 +19087,34 @@
           '<p><strong>『ゴジラの逆襲』で製作を担ったのは、田中友幸である。国立映画アーカイブの記録と東宝の作品紹介が、ともにその名をスタッフ欄に記している。</strong></p>' +
           '<p>1954年公開の第1作『ゴジラ』が大ヒットすると、東宝は続編の企画に動いた。シリーズ第2作として翌1955年に公開された本作は、ゴジラと新怪獣アンギラスの対決を描く。</p>' +
           '<p>田中は第1作から続編へ、作品を成立させる製作の役割で関わった。後年の1984年版『ゴジラ』でも製作・原案を務めており、シリーズの節目に名を連ねるプロデューサーだったことが、作品のクレジットから見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tama-cemetery--koga-mineichi',
+      createdAt: '2026-12-25T05:43:34.825Z',
+      updatedAt: '2026-12-25T05:43:34.825Z',
+      a: W.gTamaCemetery,
+      b: W.gKogaMineichi,
+      context: {
+        routeName: '名誉霊域の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '7区特種1側3番',
+        score: [3, 3, 3, 4],
+        headline: '木立の霊園に\n元帥の区画',
+        slug: 'tama-cemetery--koga-mineichi',
+        relation: '多磨霊園 ── 7区特種1側3番 ── 古賀峯一',
+        leftStation: '多磨霊園',
+        rightStation: '古賀峯一',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>多磨霊園の著名人墓所案内には、古賀峯一の墓所が「7区・特・1側・3番」と記されている。</strong></p>' +
+          '<p>園内を歩く人にとって、区・種・側・番は墓所を探すための道しるべだ。都の案内図は古賀を「海軍元帥」と記し、7区の特種、1側3番に位置を示している。</p>' +
+          '<p>古賀は1885年生まれの海軍軍人で、連合艦隊司令長官を務めた。名誉霊域という呼び名だけでなく、公式の墓所案内に残る区画番号までたどると、多磨霊園の地図は軍人の経歴を土地に結びつける索引にもなる。</p>'
       }
     }
   ];
