@@ -14580,5 +14580,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.kashihara.nara.jp/kanko_bunka_sports/rekishi_bunkazai/6/5/1/4/1/11176.html",
    "primary": true
   }
+ ],
+ "osanai-kaoru--uchimura-kanzo": [
+  {
+   "title": "小山内薫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%86%85%E8%96%AB",
+   "primary": false
+  },
+  {
+   "title": "内村鑑三",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E6%9D%91%E9%91%91%E4%B8%89",
+   "primary": false
+  },
+  {
+   "title": "日本キリスト教文学の源流から開花へ—近代プロテスタント作家と現代カトリック作家概説—",
+   "site": "ノートルダム清心女子大学学術機関リポジトリ",
+   "url": "https://ndsu.repo.nii.ac.jp/record/2000201/files/kibunken-43_03.pdf",
+   "primary": false
+  },
+  {
+   "title": "内村鑑三｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/240/",
+   "primary": true
+  }
  ]
 };

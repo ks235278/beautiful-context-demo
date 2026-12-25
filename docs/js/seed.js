@@ -3407,6 +3407,13 @@
       credit: '『日本書紀』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nihonshoki_tanaka_version.jpg',
       summary: '神代から持統天皇までの歴史を記した、全30巻の勅撰国史。720年に完成したとされる。'
+    },
+    gUchimuraKanzo: {
+      title: '内村鑑三', type: '人物', year: '1861', creator: 'キリスト教思想家（1861–1930）',
+      slug: 'uchimura-kanzo', order: 493, image: 'img/works/uchimura-kanzo.jpg',
+      credit: '作者 益本重雄, 藤沢音吉／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Uchimura_Kanzo.jpg',
+      summary: '聖書研究を柱に、既存の教派によらない無教会主義を唱えた思想家。『聖書之研究』を創刊し、日露戦争時には非戦論を主張した。'
     }
   };
 
@@ -20166,6 +20173,34 @@
           '<p><strong>『日本書紀』に記された難波宮の場所は、発掘調査によって大極殿の遺構が見つかった史跡へと結びついた。</strong></p>' +
           '<p>日本遺産ポータルによると、難波宮の所在地は『日本書紀』や『続日本紀』に記されていたが、山根徳太郎を中心とする調査で、現在の史跡指定地とその周辺にあることが明らかになった。調査では、同じ場所に重なる二つの時期の宮殿遺構が確認された。</p>' +
           '<p>史跡公園では、後期難波宮の大極殿基壇が復元表示されている。書物に残った宮の記録と、地中から見つかった宮殿の跡。その接点に立つと、『日本書紀』は遠い時代の記録であると同時に、いまの地図へつながる手がかりにもなる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-osanai-kaoru--uchimura-kanzo',
+      createdAt: '2026-12-25T21:47:35.448Z',
+      updatedAt: '2026-12-25T21:47:35.448Z',
+      a: W.gOsanaiKaoru,
+      b: W.gUchimuraKanzo,
+      context: {
+        routeName: '夏期講談会',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '内村鑑三の夏期講談会',
+        score: [4, 4, 3, 4],
+        headline: '演劇の革新者は\n聖書講義に通った',
+        slug: 'osanai-kaoru--uchimura-kanzo',
+        relation: '小山内薫 ── 内村鑑三の夏期講談会 ── 内村鑑三',
+        leftStation: '小山内薫',
+        rightStation: '内村鑑三',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>小山内薫は高校時代に内村鑑三に入門し、内村の夏期講談会にも参加した。後に新劇の革新を担う演出家が、青年期には聖書研究の場にいた。</strong></p>' +
+          '<p>内村は『東京独立雑誌』の廃刊後、1900年に第一回夏期講談会を開いた。小山内は青山士や荻原碌山らとともに参加し、内村の主宰する雑誌の編集も手伝ったと記されている。</p>' +
+          '<p>講談会は翌年以降も続き、1902年の第三回には小山内も出席した。国立国会図書館は内村を思想家・宗教家として紹介し、聖書研究を柱に無教会主義を唱えたと記す。小山内が後に築地小劇場などで進めた演劇革新とは異なる領域だが、その出発前に二人を結んだのは、聖書を学ぶ青年たちの集まりだった。</p>'
       }
     }
   ];
