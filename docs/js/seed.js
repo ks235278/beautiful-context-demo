@@ -3239,6 +3239,13 @@
       credit: '二式単座戦闘機 鍾馗の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakajima_Ki-44-II_Otsu_at_Clark_1945.jpg',
       summary: '旧日本陸軍の単座戦闘機。大型エンジンを搭載して速度を追求し、戦争後半には高速爆撃機の迎撃に使われた。'
+    },
+    gTomoyukiTanaka: {
+      title: '田中友幸', type: '人物', year: '1910', creator: '映画プロデューサー（1910–1997）',
+      slug: 'tomoyuki-tanaka', order: 469, image: 'img/works/tomoyuki-tanaka.jpg',
+      credit: '田中友幸の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tomoyuki_Tanaka.jpg',
+      summary: '東宝を中心に活動した映画プロデューサー。『ゴジラ』シリーズをはじめ、数多くの映画を手がけた。'
     }
   };
 
@@ -19045,6 +19052,34 @@
           '<p><strong>糸川英夫は、後に日本のロケット開発を率いる前、中島飛行機で二式単座戦闘機「鍾馗」の設計に関わった。</strong></p>' +
           '<p>国分寺市の解説によれば、糸川は1935年に中島飛行機へ入り、九七式戦闘機に続いて「隼」や「鍾馗」を手がけた。鍾馗は1940年に初飛行した機体で、旧日本陸軍最初の重戦闘機とされる。</p>' +
           '<p>鍾馗は大きなエンジンを積み、速度を重視した。広島市交通科学館の収蔵資料では、最大速度は二型丙で時速605キロとされ、大戦後半には高速爆撃機の迎撃に使われたという。糸川自身も戦後の著書で、鍾馗を自分の最高傑作と記したと伝わる。後年のロケット研究から振り返ると、空を飛ぶ技術者としての出発点がこの機体にも刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-godzilla-raids-again--tomoyuki-tanaka',
+      createdAt: '2026-12-25T05:17:27.852Z',
+      updatedAt: '2026-12-25T05:17:27.852Z',
+      a: W.gGodzillaRaidsAgain,
+      b: W.gTomoyukiTanaka,
+      context: {
+        routeName: '続編の製作者',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '製作',
+        score: [2, 4, 4, 4],
+        headline: '続編の舞台裏に、\n田中友幸の名がある。',
+        slug: 'godzilla-raids-again--tomoyuki-tanaka',
+        relation: '『ゴジラの逆襲』 ── 製作 ── 田中友幸',
+        leftStation: 'ゴジラの逆襲',
+        rightStation: '田中友幸',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>『ゴジラの逆襲』で製作を担ったのは、田中友幸である。国立映画アーカイブの記録と東宝の作品紹介が、ともにその名をスタッフ欄に記している。</strong></p>' +
+          '<p>1954年公開の第1作『ゴジラ』が大ヒットすると、東宝は続編の企画に動いた。シリーズ第2作として翌1955年に公開された本作は、ゴジラと新怪獣アンギラスの対決を描く。</p>' +
+          '<p>田中は第1作から続編へ、作品を成立させる製作の役割で関わった。後年の1984年版『ゴジラ』でも製作・原案を務めており、シリーズの節目に名を連ねるプロデューサーだったことが、作品のクレジットから見えてくる。</p>'
       }
     }
   ];

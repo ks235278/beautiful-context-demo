@@ -13834,5 +13834,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B7%9D%E8%8B%B1%E5%A4%AB",
    "primary": false
   }
+ ],
+ "godzilla-raids-again--tomoyuki-tanaka": [
+  {
+   "title": "ゴジラの逆襲",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=74177",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲",
+   "site": "TOHO entertainment ONLINE",
+   "url": "https://tohoentertainmentonline.com/shop/e/eGS102/",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B8%E3%83%A9%E3%81%AE%E9%80%86%E8%A5%B2",
+   "primary": false
+  },
+  {
+   "title": "田中友幸（たなか ともゆき）",
+   "site": "中野区立図書館",
+   "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari12.pdf#page=24",
+   "primary": true
+  }
  ]
 };
