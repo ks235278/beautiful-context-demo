@@ -13932,5 +13932,19 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/shapiro-year-of-lear/",
    "primary": false
   }
+ ],
+ "did-someone-happen-to-mention-me--macbeth-shakespeare": [
+  {
+   "title": "ドラマ『俺のことなんか言ってた？』制作の裏側に迫る……　宮藤官九郎 × 磯山晶のスペシャルトークの一部を特別に公開！",
+   "site": "Web河出（河出書房新社）",
+   "url": "https://web.kawade.co.jp/tameshiyomi/273270/",
+   "primary": true
+  },
+  {
+   "title": "Netflixシリーズ 「俺のこと、なんか言ってた？」 -- 第3弾キャスト情報発表！",
+   "site": "About Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-additional-cast-announcement",
+   "primary": true
+  }
  ]
 };
