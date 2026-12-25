@@ -14204,5 +14204,25 @@ window.BC_SOURCES = {
    "url": "https://www.nfaj.go.jp/FC/NFC_Calendar/1999-06-08/kaisetsu.html",
    "primary": false
   }
+ ],
+ "danny-elfman--paul-thomas-anderson": [
+  {
+   "title": "『マグノリア』来日記者会見",
+   "site": "CINEMA WERDE",
+   "url": "https://www.werde.com/movie/interview/magnolia.html",
+   "primary": true
+  },
+  {
+   "title": "Paul Thomas Anderson",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/person/paul-thomas-anderson/",
+   "primary": false
+  },
+  {
+   "title": "About — Danny Elfman",
+   "site": "Danny Elfman 公式サイト",
+   "url": "https://www.dannyelfman.com/about",
+   "primary": true
+  }
  ]
 };

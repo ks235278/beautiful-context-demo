@@ -3323,6 +3323,13 @@
       credit: '作者 朝日新聞社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakamura_Shin%27ichiro.JPG',
       summary: '小説家、文芸評論家、詩人。三島由紀夫の小説『潮騒』を原作とする最初の映画で、脚本を担当した。'
+    },
+    gPaulThomasAnderson: {
+      title: 'ポール・トーマス・アンダーソン', type: '人物', year: '1970', creator: '映画監督・脚本家（1970–）',
+      slug: 'paul-thomas-anderson', order: 481, image: 'img/works/paul-thomas-anderson.jpg',
+      credit: '作者 Raph_PH／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Paul_Thomas_Anderson_in_2025.jpg',
+      summary: 'アメリカの映画監督・脚本家。『ブギーナイツ』『マグノリア』『ゼア・ウィル・ビー・ブラッド』などを手がけた。'
     }
   };
 
@@ -19606,6 +19613,34 @@
           '<p><strong>1997年12月25日に没した中村真一郎は、三島由紀夫の小説『潮騒』を原作とする1954年の映画で、谷口千吉とともに脚本を担った。</strong></p>' +
           '<p>小説『潮騒』は1954年に刊行され、同年、谷口監督による映画になった。三島の物語を映画の台詞へ移す仕事に中村が加わったことは、国立映画アーカイブの作品情報にも記録されている。</p>' +
           '<p>二人の接点は、同じ文学の時代を生きたというだけではない。三島の小説が映画へ渡るその場で、中村は脚本家として原作とスクリーンをつないだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-danny-elfman--paul-thomas-anderson',
+      createdAt: '2026-12-25T12:56:01.476Z',
+      updatedAt: '2026-12-25T12:56:01.476Z',
+      a: W.gDannyElfman,
+      b: W.gPaulThomasAnderson,
+      context: {
+        routeName: '映画とポップ音楽',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『マグノリア』来日記者会見',
+        score: [4, 3, 4, 4],
+        headline: '群像劇の監督が、\nエルフマンを聴いた。',
+        slug: 'danny-elfman--paul-thomas-anderson',
+        relation: 'ダニー・エルフマン ── 『マグノリア』来日記者会見 ── ポール・トーマス・アンダーソン',
+        leftStation: 'ダニー・エルフマン',
+        rightStation: 'P・T・アンダーソン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>『マグノリア』の来日記者会見で、ポール・トーマス・アンダーソンは、十代の音楽の影響を尋ねられ、ダニー・エルフマンのポップ音楽と映画音楽が大好きだと語った。</strong></p>' +
+          '<p>会見記録によれば、彼はエイミー・マンのデモを聴いたことから『マグノリア』の考えがまとまり、曲や歌が作品の大きな位置を占めたと説明している。そこへ、十代に聴いた音楽の話としてエルフマンの名が現れる。映画の内側を形づくった歌と、監督自身が聴き込んだ映画音楽が、ひとつの会見の場で交差した。</p>' +
+          '<p>画面の外では、監督はエルフマンの音を聴くファンだった。画面の中では、複数の人物の人生が絡み合う『マグノリア』に、エイミー・マンの歌が深く入り込む。ひとりの監督の耳をたどると、映画の物語と、映画音楽への憧れが同じ場所に響いている。</p>'
       }
     }
   ];
