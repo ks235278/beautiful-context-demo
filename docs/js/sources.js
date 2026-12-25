@@ -13688,5 +13688,19 @@ window.BC_SOURCES = {
    "url": "https://www.gutenberg.org/files/30120/30120-h/30120-h.htm",
    "primary": true
   }
+ ],
+ "ozu-yasujiro--wim-wenders": [
+  {
+   "title": "Tokyo-Ga",
+   "site": "Wim Wenders Stiftung",
+   "url": "https://wimwendersstiftung.de/en/film/tokyo-ga-2/",
+   "primary": true
+  },
+  {
+   "title": "Tokyo-Ga (1985)",
+   "site": "IDFA Archive",
+   "url": "https://www.idfa.nl/en/film/33f14ba6-1b20-4195-a421-8affa468f2b2/tokyo-ga/",
+   "primary": false
+  }
  ]
 };
