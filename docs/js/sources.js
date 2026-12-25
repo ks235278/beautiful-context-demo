@@ -13668,5 +13668,25 @@ window.BC_SOURCES = {
    "url": "https://www.meihaku.jp/hikarukimihe/hikarukimihe-kiyomzudera/",
    "primary": false
   }
+ ],
+ "jorge-luis-borges--the-happy-prince": [
+  {
+   "title": "An Autobiographical Essay",
+   "site": "The New Yorker（掲載文のPDF）",
+   "url": "https://gwern.net/doc/borges/1971-borges-anautobiographicalessay.pdf#page=8",
+   "primary": true
+  },
+  {
+   "title": "Chronology",
+   "site": "The Oxford Handbook of Jorge Luis Borges",
+   "url": "https://academic.oup.com/edited-volume/56476/chapter/478577800",
+   "primary": false
+  },
+  {
+   "title": "The Happy Prince and Other Tales",
+   "site": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/30120/30120-h/30120-h.htm",
+   "primary": true
+  }
  ]
 };

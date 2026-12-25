@@ -3192,6 +3192,11 @@
       credit: '作者 Tosa Mitsuoki／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ch5_wakamurasaki.jpg',
       summary: '紫式部による平安時代の長編物語。光源氏らを中心に、宮廷の人々の生と心情を描く。'
+    },
+    gTheHappyPrince: {
+      title: '『幸福な王子』', type: '小説', year: '1888', creator: 'オスカー・ワイルド',
+      slug: 'the-happy-prince', order: 462, image: '',
+      summary: 'オスカー・ワイルドが1888年に刊行した短編小説。短編集『幸福な王子その他の物語』に収録された。'
     }
   };
 
@@ -18774,6 +18779,34 @@
           '<p><strong>『源氏物語』「夕顔」の巻では、夕顔を失った光源氏が帰路で衰弱し、供の惟光が清水の観音に祈る。</strong></p>' +
           '<p>場面は、夕顔の亡骸を訪ねた後の道中にある。惟光は、源氏が馬から滑り落ちて「さらに、え行き着くまじき心地」と訴えるのを見て、川の水で手を洗い、清水の観音を念じる。</p>' +
           '<p>物語の本文が記すのは寺の境内ではなく、帰り道での祈りだ。清水寺の名は、夕顔の死の余韻が続く一節に、観音への信仰とともに現れる。平安期の物語を読むと、都の人々の祈りの場としての清水が、物語の道行きにも息づいていたことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jorge-luis-borges--the-happy-prince',
+      createdAt: '2026-12-25T01:29:44.041Z',
+      updatedAt: '2026-12-25T01:29:44.041Z',
+      a: W.gJorgeLuisBorges,
+      b: W.gTheHappyPrince,
+      context: {
+        routeName: '少年翻訳者',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1910年のスペイン語訳',
+        score: [4, 4, 4, 3],
+        headline: '九歳の訳が\n新聞に載った',
+        slug: 'jorge-luis-borges--the-happy-prince',
+        relation: 'ホルヘ・ルイス・ボルヘス ── 1910年のスペイン語訳 ── 『幸福な王子』',
+        leftStation: 'ボルヘス',
+        rightStation: '幸福な王子',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>九歳ごろのボルヘスは、ワイルドの『幸福な王子』をスペイン語に訳し、ブエノスアイレスの日刊紙に発表した。</strong></p>' +
+          '<p>ボルヘスは自伝的エッセイで、訳文が「Jorge Borges」とだけ署名されたため、人々は父親の仕事だと思ったと回想している。オックスフォード大学出版局の年譜は、掲載紙を『El País』、掲載日を1910年6月25日と記す。</p>' +
+          '<p>ワイルドの物語が英語で刊行されたのは1888年。二十二年後、その物語は少年の手で別の言語へ渡り、新聞の紙面に載った。後年、翻訳を文学の仕事として続けるボルヘスにとって、この早い一篇は、読むことと書くことがすでに隣り合っていた時期を示している。</p>'
       }
     }
   ];
