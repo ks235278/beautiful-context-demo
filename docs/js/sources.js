@@ -13648,5 +13648,25 @@ window.BC_SOURCES = {
    "url": "https://bfidatadigipres.github.io/pdf/2021-09-04-blade-runner-2049.pdf#page=1",
    "primary": true
   }
+ ],
+ "kiyomizu-dera--genji-monogatari": [
+  {
+   "title": "夕顔 - 源氏物語（原文）",
+   "site": "源氏物語原文",
+   "url": "https://ura.land/bunko/genji-classical/4/",
+   "primary": true
+  },
+  {
+   "title": "源氏物語 | 書物で見る日本古典文学史",
+   "site": "国文学研究資料館",
+   "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html",
+   "primary": true
+  },
+  {
+   "title": "光源氏と夕顔悲しみの地「清水寺」",
+   "site": "刀剣ワールド",
+   "url": "https://www.meihaku.jp/hikarukimihe/hikarukimihe-kiyomzudera/",
+   "primary": false
+  }
  ]
 };

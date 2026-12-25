@@ -3185,6 +3185,13 @@
       credit: '作者 Godfrey Kneller／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg',
       summary: '万有引力の法則や光学、数学の研究で知られるイングランドの自然哲学者・物理学者。『自然哲学の数学的諸原理』を著した。'
+    },
+    gGenjiMonogatari: {
+      title: '『源氏物語』', type: '小説', year: '1008', creator: '紫式部',
+      slug: 'genji-monogatari', order: 461, image: 'img/works/genji-monogatari.jpg',
+      credit: '作者 Tosa Mitsuoki／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ch5_wakamurasaki.jpg',
+      summary: '紫式部による平安時代の長編物語。光源氏らを中心に、宮廷の人々の生と心情を描く。'
     }
   };
 
@@ -18739,6 +18746,34 @@
           '<p><strong>『ブレードランナー 2049』の脚本には、ハンプトン・ファンチャーとマイケル・グリーンの名が並ぶ。</strong></p>' +
           '<p>BFIの作品資料は、監督をドゥニ・ヴィルヌーヴ、脚本をファンチャーとグリーンと記す。物語原案はファンチャー名義であり、グリーンは脚本を担った一人として作品のクレジットに刻まれている。</p>' +
           '<p>ヴィルヌーヴは『Sight &amp; Sound』のインタビューで、プロジェクトの始まりにはリドリー・スコットとファンチャーがいて、その後グリーンが加わったと語っている。監督が受け継いだ世界の設計に、グリーンの脚本が加わり、2049年の物語が形になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kiyomizu-dera--genji-monogatari',
+      createdAt: '2026-12-25T01:04:14.849Z',
+      updatedAt: '2026-12-25T01:04:14.849Z',
+      a: W.gKiyomizuDera,
+      b: W.gGenjiMonogatari,
+      context: {
+        routeName: '夕顔の帰り道',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '夕顔の巻の清水観音',
+        score: [3, 4, 4, 5],
+        headline: '悲しみの帰り道で\n清水の観音を念じた',
+        slug: 'kiyomizu-dera--genji-monogatari',
+        relation: '清水寺 ── 夕顔の巻の清水観音 ── 『源氏物語』',
+        leftStation: '清水寺',
+        rightStation: '源氏物語',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『源氏物語』「夕顔」の巻では、夕顔を失った光源氏が帰路で衰弱し、供の惟光が清水の観音に祈る。</strong></p>' +
+          '<p>場面は、夕顔の亡骸を訪ねた後の道中にある。惟光は、源氏が馬から滑り落ちて「さらに、え行き着くまじき心地」と訴えるのを見て、川の水で手を洗い、清水の観音を念じる。</p>' +
+          '<p>物語の本文が記すのは寺の境内ではなく、帰り道での祈りだ。清水寺の名は、夕顔の死の余韻が続く一節に、観音への信仰とともに現れる。平安期の物語を読むと、都の人々の祈りの場としての清水が、物語の道行きにも息づいていたことが見えてくる。</p>'
       }
     }
   ];
