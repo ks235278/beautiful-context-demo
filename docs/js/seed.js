@@ -3302,6 +3302,13 @@
       credit: '作者 David Shankbone／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:1_West_72nd_Street_(The_Dakota)_by_David_Shankbone.jpg',
       summary: 'マンハッタンのアッパー・ウエスト・サイドに建つ高級集合住宅。1880年に着工し、1884年に完成した。'
+    },
+    gLateSpring1949: {
+      title: '小津安二郎『晩春』', type: '映画', year: '1949', creator: '小津安二郎',
+      slug: 'late-spring-1949', order: 478, image: 'img/works/late-spring-1949.jpg',
+      credit: '作者 Shōchiku／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Chish%C5%AB_Ry%C5%AB,_Setsuko_Hara_and_Yumeji_Tsukioka_in_Late_Spring,_1949.jpg',
+      summary: '小津安二郎監督による1949年の映画。父と娘の暮らしを描く。'
     }
   };
 
@@ -19500,6 +19507,34 @@
           '<p><strong>『夏の夜の夢』と『マクベス』は、いずれも王の宮廷で上演されたとされるシェイクスピア劇である。</strong></p>' +
           '<p>『夏の夜の夢』は1595〜96年ごろの作と考えられ、1600年刊の初版表紙には、宮内大臣一座によって公演されたと記されている。上演地や、ジェームズ一世の前で演じられたかは、この記録だけでは確かめられない。</p>' +
           '<p>一方、『マクベス』は1606年ごろの作とされ、ロンドンのグローブ座での初の公演は1611年4月と記録される。王ジェームズ一世の宮廷では1606年8月または12月に演じられた可能性が高いと、王立シェイクスピア劇団は整理している。二作を結ぶのは同じ宮廷での確定した一夜ではなく、宮廷上演という舞台の回路である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-noda-kogo--late-spring-1949',
+      createdAt: '2026-12-25T11:39:16.587Z',
+      updatedAt: '2026-12-25T11:39:16.587Z',
+      a: W.gNodaKogo,
+      b: W.gLateSpring1949,
+      context: {
+        routeName: '脚本の再会',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『晩春』の共同脚本',
+        score: [3, 4, 5, 4],
+        headline: '戦後の小津映画、\n野田高梧が戻る',
+        slug: 'noda-kogo--late-spring-1949',
+        relation: '野田高梧 ── 『晩春』の共同脚本 ── 小津安二郎『晩春』',
+        leftStation: '野田高梧',
+        rightStation: '『晩春』',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>野田高梧は、小津安二郎と共同で1949年の映画『晩春』の脚本を書いた。</strong></p>' +
+          '<p>国立映画アーカイブの記録では、『晩春』は松竹映画（大船）が製作した白黒・108分の作品で、監督は小津安二郎、脚本は野田高梧と小津安二郎が担当した。松竹の作品情報には公開日が1949年9月13日とあり、原作は広津和郎の「父と娘」と記載されている。</p>' +
+          '<p>松竹の紹介によれば、『晩春』は小津の戦後3作目で、やもめの父を気遣って結婚をためらう娘と、二人を見守る人々の物語である。作品紹介は、復活した野田と小津の脚本家コンビが、遺作『秋刀魚の味』まで続いたと伝える。戦後に再開した二人の共同作業が、その後の小津作品を支えた。</p>'
       }
     }
   ];

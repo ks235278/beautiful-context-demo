@@ -14126,5 +14126,31 @@ window.BC_SOURCES = {
    "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
    "primary": true
   }
+ ],
+ "noda-kogo--late-spring-1949": [
+  {
+   "title": "晩春",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=29540&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=1667",
+   "primary": true
+  },
+  {
+   "title": "晩春",
+   "site": "松竹シネマプラス",
+   "url": "https://cinemaplus.shochiku.co.jp/titles/detail/88/",
+   "primary": true
+  },
+  {
+   "title": "野田高梧",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%B0%E9%AB%98%E6%A2%A7",
+   "primary": false
+  },
+  {
+   "title": "晩春 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%99%A9%E6%98%A5_(映画)",
+   "primary": false
+  }
  ]
 };
