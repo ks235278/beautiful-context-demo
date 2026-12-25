@@ -14466,5 +14466,31 @@ window.BC_SOURCES = {
    "url": "https://www.bafta.org/awards/search/?award-year=1988&search=Leading+Actor&type=",
    "primary": true
   }
+ ],
+ "hannah-arendt--karl-jaspers": [
+  {
+   "title": "Vor hundert Jahren wurde Hannah Arendt geboren – vor achtzig Jahren begann sie ihr Studium an der Ruperto Carola",
+   "site": "ハイデルベルク大学",
+   "url": "https://www.uni-heidelberg.de/presse/unispiegel/us06-05/inb.html",
+   "primary": true
+  },
+  {
+   "title": "Hannah Arendt",
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/archives/spr2018/entries/arendt/",
+   "primary": false
+  },
+  {
+   "title": "カール・ヤスパース",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%A4%E3%82%B9%E3%83%91%E3%83%BC%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "ハンナ・アーレント",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%8A%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%88",
+   "primary": false
+  }
  ]
 };

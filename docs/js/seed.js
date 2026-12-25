@@ -3386,6 +3386,13 @@
       credit: '作者 Stuart Crawford at https://www.flickr.com/photos/potatojunki／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:SeanConneryJune08.jpg',
       summary: 'スコットランド出身の俳優。映画『薔薇の名前』では、修道士ウィリアム役を演じた。'
+    },
+    gKarlJaspers: {
+      title: 'カール・ヤスパース', type: '人物', year: '1883', creator: '哲学者・神学者・精神科医（1883–1969）',
+      slug: 'karl-jaspers', order: 490, image: 'img/works/karl-jaspers.jpg',
+      credit: 'カール・ヤスパースの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Karl_Jaspers_1946.jpg',
+      summary: 'ドイツの精神科医から哲学者へ転じ、精神医学や実存哲学に影響を与えた人物。'
     }
   };
 
@@ -19977,6 +19984,34 @@
           '<p><strong>ウンベルト・エーコの小説『薔薇の名前』は、1986年、ショーン・コネリー主演で映画化された。</strong></p>' +
           '<p>小説は1980年刊。14世紀の修道院を舞台に、修道士ウィリアムが連続殺人を調べる物語である。エーコは中世研究の知識を織り込み、神学論争や異端審問を、専門知識のない読者にも届く謎解きへと組み立てた。</p>' +
           '<p>映画でコネリーが演じたのは、ウィリアム・オブ・バスカヴィル。共演はクリスチャン・スレーター、監督はジャン＝ジャック・アノーである。文字をたどる読者の推理は、俳優の顔と声、修道院の映像を通じた推理へ移された。コネリーはこの役で英国アカデミー賞の主演男優賞を受けている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hannah-arendt--karl-jaspers',
+      createdAt: '2026-12-25T19:13:28.757Z',
+      updatedAt: '2026-12-25T19:13:28.757Z',
+      a: W.arendt,
+      b: W.gKarlJaspers,
+      context: {
+        routeName: '師弟から友情',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ハイデルベルク大学での師弟関係',
+        score: [3, 4, 4, 4],
+        headline: '博士論文の指導者は、\n生涯の友になった。',
+        slug: 'hannah-arendt--karl-jaspers',
+        relation: 'ハンナ・アーレント ── ハイデルベルク大学での師弟関係 ── カール・ヤスパース',
+        leftStation: 'ハンナ・アーレント',
+        rightStation: 'カール・ヤスパース',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>ハンナ・アーレントはハイデルベルク大学でカール・ヤスパースに学び、博士論文の指導を受けた。師弟の関係は、長く続く知的な友情へと育った。</strong></p>' +
+          '<p>アーレントは1926年にハイデルベルクへ移り、ヤスパースのもとで研究した。博士論文はアウグスティヌスの愛の概念を扱い、1928年に提出された。大学の記録は、そこで始まった友情が生涯続いたと記す。</p>' +
+          '<p>このつながりは、講義室で終わらなかった。二人は戦後に再び手紙を交わし、ナチズムやドイツ社会の責任をめぐる問題を論じた。師から学ぶことが、のちには対等な思考の往復へ変わったのである。</p>'
       }
     }
   ];
