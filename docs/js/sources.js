@@ -13946,5 +13946,31 @@ window.BC_SOURCES = {
    "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-additional-cast-announcement",
    "primary": true
   }
+ ],
+ "thames-river--london-bridge": [
+  {
+   "title": "London Bridge: Spanning Centuries of Engineering History",
+   "site": "Institution of Civil Engineers",
+   "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-bridge",
+   "primary": true
+  },
+  {
+   "title": "London Bridge",
+   "site": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/london-bridge/",
+   "primary": true
+  },
+  {
+   "title": "テムズ川",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%A0%E3%82%BA%E5%B7%9D",
+   "primary": false
+  },
+  {
+   "title": "ロンドン橋",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E6%A9%8B",
+   "primary": false
+  }
  ]
 };

@@ -3260,6 +3260,13 @@
       credit: '作者 Tosa Mitsuyoshi／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Suiko_by_Tosa_Mitsuyoshi_1726_Eifukuji_Osaka.png',
       summary: '日本の第33代天皇。『古事記』では豊御食炊屋比売命と記され、同書の最後にその治世が置かれる。'
+    },
+    gLondonBridge: {
+      title: 'ロンドン橋', type: '場所', year: '1973', creator: 'ジョン・レニー',
+      slug: 'london-bridge', order: 472, image: 'img/works/london-bridge.jpg',
+      credit: '作者 Jordiferrer／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Views_to_the_south_from_20_Fenchurch_Street_-_006.jpg',
+      summary: 'ロンドン中心部でテムズ川を渡り、シティとサザークを結ぶ橋。歴史のなかで何度も架け替えられ、現在の橋は1973年に開通した。'
     }
   };
 
@@ -19206,6 +19213,34 @@
           '<p><strong>『俺のこと、なんか言ってた？』と『マクベス』は、脚本家・宮藤官九郎を介してつながる。</strong></p>' +
           '<p>宮藤は河出書房新社の対談で、シェイクスピア作品を特別に好きだから扱うのではなく、仕事で演出や脚色をすることになってから読むと語る。『マクベス』もその一作で、劇団☆新感線の『メタルマクベス』を脚色した。</p>' +
           '<p>同じ対談で宮藤は、ドラマに『リア王』の要素が入ったのは後からだったと振り返る。『マクベス』とドラマの筋が直接対応するという話ではない。だが、古典を舞台に載せた脚本家が、今度は忘れられた俳優の物語にシェイクスピアを招き入れた。その仕事の連なりが二作を結んでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-thames-river--london-bridge',
+      createdAt: '2026-12-25T07:26:39.177Z',
+      updatedAt: '2026-12-25T07:26:39.177Z',
+      a: W.gThamesRiver,
+      b: W.gLondonBridge,
+      context: {
+        routeName: '橋脚と流れ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '橋脚が変えた川の流れ',
+        score: [4, 3, 4, 5],
+        headline: '橋が狭めた川を、\n次の橋がゆるめた。',
+        slug: 'thames-river--london-bridge',
+        relation: 'テムズ川 ── 橋脚が変えた川の流れ ── ロンドン橋',
+        leftStation: 'テムズ川',
+        rightStation: 'ロンドン橋',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>旧ロンドン橋の橋脚はテムズ川の流れを速め、1825年に着工した新橋はアーチを減らして流れを遅くした。</strong></p>' +
+          '<p>ロンドン橋は、ロンドン中心部でテムズ川を渡る橋である。石造の旧橋には19本の橋脚があり、川の通り道を狭めたため、水が速く流れた。その強い流れは橋の基礎を削り、侵食を進めたという。</p>' +
+          '<p>維持費がかさみ、架け替えが決まる。ジョン・レニー設計の新橋は1825年に最初の石が置かれ、1831年に開通した。旧橋よりアーチを大きく減らした設計によって、テムズ川の流れは以前より遅くなった。橋の形を変えることが、川の流れにも手を入れることになったのである。</p>'
       }
     }
   ];
