@@ -3211,6 +3211,13 @@
       credit: '作者 Van Vechten, Carl, 1880-1964.／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg',
       summary: 'スペイン出身の画家。シュルレアリスムを代表する作家の一人で、映画や舞台の仕事にも関わった。'
+    },
+    gOsanaiKaoru: {
+      title: '小山内薫', type: '人物', year: '1881', creator: '劇作家・演出家・批評家（1881–1928）',
+      slug: 'osanai-kaoru', order: 465, image: 'img/works/osanai-kaoru.jpg',
+      credit: '小山内薫の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaoru_Osanai.jpg',
+      summary: '明治末から昭和初期にかけて活動した劇作家、演出家。土方与志らと築地小劇場を設立し、新劇の基礎を築いた。'
     }
   };
 
@@ -18905,6 +18912,34 @@
           '<p><strong>ヒッチコックは映画『白い恐怖』の夢の場面を、サルバドール・ダリにデザインさせた。</strong></p>' +
           '<p>1945年公開のこの映画では、記憶を失った男と、彼を診る精神分析医の物語が展開する。MoMAによれば、ヒッチコックがダリに求めたのは、夢を映画でよくあるぼやけた映像ではなく、明晰で鋭いイメージとして見せることだった。</p>' +
           '<p>ダリのデザインは、映画の中で夢を物語る場面に結びついた。ダリ美術館も、彼が映画のセット、とくに夢の場面の制作に関わったと記している。絵画のシュルレアリスムが、ハリウッド映画の夢の視覚表現に持ち込まれた仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-senda-koreya--osanai-kaoru',
+      createdAt: '2026-12-25T03:11:56.641Z',
+      updatedAt: '2026-12-25T03:11:56.641Z',
+      a: W.gSendaKoreya,
+      b: W.gOsanaiKaoru,
+      context: {
+        routeName: '築地の初舞台',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '築地小劇場',
+        score: [3, 4, 5, 5],
+        headline: '築地の舞台で\n俳優が育つ',
+        slug: 'senda-koreya--osanai-kaoru',
+        relation: '千田是也 ── 築地小劇場 ── 小山内薫',
+        leftStation: '千田是也',
+        rightStation: '小山内薫',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1924年、築地小劇場で千田是也は第一期研究生となり、小山内薫は土方与志らと劇場を設立した。</strong></p>' +
+          '<p>千田が初舞台を踏んだのは、同劇場の第1回公演『海戦』だった。小山内は開場後、演出家としてこの劇場の初回公演を担い、新劇の演出や俳優を育てる場を築いた。</p>' +
+          '<p>小山内の没日は1928年12月25日。国立国会図書館はその生没年と、1924年に築地小劇場を設立した経歴を記録している。二人を結ぶのは、同じ劇場の創設と、そこで始まった千田の俳優人生である。</p>'
       }
     }
   ];

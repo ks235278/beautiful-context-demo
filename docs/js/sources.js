@@ -13748,5 +13748,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF",
    "primary": false
   }
+ ],
+ "senda-koreya--osanai-kaoru": [
+  {
+   "title": "千田是也",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E6%98%AF%E4%B9%9F",
+   "primary": false
+  },
+  {
+   "title": "小山内薫｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/250/index.html",
+   "primary": true
+  },
+  {
+   "title": "芝居は魂だ！ 築地小劇場の軌跡1924-1945",
+   "site": "日本近代文学館",
+   "url": "https://www.bungakukan.or.jp/cat-exhibition/13278/",
+   "primary": true
+  },
+  {
+   "title": "築地小劇場｜劇場詳細",
+   "site": "JATDT舞台美術作品データベース",
+   "url": "https://www.sdda.jatdt.or.jp/theaters/1",
+   "primary": false
+  }
  ]
 };
