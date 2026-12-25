@@ -14506,5 +14506,31 @@ window.BC_SOURCES = {
    "url": "https://nfad.nfaj.go.jp/det.php?data_id=15118&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=121292",
    "primary": true
   }
+ ],
+ "akutagawa-ryunosuke--jigenji-toshima": [
+  {
+   "title": "芥川龍之介",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B",
+   "primary": false
+  },
+  {
+   "title": "慈眼寺 (豊島区)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%85%88%E7%9C%BC%E5%AF%BA_(%E8%B1%8A%E5%B3%B6%E5%8C%BA)",
+   "primary": false
+  },
+  {
+   "title": "〖としま、てくてく（ツアー編）〗",
+   "site": "豊島区公式ホームページ",
+   "url": "https://www.city.toshima.lg.jp/132/miryoku/meguru/spot/jimotoshima054.html",
+   "primary": true
+  },
+  {
+   "title": "墓所慈眼寺ガイドツアー",
+   "site": "北区文化振興財団",
+   "url": "https://kitabunka.or.jp/tabata/news/5634/",
+   "primary": true
+  }
  ]
 };

@@ -3393,6 +3393,13 @@
       credit: 'カール・ヤスパースの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Karl_Jaspers_1946.jpg',
       summary: 'ドイツの精神科医から哲学者へ転じ、精神医学や実存哲学に影響を与えた人物。'
+    },
+    gJigenjiToshima: {
+      title: '慈眼寺', type: '場所', year: '1615', creator: '了現院日盛',
+      slug: 'jigenji-toshima', order: 491, image: 'img/works/jigenji-toshima.jpg',
+      credit: '作者 Kamemaru2000／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jigenji_temple_sugamo.JPG',
+      summary: '東京都豊島区巣鴨にある日蓮宗の寺院。芥川龍之介らの墓所がある。'
     }
   };
 
@@ -20040,6 +20047,34 @@
           '<p><strong>本多猪四郎は、1954年公開の『ゴジラ』で監督を務め、村田武雄とともに脚本にも名を連ねた。</strong></p>' +
           '<p>本多猪四郎公式サイトのスタッフ欄には、製作・原作・脚本などの役職と並んで、本多の名が「脚本」「監督」の双方に記されている。作品を演出するだけでなく、物語を文章にする側にも参加したことが確認できる。</p>' +
           '<p>同サイトは公開日を昭和29年11月3日とし、製作陣の意欲が結集して生まれた映画と紹介する。監督と脚本という二つのクレジットをたどると、本作における本多の仕事の幅が見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akutagawa-ryunosuke--jigenji-toshima',
+      createdAt: '2026-12-25T20:04:11.446Z',
+      updatedAt: '2026-12-25T20:04:11.446Z',
+      a: W.gAkutagawaRyunosuke,
+      b: W.gJigenjiToshima,
+      context: {
+        routeName: '巣鴨の墓所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '芥川龍之介の墓所',
+        score: [2, 3, 3, 4],
+        headline: '短編の書き手は、\n巣鴨の寺に眠る。',
+        slug: 'akutagawa-ryunosuke--jigenji-toshima',
+        relation: '芥川龍之介 ── 墓所 ── 慈眼寺',
+        leftStation: '芥川龍之介',
+        rightStation: '慈眼寺',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>芥川龍之介の墓所は、東京都豊島区巣鴨の慈眼寺にある。</strong></p>' +
+          '<p>寺の名を確かめるなら、豊島区の街歩き記事にも手がかりがある。区の案内人と歩くツアーの記録は、慈眼寺で芥川と谷崎潤一郎の墓を見たと記す。街の寺を訪ねる道が、そのまま文学者の墓所へ続いている。</p>' +
+          '<p>芥川は1927年、田端の自宅で没した。田端の記念館を運営する北区文化振興財団は、没後90年の河童忌に、孫の芥川耿子と慈眼寺へ案内する催しを開いた。巣鴨駅から寺へ向かう行程も記され、墓所が命日を機に訪ねられる場所として受け継がれている。</p>'
       }
     }
   ];
