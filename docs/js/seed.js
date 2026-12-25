@@ -3309,6 +3309,13 @@
       credit: '作者 Shōchiku／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Chish%C5%AB_Ry%C5%AB,_Setsuko_Hara_and_Yumeji_Tsukioka_in_Late_Spring,_1949.jpg',
       summary: '小津安二郎監督による1949年の映画。父と娘の暮らしを描く。'
+    },
+    gGodzilla1954: {
+      title: '本多猪四郎『ゴジラ』', type: '映画', year: '1954', creator: '本多猪四郎',
+      slug: 'godzilla-1954', order: 479, image: 'img/works/godzilla-1954.jpg',
+      credit: '作者 Toho Company Ltd. (東宝株式会社)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gojira_1954_Japanese_poster.jpg',
+      summary: '1954年公開の東宝映画。水爆実験の影響で現れた巨大生物ゴジラを描く、シリーズ第1作である。'
     }
   };
 
@@ -19535,6 +19542,35 @@
           '<p><strong>野田高梧は、小津安二郎と共同で1949年の映画『晩春』の脚本を書いた。</strong></p>' +
           '<p>国立映画アーカイブの記録では、『晩春』は松竹映画（大船）が製作した白黒・108分の作品で、監督は小津安二郎、脚本は野田高梧と小津安二郎が担当した。松竹の作品情報には公開日が1949年9月13日とあり、原作は広津和郎の「父と娘」と記載されている。</p>' +
           '<p>松竹の紹介によれば、『晩春』は小津の戦後3作目で、やもめの父を気遣って結婚をためらう娘と、二人を見守る人々の物語である。作品紹介は、復活した野田と小津の脚本家コンビが、遺作『秋刀魚の味』まで続いたと伝える。戦後に再開した二人の共同作業が、その後の小津作品を支えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tomoyuki-tanaka--godzilla-1954',
+      createdAt: '2026-12-25T12:06:35.331Z',
+      updatedAt: '2026-12-25T12:06:35.331Z',
+      a: W.gTomoyukiTanaka,
+      b: W.gGodzilla1954,
+      context: {
+        routeName: '企画から怪獣へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '製作・企画',
+        score: [2, 4, 5, 5],
+        headline: '企画を押した人が、\n怪獣映画を開いた。',
+        slug: 'tomoyuki-tanaka--godzilla-1954',
+        relation: '田中友幸 ── 製作・企画 ── 『ゴジラ』',
+        leftStation: '田中友幸',
+        rightStation: '『ゴジラ』',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>田中友幸は『ゴジラ』の企画を動かし、1954年公開作の製作者として名を刻んだ。</strong></p>' +
+          '<p>この一本が気になるのは、世界に広がった怪獣映画の出発点を、作品のクレジットからたどれるからだ。国立映画アーカイブの記録は、監督を本多猪四郎、製作を田中友幸と記す。</p>' +
+          '<p>文化庁の調査報告書によると、海外との合作企画が頓挫した後の代作として進んだ『ゴジラ』は、社内に否定的な空気もあるなか、田中と森岩雄が強く推して実現した。田中は単に完成作に名を連ねたのではなく、特撮映画の企画を成立へ押し進めたのである。</p>' +
+          '<p>同報告書は、着ぐるみの怪獣がミニチュアの街を壊す撮影法が、この作品で確立したと位置づける。ひとつの企画判断が、特撮映画のジャンルと、その後のゴジラシリーズへ道を開いた。</p>'
       }
     }
   ];

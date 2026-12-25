@@ -14152,5 +14152,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%99%A9%E6%98%A5_(映画)",
    "primary": false
   }
+ ],
+ "tomoyuki-tanaka--godzilla-1954": [
+  {
+   "title": "国立映画アーカイブ所蔵映画フィルム検索システム：ゴジラ",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=15118&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=121292",
+   "primary": true
+  },
+  {
+   "title": "文化庁メディア芸術アーカイブ：特撮に関する調査研究 第2章 概論",
+   "site": "文化庁",
+   "url": "https://mediag.bunka.go.jp/projects/project/images/tokusatsu-2013.pdf#page=21",
+   "primary": true
+  },
+  {
+   "title": "ゴジラ / Godzilla",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/godzilla/",
+   "primary": true
+  },
+  {
+   "title": "田中友幸",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%8F%8B%E5%B9%B8",
+   "primary": false
+  },
+  {
+   "title": "ゴジラ (1954年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B8%E3%83%A9_(1954%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };
