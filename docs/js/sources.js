@@ -14098,5 +14098,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%8E%E3%83%B3",
    "primary": false
   }
+ ],
+ "macbeth-shakespeare--tsubouchi-shoyo": [
+  {
+   "title": "マクベス",
+   "site": "コトバンク（平凡社『改訂新版 世界大百科事典』）",
+   "url": "https://kotobank.jp/word/%E3%81%BE%E3%81%8F%E3%81%B9%E3%81%99-3171073",
+   "primary": true
+  },
+  {
+   "title": "CiNii 図書 - マクベス",
+   "site": "CiNii Research",
+   "url": "https://ci.nii.ac.jp/ncid/BN05148070",
+   "primary": false
+  }
  ]
 };
