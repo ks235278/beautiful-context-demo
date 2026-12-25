@@ -3344,6 +3344,13 @@
       credit: '柴田錬三郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Renzaburo_Shibata.JPG',
       summary: '『眠狂四郎』シリーズなどで知られる小説家。時代小説に新風を送り、剣豪小説の人気を広げた。'
+    },
+    gHowardHughes: {
+      title: 'ハワード・ヒューズ', type: '人物', year: '1905', creator: '実業家（1905–1976）',
+      slug: 'howard-hughes', order: 484, image: 'img/works/howard-hughes.jpg',
+      credit: '作者 Acme Newspictures／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Howard_Hughes_1938.jpg',
+      summary: 'アメリカの実業家、映画製作者、飛行家。航空機の開発や航空会社の経営にも関わった。'
     }
   };
 
@@ -19711,6 +19718,34 @@
           '<p><strong>柴田錬三郎は、テレビ版『眠狂四郎』の映像化にあたり、狂四郎を田村正和に演じさせたいと指名した。</strong></p>' +
           '<p>二人の接点は、最初から主役の抜擢ではない。田村は1968年、柴田原作の映画『怪談残酷物語』に出演し、その後『岡っ引どぶ』の撮影を見た柴田が、着流し姿や佇まいを気に入ったと伝わる。田村自身も後年、柴田から「狂四郎は田村にぜひやらせたい」と言われたことが出演のきっかけだと語っている。</p>' +
           '<p>柴田が書いたのは、虚無を抱えた剣士の小説である。田村は1972〜73年の連続ドラマでその人物を演じ、原作者の選択は舞台版からテレビへと続く役の縁になった。柴田の小説が田村の姿を得たとき、文字の上の剣士には、静かな佇まいと円月殺法が加わった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-las-vegas--howard-hughes',
+      createdAt: '2026-12-25T14:12:30.097Z',
+      updatedAt: '2026-12-25T14:12:30.097Z',
+      a: W.gLasVegas,
+      b: W.gHowardHughes,
+      context: {
+        routeName: '砂漠のホテル王',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'デザート・イン',
+        score: [4, 3, 4, 4],
+        headline: '部屋を出ずに\n街を買い集めた',
+        slug: 'las-vegas--howard-hughes',
+        relation: 'ラスベガス ── デザート・イン ── ハワード・ヒューズ',
+        leftStation: 'ラスベガス',
+        rightStation: 'ヒューズ',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>1966年、ハワード・ヒューズはラスベガスのデザート・インに滞在し、翌年にはホテルを買収した。</strong></p>' +
+          '<p>ホテルに滞在したヒューズは、外出をほとんどせず、スイートルームを事業の拠点にした。ラスベガスの街に姿を見せなくても、彼の所有は広がっていく。</p>' +
+          '<p>ネバダ州の業界史によれば、ヒューズはデザート・インに続き、フロンティア、サンズなど複数のホテルやカジノを買い、ラスベガス盆地の未開発地も取得した。彼の買収は、カジノ街の経営が個人や旧来の所有者から大企業へ移る時代の節目となった。街の中心にいることと、街を動かすことは別だったのである。</p>'
       }
     }
   ];

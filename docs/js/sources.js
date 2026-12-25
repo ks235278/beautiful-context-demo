@@ -14270,5 +14270,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E9%8C%AC%E4%B8%89%E9%83%8E",
    "primary": false
   }
+ ],
+ "las-vegas--howard-hughes": [
+  {
+   "title": "History of Gaming in Nevada",
+   "site": "Nevada Resort Association",
+   "url": "https://www.nevadaresorts.org/history/index.php?d=1960",
+   "primary": true
+  },
+  {
+   "title": "David Rea Collection of Howard Hughes Publicity Photographs",
+   "site": "University of Nevada, Las Vegas Special Collections",
+   "url": "https://special.library.unlv.edu/ark%3A/62930/f1dp60",
+   "primary": false
+  },
+  {
+   "title": "ラスベガス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "ハワード・ヒューズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA",
+   "primary": false
+  }
  ]
 };
