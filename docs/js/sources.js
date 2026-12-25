@@ -13912,5 +13912,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Empress_Suiko_by_Tosa_Mitsuyoshi_1726_Eifukuji_Osaka.png",
    "primary": false
   }
+ ],
+ "king-lear--macbeth-shakespeare": [
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/king-lear/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "James Shapiro: The Year of Lear",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/shapiro-year-of-lear/",
+   "primary": false
+  }
  ]
 };
