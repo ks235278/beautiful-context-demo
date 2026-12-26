@@ -3470,6 +3470,13 @@
       credit: '作者 MaedaAkihiko／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JRC_Numazu_STA_South.jpg',
       summary: '静岡県沼津市大手町にある駅。1889年に開業し、東海道本線と御殿場線が乗り入れる。'
+    },
+    gWinonaRyder: {
+      title: 'ウィノナ・ライダー', type: '人物', year: '1971', creator: '俳優（1971–）',
+      slug: 'winona-ryder', order: 502, image: 'img/works/winona-ryder.jpg',
+      credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Winona_Ryder-63849.jpg',
+      summary: 'アメリカの俳優。『シザーハンズ』などに出演し、映画とテレビで活動している。'
     }
   };
 
@@ -20537,6 +20544,34 @@
           '<p><strong>浪曲師・桃中軒雲右衛門の亭号は、沼津駅の駅弁屋「桃中軒」に由来するとされる。</strong></p>' +
           '<p>沼津駅が開業したのは1889年。桃中軒はその二年後、1891年に駅構内で弁当の販売を始めた。駅弁屋の屋号が、のちに浪曲界で名を知られる芸人の名の一部になったのである。</p>' +
           '<p>ただし、名の由来は二つに分けて伝わる。亭号の「桃中軒」は駅弁屋から、名の「雲右衛門」は修行時代の兄弟分だった力士「天津風雲右衛門」から取ったとされる。沼津駅のホームで売られた弁当の名が、舞台に立つ芸人の看板にも残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-johnny-depp--winona-ryder',
+      createdAt: '2026-12-26T02:47:30.935Z',
+      updatedAt: '2026-12-26T02:47:30.935Z',
+      a: W.depp,
+      b: W.gWinonaRyder,
+      context: {
+        routeName: '誕生日の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『シザーハンズ』',
+        score: [3, 4, 5, 4],
+        headline: '誕生日の人が、\n恋人役になった。',
+        slug: 'johnny-depp--winona-ryder',
+        relation: 'ジョニー・デップ ── 『シザーハンズ』 ── ウィノナ・ライダー',
+        leftStation: 'ジョニー・デップ',
+        rightStation: 'ウィノナ・ライダー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>12月26日生まれのジョニー・デップと、10月29日生まれのウィノナ・ライダーは、1990年の『シザーハンズ』で恋人役を演じた。</strong></p>' +
+          '<p>公開翌年の1991年1月、デップは二人が撮影開始の六か月前から交際していたと語っている。映画のなかの恋人役と、撮影の外にあった関係が、同じ作品に重なっていた。</p>' +
+          '<p>ライダーは後年のインタビューで、作品では自分の演じるキムとデップ演じるエドワードが恋に落ちると振り返った。日付からたどると、誕生日の異なる二人を結んだのは、画面上の役だけではなく、撮影の時期にも続いていた実際の交際だった。</p>'
       }
     }
   ];

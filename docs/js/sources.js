@@ -14818,5 +14818,31 @@ window.BC_SOURCES = {
    "url": "https://www.tochuken.co.jp/outline.html",
    "primary": true
   }
+ ],
+ "johnny-depp--winona-ryder": [
+  {
+   "title": "‘Scissorhands’ : Once Dismissed as Teen Idol, Johnny Depp Gets New Respect",
+   "site": "Los Angeles Times（Associated Press）",
+   "url": "https://www.latimes.com/archives/la-xpm-1991-01-15-ca-435-story.html",
+   "primary": true
+  },
+  {
+   "title": "New Again: Winona Ryder",
+   "site": "Interview Magazine",
+   "url": "https://www.interviewmagazine.com/culture/new-again-winona-ryder",
+   "primary": true
+  },
+  {
+   "title": "ウィノナ・ライダー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%8E%E3%83%8A%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "ジョニー・デップ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
+   "primary": false
+  }
  ]
 };
