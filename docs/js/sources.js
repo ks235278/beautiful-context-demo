@@ -14792,5 +14792,31 @@ window.BC_SOURCES = {
    "url": "https://ari.aynrand.org/wp-content/uploads/2019/08/Archives.pdf",
    "primary": true
   }
+ ],
+ "touchuken-kumoemon--numazu-station": [
+  {
+   "title": "桃中軒雲右衛門",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%B8%AD%E8%BB%92%E9%9B%B2%E5%8F%B3%E8%A1%9B%E9%96%80",
+   "primary": false
+  },
+  {
+   "title": "沼津駅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E9%A7%85",
+   "primary": false
+  },
+  {
+   "title": "静岡・沼津の駅弁には、なぜ「桃色」の紐がかけられているのか？",
+   "site": "ニッポン放送 NEWS ONLINE",
+   "url": "https://news.1242.com/article/499179",
+   "primary": true
+  },
+  {
+   "title": "ご注文 ｜ 桃中軒",
+   "site": "株式会社桃中軒",
+   "url": "https://www.tochuken.co.jp/outline.html",
+   "primary": true
+  }
  ]
 };

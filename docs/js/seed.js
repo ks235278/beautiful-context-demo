@@ -3463,6 +3463,13 @@
       credit: '作者 While provided by the Bureau of Engraving and Printing, it i／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg',
       summary: '米国の経済学者。1987年から2006年まで連邦準備制度理事会議長を務めた。'
+    },
+    gNumazuStation: {
+      title: '沼津駅', type: '場所', year: '1889', creator: '東海旅客鉄道・日本貨物鉄道',
+      slug: 'numazu-station', order: 501, image: 'img/works/numazu-station.jpg',
+      credit: '作者 MaedaAkihiko／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JRC_Numazu_STA_South.jpg',
+      summary: '静岡県沼津市大手町にある駅。1889年に開業し、東海道本線と御殿場線が乗り入れる。'
     }
   };
 
@@ -20502,6 +20509,34 @@
           '<p><strong>アラン・グリーンスパンは、アイン・ランドとの夜通しの議論を通じて、資本主義を効率だけでなく道徳の問題として考えるようになった。</strong></p>' +
           '<p>グリーンスパンは1950年代から60年代初め、ランドの自宅に通い、哲学や政治をめぐる議論に加わった。本人は1974年のインタビューで、ランドとの議論が資本主義を「道徳的」と考えるきっかけになったと振り返っている。</p>' +
           '<p>関係は読書会にとどまらない。グリーンスパンはランドの思想を広める定期刊行物『The Objectivist』にも寄稿し、1966年には福祉国家を批判する論考を発表した。その後、彼はFRB議長となる。政策を決める側へ進んだ経済学者の初期の知的環境に、ランドとの交流があった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-touchuken-kumoemon--numazu-station',
+      createdAt: '2026-12-26T02:23:41.575Z',
+      updatedAt: '2026-12-26T02:23:41.575Z',
+      a: W.gTouchukenKumoemon,
+      b: W.gNumazuStation,
+      context: {
+        routeName: '駅弁の亭号',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '桃中軒',
+        score: [4, 3, 3, 3],
+        headline: '駅弁屋の名が、\n浪曲師の亭号に。',
+        slug: 'touchuken-kumoemon--numazu-station',
+        relation: '桃中軒雲右衛門 ── 桃中軒 ── 沼津駅',
+        leftStation: '雲右衛門',
+        rightStation: '沼津駅',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>浪曲師・桃中軒雲右衛門の亭号は、沼津駅の駅弁屋「桃中軒」に由来するとされる。</strong></p>' +
+          '<p>沼津駅が開業したのは1889年。桃中軒はその二年後、1891年に駅構内で弁当の販売を始めた。駅弁屋の屋号が、のちに浪曲界で名を知られる芸人の名の一部になったのである。</p>' +
+          '<p>ただし、名の由来は二つに分けて伝わる。亭号の「桃中軒」は駅弁屋から、名の「雲右衛門」は修行時代の兄弟分だった力士「天津風雲右衛門」から取ったとされる。沼津駅のホームで売られた弁当の名が、舞台に立つ芸人の看板にも残った。</p>'
       }
     }
   ];
