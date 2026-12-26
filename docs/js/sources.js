@@ -14730,5 +14730,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%83%E3%83%96%E3%83%AB",
    "primary": false
   }
+ ],
+ "tsubouchi-shoyo--waseda-daigaku": [
+  {
+   "title": "早稲田大学教旨",
+   "site": "早稲田大学",
+   "url": "https://www.waseda.jp/top/about/work/mission",
+   "primary": true
+  },
+  {
+   "title": "坪内 逍遥（つぼうち しょうよう）",
+   "site": "新宿区ゆかりの人物データベース",
+   "url": "https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/040/post38.html",
+   "primary": true
+  }
  ]
 };

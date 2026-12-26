@@ -3449,6 +3449,13 @@
       credit: '作者 Johan Hagemeyer／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG',
       summary: 'アメリカの天文学者。銀河までの距離と後退速度の関係を示し、宇宙膨張の理解を広げた。'
+    },
+    gWasedaDaigaku: {
+      title: '早稲田大学', type: '場所', year: '1882', creator: '大隈重信',
+      slug: 'waseda-daigaku', order: 499, image: 'img/works/waseda-daigaku.jpg',
+      credit: '作者 Wiiii／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Okuma_Auditorium.jpg',
+      summary: '東京都新宿区に本部を置く私立大学。1882年、東京専門学校として創立された。'
     }
   };
 
@@ -20376,6 +20383,34 @@
           '<p><strong>アインシュタインの一般相対性理論が許す宇宙の膨張を、ハッブルは銀河の観測データで裏づけ、宇宙観を静止から変化へ動かした。</strong></p>' +
           '<p>アインシュタインは静的な宇宙を想定し、一般相対性理論の方程式に宇宙定数を加えた。一方、方程式からは膨張する宇宙も導かれ、フリードマンはそのモデルを示していた。理論の中にあった可能性を、観測で確かめる段階が残されていた。</p>' +
           '<p>ハッブルは銀河までの距離と、その光の赤方偏移からわかる後退速度を比べ、遠い銀河ほど速く遠ざかる関係を示した。NASAの解説によれば、このデータは1929年に発表され、宇宙膨張をめぐる科学界の理解を後押しした。理論が描いた道筋に、望遠鏡が測った数字が重なったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsubouchi-shoyo--waseda-daigaku',
+      createdAt: '2026-12-26T00:40:58.636Z',
+      updatedAt: '2026-12-26T00:40:58.636Z',
+      a: W.gTsubouchiShoyo,
+      b: W.gWasedaDaigaku,
+      context: {
+        routeName: '教旨の草案道',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '早稲田大学教旨',
+        score: [3, 4, 4, 4],
+        headline: '大学の理念を、\n逍遥も草案した。',
+        slug: 'tsubouchi-shoyo--waseda-daigaku',
+        relation: '坪内逍遥 ── 早稲田大学教旨 ── 早稲田大学',
+        leftStation: '坪内逍遥',
+        rightStation: '早稲田大学',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>坪内逍遥は、早稲田大学の教育理念を記す「早稲田大学教旨」の草案作成に加わった。</strong></p>' +
+          '<p>教旨は、1913年の創立30周年記念祝典で総長の大隈重信が宣言したものだ。大学の公式説明によれば、高田早苗や天野為之らとともに逍遥も草案を作り、大隈が校閲して発表した。</p>' +
+          '<p>教旨が掲げるのは「学問の独立」「学問の活用」「模範国民の造就」の三つ。早稲田の正門前には1937年、教旨を刻んだ碑が設置された。新宿区の人物資料によると、逍遥は前身の東京専門学校に赴任し、のちに早稲田大学教授も務めている。大学の理念を文面にする仕事と、教壇に立つ仕事。その両方に逍遥の名が残る。</p>'
       }
     }
   ];
