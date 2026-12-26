@@ -3496,6 +3496,13 @@
       credit: '作者 Department of Defense. Department of the Navy. Naval Photogr／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg',
       summary: 'アメリカ合衆国第39代大統領。大統領退任後はカーター・センターを設立し、平和と公衆衛生に取り組んだ。'
+    },
+    gEnchiFumiko: {
+      title: '円地文子', type: '人物', year: '1905', creator: '小説家・劇作家（1905–1986）',
+      slug: 'enchi-fumiko', order: 506, image: 'img/works/enchi-fumiko.jpg',
+      credit: '円地文子の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nihon-Gendai-Bungaku-Zenshu-volume-96-1.jpg',
+      summary: '小説家、劇作家。平安・江戸文学にも造詣が深く、『源氏物語』の現代語訳を手がけた。'
     }
   };
 
@@ -20703,6 +20710,34 @@
           '<p><strong>早稲田大学の前身・東京専門学校を1882年に創立した大隈重信は、大学への改称から5年後の1907年、初代総長に就任した。</strong></p>' +
           '<p>創立時、大隈は学校の敷地を自らの私有地に設け、校舎も用意した。一方、具体的な運営や教育は学校幹部に任せ、当初は学校の役職に就いていなかったと、早稲田大学の大学史資料センター研究員は記している。</p>' +
           '<p>1902年に東京専門学校が早稲田大学と改称した後、1907年に総長職が新設され、大隈が就任した。大学史資料センターの記事によれば、総長は名誉職で、日々の運営は学長が担う仕組みだった。創立者は、五年後に大学の「看板」として表に立ったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-genji-monogatari--enchi-fumiko',
+      createdAt: '2026-12-26T05:42:38.824Z',
+      updatedAt: '2026-12-26T05:42:38.824Z',
+      a: W.gGenjiMonogatari,
+      b: W.gEnchiFumiko,
+      context: {
+        routeName: '古典の現代語訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '円地文子訳『源氏物語』',
+        score: [3, 4, 4, 5],
+        headline: '千年の物語を、\n円地文子が訳す。',
+        slug: 'genji-monogatari--enchi-fumiko',
+        relation: '『源氏物語』 ── 円地文子訳『源氏物語』 ── 円地文子',
+        leftStation: '『源氏物語』',
+        rightStation: '円地文子',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>円地文子は『源氏物語』の現代語訳に取り組み、1972年から73年に全10巻を新潮社から刊行した。</strong></p>' +
+          '<p>着手は1967年7月。玉上琢弥、犬養廉、清水好子、竹西寛子、阿部光子らの協力を得て、訳業は数年にわたった。古典を読む側だった作家が、今度は現代の読者へ物語を渡す仕事を担ったのである。</p>' +
+          '<p>山梨県立文学館の展示解説によれば、円地は訳に5年近くかけ、現代の読者にできるだけ気難しくない言葉で語りかけたいと序文に記した。千年を隔てた物語は、一人の作家の言葉を通じて、もう一度読まれる形になった。</p>'
       }
     }
   ];

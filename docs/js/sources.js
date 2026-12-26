@@ -14936,5 +14936,31 @@ window.BC_SOURCES = {
    "url": "https://www.waseda.jp/inst/research/assets/uploads/2019/04/190404-Research-Activities-2019_ja.pdf#page=4",
    "primary": true
   }
+ ],
+ "genji-monogatari--enchi-fumiko": [
+  {
+   "title": "源氏物語",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E",
+   "primary": false
+  },
+  {
+   "title": "円地文子｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6186",
+   "primary": true
+  },
+  {
+   "title": "源氏物語と源氏絵",
+   "site": "国立国会図書館 NDLギャラリー",
+   "url": "https://www.ndl.go.jp/gallery/exhibitions/202401",
+   "primary": true
+  },
+  {
+   "title": "特設展「それぞれの源氏物語」",
+   "site": "山梨県立文学館",
+   "url": "https://www.bungakukan.pref.yamanashi.jp/book/publication/news.117.pdf",
+   "primary": true
+  }
  ]
 };
