@@ -15152,5 +15152,19 @@ window.BC_SOURCES = {
    "url": "https://royalsociety.org/people/richard-dawkins-11316/",
    "primary": true
   }
+ ],
+ "the-grapes-of-wrath--john-steinbeck": [
+  {
+   "title": "The Grapes of Wrath by John Steinbeck",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/354795/the-grapes-of-wrath-by-john-steinbeck/",
+   "primary": true
+  },
+  {
+   "title": "About the Author",
+   "site": "米国芸術基金（NEA）",
+   "url": "https://www.arts.gov/sites/default/files/Reader-Resources-GrapesofWrath.pdf#page=5",
+   "primary": true
+  }
  ]
 };
