@@ -3517,6 +3517,13 @@
       credit: '作者 Donald McKague／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg',
       summary: 'イギリスの女王。1952年に即位し、2022年に崩御した。'
+    },
+    gYasukuniShrine: {
+      title: '靖国神社', type: '場所', year: '1869', creator: '創建者：明治天皇の勅命',
+      slug: 'yasukuni-shrine', order: 509, image: 'img/works/yasukuni-shrine.jpg',
+      credit: '作者 Kakidai／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:2018_Haiden_(Yasukuni_Shrine).jpg',
+      summary: '東京都千代田区九段北にある神社。1869年に東京招魂社として創建され、1879年に靖国神社と改称された。'
     }
   };
 
@@ -20836,6 +20843,34 @@
           '<p><strong>2015年、リチャード3世の再埋葬式に、エリザベス2世はメッセージを寄せた。</strong></p>' +
           '<p>リチャード3世の遺骨は、2012年にレスターで発見され、2015年3月26日にレスター大聖堂へ再埋葬された。式に向けて女王が書いたメッセージには、発見を英国史上重要な考古学的発見の一つとする言葉と、発掘や式を実現させた大学、教会、関係機関への謝意が記された。</p>' +
           '<p>女王の言葉は、五百年以上前に亡くなった王をめぐる現代の出来事に、王室から寄せられた応答でもある。中世の王の再埋葬は、遺骨の発見だけでなく、歴史上の人物にどのような敬意を示すかを考える機会となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--yasukuni-shrine',
+      createdAt: '2026-12-26T07:25:14.223Z',
+      updatedAt: '2026-12-26T07:25:14.223Z',
+      a: W.zhou,
+      b: W.gYasukuniShrine,
+      context: {
+        routeName: '五月の大祭',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1918年5月1日の大祭',
+        score: [4, 3, 4, 4],
+        headline: '青年周恩来、\n九段の大祭を見る',
+        slug: 'zhou-enlai--yasukuni-shrine',
+        relation: '周恩来 ── 1918年5月1日の大祭 ── 靖国神社',
+        leftStation: '周恩来',
+        rightStation: '靖国神社',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1918年5月1日、留学中の周恩来は靖国神社の大祭を見物し、日記に「甚だ甚だ大きな感慨を催す」と記した。</strong></p>' +
+          '<p>周恩来は1917年に日本へ留学し、東京で学びながら各地を見て回った。靖国神社はその訪問先の一つで、翌年6月には境内の遊就館も訪れたことが日記に残る。</p>' +
+          '<p>この接点から93年後の2011年12月26日、靖国神社の神門で出火し、一部が焦げた。青年が見た大祭と後年の事件は別の記録だが、周恩来の日記が残した一日の訪問は、九段の神社をめぐる歴史に静かな個人の視点を置いている。</p>'
       }
     }
   ];

@@ -15022,5 +15022,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%893%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "zhou-enlai--yasukuni-shrine": [
+  {
+   "title": "周恩来",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5",
+   "primary": false
+  },
+  {
+   "title": "周恩来旅日日记（影印）",
+   "site": "中央文献出版社",
+   "url": "https://www.zywxpress.com/c/2021-02-25/1349530.shtml",
+   "primary": true
+  },
+  {
+   "title": "靖国神社で出火、神門の一部が焦げる 防犯カメラに不審な男",
+   "site": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/2847556",
+   "primary": false
+  },
+  {
+   "title": "靖國神社",
+   "site": "靖国神社",
+   "url": "https://www.yasukuni.or.jp/",
+   "primary": true
+  }
  ]
 };
