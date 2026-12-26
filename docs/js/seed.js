@@ -3552,6 +3552,13 @@
       credit: '作者 Steve Jurvetson／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg',
       summary: 'イギリスの進化生物学者・動物行動学者。科学を一般の読者に伝える著作でも知られる。'
+    },
+    gF104Starfighter: {
+      title: 'F-104', type: '乗り物', year: '1954', creator: 'ロッキード',
+      slug: 'f-104-starfighter', order: 514, image: 'img/works/f-104-starfighter.jpg',
+      credit: '作者 United States Air Force／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:58th_Tactical_Fighter_Training_Wing_-_F-104_Starfighter.jpg',
+      summary: 'ロッキードが開発した超音速ジェット戦闘機。愛称はスターファイターで、1954年に初飛行した。'
     }
   };
 
@@ -21095,6 +21102,34 @@
           '<p><strong>坪内逍遥を記念して早稲田に開館した演劇博物館は、ピーター・ブルックの演劇の歩みも記録している。</strong></p>' +
           '<p>逍遥は1859年に生まれ、東京専門学校で教え、翻訳家・劇作家として新劇運動を率いた。早稲田大学はその古稀を記念し、1928年に坪内博士記念演劇博物館を開いた。</p>' +
           '<p>ブルックは1925年ロンドン生まれ。演劇博物館の「演劇・映像部門」資料は、彼が1962年に舞台『リア王』を演出し、1970年に『真夏の夜の夢』を演出したことを記す。逍遥の仕事を顕彰する館に、後世の異なる演出家の記録も収まる。二人の直接の交流ではなく、演劇史を保存する場所が結節点だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yukio-mishima--f-104-starfighter',
+      createdAt: '2026-12-26T11:11:02.711Z',
+      updatedAt: '2026-12-26T11:11:02.711Z',
+      a: W.gYukioMishima,
+      b: W.gF104Starfighter,
+      context: {
+        routeName: '搭乗体験記',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '随想「F104」',
+        score: [4, 4, 4, 3],
+        headline: '三島が飛んだ機体、\n文章にも飛び込んだ。',
+        slug: 'yukio-mishima--f-104-starfighter',
+        relation: '三島由紀夫 ── 随想「F104」 ── F-104',
+        leftStation: '三島由紀夫',
+        rightStation: 'F-104',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>三島由紀夫は航空自衛隊のF-104に搭乗し、その超音速飛行の体験を随想「F104」に書いた。</strong></p>' +
+          '<p>三島の年譜によると、搭乗は1967年12月。機体は1950年代に米ロッキードが開発し、1954年に初飛行した戦闘機だ。文学者と兵器という遠い棚の二つは、搭乗という出来事で直につながる。</p>' +
+          '<p>文章「F104」は1968年2月号の『文藝』に発表され、同年刊の『太陽と鉄』に収録された。朝日新聞の作家・佐藤究へのインタビューは、この文章を『太陽と鉄』のエピローグに置かれた搭乗体験記として紹介する。機体との出会いは、一度きりの飛行で終わらず、三島が言葉にした記録として残った。</p>'
       }
     }
   ];

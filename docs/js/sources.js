@@ -15200,5 +15200,31 @@ window.BC_SOURCES = {
    "url": "https://www.praemiumimperiale.org/laureate/brook/",
    "primary": true
   }
+ ],
+ "yukio-mishima--f-104-starfighter": [
+  {
+   "title": "三島由紀夫 年譜",
+   "site": "映画『三島由紀夫vs東大全共闘 50年目の真実』公式サイト",
+   "url": "https://gaga.ne.jp/mishimatodai/index.html",
+   "primary": true
+  },
+  {
+   "title": "F-104 (航空機)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)",
+   "primary": false
+  },
+  {
+   "title": "F104 (三島由紀夫)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/F104_(%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB)",
+   "primary": false
+  },
+  {
+   "title": "佐藤究さん「幽玄F」 空にとりつかれた男の生涯、「三島由紀夫の謎」に重ねる",
+   "site": "好書好日（朝日新聞）",
+   "url": "https://book.asahi.com/article/15052214",
+   "primary": true
+  }
  ]
 };
