@@ -3559,6 +3559,13 @@
       credit: '作者 United States Air Force／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:58th_Tactical_Fighter_Training_Wing_-_F-104_Starfighter.jpg',
       summary: 'ロッキードが開発した超音速ジェット戦闘機。愛称はスターファイターで、1954年に初飛行した。'
+    },
+    gGeneHackman: {
+      title: 'ジーン・ハックマン', type: '人物', year: '1930', creator: '俳優（1930–2025）',
+      slug: 'gene-hackman', order: 515, image: 'img/works/gene-hackman.jpg',
+      credit: '作者 Chicago Daily News／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gene_Hackman_-_1972.jpg',
+      summary: 'アメリカの俳優。『フレンチ・コネクション』などで知られ、映画や舞台で活動した。'
     }
   };
 
@@ -21130,6 +21137,34 @@
           '<p><strong>三島由紀夫は航空自衛隊のF-104に搭乗し、その超音速飛行の体験を随想「F104」に書いた。</strong></p>' +
           '<p>三島の年譜によると、搭乗は1967年12月。機体は1950年代に米ロッキードが開発し、1954年に初飛行した戦闘機だ。文学者と兵器という遠い棚の二つは、搭乗という出来事で直につながる。</p>' +
           '<p>文章「F104」は1968年2月号の『文藝』に発表され、同年刊の『太陽と鉄』に収録された。朝日新聞の作家・佐藤究へのインタビューは、この文章を『太陽と鉄』のエピローグに置かれた搭乗体験記として紹介する。機体との出会いは、一度きりの飛行で終わらず、三島が言葉にした記録として残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-silence-of-the-lambs--gene-hackman',
+      createdAt: '2026-12-26T11:37:50.189Z',
+      updatedAt: '2026-12-26T11:37:50.189Z',
+      a: W.lambs,
+      b: W.gGeneHackman,
+      context: {
+        routeName: '幻の監督案',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画化権の取得',
+        score: [4, 3, 4, 4],
+        headline: 'ハックマンが\n映画化を動かした',
+        slug: 'the-silence-of-the-lambs--gene-hackman',
+        relation: '映画『羊たちの沈黙』 ── 映画化権の取得 ── ジーン・ハックマン',
+        leftStation: '羊たちの沈黙',
+        rightStation: 'ジーン・ハックマン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>ジーン・ハックマンは『羊たちの沈黙』の映画化権をオライオン・ピクチャーズと取得し、監督・主演する計画を進めていた。</strong></p>' +
+          '<p>映画の準備段階で、ハックマンはトマス・ハリスの小説の脚本初稿も書いた。AFIの記録によれば、当初はハンニバル・レクター役で出演する構想だったという。</p>' +
+          '<p>しかしハックマンは企画を離れ、監督も主演も担わなかった。権利取得から離脱までの一連の経緯は、完成した映画のクレジットには現れない、作品成立前のつながりである。</p>'
       }
     }
   ];

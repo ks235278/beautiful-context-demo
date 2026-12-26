@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--gene-hackman/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--f-104-starfighter/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tsubouchi-shoyo--peter-brook/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yasukuni-shrine--zhou-tokyo-diary/</loc><lastmod>2026-12-26</lastmod></url>
@@ -511,9 +512,9 @@
   <url><loc>https://beautifulcontext.com/c/think-different--uniqlock/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/downfall--bruno-ganz/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/bruno-ganz--wings-of-desire/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--jonathan-demme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--anthony-hopkins/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--jodie-foster/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--jonathan-demme/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--anthony-hopkins/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-silence-of-the-lambs--jodie-foster/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wings-of-desire--wim-wenders/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wings-of-desire--peter-falk/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wings-of-desire--peter-handke/</loc><lastmod>2026-12-09</lastmod></url>
@@ -636,6 +637,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/the-silence-of-the-lambs/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/gene-hackman/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yukio-mishima/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/f-104-starfighter/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsubouchi-shoyo/</loc><lastmod>2026-12-26</lastmod></url>
@@ -1101,7 +1104,6 @@
   <url><loc>https://beautifulcontext.com/w/uniqlock/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/bruno-ganz/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/wings-of-desire/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/the-silence-of-the-lambs/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jodie-foster/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-handke/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/elmer-gantry/</loc><lastmod>2026-11-04</lastmod></url>
@@ -1155,8 +1157,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-26</lastmod></url>

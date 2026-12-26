@@ -15226,5 +15226,31 @@ window.BC_SOURCES = {
    "url": "https://book.asahi.com/article/15052214",
    "primary": true
   }
+ ],
+ "the-silence-of-the-lambs--gene-hackman": [
+  {
+   "title": "The Silence of the Lambs",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/55200-THE-SILENCEOFTHELAMBS/",
+   "primary": true
+  },
+  {
+   "title": "Hackman, Hyphenated",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-1988-10-16-ca-6249-story.html",
+   "primary": false
+  },
+  {
+   "title": "羊たちの沈黙 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BE%8A%E3%81%9F%E3%81%A1%E3%81%AE%E6%B2%88%E9%BB%99_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "Gene Hackman, found dead at 95, was one of Hollywood’s most respected actors",
+   "site": "The Associated Press",
+   "url": "https://www.ap.org/news-highlights/spotlights/2025/gene-hackman-found-dead-at-95-was-one-of-hollywoods-most-respected-actors/",
+   "primary": false
+  }
  ]
 };
