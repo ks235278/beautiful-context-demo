@@ -14844,5 +14844,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
    "primary": false
   }
+ ],
+ "hideo-kojima--death-stranding-2-on-the-beach": [
+  {
+   "title": "“DEATH STRANDING WORLD STRAND TOUR 2” Recap",
+   "site": "KOJIMA PRODUCTIONS",
+   "url": "https://kojimaproductions.jp/en/death-stranding-world-strand-tour-2-recap",
+   "primary": true
+  },
+  {
+   "title": "(For Southeast Asia) Stand a chance to meet Hideo Kojima and Yoji Shinkawa at DEATH STRANDING WORLD STRAND TOUR 2 TAIPEI",
+   "site": "PlayStation.Blog",
+   "url": "https://blog.playstation.com/2025/05/21/20250522-dsworldtour/",
+   "primary": true
+  },
+  {
+   "title": "小島秀夫 (ゲームデザイナー)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B3%B6%E7%A7%80%E5%A4%AB_(%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC)",
+   "primary": false
+  },
+  {
+   "title": "DEATH STRANDING 2: ON THE BEACH",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/DEATH_STRANDING_2:_ON_THE_BEACH",
+   "primary": false
+  }
  ]
 };

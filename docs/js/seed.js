@@ -3477,6 +3477,11 @@
       credit: '作者 Harald Krichel／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Winona_Ryder-63849.jpg',
       summary: 'アメリカの俳優。『シザーハンズ』などに出演し、映画とテレビで活動している。'
+    },
+    gDeathStranding2OnTheBeach: {
+      title: '『DEATH STRANDING 2: ON THE BEACH』', type: 'ゲーム', year: '2025', creator: 'KOJIMA PRODUCTIONS',
+      slug: 'death-stranding-2-on-the-beach', order: 503, image: '',
+      summary: 'KOJIMA PRODUCTIONSが開発した『DEATH STRANDING』シリーズの続編。2025年に発売された。'
     }
   };
 
@@ -20572,6 +20577,34 @@
           '<p><strong>12月26日生まれのジョニー・デップと、10月29日生まれのウィノナ・ライダーは、1990年の『シザーハンズ』で恋人役を演じた。</strong></p>' +
           '<p>公開翌年の1991年1月、デップは二人が撮影開始の六か月前から交際していたと語っている。映画のなかの恋人役と、撮影の外にあった関係が、同じ作品に重なっていた。</p>' +
           '<p>ライダーは後年のインタビューで、作品では自分の演じるキムとデップ演じるエドワードが恋に落ちると振り返った。日付からたどると、誕生日の異なる二人を結んだのは、画面上の役だけではなく、撮影の時期にも続いていた実際の交際だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hideo-kojima--death-stranding-2-on-the-beach',
+      createdAt: '2026-12-26T03:37:00.098Z',
+      updatedAt: '2026-12-26T03:37:00.098Z',
+      a: W.gHideoKojima,
+      b: W.gDeathStranding2OnTheBeach,
+      context: {
+        routeName: '世界を巡る',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'WORLD STRAND TOUR 2',
+        score: [4, 4, 4, 4],
+        headline: '東京から世界へ、\n作品を携えて。',
+        slug: 'hideo-kojima--death-stranding-2-on-the-beach',
+        relation: '小島秀夫 ── DEATH STRANDING WORLD STRAND TOUR 2 ── 『DEATH STRANDING 2: ON THE BEACH』',
+        leftStation: '小島秀夫',
+        rightStation: 'DEATH STRANDING 2',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>2025年、小島秀夫は『DEATH STRANDING 2: ON THE BEACH』を携え、東京を含む世界12都市を巡る公式ツアーに参加した。</strong></p>' +
+          '<p>ツアーはロサンゼルスで始まり、シドニー、東京を経て、パリ、ロンドン、ソウル、台北、香港、上海、リヤド、サンパウロ、ルッカへ続いた。東京では発売を祝い、シドニーでは映画監督ジョージ・ミラーと映画やゲームについて語り合った。</p>' +
+          '<p>ゲームの舞台や登場人物が国境を越えるだけでなく、作者自身も各地のファンの前に出る。『DEATH STRANDING 2』の世界展開は、画面の外でも小島と作品が移動し、土地ごとの観客に出会う旅として記録された。</p>'
       }
     }
   ];
