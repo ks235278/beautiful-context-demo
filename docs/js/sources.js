@@ -15272,5 +15272,31 @@ window.BC_SOURCES = {
    "url": "https://elizabethtayloraidsfoundation.org/about-us/",
    "primary": true
   }
+ ],
+ "hayao-miyazaki--bruce-springsteen": [
+  {
+   "title": "Miyazaki, le passioni e le parole del maestro che dubita dei suoi film",
+   "site": "la Repubblica",
+   "url": "https://www.repubblica.it/spettacoli/cinema/2024/01/04/news/miyazaki_ragazzo_airone_parole_intervista-421807950/amp/",
+   "primary": true
+  },
+  {
+   "title": "Born to Run",
+   "site": "Bruce Springsteen 公式サイト",
+   "url": "https://m.brucespringsteen.net/albums/born-to-run/",
+   "primary": true
+  },
+  {
+   "title": "宮崎駿",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E9%A7%BF",
+   "primary": false
+  },
+  {
+   "title": "ブルース・スプリングスティーン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3",
+   "primary": false
+  }
  ]
 };

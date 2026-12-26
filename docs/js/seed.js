@@ -3573,6 +3573,13 @@
       credit: '作者 Carl Lender／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg',
       summary: 'クイーンのボーカルとして知られるイギリスのロックミュージシャン。'
+    },
+    gBruceSpringsteen: {
+      title: 'ブルース・スプリングスティーン', type: '人物', year: '1949', creator: 'シンガーソングライター（1949–）',
+      slug: 'bruce-springsteen', order: 517, image: 'img/works/bruce-springsteen.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SpringsteenCardiff050524_(138_of_166)_(53704146372)_(cropped).jpg',
+      summary: 'アメリカ合衆国ニュージャージー州出身のシンガーソングライター。代表作にアルバム『Born to Run』がある。'
     }
   };
 
@@ -21200,6 +21207,34 @@
           '<p><strong>1992年4月20日、ロンドンのウェンブリー・スタジアムで開かれたフレディ・マーキュリー追悼コンサートに、エリザベス・テイラーは登壇し、エイズ予防を呼びかけた。</strong></p>' +
           '<p>マーキュリーは1991年11月にエイズで亡くなった。翌年のコンサートは彼を追悼すると同時に、エイズへの理解を広げるための催しでもあり、テイラーは当時、米国エイズ研究財団の会長を務めていた。</p>' +
           '<p>ロサンゼルス・タイムズの当日報道によれば、テイラーはコンドームを使って身を守るよう観客に話した。追悼の場で彼女が語ったのは、故人を悼む言葉にとどまらず、観客自身の行動に向けた公衆衛生のメッセージだった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hayao-miyazaki--bruce-springsteen',
+      createdAt: '2026-12-26T12:25:39.188Z',
+      updatedAt: '2026-12-26T12:25:39.188Z',
+      a: W.gHayaoMiyazaki,
+      b: W.gBruceSpringsteen,
+      context: {
+        routeName: '逃げる夢の歌',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '逃走と若者の夢',
+        score: [3, 4, 4, 4],
+        headline: '宮崎駿が聴く\n逃げる若者の歌',
+        slug: 'hayao-miyazaki--bruce-springsteen',
+        relation: '宮崎駿 ── 逃走と若者の夢 ── ブルース・スプリングスティーン',
+        leftStation: '宮崎駿',
+        rightStation: 'ブルース',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>宮崎駿が好むと語ったスプリングスティーンの歌には、若者が日常の外へ走り出す夢がある。</strong></p>' +
+          '<p>2024年のインタビューで宮崎は、ブルース・スプリングスティーンが好きだと述べ、「Born to Run」と「Jersey Girl」を挙げた。さらに、彼の曲を聴く人が「やっと自分をわかってくれる歌手に出会えた」と語るのを聞くと胸を打たれる、と話している。</p>' +
+          '<p>『Born to Run』は1975年発表のアルバムで、公式紹介も若さのロマンと逃避の夢を軸に据える。宮崎作品でも、子どもや若者は見慣れた場所を離れ、未知の世界へ踏み出す。その重なりは、同じ物語を語るという意味ではなく、走り出す人の背中に音と言葉で居場所を与える感覚にある。</p>'
       }
     }
   ];
