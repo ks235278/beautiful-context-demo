@@ -14896,5 +14896,25 @@ window.BC_SOURCES = {
    "url": "https://www.afi.com/news/watch-martin-scorsese-on-the-making-of-silence/",
    "primary": false
   }
+ ],
+ "elvis-presley--jimmy-carter": [
+  {
+   "title": "Statement by the President on the Death of Elvis Presley",
+   "site": "The American Presidency Project（カリフォルニア大学サンタバーバラ校）",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-the-president-the-death-elvis-presley",
+   "primary": true
+  },
+  {
+   "title": "Bush's Graceland Pilgrimage",
+   "site": "CBS News",
+   "url": "https://www.cbsnews.com/news/bushs-graceland-pilgrimage/",
+   "primary": false
+  },
+  {
+   "title": "Pre-Presidential Papers",
+   "site": "Jimmy Carter Library",
+   "url": "https://www.jimmycarterlibrary.gov/research/archives/finding-aids/pre-presidential-papers",
+   "primary": true
+  }
  ]
 };

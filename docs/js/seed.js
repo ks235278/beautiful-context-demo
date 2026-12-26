@@ -3489,6 +3489,13 @@
       credit: '遠藤周作の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shusaku-Endo-1.jpg',
       summary: '日本の小説家。信仰や人間の弱さを描いた作品で知られ、『沈黙』は代表作の一つである。'
+    },
+    gJimmyCarter: {
+      title: 'ジミー・カーター', type: '人物', year: '1924', creator: '政治家（1924–2024）',
+      slug: 'jimmy-carter', order: 505, image: 'img/works/jimmy-carter.jpg',
+      credit: '作者 Department of Defense. Department of the Navy. Naval Photogr／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg',
+      summary: 'アメリカ合衆国第39代大統領。大統領退任後はカーター・センターを設立し、平和と公衆衛生に取り組んだ。'
     }
   };
 
@@ -20640,6 +20647,34 @@
           '<p><strong>遠藤周作の小説『沈黙』を、マーティン・スコセッシは出会いから約二十八年を経て映画化した。</strong></p>' +
           '<p>スコセッシは1988年に小説を受け取り、翌年、黒澤明『夢』でゴッホ役を演じたあと東京から京都へ向かう新幹線の中で読み終えたと語る。作品の重さに圧倒され、すぐに映画にできるとは思えなかったが、1990年から91年ごろに映画化権を得た。</p>' +
           '<p>映画『沈黙－サイレンス－』は2016年に公開され、物語の舞台である17世紀初期の日本と、信仰をめぐる問いを映像に移した。小説が描く苦しみや疑いを受け継ぎながら、映画は監督自身が長い制作期間を通じて問いと向き合った記録にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elvis-presley--jimmy-carter',
+      createdAt: '2026-12-26T04:26:57.907Z',
+      updatedAt: '2026-12-26T04:26:57.907Z',
+      a: W.gElvisPresley,
+      b: W.gJimmyCarter,
+      context: {
+        routeName: '追悼声明',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1977年の追悼声明',
+        score: [3, 3, 3, 2],
+        headline: 'ロックの訃報に\n大統領が応えた',
+        slug: 'elvis-presley--jimmy-carter',
+        relation: 'エルヴィス・プレスリー ── 1977年の追悼声明 ── ジミー・カーター',
+        leftStation: 'プレスリー',
+        rightStation: 'カーター',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>エルヴィス・プレスリーが亡くなった翌日の1977年8月17日、ジミー・カーター大統領はその死を悼む声明を出した。</strong></p>' +
+          '<p>声明は、プレスリーの死が「国の一部を奪った」と述べ、彼を唯一無二の存在と呼んだ。さらに、白人のカントリーと黒人のリズム・アンド・ブルースを結びつけた音楽と個性が、アメリカの大衆文化を変えたと記している。</p>' +
+          '<p>ここにあるのは、歌手と大統領の肩書を並べただけの関係ではない。国の文化を形づくった人物の死を、現職大統領が公的な言葉で受け止めた記録である。追悼声明は、人気の大きさを政治の場から測る一枚の尺度にもなった。</p>'
       }
     }
   ];
