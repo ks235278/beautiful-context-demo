@@ -14870,5 +14870,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/DEATH_STRANDING_2:_ON_THE_BEACH",
    "primary": false
   }
+ ],
+ "martin-scorsese--shusaku-endo": [
+  {
+   "title": "INTERVIEW continues to see. «Even this is a grace",
+   "site": "La Civiltà Cattolica",
+   "url": "https://www.laciviltacattolica.it/wp-content/uploads/2016/12/3996_interview_scorsese.pdf#page=5",
+   "primary": true
+  },
+  {
+   "title": "映画『沈黙-サイレンス-』邦題及び公開決定のお知らせ",
+   "site": "KADOKAWA",
+   "url": "https://group.kadokawa.co.jp/documents/topics/20160909_i3tye.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "遠藤周作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E5%91%A8%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "Watch: Martin Scorsese on the Making of SILENCE",
+   "site": "American Film Institute",
+   "url": "https://www.afi.com/news/watch-martin-scorsese-on-the-making-of-silence/",
+   "primary": false
+  }
  ]
 };

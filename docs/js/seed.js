@@ -3482,6 +3482,13 @@
       title: '『DEATH STRANDING 2: ON THE BEACH』', type: 'ゲーム', year: '2025', creator: 'KOJIMA PRODUCTIONS',
       slug: 'death-stranding-2-on-the-beach', order: 503, image: '',
       summary: 'KOJIMA PRODUCTIONSが開発した『DEATH STRANDING』シリーズの続編。2025年に発売された。'
+    },
+    gShusakuEndo: {
+      title: '遠藤周作', type: '人物', year: '1923', creator: '小説家（1923–1996）',
+      slug: 'shusaku-endo', order: 504, image: 'img/works/shusaku-endo.jpg',
+      credit: '遠藤周作の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shusaku-Endo-1.jpg',
+      summary: '日本の小説家。信仰や人間の弱さを描いた作品で知られ、『沈黙』は代表作の一つである。'
     }
   };
 
@@ -20605,6 +20612,34 @@
           '<p><strong>2025年、小島秀夫は『DEATH STRANDING 2: ON THE BEACH』を携え、東京を含む世界12都市を巡る公式ツアーに参加した。</strong></p>' +
           '<p>ツアーはロサンゼルスで始まり、シドニー、東京を経て、パリ、ロンドン、ソウル、台北、香港、上海、リヤド、サンパウロ、ルッカへ続いた。東京では発売を祝い、シドニーでは映画監督ジョージ・ミラーと映画やゲームについて語り合った。</p>' +
           '<p>ゲームの舞台や登場人物が国境を越えるだけでなく、作者自身も各地のファンの前に出る。『DEATH STRANDING 2』の世界展開は、画面の外でも小島と作品が移動し、土地ごとの観客に出会う旅として記録された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-martin-scorsese--shusaku-endo',
+      createdAt: '2026-12-26T04:01:59.633Z',
+      updatedAt: '2026-12-26T04:01:59.633Z',
+      a: W.gMartinScorsese,
+      b: W.gShusakuEndo,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『沈黙』の映画化',
+        score: [3, 4, 5, 4],
+        headline: '遠藤の小説を\n二十八年かけ映画に',
+        slug: 'martin-scorsese--shusaku-endo',
+        relation: 'マーティン・スコセッシ ── 『沈黙』の映画化 ── 遠藤周作',
+        leftStation: 'スコセッシ',
+        rightStation: '遠藤周作',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>遠藤周作の小説『沈黙』を、マーティン・スコセッシは出会いから約二十八年を経て映画化した。</strong></p>' +
+          '<p>スコセッシは1988年に小説を受け取り、翌年、黒澤明『夢』でゴッホ役を演じたあと東京から京都へ向かう新幹線の中で読み終えたと語る。作品の重さに圧倒され、すぐに映画にできるとは思えなかったが、1990年から91年ごろに映画化権を得た。</p>' +
+          '<p>映画『沈黙－サイレンス－』は2016年に公開され、物語の舞台である17世紀初期の日本と、信仰をめぐる問いを映像に移した。小説が描く苦しみや疑いを受け継ぎながら、映画は監督自身が長い制作期間を通じて問いと向き合った記録にもなった。</p>'
       }
     }
   ];
