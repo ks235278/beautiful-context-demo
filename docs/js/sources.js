@@ -14962,5 +14962,25 @@ window.BC_SOURCES = {
    "url": "https://www.bungakukan.pref.yamanashi.jp/book/publication/news.117.pdf",
    "primary": true
   }
+ ],
+ "michael-green--blade-runner": [
+  {
+   "title": "Blade Runner 2049 New Sneak Peek, Q&A with Writer Michael Green",
+   "site": "PlayStation.Blog",
+   "url": "https://blog.playstation.com/2017/10/05/blade-runner-2049-qa-with-writer-michael-green/",
+   "primary": true
+  },
+  {
+   "title": "Jungle Cruise Press Kit",
+   "site": "Walt Disney Studios",
+   "url": "https://lumiere-a.akamaihd.net/v1/documents/jungle_cruise_press_kit_final_lo-res_7-22-21_39de8ff1.pdf#page=48",
+   "primary": true
+  },
+  {
+   "title": "Green Lantern writer lined up for Blade Runner sequel",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2013/jun/03/green-lantern-writer-blade-runner-sequel",
+   "primary": false
+  }
  ]
 };
