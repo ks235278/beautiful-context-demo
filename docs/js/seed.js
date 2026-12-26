@@ -3510,6 +3510,13 @@
       credit: '作者 Soccer Aid for Unicef／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg',
       summary: 'イングランドの元サッカー選手。マンチェスター・ユナイテッドやレアル・マドリードなどでプレーした。'
+    },
+    gElizabethIi: {
+      title: 'エリザベス2世', type: '人物', year: '1926', creator: 'イギリス女王（1926–2022）',
+      slug: 'elizabeth-ii', order: 508, image: 'img/works/elizabeth-ii.jpg',
+      credit: '作者 Donald McKague／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg',
+      summary: 'イギリスの女王。1952年に即位し、2022年に崩御した。'
     }
   };
 
@@ -20801,6 +20808,34 @@
           '<p><strong>ロサンゼルスで近所に住んでいたトム・クルーズとデビッド・ベッカムは、家で未公開映画を観る仲だった。</strong></p>' +
           '<p>ベッカムは2014年、LAに住んでいたころ、クルーズの家まで映画を観に行ったと語った。新作が公開前なら、電話で聞いて訪ねることもあったという。隣人づきあいが、映画の先行上映会になっていた。</p>' +
           '<p>二人の距離は、2007年の住宅記事にも記録されている。ロサンゼルス・タイムズは、ベッカム夫妻が購入したビバリーヒルズの家は、クルーズ夫妻が借りていた家の近くだと報じた。サッカー界とハリウッドを結んだのは、同じ街の近所と、家での映画鑑賞だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-richard-iii--elizabeth-ii',
+      createdAt: '2026-12-26T07:01:59.227Z',
+      updatedAt: '2026-12-26T07:01:59.227Z',
+      a: W.gRichardIii,
+      b: W.gElizabethIi,
+      context: {
+        routeName: '女王のメッセージ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2015年の再埋葬式',
+        score: [4, 3, 4, 3],
+        headline: '五百年後の王へ\n女王が言葉を贈る',
+        slug: 'richard-iii--elizabeth-ii',
+        relation: 'リチャード3世 ── 2015年の再埋葬式 ── エリザベス2世',
+        leftStation: 'リチャード3世',
+        rightStation: 'エリザベス2世',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>2015年、リチャード3世の再埋葬式に、エリザベス2世はメッセージを寄せた。</strong></p>' +
+          '<p>リチャード3世の遺骨は、2012年にレスターで発見され、2015年3月26日にレスター大聖堂へ再埋葬された。式に向けて女王が書いたメッセージには、発見を英国史上重要な考古学的発見の一つとする言葉と、発掘や式を実現させた大学、教会、関係機関への謝意が記された。</p>' +
+          '<p>女王の言葉は、五百年以上前に亡くなった王をめぐる現代の出来事に、王室から寄せられた応答でもある。中世の王の再埋葬は、遺骨の発見だけでなく、歴史上の人物にどのような敬意を示すかを考える機会となった。</p>'
       }
     }
   ];

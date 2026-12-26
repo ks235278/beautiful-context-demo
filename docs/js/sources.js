@@ -15002,5 +15002,25 @@ window.BC_SOURCES = {
    "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/david-robert-joseph-beckham",
    "primary": true
   }
+ ],
+ "richard-iii--elizabeth-ii": [
+  {
+   "title": "HM The Queen thanks University of Leicester in message for Richard III reinterment",
+   "site": "レスター大学",
+   "url": "https://le.ac.uk/news/2015/march/hm-the-queen-thanks-university-of-leicester-in-message-for-richard-iii-reinterment",
+   "primary": true
+  },
+  {
+   "title": "King Richard III",
+   "site": "レスター大聖堂",
+   "url": "https://leicestercathedral.org/king-richard-iii",
+   "primary": true
+  },
+  {
+   "title": "リチャード3世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%893%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };
