@@ -3566,6 +3566,13 @@
       credit: '作者 Chicago Daily News／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gene_Hackman_-_1972.jpg',
       summary: 'アメリカの俳優。『フレンチ・コネクション』などで知られ、映画や舞台で活動した。'
+    },
+    gFreddieMercury: {
+      title: 'フレディ・マーキュリー', type: '人物', year: '1946', creator: 'ロックミュージシャン（1946–1991）',
+      slug: 'freddie-mercury', order: 516, image: 'img/works/freddie-mercury.jpg',
+      credit: '作者 Carl Lender／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg',
+      summary: 'クイーンのボーカルとして知られるイギリスのロックミュージシャン。'
     }
   };
 
@@ -21165,6 +21172,34 @@
           '<p><strong>ジーン・ハックマンは『羊たちの沈黙』の映画化権をオライオン・ピクチャーズと取得し、監督・主演する計画を進めていた。</strong></p>' +
           '<p>映画の準備段階で、ハックマンはトマス・ハリスの小説の脚本初稿も書いた。AFIの記録によれば、当初はハンニバル・レクター役で出演する構想だったという。</p>' +
           '<p>しかしハックマンは企画を離れ、監督も主演も担わなかった。権利取得から離脱までの一連の経緯は、完成した映画のクレジットには現れない、作品成立前のつながりである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elizabeth-taylor--freddie-mercury',
+      createdAt: '2026-12-26T12:01:41.968Z',
+      updatedAt: '2026-12-26T12:01:41.968Z',
+      a: W.gElizabethTaylor,
+      b: W.gFreddieMercury,
+      context: {
+        routeName: '追悼のスピーチ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'フレディ・マーキュリー追悼コンサート',
+        score: [3, 4, 4, 4],
+        headline: '1992年4月20日、\n追悼の場で予防を語る。',
+        slug: 'elizabeth-taylor--freddie-mercury',
+        relation: 'エリザベス・テイラー ── フレディ・マーキュリー追悼コンサート ── フレディ・マーキュリー',
+        leftStation: 'エリザベス・テイラー',
+        rightStation: 'フレディ・マーキュリー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1992年4月20日、ロンドンのウェンブリー・スタジアムで開かれたフレディ・マーキュリー追悼コンサートに、エリザベス・テイラーは登壇し、エイズ予防を呼びかけた。</strong></p>' +
+          '<p>マーキュリーは1991年11月にエイズで亡くなった。翌年のコンサートは彼を追悼すると同時に、エイズへの理解を広げるための催しでもあり、テイラーは当時、米国エイズ研究財団の会長を務めていた。</p>' +
+          '<p>ロサンゼルス・タイムズの当日報道によれば、テイラーはコンドームを使って身を守るよう観客に話した。追悼の場で彼女が語ったのは、故人を悼む言葉にとどまらず、観客自身の行動に向けた公衆衛生のメッセージだった。</p>'
       }
     }
   ];

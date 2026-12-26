@@ -15252,5 +15252,25 @@ window.BC_SOURCES = {
    "url": "https://www.ap.org/news-highlights/spotlights/2025/gene-hackman-found-dead-at-95-was-one-of-hollywoods-most-respected-actors/",
    "primary": false
   }
+ ],
+ "elizabeth-taylor--freddie-mercury": [
+  {
+   "title": "The Freddie Mercury Tribute Concert by Queen Archivist Greg Brooks and Gary Taylor",
+   "site": "QueenOnline.com",
+   "url": "https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-",
+   "primary": true
+  },
+  {
+   "title": "AIDS Benefit in London Draws 70,000",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-1992-04-21-mn-597-story.html",
+   "primary": false
+  },
+  {
+   "title": "About Us",
+   "site": "The Elizabeth Taylor AIDS Foundation",
+   "url": "https://elizabethtayloraidsfoundation.org/about-us/",
+   "primary": true
+  }
  ]
 };
