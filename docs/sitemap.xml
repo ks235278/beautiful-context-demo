@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/takada-kokichi--tsuruta-koji/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/winnie-the-pooh-1926--muraoka-hanako/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ryu-chishu--late-spring-1949/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/umberto-eco--christian-slater/</loc><lastmod>2026-12-26</lastmod></url>
@@ -106,7 +107,7 @@
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--kurimoto-joun/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/quentin-tarantino--sergio-leone/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--kenzaburo-oe/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/sanada-hiroyuki--takada-kokichi/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/sanada-hiroyuki--takada-kokichi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--minobe-ryokichi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/breaking-bad--hideo-kojima/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sohachi-yamaoka--hideo-itokawa/</loc><lastmod>2026-12-25</lastmod></url>
@@ -646,6 +647,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/takada-kokichi/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/tsuruta-koji/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/winnie-the-pooh-1926/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/muraoka-hanako/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ryu-chishu/</loc><lastmod>2026-12-27</lastmod></url>
@@ -813,7 +816,6 @@
   <url><loc>https://beautifulcontext.com/w/sergio-leone/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kazuo-ishiguro/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sanada-hiroyuki/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/takada-kokichi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minobe-ryokichi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/breaking-bad/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sohachi-yamaoka/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1174,8 +1176,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-26</lastmod></url>

@@ -15450,5 +15450,31 @@ window.BC_SOURCES = {
    "url": "https://www.toyoeiwa.ac.jp/gakuin/history/sources/muraokahanako/",
    "primary": true
   }
+ ],
+ "takada-kokichi--tsuruta-koji": [
+  {
+   "title": "高田浩吉",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E6%B5%A9%E5%90%89",
+   "primary": false
+  },
+  {
+   "title": "鶴田浩二展",
+   "site": "吉田正音楽記念館",
+   "url": "https://yoshidatadashiongakukinenkan.org/turuta2006/turutaten2006.htm",
+   "primary": true
+  },
+  {
+   "title": "“銀幕のスター”鶴田浩二生誕100年特集を東映チャンネルで4カ月にわたり連続放送！",
+   "site": "TVガイドWeb",
+   "url": "https://www.tvguide.or.jp/news/news-3412344/",
+   "primary": false
+  },
+  {
+   "title": "鶴田浩二",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E6%B5%A9%E4%BA%8C",
+   "primary": false
+  }
  ]
 };

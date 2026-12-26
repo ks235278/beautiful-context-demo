@@ -3620,6 +3620,13 @@
       credit: '村岡花子の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hanako_Muraoka1953.jpg',
       summary: '翻訳家、児童文学者、評論家。『赤毛のアン』などの翻訳で知られる。'
+    },
+    gTsurutaKoji: {
+      title: '鶴田浩二', type: '人物', year: '1924', creator: '俳優・歌手（1924–1987）',
+      slug: 'tsuruta-koji', order: 524, image: 'img/works/tsuruta-koji.jpg',
+      credit: '鶴田浩二の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuruta-Koji-2.png',
+      summary: '松竹と東映で活躍した俳優、歌手。映画『遊侠の群れ』で本格デビューし、歌手としても多くのヒット曲を残した。'
     }
   };
 
@@ -21471,6 +21478,34 @@
           '<p><strong>1950年刊の英宝社版『熊のプーさん』は、村岡花子の推薦文を帯に載せていた。翻訳家として知られる花子は、ここでは訳者ではなく、作品を読者へ送り出す推薦者だった。</strong></p>' +
           '<p>この版の本文を訳したのは石井桃子で、絵はE・H・シェパード。国立国会図書館の児童文学講座資料にも、英宝社が昭和25年に刊行した本として記録されている。帯の推薦文が、二人の翻訳家を一冊の周りで結んだ。</p>' +
           '<p>村岡は『赤毛のアン』などの翻訳で知られ、子どもに外国の家庭文学を届ける仕事を続けた。プーの物語を訳した人と、その本を推薦した人。英宝社版の帯は、児童文学を読者へ渡す二つの役割を見せている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-takada-kokichi--tsuruta-koji',
+      createdAt: '2026-12-26T16:15:50.984Z',
+      updatedAt: '2026-12-26T16:15:50.984Z',
+      a: W.gTakadaKokichi,
+      b: W.gTsurutaKoji,
+      context: {
+        routeName: '芸名の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '高田浩吉の劇団と芸名',
+        score: [4, 4, 4, 4],
+        headline: '師匠の名から、\n銀幕の名が生まれた。',
+        slug: 'takada-kokichi--tsuruta-koji',
+        relation: '高田浩吉 ── 高田浩吉の劇団と芸名 ── 鶴田浩二',
+        leftStation: '高田浩吉',
+        rightStation: '鶴田浩二',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>鶴田浩二は高田浩吉の劇団に入り、師匠の名から「田」と「浩」を受け継いで芸名を作った。</strong></p>' +
+          '<p>鶴田は14歳のとき、俳優に憧れて高田の劇団に入団したと記念館の展示資料は紹介する。高田は戦前から歌う映画スターとして知られ、戦時中に高田浩吉劇団を旗揚げし、戦後まで地方巡業を続けた。</p>' +
+          '<p>1948年、鶴田は松竹に入り、映画『遊侠の群れ』で本格的にデビューした。東映チャンネルの生誕100年特集を紹介する記事によれば、このとき師匠・高田浩吉の名から「田」と「浩」をもらい、「鶴田浩二」の芸名を名乗った。師弟のつながりは、劇団での出会いだけでなく、スターとして世に出る名前にも刻まれている。</p>'
       }
     }
   ];
