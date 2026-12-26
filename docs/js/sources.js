@@ -15660,5 +15660,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%A9%E3%82%A4%E3%83%BB%E3%83%A9%E3%83%9E14%E4%B8%96",
    "primary": false
   }
+ ],
+ "sakanoue-tamuramaro--nagaokakyo": [
+  {
+   "title": "年表（古代・中世）",
+   "site": "長岡京市公式ホームページ",
+   "url": "https://www.city.nagaokakyo.lg.jp/0000001016.html",
+   "primary": true
+  },
+  {
+   "title": "都市史02 長岡京",
+   "site": "京都市",
+   "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi02.html",
+   "primary": true
+  },
+  {
+   "title": "都の10年",
+   "site": "向日市歴史・文化サイト",
+   "url": "https://www.city.muko.kyoto.jp/site/rekishi/1075.html",
+   "primary": true
+  },
+  {
+   "title": "長岡京",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E4%BA%AC",
+   "primary": false
+  }
  ]
 };
