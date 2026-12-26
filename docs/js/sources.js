@@ -14764,5 +14764,19 @@ window.BC_SOURCES = {
    "url": "https://orwell.ru/library/books/files/_004-2",
    "primary": false
   }
+ ],
+ "noda-kogo--ryu-chishu": [
+  {
+   "title": "東京物語",
+   "site": "国立映画アーカイブ 所蔵映画フィルム検索システム",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=1346&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=1448",
+   "primary": true
+  },
+  {
+   "title": "東京物語",
+   "site": "松竹シネマプラス",
+   "url": "https://cinemaplus.shochiku.co.jp/titles/detail/133/",
+   "primary": true
+  }
  ]
 };
