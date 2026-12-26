@@ -15416,5 +15416,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A8%E3%83%BC%E3%82%B3",
    "primary": false
   }
+ ],
+ "ryu-chishu--late-spring-1949": [
+  {
+   "title": "晩春（作品データベース）",
+   "site": "松竹",
+   "url": "https://www.shochiku.co.jp/cinema/database/02550/",
+   "primary": true
+  },
+  {
+   "title": "晩春",
+   "site": "松竹シネマクラシックス",
+   "url": "https://www.cinemaclassics.jp/ozu/movie/2861/",
+   "primary": true
+  }
  ]
 };
