@@ -15568,5 +15568,19 @@ window.BC_SOURCES = {
    "url": "https://www.city.kochi.kochi.jp/soshiki/80/man2502.html",
    "primary": false
   }
+ ],
+ "sanshiro--natsume-soseki": [
+  {
+   "title": "図書カード：三四郎",
+   "site": "青空文庫",
+   "url": "https://www.aozora-renewal.cloud/cards/000148/card58842.html",
+   "primary": true
+  },
+  {
+   "title": "夏目漱石 『三四郎』予告",
+   "site": "青空文庫",
+   "url": "https://www.aozora-renewal.cloud/cards/000148/files/4682_9464.html",
+   "primary": true
+  }
  ]
 };
