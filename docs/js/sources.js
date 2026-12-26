@@ -14744,5 +14744,25 @@ window.BC_SOURCES = {
    "url": "https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/040/post38.html",
    "primary": true
   }
+ ],
+ "shooting-an-elephant--george-orwell": [
+  {
+   "title": "Shooting an Elephant",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/shooting-an-elephant/",
+   "primary": true
+  },
+  {
+   "title": "George Orwell: An exhibition from the Daniel J. Leab Collection",
+   "site": "Brown University Library",
+   "url": "https://library.brown.edu/exhibits/archive/orwell/leab.html",
+   "primary": false
+  },
+  {
+   "title": "George Orwell — Selected Essays (Bibliographical Note)",
+   "site": "Penguin Books with Secker and Warburg（Orwell.ru所収）",
+   "url": "https://orwell.ru/library/books/files/_004-2",
+   "primary": false
+  }
  ]
 };
