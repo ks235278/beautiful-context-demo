@@ -3709,6 +3709,13 @@
       credit: '作者 Department of Energy-Office of Public Affairs, restored by Y／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg',
       summary: 'イタリア生まれの物理学者。フェルミ統計を提唱し、原子核物理学にも大きな足跡を残した。'
+    },
+    gUh60j: {
+      title: 'UH-60J', type: '乗り物', year: '1988', creator: '航空自衛隊・海上自衛隊',
+      slug: 'uh-60j', order: 537, image: 'img/works/uh-60j.jpg',
+      credit: '作者 Cp9asngf／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JASDF_Shizuhama_Airbase_Air_Show.JPG',
+      summary: '航空自衛隊向けの救難ヘリコプター。長い航続距離を持ち、広い範囲で遭難者の捜索・救助にあたる。'
     }
   };
 
@@ -21980,6 +21987,34 @@
           '<p><strong>『リチャード三世』はウィリアム・シェイクスピアの戯曲で、1597年に初めて出版された。</strong></p>' +
           '<p>ロイヤル・シェイクスピア・カンパニー（RSC）は、戯曲が『ヘンリー六世』三部作に続く作品として1592〜93年ごろに書かれたとみている。成立時期には幅があるが、初版の年は1597年と記録されている。</p>' +
           '<p>同作はシェイクスピアの歴史劇として知られるが、作者が物語を一から作ったわけではない。RSCによれば、エドワード・ホールとラファエル・ホリンシェッドの年代記が素材となり、リチャード像にはトマス・モアの未完の歴史書の影響もたどれる。作者と作品を結ぶ線の先には、戯曲になる前の歴史叙述がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-higashi-nihon-daishinsai--uh-60j',
+      createdAt: '2026-12-26T23:46:12.779Z',
+      updatedAt: '2026-12-26T23:46:12.779Z',
+      a: W.gHigashiNihonDaishinsai,
+      b: W.gUh60j,
+      context: {
+        routeName: '被災地の救難機',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '松島基地の浸水被害',
+        score: [3, 4, 4, 5],
+        headline: '救難ヘリ四機も\n津波に沈んだ',
+        slug: 'higashi-nihon-daishinsai--uh-60j',
+        relation: '東日本大震災 ── 松島基地の浸水被害 ── UH-60J',
+        leftStation: '東日本大震災',
+        rightStation: 'UH-60J',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>東日本大震災の津波は、宮城県の航空自衛隊松島基地にあったUH-60J救難ヘリ四機を水没させた。</strong></p>' +
+          '<p>救助に出るための機体が、基地では被災する側に回った。2013年の国会答弁では、松島基地でF-2十八機、T-4四機、U-125A二機とともに、UH-60J四機、計二十八機が水没したと報告されている。</p>' +
+          '<p>一方、青森県の震災記録には、大湊航空分遣隊のUH-60Jが3月12日に沖合の探査船「ちきゅう」へ向かい、乗船していた小学生や乗組員ら80人を救助した記録もある。同じ機種が被災地で救助に向かい、別の基地では津波に呑まれた。その両面をたどると、災害時の航空救難が機体と基地の両方に支えられていることが見えてくる。</p>'
       }
     }
   ];

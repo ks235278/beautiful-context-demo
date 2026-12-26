@@ -15810,5 +15810,31 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/richard-iii/about-shakespeares-richard-iii/",
    "primary": true
   }
+ ],
+ "higashi-nihon-daishinsai--uh-60j": [
+  {
+   "title": "第185回国会 参議院 外交防衛委員会 第5号",
+   "site": "国会会議録検索システム",
+   "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118513950X00520131114&spkNum=185",
+   "primary": true
+  },
+  {
+   "title": "第4節 関係機関との連携",
+   "site": "青森県",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kikikanri/bousai/files/2013-0308-1650.pdf#page=29",
+   "primary": true
+  },
+  {
+   "title": "主要装備",
+   "site": "防衛省・航空自衛隊",
+   "url": "https://www.mod.go.jp/asdf/adc/syuyousoubihin/butaisyoukai-.html",
+   "primary": true
+  },
+  {
+   "title": "東日本大震災",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD",
+   "primary": false
+  }
  ]
 };
