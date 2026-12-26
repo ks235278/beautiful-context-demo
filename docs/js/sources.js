@@ -15166,5 +15166,25 @@ window.BC_SOURCES = {
    "url": "https://www.arts.gov/sites/default/files/Reader-Resources-GrapesofWrath.pdf#page=5",
    "primary": true
   }
+ ],
+ "yasukuni-shrine--zhou-tokyo-diary": [
+  {
+   "title": "旅日日记〔1〕（一九一八年一月一日——十二月二十三日）",
+   "site": "周恩来日記（公開PDF）",
+   "url": "https://en.marxists.info/chinese/pdf/chinese_marxists/zhou_enlai/16.pdf#page=67",
+   "primary": true
+  },
+  {
+   "title": "周恩来旅日日记（影印）",
+   "site": "中央文献出版社",
+   "url": "https://www.zywxpress.com/c/2021-02-25/1349530.shtml",
+   "primary": true
+  },
+  {
+   "title": "周恩来 十九歳の東京日記 改訂新版／矢吹晋 監修",
+   "site": "デコ",
+   "url": "https://deco.official.ec/items/67347262",
+   "primary": true
+  }
  ]
 };
