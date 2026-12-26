@@ -15542,5 +15542,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%93%B6%E6%A2%85",
    "primary": false
   }
+ ],
+ "terada-torahiko--sanshiro": [
+  {
+   "title": "図書カード：三四郎",
+   "site": "青空文庫",
+   "url": "https://www.aozora-renewal.cloud/cards/000148/card58842.html",
+   "primary": true
+  },
+  {
+   "title": "科学者に見る2つのタイプ",
+   "site": "三菱電機 DSPACE",
+   "url": "https://www.mitsubishielectric.co.jp/me/dspace/astrobiology/19.html",
+   "primary": false
+  },
+  {
+   "title": "「光線の圧力」の話",
+   "site": "青空書院",
+   "url": "https://aozorashoin.com/title/57453",
+   "primary": false
+  },
+  {
+   "title": "歴史万華鏡コラム　2025年02月号",
+   "site": "高知市",
+   "url": "https://www.city.kochi.kochi.jp/soshiki/80/man2502.html",
+   "primary": false
+  }
  ]
 };

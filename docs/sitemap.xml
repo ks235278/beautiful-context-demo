@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/terada-torahiko--sanshiro/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jin-ping-mei--si-da-qi-shu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sanada-hiroyuki--al-pacino/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/non--amachan/</loc><lastmod>2026-12-27</lastmod></url>
@@ -92,11 +93,11 @@
   <url><loc>https://beautifulcontext.com/c/voltaire--isaac-newton/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tetsuo-hara--kazuo-koike/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blossom-2026--uno-chiyo/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/terada-torahiko--kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/terada-torahiko--kusamakura/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kafka-the-trial--franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/temmu-tenno--ise-jingu/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/natsume-soseki--terada-torahiko/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/natsume-soseki--terada-torahiko/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--teradaya-jiken-1862/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/uchida-roan--voltaire/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/keith-emerson--higashi-nihon-daishinsai/</loc><lastmod>2026-12-25</lastmod></url>
@@ -650,6 +651,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/terada-torahiko/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/sanshiro/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jin-ping-mei/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/si-da-qi-shu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sanada-hiroyuki/</loc><lastmod>2026-12-27</lastmod></url>
@@ -798,7 +801,6 @@
   <url><loc>https://beautifulcontext.com/w/tetsuo-hara/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blossom-2026/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/uno-chiyo/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/terada-torahiko/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kusamakura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kafka-the-trial/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
@@ -1188,6 +1190,6 @@
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
 </urlset>

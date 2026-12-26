@@ -3646,6 +3646,13 @@
       title: '『四大奇書』', type: '小説', year: '1573', creator: '不詳',
       slug: 'si-da-qi-shu', order: 527, image: '',
       summary: '中国の俗語体で書かれた四つの長編小説の総称。『三国志演義』『水滸伝』『西遊記』『金瓶梅』を指す。'
+    },
+    gSanshiro: {
+      title: '『三四郎』', type: '小説', year: '1908', creator: '夏目漱石',
+      slug: 'sanshiro', order: 528, image: 'img/works/sanshiro.jpg',
+      credit: '『三四郎』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Manuscripts_of_%22Sanshir%C5%8D%22.jpg',
+      summary: '熊本から上京した小川三四郎が、大学やその周辺の人々と出会う夏目漱石の小説。1908年に新聞連載された。'
     }
   };
 
@@ -21609,6 +21616,34 @@
           '<p><strong>『金瓶梅』は、三つの先行する長編とともに、清代に「四大奇書」と呼ばれる四作の一角に収められた。</strong></p>' +
           '<p>この呼び名が指すのは『三国志演義』『水滸伝』『西遊記』『金瓶梅』である。四大奇書は一冊の作品名ではなく、四つの長編小説をまとめた呼称だ。国立公文書館は、明時代ごろに作られた代表的な小説群と説明し、語り芸からの発展にも触れている。</p>' +
           '<p>ただし、四作は同じ作り方をしたわけではない。平凡社の解説によれば、『三国志演義』『西遊記』『水滸伝』は伝承説話を明代に長編へまとめた作品で、『金瓶梅』は明末社会の実状を描いた小説である。分類は並び立つ仲間を示しながら、それぞれの成り立ちの違いも見せている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-terada-torahiko--sanshiro',
+      createdAt: '2026-12-26T18:19:01.689Z',
+      updatedAt: '2026-12-26T18:19:01.689Z',
+      a: W.gTeradaTorahiko,
+      b: W.gSanshiro,
+      context: {
+        routeName: '実験室の小説',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '光の圧力の実験',
+        score: [4, 4, 5, 4],
+        headline: '科学者の実験が\n小説の芯になった',
+        slug: 'terada-torahiko--sanshiro',
+        relation: '寺田寅彦 ── 光の圧力の実験 ── 『三四郎』',
+        leftStation: '寺田寅彦',
+        rightStation: '三四郎',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>寺田寅彦が夏目漱石に語った「光にも圧力がある」という実験が、『三四郎』の野々宮宗八の研究として小説に描かれた。</strong></p>' +
+          '<p>野々宮は、光の圧力を確かめる実験に取り組む物理学者として登場する。作中の実験は、1901年にニコルスらが行った実験をもとにしており、寺田はその実験に関心を寄せていた。</p>' +
+          '<p>寺田の弟子だった中谷宇吉郎によれば、漱石は連載前に寺田を訪ね、当初は弾丸の飛行で生じる空気の波を撮影する実験を小説に書こうとした。寺田が別の話を求め、光の圧力の測定を語ったという。実験の話が、科学の現場を小説へ運ぶ橋になったのである。</p>'
       }
     }
   ];
