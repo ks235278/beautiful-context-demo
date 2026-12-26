@@ -15048,5 +15048,31 @@ window.BC_SOURCES = {
    "url": "https://www.yasukuni.or.jp/",
    "primary": true
   }
+ ],
+ "hector-berlioz--honore-de-balzac": [
+  {
+   "title": "エクトル・ベルリオーズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%99%E3%83%AB%E3%83%AA%E3%82%AA%E3%83%BC%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "Mémoires de Hector Berlioz/55",
+   "site": "Wikisource（フランス語版）",
+   "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_de_Hector_Berlioz/55",
+   "primary": true
+  },
+  {
+   "title": "Add MS 56237",
+   "site": "British Library Archives and Manuscripts Catalogue",
+   "url": "https://searcharchives.bl.uk/catalog/032-002000483",
+   "primary": true
+  },
+  {
+   "title": "オノレ・ド・バルザック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%AC%E3%83%BB%E3%83%89%E3%83%BB%E3%83%90%E3%83%AB%E3%82%B6%E3%83%83%E3%82%AF",
+   "primary": false
+  }
  ]
 };

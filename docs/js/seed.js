@@ -3524,6 +3524,13 @@
       credit: '作者 Kakidai／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:2018_Haiden_(Yasukuni_Shrine).jpg',
       summary: '東京都千代田区九段北にある神社。1869年に東京招魂社として創建され、1879年に靖国神社と改称された。'
+    },
+    gHonoreDeBalzac: {
+      title: 'オノレ・ド・バルザック', type: '人物', year: '1799', creator: '小説家（1799–1850）',
+      slug: 'honore-de-balzac', order: 510, image: 'img/works/honore-de-balzac.jpg',
+      credit: '作者 Louis-Auguste Bisson／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A5%A5%C2%B7%E5%B7%B4%E5%B0%94%E6%89%8E%E5%85%8B.png',
+      summary: '19世紀フランスを代表する小説家。社会の広がりと人間の内面を描く小説群『人間喜劇』を構想した。'
     }
   };
 
@@ -20871,6 +20878,34 @@
           '<p><strong>1918年5月1日、留学中の周恩来は靖国神社の大祭を見物し、日記に「甚だ甚だ大きな感慨を催す」と記した。</strong></p>' +
           '<p>周恩来は1917年に日本へ留学し、東京で学びながら各地を見て回った。靖国神社はその訪問先の一つで、翌年6月には境内の遊就館も訪れたことが日記に残る。</p>' +
           '<p>この接点から93年後の2011年12月26日、靖国神社の神門で出火し、一部が焦げた。青年が見た大祭と後年の事件は別の記録だが、周恩来の日記が残した一日の訪問は、九段の神社をめぐる歴史に静かな個人の視点を置いている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hector-berlioz--honore-de-balzac',
+      createdAt: '2026-12-26T07:50:06.873Z',
+      updatedAt: '2026-12-26T07:50:06.873Z',
+      a: W.gHectorBerlioz,
+      b: W.gHonoreDeBalzac,
+      context: {
+        routeName: 'ロマン派の交友',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ロシア演奏旅行の助言',
+        score: [4, 3, 4, 4],
+        headline: '旅立つ音楽家に、\n小説家が道を示す。',
+        slug: 'hector-berlioz--honore-de-balzac',
+        relation: 'エクトル・ベルリオーズ ── ロシア演奏旅行の助言 ── オノレ・ド・バルザック',
+        leftStation: 'ベルリオーズ',
+        rightStation: 'バルザック',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1847年、ロシアへ演奏旅行に向かうベルリオーズに、バルザックは現地で役立つ人物として郵便局長ネルンストを紹介していた。</strong></p>' +
+          '<p>ベルリオーズの『回想録』によれば、出発前夜、パリの街角で会ったバルザックが、ティルジットの郵便局長は親切で教養もあり、助けになると勧めたという。音楽家はその名を胸にロシアへ向かい、実際にティルジットでネルンストを訪ねた。</p>' +
+          '<p>バルザックはさらに、サンクトペテルブルクでの演奏会からベルリオーズが大金を持ち帰るだろうと予想した。予想額には届かなかったが、旅の途中で作家の言葉は具体的な道案内となった。舞台の外でも、二人の交友は移動する音楽家を支える一本の糸になっていた。</p>'
       }
     }
   ];
