@@ -3627,6 +3627,13 @@
       credit: '鶴田浩二の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuruta-Koji-2.png',
       summary: '松竹と東映で活躍した俳優、歌手。映画『遊侠の群れ』で本格デビューし、歌手としても多くのヒット曲を残した。'
+    },
+    gAmachan: {
+      title: '『あまちゃん』', type: 'ドラマ', year: '2013', creator: '宮藤官九郎',
+      slug: 'amachan', order: 525, image: 'img/works/amachan.jpg',
+      credit: '作者 Alt_winmaerik／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sanriku_36_original_color.jpg',
+      summary: '2013年度前期に放送されたNHK連続テレビ小説。北三陸を舞台に、海女を目指す天野アキの歩みを描く。'
     }
   };
 
@@ -21506,6 +21513,34 @@
           '<p><strong>鶴田浩二は高田浩吉の劇団に入り、師匠の名から「田」と「浩」を受け継いで芸名を作った。</strong></p>' +
           '<p>鶴田は14歳のとき、俳優に憧れて高田の劇団に入団したと記念館の展示資料は紹介する。高田は戦前から歌う映画スターとして知られ、戦時中に高田浩吉劇団を旗揚げし、戦後まで地方巡業を続けた。</p>' +
           '<p>1948年、鶴田は松竹に入り、映画『遊侠の群れ』で本格的にデビューした。東映チャンネルの生誕100年特集を紹介する記事によれば、このとき師匠・高田浩吉の名から「田」と「浩」をもらい、「鶴田浩二」の芸名を名乗った。師弟のつながりは、劇団での出会いだけでなく、スターとして世に出る名前にも刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-non--amachan',
+      createdAt: '2026-12-26T17:03:30.479Z',
+      updatedAt: '2026-12-26T17:03:30.479Z',
+      a: W.gNon,
+      b: W.gAmachan,
+      context: {
+        routeName: '歌がつなぐ町',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'あまちゃん10周年コンサート',
+        score: [3, 5, 4, 5],
+        headline: 'ドラマの歌が、\n十年後の町に響く',
+        slug: 'non--amachan',
+        relation: 'のん ── あまちゃん10周年コンサート ── 『あまちゃん』',
+        leftStation: 'のん',
+        rightStation: 'あまちゃん',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>『あまちゃん』で天野アキを演じたのんは、放送から十年後、ドラマの音楽を生演奏するコンサートで劇中歌を歌った。</strong></p>' +
+          '<p>2013年のドラマには、大友良英が手がけたオープニングテーマや劇中の歌がある。ビクターの公式ディスコグラフィーには、サウンドトラックと「アキのテーマ」などの曲名が並ぶ。物語の町に鳴っていた音は、作品の外でも聴ける形になった。</p>' +
+          '<p>2023年、舞台のモデルとなった岩手県久慈市で開かれた十周年記念コンサートに、のんが出演した。大友率いるバンドの演奏で「暦の上ではディセンバー」「潮騒のメモリー」「地元に帰ろう」などを歌い、アキとして出会った歌を、今度は本人の声で町の客席へ返した。</p>'
       }
     }
   ];

@@ -15476,5 +15476,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E6%B5%A9%E4%BA%8C",
    "primary": false
   }
+ ],
+ "non--amachan": [
+  {
+   "title": "のん：岩手県久慈市で「あまちゃん」10周年コンサートに出演「今もずっと愛されていることをビシバシ感じました」",
+   "site": "MANTANWEB",
+   "url": "https://mantan-web.jp/article/20230925dog00m200031000c.html",
+   "primary": false
+  },
+  {
+   "title": "連続テレビ小説「あまちゃん」オリジナルサウンドトラック",
+   "site": "ビクターエンタテインメント",
+   "url": "https://www.jvcmusic.co.jp/-/Discography/A024440/VICL-64041.html",
+   "primary": true
+  },
+  {
+   "title": "あまちゃん",
+   "site": "NHKオンデマンド",
+   "url": "https://www.nhk-ondemand.jp/program/P201300106800000/index.html?capid=nol001068_001",
+   "primary": true
+  }
  ]
 };
