@@ -15608,5 +15608,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B5%B7",
    "primary": false
   }
+ ],
+ "richard-iii--richard-iii-play": [
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/richard-iii/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Richard III",
+   "site": "Folgerpedia（Folger Shakespeare Library）",
+   "url": "https://folgerpedia.folger.edu/Richard_III",
+   "primary": false
+  },
+  {
+   "title": "リチャード3世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%893%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  },
+  {
+   "title": "リチャード三世 (シェイクスピア)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%89%E4%B8%89%E4%B8%96_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
+   "primary": false
+  }
  ]
 };

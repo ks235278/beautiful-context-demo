@@ -3660,6 +3660,13 @@
       credit: '作者 Twilight2640／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Archbishop_Tenkai_statue_at_Kitain_temple.jpg',
       summary: '安土桃山時代から江戸時代初期に活動した天台宗の僧。日光山の再興や徳川家康の祭祀に関わった。'
+    },
+    gRichardIiiPlay: {
+      title: '『リチャード三世』', type: '戯曲', year: '1592', creator: 'ウィリアム・シェイクスピア',
+      slug: 'richard-iii-play', order: 530, image: 'img/works/richard-iii-play.jpg',
+      credit: '『リチャード三世』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Richardthird.jpg',
+      summary: 'シェイクスピアの史劇。薔薇戦争期の王位継承を、リチャードの権謀を軸に描く。1592〜93年ごろの成立とされる。'
     }
   };
 
@@ -21707,6 +21714,34 @@
           '<p><strong>日光東照宮で家康を祀る形を定めたのは、日光山の座主だった天海である。天海は山王一実神道に基づいて家康を東照大権現として祀った。</strong></p>' +
           '<p>久能山から家康の霊柩が日光へ移されたのは元和三年（1617）。当時、天海は日光山の再建に取り組んでおり、輪王寺の案内は、改葬と東照宮の基調づくりに天海が関わったと記す。</p>' +
           '<p>山王一実神道は天台仏教を基調とする神道説で、家康を神として祀る際のよりどころになった。境内を歩けば、社殿の華やかさの背後に、僧が構想した神仏習合の仕組みが見えてくる。天海自身の墓所、慈眼堂も日光山内に残る。</p>'
+      }
+    },
+
+    {
+      id: 'seed-richard-iii--richard-iii-play',
+      createdAt: '2026-12-26T19:35:11.999Z',
+      updatedAt: '2026-12-26T19:35:11.999Z',
+      a: W.gRichardIii,
+      b: W.gRichardIiiPlay,
+      context: {
+        routeName: '史書から舞台へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'トマス・モアの未完の『リチャード三世史』',
+        score: [4, 3, 4, 5],
+        headline: '史書の悪評が\n舞台の王を形づくる',
+        slug: 'richard-iii--richard-iii-play',
+        relation: 'リチャード3世 ── トマス・モアの未完の『リチャード三世史』 ── 『リチャード三世』',
+        leftStation: 'リチャード3世',
+        rightStation: 'シェイクスピアの戯曲',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>シェイクスピアの戯曲『リチャード三世』は、トマス・モアの未完の史書を受け継いだ年代記を通じ、歴史上の王を舞台の悪役へと作り替えた。</strong></p>' +
+          '<p>王の死後およそ三十年、トマス・モアは『リチャード三世史』を書き始めたが、未完に終わった。その人物像はエドワード・ホールやラファエル・ホリンシェッドの年代記に引き継がれ、シェイクスピアはそれらを戯曲の主要な材料とした。</p>' +
+          '<p>RSCによれば、モアの記述には、リチャードを機知に富む悪役として描くシェイクスピアの造形につながる要素がある。戯曲は1592〜93年ごろに書かれ、1597年に初めて印刷されたとされる。史書から年代記、さらに舞台へと語りが渡る過程で、ひとりの王の記憶は政治的な評価をまとっていった。</p>'
       }
     }
   ];
