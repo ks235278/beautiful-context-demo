@@ -3503,6 +3503,13 @@
       credit: '円地文子の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nihon-Gendai-Bungaku-Zenshu-volume-96-1.jpg',
       summary: '小説家、劇作家。平安・江戸文学にも造詣が深く、『源氏物語』の現代語訳を手がけた。'
+    },
+    gDavidBeckham: {
+      title: 'デビッド・ベッカム', type: '人物', year: '1975', creator: 'サッカー選手（1975–）',
+      slug: 'david-beckham', order: 507, image: 'img/works/david-beckham.jpg',
+      credit: '作者 Soccer Aid for Unicef／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg',
+      summary: 'イングランドの元サッカー選手。マンチェスター・ユナイテッドやレアル・マドリードなどでプレーした。'
     }
   };
 
@@ -20766,6 +20773,34 @@
           '<p><strong>マイケル・グリーンは2017年の続編『ブレードランナー 2049』を共同執筆し、執筆を始める際にはリドリー・スコットから挑戦を促されたと語っている。</strong></p>' +
           '<p>1982年公開の『ブレードランナー』を監督したスコットは、続編の制作にも関わった。グリーンはPlayStation Blogのインタビューで、スコットが書く機会を与え、その後も続けるよう励ましたと振り返っている。</p>' +
           '<p>グリーンは同じインタビューで、続編を書くときに参照したのは原作小説ではなく、スコットらが作った映画だったと説明する。別の公式プレス資料も、グリーンが『ブレードランナー 2049』を共同執筆したことを記録している。映画から続編へ、監督の承認と脚本家の仕事が一本につながる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tom-cruise--david-beckham',
+      createdAt: '2026-12-26T06:33:55.584Z',
+      updatedAt: '2026-12-26T06:33:55.584Z',
+      a: W.gTomCruise,
+      b: W.gDavidBeckham,
+      context: {
+        routeName: '映画のご近所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'LAの映画ナイト',
+        score: [4, 5, 4, 2],
+        headline: '隣人はスター選手\n未公開作を一緒に観た',
+        slug: 'tom-cruise--david-beckham',
+        relation: 'トム・クルーズ ── LAの映画ナイト ── デビッド・ベッカム',
+        leftStation: 'トム・クルーズ',
+        rightStation: 'デビッド・ベッカム',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ロサンゼルスで近所に住んでいたトム・クルーズとデビッド・ベッカムは、家で未公開映画を観る仲だった。</strong></p>' +
+          '<p>ベッカムは2014年、LAに住んでいたころ、クルーズの家まで映画を観に行ったと語った。新作が公開前なら、電話で聞いて訪ねることもあったという。隣人づきあいが、映画の先行上映会になっていた。</p>' +
+          '<p>二人の距離は、2007年の住宅記事にも記録されている。ロサンゼルス・タイムズは、ベッカム夫妻が購入したビバリーヒルズの家は、クルーズ夫妻が借りていた家の近くだと報じた。サッカー界とハリウッドを結んだのは、同じ街の近所と、家での映画鑑賞だった。</p>'
       }
     }
   ];

@@ -14982,5 +14982,25 @@ window.BC_SOURCES = {
    "url": "https://www.theguardian.com/film/2013/jun/03/green-lantern-writer-blade-runner-sequel",
    "primary": false
   }
+ ],
+ "tom-cruise--david-beckham": [
+  {
+   "title": "Beckham and Cruise had movie nights together",
+   "site": "RTÉ",
+   "url": "https://www.rte.ie/entertainment/2014/0204/502107-beckham-and-cruise-had-movie-nights-together/",
+   "primary": false
+  },
+  {
+   "title": "He shows them the money",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-2007-may-06-re-hotprop6-story.html",
+   "primary": false
+  },
+  {
+   "title": "David Robert Joseph Beckham - History and honours",
+   "site": "Real Madrid C.F.",
+   "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/david-robert-joseph-beckham",
+   "primary": true
+  }
  ]
 };
