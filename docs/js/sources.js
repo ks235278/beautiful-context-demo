@@ -15344,5 +15344,31 @@ window.BC_SOURCES = {
    "url": "https://www.kageki.hankyu.co.jp/theater/takarazuka/",
    "primary": true
   }
+ ],
+ "cats--tom-hooper": [
+  {
+   "title": "キャッツ (ミュージカル)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%83%83%E3%83%84_(%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB)",
+   "primary": false
+  },
+  {
+   "title": "トム・フーパー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A0%E3%83%BB%E3%83%95%E3%83%BC%E3%83%91%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Cats - About the Movie",
+   "site": "Amblin Entertainment",
+   "url": "https://amblin.com/movie/cats/",
+   "primary": true
+  },
+  {
+   "title": "Behind the Scenes of 'Cats': Interviews With Jennifer Hudson, Francesca Hayward, and Director Tom Hooper",
+   "site": "Vogue",
+   "url": "https://www.vogue.com/article/cats-movie-interview-behind-the-scenes",
+   "primary": false
+  }
  ]
 };

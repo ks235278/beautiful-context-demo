@@ -3592,6 +3592,13 @@
       credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Takarazuka_grand_theater03s3200.jpg',
       summary: '宝塚歌劇の本拠地として1924年に開場した劇場。現在の建物は1993年にリニューアルされた。'
+    },
+    gTomHooper: {
+      title: 'トム・フーパー', type: '人物', year: '1972', creator: '映画監督（1972–）',
+      slug: 'tom-hooper', order: 520, image: 'img/works/tom-hooper.jpg',
+      credit: '作者 gdcgraphics at https://www.flickr.com/photos/gdcgraphics/／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:TomHopper10TIFF.jpg',
+      summary: 'イギリスの映画監督。『英国王のスピーチ』『レ・ミゼラブル』などを手がけた。'
     }
   };
 
@@ -21303,6 +21310,34 @@
           '<p><strong>少年時代に宝塚で暮らした手塚治虫は、宝塚歌劇に親しみ、その舞台の感覚を漫画へ持ち込んだ。</strong></p>' +
           '<p>手塚治虫記念館によると、手塚は母親と宝塚歌劇を見て育ち、戦後に大劇場での公演が再開すると、友人や漫画家仲間を誘うほど熱心なファンになった。漫画家デビュー後には、歌劇団の雑誌『歌劇』や『寶塚グラフ』にも漫画を描いている。</p>' +
           '<p>その影響は、舞台を見に通ったという思い出だけにとどまらない。同館は、女性が男性役を演じる宝塚の男役のイメージが『リボンの騎士』に表れ、その後の少女漫画のヒーローにも受け継がれたと説明する。劇場が手塚に渡したのは、物語の舞台だけでなく、性別や役柄を自在に演じ分ける表現の型だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-cats--tom-hooper',
+      createdAt: '2026-12-26T14:06:36.526Z',
+      updatedAt: '2026-12-26T14:06:36.526Z',
+      a: W.cats,
+      b: W.gTomHooper,
+      context: {
+        routeName: '客席から監督席',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '映画版『キャッツ』',
+        score: [4, 4, 4, 5],
+        headline: '八歳の客席から、\n映画版の監督席へ。',
+        slug: 'cats--tom-hooper',
+        relation: 'ミュージカル『キャッツ』 ── 映画版『キャッツ』 ── トム・フーパー',
+        leftStation: 'ミュージカル『キャッツ』',
+        rightStation: 'トム・フーパー',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>八歳で舞台版『キャッツ』に心を奪われたトム・フーパーは、2019年、その映画版の監督となった。</strong></p>' +
+          '<p>1981年にロンドンで開幕した舞台を、フーパーは幼い客席から観た。本人の回想によれば、両親にカセットを買ってもらい、音楽を聴き込んだ記憶も残っている。</p>' +
+          '<p>『レ・ミゼラブル』の映画化を終えた後、まだ映画になっていないミュージカルを考えた彼が、すぐに思い浮かべたのが『キャッツ』だった。映画では監督に加えて脚本もリー・ホールと共同で担い、舞台の歌と踊りを映画の画面へ移す仕事に取り組んだ。作品の作者欄に現れる監督名の背後には、子どもの日の観客としての記憶がある。</p>'
       }
     }
   ];
