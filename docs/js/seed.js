@@ -3538,6 +3538,13 @@
       credit: '作者 Gotfryd, Bernard, photographer／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Rockefeller,_1984_(cropped).jpg',
       summary: 'ニューヨーク生まれのアメリカの銀行家・実業家。チェース・マンハッタン銀行の会長兼CEOを務めた。'
+    },
+    gJohnSteinbeck: {
+      title: 'ジョン・スタインベック', type: '人物', year: '1902', creator: '小説家・劇作家（1902–1968）',
+      slug: 'john-steinbeck', order: 512, image: 'img/works/john-steinbeck.jpg',
+      credit: '作者 JohnSteinbeck.JPG : US Government derivative work: Homonihil／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JohnSteinbeck_crop.JPG',
+      summary: 'アメリカの小説家・劇作家。『怒りの葡萄』など、カリフォルニアを舞台にした作品で知られる。'
     }
   };
 
@@ -20941,6 +20948,34 @@
           '<p><strong>1953年1月、京都の星岡窯を訪れたのは、デイヴィッド・ロックフェラー本人ではなく、妻マーガレットだった。</strong></p>' +
           '<p>魯山人の年譜には、マーガレット・ロックフェラーの訪問を受けたと記されている。米国の実業家デイヴィッドは、1915年ニューヨーク生まれで、1940年にマーガレット（ペギー）・マグラスと結婚した。</p>' +
           '<p>翌1954年、魯山人はロックフェラーの招待で渡米し、米国の作家たちに影響を与えたと世田谷美術館は紹介する。訪問した妻から招待した夫へ。星岡窯での一度の面会は、海を越える交流の前触れとして記録に残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-henry-fonda--john-steinbeck',
+      createdAt: '2026-12-26T08:40:11.973Z',
+      updatedAt: '2026-12-26T08:40:11.973Z',
+      a: W.gHenryFonda,
+      b: W.gJohnSteinbeck,
+      context: {
+        routeName: '原作から銀幕へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『怒りの葡萄』の映画化',
+        score: [3, 4, 5, 4],
+        headline: '小説の怒りを、\nフォンダが演じた。',
+        slug: 'henry-fonda--john-steinbeck',
+        relation: 'ヘンリー・フォンダ ── 『怒りの葡萄』の映画化 ── ジョン・スタインベック',
+        leftStation: 'ヘンリー・フォンダ',
+        rightStation: 'ジョン・スタインベック',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ジョン・スタインベックの小説『怒りの葡萄』は、1940年にヘンリー・フォンダ主演で映画化された。</strong></p>' +
+          '<p>小説は1939年に刊行され、翌年、ジョン・フォード監督の映画としてスクリーンに移った。フォンダが演じたのは、物語の中心人物トム・ジョードである。</p>' +
+          '<p>小説が大恐慌期の農民の移動を描いた社会的な広がりを持つ一方、映画は一人の俳優の顔と身体を通して、その経験を観客の前に置く。スタインベックの言葉がフォンダの演技に受け継がれ、映画は原作の読者とは別の入口をつくった。スタインベックはフォンダの演技を見て、自分の言葉を信じられたと語ったと、米国議会図書館は紹介している。</p>'
       }
     }
   ];

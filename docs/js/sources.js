@@ -15100,5 +15100,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC",
    "primary": false
   }
+ ],
+ "henry-fonda--john-steinbeck": [
+  {
+   "title": "The Grapes of Wrath: Historical Background",
+   "site": "Stanford University, The Steinbeck Institute",
+   "url": "https://steinbeck.stanford.edu/grapeshistorical",
+   "primary": false
+  },
+  {
+   "title": "Brief Descriptions and Expanded Essays of National Film Registry Titles",
+   "site": "Library of Congress",
+   "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/",
+   "primary": true
+  },
+  {
+   "title": "Packard Campus March Films Spotlight Silent Movies, Early TV",
+   "site": "Library of Congress",
+   "url": "https://www.loc.gov/item/prn-15-027/packard-campus-march-films/2015-02-18/",
+   "primary": true
+  },
+  {
+   "title": "ジョン・スタインベック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%B3%E3%83%99%E3%83%83%E3%82%AF",
+   "primary": false
+  }
  ]
 };
