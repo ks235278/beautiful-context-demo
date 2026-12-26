@@ -3585,6 +3585,13 @@
       title: '『美少女戦士セーラームーン』', type: 'アニメ', year: '1992', creator: '東映動画',
       slug: 'sailor-moon-anime-1992', order: 518, image: '',
       summary: '武内直子の漫画を原作に、東映動画が制作したテレビアニメシリーズ。月野うさぎがセーラー戦士として仲間とともに戦う。'
+    },
+    gTakarazukaGrandTheater: {
+      title: '宝塚大劇場', type: '場所', year: '1924', creator: '宝塚歌劇団',
+      slug: 'takarazuka-grand-theater', order: 519, image: 'img/works/takarazuka-grand-theater.jpg',
+      credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Takarazuka_grand_theater03s3200.jpg',
+      summary: '宝塚歌劇の本拠地として1924年に開場した劇場。現在の建物は1993年にリニューアルされた。'
     }
   };
 
@@ -21268,6 +21275,34 @@
           '<p><strong>2005年の米国映画『宇宙戦争』では、レイチェルがチャンネルを変えるテレビに、日本のアニメ『美少女戦士セーラームーン』が一瞬映る。</strong></p>' +
           '<p>画面に現れるのは、異星人の侵略が始まる物語のなかの、家庭のテレビだ。日本で1992年に放送を始めたシリーズは、海を越え、米国の映画の生活風景に入り込んだ。</p>' +
           '<p>映像は一秒にも満たないほど短く、作品名はエンドクレジットの使用許諾表記から見つかる。東映アニメーションの公式作品紹介によれば、テレビシリーズは同社の前身・東映動画が制作し、テレビ朝日系で放送された。遠い侵略のニュースを追う画面の片隅に、別の海を越えたアニメがひそんでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tezuka-osamu--takarazuka-grand-theater',
+      createdAt: '2026-12-26T13:41:08.502Z',
+      updatedAt: '2026-12-26T13:41:08.502Z',
+      a: W.gTezukaOsamu,
+      b: W.gTakarazukaGrandTheater,
+      context: {
+        routeName: '舞台の原風景',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '宝塚歌劇との親しみ',
+        score: [3, 4, 4, 4],
+        headline: '漫画家の想像力は\n宝塚の舞台から',
+        slug: 'tezuka-osamu--takarazuka-grand-theater',
+        relation: '手塚治虫 ── 宝塚歌劇との親しみ ── 宝塚大劇場',
+        leftStation: '手塚治虫',
+        rightStation: '宝塚大劇場',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>少年時代に宝塚で暮らした手塚治虫は、宝塚歌劇に親しみ、その舞台の感覚を漫画へ持ち込んだ。</strong></p>' +
+          '<p>手塚治虫記念館によると、手塚は母親と宝塚歌劇を見て育ち、戦後に大劇場での公演が再開すると、友人や漫画家仲間を誘うほど熱心なファンになった。漫画家デビュー後には、歌劇団の雑誌『歌劇』や『寶塚グラフ』にも漫画を描いている。</p>' +
+          '<p>その影響は、舞台を見に通ったという思い出だけにとどまらない。同館は、女性が男性役を演じる宝塚の男役のイメージが『リボンの騎士』に表れ、その後の少女漫画のヒーローにも受け継がれたと説明する。劇場が手塚に渡したのは、物語の舞台だけでなく、性別や役柄を自在に演じ分ける表現の型だった。</p>'
       }
     }
   ];

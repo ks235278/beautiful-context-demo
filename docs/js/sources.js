@@ -15324,5 +15324,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B0%91%E5%A5%B3%E6%88%A6%E5%A3%AB%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3_(%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1)",
    "primary": false
   }
+ ],
+ "tezuka-osamu--takarazuka-grand-theater": [
+  {
+   "title": "常設展1 「宝塚と手塚治虫」 3",
+   "site": "手塚治虫記念館（手塚プロダクション）",
+   "url": "https://tezukaosamu.net/jp/museum/permanent01_03.html",
+   "primary": true
+  },
+  {
+   "title": "宝塚歌劇の歩み（1923年－1933年）",
+   "site": "宝塚歌劇公式ホームページ",
+   "url": "https://kageki.hankyu.co.jp/sp/fun/history1923.html",
+   "primary": true
+  },
+  {
+   "title": "宝塚大劇場・宝塚バウホール",
+   "site": "宝塚歌劇公式ホームページ",
+   "url": "https://www.kageki.hankyu.co.jp/theater/takarazuka/",
+   "primary": true
+  }
  ]
 };
