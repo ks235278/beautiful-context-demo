@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/edwin-hubble--enrico-fermi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/james-bond--michael-caine/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--edward-said/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/harry-s-truman--tsuneo-watanabe/</loc><lastmod>2026-12-27</lastmod></url>
@@ -48,7 +49,7 @@
   <url><loc>https://beautifulcontext.com/c/noda-kogo--ryu-chishu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shooting-an-elephant--george-orwell/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tsubouchi-shoyo--waseda-daigaku/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/albert-einstein--edwin-hubble/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/albert-einstein--edwin-hubble/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/brazil--george-orwell/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawa--star-wars-the-force-awakens/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/felix-mendelssohn--university-of-edinburgh/</loc><lastmod>2026-12-26</lastmod></url>
@@ -659,6 +660,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/edwin-hubble/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/enrico-fermi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/james-bond/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/michael-caine/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kenzaburo-oe/</loc><lastmod>2026-12-27</lastmod></url>
@@ -744,7 +747,6 @@
   <url><loc>https://beautifulcontext.com/w/shooting-an-elephant/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-orwell/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/albert-einstein/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/edwin-hubble/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brazil/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-kurosawa/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/star-wars-the-force-awakens/</loc><lastmod>2026-12-26</lastmod></url>

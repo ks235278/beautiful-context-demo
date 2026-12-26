@@ -3702,6 +3702,13 @@
       credit: 'マイケル・ケインの画像／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Actor_Michael_Caine_1967_(JOKAHBL3E_H04-1)_(cropped2).tif',
       summary: 'イギリスの俳優。『国際諜報局』で、スパイのハリー・パーマーを演じた。'
+    },
+    gEnricoFermi: {
+      title: 'エンリコ・フェルミ', type: '人物', year: '1901', creator: '物理学者（1901–1954）',
+      slug: 'enrico-fermi', order: 536, image: 'img/works/enrico-fermi.jpg',
+      credit: '作者 Department of Energy-Office of Public Affairs, restored by Y／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg',
+      summary: 'イタリア生まれの物理学者。フェルミ統計を提唱し、原子核物理学にも大きな足跡を残した。'
     }
   };
 
@@ -21917,6 +21924,34 @@
           '<p><strong>マイケル・ケインは、ジェームズ・ボンド映画の共同プロデューサー、ハリー・サルツマンが「反007」として打ち出したハリー・パーマーを演じた。</strong></p>' +
           '<p>パーマーは、レン・デイトンのスパイ小説『イプクレス・ファイル』を原作とする1965年の映画『国際諜報局』で登場する。英国映画協会によれば、サルツマンはボンド作品の主要スタッフも迎え、パーマーを007に対抗する存在として設計した。</p>' +
           '<p>ボンドがカリブ海を舞台に活躍する一方、パーマーは薄暗いロンドンで働く労働者階級の情報員として描かれる。ケインが持ち込んだのは、派手な秘密兵器や華やかな身のこなしではなく、眼鏡と日常の手触りをまとったスパイ像だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edwin-hubble--enrico-fermi',
+      createdAt: '2026-12-26T22:56:09.791Z',
+      updatedAt: '2026-12-26T22:56:09.791Z',
+      a: W.gEdwinHubble,
+      b: W.gEnricoFermi,
+      context: {
+        routeName: 'ノーベルの誤伝',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1953年ノーベル賞選考',
+        score: [4, 3, 4, 3],
+        headline: '受賞決定説に\n記録が待ったをかける',
+        slug: 'edwin-hubble--enrico-fermi',
+        relation: 'エドウィン・ハッブル ── 1953年ノーベル賞選考 ── エンリコ・フェルミ',
+        leftStation: 'ハッブル',
+        rightStation: 'フェルミ',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>ハッブルが死後に聞いたとされる「1953年ノーベル賞に満場一致で決定」という話では、フェルミは選考委員ではなく、候補者を推薦した側だった。</strong></p>' +
+          '<p>話の食い違いは、選考の記録を照らすと見えてくる。2017年の検証論文によれば、委員会はハッブルの死の13日前にフリッツ・ツェルニケを受賞者として推薦し、ハッブルの天文学上の業績は物理学賞に適さないと判断していた。</p>' +
+          '<p>日本語版ウィキペディアも、フェルミは選考委員ではなく推薦人だったと記す。受賞決定説を伝えるページの記述とは異なり、フェルミとハッブルを結ぶ確かな糸は、選考委員会の席ではなく、候補推薦の記録にある。</p>'
       }
     }
   ];

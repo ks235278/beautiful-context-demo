@@ -15770,5 +15770,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B1%E3%82%A4%E3%83%B3",
    "primary": false
   }
+ ],
+ "edwin-hubble--enrico-fermi": [
+  {
+   "title": "Verification of the anecdote about Edwin Hubble and the Nobel Prize",
+   "site": "arXiv",
+   "url": "https://arxiv.org/abs/1705.10125",
+   "primary": false
+  },
+  {
+   "title": "Frits (Frederik) Zernike",
+   "site": "スウェーデン王立科学アカデミー",
+   "url": "https://www.kva.se/en/prize-laureate/frits-frederik-zernike-2/",
+   "primary": true
+  },
+  {
+   "title": "エドウィン・ハッブル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%83%E3%83%96%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "エンリコ・フェルミ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%AA%E3%82%B3%E3%83%BB%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F",
+   "primary": false
+  }
  ]
 };
