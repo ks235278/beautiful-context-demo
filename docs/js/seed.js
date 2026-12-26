@@ -3599,6 +3599,13 @@
       credit: '作者 gdcgraphics at https://www.flickr.com/photos/gdcgraphics/／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:TomHopper10TIFF.jpg',
       summary: 'イギリスの映画監督。『英国王のスピーチ』『レ・ミゼラブル』などを手がけた。'
+    },
+    gIshibutaiKofun: {
+      title: '石舞台古墳', type: '場所', year: '0626', creator: '蘇我馬子',
+      slug: 'ishibutai-kofun', order: 521, image: 'img/works/ishibutai-kofun.jpg',
+      credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg',
+      summary: '奈良県明日香村島庄にある、巨石を積み上げた横穴式石室墳。蘇我馬子の墓とする説が有力だが、確定はしていない。'
     }
   };
 
@@ -21338,6 +21345,34 @@
           '<p><strong>八歳で舞台版『キャッツ』に心を奪われたトム・フーパーは、2019年、その映画版の監督となった。</strong></p>' +
           '<p>1981年にロンドンで開幕した舞台を、フーパーは幼い客席から観た。本人の回想によれば、両親にカセットを買ってもらい、音楽を聴き込んだ記憶も残っている。</p>' +
           '<p>『レ・ミゼラブル』の映画化を終えた後、まだ映画になっていないミュージカルを考えた彼が、すぐに思い浮かべたのが『キャッツ』だった。映画では監督に加えて脚本もリー・ホールと共同で担い、舞台の歌と踊りを映画の画面へ移す仕事に取り組んだ。作品の作者欄に現れる監督名の背後には、子どもの日の観客としての記憶がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-suiko-tenno--ishibutai-kofun',
+      createdAt: '2026-12-26T14:32:36.844Z',
+      updatedAt: '2026-12-26T14:32:36.844Z',
+      a: W.gSuikoTenno,
+      b: W.gIshibutaiKofun,
+      context: {
+        routeName: '桃原墓の行方',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '蘇我馬子の桃原墓',
+        score: [4, 4, 4, 4],
+        headline: '女帝の記録が、\n巨石の墓へ続く。',
+        slug: 'suiko-tenno--ishibutai-kofun',
+        relation: '推古天皇 ── 蘇我馬子の桃原墓 ── 石舞台古墳',
+        leftStation: '推古天皇',
+        rightStation: '石舞台古墳',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>推古天皇34年（626）、『日本書紀』は蘇我馬子が桃原墓に葬られたと記す。その墓が石舞台古墳だという説が、明日香村に残る巨石へ続いている。</strong></p>' +
+          '<p>石舞台古墳は明日香村の島庄にあり、土が失われて巨石の石室が地上に現れている。奈良県は、築造時期が7世紀前半と考えられることや、島庄という土地、周辺の遺跡を根拠に、馬子の桃原墓である可能性が高いと説明する。</p>' +
+          '<p>ただし、馬子本人の墓と断定できる証拠が見つかったわけではない。推古天皇の治世を記す条文の「桃原墓」という名と、石舞台古墳の場所・規模が重なることで、記録の一行が飛鳥の景色に結びつくのである。</p>'
       }
     }
   ];
