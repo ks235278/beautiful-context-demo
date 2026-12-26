@@ -15686,5 +15686,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E4%BA%AC",
    "primary": false
   }
+ ],
+ "harry-s-truman--tsuneo-watanabe": [
+  {
+   "title": "Statement by the President Announcing the Use of the A-Bomb at Hiroshima",
+   "site": "Harry S. Truman Presidential Library & Museum",
+   "url": "https://www.trumanlibrary.gov/library/public-papers/93/statement-president-announcing-use-bomb-hiroshima",
+   "primary": true
+  },
+  {
+   "title": "「戦争責任」とは何か",
+   "site": "CiNii Research（国立情報学研究所）",
+   "url": "https://cir.nii.ac.jp/crid/1523106604972790400",
+   "primary": true
+  },
+  {
+   "title": "読売新聞主筆・渡辺恒雄「若い世代に戦争を伝えることの意義」",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/60074",
+   "primary": false
+  },
+  {
+   "title": "ハリー・S・トルーマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BBS%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  }
  ]
 };

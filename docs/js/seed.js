@@ -3681,6 +3681,13 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nagaoka-kyu-ato_sekihi-2.jpg',
       summary: '桓武天皇の命で造営された、山背国乙訓郡を中心とする古代の都。784年から794年まで都が置かれた。'
+    },
+    gTsuneoWatanabe: {
+      title: '渡邉恒雄', type: '人物', year: '1926', creator: '新聞記者、実業家（1926–2024）',
+      slug: 'tsuneo-watanabe', order: 533, image: 'img/works/tsuneo-watanabe.jpg',
+      credit: '作者 在日アメリカ大使館／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuneo_Watanabe_in_Tokyo_Dome_on_March_30_2018_07.jpg',
+      summary: '読売新聞グループ本社の代表取締役主筆を長く務めた新聞記者、実業家。戦後政治や戦争責任をめぐる報道・言論でも知られる。'
     }
   };
 
@@ -21812,6 +21819,34 @@
           '<p><strong>784年12月27日（旧暦11月11日）、桓武天皇は長岡京へ遷都した。十年後の794年、長岡京から平安京へ都が移る年に、坂上田村麻呂は征夷副将軍として東北へ向かった。</strong></p>' +
           '<p>長岡京は784年から794年まで営まれた都である。向日市の歴史解説によれば、桓武天皇は東北経営にも力を注ぎ、征夷大使に大伴弟麻呂、副使に田村麻呂らを任命した。都の造営と東北への軍事行動は、同じ桓武朝の二つの事業だった。</p>' +
           '<p>794年10月、桓武天皇は新京へ移り、長岡京は都としての役目を終える。同じ年、田村麻呂は征夷副将軍として蝦夷を制圧したと長岡京市の年表は記す。都が移る年、朝廷の力は北へも伸びていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-harry-s-truman--tsuneo-watanabe',
+      createdAt: '2026-12-26T21:41:07.468Z',
+      updatedAt: '2026-12-26T21:41:07.468Z',
+      a: W.gHarrySTruman,
+      b: W.gTsuneoWatanabe,
+      context: {
+        routeName: '戦争責任の視線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '原爆投下と戦争責任',
+        score: [3, 4, 4, 5],
+        headline: '大統領の決断を、\n記者が問い直す。',
+        slug: 'harry-s-truman--tsuneo-watanabe',
+        relation: 'ハリー・S・トルーマン ── 原爆投下と戦争責任 ── 渡邉恒雄',
+        leftStation: 'トルーマン',
+        rightStation: '渡邉恒雄',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>原爆投下を決めた米大統領トルーマンと、その判断を戦争責任の論点として検証した新聞記者・渡邉恒雄は、原爆をめぐる歴史認識で結ばれる。</strong></p>' +
+          '<p>渡邉は2005年、読売新聞の「検証 戦争責任」を主導し、政治・軍事指導者の責任を問う連載を進めた。2006年には『論座』掲載の論考で、原爆投下におけるトルーマンの判断を論じている。提示されたウィキペディアの文は、その文章を「中央公論」掲載とするが、国立国会図書館の書誌では『論座』2006年11月号に「『戦争責任』とは何か」が載ったと確認でき、掲載誌の記述は一致しない。</p>' +
+          '<p>トルーマンは1945年8月6日、広島への原爆投下を発表する声明を出した。そこでは広島を「重要な日本陸軍基地」と説明し、日本の軍事力を破壊すると述べている。渡邉の問いは、この大統領声明が前景に置いた軍事上の説明と、民間人への被害をどう見つめるかの間に、今も残る隔たりを照らす。</p>'
       }
     }
   ];
