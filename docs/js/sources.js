@@ -15298,5 +15298,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3",
    "primary": false
   }
+ ],
+ "war-of-the-worlds-2005--sailor-moon-anime-1992": [
+  {
+   "title": "〖第118回〗スピルバーグとセーラームーンの巻",
+   "site": "Leo16@PGSMな日々",
+   "url": "https://leo16.hatenablog.com/entry/20071118/p1",
+   "primary": false
+  },
+  {
+   "title": "美少女戦士セーラームーン 作品ラインナップ",
+   "site": "東映アニメーション",
+   "url": "https://lineup.toei-anim.co.jp/ja/tv/sailor_moon/",
+   "primary": true
+  },
+  {
+   "title": "宇宙戦争 (2005年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(2005%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "美少女戦士セーラームーン (テレビアニメ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B0%91%E5%A5%B3%E6%88%A6%E5%A3%AB%E3%82%BB%E3%83%BC%E3%83%A9%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3_(%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1)",
+   "primary": false
+  }
  ]
 };
