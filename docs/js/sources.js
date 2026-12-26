@@ -15186,5 +15186,19 @@ window.BC_SOURCES = {
    "url": "https://deco.official.ec/items/67347262",
    "primary": true
   }
+ ],
+ "tsubouchi-shoyo--peter-brook": [
+  {
+   "title": "当館について",
+   "site": "早稲田大学演劇博物館",
+   "url": "https://enpaku.w.waseda.jp/about/",
+   "primary": true
+  },
+  {
+   "title": "ピーター・ブルック",
+   "site": "高松宮殿下記念世界文化賞",
+   "url": "https://www.praemiumimperiale.org/laureate/brook/",
+   "primary": true
+  }
  ]
 };
