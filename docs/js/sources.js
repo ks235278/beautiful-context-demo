@@ -15738,5 +15738,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B5%E3%82%A4%E3%83%BC%E3%83%89",
    "primary": false
   }
+ ],
+ "james-bond--michael-caine": [
+  {
+   "title": "The Ipcress File (1965)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/d6505cc1-4ad7-5a33-a8de-cb65299f3581/the-ipcress-file",
+   "primary": true
+  },
+  {
+   "title": "Watch The Ipcress File online",
+   "site": "BFI Player",
+   "url": "https://player.bfi.org.uk/rentals/film/watch-the-ipcress-file-1965-online?play-film=",
+   "primary": true
+  },
+  {
+   "title": "The Ipcress File",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/movie/36257/ipcress.file",
+   "primary": false
+  },
+  {
+   "title": "ジェームズ・ボンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "マイケル・ケイン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B1%E3%82%A4%E3%83%B3",
+   "primary": false
+  }
  ]
 };

@@ -3695,6 +3695,13 @@
       credit: '作者 Barenboim-Said Akademie gGmbH／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Said_and_Daniel_Barenboim_in_Sevilla,_2002_(Said).jpg',
       summary: 'パレスチナ系アメリカ人の文学・文化批評家。『オリエンタリズム』などで、西洋による東洋表象を批判的に論じた。'
+    },
+    gMichaelCaine: {
+      title: 'マイケル・ケイン', type: '人物', year: '1933', creator: '俳優（1933–2026）',
+      slug: 'michael-caine', order: 535, image: 'img/works/michael-caine.jpg',
+      credit: 'マイケル・ケインの画像／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Actor_Michael_Caine_1967_(JOKAHBL3E_H04-1)_(cropped2).tif',
+      summary: 'イギリスの俳優。『国際諜報局』で、スパイのハリー・パーマーを演じた。'
     }
   };
 
@@ -21882,6 +21889,34 @@
           '<p><strong>1990年代初め、米国の大学シンポジウムで出会った大江健三郎とエドワード・サイードは、友人となり、往復書簡を交わした。</strong></p>' +
           '<p>大江はサイードの音楽論「Elaborations of Music」から「エラボレーション」という語を借り、自身の小説における書き直しの方法を説明した。批評家の考えは、海を越えて日本の作家の執筆の言葉に入り込んだのである。</p>' +
           '<p>二人はともに1935年生まれ。大江はサイードの遺著『晩年のスタイル』の紹介文も書き、会うたびにその考えを話し合ったと述べている。交流は一冊の書簡集にとどまらず、作品を作る方法や晩年の芸術をめぐる対話へ続いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-bond--michael-caine',
+      createdAt: '2026-12-26T22:31:08.498Z',
+      updatedAt: '2026-12-26T22:31:08.498Z',
+      a: W.gJamesBond,
+      b: W.gMichaelCaine,
+      context: {
+        routeName: '007の対抗者',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ハリー・パーマー',
+        score: [4, 4, 5, 4],
+        headline: '007の対抗者に\nケインが立った',
+        slug: 'james-bond--michael-caine',
+        relation: 'ジェームズ・ボンド ── ハリー・パーマー ── マイケル・ケイン',
+        leftStation: 'ジェームズ・ボンド',
+        rightStation: 'マイケル・ケイン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>マイケル・ケインは、ジェームズ・ボンド映画の共同プロデューサー、ハリー・サルツマンが「反007」として打ち出したハリー・パーマーを演じた。</strong></p>' +
+          '<p>パーマーは、レン・デイトンのスパイ小説『イプクレス・ファイル』を原作とする1965年の映画『国際諜報局』で登場する。英国映画協会によれば、サルツマンはボンド作品の主要スタッフも迎え、パーマーを007に対抗する存在として設計した。</p>' +
+          '<p>ボンドがカリブ海を舞台に活躍する一方、パーマーは薄暗いロンドンで働く労働者階級の情報員として描かれる。ケインが持ち込んだのは、派手な秘密兵器や華やかな身のこなしではなく、眼鏡と日常の手触りをまとったスパイ像だった。</p>'
       }
     }
   ];
