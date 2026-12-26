@@ -3613,6 +3613,13 @@
       credit: '作者 Daniel Benavides from Austin, TX／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:SXSW_2016_-_Christian_Slater_(25138462254).jpg',
       summary: 'アメリカの俳優。ジャン＝ジャック・アノー監督の映画『薔薇の名前』でアドソを演じた。'
+    },
+    gMuraokaHanako: {
+      title: '村岡花子', type: '人物', year: '1893', creator: '翻訳家・児童文学者（1893–1968）',
+      slug: 'muraoka-hanako', order: 523, image: 'img/works/muraoka-hanako.jpg',
+      credit: '村岡花子の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hanako_Muraoka1953.jpg',
+      summary: '翻訳家、児童文学者、評論家。『赤毛のアン』などの翻訳で知られる。'
     }
   };
 
@@ -21436,6 +21443,34 @@
           '<p><strong>1949年公開の『晩春』で、笠智衆は鎌倉に娘と暮らす大学教授・曽宮周吉を演じた。</strong></p>' +
           '<p>松竹の作品データベースは、周吉を笠智衆が演じた人物として記し、物語の舞台を鎌倉としている。映画は1949年9月に公開され、監督と脚本は小津安二郎、脚本は野田高梧との共同執筆である。</p>' +
           '<p>この一本では、笠は小津の画面に登場する俳優であると同時に、娘の結婚をめぐる父親の物語を担う。松竹は『晩春』を小津の戦後三作目とし、野田との脚本家コンビが遺作まで続いたと紹介する。二人を結ぶ確かな線は、鎌倉の周吉という役に集まっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-winnie-the-pooh-1926--muraoka-hanako',
+      createdAt: '2026-12-26T15:48:04.472Z',
+      updatedAt: '2026-12-26T15:48:04.472Z',
+      a: W.gWinnieThePooh1926,
+      b: W.gMuraokaHanako,
+      context: {
+        routeName: '帯の推薦文',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '英宝社版の帯',
+        score: [4, 3, 3, 2],
+        headline: 'プーさんの帯に、\n花子の推薦文。',
+        slug: 'winnie-the-pooh-1926--muraoka-hanako',
+        relation: '『クマのプーさん』 ── 英宝社版の帯 ── 村岡花子',
+        leftStation: 'クマのプーさん',
+        rightStation: '村岡花子',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1950年刊の英宝社版『熊のプーさん』は、村岡花子の推薦文を帯に載せていた。翻訳家として知られる花子は、ここでは訳者ではなく、作品を読者へ送り出す推薦者だった。</strong></p>' +
+          '<p>この版の本文を訳したのは石井桃子で、絵はE・H・シェパード。国立国会図書館の児童文学講座資料にも、英宝社が昭和25年に刊行した本として記録されている。帯の推薦文が、二人の翻訳家を一冊の周りで結んだ。</p>' +
+          '<p>村岡は『赤毛のアン』などの翻訳で知られ、子どもに外国の家庭文学を届ける仕事を続けた。プーの物語を訳した人と、その本を推薦した人。英宝社版の帯は、児童文学を読者へ渡す二つの役割を見せている。</p>'
       }
     }
   ];

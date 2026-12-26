@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/winnie-the-pooh-1926--muraoka-hanako/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ryu-chishu--late-spring-1949/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/umberto-eco--christian-slater/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/suiko-tenno--ishibutai-kofun/</loc><lastmod>2026-12-26</lastmod></url>
@@ -160,7 +161,7 @@
   <url><loc>https://beautifulcontext.com/c/louis-philippe--isabel-ii-spain/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wim-wenders--ryu-chishu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/immanuel-kant--jean-jacques-rousseau/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/winnie-the-pooh-1926--momoko-ishii/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/winnie-the-pooh-1926--momoko-ishii/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/werner-herzog--reinhold-messner/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/temmu-tenno--daigokuden/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/do-androids-dream--minority-report-2002/</loc><lastmod>2026-12-24</lastmod></url>
@@ -373,7 +374,7 @@
   <url><loc>https://beautifulcontext.com/c/seiji-ozawa--yukiyoshi-ozawa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/asaba-sakitaro--inukai-tsuyoshi/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--hugo-junkers/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/rudyard-kipling--winnie-the-pooh-1926/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/rudyard-kipling--winnie-the-pooh-1926/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/chainsaw-man--look-back/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/night-on-the-galactic-railroad--tezuka-osamu/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/colin-wilson--british-museum/</loc><lastmod>2026-12-21</lastmod></url>
@@ -645,6 +646,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/winnie-the-pooh-1926/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/muraoka-hanako/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ryu-chishu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/late-spring-1949/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/umberto-eco/</loc><lastmod>2026-12-26</lastmod></url>
@@ -874,7 +877,6 @@
   <url><loc>https://beautifulcontext.com/w/louis-philippe/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/isabel-ii-spain/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/immanuel-kant/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/winnie-the-pooh-1926/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/werner-herzog/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/reinhold-messner/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/do-androids-dream/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1172,10 +1174,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-26</lastmod></url>

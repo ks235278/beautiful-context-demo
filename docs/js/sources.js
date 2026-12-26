@@ -15430,5 +15430,25 @@ window.BC_SOURCES = {
    "url": "https://www.cinemaclassics.jp/ozu/movie/2861/",
    "primary": true
   }
+ ],
+ "winnie-the-pooh-1926--muraoka-hanako": [
+  {
+   "title": "石井桃子・訳 A.A.ミルン 熊のプーさん 挿絵 E.H.シャパード 装幀 寺田政明 帯 昭和25年再版 英宝社刊",
+   "site": "トムズボックス",
+   "url": "https://tomsbox.base.shop/items/67517612",
+   "primary": false
+  },
+  {
+   "title": "平成22年度児童文学連続講座－国際子ども図書館所蔵資料を使って",
+   "site": "国立国会図書館国際子ども図書館",
+   "url": "https://www.kodomo.go.jp/about/publications/outline/pdf/kodera_booklist.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "東洋英和と村岡花子",
+   "site": "学校法人東洋英和女学院",
+   "url": "https://www.toyoeiwa.ac.jp/gakuin/history/sources/muraokahanako/",
+   "primary": true
+  }
  ]
 };
