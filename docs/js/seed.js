@@ -3545,6 +3545,13 @@
       credit: '作者 JohnSteinbeck.JPG : US Government derivative work: Homonihil／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JohnSteinbeck_crop.JPG',
       summary: 'アメリカの小説家・劇作家。『怒りの葡萄』など、カリフォルニアを舞台にした作品で知られる。'
+    },
+    gRichardDawkins: {
+      title: 'リチャード・ドーキンス', type: '人物', year: '1941', creator: '進化生物学者・動物行動学者（1941–）',
+      slug: 'richard-dawkins', order: 513, image: 'img/works/richard-dawkins.jpg',
+      credit: '作者 Steve Jurvetson／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg',
+      summary: 'イギリスの進化生物学者・動物行動学者。科学を一般の読者に伝える著作でも知られる。'
     }
   };
 
@@ -20976,6 +20983,34 @@
           '<p><strong>ジョン・スタインベックの小説『怒りの葡萄』は、1940年にヘンリー・フォンダ主演で映画化された。</strong></p>' +
           '<p>小説は1939年に刊行され、翌年、ジョン・フォード監督の映画としてスクリーンに移った。フォンダが演じたのは、物語の中心人物トム・ジョードである。</p>' +
           '<p>小説が大恐慌期の農民の移動を描いた社会的な広がりを持つ一方、映画は一人の俳優の顔と身体を通して、その経験を観客の前に置く。スタインベックの言葉がフォンダの演技に受け継がれ、映画は原作の読者とは別の入口をつくった。スタインベックはフォンダの演技を見て、自分の言葉を信じられたと語ったと、米国議会図書館は紹介している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-newton--richard-dawkins',
+      createdAt: '2026-12-26T09:05:55.183Z',
+      updatedAt: '2026-12-26T09:05:55.183Z',
+      a: W.gIsaacNewton,
+      b: W.gRichardDawkins,
+      context: {
+        routeName: '虹の詩情',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『虹の解体』',
+        score: [4, 4, 4, 4],
+        headline: '虹をほどけば\n詩情がひらく',
+        slug: 'isaac-newton--richard-dawkins',
+        relation: 'アイザック・ニュートン ── 『虹の解体』 ── リチャード・ドーキンス',
+        leftStation: 'ニュートン',
+        rightStation: 'ドーキンス',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>ニュートンが虹の色の原理を解いたことは、ドーキンスにとって、世界の驚きを減らすどころか広げる仕事だった。</strong></p>' +
+          '<p>19世紀の詩人ジョン・キーツは、ニュートンが虹を説明したことで、その詩情を損なったと批判した。ドーキンスは1998年の『虹の解体』でこの見方を取り上げ、科学の謎解きは驚異を奪わず、さらに深い謎へと読者を導くと論じた。</p>' +
+          '<p>ニュートンの光学研究が虹をスペクトルとして読み解いたのに対し、ドーキンスはその説明を、宇宙へのセンス・オブ・ワンダーを生む入口として捉え直す。仕組みを知ることは、虹に貼られた説明札を読むだけではない。光の広がりを知って、景色の奥行きまで見えてくるようなものだ。</p>'
       }
     }
   ];
