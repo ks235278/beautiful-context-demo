@@ -15796,5 +15796,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%AA%E3%82%B3%E3%83%BB%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F",
    "primary": false
   }
+ ],
+ "richard-iii-play--william-shakespeare": [
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/richard-iii/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "About Shakespeare’s Richard III",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/richard-iii/about-shakespeares-richard-iii/",
+   "primary": true
+  }
  ]
 };
