@@ -3667,6 +3667,13 @@
       credit: '『リチャード三世』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Richardthird.jpg',
       summary: 'シェイクスピアの史劇。薔薇戦争期の王位継承を、リチャードの権謀を軸に描く。1592〜93年ごろの成立とされる。'
+    },
+    gDalaiLama14th: {
+      title: 'ダライ・ラマ14世', type: '人物', year: '1935', creator: 'チベット仏教指導者（1935–）',
+      slug: 'dalai-lama-14th', order: 531, image: 'img/works/dalai-lama-14th.jpg',
+      credit: '作者 Niccolò Caranti／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tenzin_Gyatso_-_Trento_2013_01.JPG',
+      summary: 'チベット仏教の指導者。1959年以降はインドで亡命生活を送る。'
     }
   };
 
@@ -21742,6 +21749,34 @@
           '<p><strong>シェイクスピアの戯曲『リチャード三世』は、トマス・モアの未完の史書を受け継いだ年代記を通じ、歴史上の王を舞台の悪役へと作り替えた。</strong></p>' +
           '<p>王の死後およそ三十年、トマス・モアは『リチャード三世史』を書き始めたが、未完に終わった。その人物像はエドワード・ホールやラファエル・ホリンシェッドの年代記に引き継がれ、シェイクスピアはそれらを戯曲の主要な材料とした。</p>' +
           '<p>RSCによれば、モアの記述には、リチャードを機知に富む悪役として描くシェイクスピアの造形につながる要素がある。戯曲は1592〜93年ごろに書かれ、1597年に初めて印刷されたとされる。史書から年代記、さらに舞台へと語りが渡る過程で、ひとりの王の記憶は政治的な評価をまとっていった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--dalai-lama-14th',
+      createdAt: '2026-12-26T20:26:13.644Z',
+      updatedAt: '2026-12-26T20:26:13.644Z',
+      a: W.zhou,
+      b: W.gDalaiLama14th,
+      context: {
+        routeName: 'インド外交',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1956年のインド訪問',
+        score: [4, 3, 4, 3],
+        headline: '仏教祝典のインドで\n首相と宗教指導者が対面',
+        slug: 'zhou-enlai--dalai-lama-14th',
+        relation: '周恩来 ── 1956年のインド訪問 ── ダライ・ラマ14世',
+        leftStation: '周恩来',
+        rightStation: 'ダライ・ラマ14世',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1956年、周恩来とダライ・ラマ14世は、ブッダ生誕2500年の祝典が開かれたインドで会っている。</strong></p>' +
+          '<p>ダライ・ラマ14世の公式サイトは、周恩来がインド滞在中に本人とも会ったと記す。ネルー文書館が公開する1957年1月1日の会談記録にも、周がダライ・ラマと話したことが記録されている。</p>' +
+          '<p>祝典への訪問は宗教行事にとどまらず、チベットをめぐる外交の場にもなった。周はダライ・ラマと会い、インド首相ネルーとも協議した。後年、ダライ・ラマ14世は周恩来を「非常にずる賢い」と評したと伝えられる。二人の接点には、会談の記録と、異なる立場からの記憶が残っている。</p>'
       }
     }
   ];

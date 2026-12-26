@@ -15634,5 +15634,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%89%E4%B8%89%E4%B8%96_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
    "primary": false
   }
+ ],
+ "zhou-enlai--dalai-lama-14th": [
+  {
+   "title": "His Holiness Speaks to Chinese Students in Rochester, MN",
+   "site": "ダライ・ラマ14世事務所",
+   "url": "https://www.dalailama.com/news/2012/his-holiness-speaks-to-chinese-students-in-rochester-mn",
+   "primary": true
+  },
+  {
+   "title": "Talks with Chou En-lai—III (1 January 1957)",
+   "site": "The Nehru Archive",
+   "url": "https://nehruarchive.in/documents/talks-with-chou-en-lai-iii-1-january-1957-ylx99",
+   "primary": true
+  },
+  {
+   "title": "Dignitaries Met 1954–1989",
+   "site": "ダライ・ラマ14世事務所",
+   "url": "https://www.dalailama.com/the-dalai-lama/events-and-awards/dignitaries-met/dignitaries-met-1954-1989-1",
+   "primary": true
+  },
+  {
+   "title": "ダライ・ラマ14世",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%A9%E3%82%A4%E3%83%BB%E3%83%A9%E3%83%9E14%E4%B8%96",
+   "primary": false
+  }
  ]
 };
