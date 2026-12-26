@@ -3456,6 +3456,13 @@
       credit: '作者 Wiiii／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Okuma_Auditorium.jpg',
       summary: '東京都新宿区に本部を置く私立大学。1882年、東京専門学校として創立された。'
+    },
+    gAlanGreenspan: {
+      title: 'アラン・グリーンスパン', type: '人物', year: '1926', creator: '経済学者・連邦準備制度理事会議長（1926–2026）',
+      slug: 'alan-greenspan', order: 500, image: 'img/works/alan-greenspan.jpg',
+      credit: '作者 While provided by the Bureau of Engraving and Printing, it i／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg',
+      summary: '米国の経済学者。1987年から2006年まで連邦準備制度理事会議長を務めた。'
     }
   };
 
@@ -20467,6 +20474,34 @@
           '<p><strong>1953年の『東京物語』で、野田高梧は脚本を書き、笠智衆は出演した。</strong></p>' +
           '<p>国立映画アーカイブの所蔵記録には、松竹大船が製作した同作の脚本として野田、出演者として笠の名が並ぶ。松竹の作品情報も、1953年11月3日の公開、野田と小津安二郎による脚本、笠の出演を記録している。</p>' +
           '<p>二人の接点は、同じ映画の制作と出演という役割の交差にある。野田が言葉と構成を担った作品で、笠は老父・平山周吉を演じた。一本の映画の記録をたどると、脚本家と俳優の名が同じ欄に収まる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ayn-rand--alan-greenspan',
+      createdAt: '2026-12-26T01:57:07.479Z',
+      updatedAt: '2026-12-26T01:57:07.479Z',
+      a: W.gAynRand,
+      b: W.gAlanGreenspan,
+      context: {
+        routeName: 'ランドの影響',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ランドの議論と『The Objectivist』',
+        score: [4, 4, 5, 5],
+        headline: '哲学の議論から、\nFRB議長へ。',
+        slug: 'ayn-rand--alan-greenspan',
+        relation: 'アイン・ランド ── ランドの議論と『The Objectivist』 ── アラン・グリーンスパン',
+        leftStation: 'アイン・ランド',
+        rightStation: 'グリーンスパン',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>アラン・グリーンスパンは、アイン・ランドとの夜通しの議論を通じて、資本主義を効率だけでなく道徳の問題として考えるようになった。</strong></p>' +
+          '<p>グリーンスパンは1950年代から60年代初め、ランドの自宅に通い、哲学や政治をめぐる議論に加わった。本人は1974年のインタビューで、ランドとの議論が資本主義を「道徳的」と考えるきっかけになったと振り返っている。</p>' +
+          '<p>関係は読書会にとどまらない。グリーンスパンはランドの思想を広める定期刊行物『The Objectivist』にも寄稿し、1966年には福祉国家を批判する論考を発表した。その後、彼はFRB議長となる。政策を決める側へ進んだ経済学者の初期の知的環境に、ランドとの交流があった。</p>'
       }
     }
   ];

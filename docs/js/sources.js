@@ -14778,5 +14778,19 @@ window.BC_SOURCES = {
    "url": "https://cinemaplus.shochiku.co.jp/titles/detail/133/",
    "primary": true
   }
+ ],
+ "ayn-rand--alan-greenspan": [
+  {
+   "title": "The Fountainhead",
+   "site": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2000/04/24/the-fountainhead",
+   "primary": false
+  },
+  {
+   "title": "AYN RAND ARCHIVES",
+   "site": "Ayn Rand Institute",
+   "url": "https://ari.aynrand.org/wp-content/uploads/2019/08/Archives.pdf",
+   "primary": true
+  }
  ]
 };
