@@ -14916,5 +14916,25 @@ window.BC_SOURCES = {
    "url": "https://www.jimmycarterlibrary.gov/research/archives/finding-aids/pre-presidential-papers",
    "primary": true
   }
+ ],
+ "waseda-daigaku--okuma-shigenobu": [
+  {
+   "title": "私立東京専門学校法律科の学則を認可す（明治２１年）",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/2007_01/shigenobu_okuma/archive05_01.html",
+   "primary": true
+  },
+  {
+   "title": "戦前・戦後の最初の総長【第1回】",
+   "site": "早稲田ウィークリー（早稲田大学）",
+   "url": "https://www.waseda.jp/inst/weekly/news/2020/07/01/75999/",
+   "primary": true
+  },
+  {
+   "title": "早稲田大学の歴史 — History",
+   "site": "早稲田大学",
+   "url": "https://www.waseda.jp/inst/research/assets/uploads/2019/04/190404-Research-Activities-2019_ja.pdf#page=4",
+   "primary": true
+  }
  ]
 };
