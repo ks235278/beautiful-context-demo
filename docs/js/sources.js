@@ -15522,5 +15522,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%91%E3%83%81%E3%83%BC%E3%83%8E",
    "primary": false
   }
+ ],
+ "jin-ping-mei--si-da-qi-shu": [
+  {
+   "title": "「正史」と「四大奇書」",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/category11.html",
+   "primary": true
+  },
+  {
+   "title": "四大奇書",
+   "site": "コトバンク（精選版 日本国語大辞典）",
+   "url": "https://kotobank.jp/word/%E5%9B%9B%E5%A4%A7%E5%A5%87%E6%9B%B8-520316",
+   "primary": false
+  },
+  {
+   "title": "金瓶梅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%93%B6%E6%A2%85",
+   "primary": false
+  }
  ]
 };
