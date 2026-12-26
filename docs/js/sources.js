@@ -15496,5 +15496,31 @@ window.BC_SOURCES = {
    "url": "https://www.nhk-ondemand.jp/program/P201300106800000/index.html?capid=nol001068_001",
    "primary": true
   }
+ ],
+ "sanada-hiroyuki--al-pacino": [
+  {
+   "title": "真田広之",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%BA%83%E4%B9%8B",
+   "primary": false
+  },
+  {
+   "title": "真田広之、エミー賞授賞式に出席！「LOST」無冠も「とにかくエンジョイできた」",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0026557",
+   "primary": true
+  },
+  {
+   "title": "俳優界の大谷翔平",
+   "site": "日高新報",
+   "url": "https://hidakashimpo.co.jp/?p=97493",
+   "primary": true
+  },
+  {
+   "title": "アル・パチーノ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%91%E3%83%81%E3%83%BC%E3%83%8E",
+   "primary": false
+  }
  ]
 };

@@ -3634,6 +3634,13 @@
       credit: '作者 Alt_winmaerik／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sanriku_36_original_color.jpg',
       summary: '2013年度前期に放送されたNHK連続テレビ小説。北三陸を舞台に、海女を目指す天野アキの歩みを描く。'
+    },
+    gAlPacino: {
+      title: 'アル・パチーノ', type: '人物', year: '1940', creator: '俳優（1940–）',
+      slug: 'al-pacino', order: 526, image: 'img/works/al-pacino.jpg',
+      credit: '作者 Jorge Jaramillo／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg',
+      summary: 'アメリカの俳優。映画と舞台の双方で活動し、代表作に『ゴッドファーザー』シリーズなどがある。'
     }
   };
 
@@ -21541,6 +21548,34 @@
           '<p><strong>『あまちゃん』で天野アキを演じたのんは、放送から十年後、ドラマの音楽を生演奏するコンサートで劇中歌を歌った。</strong></p>' +
           '<p>2013年のドラマには、大友良英が手がけたオープニングテーマや劇中の歌がある。ビクターの公式ディスコグラフィーには、サウンドトラックと「アキのテーマ」などの曲名が並ぶ。物語の町に鳴っていた音は、作品の外でも聴ける形になった。</p>' +
           '<p>2023年、舞台のモデルとなった岩手県久慈市で開かれた十周年記念コンサートに、のんが出演した。大友率いるバンドの演奏で「暦の上ではディセンバー」「潮騒のメモリー」「地元に帰ろう」などを歌い、アキとして出会った歌を、今度は本人の声で町の客席へ返した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sanada-hiroyuki--al-pacino',
+      createdAt: '2026-12-26T17:29:07.455Z',
+      updatedAt: '2026-12-26T17:29:07.455Z',
+      a: W.gSanadaHiroyuki,
+      b: W.gAlPacino,
+      context: {
+        routeName: '海を越えた憧れ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'アル・パチーノの舞台',
+        score: [4, 4, 3, 3],
+        headline: '憧れの俳優を追い、\n真田は海を渡った。',
+        slug: 'sanada-hiroyuki--al-pacino',
+        relation: '真田広之 ── アル・パチーノの舞台 ── アル・パチーノ',
+        leftStation: '真田広之',
+        rightStation: 'アル・パチーノ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>1984年ごろ、真田広之はアル・パチーノが出演する舞台を観るため、米国まで足を運んだと報じられている。</strong></p>' +
+          '<p>この逸話を伝える日本語版ウィキペディアの記述は、真田が舞台の「出待ち」をしたとも記す。日高新報も、パチーノへの憧れから米国の劇場を訪れ、雪のなかで出待ちしたという話を紹介している。</p>' +
+          '<p>ニューヨークで『アメリカン・バッファロー』を観たことは、2010年のエミー賞取材で真田自身が語っている。米国での観劇とパチーノへの憧れは確認できるが、当時の渡航時期や劇場の詳細は、公に確認できる資料からは特定できない。遠い舞台の客席へ向かった俳優の記憶が、二人を結ぶ。</p>'
       }
     }
   ];
