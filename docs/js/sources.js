@@ -15582,5 +15582,31 @@ window.BC_SOURCES = {
    "url": "https://www.aozora-renewal.cloud/cards/000148/files/4682_9464.html",
    "primary": true
   }
+ ],
+ "nikko-toshogu--tenkai": [
+  {
+   "title": "天海",
+   "site": "日光山 輪王寺",
+   "url": "https://www.rinnoji.jp/photobook/chapter02/03.html",
+   "primary": true
+  },
+  {
+   "title": "慈眼堂",
+   "site": "日光山 輪王寺",
+   "url": "https://www.rinnoji.jp/signboard/qr0023.html",
+   "primary": true
+  },
+  {
+   "title": "日光東照宮",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "primary": false
+  },
+  {
+   "title": "天海",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B5%B7",
+   "primary": false
+  }
  ]
 };

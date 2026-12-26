@@ -3653,6 +3653,13 @@
       credit: '『三四郎』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Manuscripts_of_%22Sanshir%C5%8D%22.jpg',
       summary: '熊本から上京した小川三四郎が、大学やその周辺の人々と出会う夏目漱石の小説。1908年に新聞連載された。'
+    },
+    gTenkai: {
+      title: '天海', type: '人物', year: '1536', creator: '天台宗僧（1536–1643）',
+      slug: 'tenkai', order: 529, image: 'img/works/tenkai.jpg',
+      credit: '作者 Twilight2640／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Archbishop_Tenkai_statue_at_Kitain_temple.jpg',
+      summary: '安土桃山時代から江戸時代初期に活動した天台宗の僧。日光山の再興や徳川家康の祭祀に関わった。'
     }
   };
 
@@ -21672,6 +21679,34 @@
           '<p><strong>『三四郎』は夏目漱石の小説で、1908年に「東京朝日新聞」で連載された。</strong></p>' +
           '<p>青空文庫の図書カードは、著者を夏目漱石と記し、初出を1908年9月1日から12月29日までの「東京朝日新聞」とする。作品名と作者名だけでなく、発表の場と期間まで記録に残っている。</p>' +
           '<p>漱石自身が書いた連載前の予告も青空文庫に収録されている。そこでは、東京の大学に入った三四郎を新しい空気の中に置き、人々が動くうちに波瀾が生まれるという構想を語っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nikko-toshogu--tenkai',
+      createdAt: '2026-12-26T19:09:52.128Z',
+      updatedAt: '2026-12-26T19:09:52.128Z',
+      a: W.gNikkoToshogu,
+      b: W.gTenkai,
+      context: {
+        routeName: '家康を祀る道',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '山王一実神道による祭祀',
+        score: [3, 4, 4, 5],
+        headline: '山の寺僧が\n家康の社を定めた',
+        slug: 'nikko-toshogu--tenkai',
+        relation: '日光東照宮 ── 山王一実神道による祭祀 ── 天海',
+        leftStation: '日光東照宮',
+        rightStation: '天海',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>日光東照宮で家康を祀る形を定めたのは、日光山の座主だった天海である。天海は山王一実神道に基づいて家康を東照大権現として祀った。</strong></p>' +
+          '<p>久能山から家康の霊柩が日光へ移されたのは元和三年（1617）。当時、天海は日光山の再建に取り組んでおり、輪王寺の案内は、改葬と東照宮の基調づくりに天海が関わったと記す。</p>' +
+          '<p>山王一実神道は天台仏教を基調とする神道説で、家康を神として祀る際のよりどころになった。境内を歩けば、社殿の華やかさの背後に、僧が構想した神仏習合の仕組みが見えてくる。天海自身の墓所、慈眼堂も日光山内に残る。</p>'
       }
     }
   ];
