@@ -15390,5 +15390,31 @@ window.BC_SOURCES = {
    "url": "https://www.asukamura.jp/gyosei_bunkazai_shitei_5.html",
    "primary": true
   }
+ ],
+ "umberto-eco--christian-slater": [
+  {
+   "title": "THE NAME OF THE ROSE (1986)",
+   "site": "Jean-Jacques Annaud Official",
+   "url": "https://jjannaud.com/en/the-name-of-the-rose-f4",
+   "primary": true
+  },
+  {
+   "title": "The Name of the Rose",
+   "site": "Constantin Film",
+   "url": "https://constantin.film/en/watch/the-name-of-the-rose",
+   "primary": true
+  },
+  {
+   "title": "Christian Slater",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/person/christian-slater/",
+   "primary": true
+  },
+  {
+   "title": "ウンベルト・エーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  }
  ]
 };

@@ -3606,6 +3606,13 @@
       credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg',
       summary: '奈良県明日香村島庄にある、巨石を積み上げた横穴式石室墳。蘇我馬子の墓とする説が有力だが、確定はしていない。'
+    },
+    gChristianSlater: {
+      title: 'クリスチャン・スレーター', type: '人物', year: '1969', creator: '俳優（1969–）',
+      slug: 'christian-slater', order: 522, image: 'img/works/christian-slater.jpg',
+      credit: '作者 Daniel Benavides from Austin, TX／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SXSW_2016_-_Christian_Slater_(25138462254).jpg',
+      summary: 'アメリカの俳優。ジャン＝ジャック・アノー監督の映画『薔薇の名前』でアドソを演じた。'
     }
   };
 
@@ -21373,6 +21380,34 @@
           '<p><strong>推古天皇34年（626）、『日本書紀』は蘇我馬子が桃原墓に葬られたと記す。その墓が石舞台古墳だという説が、明日香村に残る巨石へ続いている。</strong></p>' +
           '<p>石舞台古墳は明日香村の島庄にあり、土が失われて巨石の石室が地上に現れている。奈良県は、築造時期が7世紀前半と考えられることや、島庄という土地、周辺の遺跡を根拠に、馬子の桃原墓である可能性が高いと説明する。</p>' +
           '<p>ただし、馬子本人の墓と断定できる証拠が見つかったわけではない。推古天皇の治世を記す条文の「桃原墓」という名と、石舞台古墳の場所・規模が重なることで、記録の一行が飛鳥の景色に結びつくのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-umberto-eco--christian-slater',
+      createdAt: '2026-12-26T14:57:21.956Z',
+      updatedAt: '2026-12-26T14:57:21.956Z',
+      a: W.gUmbertoEco,
+      b: W.gChristianSlater,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '映画『薔薇の名前』（1986）',
+        score: [3, 3, 4, 4],
+        headline: '迷宮の小説から、\n修道士見習いの映画へ。',
+        slug: 'umberto-eco--christian-slater',
+        relation: 'ウンベルト・エーコ ── 映画『薔薇の名前』（1986） ── クリスチャン・スレーター',
+        leftStation: 'ウンベルト・エーコ',
+        rightStation: 'クリスチャン・スレーター',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>エーコの小説『薔薇の名前』は、1986年に映画化され、クリスチャン・スレーターは修道士見習いアドソを演じた。</strong></p>' +
+          '<p>映画の舞台は1327年のベネディクト会修道院。ショーン・コネリー演じる修道士ウィリアムが調査に乗り出し、スレーターのアドソはその助手として行動を共にする。エーコの小説にある迷宮のような知の世界は、映画では二人の調査を追う物語として映像化された。</p>' +
+          '<p>監督ジャン＝ジャック・アノーは公式作品紹介で、この映画をエーコの小説の「パリンプセスト」と記している。原作をそのまま移すのではなく、別の表現の層を重ねた作品という位置づけだ。スレーターは原作の作者と直接関わったのではなく、小説から生まれた映画の中で、語り手でもあるアドソを演じることでエーコにつながる。</p>'
       }
     }
   ];
