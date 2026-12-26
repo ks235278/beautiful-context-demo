@@ -3688,6 +3688,13 @@
       credit: '作者 在日アメリカ大使館／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tsuneo_Watanabe_in_Tokyo_Dome_on_March_30_2018_07.jpg',
       summary: '読売新聞グループ本社の代表取締役主筆を長く務めた新聞記者、実業家。戦後政治や戦争責任をめぐる報道・言論でも知られる。'
+    },
+    gEdwardSaid: {
+      title: 'エドワード・サイード', type: '人物', year: '1935', creator: '文学研究者・文学批評家（1935–2003）',
+      slug: 'edward-said', order: 534, image: 'img/works/edward-said.jpg',
+      credit: '作者 Barenboim-Said Akademie gGmbH／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Edward_Said_and_Daniel_Barenboim_in_Sevilla,_2002_(Said).jpg',
+      summary: 'パレスチナ系アメリカ人の文学・文化批評家。『オリエンタリズム』などで、西洋による東洋表象を批判的に論じた。'
     }
   };
 
@@ -21847,6 +21854,34 @@
           '<p><strong>原爆投下を決めた米大統領トルーマンと、その判断を戦争責任の論点として検証した新聞記者・渡邉恒雄は、原爆をめぐる歴史認識で結ばれる。</strong></p>' +
           '<p>渡邉は2005年、読売新聞の「検証 戦争責任」を主導し、政治・軍事指導者の責任を問う連載を進めた。2006年には『論座』掲載の論考で、原爆投下におけるトルーマンの判断を論じている。提示されたウィキペディアの文は、その文章を「中央公論」掲載とするが、国立国会図書館の書誌では『論座』2006年11月号に「『戦争責任』とは何か」が載ったと確認でき、掲載誌の記述は一致しない。</p>' +
           '<p>トルーマンは1945年8月6日、広島への原爆投下を発表する声明を出した。そこでは広島を「重要な日本陸軍基地」と説明し、日本の軍事力を破壊すると述べている。渡邉の問いは、この大統領声明が前景に置いた軍事上の説明と、民間人への被害をどう見つめるかの間に、今も残る隔たりを照らす。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kenzaburo-oe--edward-said',
+      createdAt: '2026-12-26T22:06:30.367Z',
+      updatedAt: '2026-12-26T22:06:30.367Z',
+      a: W.gKenzaburoOe,
+      b: W.gEdwardSaid,
+      context: {
+        routeName: '海を越えた対話',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '往復書簡とエラボレーション',
+        score: [4, 4, 5, 4],
+        headline: '海の向こうの批評を、\n小説の書き直しへ。',
+        slug: 'kenzaburo-oe--edward-said',
+        relation: '大江健三郎 ── エラボレーション ── エドワード・サイード',
+        leftStation: '大江健三郎',
+        rightStation: 'エドワード・サイード',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>1990年代初め、米国の大学シンポジウムで出会った大江健三郎とエドワード・サイードは、友人となり、往復書簡を交わした。</strong></p>' +
+          '<p>大江はサイードの音楽論「Elaborations of Music」から「エラボレーション」という語を借り、自身の小説における書き直しの方法を説明した。批評家の考えは、海を越えて日本の作家の執筆の言葉に入り込んだのである。</p>' +
+          '<p>二人はともに1935年生まれ。大江はサイードの遺著『晩年のスタイル』の紹介文も書き、会うたびにその考えを話し合ったと述べている。交流は一冊の書簡集にとどまらず、作品を作る方法や晩年の芸術をめぐる対話へ続いた。</p>'
       }
     }
   ];

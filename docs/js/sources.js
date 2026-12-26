@@ -15712,5 +15712,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BBS%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3",
    "primary": false
   }
+ ],
+ "kenzaburo-oe--edward-said": [
+  {
+   "title": "大江健三郎の書き直しとエラボレーションに関する論考",
+   "site": "東京都立大学学術機関リポジトリ",
+   "url": "https://tokyo-metro-u.repo.nii.ac.jp/record/6192/files/T01222-001.pdf#page=92",
+   "primary": true
+  },
+  {
+   "title": "暴力に逆らって書く",
+   "site": "朝日新聞出版",
+   "url": "https://publications.asahi.com/product/1741.html",
+   "primary": true
+  },
+  {
+   "title": "大江健三郎",
+   "site": "羽鳥書店 Web連載＆記事",
+   "url": "https://www.hatorishoten-articles.com/kudoyoko/11",
+   "primary": false
+  },
+  {
+   "title": "エドワード・サイード",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B5%E3%82%A4%E3%83%BC%E3%83%89",
+   "primary": false
+  }
  ]
 };
