@@ -15074,5 +15074,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%AC%E3%83%BB%E3%83%89%E3%83%BB%E3%83%90%E3%83%AB%E3%82%B6%E3%83%83%E3%82%AF",
    "primary": false
   }
+ ],
+ "kitaoji-rosanjin--david-rockefeller": [
+  {
+   "title": "北大路魯山人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E8%B7%AF%E9%AD%AF%E5%B1%B1%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "米客（べいきゃく）来たりて―魯山人",
+   "site": "世田谷美術館",
+   "url": "https://www.setagayaartmuseum.or.jp/exhibition/collection/detail.php?id=col00060",
+   "primary": true
+  },
+  {
+   "title": "David Rockefeller, 1915-2017",
+   "site": "Rockefeller Archive Center",
+   "url": "https://rockarch.org/resources/about-the-rockefellers/david-rockefeller/",
+   "primary": true
+  },
+  {
+   "title": "デイヴィッド・ロックフェラー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC",
+   "primary": false
+  }
  ]
 };

@@ -3531,6 +3531,13 @@
       credit: '作者 Louis-Auguste Bisson／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A5%A5%C2%B7%E5%B7%B4%E5%B0%94%E6%89%8E%E5%85%8B.png',
       summary: '19世紀フランスを代表する小説家。社会の広がりと人間の内面を描く小説群『人間喜劇』を構想した。'
+    },
+    gDavidRockefeller: {
+      title: 'デイヴィッド・ロックフェラー', type: '人物', year: '1915', creator: '実業家（1915–2017）',
+      slug: 'david-rockefeller', order: 511, image: 'img/works/david-rockefeller.jpg',
+      credit: '作者 Gotfryd, Bernard, photographer／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Rockefeller,_1984_(cropped).jpg',
+      summary: 'ニューヨーク生まれのアメリカの銀行家・実業家。チェース・マンハッタン銀行の会長兼CEOを務めた。'
     }
   };
 
@@ -20906,6 +20913,34 @@
           '<p><strong>1847年、ロシアへ演奏旅行に向かうベルリオーズに、バルザックは現地で役立つ人物として郵便局長ネルンストを紹介していた。</strong></p>' +
           '<p>ベルリオーズの『回想録』によれば、出発前夜、パリの街角で会ったバルザックが、ティルジットの郵便局長は親切で教養もあり、助けになると勧めたという。音楽家はその名を胸にロシアへ向かい、実際にティルジットでネルンストを訪ねた。</p>' +
           '<p>バルザックはさらに、サンクトペテルブルクでの演奏会からベルリオーズが大金を持ち帰るだろうと予想した。予想額には届かなかったが、旅の途中で作家の言葉は具体的な道案内となった。舞台の外でも、二人の交友は移動する音楽家を支える一本の糸になっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kitaoji-rosanjin--david-rockefeller',
+      createdAt: '2026-12-26T08:14:46.012Z',
+      updatedAt: '2026-12-26T08:14:46.012Z',
+      a: W.gKitaojiRosanjin,
+      b: W.gDavidRockefeller,
+      context: {
+        routeName: '星岡窯への訪問',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'マーガレット・ロックフェラーの訪問',
+        score: [4, 3, 3, 3],
+        headline: '海を越えた客は、\n妻だった。',
+        slug: 'kitaoji-rosanjin--david-rockefeller',
+        relation: '北大路魯山人 ── マーガレット・ロックフェラーの訪問 ── デイヴィッド・ロックフェラー',
+        leftStation: '北大路魯山人',
+        rightStation: 'デイヴィッド・ロックフェラー',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1953年1月、京都の星岡窯を訪れたのは、デイヴィッド・ロックフェラー本人ではなく、妻マーガレットだった。</strong></p>' +
+          '<p>魯山人の年譜には、マーガレット・ロックフェラーの訪問を受けたと記されている。米国の実業家デイヴィッドは、1915年ニューヨーク生まれで、1940年にマーガレット（ペギー）・マグラスと結婚した。</p>' +
+          '<p>翌1954年、魯山人はロックフェラーの招待で渡米し、米国の作家たちに影響を与えたと世田谷美術館は紹介する。訪問した妻から招待した夫へ。星岡窯での一度の面会は、海を越える交流の前触れとして記録に残った。</p>'
       }
     }
   ];
