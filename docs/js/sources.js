@@ -15856,5 +15856,25 @@ window.BC_SOURCES = {
    "url": "https://www.wbur.org/npr/130862700/stan-lee-mastermind-of-the-marvel-universe",
    "primary": true
   }
+ ],
+ "late-spring-1949--tokyo-story-1953": [
+  {
+   "title": "Aプログラム",
+   "site": "東京国立近代美術館フィルムセンター",
+   "url": "https://www.nfaj.go.jp/FC/yusyueiga/H19/program-A.html",
+   "primary": true
+  },
+  {
+   "title": "晩春",
+   "site": "松竹",
+   "url": "https://www.shochiku.co.jp/cinema/database/02550/",
+   "primary": true
+  },
+  {
+   "title": "東京物語｜作品一覧｜映画監督 小津安二郎",
+   "site": "松竹",
+   "url": "https://www.cinemaclassics.jp/ozu/movie/2851/",
+   "primary": true
+  }
  ]
 };
