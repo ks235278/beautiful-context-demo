@@ -3798,6 +3798,13 @@
       credit: '作者 Charles-Amédée-Philippe van Loo／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Marquis_de_sade.jpg',
       summary: '18世紀フランスの貴族・作家。『ジュスティーヌ』などの著作で知られる。'
+    },
+    gAbeKobo: {
+      title: '安部公房', type: '人物', year: '1924', creator: '小説家・劇作家・演出家（1924–1993）',
+      slug: 'abe-kobo', order: 550, image: 'img/works/abe-kobo.jpg',
+      credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1967-January-Special-3.jpg',
+      summary: '小説家、劇作家、演出家。『砂の女』『箱男』など、ジャンルを越えて読み継がれる作品を残した。'
     }
   };
 
@@ -22545,6 +22552,34 @@
           '<p><strong>1959年、遠藤周作はサド研究のためフランスへ渡り、サドの居城ラ・コストなどゆかりの地を訪ねた。</strong></p>' +
           '<p>この渡仏は、作品を読むだけでは補えない資料を探し、現地を確かめる旅だった。遠藤は二か月ほど滞在し、サド研究家ジルベール・レリイとピエール・クロソウスキーにも会っている。</p>' +
           '<p>遠藤はその年、『サド伝』を発表していた。フランスでの調査は、遠藤が日本から海を越えてサドの生涯と著作に近づこうとした具体的な足取りとして記録されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-death-stranding-2-on-the-beach--abe-kobo',
+      createdAt: '2026-12-27T07:45:09.995Z',
+      updatedAt: '2026-12-27T07:45:09.995Z',
+      a: W.gDeathStranding2OnTheBeach,
+      b: W.gAbeKobo,
+      context: {
+        routeName: '引用の受け渡し',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「なわ」と「今日」をさぐる執念',
+        score: [4, 3, 4, 4],
+        headline: '縄と棒の比喩から\n未来を問う一節へ',
+        slug: 'death-stranding-2-on-the-beach--abe-kobo',
+        relation: '『DEATH STRANDING 2: ON THE BEACH』 ── 「なわ」と「今日」をさぐる執念 ── 安部公房',
+        leftStation: 'DEATH STRANDING 2',
+        rightStation: '安部公房',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『DEATH STRANDING 2: ON THE BEACH』は、安部公房の短編「なわ」の比喩を引き継ぎ、さらに随筆「『今日』をさぐる執念」から短文を引用している。</strong></p>' +
+          '<p>「なわ」では、縄は善い空間を引き寄せ、棒は悪い空間を遠ざける道具として語られる。前作に続き、本作でもこの対比が、他者とのつながりや排除を考える比喩として用いられている。</p>' +
+          '<p>安部公房の言葉は、つながりの説明だけでなく、未来と現在の隔たりを示す引用としても置かれた。ゲームの公式紹介が掲げる問いは「我々はつながるべきだったのか」。縄と棒の二つの道具から、つながった先にあるものを問う言葉へ、参照は広がっている。</p>'
       }
     }
   ];

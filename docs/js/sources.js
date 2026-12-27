@@ -16186,5 +16186,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E5%91%A8%E4%BD%9C",
    "primary": false
   }
+ ],
+ "death-stranding-2-on-the-beach--abe-kobo": [
+  {
+   "title": "DEATH STRANDING 2: ON THE BEACH",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/DEATH_STRANDING_2:_ON_THE_BEACH",
+   "primary": false
+  },
+  {
+   "title": "安部公房｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/4099/",
+   "primary": true
+  },
+  {
+   "title": "波 浅野忠信、一穂ミチ、頭木弘樹、小島秀夫「安部公房生誕100年記念　安部公房と私」",
+   "site": "新潮社",
+   "url": "https://ebook.shinchosha.co.jp/nami/202403_16/",
+   "primary": true
+  },
+  {
+   "title": "PRODUCT: DEATH STRANDING 2: ON THE BEACH",
+   "site": "KOJIMA PRODUCTIONS",
+   "url": "https://www.kojimaproductions.jp/en/death-stranding-2",
+   "primary": true
+  }
  ]
 };
