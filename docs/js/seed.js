@@ -4015,6 +4015,13 @@
       credit: '吉田茂の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshida_Shigeru_ca._1950.jpg',
       summary: '外交官を経て戦後の首相となり、1946年から54年までの間に5度政権を担った。'
+    },
+    gKomotoDaisaku: {
+      title: '河本大作', type: '人物', year: '1883', creator: '陸軍軍人（1883–1955）',
+      slug: 'komoto-daisaku', order: 581, image: 'img/works/komoto-daisaku.jpg',
+      credit: '河本大作の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Koumoto_Daisaku.JPG',
+      summary: '昭和初期の日本陸軍軍人。関東軍高級参謀として張作霖爆殺事件に関与した。'
     }
   };
 
@@ -23743,6 +23750,34 @@
           '<p><strong>1948年、第2次吉田内閣の発足時、佐藤栄作は議員ではないまま官房長官に抜擢された。</strong></p>' +
           '<p>その年の10月、芦田内閣の総辞職を受けて吉田茂が組閣した。佐藤は鉄道省・運輸省の官僚を経て退官したばかりで、国会に議席を持たずに政権の中枢へ入った。</p>' +
           '<p>吉田は外交官出身で、戦後は首相を5度務めた。国立公文書館の解説も、佐藤が1948年に第2次吉田内閣の官房長官に抜擢されたと記す。二人の接点は、のちの首相とその側近という後年の呼び名より先に、内閣の最初の人事として記録されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-niji-iro-no-trotsky--komoto-daisaku',
+      createdAt: '2026-12-27T23:30:33.440Z',
+      updatedAt: '2026-12-27T23:30:33.440Z',
+      a: W.trotsky,
+      b: W.gKomotoDaisaku,
+      context: {
+        routeName: '張作霖事件',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '張作霖爆殺事件',
+        score: [4, 3, 4, 5],
+        headline: '満州を描く漫画と、\n事件を仕組んだ参謀。',
+        slug: 'niji-iro-no-trotsky--komoto-daisaku',
+        relation: '安彦良和『虹色のトロツキー』 ── 張作霖爆殺事件 ── 河本大作',
+        leftStation: '虹色のトロツキー',
+        rightStation: '河本大作',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>満州国を舞台にした『虹色のトロツキー』と河本大作は、張作霖爆殺事件を介して、昭和初期の満州という同じ歴史の場に結びつく。</strong></p>' +
+          '<p>『虹色のトロツキー』は、昭和初期の満州国を舞台に、日蒙二世の若者が日本軍の政治的陰謀のなかを生きる漫画である。中央公論新社の紹介も、物語の舞台を「日本軍の政治的陰謀うずまく昭和十年代の旧満州」と記す。</p>' +
+          '<p>河本は関東軍高級参謀で、1928年の張作霖爆殺事件を仕組んだ人物として、防衛研究所の論文に記録されている。作品ページで確認できるのは時代と地域の重なりであり、河本が作中に登場するという関係までは確かめられない。</p>'
       }
     }
   ];

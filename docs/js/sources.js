@@ -17006,5 +17006,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Yoshida_Shigeru_ca._1950.jpg",
    "primary": false
   }
+ ],
+ "niji-iro-no-trotsky--komoto-daisaku": [
+  {
+   "title": "虹色のトロツキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E8%89%B2%E3%81%AE%E3%83%88%E3%83%AD%E3%83%84%E3%82%AD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "河本大作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9C%AC%E5%A4%A7%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "張作霖爆殺事件――河本大作関東軍高級参謀の真意",
+   "site": "防衛研究所",
+   "url": "https://www.nids.mod.go.jp/publication/senshi/pdf/200303/11.pdf",
+   "primary": true
+  },
+  {
+   "title": "虹色のトロツキー①",
+   "site": "中央公論新社",
+   "url": "https://www.chuko.co.jp/bunko/2000/03/203624.html",
+   "primary": true
+  }
  ]
 };
