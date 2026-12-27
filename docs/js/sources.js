@@ -16554,5 +16554,31 @@ window.BC_SOURCES = {
    "url": "https://kumamotososeki.jimdofree.com/%E6%BC%B1%E7%9F%B3%E3%82%92%E8%AA%9E%E3%82%8B/",
    "primary": false
   }
+ ],
+ "jean-cocteau--fujita-tsuguharu": [
+  {
+   "title": "ジャン・コクトー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%BB%E3%82%B3%E3%82%AF%E3%83%88%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "夏の特集展示 2024　戦争の時代 日本における藤田嗣治 日常から戦時下へ",
+   "site": "軽井沢安東美術館",
+   "url": "https://www.musee-ando.com/blogs/exhibition/2024-7-25-%E6%88%A6%E4%BA%89%E3%81%AE%E6%99%82%E4%BB%A3-%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%97%A4%E7%94%B0%E5%97%A3%E6%B2%BB-%E6%97%A5%E5%B8%B8%E3%81%8B%E3%82%89%E6%88%A6%E6%99%82%E4%B8%8B",
+   "primary": true
+  },
+  {
+   "title": "『四十雀』（ジャン・コクトー著）",
+   "site": "ポーラ美術館",
+   "url": "https://www.polamuseum.or.jp/collection/021-0003",
+   "primary": true
+  },
+  {
+   "title": "レオナール・フジタ（藤田嗣治）",
+   "site": "ポーラ美術館",
+   "url": "https://www.polamuseum.or.jp/collection/artist/pickup/foujita/",
+   "primary": true
+  }
  ]
 };

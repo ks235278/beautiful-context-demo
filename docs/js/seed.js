@@ -3889,6 +3889,13 @@
       credit: '作者 明治天皇聖徳奉讃会／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Sushun.jpg',
       summary: '記紀系譜上の第32代天皇。『古事記』では長谷部若雀天皇と記され、倉梯の柴垣宮にいたとある。'
+    },
+    gFujitaTsuguharu: {
+      title: '藤田嗣治', type: '人物', year: '1886', creator: '画家・彫刻家（1886–1968）',
+      slug: 'fujita-tsuguharu', order: 563, image: 'img/works/fujita-tsuguharu.jpg',
+      credit: '作者 Georges Chevalier／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:1930_Tsuguharu_Fujita.jpg',
+      summary: '日本生まれの画家・彫刻家。パリで独自の画風を築き、レオナール・フジタとしても知られる。'
     }
   };
 
@@ -23084,6 +23091,34 @@
           '<p><strong>熊本で教師をしていた時代の経験は、『草枕』の構想だけでなく、後年の『三四郎』にも散りばめられたと指摘されている。</strong></p>' +
           '<p>漱石は1896年に第五高等学校へ赴任し、熊本で暮らした。『草枕』は1906年に『新小説』へ発表され、『三四郎』は1908年、東京朝日新聞に連載された。作品が生まれた場所と時期は異なるが、前者は熊本在住時の体験から構想され、後者にも旧制第五高等学校での経験が反映されたという。</p>' +
           '<p>二作を結ぶのは、熊本を舞台にした同じ筋書きではない。教師として過ごした時間が、熊本を離れた後の小説にも残ったという、作者の経験のつながりである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-cocteau--fujita-tsuguharu',
+      createdAt: '2026-12-27T15:01:43.751Z',
+      updatedAt: '2026-12-27T15:01:43.751Z',
+      a: W.gJeanCocteau,
+      b: W.gFujitaTsuguharu,
+      context: {
+        routeName: '旅の再会と共作',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1936年の来日と『海龍』',
+        score: [4, 4, 5, 4],
+        headline: '東京で再会、\n本で共作。',
+        slug: 'jean-cocteau--fujita-tsuguharu',
+        relation: 'ジャン・コクトー ── 1936年の来日と『海龍』 ── 藤田嗣治',
+        leftStation: 'コクトー',
+        rightStation: '藤田嗣治',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1936年、世界一周旅行で来日したジャン・コクトーは、旧友の藤田嗣治と東京で再会した。二人の接点は、のちに日本の旅を描いた本の挿絵として形に残る。</strong></p>' +
+          '<p>コクトーは藤田や詩人の堀口大學と相撲、歌舞伎を見て歩いた。藤田の案内で学生の展覧会にも足を運び、画家・大塚耕二の作品を称賛したと記録されている。</p>' +
+          '<p>その旅の記憶を綴ったコクトーの『海龍』は1955年に刊行された。軽井沢安東美術館によれば、藤田は本書に挿絵を寄せ、コクトーと見た1930年代の日本の風景を描いた。再会の一日が、約二十年後に文章と線の共作へつながったのである。</p>'
       }
     }
   ];
