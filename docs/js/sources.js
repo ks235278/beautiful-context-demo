@@ -15836,5 +15836,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD",
    "primary": false
   }
+ ],
+ "howard-hughes--iron-man": [
+  {
+   "title": "ハワード・ヒューズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "アイアンマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Stan Lee, Mastermind Of The Marvel Universe",
+   "site": "NPR（WBUR掲載）",
+   "url": "https://www.wbur.org/npr/130862700/stan-lee-mastermind-of-the-marvel-universe",
+   "primary": true
+  }
  ]
 };

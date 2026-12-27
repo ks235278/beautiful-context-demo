@@ -3716,6 +3716,13 @@
       credit: '作者 Cp9asngf／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JASDF_Shizuhama_Airbase_Air_Show.JPG',
       summary: '航空自衛隊向けの救難ヘリコプター。長い航続距離を持ち、広い範囲で遭難者の捜索・救助にあたる。'
+    },
+    gIronMan: {
+      title: '『アイアンマン』', type: '漫画', year: '1963', creator: 'スタン・リー、ラリー・リーバー、ドン・ヘック、ジャック・カービー',
+      slug: 'iron-man', order: 538, image: 'img/works/iron-man.jpg',
+      credit: '作者 Chris Favero from USA／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Iron_Man_Mk4_(14041231165).jpg',
+      summary: 'マーベル・コミックのアメリカン・コミックス。トニー・スタークがパワードアーマーをまとい、アイアンマンとして活動する。'
     }
   };
 
@@ -22015,6 +22022,34 @@
           '<p><strong>東日本大震災の津波は、宮城県の航空自衛隊松島基地にあったUH-60J救難ヘリ四機を水没させた。</strong></p>' +
           '<p>救助に出るための機体が、基地では被災する側に回った。2013年の国会答弁では、松島基地でF-2十八機、T-4四機、U-125A二機とともに、UH-60J四機、計二十八機が水没したと報告されている。</p>' +
           '<p>一方、青森県の震災記録には、大湊航空分遣隊のUH-60Jが3月12日に沖合の探査船「ちきゅう」へ向かい、乗船していた小学生や乗組員ら80人を救助した記録もある。同じ機種が被災地で救助に向かい、別の基地では津波に呑まれた。その両面をたどると、災害時の航空救難が機体と基地の両方に支えられていることが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-howard-hughes--iron-man',
+      createdAt: '2026-12-27T00:11:19.186Z',
+      updatedAt: '2026-12-27T00:11:19.186Z',
+      a: W.gHowardHughes,
+      b: W.gIronMan,
+      context: {
+        routeName: 'モデルの面影',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'トニー・スタークの着想',
+        score: [4, 4, 4, 4],
+        headline: '実業家ヒューズが、\n鋼鉄の英雄の原型に。',
+        slug: 'howard-hughes--iron-man',
+        relation: 'ハワード・ヒューズ ── トニー・スタークの着想 ── 『アイアンマン』',
+        leftStation: 'ハワード・ヒューズ',
+        rightStation: 'アイアンマン',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>『アイアンマン』のトニー・スタークには、ハワード・ヒューズの面影がある。創作者スタン・リー自身が、人物像の着想をヒューズに求めたと語っている。</strong></p>' +
+          '<p>1963年に登場したトニー・スタークは、兵器を製造する裕福な実業家であり、発明家でもある。リーは、若い読者が反感を抱きそうな人物を主人公に据える狙いを語り、ヒューズのような人物としてスタークを考えたと説明した。</p>' +
+          '<p>ここでいうモデルは、伝記をそのまま漫画に移したという意味ではない。大きな事業を動かし、発明と冒険に結びつく実業家の像が、装甲服を着る架空の人物へと翻訳されたのである。ヒューズ本人とスタークの違いを残しながら、現実の名声がヒーローの輪郭を形づくった。</p>'
       }
     }
   ];
