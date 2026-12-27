@@ -16068,5 +16068,25 @@ window.BC_SOURCES = {
    "url": "https://www.youtube.com/watch?v=tTrlRXRnzho",
    "primary": true
   }
+ ],
+ "the-wind-rises--tatsuo-hori": [
+  {
+   "title": "「野中くん発　ジブリだより」1月号",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/info/007855/",
+   "primary": true
+  },
+  {
+   "title": "風立ちぬ",
+   "site": "スタジオジブリ",
+   "url": "https://www.ghibli.jp/works/kazetachinu/",
+   "primary": true
+  },
+  {
+   "title": "『風立ちぬ・美しい村』堀辰雄",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/100402/",
+   "primary": true
+  }
  ]
 };
