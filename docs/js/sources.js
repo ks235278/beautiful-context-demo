@@ -15902,5 +15902,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%88%91%E4%BA%8B%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%9C",
    "primary": false
   }
+ ],
+ "shinichiro-nakamura--tatsuo-hori": [
+  {
+   "title": "中村真一郎について",
+   "site": "中村真一郎の会",
+   "url": "https://sites.google.com/suiseisha.net/nakamura/%E4%BC%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E4%B8%AD%E6%9D%91%E7%9C%9F%E4%B8%80%E9%83%8E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+   "primary": false
+  },
+  {
+   "title": "作家 中村真一郎 さん",
+   "site": "軽井沢新聞（軽井沢ウェブ）",
+   "url": "https://www.karuizawa.co.jp/newspaper/special/2018/05/post-41.php",
+   "primary": false
+  },
+  {
+   "title": "堀辰雄文学記念館 開館期間・入館料等のご案内",
+   "site": "軽井沢町公式ホームページ",
+   "url": "https://www.town.karuizawa.lg.jp/page/1357.html",
+   "primary": true
+  }
  ]
 };

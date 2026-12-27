@@ -3730,6 +3730,13 @@
       credit: '作者 Designed by Macario Gómez Quibus . "Copyright 1959 – United ／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Some_Like_It_Hot_(1959_poster).png',
       summary: 'ギャングの殺人を目撃した二人の音楽家が、身を隠すため女性バンドに加わるコメディ映画。'
+    },
+    gTatsuoHori: {
+      title: '堀辰雄', type: '人物', year: '1904', creator: '作家（1904–1953）',
+      slug: 'tatsuo-hori', order: 540, image: 'img/works/tatsuo-hori.jpg',
+      credit: '堀辰雄の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Photo-1935-HoriTatsuo.png',
+      summary: '昭和初期に活躍した日本の作家。軽井沢を舞台とする作品を残した。'
     }
   };
 
@@ -22113,6 +22120,34 @@
           '<p><strong>刑事コロンボの姓は、『お熱いのがお好き』に登場するギャング、スパッツ・コロンボに由来する――脚本家ウィリアム・リンクはそう考えるようになった。</strong></p>' +
           '<p>リンクとリチャード・レビンソンは、コロンボの名前の由来を長く思い出せず、いくつもの答えを口にしていた。リンクは後年、1959年の映画を見直し、ジョージ・ラフト演じるギャングのフルネームが「スパッツ・コロンボ」だと気づいたという。</p>' +
           '<p>この映画を公開初日に見て、脚本も読み返していた二人にとって、その姓は記憶のどこかに残っていたのかもしれない。リンクはそれを刑事の名の出どころだと確信した。ただし、これは共同制作者の一人が後年に語った由来であり、命名時の記録で確定した話ではない。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shinichiro-nakamura--tatsuo-hori',
+      createdAt: '2026-12-27T01:28:19.238Z',
+      updatedAt: '2026-12-27T01:28:19.238Z',
+      a: W.gShinichiroNakamura,
+      b: W.gTatsuoHori,
+      context: {
+        routeName: '師弟の手紙',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '鎌倉での初対面',
+        score: [4, 4, 3, 4],
+        headline: '会う前から届いた手紙\n鎌倉で始まる師弟',
+        slug: 'shinichiro-nakamura--tatsuo-hori',
+        relation: '中村真一郎 ── 鎌倉での初対面 ── 堀辰雄',
+        leftStation: '中村真一郎',
+        rightStation: '堀辰雄',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>中村真一郎と堀辰雄の師弟関係は、堀から届いた一通の手紙をきっかけに始まった。</strong></p>' +
+          '<p>中村は東京帝国大学仏文科に在学中、まだ会ったことのなかった堀から、『マンスフィールドの手紙と日記』を鎌倉の家へ持ってきてほしいという手紙を受け取った。訪ねてみると、堀は中村に会ったことがなかったと気づいたという。</p>' +
+          '<p>この出会いを語った中村の回想では、それをきっかけに師弟関係が生涯続いた。作家同士のつながりは、大学の講義や公的な場ではなく、読書の用事を頼む手紙から始まっている。堀は軽井沢を舞台にした作品を多く残し、後年の中村も軽井沢で長く夏を過ごした。</p>'
       }
     }
   ];
