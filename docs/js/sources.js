@@ -16376,5 +16376,25 @@ window.BC_SOURCES = {
    "url": "https://kfm.sakura.ne.jp/jiko/jiko1990.htm",
    "primary": false
   }
+ ],
+ "bob-dylan--allen-ginsberg": [
+  {
+   "title": "Allen Ginsberg",
+   "site": "PennSound（ペンシルベニア大学）",
+   "url": "https://writing.upenn.edu/epc/library/Poets-on-Stage_1978_Ziegler.pdf#page=27",
+   "primary": true
+  },
+  {
+   "title": "ボブ・ディラン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%96%E3%83%BB%E3%83%87%E3%82%A3%E3%83%A9%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "アレン・ギンズバーグ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%83%B3%E3%83%BB%E3%82%AE%E3%83%B3%E3%82%BA%E3%83%90%E3%83%BC%E3%82%B0",
+   "primary": false
+  }
  ]
 };

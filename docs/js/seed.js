@@ -3847,6 +3847,13 @@
       credit: '作者 Asturio Cantabrio／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JR_Mishima_Station_ac.jpg',
       summary: '静岡県三島市にある鉄道駅。東海道新幹線、東海道本線、伊豆箱根鉄道駿豆線が乗り入れる。'
+    },
+    gAllenGinsberg: {
+      title: 'アレン・ギンズバーグ', type: '人物', year: '1926', creator: '詩人（1926–1997）',
+      slug: 'allen-ginsberg', order: 557, image: 'img/works/allen-ginsberg.jpg',
+      credit: '作者 Hans van Dijk for Anefo／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Allen_Ginsberg_1979_-_cropped.jpg',
+      summary: 'アメリカの詩人、活動家。ビート文学を代表する一人で、詩の朗読や音楽活動も行った。'
     }
   };
 
@@ -22818,6 +22825,34 @@
           '<p><strong>『寄生獣』では、伊豆の架空の地「桜崎」へ向かう経路として、三島駅からバスで行く道が挙げられる。</strong></p>' +
           '<p>主人公の母が旅行先で殺害された後、物語に現れる桜崎は静岡県の伊豆にあるとされる。作品ページの記述によれば、主人公の家からは沼津駅・沼津港経由の高速船が最短で、三島駅からバスで向かう経路が次善だ。</p>' +
           '<p>三島駅は1934年12月1日、丹那トンネル開通に伴い現在地に開業した。1995年12月27日には同駅の東海道新幹線ホームで乗客死亡事故が起きた日として記録されている。架空の行き先を案内する漫画の一文と、現実の駅の歴史が、同じ場所を通して結びつく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-bob-dylan--allen-ginsberg',
+      createdAt: '2026-12-27T11:31:12.117Z',
+      updatedAt: '2026-12-27T11:31:12.117Z',
+      a: W.xDylan,
+      b: W.gAllenGinsberg,
+      context: {
+        routeName: 'ロックと朗読',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ローリング・サンダー・レビュー',
+        score: [4, 4, 5, 5],
+        headline: 'ロックの轟きに\n詩人の声が立つ',
+        slug: 'bob-dylan--allen-ginsberg',
+        relation: 'ボブ・ディラン ── ローリング・サンダー・レビュー ── アレン・ギンズバーグ',
+        leftStation: 'ボブ・ディラン',
+        rightStation: 'アレン・ギンズバーグ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>1976年、ボブ・ディランはローリング・サンダー・レビューの公演中、アレン・ギンズバーグに詩を読むよう促した。</strong></p>' +
+          '<p>ギンズバーグは当初、歌手として参加するつもりだったが、ディランは詩の朗読を勧めたという。フォートコリンズでは休憩中に声をかけられ、彼は「On Neal’s Ashes」をマイクで朗読した。バンドの音が戻る前、詩人の声がロックの熱気の中に差し込んだ。</p>' +
+          '<p>ギンズバーグは後年の対話で、観客の反応は歓声だったと振り返り、ソルトレイクでも別の詩を読んだと語っている。詩集の言葉をステージの大音量へ運んだのは、ディランのツアーと、そこで詩を読ませようとしたひと声だった。</p>'
       }
     }
   ];
