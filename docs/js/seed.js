@@ -3833,6 +3833,13 @@
       credit: '作者 Desmond Herzfelder／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg',
       summary: 'アメリカの女優。『エイリアン』シリーズのエレン・リプリー役などで知られる。'
+    },
+    gTokyoInternationalForum: {
+      title: '東京国際フォーラム', type: '場所', year: '1996', creator: '東京都',
+      slug: 'tokyo-international-forum', order: 555, image: 'img/works/tokyo-international-forum.jpg',
+      credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo-International-Forum_Glass-Building_Outside.jpg',
+      summary: '東京都千代田区丸の内にある公的総合文化施設。ホールや展示場、会議室を備える。'
     }
   };
 
@@ -22748,6 +22755,34 @@
           '<p><strong>1954年の『ゴジラ』と翌1955年の『ゴジラの逆襲』は、どちらも田中友幸が製作した映画である。</strong></p>' +
           '<p>国立映画アーカイブの所蔵フィルム記録では、第一作の監督は本多猪四郎、製作は田中友幸と記される。第二作も製作は田中友幸で、監督は小田基義。役割の記録から、二作をつなぐ共通の人物が見える。</p>' +
           '<p>東宝の公式作品紹介によれば、第一作は1954年11月3日、第二作は1955年4月24日公開である。文化庁の調査報告書は、第二作を第一作の翌年に製作された続編として位置づけ、ゴジラとアンギラスの対戦形式が早くも現れたと整理している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ota-dokan--tokyo-international-forum',
+      createdAt: '2026-12-27T10:42:39.677Z',
+      updatedAt: '2026-12-27T10:42:39.677Z',
+      a: W.gOtaDokan,
+      b: W.gTokyoInternationalForum,
+      context: {
+        routeName: '像の引っ越し',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '朝倉文夫作の道灌像',
+        score: [4, 4, 4, 4],
+        headline: '都庁から移った像が\n道灌ゆかりの地に立つ',
+        slug: 'ota-dokan--tokyo-international-forum',
+        relation: '太田道灌 ── 朝倉文夫作の道灌像 ── 東京国際フォーラム',
+        leftStation: '太田道灌',
+        rightStation: '東京国際フォーラム',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>東京国際フォーラムの道灌像は、旧東京都庁前に置かれ、都庁の新宿移転後に同じ敷地へ建った施設へ移された像である。</strong></p>' +
+          '<p>朝倉文夫が制作した像は、開都五百年を記念して1956年に造られた。旧都庁第一庁舎前に立っていたが、都庁が1991年に新宿へ移ると、その跡地に建設された東京国際フォーラムへ移設された。</p>' +
+          '<p>道灌は1457年ごろ江戸城を築いた人物で、フォーラムの像はその江戸城の方を向いて立つ。2017年には像のそばに道灌と江戸城を紹介する解説パネルと城模型が常設され、施設はイベント会場であると同時に、この土地の来歴を伝える場所にもなった。</p>'
       }
     }
   ];

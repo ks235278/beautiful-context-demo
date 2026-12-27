@@ -16330,5 +16330,31 @@ window.BC_SOURCES = {
    "url": "https://mediag.bunka.go.jp/projects/project/images/tokusatsu-2013.pdf",
    "primary": true
   }
+ ],
+ "ota-dokan--tokyo-international-forum": [
+  {
+   "title": "太田道灌",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E9%81%93%E7%81%8C",
+   "primary": false
+  },
+  {
+   "title": "東京国際フォーラム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "「太田道灌と江戸城」解説パネルを2017年3月28日から常設設置",
+   "site": "東京国際フォーラム（共同通信PRワイヤー掲載）",
+   "url": "https://kyodonewsprwire.jp/release/201703159928",
+   "primary": true
+  },
+  {
+   "title": "太田道灌銅像",
+   "site": "太田道灌顕彰会",
+   "url": "https://doukan.jp/about/list-statue",
+   "primary": false
+  }
  ]
 };
