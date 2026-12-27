@@ -3756,6 +3756,13 @@
       title: 'アルフレッド・アドラー', type: '人物', year: '1870', creator: '精神科医・心理学者（1870–1937）',
       slug: 'alfred-adler', order: 543, image: '',
       summary: 'オーストリアの医師・心理学者。個人心理学を創始し、劣等感や共同体での人間のあり方を論じた。'
+    },
+    gTourDargent: {
+      title: 'トゥール・ダルジャン', type: '場所', year: '1582', creator: 'トゥール・ダルジャン',
+      slug: 'tour-dargent', order: 544, image: 'img/works/tour-dargent.jpg',
+      credit: '作者 FLLL／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rue_Card-Lemoine-Rest_Tour_d%27argent.JPG',
+      summary: 'パリのレストラン。鴨料理で知られ、1890年にフレデリック・デレールが血入りソースを使う鴨料理の手順を定めた。'
     }
   };
 
@@ -22279,6 +22286,34 @@
           '<p><strong>『あまちゃん』の脚本を担当したのは、宮藤官九郎である。</strong></p>' +
           '<p>NHK出版の公式商品紹介は、2013年刊のドラマ・ガイドを「宮藤官九郎脚本」と紹介し、書誌情報でも宮藤を「作」と記す。ドラマの背景をたどると、作者欄に名前があるという手がかりは、脚本という具体的な仕事につながる。</p>' +
           '<p>同ページによれば、物語は東北・北三陸の海で海女を目指す天野アキが、やがて地元アイドルへと成長していく奮闘記だ。宮藤はこのドラマの脚本家として、北三陸を舞台にした連続テレビ小説の言葉と物語を担った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kitaoji-rosanjin--tour-dargent',
+      createdAt: '2026-12-27T04:22:47.705Z',
+      updatedAt: '2026-12-27T04:22:47.705Z',
+      a: W.gKitaojiRosanjin,
+      b: W.gTourDargent,
+      context: {
+        routeName: '鴨と山葵',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '鴨料理と随筆',
+        score: [4, 3, 4, 5],
+        headline: 'パリの鴨に\n山葵醤油を添えて',
+        slug: 'kitaoji-rosanjin--tour-dargent',
+        relation: '北大路魯山人 ── 鴨料理と随筆 ── トゥール・ダルジャン',
+        leftStation: '北大路魯山人',
+        rightStation: 'トゥール・ダルジャン',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>魯山人は1954年のパリ滞在でトゥール・ダルジャンを訪れ、鴨を持参の薄口醤油と粉わさびで食べたと、自身の随筆に記した。</strong></p>' +
+          '<p>随筆「すき焼きと鴨料理――洋食雑感――」では、鴨を丸ごと客前に見せ、厨房で切り分け、ソースをかけて供する店の手順が描かれる。魯山人はその味付けに納得せず、ポケットから播州竜野の薄口醤油と粉わさびを出し、卓上の酢も使って自分のたれを作った。</p>' +
+          '<p>店の公式史によれば、トゥール・ダルジャンでは19世紀半ばにフレデリック・デレールが血入りソースの鴨料理を定めた。いまも鴨を客前で切り分け、骨を銀のプレス機にかけてソースを仕上げるという。魯山人の逸話は、料理の伝統と、食べる側が譲らない味覚が一卓でぶつかった記録として読める。</p>'
       }
     }
   ];

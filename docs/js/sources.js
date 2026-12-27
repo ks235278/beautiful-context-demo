@@ -16002,5 +16002,31 @@ window.BC_SOURCES = {
    "url": "https://www.nhk-ondemand.jp/program/P201300106800000/index.html?capid=nol001068_001",
    "primary": true
   }
+ ],
+ "kitaoji-rosanjin--tour-dargent": [
+  {
+   "title": "すき焼きと鴨料理――洋食雑感――",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/001403/files/54972_49233.html",
+   "primary": true
+  },
+  {
+   "title": "独歩を貫いた美食の鬼才──魯山人とは何者か？",
+   "site": "GQ JAPAN",
+   "url": "https://www.gqjapan.jp/culture/bma/20150826/whos-rosanjin",
+   "primary": false
+  },
+  {
+   "title": "Le Canard Frédéric Delair",
+   "site": "La Tour d'Argent",
+   "url": "https://tourdargent.com/magazine/canard-tourdargent-recette-historique-fredericdelair-restaurant/",
+   "primary": true
+  },
+  {
+   "title": "図書カード：すき焼きと鴨料理――洋食雑感――",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/001403/card54972.html",
+   "primary": true
+  }
  ]
 };
