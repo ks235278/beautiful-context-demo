@@ -17032,5 +17032,25 @@ window.BC_SOURCES = {
    "url": "https://www.chuko.co.jp/bunko/2000/03/203624.html",
    "primary": true
   }
+ ],
+ "akira-ifukube--godzilla-1954": [
+  {
+   "title": "Godzilla",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/27755-godzilla",
+   "primary": false
+  },
+  {
+   "title": "映画「ゴジラ」(1954) ライヴ・シネマ形式全曲集",
+   "site": "キングレコード",
+   "url": "https://www.kingrecords.co.jp/cs/g/gKICC-1276/",
+   "primary": true
+  },
+  {
+   "title": "Copyright Office — Motion Picture Data Sheet",
+   "site": "Library of Congress",
+   "url": "https://blogs.loc.gov/now-see-hear/files/2014/05/Godzilla-copyright-LP6465.pdf",
+   "primary": true
+  }
  ]
 };
