@@ -16782,5 +16782,25 @@ window.BC_SOURCES = {
    "url": "https://www.digital.archives.go.jp/file/1249213",
    "primary": true
   }
+ ],
+ "shooting-an-elephant--brazil": [
+  {
+   "title": "Shooting an Elephant",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/shooting-an-elephant/",
+   "primary": true
+  },
+  {
+   "title": "Brazil: 5 films that may have influenced Terry Gilliam’s dystopian masterpiece",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/lists/brazil-terry-gilliam-influences",
+   "primary": false
+  },
+  {
+   "title": "“Hollywood has been very timid these days”: Terry Gilliam on his 50-year directing career",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/interviews/terry-gilliam-his-50-year-directing-career",
+   "primary": true
+  }
  ]
 };
