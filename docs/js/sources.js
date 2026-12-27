@@ -16652,5 +16652,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83",
    "primary": false
   }
+ ],
+ "hori-shigeru--deng-xiaoping": [
+  {
+   "title": "邓副总理向保利表示，期望三木首相促进缔结和约谈判",
+   "site": "参考消息（共同社電転載）",
+   "url": "https://cn.govopendata.com/cankaoxiaoxi/1975/01/22/4/",
+   "primary": false
+  },
+  {
+   "title": "第87回国会　衆議院　本会議　第15号　昭和54年3月16日",
+   "site": "国会会議録検索システム（国立国会図書館）",
+   "url": "https://kokkai.ndl.go.jp/simple/detail?minId=108705254X01519790316",
+   "primary": true
+  },
+  {
+   "title": "日中交流 第三巻（日中平和友好条約批准・鄧小平副総理訪日）",
+   "site": "全国知事会（国立国会図書館所蔵資料）",
+   "url": "https://www.nga.gr.jp/item/material/files/group/2/t03JC-002.pdf#page=43",
+   "primary": true
+  },
+  {
+   "title": "保利茂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E5%88%A9%E8%8C%82",
+   "primary": false
+  },
+  {
+   "title": "鄧小平",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%84%A7%E5%B0%8F%E5%B9%B3",
+   "primary": false
+  }
  ]
 };

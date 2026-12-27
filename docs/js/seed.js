@@ -3917,6 +3917,13 @@
       credit: '岡倉天心の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png',
       summary: '日本美術の保護と近代化に尽力した思想家・美術運動家。著書『東洋の理想』などで東洋美術の価値を論じた。'
+    },
+    gDengXiaoping: {
+      title: '鄧小平', type: '人物', year: '1904', creator: '中国の政治家（1904–1997）',
+      slug: 'deng-xiaoping', order: 567, image: 'img/works/deng-xiaoping.jpg',
+      credit: '鄧小平の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored(cropped).jpg',
+      summary: '中国共産党の指導者。1970年代後半以降、中国の改革開放を主導した。'
     }
   };
 
@@ -23225,6 +23232,34 @@
           '<p><strong>歌と詩を重ねたタゴールは、1902年にカルカッタで岡倉天心と出会い、互いの文化や思想を尊重し合った。</strong></p>' +
           '<p>タゴールの歌は、言葉と旋律がひとつになった表現として知られる。その声の主が出会った天心は、インドの芸術と歴史を学ぶため1901年から翌年にかけて旅をしていた。二人の交流は、アジアの文化を見つめ直す時代の空気の中で育った。</p>' +
           '<p>天心の死後、タゴールは1917年に五浦を訪れ、墓参した。六角堂で瞑想し、亡き友を偲んで「オーム」と書いたものが残ると美術館は伝える。歌声そのものではないが、詩人の手から美術家ゆかりの地へ渡った、静かな追悼のしるしである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hori-shigeru--deng-xiaoping',
+      createdAt: '2026-12-27T16:46:01.053Z',
+      updatedAt: '2026-12-27T16:46:01.053Z',
+      a: W.gHoriShigeru,
+      b: W.gDengXiaoping,
+      context: {
+        routeName: '日中の往来',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1975年の訪中と会談',
+        score: [3, 4, 4, 4],
+        headline: '首相の書簡を携え\n北京で鄧と向き合う',
+        slug: 'hori-shigeru--deng-xiaoping',
+        relation: '保利茂 ── 1975年の訪中と会談 ── 鄧小平',
+        leftStation: '保利茂',
+        rightStation: '鄧小平',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1975年1月、保利茂は三木武夫首相の親書を携えて訪中し、北京で鄧小平と会談した。</strong></p>' +
+          '<p>当時、保利は自民党の衆議院議員であり、鄧は中国の副総理だった。会談の冒頭、保利は三木から周恩来への親書を鄧に渡し、日中友好関係を促進する首相の意向を伝えたと、当時の報道は記す。</p>' +
+          '<p>保利の中国との接点は、この一度の面会だけではない。1979年3月の国会追悼演説は、三木の親書を携えた訪中に触れ、保利が病のため実現しなかった中国訪問を中国側も望んでいたと述べる。訪問団の一員として海を渡った保利と、北京で迎えた鄧。二人の間には、日中関係をつなぐ具体的な外交の往来があった。</p>'
       }
     }
   ];
