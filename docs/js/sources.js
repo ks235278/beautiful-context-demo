@@ -16140,5 +16140,25 @@ window.BC_SOURCES = {
    "url": "https://www.deutsche-kinemathek.de/en/collections-archives/digital-collection/personal-papers-and-company-archives/marlene-dietrich",
    "primary": true
   }
+ ],
+ "akira-ifukube--akira-takarada": [
+  {
+   "title": "伊福部昭",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E7%A6%8F%E9%83%A8%E6%98%AD",
+   "primary": false
+  },
+  {
+   "title": "宝田明と共に祝う「伊福部昭百年紀コンサートVOL.6」。「ゴジラＶＳモスラ」ほか追加。2018年4月28日に開催！",
+   "site": "株式会社スリーシェルズ／ドリームニュース",
+   "url": "https://www.dreamnews.jp/press/0000166796/",
+   "primary": true
+  },
+  {
+   "title": "宝田明様（誠実なる演出家）",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/contribution_21/",
+   "primary": true
+  }
  ]
 };

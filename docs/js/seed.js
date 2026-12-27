@@ -3784,6 +3784,13 @@
       credit: '作者 Paramount Pictures／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Marlene-Dietrich-1936.jpg',
       summary: 'ドイツ出身の女優・歌手。映画と舞台で活動し、戦後は歌手としても世界的に知られた。'
+    },
+    gAkiraTakarada: {
+      title: '宝田明', type: '人物', year: '1934', creator: '俳優（1934–2022）',
+      slug: 'akira-takarada', order: 548, image: 'img/works/akira-takarada.jpg',
+      credit: '作者 朝日新聞社 (Asahi Shinbun)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Akira_Takarada_1956_Scan10004.jpg',
+      summary: '日本の俳優。1954年に東宝ニューフェイスとしてデビューし、映画『ゴジラ』などに出演した。'
     }
   };
 
@@ -22475,6 +22482,34 @@
           '<p><strong>1947年10月、エディット・ピアフのアメリカ初公演で出会ったマレーネ・ディートリヒは、以後ピアフの親友となった。</strong></p>' +
           '<p>フランス国立図書館は、ディートリヒとジャン・コクトーをピアフの友人として挙げている。二人の接点は名前の並びではなく、舞台の外でも続いた個人的な関係にあった。</p>' +
           '<p>ピアフは1915年生まれ、ディートリヒは1901年12月27日生まれ。ディートリヒはピアフの「ばら色の人生」を自分のレパートリーにも加えたと記される。異なる国の二人を結んだのは、公演での出会いと、歌を共有する友情だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-ifukube--akira-takarada',
+      createdAt: '2026-12-27T06:55:06.527Z',
+      updatedAt: '2026-12-27T06:55:06.527Z',
+      a: W.gAkiraIfukube,
+      b: W.gAkiraTakarada,
+      context: {
+        routeName: '音の教室',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '東宝俳優への音楽講義',
+        score: [3, 4, 4, 4],
+        headline: '怪獣の音を作る人が、\n俳優たちにも教えた。',
+        slug: 'akira-ifukube--akira-takarada',
+        relation: '伊福部昭 ── 東宝俳優への音楽講義 ── 宝田明',
+        leftStation: '伊福部昭',
+        rightStation: '宝田明',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>伊福部昭は1950年代の一時期、東宝の俳優たちに音楽を講義し、宝田明もその教え子の一人だった。</strong></p>' +
+          '<p>映画『ゴジラ』の重い足音や、押し寄せるような主題音楽を生んだ伊福部は、作曲家としてだけでなく、東宝の俳優たちに音楽を教える場にも立っていた。そこで学んだ宝田は、のちに伊福部を慕う気持ちを、映画の打ち上げや書籍で語っている。</p>' +
+          '<p>二人の関係は、映画の画面に音を添える作曲家と、その画面に立つ俳優というだけではない。音をどう聴き、どう演じるかをめぐる教室の時間があった。2018年の「伊福部昭百年紀」では、宝田がゲストとして迎えられ、伊福部の映画音楽がオーケストラで鳴る場に再び並んだ。</p>'
       }
     }
   ];
