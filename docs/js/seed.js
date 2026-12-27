@@ -3840,6 +3840,13 @@
       credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo-International-Forum_Glass-Building_Outside.jpg',
       summary: '東京都千代田区丸の内にある公的総合文化施設。ホールや展示場、会議室を備える。'
+    },
+    gMishimaStation: {
+      title: '三島駅', type: '場所', year: '1934', creator: '東海旅客鉄道・日本貨物鉄道・伊豆箱根鉄道',
+      slug: 'mishima-station', order: 556, image: 'img/works/mishima-station.jpg',
+      credit: '作者 Asturio Cantabrio／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JR_Mishima_Station_ac.jpg',
+      summary: '静岡県三島市にある鉄道駅。東海道新幹線、東海道本線、伊豆箱根鉄道駿豆線が乗り入れる。'
     }
   };
 
@@ -22783,6 +22790,34 @@
           '<p><strong>東京国際フォーラムの道灌像は、旧東京都庁前に置かれ、都庁の新宿移転後に同じ敷地へ建った施設へ移された像である。</strong></p>' +
           '<p>朝倉文夫が制作した像は、開都五百年を記念して1956年に造られた。旧都庁第一庁舎前に立っていたが、都庁が1991年に新宿へ移ると、その跡地に建設された東京国際フォーラムへ移設された。</p>' +
           '<p>道灌は1457年ごろ江戸城を築いた人物で、フォーラムの像はその江戸城の方を向いて立つ。2017年には像のそばに道灌と江戸城を紹介する解説パネルと城模型が常設され、施設はイベント会場であると同時に、この土地の来歴を伝える場所にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-parasyte--mishima-station',
+      createdAt: '2026-12-27T11:06:26.648Z',
+      updatedAt: '2026-12-27T11:06:26.648Z',
+      a: W.kiseiju,
+      b: W.gMishimaStation,
+      context: {
+        routeName: '伊豆への経路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '桜崎への交通案内',
+        score: [3, 3, 3, 4],
+        headline: '物語の伊豆へ、\n三島駅からバスで',
+        slug: 'parasyte--mishima-station',
+        relation: '岩明均『寄生獣』 ── 桜崎への交通案内 ── 三島駅',
+        leftStation: '寄生獣',
+        rightStation: '三島駅',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>『寄生獣』では、伊豆の架空の地「桜崎」へ向かう経路として、三島駅からバスで行く道が挙げられる。</strong></p>' +
+          '<p>主人公の母が旅行先で殺害された後、物語に現れる桜崎は静岡県の伊豆にあるとされる。作品ページの記述によれば、主人公の家からは沼津駅・沼津港経由の高速船が最短で、三島駅からバスで向かう経路が次善だ。</p>' +
+          '<p>三島駅は1934年12月1日、丹那トンネル開通に伴い現在地に開業した。1995年12月27日には同駅の東海道新幹線ホームで乗客死亡事故が起きた日として記録されている。架空の行き先を案内する漫画の一文と、現実の駅の歴史が、同じ場所を通して結びつく。</p>'
       }
     }
   ];

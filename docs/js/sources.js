@@ -16356,5 +16356,25 @@ window.BC_SOURCES = {
    "url": "https://doukan.jp/about/list-statue",
    "primary": false
   }
+ ],
+ "parasyte--mishima-station": [
+  {
+   "title": "寄生獣",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%84%E7%94%9F%E7%8D%A3",
+   "primary": false
+  },
+  {
+   "title": "大正～昭和戦前（1912年～1945年）",
+   "site": "三島市公式ホームページ（郷土資料館）",
+   "url": "https://www.city.mishima.shizuoka.jp/page/2699.html",
+   "primary": true
+  },
+  {
+   "title": "1990年から1999年までの鉄道事故",
+   "site": "抹香鯨の鉄道事故年表",
+   "url": "https://kfm.sakura.ne.jp/jiko/jiko1990.htm",
+   "primary": false
+  }
  ]
 };
