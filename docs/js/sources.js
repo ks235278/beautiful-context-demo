@@ -15922,5 +15922,25 @@ window.BC_SOURCES = {
    "url": "https://www.town.karuizawa.lg.jp/page/1357.html",
    "primary": true
   }
+ ],
+ "michael-caine--vin-diesel": [
+  {
+   "title": "Michael Caine reflects on friendship with Vin Diesel: 'This is my son!'",
+   "site": "AOL（Entertainment Weekly掲載記事の再掲）",
+   "url": "https://www.aol.com/articles/michael-caine-reflects-friendship-vin-110000466.html",
+   "primary": false
+  },
+  {
+   "title": "The Last Witch Hunter (2015)",
+   "site": "American Film Institute Catalog",
+   "url": "https://catalog.afi.com/Film/70548-THE-LAST-WITCH-HUNTER?cxt=filmography",
+   "primary": true
+  },
+  {
+   "title": "マイケル・ケイン／ヴィン・ディーゼル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B1%E3%82%A4%E3%83%B3",
+   "primary": false
+  }
  ]
 };

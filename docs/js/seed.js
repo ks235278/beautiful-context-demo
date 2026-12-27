@@ -3737,6 +3737,13 @@
       credit: '堀辰雄の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Photo-1935-HoriTatsuo.png',
       summary: '昭和初期に活躍した日本の作家。軽井沢を舞台とする作品を残した。'
+    },
+    gVinDiesel: {
+      title: 'ヴィン・ディーゼル', type: '人物', year: '1967', creator: '俳優・映画監督・映画プロデューサー（1967–）',
+      slug: 'vin-diesel', order: 541, image: 'img/works/vin-diesel.jpg',
+      credit: '作者 Gage Skidmore from Peoria, AZ, United States of America／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Vin_Diesel_2013_SDCC_(cropped).jpg',
+      summary: 'アメリカの俳優、映画監督、映画プロデューサー。『ワイルド・スピード』シリーズなどで知られる。'
     }
   };
 
@@ -22148,6 +22155,34 @@
           '<p><strong>中村真一郎と堀辰雄の師弟関係は、堀から届いた一通の手紙をきっかけに始まった。</strong></p>' +
           '<p>中村は東京帝国大学仏文科に在学中、まだ会ったことのなかった堀から、『マンスフィールドの手紙と日記』を鎌倉の家へ持ってきてほしいという手紙を受け取った。訪ねてみると、堀は中村に会ったことがなかったと気づいたという。</p>' +
           '<p>この出会いを語った中村の回想では、それをきっかけに師弟関係が生涯続いた。作家同士のつながりは、大学の講義や公的な場ではなく、読書の用事を頼む手紙から始まっている。堀は軽井沢を舞台にした作品を多く残し、後年の中村も軽井沢で長く夏を過ごした。</p>'
+      }
+    },
+
+    {
+      id: 'seed-michael-caine--vin-diesel',
+      createdAt: '2026-12-27T01:51:42.856Z',
+      updatedAt: '2026-12-27T01:51:42.856Z',
+      a: W.gMichaelCaine,
+      b: W.gVinDiesel,
+      context: {
+        routeName: '長年の友人',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ラスト・ウィッチ・ハンター』',
+        score: [3, 5, 4, 3],
+        headline: '友人である二人が、\n初めて同じ映画へ。',
+        slug: 'michael-caine--vin-diesel',
+        relation: 'マイケル・ケイン ── 『ラスト・ウィッチ・ハンター』 ── ヴィン・ディーゼル',
+        leftStation: 'マイケル・ケイン',
+        rightStation: 'ヴィン・ディーゼル',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>2015年10月23日公開の『ラスト・ウィッチ・ハンター』で、長年の友人だったマイケル・ケインとヴィン・ディーゼルは初めて共演した。</strong></p>' +
+          '<p>二人の出会いは映画の現場ではない。ケインは回想録で、約30年前の夕食会でディーゼルに会い、その場で「息子だ」と紹介したこと、以来親しい友人であることを記している。</p>' +
+          '<p>ディーゼルも2015年の取材で、二人は以前から一緒に映画を作りたいと思っていたと語った。『ワイルド・スピード』への出演をケインが運転への不安からためらうなか、企画が持ち上がったのがこの作品だった。AFIの記録では、ディーゼルはカウルダー役、ケインはドラン役。誕生日や公開日が並ぶ暦の欄から見えてくるのは、公開日を待ってようやく結ばれた旧友の仕事である。</p>'
       }
     }
   ];
