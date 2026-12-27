@@ -16580,5 +16580,25 @@ window.BC_SOURCES = {
    "url": "https://www.polamuseum.or.jp/collection/artist/pickup/foujita/",
    "primary": true
   }
+ ],
+ "sakonjo-hiroshi--the-blues-brothers-1980": [
+  {
+   "title": "ブルース・ブラザース",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "左近允洋",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E8%BF%91%E5%85%81%E6%B4%8B",
+   "primary": false
+  },
+  {
+   "title": "ブルース・ブラザース",
+   "site": "武蔵野美術大学 美術館・図書館 イメージライブラリー所蔵 映像作品データベース",
+   "url": "https://img-lib.musabi.ac.jp/search/index.php/document/detail/5517",
+   "primary": true
+  }
  ]
 };

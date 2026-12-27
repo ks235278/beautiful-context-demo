@@ -3896,6 +3896,13 @@
       credit: '作者 Georges Chevalier／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:1930_Tsuguharu_Fujita.jpg',
       summary: '日本生まれの画家・彫刻家。パリで独自の画風を築き、レオナール・フジタとしても知られる。'
+    },
+    gTheBluesBrothers1980: {
+      title: '『ブルース・ブラザース』', type: '映画', year: '1980', creator: 'ジョン・ランディス',
+      slug: 'the-blues-brothers-1980', order: 564, image: 'img/works/the-blues-brothers-1980.jpg',
+      credit: '作者 Photo was taken by Jacobsteinafm .／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JolietPrisonGate.jpg',
+      summary: 'ジョン・ランディス監督、ダン・エイクロイドとジョン・ベルーシ主演のアメリカ映画。ブルースバンドの再結成を軸にしたミュージカルコメディである。'
     }
   };
 
@@ -23119,6 +23126,34 @@
           '<p><strong>1936年、世界一周旅行で来日したジャン・コクトーは、旧友の藤田嗣治と東京で再会した。二人の接点は、のちに日本の旅を描いた本の挿絵として形に残る。</strong></p>' +
           '<p>コクトーは藤田や詩人の堀口大學と相撲、歌舞伎を見て歩いた。藤田の案内で学生の展覧会にも足を運び、画家・大塚耕二の作品を称賛したと記録されている。</p>' +
           '<p>その旅の記憶を綴ったコクトーの『海龍』は1955年に刊行された。軽井沢安東美術館によれば、藤田は本書に挿絵を寄せ、コクトーと見た1930年代の日本の風景を描いた。再会の一日が、約二十年後に文章と線の共作へつながったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sakonjo-hiroshi--the-blues-brothers-1980',
+      createdAt: '2026-12-27T15:31:53.597Z',
+      updatedAt: '2026-12-27T15:31:53.597Z',
+      a: W.gSakonjoHiroshi,
+      b: W.gTheBluesBrothers1980,
+      context: {
+        routeName: 'テレビ吹替の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1983年フジテレビ旧録版',
+        score: [3, 4, 4, 3],
+        headline: '映画の日本語版を\n二人で吹き替えた。',
+        slug: 'sakonjo-hiroshi--the-blues-brothers-1980',
+        relation: '左近允洋 ── 1983年フジテレビ旧録版 ── 『ブルース・ブラザース』',
+        leftStation: '左近允洋',
+        rightStation: 'ブルース・ブラザース',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>『ブルース・ブラザース』の1983年フジテレビ旧録版では、左近允洋が吹替演出、額田やえ子が翻訳を担当した。</strong></p>' +
+          '<p>初回放送は1983年5月14日、『ゴールデン洋画劇場』。同じ映画でも、吹替版は字幕版とは別に、声の演技と日本語の台詞で組み立てられる。その旧録版を担ったのが、左近允と額田のコンビだった。</p>' +
+          '<p>この映画はジョン・ランディス監督、1980年公開の作品である。武蔵野美術大学の映像作品データベースも、監督をランディス、公開年を1980年、日本語字幕を収録と記録する。映画そのものの字幕翻訳者と、テレビ吹替版の翻訳者は別の仕事であり、ここで二人を結ぶのは後者の制作現場だ。</p>'
       }
     }
   ];
