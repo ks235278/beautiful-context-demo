@@ -3854,6 +3854,13 @@
       credit: '作者 Hans van Dijk for Anefo／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Allen_Ginsberg_1979_-_cropped.jpg',
       summary: 'アメリカの詩人、活動家。ビート文学を代表する一人で、詩の朗読や音楽活動も行った。'
+    },
+    gPeterRabbit: {
+      title: 'ピーターラビット', type: 'キャラクター', year: '1902', creator: 'ビアトリクス・ポター',
+      slug: 'peter-rabbit', order: 558, image: 'img/works/peter-rabbit.jpg',
+      credit: '作者 Artist: Beatrix Potter (1866–1943) Engraver: Edmund Evans (1／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:PeterRabbit4.jpg',
+      summary: 'イギリスの作家ビアトリクス・ポターが生んだ児童書シリーズの主人公。青い上着を着たいたずら好きなうさぎとして知られる。'
     }
   };
 
@@ -22853,6 +22860,34 @@
           '<p><strong>1976年、ボブ・ディランはローリング・サンダー・レビューの公演中、アレン・ギンズバーグに詩を読むよう促した。</strong></p>' +
           '<p>ギンズバーグは当初、歌手として参加するつもりだったが、ディランは詩の朗読を勧めたという。フォートコリンズでは休憩中に声をかけられ、彼は「On Neal’s Ashes」をマイクで朗読した。バンドの音が戻る前、詩人の声がロックの熱気の中に差し込んだ。</p>' +
           '<p>ギンズバーグは後年の対話で、観客の反応は歓声だったと振り返り、ソルトレイクでも別の詩を読んだと語っている。詩集の言葉をステージの大音量へ運んだのは、ディランのツアーと、そこで詩を読ませようとしたひと声だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-momoko-ishii--peter-rabbit',
+      createdAt: '2026-12-27T11:56:03.243Z',
+      updatedAt: '2026-12-27T11:56:03.243Z',
+      a: W.gMomokoIshii,
+      b: W.gPeterRabbit,
+      context: {
+        routeName: '翻訳の海路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '石井桃子訳の絵本',
+        score: [3, 5, 4, 4],
+        headline: '英国のうさぎは、\n石井桃子の日本語へ。',
+        slug: 'momoko-ishii--peter-rabbit',
+        relation: '石井桃子 ── 石井桃子訳の絵本 ── ピーターラビット',
+        leftStation: '石井桃子',
+        rightStation: 'ピーターラビット',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>英国生まれのピーターラビットは、1971年、石井桃子の日本語訳で日本の子どもたちのもとへ届いた。</strong></p>' +
+          '<p>原書『The Tale of Peter Rabbit』は1902年、ロンドンのフレデリック・ウォーン社から刊行された。約七十年後の1971年、福音館書店が石井訳の「ピーターラビットの絵本」シリーズを出し、日本語の読者にその物語を開いた。</p>' +
+          '<p>この仕事は一冊の翻訳にとどまらない。シリーズ第一巻『ピーターラビットのおはなし』をはじめ、石井は複数の巻を訳し、英国の田園に生まれた動物たちの物語を日本語の絵本として定着させた。海を越えたのは、青い上着のうさぎだけではなく、ポターの細やかな語りと絵の世界だった。</p>'
       }
     }
   ];

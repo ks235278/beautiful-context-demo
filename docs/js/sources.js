@@ -16396,5 +16396,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%83%B3%E3%83%BB%E3%82%AE%E3%83%B3%E3%82%BA%E3%83%90%E3%83%BC%E3%82%B0",
    "primary": false
   }
+ ],
+ "momoko-ishii--peter-rabbit": [
+  {
+   "title": "石井桃子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E6%A1%83%E5%AD%90",
+   "primary": false
+  },
+  {
+   "title": "出版120周年 ピーターラビットTM展",
+   "site": "あべのハルカス美術館",
+   "url": "https://www.aham.jp/exhibition/past/peterrabbit/",
+   "primary": true
+  },
+  {
+   "title": "「ピーターラビット」出版120年",
+   "site": "静岡県立中央図書館",
+   "url": "https://www.tosyokan.pref.shizuoka.jp/assets/B04_Peter%20Rabbit.pdf",
+   "primary": true
+  },
+  {
+   "title": "ピーターラビットのおはなし",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BN00823438",
+   "primary": false
+  }
  ]
 };
