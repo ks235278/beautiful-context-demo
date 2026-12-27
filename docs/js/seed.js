@@ -3910,6 +3910,13 @@
       credit: '作者 Monkan-bō Kōshin／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Godaigo_by_Monkan-b%C5%8D_K%C5%8Dshin.jpg',
       summary: '鎌倉末期から南北朝初期の第96代天皇。『源氏物語』を研究し、注釈や講釈にも取り組んだ。'
+    },
+    gOkakuraTenshin: {
+      title: '岡倉天心', type: '人物', year: '1863', creator: '思想家・文人・美術運動家（1863–1913）',
+      slug: 'okakura-tenshin', order: 566, image: 'img/works/okakura-tenshin.jpg',
+      credit: '岡倉天心の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png',
+      summary: '日本美術の保護と近代化に尽力した思想家・美術運動家。著書『東洋の理想』などで東洋美術の価値を論じた。'
     }
   };
 
@@ -23190,6 +23197,34 @@
           '<p>1321年12月28日、後醍醐天皇は後宇多法皇の院政を終わらせ、親政を始めた。国文学研究者の加藤洋介は、後醍醐天皇と『源氏物語』研究を結びつける論考を発表している。</p>' +
           '<p>後醍醐天皇は藤原定家の本文や河内方の注釈書『水原抄』を読み、書き込みを残したとされる。即位後まもなく物語を講釈し、自説を語ったという記録もある。</p>' +
           '<p>『源氏物語』を読むことは、後醍醐にとって宮廷文化に通じる営みでもあった。彼が親政に踏み出した日付と、物語の余白に考えを書き留めた読者の姿が、一人の天皇に重なっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rabindranath-tagore--okakura-tenshin',
+      createdAt: '2026-12-27T16:20:26.940Z',
+      updatedAt: '2026-12-27T16:20:26.940Z',
+      a: W.lTagore,
+      b: W.gOkakuraTenshin,
+      context: {
+        routeName: '東洋の声',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'カルカッタでの出会い',
+        score: [3, 4, 4, 5],
+        headline: '歌の詩人と美術家\n五浦に残った「オーム」',
+        slug: 'rabindranath-tagore--okakura-tenshin',
+        relation: 'ラビンドラナート・タゴール ── カルカッタでの出会い ── 岡倉天心',
+        leftStation: 'タゴール',
+        rightStation: '岡倉天心',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>歌と詩を重ねたタゴールは、1902年にカルカッタで岡倉天心と出会い、互いの文化や思想を尊重し合った。</strong></p>' +
+          '<p>タゴールの歌は、言葉と旋律がひとつになった表現として知られる。その声の主が出会った天心は、インドの芸術と歴史を学ぶため1901年から翌年にかけて旅をしていた。二人の交流は、アジアの文化を見つめ直す時代の空気の中で育った。</p>' +
+          '<p>天心の死後、タゴールは1917年に五浦を訪れ、墓参した。六角堂で瞑想し、亡き友を偲んで「オーム」と書いたものが残ると美術館は伝える。歌声そのものではないが、詩人の手から美術家ゆかりの地へ渡った、静かな追悼のしるしである。</p>'
       }
     }
   ];

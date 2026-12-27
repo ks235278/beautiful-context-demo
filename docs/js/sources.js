@@ -16626,5 +16626,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/12%E6%9C%8828%E6%97%A5",
    "primary": false
   }
+ ],
+ "rabindranath-tagore--okakura-tenshin": [
+  {
+   "title": "沿革　岡倉天心について",
+   "site": "公益財団法人 日本美術院",
+   "url": "https://nihonbijutsuin.or.jp/his_tenshsin.php/his_tenshsin.php",
+   "primary": true
+  },
+  {
+   "title": "タゴールと五浦",
+   "site": "茨城県天心記念五浦美術館",
+   "url": "https://www.tenshin.museum.ibk.ed.jp/viewer/info.html?g=81&id=15",
+   "primary": true
+  },
+  {
+   "title": "ラビンドラナート・タゴール",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%93%E3%83%B3%E3%83%89%E3%83%A9%E3%83%8A%E3%83%BC%E3%83%88%E3%83%BB%E3%82%BF%E3%82%B4%E3%83%BC%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "岡倉天心",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83",
+   "primary": false
+  }
  ]
 };
