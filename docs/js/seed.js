@@ -3812,6 +3812,13 @@
       credit: '作者 Juan de Flandes／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Juan_de_Flandes_001.jpg',
       summary: 'キェルケゴールがアンティ＝クリマクスの筆名で刊行した哲学書。絶望を「死に至る病」と捉え、自己と信仰の関係を論じる。'
+    },
+    gAndrzejWajda: {
+      title: 'アンジェイ・ワイダ', type: '人物', year: '1926', creator: '映画監督（1926–2016）',
+      slug: 'andrzej-wajda', order: 552, image: 'img/works/andrzej-wajda.jpg',
+      credit: 'アンジェイ・ワイダの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Andrzej-Wajda-1963.jpg',
+      summary: 'ポーランドの映画監督。『灰とダイヤモンド』『大理石の男』などを手がけた。'
     }
   };
 
@@ -22615,6 +22622,34 @@
           '<p><strong>ヤスパースは『世界観の心理学』に、キルケゴールの『死に至る病』を多く引用する一章を設けた。</strong></p>' +
           '<p>その章は「キルケゴール報告」と呼ばれ、『不安の概念』とともにキルケゴールの考えをたどる。『死に至る病』で扱われる絶望は、日常語の落胆ではなく、自己が自己との関係を失うあり方として論じられる。</p>' +
           '<p>医学を学び精神医学の方法論にも取り組んだヤスパースは、世界観を心理学的に「理解」する仕事から哲学へ移っていった。彼の本は、キルケゴールの絶望を精神の見取り図に置き直す読解の場でもあった。病名のような題が指すのは身体ではなく、自己をどう生きるかという問いである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-macbeth-shakespeare--andrzej-wajda',
+      createdAt: '2026-12-27T08:34:55.283Z',
+      updatedAt: '2026-12-27T08:34:55.283Z',
+      a: W.gMacbethShakespeare,
+      b: W.gAndrzejWajda,
+      context: {
+        routeName: 'レスコフ経由',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'レスコフの小説',
+        score: [4, 3, 4, 3],
+        headline: 'シェイクスピアから\nシベリアの映画へ',
+        slug: 'macbeth-shakespeare--andrzej-wajda',
+        relation: '『マクベス』 ── レスコフの小説 ── アンジェイ・ワイダ',
+        leftStation: '『マクベス』',
+        rightStation: 'アンジェイ・ワイダ',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>ワイダはレスコフの小説を映画化し、『マクベス』の名を冠したヒロインを19世紀ロシアへ移した。</strong></p>' +
+          '<p>ワイダ監督の1962年作『シベリアのマクベス夫人』は、シェイクスピア劇を直接映画化した作品ではない。原作はニコライ・レスコフの小説『ムツェンスク郡のマクベス夫人』で、ハーバード・フィルム・アーカイブはこの小説自体をシェイクスピアの翻案と位置づけている。</p>' +
+          '<p>ワイダ財団の作品記録によれば、映画はユーゴスラビアで撮影され、脚本はレスコフの物語にもとづく。題名に残った「マクベス」は、王位をめぐるスコットランドの悲劇から、レスコフを経て、ロシアの地方社会を描く映画へと渡ったのである。</p>'
       }
     }
   ];

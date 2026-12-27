@@ -16238,5 +16238,25 @@ window.BC_SOURCES = {
    "url": "https://books.google.com/books/about/Die_Krankheit_zum_Tode.html?id=w0MYAAAAYAAJ",
    "primary": true
   }
+ ],
+ "macbeth-shakespeare--andrzej-wajda": [
+  {
+   "title": "Siberian Lady Macbeth",
+   "site": "Harvard Film Archive",
+   "url": "https://harvardfilmarchive.org/calendar/siberian-lady-macbeth-2024-11/1",
+   "primary": false
+  },
+  {
+   "title": "Powiatowa Lady Makbet",
+   "site": "アンジェイ・ワイダ財団",
+   "url": "https://wajda.pl/film/powiatowa-lady-makbet/",
+   "primary": true
+  },
+  {
+   "title": "マクベス (シェイクスピア)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%99%E3%82%B9_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
+   "primary": false
+  }
  ]
 };
