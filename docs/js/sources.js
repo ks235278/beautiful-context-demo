@@ -16088,5 +16088,31 @@ window.BC_SOURCES = {
    "url": "https://www.shinchosha.co.jp/book/100402/",
    "primary": true
   }
+ ],
+ "wolfsschanze--berghof": [
+  {
+   "title": "Zu dem Attentat im Führerhauptquartier „Wolfsschanze“ am 20. Juli 1944",
+   "site": "Vierteljahrshefte für Zeitgeschichte／ミュンヘン現代史研究所",
+   "url": "https://www.ifz-muenchen.de/heftarchiv/1964_3_4_hoffmann.pdf",
+   "primary": true
+  },
+  {
+   "title": "Historic Location",
+   "site": "Dokumentation Obersalzberg",
+   "url": "https://obersalzberg.de/en/historischer-ort/",
+   "primary": true
+  },
+  {
+   "title": "Die „Wolfsschanze“. Hitlers Machtzentrale in Ostpreußen",
+   "site": "Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr",
+   "url": "https://zms.bundeswehr.de/de/mediathek/dossier-20-juli-helmecke-wolfsschanze-5816812",
+   "primary": true
+  },
+  {
+   "title": "Where did Adolf Hitler live? The homes of the führer and how they were used as Nazi propaganda",
+   "site": "HistoryExtra",
+   "url": "https://www.historyextra.com/period/second-world-war/where-did-adolf-hitler-live-berlin-munich-home-germany-nazi-propaganda/",
+   "primary": false
+  }
  ]
 };

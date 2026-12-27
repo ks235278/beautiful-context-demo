@@ -3770,6 +3770,13 @@
       credit: '作者 Hannah／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Keichu02.jpg',
       summary: '江戸時代の古典学者。『万葉代匠記』などの注釈を通じ、文献に基づく古典研究を進めた。'
+    },
+    gBerghof: {
+      title: 'ベルクホーフ', type: '場所', year: '1936', creator: 'Alois Degano',
+      slug: 'berghof', order: 546, image: 'img/works/berghof.jpg',
+      credit: '作者 Heinrich Hoffmann／CC BY-SA 3.0 de／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1999-0412-502,_Obersalzberg,_Berghof_von_Adolf_Hitler.jpg',
+      summary: 'ドイツ・オーバーザルツベルクにあったアドルフ・ヒトラーの別荘。私邸であると同時に、政権の意思決定の場でもあった。'
     }
   };
 
@@ -22405,6 +22412,34 @@
           '<p><strong>宮崎駿の映画『風立ちぬ』は、堀辰雄の同名小説に敬意を表して作られた。</strong></p>' +
           '<p>スタジオジブリの公式サイトは、映画の原作を宮崎監督の同名漫画と記す。そのうえで、題名から分かるように堀辰雄の小説『風立ちぬ』にも敬意を表した内容だと説明している。映画は2013年7月に公開された。</p>' +
           '<p>堀辰雄の小説は1938年に発表され、作家としての地位を確立した作品の一つだ。新潮社の紹介によれば、サナトリウムで育まれる愛を描き、生と死、そして死を越えて生きることを問う。飛行機設計者を軸にした映画と小説は同じ筋書きではない。題名を受け継ぐことで、映画は堀の文学へ明確な敬意をつないでいる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-wolfsschanze--berghof',
+      createdAt: '2026-12-27T06:06:28.928Z',
+      updatedAt: '2026-12-27T06:06:28.928Z',
+      a: W.gWolfsschanze,
+      b: W.gBerghof,
+      context: {
+        routeName: '本部の移転',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1944年の総統大本営移転',
+        score: [4, 3, 4, 5],
+        headline: '工事で山荘へ移り、\n戦況で森へ戻った。',
+        slug: 'wolfsschanze--berghof',
+        relation: 'ヴォルフスシャンツェ ── 1944年の総統大本営移転 ── ベルクホーフ',
+        leftStation: 'ヴォルフスシャンツェ',
+        rightStation: 'ベルクホーフ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1944年、ヴォルフスシャンツェの工事を理由に総統大本営はベルクホーフへ移り、東部戦線の情勢悪化を受けて再び戻った。</strong></p>' +
+          '<p>ミュンヘン現代史研究所の論文によれば、1944年2月、ヴォルフスシャンツェで建設・補強工事が始まるため、大本営はベルヒテスガーデン近郊のベルクホーフへ移転した。そこで軍事情勢の会議が開かれた。</p>' +
+          '<p>同論文は、東部戦線の危機が深まると、工事の完了を待たず7月14日にヴォルフスシャンツェへ戻ったと記す。ベルクホーフは単なる避暑地ではなく、戦争指導の拠点にもなった。二つの場所を結ぶのは、滞在先の違いではなく、大本営そのものの移動である。</p>'
       }
     }
   ];
