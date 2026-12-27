@@ -3952,6 +3952,13 @@
       credit: '平田篤胤の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Atsutane_Hirata.jpg',
       summary: '江戸時代後期の国学者、神道家、思想家、医者。『古史成文』『古史徴』などを著した。'
+    },
+    gKonToukou: {
+      title: '今東光', type: '人物', year: '1898', creator: '小説家・僧侶・政治家（1898–1977）',
+      slug: 'kon-toukou', order: 572, image: 'img/works/kon-toukou.jpg',
+      credit: '今東光の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kon_Toukou.jpg',
+      summary: '明治から昭和にかけて活動した小説家、僧侶、政治家。『お吟さま』で直木賞を受賞した。'
     }
   };
 
@@ -23428,6 +23435,34 @@
           '<p><strong>1936年のエッセイと1985年の映画は、ジョージ・オーウェルを介して、権力に押される個人を描く作品としてつながる。</strong></p>' +
           '<p>『象を撃つ』は、英領ビルマの警察官だった語り手が、群衆の期待に押されて象を撃つ出来事を軸に、帝国支配が支配する側の自由も損なうと論じる。オーウェル財団の掲載本文では、舞台は下ビルマのモールメインとされ、作品は1936年秋に発表された。</p>' +
           '<p>一方、ギリアムは『未来世紀ブラジル』をオーウェルの『1984年』とフェリーニの『8 1/2』にちなみ「1984½」と呼ぶ案を持っていた。BFIのインタビューで、ギリアムは『1984年』を読んでいなかったと述べており、映画は小説の翻案ではない。植民地で権力を演じる語り手と、全体主義的な官僚制に囲まれた映画の主人公は、別々の時代に描かれた「体制の中の個人」として並ぶ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blossom-2026--kon-toukou',
+      createdAt: '2026-12-27T19:43:42.599Z',
+      updatedAt: '2026-12-27T19:43:42.599Z',
+      a: W.gBlossom2026,
+      b: W.gKonToukou,
+      context: {
+        routeName: 'モデルの交差',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '左良太のモデル',
+        score: [3, 3, 4, 4],
+        headline: '朝ドラの青年に、\n明治の文士が重なる。',
+        slug: 'blossom-2026--kon-toukou',
+        relation: '『ブラッサム』 ── 左良太のモデル ── 今東光',
+        leftStation: 'ブラッサム',
+        rightStation: '今東光',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『ブラッサム』の左良太は、作家・今東光をモデルにした人物だと報じられている。</strong></p>' +
+          '<p>左は大阪出身の作家志望で、珠と「悠樂軒」で出会う青年である。Japaaanの記事は、宇野千代と交流した文学青年としての今東光を紹介し、ドラマの左良太のモデルだと記す。</p>' +
+          '<p>ただし、ドラマは宇野千代をモデルにしつつ、生涯を大胆に再構成したオリジナルの物語だ。NHKの発表資料は左良太と今東光の対応を明記していないため、この接点は報道に基づくものとして読むのがよい。1898年生まれの今東光は、小説家として活動したのち僧侶・政治家にもなった。</p>'
       }
     }
   ];

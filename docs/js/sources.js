@@ -16802,5 +16802,31 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/interviews/terry-gilliam-his-50-year-directing-career",
    "primary": true
   }
+ ],
+ "blossom-2026--kon-toukou": [
+  {
+   "title": "ブラッサム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "『ブラッサム』ある悲劇から出家、栄光の直木賞を受賞！宇野千代の恋人だった左良太のモデル・今東光の生涯",
+   "site": "Japaaan",
+   "url": "https://mag.japaaan.com/archives/291931",
+   "primary": false
+  },
+  {
+   "title": "2026年度後期 朝ドラ主演は、石橋静河！ タイトルは「ブラッサム」 作家・宇野千代をモデルにパワフルでチャーミングな女性の物語を描く",
+   "site": "ステラnet",
+   "url": "https://www.steranet.jp/articles/-/4502",
+   "primary": true
+  },
+  {
+   "title": "直木賞作家・今 東光（こん とうこう）さんと八尾",
+   "site": "八尾市公式ホームページ",
+   "url": "https://www.city.yao.osaka.jp/bunka_sports_event/bunka_geijutsu_reikishi/1011330/1012657/1012663.html",
+   "primary": true
+  }
  ]
 };
