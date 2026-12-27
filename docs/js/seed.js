@@ -3973,6 +3973,13 @@
       credit: 'サム・ペキンパーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sam_Peckinpah.JPG',
       summary: 'アメリカの映画監督。『ワイルドバンチ』『ゲッタウェイ』などを監督した。'
+    },
+    gMatsuiSumako: {
+      title: '松井須磨子', type: '人物', year: '1886', creator: '新劇女優・歌手（1886–1919）',
+      slug: 'matsui-sumako', order: 575, image: 'img/works/matsui-sumako.jpg',
+      credit: '松井須磨子の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%BA%95%E9%A0%88%E7%A3%A8%E5%AD%90_%E3%83%A2%E3%83%B3%E3%83%8A%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%8A.tiff',
+      summary: '明治から大正にかけて活躍した新劇女優。舞台『復活』の劇中歌「カチューシャの唄」でも知られる。'
     }
   };
 
@@ -23533,6 +23540,34 @@
           '<p><strong>1984年12月28日に没したサム・ペキンパーを、太田光は『ゲッタウェイ』への言葉からたどっている。</strong></p>' +
           '<p>太田が絶賛するのは、ペキンパーが監督し、スティーヴ・マックィーンが主演した1972年の映画だ。「すげえ、ホコリくさくてさ」という評には、筋立てや技巧の説明より、映画の乾いた手触りへの愛着が残る。</p>' +
           '<p>太田の著書『爆笑問題の死のサイズ』には、マックィーンとペキンパーを扱う章「死からの『ゲッタウェイ』ならず」がある。命日の日付と、死をめぐる本の中に置かれたこの映画評が重なると、太田の映画好きは単なる作品選びを越え、俳優と監督の生の終わりまで見つめる読み方として見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsubouchi-shoyo--matsui-sumako',
+      createdAt: '2026-12-27T20:59:39.349Z',
+      updatedAt: '2026-12-27T20:59:39.349Z',
+      a: W.gTsubouchiShoyo,
+      b: W.gMatsuiSumako,
+      context: {
+        routeName: '文芸協会の舞台',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '文芸協会演劇研究所',
+        score: [3, 4, 4, 5],
+        headline: '師の稽古場から、\n歌う女優が立った。',
+        slug: 'tsubouchi-shoyo--matsui-sumako',
+        relation: '坪内逍遥 ── 文芸協会演劇研究所 ── 松井須磨子',
+        leftStation: '坪内逍遥',
+        rightStation: '松井須磨子',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>坪内逍遥が開いた文芸協会演劇研究所で、松井須磨子は学び、やがて舞台の声を歌にまで広げた。二人を結ぶのは、新劇の稽古場である。</strong></p>' +
+          '<p>1909年、逍遥は自邸に研究所を開き、俳優の養成を始めた。須磨子はその一期生となり、逍遥らの指導を受ける。文芸協会の第1回公演『ハムレット』ではオフィーリアを演じた。</p>' +
+          '<p>翌年の第2回公演では、須磨子がノラを演じた『人形の家』と、逍遥作の舞踊劇『寒山拾得』などが同じ舞台に並ぶ。後に須磨子は芸術座で『復活』のカチューシャを演じ、劇中歌「カチューシャの唄」を全国へ響かせた。逍遥の稽古場から、台詞と歌を携えた新劇の女優が育っていったのである。</p>'
       }
     }
   ];

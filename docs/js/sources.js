@@ -16868,5 +16868,25 @@ window.BC_SOURCES = {
    "url": "https://cinema.ne.jp/article/detail/35006",
    "primary": false
   }
+ ],
+ "tsubouchi-shoyo--matsui-sumako": [
+  {
+   "title": "新劇～文芸協会と自由劇場",
+   "site": "ジャパンサーチ（国立国会図書館）",
+   "url": "https://jpsearch.go.jp/gallery/ndl-Ez0oGGlNmp9",
+   "primary": true
+  },
+  {
+   "title": "松井須磨子｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/332/index.html",
+   "primary": true
+  },
+  {
+   "title": "松井須磨子辞典",
+   "site": "松井須磨子協会",
+   "url": "https://www.sumakomatsui.or.jp/dictionary/index.html",
+   "primary": false
+  }
  ]
 };
