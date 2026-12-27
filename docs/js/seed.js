@@ -3777,6 +3777,13 @@
       credit: '作者 Heinrich Hoffmann／CC BY-SA 3.0 de／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1999-0412-502,_Obersalzberg,_Berghof_von_Adolf_Hitler.jpg',
       summary: 'ドイツ・オーバーザルツベルクにあったアドルフ・ヒトラーの別荘。私邸であると同時に、政権の意思決定の場でもあった。'
+    },
+    gMarleneDietrich: {
+      title: 'マレーネ・ディートリヒ', type: '人物', year: '1901', creator: '女優・歌手（1901–1992）',
+      slug: 'marlene-dietrich', order: 547, image: 'img/works/marlene-dietrich.jpg',
+      credit: '作者 Paramount Pictures／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Marlene-Dietrich-1936.jpg',
+      summary: 'ドイツ出身の女優・歌手。映画と舞台で活動し、戦後は歌手としても世界的に知られた。'
     }
   };
 
@@ -22440,6 +22447,34 @@
           '<p><strong>1944年、ヴォルフスシャンツェの工事を理由に総統大本営はベルクホーフへ移り、東部戦線の情勢悪化を受けて再び戻った。</strong></p>' +
           '<p>ミュンヘン現代史研究所の論文によれば、1944年2月、ヴォルフスシャンツェで建設・補強工事が始まるため、大本営はベルヒテスガーデン近郊のベルクホーフへ移転した。そこで軍事情勢の会議が開かれた。</p>' +
           '<p>同論文は、東部戦線の危機が深まると、工事の完了を待たず7月14日にヴォルフスシャンツェへ戻ったと記す。ベルクホーフは単なる避暑地ではなく、戦争指導の拠点にもなった。二つの場所を結ぶのは、滞在先の違いではなく、大本営そのものの移動である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edith-piaf--marlene-dietrich',
+      createdAt: '2026-12-27T06:29:24.375Z',
+      updatedAt: '2026-12-27T06:29:24.375Z',
+      a: W.gEdithPiaf,
+      b: W.gMarleneDietrich,
+      context: {
+        routeName: '10月の出会い',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1947年10月の米国公演',
+        score: [3, 4, 4, 4],
+        headline: '米国公演が結んだ\n二人の歌声',
+        slug: 'edith-piaf--marlene-dietrich',
+        relation: 'エディット・ピアフ ── 1947年10月の米国公演 ── マレーネ・ディートリヒ',
+        leftStation: 'ピアフ',
+        rightStation: 'ディートリヒ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>1947年10月、エディット・ピアフのアメリカ初公演で出会ったマレーネ・ディートリヒは、以後ピアフの親友となった。</strong></p>' +
+          '<p>フランス国立図書館は、ディートリヒとジャン・コクトーをピアフの友人として挙げている。二人の接点は名前の並びではなく、舞台の外でも続いた個人的な関係にあった。</p>' +
+          '<p>ピアフは1915年生まれ、ディートリヒは1901年12月27日生まれ。ディートリヒはピアフの「ばら色の人生」を自分のレパートリーにも加えたと記される。異なる国の二人を結んだのは、公演での出会いと、歌を共有する友情だった。</p>'
       }
     }
   ];

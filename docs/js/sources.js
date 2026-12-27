@@ -16114,5 +16114,31 @@ window.BC_SOURCES = {
    "url": "https://www.historyextra.com/period/second-world-war/where-did-adolf-hitler-live-berlin-munich-home-germany-nazi-propaganda/",
    "primary": false
   }
+ ],
+ "edith-piaf--marlene-dietrich": [
+  {
+   "title": "エディット・ピアフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%83%83%E3%83%88%E3%83%BB%E3%83%94%E3%82%A2%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "マレーネ・ディートリヒ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%BC%E3%83%8D%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BC%E3%83%88%E3%83%AA%E3%83%92",
+   "primary": false
+  },
+  {
+   "title": "EXPOSITIONS PIAF",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://multimedia-ext.bnf.fr/Chroniques/chroniques_73.pdf",
+   "primary": true
+  },
+  {
+   "title": "Marlene Dietrich",
+   "site": "Deutsche Kinemathek",
+   "url": "https://www.deutsche-kinemathek.de/en/collections-archives/digital-collection/personal-papers-and-company-archives/marlene-dietrich",
+   "primary": true
+  }
  ]
 };
