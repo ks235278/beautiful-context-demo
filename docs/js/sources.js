@@ -15988,5 +15988,19 @@ window.BC_SOURCES = {
    "url": "https://geschichte.univie.ac.at/de/personen/alfred-adler",
    "primary": true
   }
+ ],
+ "amachan--kudo-kankuro": [
+  {
+   "title": "ＮＨＫドラマ・ガイド 連続テレビ小説 あまちゃん　Ｐａｒｔ１",
+   "site": "NHK出版",
+   "url": "https://www.nhk-book.co.jp/detail/000069235632013.html?trxID=C5010101&webCode=69235632013",
+   "primary": true
+  },
+  {
+   "title": "あまちゃん - 動画配信",
+   "site": "NHKオンデマンド",
+   "url": "https://www.nhk-ondemand.jp/program/P201300106800000/index.html?capid=nol001068_001",
+   "primary": true
+  }
  ]
 };
