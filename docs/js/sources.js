@@ -16422,5 +16422,25 @@ window.BC_SOURCES = {
    "url": "https://ci.nii.ac.jp/ncid/BN00823438",
    "primary": false
   }
+ ],
+ "genmei-tenno--fujiwara-fusasaki": [
+  {
+   "title": "元明天皇《續日本紀》卷第五",
+   "site": "早稲田大学図書館 古典籍総合データベース（Wikimedia Commons掲載画像）",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WUL-wa06_06295_%E6%AD%B4%E4%BB%A3%E9%81%BA%E8%A9%94_1.pdf#page=17",
+   "primary": true
+  },
+  {
+   "title": "人物詳細 藤原朝臣房前",
+   "site": "奈良県立万葉文化館・万葉百科",
+   "url": "https://manyo-hyakka.pref.nara.jp/db/dicDetail?cls=d_utabito&dataId=596",
+   "primary": true
+  },
+  {
+   "title": "藤原房前",
+   "site": "コトバンク（小学館デジタル大辞泉）",
+   "url": "https://kotobank.jp/word/%E8%97%A4%E5%8E%9F%E6%88%BF%E5%89%8D-124687",
+   "primary": false
+  }
  ]
 };

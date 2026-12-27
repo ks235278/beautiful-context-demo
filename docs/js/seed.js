@@ -3861,6 +3861,13 @@
       credit: '作者 Artist: Beatrix Potter (1866–1943) Engraver: Edmund Evans (1／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:PeterRabbit4.jpg',
       summary: 'イギリスの作家ビアトリクス・ポターが生んだ児童書シリーズの主人公。青い上着を着たいたずら好きなうさぎとして知られる。'
+    },
+    gFujiwaraFusasaki: {
+      title: '藤原房前', type: '人物', year: '681', creator: '貴族・政治家（681–737）',
+      slug: 'fujiwara-fusasaki', order: 559, image: 'img/works/fujiwara-fusasaki.jpg',
+      credit: '作者 Kikuchi Yōsai／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Fujiwara_no_Fusasaki.png',
+      summary: '奈良時代の貴族・政治家。藤原北家の祖で、元明太上天皇の遺詔を受けて内臣となった。'
     }
   };
 
@@ -22888,6 +22895,34 @@
           '<p><strong>英国生まれのピーターラビットは、1971年、石井桃子の日本語訳で日本の子どもたちのもとへ届いた。</strong></p>' +
           '<p>原書『The Tale of Peter Rabbit』は1902年、ロンドンのフレデリック・ウォーン社から刊行された。約七十年後の1971年、福音館書店が石井訳の「ピーターラビットの絵本」シリーズを出し、日本語の読者にその物語を開いた。</p>' +
           '<p>この仕事は一冊の翻訳にとどまらない。シリーズ第一巻『ピーターラビットのおはなし』をはじめ、石井は複数の巻を訳し、英国の田園に生まれた動物たちの物語を日本語の絵本として定着させた。海を越えたのは、青い上着のうさぎだけではなく、ポターの細やかな語りと絵の世界だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-genmei-tenno--fujiwara-fusasaki',
+      createdAt: '2026-12-27T12:21:33.975Z',
+      updatedAt: '2026-12-27T12:21:33.975Z',
+      a: W.gGenmeiTenno,
+      b: W.gFujiwaraFusasaki,
+      context: {
+        routeName: '遺詔の受け手',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '養老5年の遺詔',
+        score: [3, 3, 4, 3],
+        headline: '最期に託された\n政務の行方',
+        slug: 'genmei-tenno--fujiwara-fusasaki',
+        relation: '元明天皇 ── 養老5年の遺詔 ── 藤原房前',
+        leftStation: '元明天皇',
+        rightStation: '藤原房前',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>721年、元明太上天皇は長屋王と藤原房前を召し、死後の政務を託す遺詔を伝え、房前を内臣に任じた。</strong></p>' +
+          '<p>『続日本紀』巻第五には、遺詔の受け手として右大臣長屋王と参議房前の名が記される。天皇の死後も元正天皇は平常どおり政務を執り、百官も職務を守るよう命じた。そのうえで房前には、内外の事を取り計らい、勅に従って実施して国家を支える役目が託された。</p>' +
+          '<p>房前は藤原不比等の子で、奈良県立万葉文化館の人物解説によれば、717年に参議となり、721年10月に内臣となった。藤原氏の中心を担う立場へ進む前に、元明の遺詔によって次の天皇を支える役目を負ったのである。二人のつながりは、血縁や作品の継承ではなく、政権の引き継ぎに明記された任命だった。</p>'
       }
     }
   ];
