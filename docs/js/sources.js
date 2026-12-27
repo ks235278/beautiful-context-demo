@@ -16934,5 +16934,25 @@ window.BC_SOURCES = {
    "url": "https://www.tbs.co.jp/hanzawa_naoki/report/",
    "primary": true
   }
+ ],
+ "shokasonjuku--takasugi-shinsaku": [
+  {
+   "title": "松下村塾",
+   "site": "山口県の文化財",
+   "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=10001&pid=bl",
+   "primary": true
+  },
+  {
+   "title": "高杉晋作｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/121/",
+   "primary": true
+  },
+  {
+   "title": "高杉晋作と奇兵隊",
+   "site": "吉川弘文館",
+   "url": "https://www.yoshikawa-k.co.jp/book/b33951.html",
+   "primary": true
+  }
  ]
 };

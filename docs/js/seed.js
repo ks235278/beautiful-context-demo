@@ -3994,6 +3994,13 @@
       credit: '作者 総務省／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Masato_Sakai_International_Drama_Festival_in_Tokyo_2014_2.png',
       summary: '宮崎県出身の俳優。テレビドラマ『半沢直樹』で主人公の半沢直樹を演じた。'
+    },
+    gTakasugiShinsaku: {
+      title: '高杉晋作', type: '人物', year: '1839', creator: '長州藩士（1839–1867）',
+      slug: 'takasugi-shinsaku', order: 578, image: 'img/works/takasugi-shinsaku.jpg',
+      credit: '高杉晋作の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Takasugi_Sinsaku.jpg',
+      summary: '長州藩士で、松下村塾に学んだ幕末の志士。奇兵隊を結成し、倒幕派の中心となった。'
     }
   };
 
@@ -23638,6 +23645,34 @@
           '<p><strong>トゥール・ダルジャン東京は、2020年放送の『半沢直樹』第2期第9話で、堺雅人演じる半沢直樹が「3人まとめて1000倍返しだ」と告げる場面の撮影場所となった。</strong></p>' +
           '<p>ホテルニューオータニにあるこの店は、パリの本店を持つフランス料理店である。ドラマでは、格式ある食事の場が、銀行と政治をめぐる緊張が表に出る舞台へと変わった。</p>' +
           '<p>残ったのは店の名と空間であり、そこで動く人物や物語はドラマのために組み立てられたものだ。第9話の見せ場を支えたロケ地として、トゥール・ダルジャン東京は料理店の歴史とは別の映像の記憶もまとっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shokasonjuku--takasugi-shinsaku',
+      createdAt: '2026-12-27T22:15:18.963Z',
+      updatedAt: '2026-12-27T22:15:18.963Z',
+      a: W.gShokasonjuku,
+      b: W.gTakasugiShinsaku,
+      context: {
+        routeName: '塾から戦場へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '松下村塾で学ぶ',
+        score: [2, 4, 4, 4],
+        headline: '八畳の塾から、\n藩を動かす人へ。',
+        slug: 'shokasonjuku--takasugi-shinsaku',
+        relation: '松下村塾 ── 松下村塾で学ぶ ── 高杉晋作',
+        leftStation: '松下村塾',
+        rightStation: '高杉晋作',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>松下村塾で学んだ高杉晋作は、のちに奇兵隊を結成し、藩論を倒幕へ転じさせた人物である。</strong></p>' +
+          '<p>松下村塾は、吉田松陰が近隣の子弟を教えた私塾だ。建物は八畳と十畳半の二間で、山口県は高杉を、幕末に活躍した塾出身者の一人として記録している。</p>' +
+          '<p>高杉は藩校にも学び、松下村塾では久坂玄瑞と「双璧」と称された。学び舎で得たものをそのまま軍事の教科書にした、と単純には言えない。それでも、塾生の一人が後に身分を問わない奇兵隊を組織し、幕府軍との戦いを指揮した道筋をたどると、小さな塾が人材を送り出した事実が見える。</p>'
       }
     }
   ];
