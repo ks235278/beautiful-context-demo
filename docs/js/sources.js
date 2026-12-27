@@ -16848,5 +16848,25 @@ window.BC_SOURCES = {
    "url": "https://bunshun.jp/articles/-/22901?page=2",
    "primary": false
   }
+ ],
+ "ota-hikari--sam-peckinpah": [
+  {
+   "title": "太田光",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%85%89",
+   "primary": false
+  },
+  {
+   "title": "サム・ペキンパー",
+   "site": "武蔵野美術大学 美術館・図書館 イメージライブラリー",
+   "url": "https://img-lib.musabi.ac.jp/search/index.php/person/detail/3479",
+   "primary": true
+  },
+  {
+   "title": "ヴァイオレンス映画の巨匠サム・ペキンパー監督 その真実の姿が明るみに！",
+   "site": "CINEMAS＋",
+   "url": "https://cinema.ne.jp/article/detail/35006",
+   "primary": false
+  }
  ]
 };

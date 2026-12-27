@@ -3966,6 +3966,13 @@
       credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JRE_Harajuku-STA_East-side.jpg',
       summary: '東京都渋谷区にある山手線の駅。明治神宮への参拝客増加を受け、1924年に駅舎が改築された。'
+    },
+    gSamPeckinpah: {
+      title: 'サム・ペキンパー', type: '人物', year: '1925', creator: '映画監督（1925–1984）',
+      slug: 'sam-peckinpah', order: 574, image: 'img/works/sam-peckinpah.jpg',
+      credit: 'サム・ペキンパーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sam_Peckinpah.JPG',
+      summary: 'アメリカの映画監督。『ワイルドバンチ』『ゲッタウェイ』などを監督した。'
     }
   };
 
@@ -23498,6 +23505,34 @@
           '<p><strong>大正天皇は1926年、原宿駅の宮廷ホームから葉山御用邸へ向かい、その地で崩御した。</strong></p>' +
           '<p>原宿駅の北側にある宮廷ホームは、御用邸で静養する大正天皇らが宮城から地方へ鉄道で移動するため、1925年に設けられた。一般の乗降場から離れた小さなホームが、皇室の移動を支える場所になった。</p>' +
           '<p>翌年の夏、大正天皇はそこから葉山へ出発した。原宿駅の駅舎自体は参拝客の増加を受けて1924年に改築されたものだが、その北側には翌年、天皇の療養への出発点となるホームが加わった。現在の駅のにぎわいからは見えにくい、二つの異なる役割が隣り合っていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ota-hikari--sam-peckinpah',
+      createdAt: '2026-12-27T20:35:23.651Z',
+      updatedAt: '2026-12-27T20:35:23.651Z',
+      a: W.gOtaHikari,
+      b: W.gSamPeckinpah,
+      context: {
+        routeName: '命日と映画評',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『ゲッタウェイ』',
+        score: [4, 3, 4, 4],
+        headline: '命日にたどる、\n太田光の映画評',
+        slug: 'ota-hikari--sam-peckinpah',
+        relation: '太田光 ── 『ゲッタウェイ』 ── サム・ペキンパー',
+        leftStation: '太田光',
+        rightStation: 'ペキンパー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>1984年12月28日に没したサム・ペキンパーを、太田光は『ゲッタウェイ』への言葉からたどっている。</strong></p>' +
+          '<p>太田が絶賛するのは、ペキンパーが監督し、スティーヴ・マックィーンが主演した1972年の映画だ。「すげえ、ホコリくさくてさ」という評には、筋立てや技巧の説明より、映画の乾いた手触りへの愛着が残る。</p>' +
+          '<p>太田の著書『爆笑問題の死のサイズ』には、マックィーンとペキンパーを扱う章「死からの『ゲッタウェイ』ならず」がある。命日の日付と、死をめぐる本の中に置かれたこの映画評が重なると、太田の映画好きは単なる作品選びを越え、俳優と監督の生の終わりまで見つめる読み方として見えてくる。</p>'
       }
     }
   ];
