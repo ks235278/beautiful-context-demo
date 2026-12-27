@@ -16534,5 +16534,25 @@ window.BC_SOURCES = {
    "url": "https://kotenlibrary.jp/nihonshoki/223/",
    "primary": false
   }
+ ],
+ "kusamakura--sanshiro": [
+  {
+   "title": "夏目漱石年譜",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/nenpu.html",
+   "primary": true
+  },
+  {
+   "title": "漱石の主要作品",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-top.html",
+   "primary": true
+  },
+  {
+   "title": "漱石を語る",
+   "site": "NPO法人くまもと漱石文化振興会",
+   "url": "https://kumamotososeki.jimdofree.com/%E6%BC%B1%E7%9F%B3%E3%82%92%E8%AA%9E%E3%82%8B/",
+   "primary": false
+  }
  ]
 };
