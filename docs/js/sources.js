@@ -16258,5 +16258,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%99%E3%82%B9_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
    "primary": false
   }
+ ],
+ "temmu-tenno--omi-otsu-no-miya": [
+  {
+   "title": "天武天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%AD%A6%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "近江大津宮｜テーマ展示｜常設展示室",
+   "site": "大津市歴史博物館",
+   "url": "https://www.rekihaku.otsu.shiga.jp/event/jyousetsu/theme_6.html",
+   "primary": true
+  },
+  {
+   "title": "国指定文化財等データベース：近江大津宮錦織遺跡",
+   "site": "文化庁",
+   "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1605",
+   "primary": true
+  }
  ]
 };

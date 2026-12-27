@@ -3819,6 +3819,13 @@
       credit: 'アンジェイ・ワイダの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Andrzej-Wajda-1963.jpg',
       summary: 'ポーランドの映画監督。『灰とダイヤモンド』『大理石の男』などを手がけた。'
+    },
+    gOmiOtsuNoMiya: {
+      title: '近江大津宮', type: '場所', year: '667', creator: '天智天皇',
+      slug: 'omi-otsu-no-miya', order: 553, image: 'img/works/omi-otsu-no-miya.jpg',
+      credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Omi_Otsu-no-miya,_dairi-seiden-ato.jpg',
+      summary: '天智天皇が667年に飛鳥から遷都した宮都。672年の壬申の乱後に廃都となり、現在は大津市錦織の住宅地で宮の遺構が確認されている。'
     }
   };
 
@@ -22650,6 +22657,34 @@
           '<p><strong>ワイダはレスコフの小説を映画化し、『マクベス』の名を冠したヒロインを19世紀ロシアへ移した。</strong></p>' +
           '<p>ワイダ監督の1962年作『シベリアのマクベス夫人』は、シェイクスピア劇を直接映画化した作品ではない。原作はニコライ・レスコフの小説『ムツェンスク郡のマクベス夫人』で、ハーバード・フィルム・アーカイブはこの小説自体をシェイクスピアの翻案と位置づけている。</p>' +
           '<p>ワイダ財団の作品記録によれば、映画はユーゴスラビアで撮影され、脚本はレスコフの物語にもとづく。題名に残った「マクベス」は、王位をめぐるスコットランドの悲劇から、レスコフを経て、ロシアの地方社会を描く映画へと渡ったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-temmu-tenno--omi-otsu-no-miya',
+      createdAt: '2026-12-27T09:00:28.691Z',
+      updatedAt: '2026-12-27T09:00:28.691Z',
+      a: W.gTemmuTenno,
+      b: W.gOmiOtsuNoMiya,
+      context: {
+        routeName: '帰らぬ都',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '壬申の乱後の帰還',
+        score: [4, 3, 4, 4],
+        headline: '勝った天武は\n都へ戻らなかった',
+        slug: 'temmu-tenno--omi-otsu-no-miya',
+        relation: '天武天皇 ── 壬申の乱後の帰還 ── 近江大津宮',
+        leftStation: '天武天皇',
+        rightStation: '近江大津宮',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>壬申の乱に勝った天武天皇は、近江大津宮へ戻らず、飛鳥の古い京に帰還した。</strong></p>' +
+          '<p>近江大津宮は、天智天皇が667年に飛鳥から移した都である。大津市歴史博物館の展示解説によると、天智天皇の死の翌年に大海人皇子と大友皇子が争い、乱の後は再び飛鳥へ遷都された。宮が都であったのは、わずか5年余りだった。</p>' +
+          '<p>錦織の住宅地では発掘調査で宮の中枢部の遺構が見つかり、内裏正殿や南門、回廊などの配置が復元されている。いま地面に見える史跡の向こうに、天武が戻らなかった都の短い時間が重なる。</p>'
       }
     }
   ];
