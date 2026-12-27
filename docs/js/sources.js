@@ -16048,5 +16048,25 @@ window.BC_SOURCES = {
    "url": "https://da.adm.thers.ac.jp/item/n004-20230901-01945",
    "primary": true
   }
+ ],
+ "david-bowie--yellow-magic-orchestra": [
+  {
+   "title": "解読 DAVID BOWIE SPECIAL NIGHT Ryuichi Sakamoto Talk & Live",
+   "site": "commmons（坂本龍一公式サイト）",
+   "url": "https://www.skmtcommmons.com/quest/news2/detail.php?id=1001131",
+   "primary": true
+  },
+  {
+   "title": "坂本龍一とデヴィッド・ボウイの交流を辿る　互いに言葉をかけ合い続けた2人の特別なリスペクト",
+   "site": "リアルサウンド",
+   "url": "https://realsound.jp/2023/04/post-1316650.html",
+   "primary": false
+  },
+  {
+   "title": "Yellow Magic Orchestra – “TAISO“ (Official Music Video)",
+   "site": "ALFA MUSIC（YouTube）",
+   "url": "https://www.youtube.com/watch?v=tTrlRXRnzho",
+   "primary": true
+  }
  ]
 };
