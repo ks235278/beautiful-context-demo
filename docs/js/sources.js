@@ -16278,5 +16278,31 @@ window.BC_SOURCES = {
    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1605",
    "primary": true
   }
+ ],
+ "the-great-gatsby--sigourney-weaver": [
+  {
+   "title": "グレート・ギャツビー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Sigourney Weaver, The Most Iconic Action Heroine",
+   "site": "PBS",
+   "url": "https://www.pbs.org/video/sigourney-weaver-the-most-iconic-action-heroine-Ba2YxW/",
+   "primary": true
+  },
+  {
+   "title": "Sigourney Weaver: 'I Feel Like a Babe in Real Life, Even If I Don't Always Have Those Roles'",
+   "site": "Glamour",
+   "url": "https://www.glamour.com/story/sigourney-weaver-interview",
+   "primary": true
+  },
+  {
+   "title": "シガニー・ウィーバー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%AC%E3%83%8B%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC",
+   "primary": false
+  }
  ]
 };

@@ -3826,6 +3826,13 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Omi_Otsu-no-miya,_dairi-seiden-ato.jpg',
       summary: '天智天皇が667年に飛鳥から遷都した宮都。672年の壬申の乱後に廃都となり、現在は大津市錦織の住宅地で宮の遺構が確認されている。'
+    },
+    gSigourneyWeaver: {
+      title: 'シガニー・ウィーバー', type: '人物', year: '1949', creator: '女優（1949–）',
+      slug: 'sigourney-weaver', order: 554, image: 'img/works/sigourney-weaver.jpg',
+      credit: '作者 Desmond Herzfelder／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg',
+      summary: 'アメリカの女優。『エイリアン』シリーズのエレン・リプリー役などで知られる。'
     }
   };
 
@@ -22685,6 +22692,34 @@
           '<p><strong>壬申の乱に勝った天武天皇は、近江大津宮へ戻らず、飛鳥の古い京に帰還した。</strong></p>' +
           '<p>近江大津宮は、天智天皇が667年に飛鳥から移した都である。大津市歴史博物館の展示解説によると、天智天皇の死の翌年に大海人皇子と大友皇子が争い、乱の後は再び飛鳥へ遷都された。宮が都であったのは、わずか5年余りだった。</p>' +
           '<p>錦織の住宅地では発掘調査で宮の中枢部の遺構が見つかり、内裏正殿や南門、回廊などの配置が復元されている。いま地面に見える史跡の向こうに、天武が戻らなかった都の短い時間が重なる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-great-gatsby--sigourney-weaver',
+      createdAt: '2026-12-27T09:25:36.160Z',
+      updatedAt: '2026-12-27T09:25:36.160Z',
+      a: W.gTheGreatGatsby,
+      b: W.gSigourneyWeaver,
+      context: {
+        routeName: '本から借りた名',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'シガーニー・ハワード',
+        score: [4, 4, 3, 5],
+        headline: '小説の脇役から\n名を借りた女優',
+        slug: 'the-great-gatsby--sigourney-weaver',
+        relation: '『グレート・ギャツビー』 ── シガーニー・ハワード ── シガニー・ウィーバー',
+        leftStation: 'グレート・ギャツビー',
+        rightStation: 'シガニー・ウィーバー',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>シガニー・ウィーバーは、十代のころ『グレート・ギャツビー』に出てくる名を借り、自分の名を「シガニー」とした。</strong></p>' +
+          '<p>PBSのインタビュー映像で、ウィーバー自身は「シガニー」をフィッツジェラルドの小説から取ったと語り、背が高かったので長い名前を探していたとも話している。Glamourの取材では、スーザンから改名したのは十四歳ごろとされるが、本人は「それより前かもしれない」と記憶を補っている。</p>' +
+          '<p>小説では、ジョーダン・ベイカーの叔母にあたる人物の名として「シガーニー・ハワード」が言及される。彼女が選んだのは、物語の中心人物の名ではなく、本文に短く現れる名だった。やがてその名は、映画や舞台で活動する俳優の公的な名前として定着する。</p>'
       }
     }
   ];
