@@ -16684,5 +16684,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%84%A7%E5%B0%8F%E5%B9%B3",
    "primary": false
   }
+ ],
+ "nikita-khrushchev--georgy-malenkov": [
+  {
+   "title": "ニキータ・フルシチョフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%AD%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%83%AB%E3%82%B7%E3%83%81%E3%83%A7%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "ゲオルギー・マレンコフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%82%AA%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%AC%E3%83%B3%E3%82%B3%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "Khrushchev and the Twentieth Congress of the Communist Party, 1956",
+   "site": "U.S. Department of State, Office of the Historian",
+   "url": "https://history.state.gov/milestones/1953-1960/khrushchev-20th-congress",
+   "primary": true
+  },
+  {
+   "title": "Malenkov and the New Course",
+   "site": "Central Intelligence Agency（GovInfo収録）",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX3-PURL-LPS87169/pdf/GOVPUB-PREX3-PURL-LPS87169.pdf#page=5",
+   "primary": true
+  }
  ]
 };

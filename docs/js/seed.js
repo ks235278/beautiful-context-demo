@@ -3924,6 +3924,13 @@
       credit: '鄧小平の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored(cropped).jpg',
       summary: '中国共産党の指導者。1970年代後半以降、中国の改革開放を主導した。'
+    },
+    gGeorgyMalenkov: {
+      title: 'ゲオルギー・マレンコフ', type: '人物', year: '1902', creator: 'ソ連の政治家（1902–1988）',
+      slug: 'georgy-malenkov', order: 568, image: 'img/works/georgy-malenkov.jpg',
+      credit: 'ゲオルギー・マレンコフの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Georgy_Malenkov_1953.jpg',
+      summary: 'スターリンの側近として党内で昇進し、スターリン死後はソ連の首相を務めた政治家。'
     }
   };
 
@@ -23260,6 +23267,34 @@
           '<p><strong>1975年1月、保利茂は三木武夫首相の親書を携えて訪中し、北京で鄧小平と会談した。</strong></p>' +
           '<p>当時、保利は自民党の衆議院議員であり、鄧は中国の副総理だった。会談の冒頭、保利は三木から周恩来への親書を鄧に渡し、日中友好関係を促進する首相の意向を伝えたと、当時の報道は記す。</p>' +
           '<p>保利の中国との接点は、この一度の面会だけではない。1979年3月の国会追悼演説は、三木の親書を携えた訪中に触れ、保利が病のため実現しなかった中国訪問を中国側も望んでいたと述べる。訪問団の一員として海を渡った保利と、北京で迎えた鄧。二人の間には、日中関係をつなぐ具体的な外交の往来があった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nikita-khrushchev--georgy-malenkov',
+      createdAt: '2026-12-27T17:11:12.489Z',
+      updatedAt: '2026-12-27T17:11:12.489Z',
+      a: W.gNikitaKhrushchev,
+      b: W.gGeorgyMalenkov,
+      context: {
+        routeName: '後継の二つの席',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'スターリン死後の集団指導',
+        score: [4, 4, 4, 4],
+        headline: '首相の席を継ぎ、\n党の席を譲った。',
+        slug: 'nikita-khrushchev--georgy-malenkov',
+        relation: 'ニキータ・フルシチョフ ── スターリン死後の集団指導 ── ゲオルギー・マレンコフ',
+        leftStation: 'フルシチョフ',
+        rightStation: 'マレンコフ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>スターリンの死後、マレンコフは首相の座を継ぎ、党書記局の主導権をフルシチョフへ渡した。二人の権力の分かれ方が、後継争いの出発点となった。</strong></p>' +
+          '<p>1953年3月、マレンコフは閣僚会議議長（首相）となり、フルシチョフは党書記局で力を伸ばした。米国務省の歴史資料も、スターリン死後に二人を含む四人が共同で国を率い、1955年までにフルシチョフがマレンコフを首相の座から退かせたと記している。</p>' +
+          '<p>役割は政府と党に分かれたが、権力の重心は固定されなかった。マレンコフは消費財を重視する経済路線を掲げ、フルシチョフの農業開発路線と資源配分をめぐって競った。スターリンの後継として首相を継いだ人物と、党内基盤を固めた人物。その差が二人の関係を形づくった。</p>'
       }
     }
   ];
