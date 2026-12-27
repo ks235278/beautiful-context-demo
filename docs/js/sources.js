@@ -16914,5 +16914,25 @@ window.BC_SOURCES = {
    "url": "https://www.reptiles.co.jp/archives/replog/1209/",
    "primary": false
   }
+ ],
+ "tour-dargent--masato-sakai": [
+  {
+   "title": "シーズン3の待望論も 『半沢』ファンなら当然知ってる都内「ロケ飲食店」7選",
+   "site": "アーバンライフ東京",
+   "url": "https://urbanlife.tokyo/post/59611/",
+   "primary": false
+  },
+  {
+   "title": "あらすじ｜TBSテレビ：日曜劇場『半沢直樹』",
+   "site": "TBS",
+   "url": "https://www.tbs.co.jp/hanzawa_naoki/story/ep9.html",
+   "primary": true
+  },
+  {
+   "title": "現場レポート｜TBSテレビ：日曜劇場『半沢直樹』",
+   "site": "TBS",
+   "url": "https://www.tbs.co.jp/hanzawa_naoki/report/",
+   "primary": true
+  }
  ]
 };

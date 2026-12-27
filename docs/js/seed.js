@@ -3987,6 +3987,13 @@
       credit: 'アントワーヌ・ド・サン＝テグジュペリの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Antoine_de_Saint-Exup%C3%A9ry.jpg',
       summary: '『人間の土地』『夜間飛行』『星の王子さま』などを書いたフランスの作家・飛行士。'
+    },
+    gMasatoSakai: {
+      title: '堺雅人', type: '人物', year: '1973', creator: '俳優（1973–）',
+      slug: 'masato-sakai', order: 577, image: 'img/works/masato-sakai.jpg',
+      credit: '作者 総務省／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masato_Sakai_International_Drama_Festival_in_Tokyo_2014_2.png',
+      summary: '宮崎県出身の俳優。テレビドラマ『半沢直樹』で主人公の半沢直樹を演じた。'
     }
   };
 
@@ -23603,6 +23610,34 @@
           '<p><strong>1998年、宮崎駿はサン＝テグジュペリが飛んだ南仏からサハラへの道をたどるNHK紀行番組に旅人として出演した。</strong></p>' +
           '<p>番組名は「サンテグジュペリ 大空への夢～南仏からサハラ～」。NHKオンデマンドの番組紹介によれば、宮崎はラ・フェルテ・アレ飛行場を訪ね、赤い複葉機に乗って、作家が飛行したパリからサハラ砂漠までの空の旅に出た。放送日は1998年5月9日である。</p>' +
           '<p>二人の接点は、作品の空想上の飛行だけではない。サン＝テグジュペリの『人間の土地』の新潮文庫版には、宮崎が表紙絵を描き、解説「空のいけにえ」を寄せている。フランスの飛行士作家が記した空の経験は、宮崎にとって読む本であり、旅の足跡を追う対象でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tour-dargent--masato-sakai',
+      createdAt: '2026-12-27T21:50:36.275Z',
+      updatedAt: '2026-12-27T21:50:36.275Z',
+      a: W.gTourDargent,
+      b: W.gMasatoSakai,
+      context: {
+        routeName: '名場面の舞台',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『半沢直樹』第2期第9話',
+        score: [4, 4, 4, 3],
+        headline: '高級仏料理店が\n倍返しの舞台に',
+        slug: 'tour-dargent--masato-sakai',
+        relation: 'トゥール・ダルジャン ── 『半沢直樹』第2期第9話 ── 堺雅人',
+        leftStation: 'トゥール・ダルジャン',
+        rightStation: '堺雅人',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>トゥール・ダルジャン東京は、2020年放送の『半沢直樹』第2期第9話で、堺雅人演じる半沢直樹が「3人まとめて1000倍返しだ」と告げる場面の撮影場所となった。</strong></p>' +
+          '<p>ホテルニューオータニにあるこの店は、パリの本店を持つフランス料理店である。ドラマでは、格式ある食事の場が、銀行と政治をめぐる緊張が表に出る舞台へと変わった。</p>' +
+          '<p>残ったのは店の名と空間であり、そこで動く人物や物語はドラマのために組み立てられたものだ。第9話の見せ場を支えたロケ地として、トゥール・ダルジャン東京は料理店の歴史とは別の映像の記憶もまとっている。</p>'
       }
     }
   ];
