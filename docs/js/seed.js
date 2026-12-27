@@ -3751,6 +3751,11 @@
       credit: '作者 Joop van Bilsen for Anefo／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg',
       summary: 'ポアロやミス・マープルを生んだイギリスの推理作家。小説や戯曲を多数発表した。'
+    },
+    gAlfredAdler: {
+      title: 'アルフレッド・アドラー', type: '人物', year: '1870', creator: '精神科医・心理学者（1870–1937）',
+      slug: 'alfred-adler', order: 543, image: '',
+      summary: 'オーストリアの医師・心理学者。個人心理学を創始し、劣等感や共同体での人間のあり方を論じた。'
     }
   };
 
@@ -22218,6 +22223,34 @@
           '<p><strong>アガサ・クリスティのミス・マープル小説『鏡は横にひび割れて』は1980年に映画化され、エリザベス・テイラーが主演の一人として出演した。</strong></p>' +
           '<p>原作は1962年刊行。舞台はミス・マープルが暮らすセント・メアリ・ミードで、映画スターの来訪によって村の日常に華やかさと緊張が持ち込まれる。クリスティの公式サイトは、この小説を戦後の社会変化を映す村のミステリーとして紹介している。</p>' +
           '<p>映画は題名を『The Mirror Crack’d』と短くし、テイラーは映画スターのマリーナ・ラッドを演じた。物語の核となる村と探偵は引き継がれ、スターの顔と存在感がスクリーン上の中心に加わる。原作から映画へ、謎を運ぶ舞台は保たれながら、観客の視線を集める役者もまた作品の見どころとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-carl-gustav-jung--alfred-adler',
+      createdAt: '2026-12-27T03:32:25.003Z',
+      updatedAt: '2026-12-27T03:32:25.003Z',
+      a: W.gCarlGustavJung,
+      b: W.gAlfredAdler,
+      context: {
+        routeName: '心理学の視点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '心理学的類型',
+        score: [4, 3, 4, 4],
+        headline: '対立する理論が\n人の見方を広げた。',
+        slug: 'carl-gustav-jung--alfred-adler',
+        relation: 'カール・グスタフ・ユング ── 心理学的類型 ── アルフレッド・アドラー',
+        leftStation: 'ユング',
+        rightStation: 'アドラー',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>ユングはフロイトとアドラーの理論の違いを考察し、心理学的類型を考える手がかりにした。</strong></p>' +
+          '<p>ユングが注目したのは、フロイトが外の対象に重きを置き、アドラーが主体の安全や優位を求めると見る違いだった。二人の理論を、異なる人間の見方が現れたものとして捉えたのである。</p>' +
+          '<p>この考察は、心理学の理論も、それを組み立てる人の視点に影響されうるという問いにつながる。ユングにとって二つの学説は、どちらが勝つかを決める対戦ではなく、心を眺める位置の違いを示すものだった。一本の窓から見えない景色を、別の窓が補うように、対立は類型論を考える出発点になった。</p>'
       }
     }
   ];

@@ -15968,5 +15968,25 @@ window.BC_SOURCES = {
    "url": "https://player.bfi.org.uk/rentals/film/watch-the-mirror-crackd-1981-online",
    "primary": false
   }
+ ],
+ "carl-gustav-jung--alfred-adler": [
+  {
+   "title": "9780691155616_Jung_int.indd",
+   "site": "Princeton University Press",
+   "url": "https://assets.press.princeton.edu/chapters/i9835.pdf#page=17",
+   "primary": true
+  },
+  {
+   "title": "カール・グスタフ・ユング",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B0%E3%82%B9%E3%82%BF%E3%83%95%E3%83%BB%E3%83%A6%E3%83%B3%E3%82%B0",
+   "primary": false
+  },
+  {
+   "title": "Adler, Alfred",
+   "site": "ウィーン大学",
+   "url": "https://geschichte.univie.ac.at/de/personen/alfred-adler",
+   "primary": true
+  }
  ]
 };
