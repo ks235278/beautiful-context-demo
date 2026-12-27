@@ -16160,5 +16160,31 @@ window.BC_SOURCES = {
    "url": "https://ishirohonda.com/contribution_21/",
    "primary": true
   }
+ ],
+ "shusaku-endo--marquis-de-sade": [
+  {
+   "title": "年譜",
+   "site": "遠藤周作公式サイト",
+   "url": "https://endo-shusaku.com/nenpu.html",
+   "primary": true
+  },
+  {
+   "title": "遠藤周作の病跡学—「沈黙」を書かせたもの",
+   "site": "専修大学学術機関リポジトリ",
+   "url": "https://senshu-u.repo.nii.ac.jp/record/11027/files/1071_0010_03.pdf#page=3",
+   "primary": false
+  },
+  {
+   "title": "Le Marquis de Sade : de l’œuvre cachée à l’écrivain surexposé",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://www.bnf.fr/fr/le-marquis-de-sade-de-loeuvre-cachee-lecrivain-surexpose",
+   "primary": true
+  },
+  {
+   "title": "遠藤周作／マルキ・ド・サド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E5%91%A8%E4%BD%9C",
+   "primary": false
+  }
  ]
 };

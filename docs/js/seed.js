@@ -3791,6 +3791,13 @@
       credit: '作者 朝日新聞社 (Asahi Shinbun)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Akira_Takarada_1956_Scan10004.jpg',
       summary: '日本の俳優。1954年に東宝ニューフェイスとしてデビューし、映画『ゴジラ』などに出演した。'
+    },
+    gMarquisDeSade: {
+      title: 'マルキ・ド・サド', type: '人物', year: '1740', creator: 'フランスの貴族・小説家（1740–1814）',
+      slug: 'marquis-de-sade', order: 549, image: 'img/works/marquis-de-sade.jpg',
+      credit: '作者 Charles-Amédée-Philippe van Loo／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Marquis_de_sade.jpg',
+      summary: '18世紀フランスの貴族・作家。『ジュスティーヌ』などの著作で知られる。'
     }
   };
 
@@ -22510,6 +22517,34 @@
           '<p><strong>伊福部昭は1950年代の一時期、東宝の俳優たちに音楽を講義し、宝田明もその教え子の一人だった。</strong></p>' +
           '<p>映画『ゴジラ』の重い足音や、押し寄せるような主題音楽を生んだ伊福部は、作曲家としてだけでなく、東宝の俳優たちに音楽を教える場にも立っていた。そこで学んだ宝田は、のちに伊福部を慕う気持ちを、映画の打ち上げや書籍で語っている。</p>' +
           '<p>二人の関係は、映画の画面に音を添える作曲家と、その画面に立つ俳優というだけではない。音をどう聴き、どう演じるかをめぐる教室の時間があった。2018年の「伊福部昭百年紀」では、宝田がゲストとして迎えられ、伊福部の映画音楽がオーケストラで鳴る場に再び並んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shusaku-endo--marquis-de-sade',
+      createdAt: '2026-12-27T07:20:04.002Z',
+      updatedAt: '2026-12-27T07:20:04.002Z',
+      a: W.gShusakuEndo,
+      b: W.gMarquisDeSade,
+      context: {
+        routeName: 'サドを訪ねて',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1959年の渡仏',
+        score: [4, 3, 4, 3],
+        headline: '遠藤はサドを追い、\nフランスへ渡った。',
+        slug: 'shusaku-endo--marquis-de-sade',
+        relation: '遠藤周作 ── 1959年の渡仏 ── マルキ・ド・サド',
+        leftStation: '遠藤周作',
+        rightStation: 'マルキ・ド・サド',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>1959年、遠藤周作はサド研究のためフランスへ渡り、サドの居城ラ・コストなどゆかりの地を訪ねた。</strong></p>' +
+          '<p>この渡仏は、作品を読むだけでは補えない資料を探し、現地を確かめる旅だった。遠藤は二か月ほど滞在し、サド研究家ジルベール・レリイとピエール・クロソウスキーにも会っている。</p>' +
+          '<p>遠藤はその年、『サド伝』を発表していた。フランスでの調査は、遠藤が日本から海を越えてサドの生涯と著作に近づこうとした具体的な足取りとして記録されている。</p>'
       }
     }
   ];
