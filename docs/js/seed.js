@@ -3980,6 +3980,13 @@
       credit: '松井須磨子の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%BA%95%E9%A0%88%E7%A3%A8%E5%AD%90_%E3%83%A2%E3%83%B3%E3%83%8A%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%8A.tiff',
       summary: '明治から大正にかけて活躍した新劇女優。舞台『復活』の劇中歌「カチューシャの唄」でも知られる。'
+    },
+    gAntoineDeSaintExupery: {
+      title: 'アントワーヌ・ド・サン＝テグジュペリ', type: '人物', year: '1900', creator: 'フランスの作家・飛行士（1900–1944）',
+      slug: 'antoine-de-saint-exupery', order: 576, image: 'img/works/antoine-de-saint-exupery.jpg',
+      credit: 'アントワーヌ・ド・サン＝テグジュペリの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Antoine_de_Saint-Exup%C3%A9ry.jpg',
+      summary: '『人間の土地』『夜間飛行』『星の王子さま』などを書いたフランスの作家・飛行士。'
     }
   };
 
@@ -23568,6 +23575,34 @@
           '<p><strong>坪内逍遥が開いた文芸協会演劇研究所で、松井須磨子は学び、やがて舞台の声を歌にまで広げた。二人を結ぶのは、新劇の稽古場である。</strong></p>' +
           '<p>1909年、逍遥は自邸に研究所を開き、俳優の養成を始めた。須磨子はその一期生となり、逍遥らの指導を受ける。文芸協会の第1回公演『ハムレット』ではオフィーリアを演じた。</p>' +
           '<p>翌年の第2回公演では、須磨子がノラを演じた『人形の家』と、逍遥作の舞踊劇『寒山拾得』などが同じ舞台に並ぶ。後に須磨子は芸術座で『復活』のカチューシャを演じ、劇中歌「カチューシャの唄」を全国へ響かせた。逍遥の稽古場から、台詞と歌を携えた新劇の女優が育っていったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hayao-miyazaki--antoine-de-saint-exupery',
+      createdAt: '2026-12-27T21:26:14.420Z',
+      updatedAt: '2026-12-27T21:26:14.420Z',
+      a: W.gHayaoMiyazaki,
+      b: W.gAntoineDeSaintExupery,
+      context: {
+        routeName: '南仏とサハラ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1998年のNHK紀行',
+        score: [4, 4, 4, 5],
+        headline: '南仏からサハラへ\n宮崎駿が追った空',
+        slug: 'hayao-miyazaki--antoine-de-saint-exupery',
+        relation: '宮崎駿 ── 1998年のNHK紀行 ── アントワーヌ・ド・サン＝テグジュペリ',
+        leftStation: '宮崎駿',
+        rightStation: 'サン＝テグジュペリ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1998年、宮崎駿はサン＝テグジュペリが飛んだ南仏からサハラへの道をたどるNHK紀行番組に旅人として出演した。</strong></p>' +
+          '<p>番組名は「サンテグジュペリ 大空への夢～南仏からサハラ～」。NHKオンデマンドの番組紹介によれば、宮崎はラ・フェルテ・アレ飛行場を訪ね、赤い複葉機に乗って、作家が飛行したパリからサハラ砂漠までの空の旅に出た。放送日は1998年5月9日である。</p>' +
+          '<p>二人の接点は、作品の空想上の飛行だけではない。サン＝テグジュペリの『人間の土地』の新潮文庫版には、宮崎が表紙絵を描き、解説「空のいけにえ」を寄せている。フランスの飛行士作家が記した空の経験は、宮崎にとって読む本であり、旅の足跡を追う対象でもあった。</p>'
       }
     }
   ];

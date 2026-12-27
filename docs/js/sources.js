@@ -16888,5 +16888,31 @@ window.BC_SOURCES = {
    "url": "https://www.sumakomatsui.or.jp/dictionary/index.html",
    "primary": false
   }
+ ],
+ "hayao-miyazaki--antoine-de-saint-exupery": [
+  {
+   "title": "世界・わが心の旅",
+   "site": "NHKオンデマンド",
+   "url": "https://www.nhk-ondemand.jp/program/P200800002200000/",
+   "primary": true
+  },
+  {
+   "title": "『人間の土地』 サン=テグジュペリ、堀口大學／訳",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/212202/",
+   "primary": true
+  },
+  {
+   "title": "人間の土地",
+   "site": "aki's STOCKTAKING",
+   "url": "https://landship.sub.jp/stocktaking/archives/002570.html",
+   "primary": false
+  },
+  {
+   "title": "人間たちを俯瞰した空のエスプリ",
+   "site": "Reptile　レプタイル株式会社",
+   "url": "https://www.reptiles.co.jp/archives/replog/1209/",
+   "primary": false
+  }
  ]
 };
