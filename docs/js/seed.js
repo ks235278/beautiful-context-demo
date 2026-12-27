@@ -3763,6 +3763,13 @@
       credit: '作者 FLLL／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rue_Card-Lemoine-Rest_Tour_d%27argent.JPG',
       summary: 'パリのレストラン。鴨料理で知られ、1890年にフレデリック・デレールが血入りソースを使う鴨料理の手順を定めた。'
+    },
+    gKeichu: {
+      title: '契沖', type: '人物', year: '1640', creator: '真言宗の僧・国学者（1640–1701）',
+      slug: 'keichu', order: 545, image: 'img/works/keichu.jpg',
+      credit: '作者 Hannah／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Keichu02.jpg',
+      summary: '江戸時代の古典学者。『万葉代匠記』などの注釈を通じ、文献に基づく古典研究を進めた。'
     }
   };
 
@@ -22314,6 +22321,34 @@
           '<p><strong>魯山人は1954年のパリ滞在でトゥール・ダルジャンを訪れ、鴨を持参の薄口醤油と粉わさびで食べたと、自身の随筆に記した。</strong></p>' +
           '<p>随筆「すき焼きと鴨料理――洋食雑感――」では、鴨を丸ごと客前に見せ、厨房で切り分け、ソースをかけて供する店の手順が描かれる。魯山人はその味付けに納得せず、ポケットから播州竜野の薄口醤油と粉わさびを出し、卓上の酢も使って自分のたれを作った。</p>' +
           '<p>店の公式史によれば、トゥール・ダルジャンでは19世紀半ばにフレデリック・デレールが血入りソースの鴨料理を定めた。いまも鴨を客前で切り分け、骨を銀のプレス機にかけてソースを仕上げるという。魯山人の逸話は、料理の伝統と、食べる側が譲らない味覚が一卓でぶつかった記録として読める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-manyoshu--keichu',
+      createdAt: '2026-12-27T04:47:59.791Z',
+      updatedAt: '2026-12-27T04:47:59.791Z',
+      a: W.gManyoshu,
+      b: W.gKeichu,
+      context: {
+        routeName: '注釈の仕事',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『万葉代匠記』',
+        score: [3, 3, 4, 5],
+        headline: '歌集を読むために、\n注釈書が生まれた。',
+        slug: 'manyoshu--keichu',
+        relation: '『万葉集』 ── 『万葉代匠記』 ── 契沖',
+        leftStation: '『万葉集』',
+        rightStation: '契沖',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>契沖は水戸光圀の依頼を受け、『万葉集』全巻を注釈する『万葉代匠記』を著した。</strong></p>' +
+          '<p>この仕事は、もとは下河辺長流に依頼され、長流の死後に契沖が引き継いだものだった。契沖は古い文献を根拠に本文を考証し、語句や歌の意味を読み解いた。</p>' +
+          '<p>『万葉代匠記』は、歌集を後世へ渡すための注釈であると同時に、読むための根拠を文献の中に求める方法を形にした。契沖の仕事が『万葉集』研究の節目とされるのは、歌の解釈だけでなく、本文をどう確かめるかという問いも残したからだ。</p>'
       }
     }
   ];

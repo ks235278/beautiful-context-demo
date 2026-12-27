@@ -16028,5 +16028,25 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/cards/001403/card54972.html",
    "primary": true
   }
+ ],
+ "manyoshu--keichu": [
+  {
+   "title": "書評『困惑する書記―『万葉代匠記』の発明―』",
+   "site": "日本文学（日本文学協会）",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/62/7/62_74/_pdf/-char/ja#page=1",
+   "primary": false
+  },
+  {
+   "title": "契沖",
+   "site": "コトバンク（日本大百科全書）",
+   "url": "https://kotobank.jp/word/%E5%A5%91%E6%B2%96-16054",
+   "primary": false
+  },
+  {
+   "title": "万葉集代匠記",
+   "site": "東海国立大学機構学術デジタルアーカイブ",
+   "url": "https://da.adm.thers.ac.jp/item/n004-20230901-01945",
+   "primary": true
+  }
  ]
 };
