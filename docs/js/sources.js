@@ -16600,5 +16600,31 @@ window.BC_SOURCES = {
    "url": "https://img-lib.musabi.ac.jp/search/index.php/document/detail/5517",
    "primary": true
   }
+ ],
+ "genji-monogatari--godaigo-tenno": [
+  {
+   "title": "後醍醐天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E9%86%8D%E9%86%90%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "後醍醐天皇と源氏物語 : 『河海抄』延喜天暦准拠説の成立をめぐって(読む)",
+   "site": "J-STAGE／日本文学",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/39/3/39_KJ00009865852/_article/-char/ja/",
+   "primary": true
+  },
+  {
+   "title": "〖解説〗河海抄 巻一～巻二十　四辻善成 著 室町時代写 温故堂文庫・和学講談所旧蔵本",
+   "site": "國學院大學デジタル・ミュージアム",
+   "url": "https://jmapps.ne.jp/kokugakuin/det.html?data_id=143448&data_idx=0&referer_id=143464",
+   "primary": true
+  },
+  {
+   "title": "12月28日",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/12%E6%9C%8828%E6%97%A5",
+   "primary": false
+  }
  ]
 };

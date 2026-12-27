@@ -3903,6 +3903,13 @@
       credit: '作者 Photo was taken by Jacobsteinafm .／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JolietPrisonGate.jpg',
       summary: 'ジョン・ランディス監督、ダン・エイクロイドとジョン・ベルーシ主演のアメリカ映画。ブルースバンドの再結成を軸にしたミュージカルコメディである。'
+    },
+    gGodaigoTenno: {
+      title: '後醍醐天皇', type: '人物', year: '1288', creator: '天皇（1288–1339）',
+      slug: 'godaigo-tenno', order: 565, image: 'img/works/godaigo-tenno.jpg',
+      credit: '作者 Monkan-bō Kōshin／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Godaigo_by_Monkan-b%C5%8D_K%C5%8Dshin.jpg',
+      summary: '鎌倉末期から南北朝初期の第96代天皇。『源氏物語』を研究し、注釈や講釈にも取り組んだ。'
     }
   };
 
@@ -23154,6 +23161,35 @@
           '<p><strong>『ブルース・ブラザース』の1983年フジテレビ旧録版では、左近允洋が吹替演出、額田やえ子が翻訳を担当した。</strong></p>' +
           '<p>初回放送は1983年5月14日、『ゴールデン洋画劇場』。同じ映画でも、吹替版は字幕版とは別に、声の演技と日本語の台詞で組み立てられる。その旧録版を担ったのが、左近允と額田のコンビだった。</p>' +
           '<p>この映画はジョン・ランディス監督、1980年公開の作品である。武蔵野美術大学の映像作品データベースも、監督をランディス、公開年を1980年、日本語字幕を収録と記録する。映画そのものの字幕翻訳者と、テレビ吹替版の翻訳者は別の仕事であり、ここで二人を結ぶのは後者の制作現場だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-genji-monogatari--godaigo-tenno',
+      createdAt: '2026-12-27T15:56:38.704Z',
+      updatedAt: '2026-12-27T15:56:38.704Z',
+      a: W.gGenjiMonogatari,
+      b: W.gGodaigoTenno,
+      context: {
+        routeName: '天皇の源氏学',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '後醍醐天皇の源氏物語研究',
+        score: [4, 3, 5, 4],
+        headline: '親政を始めた日、\n物語を読み込む天皇',
+        slug: 'genji-monogatari--godaigo-tenno',
+        relation: '『源氏物語』 ── 後醍醐天皇の源氏物語研究 ── 後醍醐天皇',
+        leftStation: '源氏物語',
+        rightStation: '後醍醐天皇',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>後醍醐天皇は『源氏物語』の注釈書を読み込み、余白に自説を書き入れるほど研究した。</strong></p>' +
+          '<p>1321年12月28日、後醍醐天皇は後宇多法皇の院政を終わらせ、親政を始めた。国文学研究者の加藤洋介は、後醍醐天皇と『源氏物語』研究を結びつける論考を発表している。</p>' +
+          '<p>後醍醐天皇は藤原定家の本文や河内方の注釈書『水原抄』を読み、書き込みを残したとされる。即位後まもなく物語を講釈し、自説を語ったという記録もある。</p>' +
+          '<p>『源氏物語』を読むことは、後醍醐にとって宮廷文化に通じる営みでもあった。彼が親政に踏み出した日付と、物語の余白に考えを書き留めた読者の姿が、一人の天皇に重なっている。</p>'
       }
     }
   ];
