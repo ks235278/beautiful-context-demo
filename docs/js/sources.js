@@ -16730,5 +16730,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
    "primary": true
   }
+ ],
+ "a-midsummer-nights-dream--mary-pickford": [
+  {
+   "title": "Max Reinhardt Collection Featured on USC News Website",
+   "site": "USC Libraries",
+   "url": "https://libraries.usc.edu/article/max-reinhardt-collection-featured-usc-news-website",
+   "primary": true
+  },
+  {
+   "title": "Taming of the Shrew",
+   "site": "Mary Pickford Foundation",
+   "url": "https://marypickford.org/filmography/the-taming-of-the-shrew/",
+   "primary": true
+  },
+  {
+   "title": "夏の夜の夢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A4%A2",
+   "primary": false
+  },
+  {
+   "title": "メアリー・ピックフォード",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%94%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89",
+   "primary": false
+  }
  ]
 };

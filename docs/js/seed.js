@@ -3938,6 +3938,13 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Omori_Shell_Mound,_sekihi-3.jpg',
       summary: '東京都品川区・大田区にまたがる縄文時代後期から晩期の貝塚。モースの発掘で知られる。'
+    },
+    gMaryPickford: {
+      title: 'メアリー・ピックフォード', type: '人物', year: '1892', creator: '女優・プロデューサー（1892–1979）',
+      slug: 'mary-pickford', order: 570, image: 'img/works/mary-pickford.jpg',
+      credit: 'メアリー・ピックフォードの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mary_Pickford1918.jpg',
+      summary: 'カナダ生まれの女優、プロデューサー。1929年のシェイクスピア映画『じゃじゃ馬馴らし』では主演し、製作も担った。'
     }
   };
 
@@ -23330,6 +23337,34 @@
           '<p><strong>南方熊楠は1885年、大森貝塚を二度訪れ、土器や骨片などを採集した。</strong></p>' +
           '<p>熊楠の遺跡探訪を日記と収蔵品から調べた報告によれば、彼は大森貝塚の発掘報告書を読んだうえで、2月1日と5月12日に現地を訪ねた。採集した土器は少なくとも23点、骨片と巻貝も各1点と記されている。</p>' +
           '<p>貝塚は、貝殻だけでなく、かつての暮らしを示す土器や骨も重なる場所である。熊楠にとっては、報告書で知った遺跡が、自分の手で標本を集める現場になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-a-midsummer-nights-dream--mary-pickford',
+      createdAt: '2026-12-27T18:00:53.726Z',
+      updatedAt: '2026-12-27T18:00:53.726Z',
+      a: W.gAMidsummerNightsDream,
+      b: W.gMaryPickford,
+      context: {
+        routeName: '映画化の間隔',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1929年の『じゃじゃ馬馴らし』',
+        score: [4, 3, 4, 3],
+        headline: 'ピックフォードの後、\n夢は六年待った。',
+        slug: 'a-midsummer-nights-dream--mary-pickford',
+        relation: '『夏の夜の夢』 ── 1929年の『じゃじゃ馬馴らし』 ── メアリー・ピックフォード',
+        leftStation: '『夏の夜の夢』',
+        rightStation: 'メアリー・ピックフォード',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1935年の映画『夏の夜の夢』は、メアリー・ピックフォードが主演・製作した1929年の『じゃじゃ馬馴らし』以来、ハリウッドで初めて映画化されたシェイクスピア作品だった。</strong></p>' +
+          '<p>ピックフォードは夫ダグラス・フェアバンクスと共演し、サム・テイラー監督の映画でキャサリンを演じた。メアリー・ピックフォード財団の記録には、彼女が製作を担ったことも明記されている。</p>' +
+          '<p>六年後、マックス・ラインハルトの舞台版を見たワーナー・ブラザースが映画化を決め、1935年に『夏の夜の夢』が公開された。ピックフォードの作品は、その映画化までハリウッドのシェイクスピア映画に空いた時間を測る、前の一本となった。</p>'
       }
     }
   ];
