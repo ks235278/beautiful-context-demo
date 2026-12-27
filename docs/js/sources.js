@@ -16756,5 +16756,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%94%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89",
    "primary": false
   }
+ ],
+ "nihon-shoki--hirata-atsutane": [
+  {
+   "title": "平田篤胤",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E7%AF%A4%E8%83%A4",
+   "primary": false
+  },
+  {
+   "title": "平田篤胤：資料情報",
+   "site": "國學院大學デジタル・ミュージアム",
+   "url": "https://jmapps.ne.jp/kokugakuin/det.html?data_id=40330",
+   "primary": true
+  },
+  {
+   "title": "古史成文",
+   "site": "アートプラットフォームジャパン",
+   "url": "https://artplatform.go.jp/ja/collections/W188483",
+   "primary": true
+  },
+  {
+   "title": "古史成文",
+   "site": "国立公文書館デジタルアーカイブ",
+   "url": "https://www.digital.archives.go.jp/file/1249213",
+   "primary": true
+  }
  ]
 };

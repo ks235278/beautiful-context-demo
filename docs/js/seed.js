@@ -3945,6 +3945,13 @@
       credit: 'メアリー・ピックフォードの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mary_Pickford1918.jpg',
       summary: 'カナダ生まれの女優、プロデューサー。1929年のシェイクスピア映画『じゃじゃ馬馴らし』では主演し、製作も担った。'
+    },
+    gHirataAtsutane: {
+      title: '平田篤胤', type: '人物', year: '1776', creator: '国学者・神道家・思想家・医者（1776–1843）',
+      slug: 'hirata-atsutane', order: 571, image: 'img/works/hirata-atsutane.jpg',
+      credit: '平田篤胤の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Atsutane_Hirata.jpg',
+      summary: '江戸時代後期の国学者、神道家、思想家、医者。『古史成文』『古史徴』などを著した。'
     }
   };
 
@@ -23365,6 +23372,34 @@
           '<p><strong>1935年の映画『夏の夜の夢』は、メアリー・ピックフォードが主演・製作した1929年の『じゃじゃ馬馴らし』以来、ハリウッドで初めて映画化されたシェイクスピア作品だった。</strong></p>' +
           '<p>ピックフォードは夫ダグラス・フェアバンクスと共演し、サム・テイラー監督の映画でキャサリンを演じた。メアリー・ピックフォード財団の記録には、彼女が製作を担ったことも明記されている。</p>' +
           '<p>六年後、マックス・ラインハルトの舞台版を見たワーナー・ブラザースが映画化を決め、1935年に『夏の夜の夢』が公開された。ピックフォードの作品は、その映画化までハリウッドのシェイクスピア映画に空いた時間を測る、前の一本となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nihon-shoki--hirata-atsutane',
+      createdAt: '2026-12-27T18:53:30.461Z',
+      updatedAt: '2026-12-27T18:53:30.461Z',
+      a: W.gNihonShoki,
+      b: W.gHirataAtsutane,
+      context: {
+        routeName: '古伝の再編集',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『古史成文』',
+        score: [4, 3, 4, 5],
+        headline: '古伝の食い違いを、\n篤胤は編み直した。',
+        slug: 'nihon-shoki--hirata-atsutane',
+        relation: '『日本書紀』 ── 『古史成文』 ── 平田篤胤',
+        leftStation: '日本書紀',
+        rightStation: '平田篤胤',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>平田篤胤は『日本書紀』神代巻を『古事記』などと照らし、古伝を組み替えた『古史成文』を編んだ。</strong></p>' +
+          '<p>篤胤が問題にしたのは、神代の伝承が書物ごとに異なることだった。『古事記伝』の説に従うだけでなく、複数の古典を参照して内容を確かめたいと考え、文化8年（1811）に『古史成文』の草稿をまとめた。</p>' +
+          '<p>この書は『日本書紀』を単独で注釈するのでなく、『古事記』上巻や『日本書紀』神代巻などの記述を選び直して一つの古伝として構成したものだ。古典を受け継ぐとは、篤胤にとって、伝承の違いを吟味し新しい本文を組み立てることでもあった。</p>'
       }
     }
   ];
