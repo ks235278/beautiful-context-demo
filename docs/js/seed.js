@@ -3875,6 +3875,13 @@
       credit: '中江兆民の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakae_Tokusuke.jpg',
       summary: '明治期の政治家・思想家。ルソーの『社会契約論』を漢文に訳し、解説を加えた『民約訳解』を刊行した。'
+    },
+    gLinManuelMiranda: {
+      title: 'リン＝マニュエル・ミランダ', type: '人物', year: '1980', creator: '作詞作曲家・俳優・プロデューサー・監督（1980–）',
+      slug: 'lin-manuel-miranda', order: 561, image: 'img/works/lin-manuel-miranda.jpg',
+      credit: '作者 Luke Harold／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_Walk_of_Fame_ceremony_(32253127108)_(cropped).jpg',
+      summary: 'ブロードウェイ作品『ハミルトン』『イン・ザ・ハイツ』の作者で、作詞作曲家、俳優、プロデューサー、監督として活動する。'
     }
   };
 
@@ -22958,6 +22965,34 @@
           '<p><strong>中江兆民は1882年、ルソーの『社会契約論』を漢訳し、自らの解説を添えた『民約訳解』を刊行した。</strong></p>' +
           '<p>この本は原書を別の言葉に置き換えただけではない。国立国会図書館によれば、兆民は訳文に長大な「解」を加え、全訳ではなく第2編第6章までを訳した。</p>' +
           '<p>兆民はフランス留学中にルソーらの著作に親しみ、帰国後に自由民権運動の論客となった。彼の訳業は、海の向こうの政治思想を明治の日本へ渡す橋となり、「東洋のルソー」という呼び名にも結びついた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-star-wars-the-force-awakens--lin-manuel-miranda',
+      createdAt: '2026-12-27T13:11:48.634Z',
+      updatedAt: '2026-12-27T13:11:48.634Z',
+      a: W.gStarWarsTheForceAwakens,
+      b: W.gLinManuelMiranda,
+      context: {
+        routeName: '酒場の作り手',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「Jabba Flow」',
+        score: [4, 3, 4, 4],
+        headline: '銀河の酒場に\nミランダの一曲',
+        slug: 'star-wars-the-force-awakens--lin-manuel-miranda',
+        relation: '『スター・ウォーズ／フォースの覚醒』 ── 「Jabba Flow」 ── リン＝マニュエル・ミランダ',
+        leftStation: 'フォースの覚醒',
+        rightStation: 'リン＝マニュエル・ミランダ',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>『フォースの覚醒』のマズの城で流れる「Jabba Flow」は、リン＝マニュエル・ミランダがJ・J・エイブラムスと共作し、二人で歌った作中音楽である。</strong></p>' +
+          '<p>映画の大きな音楽を担うジョン・ウィリアムズは、物語の中で演奏される音楽を別の人に任せたいとエイブラムスに話した。監督がミランダに声をかけて生まれたのが、モス・アイズリーの酒場を思わせる新しいカンティーナ曲だった。</p>' +
+          '<p>曲名は「Jabba Flow」。劇中ではマズの城のバンドの演奏として聞こえ、StarWars.comは二人を作曲者かつ歌い手として紹介している。舞台『ハミルトン』の作者として知られるミランダの仕事は、ここでは画面に姿を見せず、銀河の酒場に鳴る一曲となって残った。</p>'
       }
     }
   ];

@@ -16468,5 +16468,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AB%E3%82%BD%E3%83%BC",
    "primary": false
   }
+ ],
+ "star-wars-the-force-awakens--lin-manuel-miranda": [
+  {
+   "title": "10 Things You Might Not Know About Star Wars: The Force Awakens",
+   "site": "StarWars.com",
+   "url": "https://www.starwars.com/news/star-wars-the-force-awakens-behind-the-scenes",
+   "primary": true
+  },
+  {
+   "title": "Star Wars Day Surprise: Hear the Full Version of 'Jabba Flow' from The Force Awakens",
+   "site": "StarWars.com",
+   "url": "https://www.starwars.com/news/star-wars-day-surprise-hear-the-full-version-of-jabba-flow-from-the-force-awakens",
+   "primary": true
+  },
+  {
+   "title": "About Lin-Manuel Miranda",
+   "site": "Lin-Manuel Miranda 公式サイト",
+   "url": "https://www.linmanuel.com/about/",
+   "primary": true
+  }
  ]
 };
