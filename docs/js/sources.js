@@ -16710,5 +16710,25 @@ window.BC_SOURCES = {
    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX3-PURL-LPS87169/pdf/GOVPUB-PREX3-PURL-LPS87169.pdf#page=5",
    "primary": true
   }
+ ],
+ "minakata-kumagusu--omori-shell-mound": [
+  {
+   "title": "南方熊楠の遺跡探訪",
+   "site": "南方熊楠記念館（領塚正浩・市立市川考古博物館）",
+   "url": "https://www.minakatakumagusu-kinenkan.jp/wp-content/uploads/2022/12/942f948ee4923f4a9859ecd456b56af9.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "大森貝塚",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+   "primary": false
+  },
+  {
+   "title": "大森貝塚",
+   "site": "品川区公式ウェブサイト",
+   "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+   "primary": true
+  }
  ]
 };

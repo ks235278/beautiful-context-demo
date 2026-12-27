@@ -3931,6 +3931,13 @@
       credit: 'ゲオルギー・マレンコフの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Georgy_Malenkov_1953.jpg',
       summary: 'スターリンの側近として党内で昇進し、スターリン死後はソ連の首相を務めた政治家。'
+    },
+    gOmoriShellMound: {
+      title: '大森貝塚', type: '場所', year: '1877', creator: 'エドワード・S・モース',
+      slug: 'omori-shell-mound', order: 569, image: 'img/works/omori-shell-mound.jpg',
+      credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Omori_Shell_Mound,_sekihi-3.jpg',
+      summary: '東京都品川区・大田区にまたがる縄文時代後期から晩期の貝塚。モースの発掘で知られる。'
     }
   };
 
@@ -23295,6 +23302,34 @@
           '<p><strong>スターリンの死後、マレンコフは首相の座を継ぎ、党書記局の主導権をフルシチョフへ渡した。二人の権力の分かれ方が、後継争いの出発点となった。</strong></p>' +
           '<p>1953年3月、マレンコフは閣僚会議議長（首相）となり、フルシチョフは党書記局で力を伸ばした。米国務省の歴史資料も、スターリン死後に二人を含む四人が共同で国を率い、1955年までにフルシチョフがマレンコフを首相の座から退かせたと記している。</p>' +
           '<p>役割は政府と党に分かれたが、権力の重心は固定されなかった。マレンコフは消費財を重視する経済路線を掲げ、フルシチョフの農業開発路線と資源配分をめぐって競った。スターリンの後継として首相を継いだ人物と、党内基盤を固めた人物。その差が二人の関係を形づくった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-minakata-kumagusu--omori-shell-mound',
+      createdAt: '2026-12-27T17:36:03.410Z',
+      updatedAt: '2026-12-27T17:36:03.410Z',
+      a: W.minakata,
+      b: W.gOmoriShellMound,
+      context: {
+        routeName: '標本採集',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1885年の訪問と採集',
+        score: [4, 4, 4, 4],
+        headline: '熊楠は二度、\n貝塚の標本を拾った',
+        slug: 'minakata-kumagusu--omori-shell-mound',
+        relation: '南方熊楠 ── 1885年の訪問と採集 ── 大森貝塚',
+        leftStation: '南方熊楠',
+        rightStation: '大森貝塚',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>南方熊楠は1885年、大森貝塚を二度訪れ、土器や骨片などを採集した。</strong></p>' +
+          '<p>熊楠の遺跡探訪を日記と収蔵品から調べた報告によれば、彼は大森貝塚の発掘報告書を読んだうえで、2月1日と5月12日に現地を訪ねた。採集した土器は少なくとも23点、骨片と巻貝も各1点と記されている。</p>' +
+          '<p>貝塚は、貝殻だけでなく、かつての暮らしを示す土器や骨も重なる場所である。熊楠にとっては、報告書で知った遺跡が、自分の手で標本を集める現場になった。</p>'
       }
     }
   ];
