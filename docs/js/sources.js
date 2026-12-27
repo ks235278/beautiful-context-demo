@@ -16442,5 +16442,31 @@ window.BC_SOURCES = {
    "url": "https://kotobank.jp/word/%E8%97%A4%E5%8E%9F%E6%88%BF%E5%89%8D-124687",
    "primary": false
   }
+ ],
+ "jean-jacques-rousseau--nakae-chomin": [
+  {
+   "title": "中江兆民と自由民権運動の諸相",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/france/jp/part1/s1_2.html",
+   "primary": true
+  },
+  {
+   "title": "民約訳解 第1巻",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I783742",
+   "primary": true
+  },
+  {
+   "title": "明治大正期のルソーの翻訳書",
+   "site": "立教大学図書館",
+   "url": "https://library.rikkyo.ac.jp/archives/exhibition/exhibition1/rousseau/index_e.php",
+   "primary": false
+  },
+  {
+   "title": "ジャン＝ジャック・ルソー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AB%E3%82%BD%E3%83%BC",
+   "primary": false
+  }
  ]
 };

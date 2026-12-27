@@ -3868,6 +3868,13 @@
       credit: '作者 Kikuchi Yōsai／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Fujiwara_no_Fusasaki.png',
       summary: '奈良時代の貴族・政治家。藤原北家の祖で、元明太上天皇の遺詔を受けて内臣となった。'
+    },
+    gNakaeChomin: {
+      title: '中江兆民', type: '人物', year: '1847', creator: '政治家・ジャーナリスト（1847–1901）',
+      slug: 'nakae-chomin', order: 560, image: 'img/works/nakae-chomin.jpg',
+      credit: '中江兆民の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakae_Tokusuke.jpg',
+      summary: '明治期の政治家・思想家。ルソーの『社会契約論』を漢文に訳し、解説を加えた『民約訳解』を刊行した。'
     }
   };
 
@@ -22923,6 +22930,34 @@
           '<p><strong>721年、元明太上天皇は長屋王と藤原房前を召し、死後の政務を託す遺詔を伝え、房前を内臣に任じた。</strong></p>' +
           '<p>『続日本紀』巻第五には、遺詔の受け手として右大臣長屋王と参議房前の名が記される。天皇の死後も元正天皇は平常どおり政務を執り、百官も職務を守るよう命じた。そのうえで房前には、内外の事を取り計らい、勅に従って実施して国家を支える役目が託された。</p>' +
           '<p>房前は藤原不比等の子で、奈良県立万葉文化館の人物解説によれば、717年に参議となり、721年10月に内臣となった。藤原氏の中心を担う立場へ進む前に、元明の遺詔によって次の天皇を支える役目を負ったのである。二人のつながりは、血縁や作品の継承ではなく、政権の引き継ぎに明記された任命だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-jacques-rousseau--nakae-chomin',
+      createdAt: '2026-12-27T12:46:21.177Z',
+      updatedAt: '2026-12-27T12:46:21.177Z',
+      a: W.gJeanJacquesRousseau,
+      b: W.gNakaeChomin,
+      context: {
+        routeName: '思想の翻訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『民約訳解』',
+        score: [3, 4, 4, 5],
+        headline: 'ルソーの思想を、\n兆民は漢文でひらいた。',
+        slug: 'jean-jacques-rousseau--nakae-chomin',
+        relation: 'ジャン＝ジャック・ルソー ── 『民約訳解』 ── 中江兆民',
+        leftStation: 'ルソー',
+        rightStation: '中江兆民',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>中江兆民は1882年、ルソーの『社会契約論』を漢訳し、自らの解説を添えた『民約訳解』を刊行した。</strong></p>' +
+          '<p>この本は原書を別の言葉に置き換えただけではない。国立国会図書館によれば、兆民は訳文に長大な「解」を加え、全訳ではなく第2編第6章までを訳した。</p>' +
+          '<p>兆民はフランス留学中にルソーらの著作に親しみ、帰国後に自由民権運動の論客となった。彼の訳業は、海の向こうの政治思想を明治の日本へ渡す橋となり、「東洋のルソー」という呼び名にも結びついた。</p>'
       }
     }
   ];
