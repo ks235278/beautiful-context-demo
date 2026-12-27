@@ -16954,5 +16954,31 @@ window.BC_SOURCES = {
    "url": "https://www.yoshikawa-k.co.jp/book/b33951.html",
    "primary": true
   }
+ ],
+ "goethe-faust--f-w-murnau": [
+  {
+   "title": "ファウスト (ゲーテ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A6%E3%82%B9%E3%83%88_(%E3%82%B2%E3%83%BC%E3%83%86)",
+   "primary": false
+  },
+  {
+   "title": "FAUST EINE DEUTSCHE VOLKSSAGE (1926)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/2472e223-3f78-54de-bd23-20b191596229/faust-eine-deutsche-volkssage",
+   "primary": true
+  },
+  {
+   "title": "Detailansicht Film: Faust",
+   "site": "Friedrich-Wilhelm-Murnau-Stiftung",
+   "url": "https://murnau-stiftung.de/movie/197",
+   "primary": true
+  },
+  {
+   "title": "F・W・ムルナウ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/F%E3%83%BBW%E3%83%BB%E3%83%A0%E3%83%AB%E3%83%8A%E3%82%A6",
+   "primary": false
+  }
  ]
 };

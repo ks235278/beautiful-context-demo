@@ -4001,6 +4001,13 @@
       credit: '高杉晋作の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Takasugi_Sinsaku.jpg',
       summary: '長州藩士で、松下村塾に学んだ幕末の志士。奇兵隊を結成し、倒幕派の中心となった。'
+    },
+    gFWMurnau: {
+      title: 'F・W・ムルナウ', type: '人物', year: '1888', creator: '映画監督（1888–1931）',
+      slug: 'f-w-murnau', order: 579, image: 'img/works/f-w-murnau.jpg',
+      credit: '作者 Underwood & Underwood／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:F._W._Murnau_circa_1920-1930.jpg',
+      summary: 'ドイツの映画監督。『吸血鬼ノスフェラトゥ』『最後の人』『サンライズ』などで知られる。'
     }
   };
 
@@ -23673,6 +23680,34 @@
           '<p><strong>松下村塾で学んだ高杉晋作は、のちに奇兵隊を結成し、藩論を倒幕へ転じさせた人物である。</strong></p>' +
           '<p>松下村塾は、吉田松陰が近隣の子弟を教えた私塾だ。建物は八畳と十畳半の二間で、山口県は高杉を、幕末に活躍した塾出身者の一人として記録している。</p>' +
           '<p>高杉は藩校にも学び、松下村塾では久坂玄瑞と「双璧」と称された。学び舎で得たものをそのまま軍事の教科書にした、と単純には言えない。それでも、塾生の一人が後に身分を問わない奇兵隊を組織し、幕府軍との戦いを指揮した道筋をたどると、小さな塾が人材を送り出した事実が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-goethe-faust--f-w-murnau',
+      createdAt: '2026-12-27T22:40:04.820Z',
+      updatedAt: '2026-12-27T22:40:04.820Z',
+      a: W.gGoetheFaust,
+      b: W.gFWMurnau,
+      context: {
+        routeName: '戯曲から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '1926年の映画『ファウスト』',
+        score: [3, 4, 4, 5],
+        headline: 'ゲーテの戯曲を\nムルナウが映画へ',
+        slug: 'goethe-faust--f-w-murnau',
+        relation: '『ファウスト』 ── 1926年の映画『ファウスト』 ── F・W・ムルナウ',
+        leftStation: 'ゲーテ『ファウスト』',
+        rightStation: 'F・W・ムルナウ',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>ゲーテの戯曲『ファウスト』は、1926年、F・W・ムルナウ監督のサイレント映画としてスクリーンに移された。</strong></p>' +
+          '<p>映画は戯曲だけをなぞったものではない。ムルナウ財団の作品記録は、民間伝承とクリストファー・マーロウ、ゲーテによる戯曲のモチーフをもとにした作品と説明し、脚本をハンス・キューザー、監督をムルナウと記す。</p>' +
+          '<p>ここにあるのは、よく知られた作者と作品の関係の、その先だ。ゲーテの言葉の舞台を、ムルナウは光と影、スタジオの空間、特殊効果を使う映画へ組み替えた。『ファウスト』という題を共有しながら、伝承や別の戯曲も重ねて、映画独自のかたちを作ったのである。</p>'
       }
     }
   ];
