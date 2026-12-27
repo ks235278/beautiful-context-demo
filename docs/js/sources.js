@@ -16488,5 +16488,25 @@ window.BC_SOURCES = {
    "url": "https://www.linmanuel.com/about/",
    "primary": true
   }
+ ],
+ "broadway-manhattan--lin-manuel-miranda": [
+  {
+   "title": "Lin-Manuel Miranda's biography",
+   "site": "Lin-Manuel Miranda 公式サイト",
+   "url": "https://www.linmanuel.com/about/",
+   "primary": true
+  },
+  {
+   "title": "In The Heights (Stage)",
+   "site": "Lin-Manuel Miranda 公式サイト",
+   "url": "https://www.linmanuel.com/project/in-the-heights/",
+   "primary": true
+  },
+  {
+   "title": "Hamilton - On Broadway",
+   "site": "Broadway.org（The Broadway League）",
+   "url": "https://www.broadway.org/shows/hamilton?l=1",
+   "primary": true
+  }
  ]
 };
