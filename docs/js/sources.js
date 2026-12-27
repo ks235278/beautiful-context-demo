@@ -16508,5 +16508,31 @@ window.BC_SOURCES = {
    "url": "https://www.broadway.org/shows/hamilton?l=1",
    "primary": true
   }
+ ],
+ "kojiki--sushun-tenno": [
+  {
+   "title": "古事記下巻",
+   "site": "国立公文書館デジタルアーカイブ",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/NAJDA-137-0014_%E5%8F%A4%E4%BA%8B%E8%A8%98_%E4%B8%8B.pdf#page=59",
+   "primary": true
+  },
+  {
+   "title": "『古事記』あらすじ",
+   "site": "國學院大學 古典文化学事業",
+   "url": "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/",
+   "primary": true
+  },
+  {
+   "title": "2.日本書紀",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/02.html",
+   "primary": true
+  },
+  {
+   "title": "第223章 崇峻天皇の暗殺",
+   "site": "古典ライブラリー",
+   "url": "https://kotenlibrary.jp/nihonshoki/223/",
+   "primary": false
+  }
  ]
 };

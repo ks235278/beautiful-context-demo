@@ -3882,6 +3882,13 @@
       credit: '作者 Luke Harold／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_Walk_of_Fame_ceremony_(32253127108)_(cropped).jpg',
       summary: 'ブロードウェイ作品『ハミルトン』『イン・ザ・ハイツ』の作者で、作詞作曲家、俳優、プロデューサー、監督として活動する。'
+    },
+    gSushunTenno: {
+      title: '崇峻天皇', type: '人物', year: '0536', creator: '天皇（生年不詳–592）',
+      slug: 'sushun-tenno', order: 562, image: 'img/works/sushun-tenno.jpg',
+      credit: '作者 明治天皇聖徳奉讃会／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Sushun.jpg',
+      summary: '記紀系譜上の第32代天皇。『古事記』では長谷部若雀天皇と記され、倉梯の柴垣宮にいたとある。'
     }
   };
 
@@ -23021,6 +23028,34 @@
           '<p><strong>ブロードウェイの舞台で上演された『イン・ザ・ハイツ』は、リン＝マニュエル・ミランダが音楽と歌詞を手がけた作品である。</strong></p>' +
           '<p>ミランダの公式サイトによれば、このミュージカルはニューヨークのワシントン・ハイツを舞台に、角のボデガや開いた窓、三世代の音楽が息づく地域を描く。街角の暮らしを歌にする作品が、ブロードウェイの劇場へ歩み出た。</p>' +
           '<p>同サイトのクレジットには、ミランダが構想、作曲、作詞を担い、トーマス・カイルが演出したオリジナル・ブロードウェイ公演とある。大通りの名は劇場界の呼び名にもなり、そこで上演された作品の作者としてミランダへつながる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kojiki--sushun-tenno',
+      createdAt: '2026-12-27T14:02:38.401Z',
+      updatedAt: '2026-12-27T14:02:38.401Z',
+      a: W.gKojiki,
+      b: W.gSushunTenno,
+      context: {
+        routeName: '書かれない事件',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '暗殺記事の不在',
+        score: [4, 3, 4, 5],
+        headline: '天皇の名は残る\n暗殺の記録はない',
+        slug: 'kojiki--sushun-tenno',
+        relation: '『古事記』 ── 暗殺記事の不在 ── 崇峻天皇',
+        leftStation: '『古事記』',
+        rightStation: '崇峻天皇',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>『古事記』は崇峻天皇を「長谷部若雀天皇」と記す一方、蘇我馬子が関わった暗殺の経緯は載せず、宮と治世、陵を短く記している。</strong></p>' +
+          '<p>崇峻天皇の条は、倉梯の柴垣宮で天下を治めたことと、御陵の場所を記す簡潔な系譜記事である。國學院大學の解説も、『古事記』が崇峻天皇について皇位継承や皇族、年齢、陵などを記すと整理している。</p>' +
+          '<p>これに対して『日本書紀』は、崇峻天皇五年の記事で蘇我馬子が東漢直駒に天皇を殺させた経緯を記す。二つの史書の違いは、同じ天皇の生涯を語るとき、何を事件として書き残すかの差として読める。</p>'
       }
     }
   ];
