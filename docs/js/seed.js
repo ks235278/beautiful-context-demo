@@ -3805,6 +3805,13 @@
       credit: '作者 キネマ旬報社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1967-January-Special-3.jpg',
       summary: '小説家、劇作家、演出家。『砂の女』『箱男』など、ジャンルを越えて読み継がれる作品を残した。'
+    },
+    gTheSicknessUntoDeath: {
+      title: '『死に至る病』', type: '書籍', year: '1849', creator: 'セーレン・キェルケゴール',
+      slug: 'the-sickness-unto-death', order: 551, image: 'img/works/the-sickness-unto-death.jpg',
+      credit: '作者 Juan de Flandes／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Juan_de_Flandes_001.jpg',
+      summary: 'キェルケゴールがアンティ＝クリマクスの筆名で刊行した哲学書。絶望を「死に至る病」と捉え、自己と信仰の関係を論じる。'
     }
   };
 
@@ -22580,6 +22587,34 @@
           '<p><strong>『DEATH STRANDING 2: ON THE BEACH』は、安部公房の短編「なわ」の比喩を引き継ぎ、さらに随筆「『今日』をさぐる執念」から短文を引用している。</strong></p>' +
           '<p>「なわ」では、縄は善い空間を引き寄せ、棒は悪い空間を遠ざける道具として語られる。前作に続き、本作でもこの対比が、他者とのつながりや排除を考える比喩として用いられている。</p>' +
           '<p>安部公房の言葉は、つながりの説明だけでなく、未来と現在の隔たりを示す引用としても置かれた。ゲームの公式紹介が掲げる問いは「我々はつながるべきだったのか」。縄と棒の二つの道具から、つながった先にあるものを問う言葉へ、参照は広がっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-karl-jaspers--the-sickness-unto-death',
+      createdAt: '2026-12-27T08:10:09.557Z',
+      updatedAt: '2026-12-27T08:10:09.557Z',
+      a: W.gKarlJaspers,
+      b: W.gTheSicknessUntoDeath,
+      context: {
+        routeName: '絶望の読解',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『世界観の心理学』',
+        score: [3, 4, 4, 5],
+        headline: '精神の観察に\n絶望を持ち込む',
+        slug: 'karl-jaspers--the-sickness-unto-death',
+        relation: 'カール・ヤスパース ── 『世界観の心理学』 ── 『死に至る病』',
+        leftStation: 'ヤスパース',
+        rightStation: '死に至る病',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ヤスパースは『世界観の心理学』に、キルケゴールの『死に至る病』を多く引用する一章を設けた。</strong></p>' +
+          '<p>その章は「キルケゴール報告」と呼ばれ、『不安の概念』とともにキルケゴールの考えをたどる。『死に至る病』で扱われる絶望は、日常語の落胆ではなく、自己が自己との関係を失うあり方として論じられる。</p>' +
+          '<p>医学を学び精神医学の方法論にも取り組んだヤスパースは、世界観を心理学的に「理解」する仕事から哲学へ移っていった。彼の本は、キルケゴールの絶望を精神の見取り図に置き直す読解の場でもあった。病名のような題が指すのは身体ではなく、自己をどう生きるかという問いである。</p>'
       }
     }
   ];

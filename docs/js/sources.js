@@ -16212,5 +16212,31 @@ window.BC_SOURCES = {
    "url": "https://www.kojimaproductions.jp/en/death-stranding-2",
    "primary": true
   }
+ ],
+ "karl-jaspers--the-sickness-unto-death": [
+  {
+   "title": "カール・ヤスパース",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%A4%E3%82%B9%E3%83%91%E3%83%BC%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "死に至る病",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AD%BB%E3%81%AB%E8%87%B3%E3%82%8B%E7%97%85",
+   "primary": false
+  },
+  {
+   "title": "Psychologie der Weltanschauungen",
+   "site": "Karl Jaspers-Stiftung",
+   "url": "https://jaspers-stiftung.ch/de/karl-jaspers/psychologie-der-weltanschauungen",
+   "primary": true
+  },
+  {
+   "title": "Die Krankheit zum Tode",
+   "site": "Google Books",
+   "url": "https://books.google.com/books/about/Die_Krankheit_zum_Tode.html?id=w0MYAAAAYAAJ",
+   "primary": true
+  }
  ]
 };
