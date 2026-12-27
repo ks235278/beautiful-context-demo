@@ -15942,5 +15942,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B1%E3%82%A4%E3%83%B3",
    "primary": false
   }
+ ],
+ "elizabeth-taylor--agatha-christie": [
+  {
+   "title": "エリザベス・テイラー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B9%E3%83%BB%E3%83%86%E3%82%A4%E3%83%A9%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "The Mirror Crack'd from Side to Side",
+   "site": "Agatha Christie（公式）",
+   "url": "https://www.agathachristie.com/en/stories/the-mirror-crackd-from-side-to-side",
+   "primary": true
+  },
+  {
+   "title": "The Mirror Crack'd - 1980",
+   "site": "Agatha Christie（公式）",
+   "url": "https://www.agathachristie.com/en/film-and-tv/the-mirror-crackd-1980",
+   "primary": true
+  },
+  {
+   "title": "The Mirror Crack'd",
+   "site": "British Film Institute",
+   "url": "https://player.bfi.org.uk/rentals/film/watch-the-mirror-crackd-1981-online",
+   "primary": false
+  }
  ]
 };

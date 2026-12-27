@@ -3744,6 +3744,13 @@
       credit: '作者 Gage Skidmore from Peoria, AZ, United States of America／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Vin_Diesel_2013_SDCC_(cropped).jpg',
       summary: 'アメリカの俳優、映画監督、映画プロデューサー。『ワイルド・スピード』シリーズなどで知られる。'
+    },
+    gAgathaChristie: {
+      title: 'アガサ・クリスティ', type: '人物', year: '1890', creator: '推理作家（1890–1976）',
+      slug: 'agatha-christie', order: 542, image: 'img/works/agatha-christie.jpg',
+      credit: '作者 Joop van Bilsen for Anefo／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg',
+      summary: 'ポアロやミス・マープルを生んだイギリスの推理作家。小説や戯曲を多数発表した。'
     }
   };
 
@@ -22183,6 +22190,34 @@
           '<p><strong>2015年10月23日公開の『ラスト・ウィッチ・ハンター』で、長年の友人だったマイケル・ケインとヴィン・ディーゼルは初めて共演した。</strong></p>' +
           '<p>二人の出会いは映画の現場ではない。ケインは回想録で、約30年前の夕食会でディーゼルに会い、その場で「息子だ」と紹介したこと、以来親しい友人であることを記している。</p>' +
           '<p>ディーゼルも2015年の取材で、二人は以前から一緒に映画を作りたいと思っていたと語った。『ワイルド・スピード』への出演をケインが運転への不安からためらうなか、企画が持ち上がったのがこの作品だった。AFIの記録では、ディーゼルはカウルダー役、ケインはドラン役。誕生日や公開日が並ぶ暦の欄から見えてくるのは、公開日を待ってようやく結ばれた旧友の仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elizabeth-taylor--agatha-christie',
+      createdAt: '2026-12-27T03:07:28.054Z',
+      updatedAt: '2026-12-27T03:07:28.054Z',
+      a: W.gElizabethTaylor,
+      b: W.gAgathaChristie,
+      context: {
+        routeName: '原作から映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『鏡は横にひび割れて』の映画化',
+        score: [3, 4, 4, 3],
+        headline: '村の謎が映画になり、\nテイラーが主演した。',
+        slug: 'elizabeth-taylor--agatha-christie',
+        relation: 'エリザベス・テイラー ── 『鏡は横にひび割れて』の映画化 ── アガサ・クリスティ',
+        leftStation: 'エリザベス・テイラー',
+        rightStation: 'アガサ・クリスティ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>アガサ・クリスティのミス・マープル小説『鏡は横にひび割れて』は1980年に映画化され、エリザベス・テイラーが主演の一人として出演した。</strong></p>' +
+          '<p>原作は1962年刊行。舞台はミス・マープルが暮らすセント・メアリ・ミードで、映画スターの来訪によって村の日常に華やかさと緊張が持ち込まれる。クリスティの公式サイトは、この小説を戦後の社会変化を映す村のミステリーとして紹介している。</p>' +
+          '<p>映画は題名を『The Mirror Crack’d』と短くし、テイラーは映画スターのマリーナ・ラッドを演じた。物語の核となる村と探偵は引き継がれ、スターの顔と存在感がスクリーン上の中心に加わる。原作から映画へ、謎を運ぶ舞台は保たれながら、観客の視線を集める役者もまた作品の見どころとなった。</p>'
       }
     }
   ];
