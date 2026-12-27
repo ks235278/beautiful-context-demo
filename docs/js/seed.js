@@ -4008,6 +4008,13 @@
       credit: '作者 Underwood & Underwood／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:F._W._Murnau_circa_1920-1930.jpg',
       summary: 'ドイツの映画監督。『吸血鬼ノスフェラトゥ』『最後の人』『サンライズ』などで知られる。'
+    },
+    gShigeruYoshida: {
+      title: '吉田茂', type: '人物', year: '1878', creator: '政治家（1878–1967）',
+      slug: 'shigeru-yoshida', order: 580, image: 'img/works/shigeru-yoshida.jpg',
+      credit: '吉田茂の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yoshida_Shigeru_ca._1950.jpg',
+      summary: '外交官を経て戦後の首相となり、1946年から54年までの間に5度政権を担った。'
     }
   };
 
@@ -23708,6 +23715,34 @@
           '<p><strong>ゲーテの戯曲『ファウスト』は、1926年、F・W・ムルナウ監督のサイレント映画としてスクリーンに移された。</strong></p>' +
           '<p>映画は戯曲だけをなぞったものではない。ムルナウ財団の作品記録は、民間伝承とクリストファー・マーロウ、ゲーテによる戯曲のモチーフをもとにした作品と説明し、脚本をハンス・キューザー、監督をムルナウと記す。</p>' +
           '<p>ここにあるのは、よく知られた作者と作品の関係の、その先だ。ゲーテの言葉の舞台を、ムルナウは光と影、スタジオの空間、特殊効果を使う映画へ組み替えた。『ファウスト』という題を共有しながら、伝承や別の戯曲も重ねて、映画独自のかたちを作ったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-eisaku-sato--shigeru-yoshida',
+      createdAt: '2026-12-27T23:05:38.229Z',
+      updatedAt: '2026-12-27T23:05:38.229Z',
+      a: W.gEisakuSato,
+      b: W.gShigeruYoshida,
+      context: {
+        routeName: '官房長官への抜擢',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第2次吉田内閣',
+        score: [3, 3, 4, 3],
+        headline: '吉田内閣の発足で\n佐藤は官房長官に',
+        slug: 'eisaku-sato--shigeru-yoshida',
+        relation: '佐藤栄作 ── 第2次吉田内閣 ── 吉田茂',
+        leftStation: '佐藤栄作',
+        rightStation: '吉田茂',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1948年、第2次吉田内閣の発足時、佐藤栄作は議員ではないまま官房長官に抜擢された。</strong></p>' +
+          '<p>その年の10月、芦田内閣の総辞職を受けて吉田茂が組閣した。佐藤は鉄道省・運輸省の官僚を経て退官したばかりで、国会に議席を持たずに政権の中枢へ入った。</p>' +
+          '<p>吉田は外交官出身で、戦後は首相を5度務めた。国立公文書館の解説も、佐藤が1948年に第2次吉田内閣の官房長官に抜擢されたと記す。二人の接点は、のちの首相とその側近という後年の呼び名より先に、内閣の最初の人事として記録されている。</p>'
       }
     }
   ];

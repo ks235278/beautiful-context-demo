@@ -16980,5 +16980,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/F%E3%83%BBW%E3%83%BB%E3%83%A0%E3%83%AB%E3%83%8A%E3%82%A6",
    "primary": false
   }
+ ],
+ "eisaku-sato--shigeru-yoshida": [
+  {
+   "title": "佐藤栄作が授章した外国の栄典",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/ayumi/contents5_02/",
+   "primary": true
+  },
+  {
+   "title": "吉田茂｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/350/",
+   "primary": true
+  },
+  {
+   "title": "佐藤栄作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%A0%84%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "File:Yoshida Shigeru ca. 1950.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Yoshida_Shigeru_ca._1950.jpg",
+   "primary": false
+  }
  ]
 };
