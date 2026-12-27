@@ -16828,5 +16828,25 @@ window.BC_SOURCES = {
    "url": "https://www.city.yao.osaka.jp/bunka_sports_event/bunka_geijutsu_reikishi/1011330/1012657/1012663.html",
    "primary": true
   }
+ ],
+ "taisho-emperor--harajuku-station": [
+  {
+   "title": "大正天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "原宿駅",
+   "site": "昭和館デジタルアーカイブ",
+   "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90023535",
+   "primary": true
+  },
+  {
+   "title": "明治神宮 日本一の初詣客が来る原宿駅「3月リニューアルで木造駅舎にさようなら？」",
+   "site": "文春オンライン",
+   "url": "https://bunshun.jp/articles/-/22901?page=2",
+   "primary": false
+  }
  ]
 };

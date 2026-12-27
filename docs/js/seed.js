@@ -3959,6 +3959,13 @@
       credit: '今東光の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kon_Toukou.jpg',
       summary: '明治から昭和にかけて活動した小説家、僧侶、政治家。『お吟さま』で直木賞を受賞した。'
+    },
+    gHarajukuStation: {
+      title: '原宿駅', type: '場所', year: '1924', creator: '日本国有鉄道',
+      slug: 'harajuku-station', order: 573, image: 'img/works/harajuku-station.jpg',
+      credit: '作者 MaedaAkihiko／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JRE_Harajuku-STA_East-side.jpg',
+      summary: '東京都渋谷区にある山手線の駅。明治神宮への参拝客増加を受け、1924年に駅舎が改築された。'
     }
   };
 
@@ -23463,6 +23470,34 @@
           '<p><strong>『ブラッサム』の左良太は、作家・今東光をモデルにした人物だと報じられている。</strong></p>' +
           '<p>左は大阪出身の作家志望で、珠と「悠樂軒」で出会う青年である。Japaaanの記事は、宇野千代と交流した文学青年としての今東光を紹介し、ドラマの左良太のモデルだと記す。</p>' +
           '<p>ただし、ドラマは宇野千代をモデルにしつつ、生涯を大胆に再構成したオリジナルの物語だ。NHKの発表資料は左良太と今東光の対応を明記していないため、この接点は報道に基づくものとして読むのがよい。1898年生まれの今東光は、小説家として活動したのち僧侶・政治家にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-taisho-emperor--harajuku-station',
+      createdAt: '2026-12-27T20:11:44.675Z',
+      updatedAt: '2026-12-27T20:11:44.675Z',
+      a: W.gTaishoEmperor,
+      b: W.gHarajukuStation,
+      context: {
+        routeName: '療養の出発点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '宮廷ホームから葉山へ',
+        score: [4, 4, 4, 3],
+        headline: '療養へ向かう列車は\n原宿の片隅から出た',
+        slug: 'taisho-emperor--harajuku-station',
+        relation: '大正天皇 ── 宮廷ホームから葉山へ ── 原宿駅',
+        leftStation: '大正天皇',
+        rightStation: '原宿駅',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>大正天皇は1926年、原宿駅の宮廷ホームから葉山御用邸へ向かい、その地で崩御した。</strong></p>' +
+          '<p>原宿駅の北側にある宮廷ホームは、御用邸で静養する大正天皇らが宮城から地方へ鉄道で移動するため、1925年に設けられた。一般の乗降場から離れた小さなホームが、皇室の移動を支える場所になった。</p>' +
+          '<p>翌年の夏、大正天皇はそこから葉山へ出発した。原宿駅の駅舎自体は参拝客の増加を受けて1924年に改築されたものだが、その北側には翌年、天皇の療養への出発点となるホームが加わった。現在の駅のにぎわいからは見えにくい、二つの異なる役割が隣り合っていた。</p>'
       }
     }
   ];
