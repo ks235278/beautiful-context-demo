@@ -15876,5 +15876,31 @@ window.BC_SOURCES = {
    "url": "https://www.cinemaclassics.jp/ozu/movie/2851/",
    "primary": true
   }
+ ],
+ "columbo--some-like-it-hot": [
+  {
+   "title": "Columbo co-creator solves his own mystery",
+   "site": "Jewish Journal",
+   "url": "https://jewishjournal.com/uncategorized/214525/columbo-co-creator-solves-his-own-mystery/",
+   "primary": false
+  },
+  {
+   "title": "Some Like It Hot (1959)",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/films/29162-some-like-it-hot",
+   "primary": true
+  },
+  {
+   "title": "Some Like It Hot",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/53017-some-likeithot",
+   "primary": true
+  },
+  {
+   "title": "刑事コロンボ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%88%91%E4%BA%8B%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%9C",
+   "primary": false
+  }
  ]
 };

@@ -3723,6 +3723,13 @@
       credit: '作者 Chris Favero from USA／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Iron_Man_Mk4_(14041231165).jpg',
       summary: 'マーベル・コミックのアメリカン・コミックス。トニー・スタークがパワードアーマーをまとい、アイアンマンとして活動する。'
+    },
+    gSomeLikeItHot: {
+      title: 'ビリー・ワイルダー『お熱いのがお好き』', type: '映画', year: '1959', creator: 'ビリー・ワイルダー',
+      slug: 'some-like-it-hot', order: 539, image: 'img/works/some-like-it-hot.jpg',
+      credit: '作者 Designed by Macario Gómez Quibus . "Copyright 1959 – United ／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Some_Like_It_Hot_(1959_poster).png',
+      summary: 'ギャングの殺人を目撃した二人の音楽家が、身を隠すため女性バンドに加わるコメディ映画。'
     }
   };
 
@@ -22078,6 +22085,34 @@
           '<p><strong>1949年の『晩春』で父と娘を見つめた小津安二郎は、1953年の『東京物語』で親と子の関係を老夫婦と成長した子どもたちへ広げた。</strong></p>' +
           '<p>東京国立近代美術館フィルムセンターは、『東京物語』について、親と子の成長を通じて日本の家族制度がどう崩れるかを描こうとした小津の言葉を紹介する。同館はさらに、この作品を『晩春』の主題をより広く展開したものと位置づけている。</p>' +
           '<p>二作の脚本・監督欄には、小津と野田高梧の名が並ぶ。『晩春』の父と娘から、『東京物語』の尾道の老夫婦と東京の子どもたちへ。家族を見つめる視野の広がりを、同じ作り手たちの仕事の連なりとしてたどれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-columbo--some-like-it-hot',
+      createdAt: '2026-12-27T01:01:18.353Z',
+      updatedAt: '2026-12-27T01:01:18.353Z',
+      a: W.gColumbo,
+      b: W.gSomeLikeItHot,
+      context: {
+        routeName: 'ギャングの姓',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'スパッツ・コロンボ',
+        score: [4, 3, 4, 2],
+        headline: 'ギャングの姓が、\n名刑事の名に。',
+        slug: 'columbo--some-like-it-hot',
+        relation: '『刑事コロンボ』 ── スパッツ・コロンボ ── 『お熱いのがお好き』',
+        leftStation: '刑事コロンボ',
+        rightStation: 'お熱いのがお好き',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>刑事コロンボの姓は、『お熱いのがお好き』に登場するギャング、スパッツ・コロンボに由来する――脚本家ウィリアム・リンクはそう考えるようになった。</strong></p>' +
+          '<p>リンクとリチャード・レビンソンは、コロンボの名前の由来を長く思い出せず、いくつもの答えを口にしていた。リンクは後年、1959年の映画を見直し、ジョージ・ラフト演じるギャングのフルネームが「スパッツ・コロンボ」だと気づいたという。</p>' +
+          '<p>この映画を公開初日に見て、脚本も読み返していた二人にとって、その姓は記憶のどこかに残っていたのかもしれない。リンクはそれを刑事の名の出どころだと確信した。ただし、これは共同制作者の一人が後年に語った由来であり、命名時の記録で確定した話ではない。</p>'
       }
     }
   ];
