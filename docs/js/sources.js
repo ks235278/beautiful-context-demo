@@ -16304,5 +16304,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%AC%E3%83%8B%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC",
    "primary": false
   }
+ ],
+ "godzilla-1954--godzilla-raids-again": [
+  {
+   "title": "ゴジラ",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=15118",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=74177",
+   "primary": true
+  },
+  {
+   "title": "ゴジラ／ゴジラの逆襲",
+   "site": "東宝エンターテインメントオンライン",
+   "url": "https://tohoentertainmentonline.com/shop/e/eGS101/",
+   "primary": true
+  },
+  {
+   "title": "第2章 概論",
+   "site": "文化庁メディア芸術カレントコンテンツ",
+   "url": "https://mediag.bunka.go.jp/projects/project/images/tokusatsu-2013.pdf",
+   "primary": true
+  }
  ]
 };
