@@ -4043,6 +4043,13 @@
       credit: '作者 Harris & Ewing, photographer／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg',
       summary: 'アメリカ合衆国の政治家、政治学者。1913年から1921年まで第28代大統領を務めた。'
+    },
+    gDavidByrne: {
+      title: 'デヴィッド・バーン', type: '人物', year: '1952', creator: 'ミュージシャン、音楽プロデューサー（1952–）',
+      slug: 'david-byrne', order: 585, image: 'img/works/david-byrne.jpg',
+      credit: '作者 Fred von Lohmann／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Byrne_2006.jpg',
+      summary: 'トーキング・ヘッズの創設メンバーで、ソロでも活動するミュージシャン。音楽のほか、映画や舞台芸術にも取り組む。'
     }
   };
 
@@ -23911,6 +23918,34 @@
           '<p><strong>1856年12月28日に生まれたウィルソンは、1919年のパリ講和会議で山東のドイツ権益を日本が継承する決定に関わり、毛沢東の批判を受けた。</strong></p>' +
           '<p>第一次世界大戦後、中国は山東の権益回復を求めたが、ヴェルサイユ条約は旧ドイツ権益を日本に認めた。ウィルソンが唱えた民族自決の理念と、会議での決定との隔たりは、中国で抗議を呼んだ。</p>' +
           '<p>当時、湖南で論説を書いていた毛沢東は、1919年7月の文章でパリのウィルソンを「熱いフライパンの上のアリ」と描いた。会議の場で身動きが取れず、自分の考えを通せない姿への比喩である。二人を結ぶのは、後年の交流ではなく、講和の理念と山東問題をめぐる同時代の言葉だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rock-and-roll-hall-of-fame--david-byrne',
+      createdAt: '2026-12-28T01:37:27.368Z',
+      updatedAt: '2026-12-28T01:37:27.368Z',
+      a: W.gRockAndRollHallOfFame,
+      b: W.gDavidByrne,
+      context: {
+        routeName: '舞台の余韻',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ニューヨーク別館のビッグスーツ',
+        score: [4, 3, 4, 5],
+        headline: '音が消えたあとも、\n大きなスーツが残る。',
+        slug: 'rock-and-roll-hall-of-fame--david-byrne',
+        relation: 'ロックの殿堂 ── ニューヨーク別館のビッグスーツ ── デヴィッド・バーン',
+        leftStation: 'ロックの殿堂',
+        rightStation: 'デヴィッド・バーン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>ロックの殿堂のニューヨーク別館では、デヴィッド・バーンが舞台で着た大きなスーツが展示されていた。</strong></p>' +
+          '<p>そのスーツは、トーキング・ヘッズのコンサート映画『ストップ・メイキング・センス』で知られる衣装である。別館の「ニューヨーク・ロックス」展示は、ビリー・ジョエルの手書き歌詞ノートやCBGBの品々とともに、バーンのスーツを並べていた。</p>' +
+          '<p>別館は2008年にマンハッタンで開館し、2010年に閉館した。ライブの動きを包んだ服は、展示室では一つの街のロック史を伝える品となった。大きな輪郭だけが残るそのスーツから、ステージの身体と音楽の熱を想像できる。</p>'
       }
     }
   ];

@@ -17124,5 +17124,25 @@ window.BC_SOURCES = {
    "url": "https://manela.scholars.harvard.edu/sites/g/files/omnuum8061/files/manela/files/ahr2006.pdf",
    "primary": false
   }
+ ],
+ "rock-and-roll-hall-of-fame--david-byrne": [
+  {
+   "title": "Rock Lives in (and around) the Rock and Roll Hall of Fame Annex NYC",
+   "site": "Mix",
+   "url": "https://www.mixonline.com/blog/1608",
+   "primary": true
+  },
+  {
+   "title": "David Byrne",
+   "site": "Whitney Museum of American Art",
+   "url": "https://whitney.org/artists/5444",
+   "primary": true
+  },
+  {
+   "title": "David Byrne on ‘American Utopia,’ his bonkers new tour and whatever happened to that giant suit",
+   "site": "The Salt Lake Tribune（The Washington Post配信）",
+   "url": "https://www.sltrib.com/artsliving/music/2018/05/15/david-byrne-on-american-utopia-his-bonkers-new-tour-and-whatever-happened-to-that-giant-suit/",
+   "primary": true
+  }
  ]
 };
