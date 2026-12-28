@@ -17452,5 +17452,19 @@ window.BC_SOURCES = {
    "url": "https://books.google.com/books/about/Me.html?id=WP_y_Fm2_FoC",
    "primary": true
   }
+ ],
+ "the-great-gatsby--f-scott-fitzgerald": [
+  {
+   "title": "Digitization of The Great Gatsby Autograph Manuscript and Galleys",
+   "site": "Princeton University Library Manuscripts News",
+   "url": "https://manuscripts.blogs.princeton.edu/2013/05/24/538/",
+   "primary": true
+  },
+  {
+   "title": "F. Scott Fitzgerald Additional Papers",
+   "site": "Princeton University Library",
+   "url": "https://static-prod.lib.princeton.edu/sc/aids/fitzadd/",
+   "primary": true
+  }
  ]
 };
