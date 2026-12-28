@@ -17144,5 +17144,37 @@ window.BC_SOURCES = {
    "url": "https://www.sltrib.com/artsliving/music/2018/05/15/david-byrne-on-american-utopia-his-bonkers-new-tour-and-whatever-happened-to-that-giant-suit/",
    "primary": true
   }
+ ],
+ "john-lennon--yoko-ono": [
+  {
+   "title": "Yoko Ono: One Woman Show: 1960–1971 — Yoko Ono. London. 1966–69",
+   "site": "ニューヨーク近代美術館（MoMA）",
+   "url": "https://www.moma.org/audio/379",
+   "primary": true
+  },
+  {
+   "title": "Yoko Ono",
+   "site": "National Portrait Gallery",
+   "url": "https://www.npg.org.uk/collections/search/person/mp06553/yoko-ono",
+   "primary": true
+  },
+  {
+   "title": "Wedding Album - John Ono Lennon & Yoko Ono Lennon",
+   "site": "John Lennon公式サイト",
+   "url": "https://www.johnlennon.com/music/albums/wedding-album/",
+   "primary": true
+  },
+  {
+   "title": "ジョン・レノン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%8E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "オノ・ヨーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  }
  ]
 };

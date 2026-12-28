@@ -4050,6 +4050,13 @@
       credit: '作者 Fred von Lohmann／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Byrne_2006.jpg',
       summary: 'トーキング・ヘッズの創設メンバーで、ソロでも活動するミュージシャン。音楽のほか、映画や舞台芸術にも取り組む。'
+    },
+    gYokoOno: {
+      title: 'オノ・ヨーコ', type: '人物', year: '1933', creator: '芸術家・音楽家・平和活動家（1933–）',
+      slug: 'yoko-ono', order: 586, image: 'img/works/yoko-ono.jpg',
+      credit: '作者 Secretaría de Cultura de la Ciudad de México／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MEX_MM_CONFERENCIA_YOKO_ONO_(cropped).jpg',
+      summary: '東京生まれの日本人芸術家、音楽家、平和活動家。前衛芸術や音楽の分野で活動し、ジョン・レノンとは作品制作や平和運動でも協働した。'
     }
   };
 
@@ -23946,6 +23953,34 @@
           '<p><strong>ロックの殿堂のニューヨーク別館では、デヴィッド・バーンが舞台で着た大きなスーツが展示されていた。</strong></p>' +
           '<p>そのスーツは、トーキング・ヘッズのコンサート映画『ストップ・メイキング・センス』で知られる衣装である。別館の「ニューヨーク・ロックス」展示は、ビリー・ジョエルの手書き歌詞ノートやCBGBの品々とともに、バーンのスーツを並べていた。</p>' +
           '<p>別館は2008年にマンハッタンで開館し、2010年に閉館した。ライブの動きを包んだ服は、展示室では一つの街のロック史を伝える品となった。大きな輪郭だけが残るそのスーツから、ステージの身体と音楽の熱を想像できる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-lennon--yoko-ono',
+      createdAt: '2026-12-28T02:01:59.091Z',
+      updatedAt: '2026-12-28T02:01:59.091Z',
+      a: W.gJohnLennon,
+      b: W.gYokoOno,
+      context: {
+        routeName: '海を越えた出会い',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'インディカ・ギャラリー',
+        score: [3, 4, 5, 4],
+        headline: 'ロンドンの展示室で\n二つの表現が出会う',
+        slug: 'john-lennon--yoko-ono',
+        relation: 'ジョン・レノン ── インディカ・ギャラリー ── オノ・ヨーコ',
+        leftStation: 'ジョン・レノン',
+        rightStation: 'オノ・ヨーコ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1966年、ロンドンのインディカ・ギャラリーで、ジョン・レノンは日本人芸術家オノ・ヨーコの展示を訪れ、二人は出会った。</strong></p>' +
+          '<p>展示は、観客が作品に参加したり、想像の中で完成させたりするヨーコの実践をロンドンへ運んだものだった。ニューヨークの前衛芸術シーンで活動していた彼女の作品を、ビートルズのレノンがギャラリーで見る。海を渡ったのは作家だけでなく、見る側の習慣を揺さぶる表現でもあった。</p>' +
+          '<p>出会いから三年後の1969年、二人はジブラルタルで結婚した。結婚を機に作られた公式サイト掲載の『Wedding Album』は、二人の声や記者とのやりとりを収めた共同作であり、私的な出来事を公の平和運動へつなげた。ロンドンの展示室は、夫婦として、また表現者としての共同活動へ向かう入口になった。</p>'
       }
     }
   ];
