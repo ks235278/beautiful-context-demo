@@ -4282,6 +4282,13 @@
       credit: '作者 Georges Biard／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Harvey_Keitel_Cannes_2015.jpg',
       summary: 'アメリカの俳優。マーティン・スコセッシ監督の初長編映画で映画デビューした。'
+    },
+    gBenjaminFranklin: {
+      title: 'ベンジャミン・フランクリン', type: '人物', year: '1706', creator: '発明家・政治家（1706–1790）',
+      slug: 'benjamin-franklin', order: 620, image: 'img/works/benjamin-franklin.jpg',
+      credit: '作者 Joseph-Siffred Duplessis／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg',
+      summary: 'アメリカの政治家、著述家、科学者、発明家。避雷針の考案や独立宣言への署名でも知られる。'
     }
   };
 
@@ -25354,6 +25361,34 @@
           '<p><strong>スコセッシの初長編映画『ドアをノックするのは誰?』は、カイテルにとっても映画デビュー作だった。</strong></p>' +
           '<p>ニューヨーク大学の学生だったスコセッシは、脚本を教授に提出して映画制作へ進んだ。カイテルはオフ・ブロードウェイで舞台経験を積んだのち、新聞広告への応募をきっかけに主役に選ばれた。</p>' +
           '<p>作品は学生映画から長編へ育ち、1967年に『I Call First』の題で上映された。のちに『ドアをノックするのは誰?』と改題され、1969年に公開。一本の低予算映画が、監督と俳優それぞれの出発点として記録されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-david-hume--benjamin-franklin',
+      createdAt: '2026-12-28T22:37:28.115Z',
+      updatedAt: '2026-12-28T22:37:28.115Z',
+      a: W.gDavidHume,
+      b: W.gBenjaminFranklin,
+      context: {
+        routeName: '雷と思想',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '避雷針と書簡',
+        score: [4, 4, 4, 3],
+        headline: '雷を逃がす知恵が\n思想の往復もつないだ',
+        slug: 'david-hume--benjamin-franklin',
+        relation: 'デイヴィッド・ヒューム ── 避雷針と書簡 ── ベンジャミン・フランクリン',
+        leftStation: 'ヒューム',
+        rightStation: 'フランクリン',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>ヒュームとフランクリンは、思想を語り合うだけでなく、雷から建物を守る技術をめぐっても手紙を交わした。</strong></p>' +
+          '<p>1760年、フランクリンはヒュームに、貿易への嫉妬を論じたエッセイを読んだと書き、植民地との通商を疑う英国の見方を和らげる助けになると期待した。これは影響を一方通行で語るより、互いの考えを手紙で確かめ合った関係を示す。</p>' +
+          '<p>さらに1762年、フランクリンは雷から家を守る避雷針の仕組みをヒュームに詳しく説明した。ヒュームはその方法を哲学協会に伝え、改善案を返している。雷を地面へ導く金属の道筋のように、科学と思想も二人のあいだを行き来した。</p>'
       }
     }
   ];

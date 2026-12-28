@@ -18146,5 +18146,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%BB%E3%82%AB%E3%82%A4%E3%83%86%E3%83%AB",
    "primary": false
   }
+ ],
+ "david-hume--benjamin-franklin": [
+  {
+   "title": "To David Hume",
+   "site": "The Papers of Benjamin Franklin",
+   "url": "https://franklinpapers.org/toc?vol=9",
+   "primary": true
+  },
+  {
+   "title": "The Works of Benjamin Franklin, Vol. III Letters and Misc. Writings 1753-1763",
+   "site": "Online Library of Liberty",
+   "url": "https://staging.oll.libertyfund.org/titles/bigelow-the-works-of-benjamin-franklin-vol-iii-letters-and-misc-writings-1753-1763/read",
+   "primary": true
+  },
+  {
+   "title": "デイヴィッド・ヒューム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "ベンジャミン・フランクリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%B3",
+   "primary": false
+  }
  ]
 };
