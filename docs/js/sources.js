@@ -17538,5 +17538,25 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express",
    "primary": false
   }
+ ],
+ "salvador-dali--pablo-picasso": [
+  {
+   "title": "Picasso/Dalí. Dalí/Picasso",
+   "site": "バルセロナ・ピカソ美術館",
+   "url": "https://museupicassobcn.cat/en/whats-on/exhibition/picassodali-dalipicasso",
+   "primary": true
+  },
+  {
+   "title": "Opening the exhibition “Picasso/Dalí. Dalí/Picasso”",
+   "site": "バルセロナ・ピカソ美術館",
+   "url": "https://museupicassobcn.cat/en/whats-on/news/opening-exhibition-picassodali-dalipicasso",
+   "primary": true
+  },
+  {
+   "title": "サルバドール・ダリ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%83%90%E3%83%89%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%80%E3%83%AA",
+   "primary": false
+  }
  ]
 };
