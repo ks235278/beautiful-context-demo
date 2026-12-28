@@ -17636,5 +17636,25 @@ window.BC_SOURCES = {
    "url": "https://api.pageplace.de/preview/DT0400.9781137080622_A25461829/preview-9781137080622_A25461829.pdf#page=10",
    "primary": false
   }
+ ],
+ "hojoki--minamoto-no-yoshinaka": [
+  {
+   "title": "方丈記",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E4%B8%88%E8%A8%98",
+   "primary": false
+  },
+  {
+   "title": "方丈記",
+   "site": "ジャパンサーチ（国立国会図書館）",
+   "url": "https://jpsearch.go.jp/gallery/ndl-JRO9d9d7B0r",
+   "primary": true
+  },
+  {
+   "title": "養和の飢饉",
+   "site": "コトバンク（山川 日本史小辞典 改訂新版）",
+   "url": "https://kotobank.jp/word/%E9%A4%8A%E5%92%8C%E3%81%AE%E9%A3%A2%E9%A5%89-3132619",
+   "primary": true
+  }
  ]
 };

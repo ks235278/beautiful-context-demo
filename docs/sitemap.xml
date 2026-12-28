@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoshinaka/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shusaku-endo--hikaru-utada/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vincent-van-gogh--jean-francois-millet/</loc><lastmod>2026-12-28</lastmod></url>
@@ -191,7 +192,7 @@
   <url><loc>https://beautifulcontext.com/c/uchida-roan--voltaire/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/keith-emerson--higashi-nihon-daishinsai/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elton-john--george-michael/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoritomo/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--tsubouchi-shoyo/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/william-shakespeare--tsubouchi-shoyo/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fyodor-dostoevsky--kafka-the-trial/</loc><lastmod>2026-12-25</lastmod></url>
@@ -276,7 +277,7 @@
   <url><loc>https://beautifulcontext.com/c/blade-runner-2099--hunter-schafer/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-liszt--felix-mendelssohn/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vivien-leigh--gone-with-the-wind-novel/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kamakura--hojoki/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kamakura--hojoki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/blade-runner-2049--hampton-fancher/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/alfred-hitchcock--edgar-allan-poe/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jean-cocteau--daigaku-horiguchi/</loc><lastmod>2026-12-28</lastmod></url>
@@ -284,7 +285,7 @@
   <url><loc>https://beautifulcontext.com/c/kong-skull-island-2017--game-boy/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hayao-miyazaki--gedo-senki-2006/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/isao-tomita--keith-emerson/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/natsume-soseki--hojoki/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/natsume-soseki--hojoki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ministry-of-education-culture-sports-science-and-technology--maekawa-kihei/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/library-of-babel--jorge-luis-borges/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--frank-frazetta/</loc><lastmod>2026-12-24</lastmod></url>
@@ -740,6 +741,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/hojoki/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/minamoto-no-yoshinaka/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kazuo-ishiguro/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shusaku-endo/</loc><lastmod>2026-12-28</lastmod></url>
@@ -1014,7 +1017,6 @@
   <url><loc>https://beautifulcontext.com/w/keith-emerson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/elton-john/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-michael/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/hojoki/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/martini-cocktail/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/blade-runner-2099/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/inukai-tsuyoshi/</loc><lastmod>2026-12-25</lastmod></url>

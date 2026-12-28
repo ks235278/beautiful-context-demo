@@ -4158,6 +4158,13 @@
       credit: '成瀬巳喜男の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mikio_Naruse.jpg',
       summary: '東京生まれの映画監督。『めし』『浮雲』など、女性を主題にした作品を数多く手がけた。'
+    },
+    gMinamotoNoYoshinaka: {
+      title: '源義仲', type: '人物', year: '1154', creator: '武将（1154–1184）',
+      slug: 'minamoto-no-yoshinaka', order: 602, image: 'img/works/minamoto-no-yoshinaka.jpg',
+      credit: '源義仲の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoshinaka.jpg',
+      summary: '平安時代末期の武将。信濃で挙兵し、源平争乱のなかで京へ進出した。'
     }
   };
 
@@ -24642,6 +24649,34 @@
           '<p><strong>英国で小説を書くイシグロにとって、成瀬巳喜男の映画は、幼い日本の記憶を呼び起こす風景の一部だった。</strong></p>' +
           '<p>イシグロは五歳で長崎から英国へ移り、二十代半ばに第一作を書いた。2015年のインタビューで、当時の日本映画に惹かれた時期があり、成瀬映画を見ると戦争による日本の変化が見えると語っている。</p>' +
           '<p>映画の映像は、彼が覚えていた日本と、本や漫画から思い描いた日本に重なった。その記憶が薄れていくなか、彼は小説のなかに自分なりの日本を作ろうとした。東京で庶民の暮らしを撮り、女性を主題にした成瀬の映画は、遠い国で書かれる小説の内側に、ひとつの時代の景色を残す手がかりとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hojoki--minamoto-no-yoshinaka',
+      createdAt: '2026-12-28T11:41:34.372Z',
+      updatedAt: '2026-12-28T11:41:34.372Z',
+      a: W.gHojoki,
+      b: W.gMinamotoNoYoshinaka,
+      context: {
+        routeName: '飢饉の背景',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '養和の飢饉',
+        score: [3, 3, 4, 4],
+        headline: '草庵に書かれぬ\n武力蜂起の影',
+        slug: 'hojoki--minamoto-no-yoshinaka',
+        relation: '『方丈記』 ── 養和の飢饉 ── 源義仲',
+        leftStation: '方丈記',
+        rightStation: '源義仲',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>源義仲の挙兵と追討は、『方丈記』が記す養和の飢饉を拡大させた要因の一つとされるが、作品はその戦乱の影響に触れていない。</strong></p>' +
+          '<p>『方丈記』は、1181～82年ごろの飢饉を、旱魃や大風、洪水で五穀が実らず、翌年には疫病も重なった災厄として描く。国立国会図書館のジャパンサーチも、作品を源平争乱期の世相と災害を記したものと紹介している。</p>' +
+          '<p>一方、山川出版社の日本史小辞典は、養和の飢饉の被害が平氏に大きな打撃を与え、源平合戦の結果にも影響したと説明する。義仲はその同時代の武将であり、飢饉の記録と戦乱の歴史は重なっている。ただし作品が選んだのは人々の飢えの光景で、武力蜂起との因果は本文の外に置かれた。</p>'
       }
     }
   ];
