@@ -17098,5 +17098,31 @@ window.BC_SOURCES = {
    "url": "https://eiga.com/movie/6260/",
    "primary": false
   }
+ ],
+ "mao-zedong--woodrow-wilson": [
+  {
+   "title": "毛沢東",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
+   "primary": false
+  },
+  {
+   "title": "ウッドロウ・ウィルソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%83%E3%83%89%E3%83%AD%E3%82%A6%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Japanese-American Relations at the Turn of the Century, 1900–1922",
+   "site": "U.S. Department of State, Office of the Historian",
+   "url": "https://history.state.gov/milestones/1899-1913/japanese-relations",
+   "primary": true
+  },
+  {
+   "title": "Imagining Woodrow Wilson in Asia",
+   "site": "The American Historical Review / Oxford Academic",
+   "url": "https://manela.scholars.harvard.edu/sites/g/files/omnuum8061/files/manela/files/ahr2006.pdf",
+   "primary": false
+  }
  ]
 };

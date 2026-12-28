@@ -4036,6 +4036,13 @@
       credit: '作者 Wire photo／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jack_Lemmon_-_1968.jpg',
       summary: 'アメリカの俳優。ビリー・ワイルダー監督の『お熱いのがお好き』で主演の一人を務めた。'
+    },
+    gWoodrowWilson: {
+      title: 'ウッドロウ・ウィルソン', type: '人物', year: '1856', creator: '政治家・政治学者（1856–1924）',
+      slug: 'woodrow-wilson', order: 584, image: 'img/works/woodrow-wilson.jpg',
+      credit: '作者 Harris & Ewing, photographer／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg',
+      summary: 'アメリカ合衆国の政治家、政治学者。1913年から1921年まで第28代大統領を務めた。'
     }
   };
 
@@ -23876,6 +23883,34 @@
           '<p><strong>『お熱いのがお好き』は、ジャック・レモンがビリー・ワイルダー監督と組んだ七作品の最初の一本である。</strong></p>' +
           '<p>1959年の映画で、レモンはトニー・カーティス、マリリン・モンローとともに主演に名を連ねる。監督は当初、別の配役も検討したが、最終的にレモンがジェリー役を担った。</p>' +
           '<p>この出会いは一度きりでは終わらない。AFIの記録によれば、レモンは1959年から1981年にかけてワイルダー監督作に計七本出演し、『アパートの鍵貸します』や『フロント・ページ』でも組んだ。一本のコメディで始まった関係が、二十年以上にわたる仕事の往来へ広がったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mao-zedong--woodrow-wilson',
+      createdAt: '2026-12-28T01:12:15.212Z',
+      updatedAt: '2026-12-28T01:12:15.212Z',
+      a: W.gMaoZedong,
+      b: W.gWoodrowWilson,
+      context: {
+        routeName: '山東の講和',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'パリ講和会議',
+        score: [4, 4, 5, 4],
+        headline: '講和の理想は、\n山東で揺れた。',
+        slug: 'mao-zedong--woodrow-wilson',
+        relation: '毛沢東 ── パリ講和会議 ── ウッドロウ・ウィルソン',
+        leftStation: '毛沢東',
+        rightStation: 'ウッドロウ・ウィルソン',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>1856年12月28日に生まれたウィルソンは、1919年のパリ講和会議で山東のドイツ権益を日本が継承する決定に関わり、毛沢東の批判を受けた。</strong></p>' +
+          '<p>第一次世界大戦後、中国は山東の権益回復を求めたが、ヴェルサイユ条約は旧ドイツ権益を日本に認めた。ウィルソンが唱えた民族自決の理念と、会議での決定との隔たりは、中国で抗議を呼んだ。</p>' +
+          '<p>当時、湖南で論説を書いていた毛沢東は、1919年7月の文章でパリのウィルソンを「熱いフライパンの上のアリ」と描いた。会議の場で身動きが取れず、自分の考えを通せない姿への比喩である。二人を結ぶのは、後年の交流ではなく、講和の理念と山東問題をめぐる同時代の言葉だ。</p>'
       }
     }
   ];
