@@ -4193,6 +4193,13 @@
       credit: '作者 Yoshio Kohara／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio_(10).jpg',
       summary: '広島県呉市の博物館。呉の歴史や造船などの科学技術を紹介し、戦艦「大和」の模型や関連資料を展示する。'
+    },
+    gHenryStimson: {
+      title: 'ヘンリー・スティムソン', type: '人物', year: '1867', creator: 'アメリカの政治家（1867–1950）',
+      slug: 'henry-stimson', order: 607, image: 'img/works/henry-stimson.jpg',
+      credit: '作者 Harris & Ewing／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Henry_Stimson,_Harris_%26_Ewing_bw_photo_portrait,_1929.jpg',
+      summary: '米国の政治家。第二次世界大戦中は陸軍長官としてマンハッタン計画を監督した。'
     }
   };
 
@@ -24845,6 +24852,34 @@
           '<p><strong>呉海軍工廠で建造された「大和」は、呉市海事歴史科学館で10分の1模型と関連資料になり、今もその建造の地の歴史を伝えている。</strong></p>' +
           '<p>全長26.3メートルの模型は、設計図や写真、潜水調査の水中映像をもとに再現された。館内では計画から建造、その技術や艦の生涯、乗艦した人々まで紹介する。</p>' +
           '<p>館が伝えるのは艦の大きさだけではない。呉の街が海軍工廠とともに発展した歴史や、造船を支えた科学技術も展示の軸だ。実物の船体が海底にある一方、模型と資料は、建造された街でその記録を読み直す入口になっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-harry-s-truman--henry-stimson',
+      createdAt: '2026-12-28T15:53:47.398Z',
+      updatedAt: '2026-12-28T15:53:47.398Z',
+      a: W.gHarrySTruman,
+      b: W.gHenryStimson,
+      context: {
+        routeName: '京都を除く判断',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '京都への原爆投下回避',
+        score: [4, 4, 5, 4],
+        headline: '京都を候補から外す\n大統領を動かした長官',
+        slug: 'harry-s-truman--henry-stimson',
+        relation: 'ハリー・S・トルーマン ── 京都への原爆投下回避 ── ヘンリー・スティムソン',
+        leftStation: 'トルーマン',
+        rightStation: 'スティムソン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1945年7月、ヘンリー・スティムソンは京都を原爆投下候補から外すようトルーマンに働きかけ、トルーマンも同意した。</strong></p>' +
+          '<p>候補地を検討した軍の委員会は、京都を人口の多い都市で、原爆の効果を測るうえでも有利な場所と見ていた。スティムソンは京都の歴史的・宗教的な意味に加え、破壊すれば戦後に日本との関係を損なう懸念をトルーマンに伝えた。</p>' +
+          '<p>トルーマンの日記にも、京都など旧都への投下を避け、軍事目標に限る考えが記されている。米国立公園局は、スティムソンが目標委員会に京都を攻撃対象にしないよう求めたと紹介する。京都が除外された経緯には文化財保護と戦略上の判断が重なり、二人の関与はその接点にあった。</p>'
       }
     }
   ];

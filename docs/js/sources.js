@@ -17762,5 +17762,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
    "primary": false
   }
+ ],
+ "harry-s-truman--henry-stimson": [
+  {
+   "title": "ハリー・S・トルーマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BBS%E3%83%BB%E3%83%88%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "ヘンリー・スティムソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%86%E3%82%A3%E3%83%A0%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Manhattan Project Leaders: Henry L. Stimson",
+   "site": "U.S. National Park Service",
+   "url": "https://home.nps.gov/people/manhattan-project-leaders-henry-l-stimson.htm",
+   "primary": true
+  },
+  {
+   "title": "From Kyoto to Baghdad to Tehran",
+   "site": "Getty Publications",
+   "url": "https://www.getty.edu/publications/cultural-heritage-mass-atrocities/part-5/28-sagan/",
+   "primary": false
+  }
  ]
 };
