@@ -17196,5 +17196,31 @@ window.BC_SOURCES = {
    "url": "https://catalog.afi.com/Catalog/MovieDetails/69901",
    "primary": true
   }
+ ],
+ "abe-kobo--lewis-carroll": [
+  {
+   "title": "安部公房の最初の作品集「壁」―フランツ・カフカとルイス・キャロルの影響",
+   "site": "九州大学学術情報リポジトリ",
+   "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/5440/slc009p019.pdf#page=4",
+   "primary": false
+  },
+  {
+   "title": "安部公房",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%83%A8%E5%85%AC%E6%88%BF",
+   "primary": false
+  },
+  {
+   "title": "ルイス・キャロル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%82%B9%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "The Lewis Carroll Collections",
+   "site": "Christ Church, University of Oxford",
+   "url": "https://www.chch.ox.ac.uk/college/library-archives/lewis-carroll-collection",
+   "primary": true
+  }
  ]
 };
