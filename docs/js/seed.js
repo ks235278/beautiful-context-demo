@@ -4125,6 +4125,13 @@
       credit: '作者 Allan Warren／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_33_Allan_Warren.jpg',
       summary: '英国王室の一員で、エリザベス2世の王配。エディンバラ公爵として知られ、長年にわたり複数の大学で総長を務めた。'
+    },
+    gOrientExpressMurder2015Drama: {
+      title: '『オリエント急行殺人事件』', type: 'ドラマ', year: '2015', creator: '三谷幸喜（脚本）',
+      slug: 'orient-express-murder-2015-drama', order: 597, image: 'img/works/orient-express-murder-2015-drama.jpg',
+      credit: '作者 SL Story\'s／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JR%E6%9D%B1%E6%97%A5%E6%9C%AC_C58%E5%BD%A2239%E5%8F%B7%E6%A9%9F.JPG',
+      summary: 'アガサ・クリスティーの小説を原作に、三谷幸喜が脚本を手がけたフジテレビの二夜連続ドラマ。物語の舞台を昭和初期の日本に移した。'
     }
   };
 
@@ -24469,6 +24476,34 @@
           '<p><strong>坪内逍遥が訳した『リチャード三世』は、約一世紀後の舞台でも使われている。</strong></p>' +
           '<p>EPADの舞台芸術アーカイブによれば、鮭スペアレ版『リチャード三世』は2021年に上演され、翻訳者として坪内逍遥を記録する。シェイクスピアの戯曲が、逍遥の日本語を通して現代の俳優の声に渡った。</p>' +
           '<p>国立国会図書館の書誌には、逍遥訳の『リチャード三世』が早稲田大学出版部から1918年に刊行された記録がある。YPAMの2025年公演案内も、同作の訳を坪内逍遥と明記する。翻訳は書物の中にとどまらず、時代を越えて上演の言葉となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-agatha-christie--orient-express-murder-2015-drama',
+      createdAt: '2026-12-28T09:36:40.531Z',
+      updatedAt: '2026-12-28T09:36:40.531Z',
+      a: W.gAgathaChristie,
+      b: W.gOrientExpressMurder2015Drama,
+      context: {
+        routeName: '昭和の急行線',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『オリエント急行の殺人』',
+        score: [3, 4, 4, 3],
+        headline: '名作ミステリーが\n昭和の列車に乗る',
+        slug: 'agatha-christie--orient-express-murder-2015-drama',
+        relation: 'アガサ・クリスティ ── 『オリエント急行の殺人』 ── 『オリエント急行殺人事件』',
+        leftStation: 'アガサ・クリスティ',
+        rightStation: '2015年版ドラマ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>アガサ・クリスティの列車ミステリーは、2015年、三谷幸喜の脚本で昭和初期の日本を走るドラマになった。</strong></p>' +
+          '<p>フジテレビの番組資料は、原作をクリスティーの「オリエント急行の殺人」、脚本を三谷幸喜と記録する。実在の豪華列車を舞台にした小説の骨格を、日本の時代劇的な景色へ移したのだ。</p>' +
+          '<p>ドラマは二夜連続で放送された。第1夜は原作に沿った映像化、第2夜は犯人側の視点から事件を組み直す構成だと局は紹介している。古典の謎をそのままなぞるだけでなく、視点を変えることでテレビドラマならではの二部構成にした。</p>'
       }
     }
   ];

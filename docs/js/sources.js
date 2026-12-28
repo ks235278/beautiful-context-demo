@@ -17512,5 +17512,31 @@ window.BC_SOURCES = {
    "url": "https://ypam.jp/2025/program/fr13/index.html",
    "primary": true
   }
+ ],
+ "agatha-christie--orient-express-murder-2015-drama": [
+  {
+   "title": "オリエント急行殺人事件",
+   "site": "フジテレビ",
+   "url": "https://www.fujitv.co.jp/b_hp/orientexpress/index.html",
+   "primary": true
+  },
+  {
+   "title": "フジテレビ開局55周年記念ドラマ『オリエント急行殺人事件』番組概要",
+   "site": "フジテレビ（PR TIMES掲載）",
+   "url": "https://prtimes.jp/a/?c=84&f=d84-20150106-7418.pdf&r=464#page=2",
+   "primary": true
+  },
+  {
+   "title": "オリエント急行の殺人（クリスティー文庫）",
+   "site": "早川書房",
+   "url": "https://www.hayakawa-online.co.jp/shop/g/g0000321008/",
+   "primary": true
+  },
+  {
+   "title": "Murder on the Orient Express",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express",
+   "primary": false
+  }
  ]
 };
