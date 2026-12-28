@@ -17242,5 +17242,25 @@ window.BC_SOURCES = {
    "url": "https://ishirohonda.com/godzilla/",
    "primary": true
   }
+ ],
+ "hankyu-densha--toho-cinemas": [
+  {
+   "title": "中谷美紀「阪急沿線で暮らしたい」と思い入れを語る 『阪急電車』ご当地関西で先行公開し満足度98.7%の好発進！",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0031923",
+   "primary": false
+  },
+  {
+   "title": "4月、全国東宝系で公開！ 阪急今津線を舞台にしたベストセラー小説『阪急電車』が映画化",
+   "site": "阪急阪神ホールディングス",
+   "url": "https://www.hankyu-hanshin.co.jp/upload/irRelatedInfo/48.pdf#page=7",
+   "primary": true
+  },
+  {
+   "title": "TOHOシネマズ 西宮OS：アクセス",
+   "site": "TOHOシネマズ",
+   "url": "https://www.tohotheater.jp/theater/064/access.html?vm=r",
+   "primary": true
+  }
  ]
 };

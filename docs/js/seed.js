@@ -4069,6 +4069,13 @@
       credit: '作者 Lewis Carroll／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg',
       summary: '本名チャールズ・ラトウィッジ・ドジソン。オックスフォードで数学を教えながら、ルイス・キャロル名義で『不思議の国のアリス』などを書いた。'
+    },
+    gTohoCinemas: {
+      title: 'TOHOシネマズ', type: '場所', year: '1997', creator: '東宝株式会社',
+      slug: 'toho-cinemas', order: 589, image: 'img/works/toho-cinemas.jpg',
+      credit: '作者 東宝株式会社／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_Takarazuka_Building_20160711.jpg',
+      summary: '東宝グループの映画興行会社。全国の映画館を運営し、西宮市には阪急西宮ガーデンズ内にTOHOシネマズ西宮OSがある。'
     }
   };
 
@@ -24077,6 +24084,34 @@
           '<p><strong>『ゴジラ』の撮影初日、宝田明が主役として挨拶すると、スタッフから「主役はゴジラだ」と声が返ったと宝田は記している。</strong></p>' +
           '<p>宝田は東宝の第六期ニューフェースとして入社し、1954年春、本多猪四郎監督の『ゴジラ』で主役を演じることになった。監督の公式サイトに掲載された本人の回想によれば、撮影前に本多と何度も会い、初日の第一カットでは緊張をほぐす言葉をかけられたという。</p>' +
           '<p>宝田が演じたのは尾形秀人。映画の公式作品ページでは、本多が監督、宝田が出演者として並ぶ。宝田の回想には、見えない怪獣に向ける目線を本多と相談し、円谷英二から届く絵コンテも見ながら撮影したとある。題名の怪獣を中心に据える一言は、役者と監督が画面の外の存在をどう共有したかを伝える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hankyu-densha--toho-cinemas',
+      createdAt: '2026-12-28T03:42:39.053Z',
+      updatedAt: '2026-12-28T03:42:39.053Z',
+      a: W.gHankyuDensha,
+      b: W.gTohoCinemas,
+      context: {
+        routeName: '沿線のスクリーン',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'TOHOシネマズ西宮OS',
+        score: [4, 5, 4, 5],
+        headline: '物語の沿線に、\n初日の客席があった。',
+        slug: 'hankyu-densha--toho-cinemas',
+        relation: '『阪急電車』 ── TOHOシネマズ西宮OS ── TOHOシネマズ',
+        leftStation: '『阪急電車』',
+        rightStation: 'TOHOシネマズ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>小説『阪急電車』が描いた今津線の沿線で、映画版の関西先行公開初日の舞台あいさつはTOHOシネマズ西宮OSで開かれた。</strong></p>' +
+          '<p>西宮北口駅前の劇場には主演の中谷美紀ら出演者、三宅喜重監督、原作者の有川浩が登壇した。初日を含む土日の同館を含む関西32スクリーンでは、4万4,166人を動員したと報じられている。</p>' +
+          '<p>西宮OSは阪急西宮ガーデンズ5階にあり、阪急西宮北口駅の東改札から歩行者デッキで直結する。電車に乗り合わせた人々を描く小説は、沿線の映画館で観客と作り手が顔を合わせるところまで、土地の時間をつないだ。</p>'
       }
     }
   ];
