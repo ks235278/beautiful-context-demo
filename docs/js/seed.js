@@ -4022,6 +4022,13 @@
       credit: '河本大作の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Koumoto_Daisaku.JPG',
       summary: '昭和初期の日本陸軍軍人。関東軍高級参謀として張作霖爆殺事件に関与した。'
+    },
+    gHankyuDensha: {
+      title: '『阪急電車』', type: '小説', year: '2008', creator: '有川浩',
+      slug: 'hankyu-densha', order: 582, image: 'img/works/hankyu-densha.jpg',
+      credit: '作者 もんじゃ ( talk )／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hanky%C5%AB_Imazu_Line.JPG',
+      summary: '阪急今津線を舞台に、乗り合わせた人々の人生が交差する有川浩の連作小説。2008年に幻冬舎から刊行された。'
     }
   };
 
@@ -23806,6 +23813,34 @@
           '<p><strong>1954年公開の本多猪四郎『ゴジラ』で、伊福部昭は音楽を担当した。二人を結ぶのは、映画の音そのものである。</strong></p>' +
           '<p>映画の記録では、本多が監督、伊福部が音楽として並ぶ。映画は白黒の日本作品として同年に公開され、伊福部の音楽は、栄光丸の沈没からゴジラの上陸、東京での猛威まで、場面ごとの曲名を持って記録されている。</p>' +
           '<p>キングレコードが2016年に出した全曲集の商品解説も、1954年公開作に使われた全曲を伊福部昭の作品として収録したと記す。怪獣の姿を映す映画と、画面の進行に沿って鳴る音楽。その協働が、後年の復刻盤でも一つの作品としてたどれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-takarazuka-grand-theater--hankyu-densha',
+      createdAt: '2026-12-28T00:21:04.116Z',
+      updatedAt: '2026-12-28T00:21:04.116Z',
+      a: W.gTakarazukaGrandTheater,
+      b: W.gHankyuDensha,
+      context: {
+        routeName: '劇場の試写会',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2011年のプレミア試写会',
+        score: [4, 4, 4, 3],
+        headline: '電車の物語が\n歌劇の殿堂へ',
+        slug: 'takarazuka-grand-theater--hankyu-densha',
+        relation: '宝塚大劇場 ── 2011年のプレミア試写会 ── 阪急電車',
+        leftStation: '宝塚大劇場',
+        rightStation: '阪急電車',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>2011年3月30日、映画『阪急電車 片道15分の奇跡』のプレミア試写会が宝塚大劇場で開かれた。小説から生まれた沿線の物語が、歌劇の本拠地を一夜の映画館にした。</strong></p>' +
+          '<p>原作は有川浩の小説『阪急電車』。2008年に幻冬舎から刊行され、阪急今津線に乗り合わせた人々の出来事を連作で描く。映画版は2011年に公開され、阪急阪神グループも撮影に協力した。</p>' +
+          '<p>宝塚大劇場は1924年に開場した、宝塚歌劇の専用劇場である。その場所で、宝塚駅と西宮北口駅を結ぶ線を舞台にした映画が披露された。題名の「阪急電車」は、劇場のある宝塚の街を通る路線と、そこに集う人々の物語を同じ夜につないだ。</p>'
       }
     }
   ];

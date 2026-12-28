@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/takarazuka-grand-theater--hankyu-densha/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-ifukube--godzilla-1954/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--komoto-daisaku/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/eisaku-sato--shigeru-yoshida/</loc><lastmod>2026-12-28</lastmod></url>
@@ -76,7 +77,7 @@
   <url><loc>https://beautifulcontext.com/c/umberto-eco--christian-slater/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/suiko-tenno--ishibutai-kofun/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/cats--tom-hooper/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/tezuka-osamu--takarazuka-grand-theater/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/tezuka-osamu--takarazuka-grand-theater/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/war-of-the-worlds-2005--sailor-moon-anime-1992/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hayao-miyazaki--bruce-springsteen/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elizabeth-taylor--freddie-mercury/</loc><lastmod>2026-12-27</lastmod></url>
@@ -715,6 +716,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/takarazuka-grand-theater/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/hankyu-densha/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-ifukube/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/godzilla-1954/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
@@ -853,7 +856,6 @@
   <url><loc>https://beautifulcontext.com/w/cats/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tom-hooper/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tezuka-osamu/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/takarazuka-grand-theater/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/war-of-the-worlds-2005/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sailor-moon-anime-1992/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/bruce-springsteen/</loc><lastmod>2026-12-26</lastmod></url>
@@ -1301,10 +1303,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-28</lastmod></url>

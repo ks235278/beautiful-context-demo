@@ -17052,5 +17052,31 @@ window.BC_SOURCES = {
    "url": "https://blogs.loc.gov/now-see-hear/files/2014/05/Godzilla-copyright-LP6465.pdf",
    "primary": true
   }
+ ],
+ "takarazuka-grand-theater--hankyu-densha": [
+  {
+   "title": "中谷美紀ら史上初の宝塚大劇場大階段で舞台挨拶",
+   "site": "映画.com",
+   "url": "https://cinema.eiga.com/news/20110330/25/",
+   "primary": false
+  },
+  {
+   "title": "4月、全国東宝系で公開！阪急今津線を舞台にしたベストセラー小説『阪急電車』が映画化",
+   "site": "阪急阪神ホールディングス",
+   "url": "https://www.hankyu-hanshin.co.jp/upload/irRelatedInfo/48.pdf#page=7",
+   "primary": true
+  },
+  {
+   "title": "『阪急電車』有川浩",
+   "site": "幻冬舎",
+   "url": "https://www.gentosha.co.jp/book/detail/9784344014503/",
+   "primary": true
+  },
+  {
+   "title": "宝塚大劇場・宝塚バウホール",
+   "site": "宝塚歌劇公式ホームページ",
+   "url": "https://kageki.hankyu.co.jp/sp/theater/takarazuka/index.html",
+   "primary": true
+  }
  ]
 };
