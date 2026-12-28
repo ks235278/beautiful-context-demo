@@ -18192,5 +18192,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%B1%E3%82%8F%E3%82%8C%E3%81%9F%E6%99%82%E3%82%92%E6%B1%82%E3%82%81%E3%81%A6",
    "primary": false
   }
+ ],
+ "a-la-recherche-du-temps-perdu--marcel-proust": [
+  {
+   "title": "Marcel Proust. La fabrique de l’œuvre – Dossier de presse",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://www.bnf.fr/sites/default/files/2022-09/dp_Proust_la_fabrique_de_l_oeuvre.pdf#page=11",
+   "primary": true
+  },
+  {
+   "title": "Proust en 1913 (1)",
+   "site": "コレージュ・ド・フランス",
+   "url": "https://www.college-de-france.fr/fr/agenda/cours/proust-en-1913/proust-en-1913-1-0",
+   "primary": true
+  }
  ]
 };
