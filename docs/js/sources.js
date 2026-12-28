@@ -17996,5 +17996,25 @@ window.BC_SOURCES = {
    "url": "https://www.jasso.go.jp/gakusei/publication/dtog/__icsFiles/afieldfile/2021/02/02/daigaku558_13.pdf#page=1",
    "primary": false
   }
+ ],
+ "kure-maritime-museum--kongo-battleship": [
+  {
+   "title": "戦艦「金剛」とヤーロー式ボイラー",
+   "site": "呉市海事歴史科学館（大和ミュージアム）",
+   "url": "https://yamatomuseum.securesite.jp/annex/?page_id=2493",
+   "primary": true
+  },
+  {
+   "title": "「今月の逸品ver.２」 vol.7 呉市海事歴史科学館（大和ミュージアム）の「戦艦『金剛』に搭載されたヤーロー式ボイラー」",
+   "site": "日本港湾協会",
+   "url": "https://www.waterfront.or.jp/portmuseum/topics/view/196",
+   "primary": false
+  },
+  {
+   "title": "重要科学技術史資料 第00002号",
+   "site": "国立科学博物館",
+   "url": "https://www.kahaku.go.jp/news/albums/abm.php?d=3762&f=abm00018596.pdf&n=745473.pdf",
+   "primary": true
+  }
  ]
 };

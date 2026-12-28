@@ -4242,6 +4242,13 @@
       credit: '作者 djnaquin67／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:EastonLive2009.jpg',
       summary: 'スコットランド出身の歌手。1981年に「ユア・アイズ・オンリー」を歌い、映画のタイトルバックにも登場した。'
+    },
+    gKongoBattleship: {
+      title: '金剛', type: '乗り物', year: '1912', creator: '大日本帝国海軍',
+      slug: 'kongo-battleship', order: 614, image: 'img/works/kongo-battleship.jpg',
+      credit: '金剛の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Japanese_battleship_Kong%C5%8D_on_sea_trials,_off_the_coast_of_Tateyama,_14_November_1936_(cropped).jpg',
+      summary: '英国で建造された日本海軍の巡洋戦艦。ヤーロー式ボイラーを搭載し、のちに戦艦へ分類された。'
     }
   };
 
@@ -25146,6 +25153,34 @@
           '<p><strong>1918年、東京に留学中の周恩来は靖国神社の大祭を見物し、神田の漢陽楼にも通ったと記録されている。</strong></p>' +
           '<p>靖国神社の由緒によれば、前身の招魂社は1869年に創建され、1879年に靖国神社と改称された。明治期に生まれたこの場所を、周恩来は留学中の1918年5月1日に訪れた。『十九歳の東京日記』に基づく記録では、同年6月2日には境内の遊就館も参観している。</p>' +
           '<p>同じ年、神田の漢陽楼は中国人留学生でにぎわう街にあった。漢陽楼の公式サイトは1911年の創業を伝え、JASSO掲載の読売新聞記者による街歩き記事は、周恩来の日記に漢陽楼が記され、店が今も「周恩来ゆかり」と掲げると紹介する。神社と食堂をつなぐのは、東京で暮らした一人の留学生の日々である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kure-maritime-museum--kongo-battleship',
+      createdAt: '2026-12-28T20:05:51.454Z',
+      updatedAt: '2026-12-28T20:05:51.454Z',
+      a: W.gKureMaritimeMuseum,
+      b: W.gKongoBattleship,
+      context: {
+        routeName: 'ボイラーの航路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '金剛のヤーロー式ボイラー',
+        score: [4, 3, 4, 3],
+        headline: '戦艦の動力が、\n呉で暖房になった。',
+        slug: 'kure-maritime-museum--kongo-battleship',
+        relation: '呉市海事歴史科学館 ── 金剛のヤーロー式ボイラー ── 金剛',
+        leftStation: '呉市海事歴史科学館',
+        rightStation: '金剛',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>呉市海事歴史科学館に展示されるヤーロー式ボイラーは、かつて巡洋戦艦「金剛」を動かし、戦後は研究所の暖房を担った実物である。</strong></p>' +
+          '<p>金剛は英国で建造され、1913年に竣工した。重油と石炭を燃やすヤーロー式ボイラーを36基搭載し、艦の推進力を生んだ。</p>' +
+          '<p>そのうち展示品は、金剛から降ろされた後、戦後に建物の暖房用として再利用され、1993年まで稼働した。船から陸へ移った機械は、いま呉で産業技術の歴史を語る資料となっている。国立科学博物館の重要科学技術史資料にも登録されている。</p>'
       }
     }
   ];
