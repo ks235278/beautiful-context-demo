@@ -18016,5 +18016,31 @@ window.BC_SOURCES = {
    "url": "https://www.kahaku.go.jp/news/albums/abm.php?d=3762&f=abm00018596.pdf&n=745473.pdf",
    "primary": true
   }
+ ],
+ "umberto-eco--james-joyce": [
+  {
+   "title": "Eco and Joyce",
+   "site": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/books/abs/new-essays-on-umberto-eco/eco-and-joyce/9044D3AF2846C99872FFBFC1F0D2D8B2",
+   "primary": true
+  },
+  {
+   "title": "Le poetiche di Joyce",
+   "site": "Fondazione Umberto Eco",
+   "url": "https://fondazioneumbertoeco.org/en/book.php?codice=1966.1.A.001",
+   "primary": true
+  },
+  {
+   "title": "ウンベルト・エーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  },
+  {
+   "title": "ジェイムズ・ジョイス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A0%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%A4%E3%82%B9",
+   "primary": false
+  }
  ]
 };

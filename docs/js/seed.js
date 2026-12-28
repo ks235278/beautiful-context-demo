@@ -4249,6 +4249,13 @@
       credit: '金剛の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Japanese_battleship_Kong%C5%8D_on_sea_trials,_off_the_coast_of_Tateyama,_14_November_1936_(cropped).jpg',
       summary: '英国で建造された日本海軍の巡洋戦艦。ヤーロー式ボイラーを搭載し、のちに戦艦へ分類された。'
+    },
+    gJamesJoyce: {
+      title: 'ジェイムズ・ジョイス', type: '人物', year: '1882', creator: '小説家・詩人（1882–1941）',
+      slug: 'james-joyce', order: 615, image: 'img/works/james-joyce.jpg',
+      credit: '作者 Camille Ruf／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Revolutionary_Joyce_Better_Contrast.jpg',
+      summary: 'アイルランドの小説家、詩人。『ダブリン市民』『ユリシーズ』『フィネガンズ・ウェイク』などで知られる。'
     }
   };
 
@@ -25181,6 +25188,34 @@
           '<p><strong>呉市海事歴史科学館に展示されるヤーロー式ボイラーは、かつて巡洋戦艦「金剛」を動かし、戦後は研究所の暖房を担った実物である。</strong></p>' +
           '<p>金剛は英国で建造され、1913年に竣工した。重油と石炭を燃やすヤーロー式ボイラーを36基搭載し、艦の推進力を生んだ。</p>' +
           '<p>そのうち展示品は、金剛から降ろされた後、戦後に建物の暖房用として再利用され、1993年まで稼働した。船から陸へ移った機械は、いま呉で産業技術の歴史を語る資料となっている。国立科学博物館の重要科学技術史資料にも登録されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-umberto-eco--james-joyce',
+      createdAt: '2026-12-28T20:33:30.787Z',
+      updatedAt: '2026-12-28T20:33:30.787Z',
+      a: W.gUmbertoEco,
+      b: W.gJamesJoyce,
+      context: {
+        routeName: '読書から理論へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『開かれた作品』',
+        score: [4, 3, 4, 5],
+        headline: 'ジョイスを読むエーコ、\nその読書が理論になる。',
+        slug: 'umberto-eco--james-joyce',
+        relation: 'ウンベルト・エーコ ── 『開かれた作品』 ── ジェイムズ・ジョイス',
+        leftStation: 'エーコ',
+        rightStation: 'ジョイス',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>エーコはジョイスを論じた章を『開かれた作品』に収め、その読書を自身の文学理論へつなげた。</strong></p>' +
+          '<p>エーコのジョイスへの関心は、名前を並べるだけの敬意ではない。1950年代にはジョイスの作品を研究し、1962年刊の『開かれた作品』初版に、ジョイスの詩学を扱う論考を加えた。</p>' +
+          '<p>その論考はのちに『ジェイムズ・ジョイスの中世』などの題で英訳され、エーコはジョイスに見いだした中世思想と近代文学の交差を、自身の小説にも参照したと研究者マイケル・シーザーは整理する。ジョイスはエーコにとって、影響源であると同時に、作品が読者にどう開かれるかを考えるための長い対話相手だった。</p>'
       }
     }
   ];
