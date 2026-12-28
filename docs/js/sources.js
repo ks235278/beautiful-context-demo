@@ -18042,5 +18042,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A0%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%A4%E3%82%B9",
    "primary": false
   }
+ ],
+ "shigeru-yoshida--jiang-jieshi": [
+  {
+   "title": "中共対策要綱案および吉田茂元首相の張群国府総統府秘書長あて書簡",
+   "site": "データベース「世界と日本」",
+   "url": "https://worldjpn.net/documents/texts/JPCH/19640226.O1J.html",
+   "primary": true
+  },
+  {
+   "title": "東北易幟",
+   "site": "国立公共資訊図書館・民國近代史",
+   "url": "https://edata.nlpi.edu.tw/CNH/event/event.aspx?ID=0000031",
+   "primary": true
+  },
+  {
+   "title": "大毎ニュース 657 吉田・蒋会談開く",
+   "site": "放送ライブラリー",
+   "url": "https://www.bpcj.or.jp/program/detail/N01758/",
+   "primary": false
+  },
+  {
+   "title": "File:蔣中正總統玉照.png",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File%3A%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7.png",
+   "primary": true
+  }
  ]
 };
