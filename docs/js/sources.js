@@ -18094,5 +18094,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%A8%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93",
    "primary": false
   }
+ ],
+ "mamoru-oshii--pacific-rim-2013": [
+  {
+   "title": "Guillermo del Toro Talks Manga in Q&A",
+   "site": "Crunchyroll News",
+   "url": "https://www.crunchyroll.com/news/latest/2014/7/11/guillermo-del-toro-talks-manga-in-qa",
+   "primary": false
+  },
+  {
+   "title": "Pacific Rim",
+   "site": "Legendary",
+   "url": "https://www.legendary.com/film/pacificrim/",
+   "primary": true
+  },
+  {
+   "title": "押井守",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%8A%BC%E4%BA%95%E5%AE%88",
+   "primary": false
+  },
+  {
+   "title": "パシフィック・リム (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B7%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AA%E3%83%A0_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };

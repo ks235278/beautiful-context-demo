@@ -4268,6 +4268,13 @@
       credit: '作者 暮しの手帖社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kurashi-no-techo-number1-1948.jpg',
       summary: '家族を支える小橋常子が、戦前から戦後を生き、仲間と雑誌「あなたの暮し」を作るまでを描くNHK連続テレビ小説。'
+    },
+    gPacificRim2013: {
+      title: 'ギレルモ・デル・トロ『パシフィック・リム』', type: '映画', year: '2013', creator: 'ギレルモ・デル・トロ',
+      slug: 'pacific-rim-2013', order: 618, image: 'img/works/pacific-rim-2013.jpg',
+      credit: '作者 Count3D from Vancouver, Canada／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Pacific_Rim_panel_at_SDCC_2011_(5967396840).jpg',
+      summary: '海から現れる怪獣に対抗し、人類が巨大ロボット兵器イェーガーを投入するSF映画。'
     }
   };
 
@@ -25284,6 +25291,34 @@
           '<p><strong>宇多田ヒカルの「花束を君に」は、2016年放送の朝ドラ『とと姉ちゃん』の主題歌として、物語の朝に流れた。</strong></p>' +
           '<p>曲名が発表されたのは2016年3月10日。ユニバーサルミュージックの告知には、4月4日のドラマのオープニングで初披露するとある。配信は同月15日からで、レーベルの商品紹介にも作品との結びつきが記されている。</p>' +
           '<p>NHKエンタープライズの番組紹介によれば、常子は父の教えである「当たり前の生活を大切にすること」を胸に家族を支え、戦後には仲間と雑誌づくりへ進む。朝ごとに響いた歌は、家族の日々を守る物語の入口に置かれた。大きな歴史のうねりのそばで、暮らしを見つめる小さな視線が続いていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mamoru-oshii--pacific-rim-2013',
+      createdAt: '2026-12-28T21:46:29.667Z',
+      updatedAt: '2026-12-28T21:46:29.667Z',
+      a: W.gMamoruOshii,
+      b: W.gPacificRim2013,
+      context: {
+        routeName: '日本から海の向こう',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『機動警察パトレイバー』',
+        score: [4, 4, 4, 5],
+        headline: '東京の警察ロボットが\n太平洋の怪獣映画へ',
+        slug: 'mamoru-oshii--pacific-rim-2013',
+        relation: '押井守 ── 『機動警察パトレイバー』 ── 『パシフィック・リム』',
+        leftStation: '押井守',
+        rightStation: 'パシフィック・リム',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>東京の押井守が監督した『機動警察パトレイバー』は、2013年のハリウッド映画『パシフィック・リム』へ届いていた。</strong></p>' +
+          '<p>監督ギレルモ・デル・トロは2014年の質疑応答で、『パトレイバー』を含む日本アニメからの影響を認め、押井の仕事も好んでいると述べた。ここで確認できるのは作品群を通じた影響であり、『パトレイバー』の特定の場面やメカがそのまま移されたという話ではない。</p>' +
+          '<p>『パシフィック・リム』は海から来る怪獣に巨大ロボットで立ち向かう映画で、2013年7月に公開された。デル・トロが日本のロボットアニメへの敬意を語り、押井が監督した作品の名を挙げたことで、東京発の警察ロボットものと太平洋規模の怪獣映画を結ぶ、確かめられる線が見える。</p>'
       }
     }
   ];
