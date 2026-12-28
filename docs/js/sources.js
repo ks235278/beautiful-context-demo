@@ -17840,5 +17840,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%84%9B新覚羅溥傑",
    "primary": false
   }
+ ],
+ "yoko-ono--john-cage": [
+  {
+   "title": "Yoko Ono: One Woman Show, 1960–1971（プレビュー）",
+   "site": "MoMA",
+   "url": "https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3218/MoMA_YokoOno_PREVIEW.pdf#page=13",
+   "primary": true
+  },
+  {
+   "title": "Yoko Ono. Pieces for Orchestra to La Monte Young. 1962/1965",
+   "site": "MoMA",
+   "url": "https://www.moma.org/collection/works/127472",
+   "primary": true
+  },
+  {
+   "title": "John Cage",
+   "site": "Peggy Guggenheim Collection",
+   "url": "https://www.guggenheim-venice.it/en/art/in-depth/peggys-friends/john-cage/",
+   "primary": true
+  },
+  {
+   "title": "オノ・ヨーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  }
  ]
 };

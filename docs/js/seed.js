@@ -4214,6 +4214,13 @@
       credit: '愛新覚羅溥傑の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg',
       summary: '清朝最後の皇帝・溥儀の弟。満洲国軍人を務め、書家としても知られる。'
+    },
+    gJohnCage: {
+      title: 'ジョン・ケージ', type: '人物', year: '1912', creator: '作曲家・詩人・思想家・キノコ研究家（1912–1992）',
+      slug: 'john-cage', order: 610, image: 'img/works/john-cage.jpg',
+      credit: '作者 Rob Bogaerts for Anefo／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Cage_(1988).jpg',
+      summary: 'アメリカの作曲家、詩人、思想家、キノコ研究家。音楽に偶然性や環境音を取り入れ、20世紀の前衛芸術に影響を与えた。'
     }
   };
 
@@ -24950,6 +24957,34 @@
           '<p><strong>1954年、中国で収容されていた愛新覚羅溥傑と日本にいる妻子を結んだのは、長女・慧生が周恩来に宛てた中国語の手紙だった。</strong></p>' +
           '<p>関西学院大学博物館の資料紹介によれば、慧生は周恩来に父との文通を直訴し、その年の秋、溥傑から家族へ手紙が届いた。周の許可をきっかけに、離ればなれだった家族のあいだで文通が始まったという。</p>' +
           '<p>溥傑は清朝最後の皇帝・溥儀の弟で、満洲国軍人として活動した人物である。周恩来は、家族の再会に向けた便りの道を開いた中国の首相だった。二人の接点は、政治の中心にいた人物と、収容中の元満洲国軍人を、日本の娘の願いが結んだ一通にある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yoko-ono--john-cage',
+      createdAt: '2026-12-28T17:32:54.909Z',
+      updatedAt: '2026-12-28T17:32:54.909Z',
+      a: W.gYokoOno,
+      b: W.gJohnCage,
+      context: {
+        routeName: '偶然性の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '実験作曲講座',
+        score: [3, 3, 4, 5],
+        headline: '音を解き放つ講義が\nヨーコの表現へ',
+        slug: 'yoko-ono--john-cage',
+        relation: 'オノ・ヨーコ ── 実験作曲講座 ── ジョン・ケージ',
+        leftStation: 'オノ・ヨーコ',
+        rightStation: 'ジョン・ケージ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ケージがニュースクールで開いた実験作曲の講座は、偶然性や即興への関心を広げ、ヨーコら前衛芸術家の世代に影響を与えた。</strong></p>' +
+          '<p>二人は1950年代のニューヨークで出会い、ヨーコは夫だった作曲家・一柳慧とともにケージらの芸術家たちと関係を築いた。講座の学びは、音楽の決定を作曲者がすべて握らない発想を広め、のちのイベント・スコアや参加型の作品を考える土壌となった。</p>' +
+          '<p>ヨーコはケージの友人として、1962年の日本公演を手伝い、東京の草月会館などでのコンサートにも出演した。同じ年、ケージは作品「0′00″（4′33″ No. 2）」をヨーコと一柳に献呈している。影響は一方向の模倣ではなく、講義で共有された問いが、作品と協働の場でそれぞれ異なる形を取った関係である。</p>'
       }
     }
   ];
