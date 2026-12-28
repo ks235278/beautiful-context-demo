@@ -4137,6 +4137,13 @@
       title: 'パブロ・ピカソ', type: '人物', year: '1881', creator: '画家（1881–1973）',
       slug: 'pablo-picasso', order: 598, image: '',
       summary: 'スペイン生まれの画家。キュビスムを切り開き、20世紀美術に大きな影響を与えた。'
+    },
+    gJeanFrancoisMillet: {
+      title: 'ジャン＝フランソワ・ミレー', type: '人物', year: '1814', creator: '画家（1814–1875）',
+      slug: 'jean-francois-millet', order: 599, image: 'img/works/jean-francois-millet.jpg',
+      credit: '作者 Nadar／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jean-FrancoisMillet(Nadar).jpg',
+      summary: '19世紀フランスの画家。農民の労働や暮らしを描いた作品で知られる。'
     }
   };
 
@@ -24537,6 +24544,34 @@
           '<p><strong>若きダリは1920年代、パリでピカソのアトリエを訪れた。ピカソは画家として歩みはじめたダリを支えたという。</strong></p>' +
           '<p>二人の関係は、名前が同じ時代の美術史に並ぶだけではない。バルセロナのピカソ美術館によれば、二人は1920年代に初めて会い、ダリがパリのピカソのアトリエを訪問した。ピカソはその初期にダリを助けたと記録されている。</p>' +
           '<p>その後、二人は1930年代のシュルレアリスム運動に関わり、スペイン内戦後にはダリが作品でピカソに言及し、敬意を示した。同館が2015年に開いた展覧会は、作品や手紙などを通して、二人の接触と相互の影響をたどった。若い画家の訪問から始まる関係は、やがて美術の応答と競争を含むものになった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-vincent-van-gogh--jean-francois-millet',
+      createdAt: '2026-12-28T10:27:04.061Z',
+      updatedAt: '2026-12-28T10:27:04.061Z',
+      a: W.lVangogh,
+      b: W.gJeanFrancoisMillet,
+      context: {
+        routeName: '模写の系譜',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ミレー作品の模写',
+        score: [3, 4, 5, 5],
+        headline: 'ミレーを写し続けた\nゴッホの生涯',
+        slug: 'vincent-van-gogh--jean-francois-millet',
+        relation: 'フィンセント・ファン・ゴッホ ── ミレー作品の模写 ── ジャン＝フランソワ・ミレー',
+        leftStation: 'ゴッホ',
+        rightStation: 'ミレー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>1882年3月、ゴッホはミレーの伝記を読み、弟テオに感激を伝えた。やがてミレーの農民画を模写し、その主題を自分の絵へと移していく。</strong></p>' +
+          '<p>ゴッホがミレーの『種まく人』や『麦刈る人』を生涯にわたり模写したことは、日本語版Wikipediaにも記されている。ファン・ゴッホ美術館も、ミレーの版画をもとにした模写を、白黒の図像を色彩のある絵へ「翻訳」する試みとして紹介する。</p>' +
+          '<p>つながりは、似た農村画を描いたというだけではない。ミレーの絵と、その伝記の双方がゴッホに届き、反復する制作の手本になった。ミレーの農民像を受け取ったゴッホは、色と筆触を通して別の画面に置き直したのである。</p>'
       }
     }
   ];

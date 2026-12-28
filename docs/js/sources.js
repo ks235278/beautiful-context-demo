@@ -17558,5 +17558,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%83%90%E3%83%89%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%80%E3%83%AA",
    "primary": false
   }
+ ],
+ "vincent-van-gogh--jean-francois-millet": [
+  {
+   "title": "フィンセント・ファン・ゴッホ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%83%B3%E3%83%BB%E3%82%B4%E3%83%83%E3%83%9B",
+   "primary": false
+  },
+  {
+   "title": "ジャン＝フランソワ・ミレー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AF%E3%83%BB%E3%83%9F%E3%83%AC%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "The Sheaf Binder (after Millet)",
+   "site": "Van Gogh Museum",
+   "url": "https://www.vangoghmuseum.nl/nl/collectie/s0172V1962",
+   "primary": true
+  },
+  {
+   "title": "Millet and Modern Art: From Van Gogh to Dalí",
+   "site": "Saint Louis Art Museum",
+   "url": "https://www.slam.org/publications/millet-and-modern-art-from-van-gogh-to-dali/",
+   "primary": true
+  }
  ]
 };
