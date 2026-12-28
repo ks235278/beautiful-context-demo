@@ -17716,5 +17716,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
    "primary": false
   }
+ ],
+ "ishiro-honda--akira-takarada": [
+  {
+   "title": "ゴジラ",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=15118&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=121292",
+   "primary": true
+  },
+  {
+   "title": "宝田明様（誠実なる演出家）",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/contribution_21/",
+   "primary": true
+  },
+  {
+   "title": "ゴジラ / Godzilla",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/godzilla/",
+   "primary": true
+  }
  ]
 };
