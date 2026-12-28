@@ -17466,5 +17466,31 @@ window.BC_SOURCES = {
    "url": "https://static-prod.lib.princeton.edu/sc/aids/fitzadd/",
    "primary": true
   }
+ ],
+ "university-of-edinburgh--philip-duke-of-edinburgh": [
+  {
+   "title": "HRH The Prince Philip, Duke of Edinburgh",
+   "site": "The University of Edinburgh",
+   "url": "https://www.ed.ac.uk/news/2021/hrh-the-duke-of-edinburgh",
+   "primary": true
+  },
+  {
+   "title": "The Chancellor",
+   "site": "The University of Edinburgh",
+   "url": "https://www.ed.ac.uk/about/people/officials/chancellor",
+   "primary": true
+  },
+  {
+   "title": "The Duke's Charities and Patronages",
+   "site": "The Royal Family",
+   "url": "https://www.royal.uk/dukes-charities-and-patronages",
+   "primary": true
+  },
+  {
+   "title": "エディンバラ大学",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%90%E3%83%A9%E5%A4%A7%E5%AD%A6",
+   "primary": false
+  }
  ]
 };

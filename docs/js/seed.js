@@ -4118,6 +4118,13 @@
       credit: '作者 Metro-Goldwyn-Mayer Studios ; Restored by Adam Cuerden／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_publicity_photograph.jpg',
       summary: 'アメリカの舞台・映画女優。長い俳優人生を送り、アカデミー賞主演女優賞を4度受賞した。'
+    },
+    gPhilipDukeOfEdinburgh: {
+      title: 'フィリップ', type: '人物', year: '1921', creator: '英国王配（1921–2021）',
+      slug: 'philip-duke-of-edinburgh', order: 596, image: 'img/works/philip-duke-of-edinburgh.jpg',
+      credit: '作者 Allan Warren／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_33_Allan_Warren.jpg',
+      summary: '英国王室の一員で、エリザベス2世の王配。エディンバラ公爵として知られ、長年にわたり複数の大学で総長を務めた。'
     }
   };
 
@@ -24406,6 +24413,34 @@
           '<p><strong>『グレート・ギャツビー』は、フィッツジェラルドが草稿と校正刷りを重ねて仕上げた三作目の小説である。</strong></p>' +
           '<p>プリンストン大学図書館によれば、彼は1922年に構想を始め、翌年に初期稿を書いた。1924年には小説を改めて書き進め、フランスで同年9月までに自筆原稿を完成させた。</p>' +
           '<p>当時の仮題は「トリマルキオ」。1924年に組まれた校正刷りをローマで直し、翌年初めにも大幅に手を入れた。書名についても「赤、白、青の下で」などを考えたが、最終的には1925年4月10日、『グレート・ギャツビー』として刊行された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-university-of-edinburgh--philip-duke-of-edinburgh',
+      createdAt: '2026-12-28T08:20:00.388Z',
+      updatedAt: '2026-12-28T08:20:00.388Z',
+      a: W.gUniversityOfEdinburgh,
+      b: W.gPhilipDukeOfEdinburgh,
+      context: {
+        routeName: '総長の歳月',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '大学総長職',
+        score: [3, 3, 3, 4],
+        headline: '街の大学に、\n六十年の総長。',
+        slug: 'university-of-edinburgh--philip-duke-of-edinburgh',
+        relation: 'エディンバラ大学 ── 大学総長職 ── フィリップ',
+        leftStation: 'エディンバラ大学',
+        rightStation: 'フィリップ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>エディンバラ大学とフィリップを結ぶのは、約六十年にわたる大学総長職である。</strong></p>' +
+          '<p>大学の公式記録によれば、フィリップは1953年に総長に就き、2010年に退いた。式典だけの肩書ではなく、名誉学位の授与や大学施設の開設に関わり、研究の現場にも関心を寄せたと大学は振り返っている。</p>' +
+          '<p>総長職は大学の総評議会が選ぶ役職で、現在の大学案内ではアン王女が務める。王室の人名を冠した公務の列に、エディンバラの大学で学生や教職員を見守った年月が重なる。王配として知られるフィリップの経歴には、街の高等教育機関に根を張った長い一章がある。</p>'
       }
     }
   ];
