@@ -17656,5 +17656,25 @@ window.BC_SOURCES = {
    "url": "https://kotobank.jp/word/%E9%A4%8A%E5%92%8C%E3%81%AE%E9%A3%A2%E9%A5%89-3132619",
    "primary": true
   }
+ ],
+ "heinrich-heine--karl-marx": [
+  {
+   "title": "ハインリヒ・ハイネ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%AA%E3%83%92%E3%83%BB%E3%83%8F%E3%82%A4%E3%83%8D",
+   "primary": false
+  },
+  {
+   "title": "LeMO Biografie - Karl Marx",
+   "site": "ドイツ歴史博物館（DHM）",
+   "url": "https://www.dhm.de/lemo/biografie/karl-marx",
+   "primary": true
+  },
+  {
+   "title": "Schreibfeder, Opernglas und ein Karl Marx zitierender Essay",
+   "site": "連邦政治教育センター（bpb）",
+   "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/geteilte-geschichte/339782/schreibfeder-opernglas-und-ein-karl-marx-zitierender-essay/",
+   "primary": true
+  }
  ]
 };

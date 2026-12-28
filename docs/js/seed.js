@@ -4165,6 +4165,13 @@
       credit: '源義仲の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoshinaka.jpg',
       summary: '平安時代末期の武将。信濃で挙兵し、源平争乱のなかで京へ進出した。'
+    },
+    gKarlMarx: {
+      title: 'カール・マルクス', type: '人物', year: '1818', creator: '哲学者・経済学者・革命家（1818–1883）',
+      slug: 'karl-marx', order: 603, image: 'img/works/karl-marx.jpg',
+      credit: '作者 John Jabez Edwin Mayall／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_(3x4_cropped_b).png',
+      summary: 'プロイセン王国出身の哲学者、経済学者、革命家。フリードリヒ・エンゲルスとともに『共産党宣言』を著した。'
     }
   };
 
@@ -24677,6 +24684,34 @@
           '<p><strong>源義仲の挙兵と追討は、『方丈記』が記す養和の飢饉を拡大させた要因の一つとされるが、作品はその戦乱の影響に触れていない。</strong></p>' +
           '<p>『方丈記』は、1181～82年ごろの飢饉を、旱魃や大風、洪水で五穀が実らず、翌年には疫病も重なった災厄として描く。国立国会図書館のジャパンサーチも、作品を源平争乱期の世相と災害を記したものと紹介している。</p>' +
           '<p>一方、山川出版社の日本史小辞典は、養和の飢饉の被害が平氏に大きな打撃を与え、源平合戦の結果にも影響したと説明する。義仲はその同時代の武将であり、飢饉の記録と戦乱の歴史は重なっている。ただし作品が選んだのは人々の飢えの光景で、武力蜂起との因果は本文の外に置かれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-heinrich-heine--karl-marx',
+      createdAt: '2026-12-28T12:07:08.102Z',
+      updatedAt: '2026-12-28T12:07:08.102Z',
+      a: W.gHeinrichHeine,
+      b: W.gKarlMarx,
+      context: {
+        routeName: 'パリの友情',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1843年のパリでの出会い',
+        score: [3, 4, 4, 4],
+        headline: '詩人の言葉が、\n革命家の筆を磨く。',
+        slug: 'heinrich-heine--karl-marx',
+        relation: 'ハインリヒ・ハイネ ── 1843年のパリでの出会い ── カール・マルクス',
+        leftStation: 'ハイネ',
+        rightStation: 'マルクス',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>パリで親交を結んだハイネとマルクスは、詩を読み、意見を交わす間柄だった。</strong></p>' +
+          '<p>二人の接点は、名前が並ぶだけのものではない。マルクスはハイネの詩集『ドイツ冬物語』の出版を助け、ハイネは自作の詩を読み聞かせて意見を求めたと記録されている。革命家の仕事場に、詩人の言葉が行き来していたのである。</p>' +
+          '<p>マルクスは若いころ、修辞を身につけようとハイネを読んだという。交流はマルクスが1845年にパリを去るまで続き、別れの手紙では、残していく人々の中でハイネを最も惜しむと伝えた。思想家と詩人の友情は、同じ時代を動かす言葉が、詩と政治のあいだを往復した記録でもある。</p>'
       }
     }
   ];
