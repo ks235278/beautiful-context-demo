@@ -4200,6 +4200,13 @@
       credit: '作者 Harris & Ewing／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Henry_Stimson,_Harris_%26_Ewing_bw_photo_portrait,_1929.jpg',
       summary: '米国の政治家。第二次世界大戦中は陸軍長官としてマンハッタン計画を監督した。'
+    },
+    gRainerMariaRilke: {
+      title: 'ライナー・マリア・リルケ', type: '人物', year: '1875', creator: '詩人（1875–1926）',
+      slug: 'rainer-maria-rilke', order: 608, image: 'img/works/rainer-maria-rilke.jpg',
+      credit: 'ライナー・マリア・リルケの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Rainer_Maria_Rilke_1900.jpg',
+      summary: 'オーストリアの詩人。『形象詩集』『マルテの手記』などを残し、安部公房の初期作品にも影響を与えた。'
     }
   };
 
@@ -24880,6 +24887,34 @@
           '<p><strong>1945年7月、ヘンリー・スティムソンは京都を原爆投下候補から外すようトルーマンに働きかけ、トルーマンも同意した。</strong></p>' +
           '<p>候補地を検討した軍の委員会は、京都を人口の多い都市で、原爆の効果を測るうえでも有利な場所と見ていた。スティムソンは京都の歴史的・宗教的な意味に加え、破壊すれば戦後に日本との関係を損なう懸念をトルーマンに伝えた。</p>' +
           '<p>トルーマンの日記にも、京都など旧都への投下を避け、軍事目標に限る考えが記されている。米国立公園局は、スティムソンが目標委員会に京都を攻撃対象にしないよう求めたと紹介する。京都が除外された経緯には文化財保護と戦略上の判断が重なり、二人の関与はその接点にあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-abe-kobo--rainer-maria-rilke',
+      createdAt: '2026-12-28T16:17:31.002Z',
+      updatedAt: '2026-12-28T16:17:31.002Z',
+      a: W.gAbeKobo,
+      b: W.gRainerMariaRilke,
+      context: {
+        routeName: '詩の影響線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『無名詩集』',
+        score: [4, 3, 4, 5],
+        headline: 'リルケの詩が、\n安部の出発点へ。',
+        slug: 'abe-kobo--rainer-maria-rilke',
+        relation: '安部公房 ── 『無名詩集』 ── ライナー・マリア・リルケ',
+        leftStation: '安部公房',
+        rightStation: 'リルケ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1926年12月29日に没したリルケの『形象詩集』は、若き安部公房の詩集『無名詩集』に大きな影響を与えた。</strong></p>' +
+          '<p>九州大学の有村隆広による初期作品研究は、安部が若い頃に読んだ『形象詩集』が『無名詩集』に強く作用したと記す。両者には故郷への思いと孤独が通うが、その感情の扱い方には違いも見いだされている。</p>' +
+          '<p>同じ論文は、リルケの『マルテの手記』が安部の小説『名もなき夜のために』にも大きな影響を与えたと論じる。日付の入口から見えるのは、作品名を共有するだけの関係ではなく、詩から小説へと続く読書の痕跡である。</p>'
       }
     }
   ];

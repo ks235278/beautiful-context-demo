@@ -17788,5 +17788,31 @@ window.BC_SOURCES = {
    "url": "https://www.getty.edu/publications/cultural-heritage-mass-atrocities/part-5/28-sagan/",
    "primary": false
   }
+ ],
+ "abe-kobo--rainer-maria-rilke": [
+  {
+   "title": "安部公房の初期の作品-1-「名もなき夜のために」--リルケの影響--リルケ,ニーチェ,カフカ",
+   "site": "九州大学言語文化研究院（CiNii Research）",
+   "url": "https://cir.nii.ac.jp/crid/1390009224762154368",
+   "primary": true
+  },
+  {
+   "title": "安部公房",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%83%A8%E5%85%AC%E6%88%BF",
+   "primary": false
+  },
+  {
+   "title": "ライナー・マリア・リルケ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%BB%E3%83%AA%E3%83%AB%E3%82%B1",
+   "primary": false
+  },
+  {
+   "title": "File:Rainer Maria Rilke, 1900.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rainer_Maria_Rilke_1900.jpg",
+   "primary": false
+  }
  ]
 };
