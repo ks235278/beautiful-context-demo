@@ -4186,6 +4186,13 @@
       credit: '『三国志演義』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Three_Brothers_(Bei,_Yu,_Fei).jpg',
       summary: '明代に成立したと考えられる中国の長編小説。後漢末から三国時代を舞台に、歴史と伝承を織り交ぜて描く。'
+    },
+    gKureMaritimeMuseum: {
+      title: '呉市海事歴史科学館', type: '場所', year: '2005', creator: '呉市',
+      slug: 'kure-maritime-museum', order: 606, image: 'img/works/kure-maritime-museum.jpg',
+      credit: '作者 Yoshio Kohara／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio_(10).jpg',
+      summary: '広島県呉市の博物館。呉の歴史や造船などの科学技術を紹介し、戦艦「大和」の模型や関連資料を展示する。'
     }
   };
 
@@ -24810,6 +24817,34 @@
           '<p><strong>1954年、本多猪四郎が監督した『ゴジラ』で、宝田明は主演を務めた。二人の仕事上の接点は、映画の現場から始まった。</strong></p>' +
           '<p>宝田は東宝に入社した翌年、20歳でこの作品に抜擢された。本人の回想によれば、撮影初日に主役として挨拶すると、スタッフの誰かが「主役はゴジラだ」と返し、場の笑いに救われたという。</p>' +
           '<p>本多は撮影前から宝田と何度も会い、現場では緊張を解くよう声をかけたと宝田は記している。二人は『ゴジラ』の後も『獣人雪男』などで組み、監督と俳優として十数年にわたり仕事を重ねた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamato-battleship--kure-maritime-museum',
+      createdAt: '2026-12-28T15:26:05.039Z',
+      updatedAt: '2026-12-28T15:26:05.039Z',
+      a: W.gYamatoBattleship,
+      b: W.gKureMaritimeMuseum,
+      context: {
+        routeName: '模型が語る呉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '呉海軍工廠',
+        score: [3, 4, 4, 5],
+        headline: '戦艦の記憶を\n十分の一で伝える',
+        slug: 'yamato-battleship--kure-maritime-museum',
+        relation: '大和 ── 呉海軍工廠と模型展示 ── 呉市海事歴史科学館',
+        leftStation: '大和',
+        rightStation: '呉市海事歴史科学館',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>呉海軍工廠で建造された「大和」は、呉市海事歴史科学館で10分の1模型と関連資料になり、今もその建造の地の歴史を伝えている。</strong></p>' +
+          '<p>全長26.3メートルの模型は、設計図や写真、潜水調査の水中映像をもとに再現された。館内では計画から建造、その技術や艦の生涯、乗艦した人々まで紹介する。</p>' +
+          '<p>館が伝えるのは艦の大きさだけではない。呉の街が海軍工廠とともに発展した歴史や、造船を支えた科学技術も展示の軸だ。実物の船体が海底にある一方、模型と資料は、建造された街でその記録を読み直す入口になっている。</p>'
       }
     }
   ];

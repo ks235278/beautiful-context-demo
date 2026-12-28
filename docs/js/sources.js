@@ -17736,5 +17736,31 @@ window.BC_SOURCES = {
    "url": "https://ishirohonda.com/godzilla/",
    "primary": true
   }
+ ],
+ "yamato-battleship--kure-maritime-museum": [
+  {
+   "title": "大和 (戦艦)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C_(%E6%88%A6%E8%89%A6)",
+   "primary": false
+  },
+  {
+   "title": "呉市海事歴史科学館（大和ミュージアム）の所蔵資料",
+   "site": "呉市",
+   "url": "https://www.city.kure.lg.jp/site/kure-japanheritage/nihonisan-bunkazai-yamato.html",
+   "primary": true
+  },
+  {
+   "title": "フロアガイド",
+   "site": "大和ミュージアム",
+   "url": "https://yamato-museum.com/%E9%A4%A8%E5%86%85%E6%A1%88%E5%86%85/",
+   "primary": true
+  },
+  {
+   "title": "呉市海事歴史科学館",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+   "primary": false
+  }
  ]
 };
