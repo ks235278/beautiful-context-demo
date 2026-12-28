@@ -17898,5 +17898,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Masujiro_Omura_cropped.jpg",
    "primary": true
   }
+ ],
+ "the-sickness-unto-death--anno-hideaki": [
+  {
+   "title": "死に至る病",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AD%BB%E3%81%AB%E8%87%B3%E3%82%8B%E7%97%85",
+   "primary": false
+  },
+  {
+   "title": "新世紀エヴァンゲリオン #16 第拾六話「死に至る病、そして」",
+   "site": "WOWOWオンデマンド",
+   "url": "https://wod.wowow.co.jp/content/204368",
+   "primary": true
+  },
+  {
+   "title": "あんた、バカぁと、言われてみたい。（庵野秀明、宮村優子）",
+   "site": "巴哈姆特（Animage対談の転載）",
+   "url": "https://home.gamer.com.tw/artwork.php?sn=863320",
+   "primary": false
+  },
+  {
+   "title": "『死にいたる病』Ｓ・キルケゴール",
+   "site": "筑摩書房",
+   "url": "https://www.chikumashobo.co.jp/product/9784480082589/",
+   "primary": true
+  }
  ]
 };

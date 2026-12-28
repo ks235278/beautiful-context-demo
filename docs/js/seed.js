@@ -4228,6 +4228,13 @@
       credit: '作者 Edoardo Chiossone／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Masujiro_Omura_cropped.jpg',
       summary: '長州藩の兵学者。西洋の兵学や数学を学び、戊辰戦争では彰義隊討伐の作戦を立てた。'
+    },
+    gAnnoHideaki: {
+      title: '庵野秀明', type: '人物', year: '1960', creator: 'アニメーター・映画監督（1960–）',
+      slug: 'anno-hideaki', order: 612, image: 'img/works/anno-hideaki.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan54e589ydruioxdhkkcxxbmm／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Godzilla_Resurgence_World_Premiere_Red_Carpet-_Anno_Hideaki_(28526527191).jpg',
+      summary: '山口県宇部市出身のアニメーター、映画監督。テレビアニメ『新世紀エヴァンゲリオン』の企画・原作、監督を務めた。'
     }
   };
 
@@ -25020,6 +25027,34 @@
           '<p><strong>1868年の上野戦争で、西郷隆盛は大村益次郎の作戦計画に従い、薩摩兵を率いて彰義隊討伐に加わった。</strong></p>' +
           '<p>大村は蘭学や理化学、数学、兵学を学び、長州藩の軍制改革を担った兵学者である。山口市の資料紹介には、戊辰戦争で彰義隊の鎮圧に活躍したことや、四境戦争で石州口・芸州口を指揮したことも記されている。</p>' +
           '<p>上野戦争では、作戦を組み立てる大村と、その計画のもとで薩摩兵を率いる西郷が同じ戦場にいた。兵学者の設計図が、前線の指揮官の判断と結びついて動いたのである。鹿児島市の資料は、薩摩藩が上野の黒門口を攻めたことも伝える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-sickness-unto-death--anno-hideaki',
+      createdAt: '2026-12-28T18:24:34.516Z',
+      updatedAt: '2026-12-28T18:24:34.516Z',
+      a: W.gTheSicknessUntoDeath,
+      b: W.gAnnoHideaki,
+      context: {
+        routeName: '題名の借景',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '第拾六話「死に至る病、そして」',
+        score: [4, 3, 4, 4],
+        headline: '読まなかった本が\nエヴァの題名に。',
+        slug: 'the-sickness-unto-death--anno-hideaki',
+        relation: '『死に至る病』 ── 第拾六話「死に至る病、そして」 ── 庵野秀明',
+        leftStation: '死に至る病',
+        rightStation: '庵野秀明',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>『新世紀エヴァンゲリオン』第拾六話の題名は、キェルケゴールの『死に至る病』に由来する。庵野秀明はその本を斜め読みしたが、よくわからず、特に読んではいないと語っている。</strong></p>' +
+          '<p>本の名は、1996年放送の第拾六話「死に至る病、そして」に姿を変えた。庵野は同作の企画・原作と監督を担い、この回の脚本にも名を連ねる。題名を借りた監督が、原典を読み込んで意味を移したわけではないという距離が、この接点の輪郭を決めている。</p>' +
+          '<p>キェルケゴールの本で「死に至る病」とされるのは、肉体の病ではなく絶望である。エヴァの第拾六話は、使徒の内部に取り込まれたシンジが自分自身との問答を重ねる回だ。題名の由来と庵野の発言を並べると、哲学書の名が作品に入ることと、その思想を読み解いて作品へ移すことは別の出来事だとわかる。</p>'
       }
     }
   ];
