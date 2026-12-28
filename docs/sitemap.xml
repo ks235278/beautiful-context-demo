@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kure--yamato-battleship/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-sickness-unto-death--anno-hideaki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/saigo-takamori--omura-masujiro/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yoko-ono--john-cage/</loc><lastmod>2026-12-29</lastmod></url>
@@ -665,8 +666,8 @@
   <url><loc>https://beautifulcontext.com/c/tanaka-isson--kusamakura/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kotringo--kanashikute-yarikirenai/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kanashikute-yarikirenai--kono-sekai-no-katasumi-ni/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--kure/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kure--torikawa-misoni/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--kure/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kure--torikawa-misoni/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kono-sekai-no-katasumi-ni--look-back/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--look-back/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujimoto-tatsuki--chainsaw-man/</loc><lastmod>2026-12-21</lastmod></url>
@@ -752,6 +753,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kure/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yamato-battleship/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-sickness-unto-death/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/anno-hideaki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2026-12-29</lastmod></url>
@@ -764,7 +767,6 @@
   <url><loc>https://beautifulcontext.com/w/rainer-maria-rilke/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/harry-s-truman/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/henry-stimson/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/yamato-battleship/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kure-maritime-museum/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ishiro-honda/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/akira-takarada/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1332,7 +1334,6 @@
   <url><loc>https://beautifulcontext.com/w/goldberg-variations/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brad-mehldau/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kanashikute-yarikirenai/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/kure/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/torikawa-misoni/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nobody-knows/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/daiyame/</loc><lastmod>2026-12-09</lastmod></url>
@@ -1365,7 +1366,7 @@
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-28</lastmod></url>

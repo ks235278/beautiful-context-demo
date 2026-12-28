@@ -17924,5 +17924,25 @@ window.BC_SOURCES = {
    "url": "https://www.chikumashobo.co.jp/product/9784480082589/",
    "primary": true
   }
+ ],
+ "kure--yamato-battleship": [
+  {
+   "title": "歴史の見える丘",
+   "site": "呉市",
+   "url": "https://www.city.kure.lg.jp/soshiki/67/m000050.html",
+   "primary": true
+  },
+  {
+   "title": "呉の歴史年表・戦艦「大和」",
+   "site": "大和ミュージアム（呉市海事歴史科学館）",
+   "url": "https://yamato-museum.com/download-data/kyoup.pdf#page=4",
+   "primary": true
+  },
+  {
+   "title": "数字で見る戦艦「大和」",
+   "site": "大和ミュージアム（呉市海事歴史科学館）",
+   "url": "https://yamato-museum.com/yamato-data/",
+   "primary": true
+  }
  ]
 };
