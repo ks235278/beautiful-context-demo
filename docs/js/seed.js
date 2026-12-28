@@ -4235,6 +4235,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan54e589ydruioxdhkkcxxbmm／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Godzilla_Resurgence_World_Premiere_Red_Carpet-_Anno_Hideaki_(28526527191).jpg',
       summary: '山口県宇部市出身のアニメーター、映画監督。テレビアニメ『新世紀エヴァンゲリオン』の企画・原作、監督を務めた。'
+    },
+    gSheenaEaston: {
+      title: 'シーナ・イーストン', type: '人物', year: '1959', creator: '歌手（1959–）',
+      slug: 'sheena-easton', order: 613, image: 'img/works/sheena-easton.jpg',
+      credit: '作者 djnaquin67／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:EastonLive2009.jpg',
+      summary: 'スコットランド出身の歌手。1981年に「ユア・アイズ・オンリー」を歌い、映画のタイトルバックにも登場した。'
     }
   };
 
@@ -25083,6 +25090,34 @@
           '<p><strong>戦艦「大和」は呉海軍工廠で建造された。呉市宮原の「歴史の見える丘」からは、その建造ドックの上屋を今も眺められる。</strong></p>' +
           '<p>丘が完成したのは1982年。ドック自体は埋め立てられたが、上屋の骨組みは当時のまま残る。足もとには、ドックの壁石を使って底へ下りる階段を再現した造船船渠記念碑もある。</p>' +
           '<p>大和は1937年11月4日に呉海軍工廠で建造が始まり、1941年12月16日に竣工した。街の高台から見えるのは、艦そのものではなく、巨大な船をつくった場所の痕跡だ。呉では軍港の記憶が、いまの港の景色に重なっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-bond--sheena-easton',
+      createdAt: '2026-12-28T19:14:35.194Z',
+      updatedAt: '2026-12-28T19:14:35.194Z',
+      a: W.gJamesBond,
+      b: W.gSheenaEaston,
+      context: {
+        routeName: '主題歌の選考',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『007 ユア・アイズ・オンリー』主題歌',
+        score: [4, 3, 4, 5],
+        headline: 'ボンド映画の主題歌に\n選ばれたイーストン',
+        slug: 'james-bond--sheena-easton',
+        relation: 'ジェームズ・ボンド ── 『007 ユア・アイズ・オンリー』主題歌 ── シーナ・イーストン',
+        leftStation: 'ジェームズ・ボンド',
+        rightStation: 'シーナ・イーストン',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1981年のボンド映画『007 ユア・アイズ・オンリー』で、シーナ・イーストンは主題歌を歌い、タイトルバックにも姿を見せた。</strong></p>' +
+          '<p>同じ題名の曲には、ブロンディが歌った別の作品もあった。日本語版ウィキペディアは、最終選考でイーストンの曲が選ばれたと記すが、米国映画協会のカタログも、映画の主題歌をイーストンが歌い、作曲をビル・コンティ、作詞をマイケル・リーソンが担ったと記録している。</p>' +
+          '<p>その歌は映画の外でも評価され、1981年のアカデミー賞歌曲賞にノミネートされた。候補曲の競合を経て選ばれた歌声が、ボンド映画の冒頭に本人の姿とともに刻まれたのである。</p>'
       }
     }
   ];

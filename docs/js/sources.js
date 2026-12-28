@@ -17944,5 +17944,31 @@ window.BC_SOURCES = {
    "url": "https://yamato-museum.com/yamato-data/",
    "primary": true
   }
+ ],
+ "james-bond--sheena-easton": [
+  {
+   "title": "シーナ・イーストン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%8A%E3%83%BB%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "ジェームズ・ボンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "For Your Eyes Only",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/56611-FOR-YOUR-EYES-ONLY",
+   "primary": true
+  },
+  {
+   "title": "SHEENA EASTON songs and albums | full Official Chart history",
+   "site": "Official Charts",
+   "url": "https://www.officialcharts.com/artist/18351/sheena-easton/",
+   "primary": true
+  }
  ]
 };
