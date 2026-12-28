@@ -4111,6 +4111,13 @@
       credit: 'F・スコット・フィッツジェラルドの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg',
       summary: 'アメリカの小説家。1925年に『グレート・ギャツビー』を発表し、ジャズ・エイジを描いた作品で知られる。'
+    },
+    gKatharineHepburn: {
+      title: 'キャサリン・ヘプバーン', type: '人物', year: '1907', creator: '女優（1907–2003）',
+      slug: 'katharine-hepburn', order: 595, image: 'img/works/katharine-hepburn.jpg',
+      credit: '作者 Metro-Goldwyn-Mayer Studios ; Restored by Adam Cuerden／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_publicity_photograph.jpg',
+      summary: 'アメリカの舞台・映画女優。長い俳優人生を送り、アカデミー賞主演女優賞を4度受賞した。'
     }
   };
 
@@ -24343,6 +24350,34 @@
           '<p><strong>2013年の『華麗なるギャツビー』は、F・スコット・フィッツジェラルドが1925年に発表した小説を原作とする映画である。</strong></p>' +
           '<p>Screen Australiaの記録でも、映画はフィッツジェラルドの小説の翻案とされ、原作の執筆者に彼の名が記されている。小説から映画へ、作品の骨格が受け継がれた関係だ。</p>' +
           '<p>映画の脚本と演出を担ったバズ・ラーマンは、物語を映像と音、衣装や美術のある映画として組み立てた。小説の言葉で読者に委ねられる印象を、映画は画面上の色彩や動きとして提示する。題名に残る「ギャツビー」の物語は同じでも、語りの手段は本からスクリーンへ移っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-howard-hughes--katharine-hepburn',
+      createdAt: '2026-12-28T07:29:13.587Z',
+      updatedAt: '2026-12-28T07:29:13.587Z',
+      a: W.gHowardHughes,
+      b: W.gKatharineHepburn,
+      context: {
+        routeName: '映画と飛行機',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『フィラデルフィア物語』の映画化権',
+        score: [4, 3, 5, 4],
+        headline: '飛行家の贈り物が\n女優の復帰を支えた',
+        slug: 'howard-hughes--katharine-hepburn',
+        relation: 'ハワード・ヒューズ ── 『フィラデルフィア物語』の映画化権 ── キャサリン・ヘプバーン',
+        leftStation: 'ハワード・ヒューズ',
+        rightStation: 'キャサリン・ヘプバーン',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>ハワード・ヒューズは、交際していたキャサリン・ヘプバーンに『フィラデルフィア物語』の映画化権を贈ったとされる。</strong></p>' +
+          '<p>1930年代後半、ヘプバーンは映画の興行不振で「ボックス・オフィス・ポイズン」と呼ばれ、ハリウッドでの先行きが揺らいでいた。ヒューズは映画プロデューサーであると同時に飛行家でもあり、二人は1937年ごろにケーリー・グラントの紹介で知り合ったと記録されている。</p>' +
+          '<p>ヘプバーンは舞台でフィリップ・バリーの戯曲に主演し、その映画化権を得た。ヒューズから権利を贈られたという記述は、映画保存団体Criterion Collectionの解説にもある。彼女は自分が主演する条件で権利を売り、1940年の映画は復帰作となった。航空機の記録を追うヒューズの資金と、役を選び直すヘプバーンの判断が、一本の映画で交わったのである。</p>'
       }
     }
   ];

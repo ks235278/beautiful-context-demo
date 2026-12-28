@@ -17426,5 +17426,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg",
    "primary": false
   }
+ ],
+ "howard-hughes--katharine-hepburn": [
+  {
+   "title": "ハワード・ヒューズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "The Philadelphia Story: A Fine, Pretty World",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/current/posts/5076-the-philadelphia-story-a-fine-pretty-world",
+   "primary": true
+  },
+  {
+   "title": "The Private Life of Katharine Hepburn",
+   "site": "Vanity Fair",
+   "url": "https://www.vanityfair.com/hollywood/1995/03/katharine-hepburn-biography",
+   "primary": false
+  },
+  {
+   "title": "Me: Stories of My Life",
+   "site": "Google Books",
+   "url": "https://books.google.com/books/about/Me.html?id=WP_y_Fm2_FoC",
+   "primary": true
+  }
  ]
 };
