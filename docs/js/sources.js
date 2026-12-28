@@ -17374,5 +17374,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%E5%9B%BD%E7%AB%8B%E6%AD%8C%E5%8A%87%E5%A0%B4",
    "primary": false
   }
+ ],
+ "carl-gustav-jung--daisetsu-suzuki": [
+  {
+   "title": "Zen and Japanese Culture",
+   "site": "Princeton University Press（試読版）",
+   "url": "https://api.pageplace.de/preview/DT0400.9780691184500_A33680529/preview-9780691184500_A33680529.pdf#page=19",
+   "primary": true
+  },
+  {
+   "title": "鈴木大拙の「禅と日本文化」",
+   "site": "九州大学文学部",
+   "url": "https://www3.lit.kyushu-u.ac.jp/doc/anniversary-100th/anniversary-100th-01.pdf#page=99",
+   "primary": false
+  },
+  {
+   "title": "SUZUKI Daisetsu",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/e/datas/6068/",
+   "primary": true
+  },
+  {
+   "title": "An Introduction to Zen Buddhism",
+   "site": "Grove Atlantic",
+   "url": "https://groveatlantic.com/book/an-introduction-to-zen-buddhism/",
+   "primary": true
+  }
  ]
 };

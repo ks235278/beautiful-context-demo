@@ -4097,6 +4097,13 @@
       credit: '作者 C.Stadler/Bwag／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Wien_-_Staatsoper_(1).JPG',
       summary: 'ウィーンの歌劇場。現在の建物は1869年に開場し、モーツァルトの『ドン・ジョヴァンニ』で幕を開けた。'
+    },
+    gDaisetsuSuzuki: {
+      title: '鈴木大拙', type: '人物', year: '1870', creator: '仏教学者（1870–1966）',
+      slug: 'daisetsu-suzuki', order: 593, image: 'img/works/daisetsu-suzuki.jpg',
+      credit: '作者 Shigeru Tamura／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Daisetsu_Teitar%C5%8D_Suzuki_photographed_by_Shigeru_Tamura.jpg',
+      summary: '禅と仏教思想を研究し、日本語・英語の著作を通じて禅への関心を世界に広めた仏教学者。'
     }
   };
 
@@ -24273,6 +24280,34 @@
           '<p><strong>若きグノーはウィーンの歌劇場で初めてモーツァルトの『魔笛』を聴き、安い席からその響きに心を奪われたと自伝に記した。</strong></p>' +
           '<p>グノーの回想によれば、彼は客席のいちばん高い場所に近い、最も安価な席を選んだ。質素な席でも帝国と取り替えたくないほどだったという。指揮はオットー・ニコライで、夜の女王やザラストロらの歌声を細やかに書き留めている。</p>' +
           '<p>ただし、その体験の場所は現在のウィーン国立歌劇場の建物ではない。グノーがウィーンを訪れたのは1841年で、リング通りの歌劇場が開いたのは1869年。自伝が結ぶのは同じ街の歌劇場の伝統であり、若い作曲家がそこで受け取ったモーツァルトの音が、後のウィーンの大舞台へつながる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-carl-gustav-jung--daisetsu-suzuki',
+      createdAt: '2026-12-28T06:39:26.266Z',
+      updatedAt: '2026-12-28T06:39:26.266Z',
+      a: W.gCarlGustavJung,
+      b: W.gDaisetsuSuzuki,
+      context: {
+        routeName: '禅の渡航記',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'エラノス会議とユング研究所',
+        score: [4, 4, 4, 5],
+        headline: 'スイスの禅と心理学\n会議の外にも続く対話',
+        slug: 'carl-gustav-jung--daisetsu-suzuki',
+        relation: 'カール・グスタフ・ユング ── エラノス会議とユング研究所 ── 鈴木大拙',
+        leftStation: 'ユング',
+        rightStation: '鈴木大拙',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>1953年、スイスのアスコーナで鈴木大拙がエラノス会議に講演者として招かれ、ユングの禅への関心と交差した。</strong></p>' +
+          '<p>会議の舞台はマッジョーレ湖畔。ユングは鈴木の『禅仏教入門』ドイツ語版に1939年、序文を寄せており、鈴木の仕事を知っていた。鈴木は1953年に「禅仏教における自然の役割」、翌年には「禅における新しい意識の覚醒」を発表した。</p>' +
+          '<p>二人の接点は会議だけではない。鈴木は1953年6月、チューリヒのユング研究所を訪れ、ユング夫妻の前で約二時間講演したと年譜に記される。日本の禅を英語で伝えた鈴木の言葉は、心理学者ユングの序文を経て欧州へ届き、スイスで対面の場を得たのである。</p>'
       }
     }
   ];
