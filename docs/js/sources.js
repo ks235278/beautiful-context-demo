@@ -17348,5 +17348,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%97%A5%E6%88%90",
    "primary": false
   }
+ ],
+ "charles-gounod--wiener-staatsoper": [
+  {
+   "title": "Memoirs of an artist; an autobiography",
+   "site": "Internet Archive（Wikimedia Commons所収）",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Memoirs_of_an_artist%3B_an_autobiography_%28IA_memoirsofartista00gouniala%29.pdf#page=151",
+   "primary": true
+  },
+  {
+   "title": "Geschichte",
+   "site": "Wiener Staatsoper",
+   "url": "https://www.wiener-staatsoper.at/geschichte/",
+   "primary": true
+  },
+  {
+   "title": "シャルル・グノー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%8E%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "ウィーン国立歌劇場",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%E5%9B%BD%E7%AB%8B%E6%AD%8C%E5%8A%87%E5%A0%B4",
+   "primary": false
+  }
  ]
 };

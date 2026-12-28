@@ -4090,6 +4090,13 @@
       credit: '金日成の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kim_Il-sung_in_1950_(cropped).jpg',
       summary: '朝鮮民主主義人民共和国の初代指導者。1972年に国家主席となり、朝鮮労働党総書記も務めた。'
+    },
+    gWienerStaatsoper: {
+      title: 'ウィーン国立歌劇場', type: '場所', year: '1869', creator: '不明',
+      slug: 'wiener-staatsoper', order: 592, image: 'img/works/wiener-staatsoper.jpg',
+      credit: '作者 C.Stadler/Bwag／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Wien_-_Staatsoper_(1).JPG',
+      summary: 'ウィーンの歌劇場。現在の建物は1869年に開場し、モーツァルトの『ドン・ジョヴァンニ』で幕を開けた。'
     }
   };
 
@@ -24238,6 +24245,34 @@
           '<p><strong>1975年7月27日、訪朝中の山口淑子は、金日成との会談の場で映画を見たと声をかけられたという。</strong></p>' +
           '<p>山口は参議院議員として自民党議員団に加わり、平壌を訪れた。テレビ朝日が当時の映像をたどった記事によれば、金日成と議員団の会談は4時間以上に及び、日朝関係や朝鮮半島の平和的統一が話題になった。山口自身は映像に写っていないが、握手を求められた際に映画の話をされたという逸話が記されている。</p>' +
           '<p>12月28日は、1972年に金日成が新憲法で新設された国家主席に就任した日でもある。首相から主席へ、国家の制度上の地位が変わったその人物と、かつて李香蘭の名で映画に出演した山口が、三年後、訪朝団の一員として対面した。二人の間に残る接点は、政治交渉の記録と映画スターの記憶が同じ会談に交差したことだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-charles-gounod--wiener-staatsoper',
+      createdAt: '2026-12-28T06:13:57.375Z',
+      updatedAt: '2026-12-28T06:13:57.375Z',
+      a: W.gCharlesGounod,
+      b: W.gWienerStaatsoper,
+      context: {
+        routeName: '客席の魔笛',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'モーツァルト『魔笛』',
+        score: [4, 4, 4, 5],
+        headline: '若きグノー、\n高い客席で魔笛',
+        slug: 'charles-gounod--wiener-staatsoper',
+        relation: 'シャルル・グノー ── モーツァルト『魔笛』 ── ウィーン国立歌劇場',
+        leftStation: 'グノー',
+        rightStation: 'ウィーン国立歌劇場',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>若きグノーはウィーンの歌劇場で初めてモーツァルトの『魔笛』を聴き、安い席からその響きに心を奪われたと自伝に記した。</strong></p>' +
+          '<p>グノーの回想によれば、彼は客席のいちばん高い場所に近い、最も安価な席を選んだ。質素な席でも帝国と取り替えたくないほどだったという。指揮はオットー・ニコライで、夜の女王やザラストロらの歌声を細やかに書き留めている。</p>' +
+          '<p>ただし、その体験の場所は現在のウィーン国立歌劇場の建物ではない。グノーがウィーンを訪れたのは1841年で、リング通りの歌劇場が開いたのは1869年。自伝が結ぶのは同じ街の歌劇場の伝統であり、若い作曲家がそこで受け取ったモーツァルトの音が、後のウィーンの大舞台へつながる。</p>'
       }
     }
   ];
