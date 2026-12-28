@@ -17970,5 +17970,31 @@ window.BC_SOURCES = {
    "url": "https://www.officialcharts.com/artist/18351/sheena-easton/",
    "primary": true
   }
+ ],
+ "yasukuni-shrine--kanyoro": [
+  {
+   "title": "靖國神社について",
+   "site": "靖国神社",
+   "url": "https://www.yasukuni.or.jp/history/",
+   "primary": true
+  },
+  {
+   "title": "周恩来の日本留学と東京滞在の記録",
+   "site": "明治大学 加藤徹ウェブサイト",
+   "url": "https://www.isc.meiji.ac.jp/~katotoru/asahi20210408.html",
+   "primary": false
+  },
+  {
+   "title": "漢陽楼について",
+   "site": "中国名菜 漢陽楼",
+   "url": "https://kanyoro.com/about.html",
+   "primary": true
+  },
+  {
+   "title": "学生街を歩く③ 神田神保町と明治大学",
+   "site": "JASSO（読売新聞記者 中西茂）",
+   "url": "https://www.jasso.go.jp/gakusei/publication/dtog/__icsFiles/afieldfile/2021/02/02/daigaku558_13.pdf#page=1",
+   "primary": false
+  }
  ]
 };
