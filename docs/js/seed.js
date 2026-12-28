@@ -4076,6 +4076,13 @@
       credit: '作者 東宝株式会社／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokyo_Takarazuka_Building_20160711.jpg',
       summary: '東宝グループの映画興行会社。全国の映画館を運営し、西宮市には阪急西宮ガーデンズ内にTOHOシネマズ西宮OSがある。'
+    },
+    gNiccoloPaganini: {
+      title: 'ニコロ・パガニーニ', type: '人物', year: '1782', creator: 'ヴァイオリニスト、作曲家（1782–1840）',
+      slug: 'niccolo-paganini', order: 590, image: 'img/works/niccolo-paganini.jpg',
+      credit: '作者 Jean-Auguste-Dominique Ingres／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:NiccoloPaganini.jpeg',
+      summary: 'イタリアのヴァイオリニスト、作曲家。超絶技巧で知られ、同時代の作曲家にも影響を与えた。'
     }
   };
 
@@ -24168,6 +24175,34 @@
           '<p><strong>高瀬川玄の承認欲求を描くドラマと、観客を自分の側へ引き込む『リチャード三世』は、舞台上の人物が客席の反応を意識する点で響き合う。</strong></p>' +
           '<p>Netflixの公式紹介によれば、高瀬川はロンドンのシェイクスピア・グローブ座で『リア王』の主役を演じ、拍手を浴びた直後、楽屋で周囲に「俺のこと、何か言ってた？」と反応を探る。名声を得てもなお、他人の評価を確かめたい人物として描かれる。</p>' +
           '<p>一方、『リチャード三世』は冒頭からリチャードが独白し、観客に自分の意図を明かす構造を持つ。フォルジャー・シェイクスピア図書館は、作品が観客をリチャードの自己支配と他者支配の幻想に同調させると説明する。片方は拍手の後に反応を尋ね、片方は独白で客席を味方にする。どちらも舞台上の人物と観客の距離が、物語の入口になる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hector-berlioz--niccolo-paganini',
+      createdAt: '2026-12-28T05:25:45.989Z',
+      updatedAt: '2026-12-28T05:25:45.989Z',
+      a: W.gHectorBerlioz,
+      b: W.gNiccoloPaganini,
+      context: {
+        routeName: 'ヴィオラの依頼',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『イタリアのハロルド』',
+        score: [4, 4, 5, 4],
+        headline: '名手が求めた独奏曲\n生まれたのは交響曲',
+        slug: 'hector-berlioz--niccolo-paganini',
+        relation: 'エクトル・ベルリオーズ ── 『イタリアのハロルド』 ── ニコロ・パガニーニ',
+        leftStation: 'ベルリオーズ',
+        rightStation: 'パガニーニ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>パガニーニのヴィオラのための依頼から、独奏者が主役になりきらない交響曲『イタリアのハロルド』が生まれた。</strong></p>' +
+          '<p>1834年、パガニーニはベルリオーズに、手に入れたストラディヴァリウスのヴィオラを披露できる作品を求めた。ベルリオーズは当初の構想を改め、ヴィオラ独奏を含む四楽章の交響曲としてまとめた。</p>' +
+          '<p>この曲では、ヴィオラは技巧を見せつける独奏者というより、管弦楽の場面を見つめる「ハロルド」として現れる。パガニーニは独奏部に休みが多いとして演奏しなかったが、のちに作品を評価し、ベルリオーズへ二万フランを贈ったと伝わる。その資金は『ロメオとジュリエット』の作曲を可能にしたという。</p>'
       }
     }
   ];

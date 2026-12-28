@@ -17302,5 +17302,25 @@ window.BC_SOURCES = {
    "url": "https://www.shakespearesglobe.com/discover/blogs-and-features/2024/04/29/richard-iii-whats-it-all-about/",
    "primary": true
   }
+ ],
+ "hector-berlioz--niccolo-paganini": [
+  {
+   "title": "Harold in Italy",
+   "site": "Los Angeles Philharmonic",
+   "url": "https://www.laphil.com/works/harold-in-italy",
+   "primary": true
+  },
+  {
+   "title": "エクトル・ベルリオーズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%99%E3%83%AB%E3%83%AA%E3%82%AA%E3%83%BC%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "ニコロ・パガニーニ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%AD%E3%83%BB%E3%83%91%E3%82%AC%E3%83%8B%E3%83%BC%E3%83%8B",
+   "primary": false
+  }
  ]
 };
