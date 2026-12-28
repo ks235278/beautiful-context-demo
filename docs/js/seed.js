@@ -4207,6 +4207,13 @@
       credit: 'ライナー・マリア・リルケの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Rainer_Maria_Rilke_1900.jpg',
       summary: 'オーストリアの詩人。『形象詩集』『マルテの手記』などを残し、安部公房の初期作品にも影響を与えた。'
+    },
+    gAisinGioroPujie: {
+      title: '愛新覚羅溥傑', type: '人物', year: '1907', creator: '満洲国軍人・書家（1907–1994）',
+      slug: 'aisin-gioro-pujie', order: 609, image: 'img/works/aisin-gioro-pujie.jpg',
+      credit: '愛新覚羅溥傑の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Aisin-Gioro_P%C7%94ji%C3%A9_and_Lady_Hiro_Saga_1937_wedding_photo.jpg',
+      summary: '清朝最後の皇帝・溥儀の弟。満洲国軍人を務め、書家としても知られる。'
     }
   };
 
@@ -24915,6 +24922,34 @@
           '<p><strong>1926年12月29日に没したリルケの『形象詩集』は、若き安部公房の詩集『無名詩集』に大きな影響を与えた。</strong></p>' +
           '<p>九州大学の有村隆広による初期作品研究は、安部が若い頃に読んだ『形象詩集』が『無名詩集』に強く作用したと記す。両者には故郷への思いと孤独が通うが、その感情の扱い方には違いも見いだされている。</p>' +
           '<p>同じ論文は、リルケの『マルテの手記』が安部の小説『名もなき夜のために』にも大きな影響を与えたと論じる。日付の入口から見えるのは、作品名を共有するだけの関係ではなく、詩から小説へと続く読書の痕跡である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhou-enlai--aisin-gioro-pujie',
+      createdAt: '2026-12-28T17:07:30.242Z',
+      updatedAt: '2026-12-28T17:07:30.242Z',
+      a: W.zhou,
+      b: W.gAisinGioroPujie,
+      context: {
+        routeName: '海を越えた文通',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '慧生の手紙と文通許可',
+        score: [4, 5, 4, 4],
+        headline: '娘の一通が、\n父への便りを開いた。',
+        slug: 'zhou-enlai--aisin-gioro-pujie',
+        relation: '周恩来 ── 慧生の手紙と文通許可 ── 愛新覚羅溥傑',
+        leftStation: '周恩来',
+        rightStation: '愛新覚羅溥傑',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1954年、中国で収容されていた愛新覚羅溥傑と日本にいる妻子を結んだのは、長女・慧生が周恩来に宛てた中国語の手紙だった。</strong></p>' +
+          '<p>関西学院大学博物館の資料紹介によれば、慧生は周恩来に父との文通を直訴し、その年の秋、溥傑から家族へ手紙が届いた。周の許可をきっかけに、離ればなれだった家族のあいだで文通が始まったという。</p>' +
+          '<p>溥傑は清朝最後の皇帝・溥儀の弟で、満洲国軍人として活動した人物である。周恩来は、家族の再会に向けた便りの道を開いた中国の首相だった。二人の接点は、政治の中心にいた人物と、収容中の元満洲国軍人を、日本の娘の願いが結んだ一通にある。</p>'
       }
     }
   ];

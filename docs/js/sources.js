@@ -17814,5 +17814,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Rainer_Maria_Rilke_1900.jpg",
    "primary": false
   }
+ ],
+ "zhou-enlai--aisin-gioro-pujie": [
+  {
+   "title": "関西学院大学博物館通信　第3号",
+   "site": "関西学院大学博物館",
+   "url": "https://www.kwansei.ac.jp/museum/assets/museum_tsushin_3.pdf#page=4",
+   "primary": true
+  },
+  {
+   "title": "愛新覚羅溥傑の「相依為命」",
+   "site": "文藝春秋PLUS",
+   "url": "https://bunshun.jp/bungeishunju/articles/h6457",
+   "primary": true
+  },
+  {
+   "title": "周恩来",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5",
+   "primary": false
+  },
+  {
+   "title": "愛新覚羅溥傑",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%84%9B新覚羅溥傑",
+   "primary": false
+  }
  ]
 };
