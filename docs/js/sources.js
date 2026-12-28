@@ -17262,5 +17262,25 @@ window.BC_SOURCES = {
    "url": "https://www.tohotheater.jp/theater/064/access.html?vm=r",
    "primary": true
   }
+ ],
+ "richard-iii-play--king-lear": [
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/richard-iii/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/king-lear/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "King Lear",
+   "site": "Internet Shakespeare Editions（ヴィクトリア大学）",
+   "url": "https://internetshakespeare.uvic.ca/Library/SLT/history/prehistory/lear.html",
+   "primary": false
+  }
  ]
 };
