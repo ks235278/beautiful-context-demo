@@ -17492,5 +17492,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%90%E3%83%A9%E5%A4%A7%E5%AD%A6",
    "primary": false
   }
+ ],
+ "richard-iii-play--tsubouchi-shoyo": [
+  {
+   "title": "鮭スペアレ版『リチャード三世』",
+   "site": "EPAD｜作品データベース",
+   "url": "https://db.epad.jp/s/6130",
+   "primary": true
+  },
+  {
+   "title": "リチャード三世",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BN09413901",
+   "primary": true
+  },
+  {
+   "title": "鮭スペアレ版『リチャード三世』",
+   "site": "YPAM",
+   "url": "https://ypam.jp/2025/program/fr13/index.html",
+   "primary": true
+  }
  ]
 };
