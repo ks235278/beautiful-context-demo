@@ -4029,6 +4029,13 @@
       credit: '作者 もんじゃ ( talk )／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hanky%C5%AB_Imazu_Line.JPG',
       summary: '阪急今津線を舞台に、乗り合わせた人々の人生が交差する有川浩の連作小説。2008年に幻冬舎から刊行された。'
+    },
+    gJackLemmon: {
+      title: 'ジャック・レモン', type: '人物', year: '1925', creator: '俳優（1925–2001）',
+      slug: 'jack-lemmon', order: 583, image: 'img/works/jack-lemmon.jpg',
+      credit: '作者 Wire photo／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jack_Lemmon_-_1968.jpg',
+      summary: 'アメリカの俳優。ビリー・ワイルダー監督の『お熱いのがお好き』で主演の一人を務めた。'
     }
   };
 
@@ -23841,6 +23848,34 @@
           '<p><strong>2011年3月30日、映画『阪急電車 片道15分の奇跡』のプレミア試写会が宝塚大劇場で開かれた。小説から生まれた沿線の物語が、歌劇の本拠地を一夜の映画館にした。</strong></p>' +
           '<p>原作は有川浩の小説『阪急電車』。2008年に幻冬舎から刊行され、阪急今津線に乗り合わせた人々の出来事を連作で描く。映画版は2011年に公開され、阪急阪神グループも撮影に協力した。</p>' +
           '<p>宝塚大劇場は1924年に開場した、宝塚歌劇の専用劇場である。その場所で、宝塚駅と西宮北口駅を結ぶ線を舞台にした映画が披露された。題名の「阪急電車」は、劇場のある宝塚の街を通る路線と、そこに集う人々の物語を同じ夜につないだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-some-like-it-hot--jack-lemmon',
+      createdAt: '2026-12-28T00:48:57.089Z',
+      updatedAt: '2026-12-28T00:48:57.089Z',
+      a: W.gSomeLikeItHot,
+      b: W.gJackLemmon,
+      context: {
+        routeName: '七本の共演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ワイルダーとの七作品',
+        score: [4, 4, 4, 5],
+        headline: '一作目は\n七作のはじまり',
+        slug: 'some-like-it-hot--jack-lemmon',
+        relation: 'ビリー・ワイルダー『お熱いのがお好き』 ── ワイルダーとの七作品 ── ジャック・レモン',
+        leftStation: 'お熱いのがお好き',
+        rightStation: 'ジャック・レモン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>『お熱いのがお好き』は、ジャック・レモンがビリー・ワイルダー監督と組んだ七作品の最初の一本である。</strong></p>' +
+          '<p>1959年の映画で、レモンはトニー・カーティス、マリリン・モンローとともに主演に名を連ねる。監督は当初、別の配役も検討したが、最終的にレモンがジェリー役を担った。</p>' +
+          '<p>この出会いは一度きりでは終わらない。AFIの記録によれば、レモンは1959年から1981年にかけてワイルダー監督作に計七本出演し、『アパートの鍵貸します』や『フロント・ページ』でも組んだ。一本のコメディで始まった関係が、二十年以上にわたる仕事の往来へ広がったのである。</p>'
       }
     }
   ];

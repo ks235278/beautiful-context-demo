@@ -17078,5 +17078,25 @@ window.BC_SOURCES = {
    "url": "https://kageki.hankyu.co.jp/sp/theater/takarazuka/index.html",
    "primary": true
   }
+ ],
+ "some-like-it-hot--jack-lemmon": [
+  {
+   "title": "Some Like It Hot (1959)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/53017-SOME-LIKEITHOT",
+   "primary": true
+  },
+  {
+   "title": "Biography - Jack Lemmon",
+   "site": "Jack Lemmon Official Website",
+   "url": "https://jacklemmon.com/biography/",
+   "primary": true
+  },
+  {
+   "title": "お熱いのがお好き",
+   "site": "映画.com",
+   "url": "https://eiga.com/movie/6260/",
+   "primary": false
+  }
  ]
 };
