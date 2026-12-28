@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shusaku-endo--hikaru-utada/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vincent-van-gogh--jean-francois-millet/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/salvador-dali--pablo-picasso/</loc><lastmod>2026-12-28</lastmod></url>
@@ -198,7 +199,7 @@
   <url><loc>https://beautifulcontext.com/c/blade-runner-2099--michael-green/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--kurimoto-joun/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/quentin-tarantino--sergio-leone/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--kenzaburo-oe/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--kenzaburo-oe/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sanada-hiroyuki--takada-kokichi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--minobe-ryokichi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/breaking-bad--hideo-kojima/</loc><lastmod>2026-12-26</lastmod></url>
@@ -362,7 +363,7 @@
   <url><loc>https://beautifulcontext.com/c/l-etranger--luchino-visconti/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--nikko-toshogu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/lohengrin--swan-lake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--junichiro-tanizaki/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--junichiro-tanizaki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/bob-dylan--john-keats/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/quentin-tarantino--samuel-l-jackson/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kamakura--ii-naosuke/</loc><lastmod>2026-12-25</lastmod></url>
@@ -420,7 +421,7 @@
   <url><loc>https://beautifulcontext.com/c/thomas-mann--hayao-miyazaki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/heart-of-darkness--orson-welles/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/lohengrin--robert-schumann/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/anthony-hopkins--kazuo-ishiguro/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/anthony-hopkins--kazuo-ishiguro/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/wim-wenders--tokyo-story-1953/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/cats--phantom-of-the-opera-musical/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--saigo-takamori/</loc><lastmod>2026-12-26</lastmod></url>
@@ -739,6 +740,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kazuo-ishiguro/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shusaku-endo/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hikaru-utada/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/vincent-van-gogh/</loc><lastmod>2026-12-28</lastmod></url>
@@ -1018,7 +1021,6 @@
   <url><loc>https://beautifulcontext.com/w/kurimoto-joun/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/quentin-tarantino/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sergio-leone/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/kazuo-ishiguro/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/minobe-ryokichi/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/breaking-bad/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sohachi-yamaoka/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1345,10 +1347,10 @@
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>

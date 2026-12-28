@@ -4151,6 +4151,13 @@
       credit: '作者 GOLDNRUSH PODCAST／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Utada_Hikaru_2026.png',
       summary: 'ニューヨーク生まれの日系アメリカ人シンガーソングライター。日本語と英語の両方で楽曲を発表している。'
+    },
+    gMikioNaruse: {
+      title: '成瀬巳喜男', type: '人物', year: '1905', creator: '映画監督（1905–1969）',
+      slug: 'mikio-naruse', order: 601, image: 'img/works/mikio-naruse.jpg',
+      credit: '成瀬巳喜男の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mikio_Naruse.jpg',
+      summary: '東京生まれの映画監督。『めし』『浮雲』など、女性を主題にした作品を数多く手がけた。'
     }
   };
 
@@ -24607,6 +24614,34 @@
           '<p><strong>遠藤周作の小説『深い河』は、宇多田ヒカルのアルバム『DEEP RIVER』と表題曲「Deep River」へ、題名の源として流れ込んだ。</strong></p>' +
           '<p>宇多田は2002年の公式インタビューで、アルバムについて「ディープなもの」を作ろうとした経緯を語っている。アルバムは同年6月に発売され、収録曲には「Deep River」が並ぶ。</p>' +
           '<p>小説の題がポップスのアルバム名になり、その中の一曲にも同じ名が置かれた。文字の題名を借りただけでなく、音が小説の内省的な深みを別の器へ運ぶ。河の流れを思わせるタイトルは、遠藤の物語から宇多田の声へと、聴き手の中で橋を架ける。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kazuo-ishiguro--mikio-naruse',
+      createdAt: '2026-12-28T11:16:43.185Z',
+      updatedAt: '2026-12-28T11:16:43.185Z',
+      a: W.gKazuoIshiguro,
+      b: W.gMikioNaruse,
+      context: {
+        routeName: '映画の記憶',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '成瀬映画の記憶',
+        score: [4, 4, 5, 4],
+        headline: '海を越えた記憶が、\n小説の風景になった。',
+        slug: 'kazuo-ishiguro--mikio-naruse',
+        relation: 'カズオ・イシグロ ── 成瀬映画の記憶 ── 成瀬巳喜男',
+        leftStation: 'イシグロ',
+        rightStation: '成瀬巳喜男',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>英国で小説を書くイシグロにとって、成瀬巳喜男の映画は、幼い日本の記憶を呼び起こす風景の一部だった。</strong></p>' +
+          '<p>イシグロは五歳で長崎から英国へ移り、二十代半ばに第一作を書いた。2015年のインタビューで、当時の日本映画に惹かれた時期があり、成瀬映画を見ると戦争による日本の変化が見えると語っている。</p>' +
+          '<p>映画の映像は、彼が覚えていた日本と、本や漫画から思い描いた日本に重なった。その記憶が薄れていくなか、彼は小説のなかに自分なりの日本を作ろうとした。東京で庶民の暮らしを撮り、女性を主題にした成瀬の映画は、遠い国で書かれる小説の内側に、ひとつの時代の景色を残す手がかりとなった。</p>'
       }
     }
   ];

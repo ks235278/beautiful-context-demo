@@ -17610,5 +17610,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB",
    "primary": false
   }
+ ],
+ "kazuo-ishiguro--mikio-naruse": [
+  {
+   "title": "Kazuo Ishiguro: My Own Private Japan",
+   "site": "Asian American Writers’ Workshop",
+   "url": "https://aaww.org/kazuo-ishiguro-my-own-private-japan/",
+   "primary": true
+  },
+  {
+   "title": "成瀬巳喜男｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6202",
+   "primary": true
+  },
+  {
+   "title": "成瀬巳喜男",
+   "site": "JFDB（日本映画データベース）",
+   "url": "https://jfdb.jp/person/29988",
+   "primary": true
+  },
+  {
+   "title": "The Novels of Kazuo Ishiguro: A Reader’s Guide to Essential Criticism",
+   "site": "Palgrave Macmillan（プレビュー）",
+   "url": "https://api.pageplace.de/preview/DT0400.9781137080622_A25461829/preview-9781137080622_A25461829.pdf#page=10",
+   "primary": false
+  }
  ]
 };
