@@ -17866,5 +17866,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%B3",
    "primary": false
   }
+ ],
+ "saigo-takamori--omura-masujiro": [
+  {
+   "title": "明治維新と薩摩藩",
+   "site": "鹿児島観光コンベンション協会（かごしま市観光ナビ）",
+   "url": "https://www.kagoshima-yokanavi.jp/downloads/media/3651.pdf#page=90",
+   "primary": true
+  },
+  {
+   "title": "大村益次郎関係資料",
+   "site": "山口市",
+   "url": "https://www.city.yamaguchi.lg.jp/rs/rekibunshigen/r1253.html",
+   "primary": true
+  },
+  {
+   "title": "西郷隆盛",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B",
+   "primary": false
+  },
+  {
+   "title": "大村益次郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E7%9B%8A%E6%AC%A1%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "File:Masujiro Omura cropped.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Masujiro_Omura_cropped.jpg",
+   "primary": true
+  }
  ]
 };

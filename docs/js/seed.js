@@ -4221,6 +4221,13 @@
       credit: '作者 Rob Bogaerts for Anefo／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Cage_(1988).jpg',
       summary: 'アメリカの作曲家、詩人、思想家、キノコ研究家。音楽に偶然性や環境音を取り入れ、20世紀の前衛芸術に影響を与えた。'
+    },
+    gOmuraMasujiro: {
+      title: '大村益次郎', type: '人物', year: '1825', creator: '兵学者（1825–1869）',
+      slug: 'omura-masujiro', order: 611, image: 'img/works/omura-masujiro.jpg',
+      credit: '作者 Edoardo Chiossone／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Masujiro_Omura_cropped.jpg',
+      summary: '長州藩の兵学者。西洋の兵学や数学を学び、戊辰戦争では彰義隊討伐の作戦を立てた。'
     }
   };
 
@@ -24985,6 +24992,34 @@
           '<p><strong>ケージがニュースクールで開いた実験作曲の講座は、偶然性や即興への関心を広げ、ヨーコら前衛芸術家の世代に影響を与えた。</strong></p>' +
           '<p>二人は1950年代のニューヨークで出会い、ヨーコは夫だった作曲家・一柳慧とともにケージらの芸術家たちと関係を築いた。講座の学びは、音楽の決定を作曲者がすべて握らない発想を広め、のちのイベント・スコアや参加型の作品を考える土壌となった。</p>' +
           '<p>ヨーコはケージの友人として、1962年の日本公演を手伝い、東京の草月会館などでのコンサートにも出演した。同じ年、ケージは作品「0′00″（4′33″ No. 2）」をヨーコと一柳に献呈している。影響は一方向の模倣ではなく、講義で共有された問いが、作品と協働の場でそれぞれ異なる形を取った関係である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-saigo-takamori--omura-masujiro',
+      createdAt: '2026-12-28T17:58:42.137Z',
+      updatedAt: '2026-12-28T17:58:42.137Z',
+      a: W.gSaigoTakamori,
+      b: W.gOmuraMasujiro,
+      context: {
+        routeName: '兵学の作戦図',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '彰義隊討伐・上野戦争',
+        score: [4, 3, 4, 4],
+        headline: '作戦図を描く大村\n前線に立つ西郷',
+        slug: 'saigo-takamori--omura-masujiro',
+        relation: '西郷隆盛 ── 彰義隊討伐・上野戦争 ── 大村益次郎',
+        leftStation: '西郷隆盛',
+        rightStation: '大村益次郎',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>1868年の上野戦争で、西郷隆盛は大村益次郎の作戦計画に従い、薩摩兵を率いて彰義隊討伐に加わった。</strong></p>' +
+          '<p>大村は蘭学や理化学、数学、兵学を学び、長州藩の軍制改革を担った兵学者である。山口市の資料紹介には、戊辰戦争で彰義隊の鎮圧に活躍したことや、四境戦争で石州口・芸州口を指揮したことも記されている。</p>' +
+          '<p>上野戦争では、作戦を組み立てる大村と、その計画のもとで薩摩兵を率いる西郷が同じ戦場にいた。兵学者の設計図が、前線の指揮官の判断と結びついて動いたのである。鹿児島市の資料は、薩摩藩が上野の黒門口を攻めたことも伝える。</p>'
       }
     }
   ];
