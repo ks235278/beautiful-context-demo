@@ -17222,5 +17222,25 @@ window.BC_SOURCES = {
    "url": "https://www.chch.ox.ac.uk/college/library-archives/lewis-carroll-collection",
    "primary": true
   }
+ ],
+ "godzilla-1954--akira-takarada": [
+  {
+   "title": "ゴジラ(1954)",
+   "site": "WOWOW",
+   "url": "https://www.wowow.co.jp/detail/001945",
+   "primary": true
+  },
+  {
+   "title": "宝田明様（誠実なる演出家）",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/contribution_21/",
+   "primary": true
+  },
+  {
+   "title": "ゴジラ / Godzilla",
+   "site": "映画監督 本多猪四郎公式サイト",
+   "url": "https://ishirohonda.com/godzilla/",
+   "primary": true
+  }
  ]
 };
