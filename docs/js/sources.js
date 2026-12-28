@@ -18120,5 +18120,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B7%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AA%E3%83%A0_(%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "martin-scorsese--harvey-keitel": [
+  {
+   "title": "Who’s That Knocking at My Door?",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/21659",
+   "primary": true
+  },
+  {
+   "title": "Harvey Keitel on working with Martin Scorsese, Quentin Tarantino and Abel Ferrara",
+   "site": "BFI / Sight and Sound",
+   "url": "https://www.bfi.org.uk/sight-and-sound/features/harvey-keitel-working-with-martin-scorsese-quentin-tarantino-abel-ferrara",
+   "primary": false
+  },
+  {
+   "title": "マーティン・スコセッシ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%B9%E3%82%B3%E3%82%BB%E3%83%83%E3%82%B7",
+   "primary": false
+  },
+  {
+   "title": "ハーヴェイ・カイテル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%BB%E3%82%AB%E3%82%A4%E3%83%86%E3%83%AB",
+   "primary": false
+  }
  ]
 };

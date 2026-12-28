@@ -4275,6 +4275,13 @@
       credit: '作者 Count3D from Vancouver, Canada／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Pacific_Rim_panel_at_SDCC_2011_(5967396840).jpg',
       summary: '海から現れる怪獣に対抗し、人類が巨大ロボット兵器イェーガーを投入するSF映画。'
+    },
+    gHarveyKeitel: {
+      title: 'ハーヴェイ・カイテル', type: '人物', year: '1939', creator: '俳優（1939–）',
+      slug: 'harvey-keitel', order: 619, image: 'img/works/harvey-keitel.jpg',
+      credit: '作者 Georges Biard／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Harvey_Keitel_Cannes_2015.jpg',
+      summary: 'アメリカの俳優。マーティン・スコセッシ監督の初長編映画で映画デビューした。'
     }
   };
 
@@ -25319,6 +25326,34 @@
           '<p><strong>東京の押井守が監督した『機動警察パトレイバー』は、2013年のハリウッド映画『パシフィック・リム』へ届いていた。</strong></p>' +
           '<p>監督ギレルモ・デル・トロは2014年の質疑応答で、『パトレイバー』を含む日本アニメからの影響を認め、押井の仕事も好んでいると述べた。ここで確認できるのは作品群を通じた影響であり、『パトレイバー』の特定の場面やメカがそのまま移されたという話ではない。</p>' +
           '<p>『パシフィック・リム』は海から来る怪獣に巨大ロボットで立ち向かう映画で、2013年7月に公開された。デル・トロが日本のロボットアニメへの敬意を語り、押井が監督した作品の名を挙げたことで、東京発の警察ロボットものと太平洋規模の怪獣映画を結ぶ、確かめられる線が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-martin-scorsese--harvey-keitel',
+      createdAt: '2026-12-28T22:11:51.977Z',
+      updatedAt: '2026-12-28T22:11:51.977Z',
+      a: W.gMartinScorsese,
+      b: W.gHarveyKeitel,
+      context: {
+        routeName: 'デビューの共演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ドアをノックするのは誰?』',
+        score: [3, 4, 4, 5],
+        headline: '監督の第一歩に、\n俳優も初めて立つ。',
+        slug: 'martin-scorsese--harvey-keitel',
+        relation: 'マーティン・スコセッシ ── 『ドアをノックするのは誰?』 ── ハーヴェイ・カイテル',
+        leftStation: 'スコセッシ',
+        rightStation: 'カイテル',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>スコセッシの初長編映画『ドアをノックするのは誰?』は、カイテルにとっても映画デビュー作だった。</strong></p>' +
+          '<p>ニューヨーク大学の学生だったスコセッシは、脚本を教授に提出して映画制作へ進んだ。カイテルはオフ・ブロードウェイで舞台経験を積んだのち、新聞広告への応募をきっかけに主役に選ばれた。</p>' +
+          '<p>作品は学生映画から長編へ育ち、1967年に『I Call First』の題で上映された。のちに『ドアをノックするのは誰?』と改題され、1969年に公開。一本の低予算映画が、監督と俳優それぞれの出発点として記録されている。</p>'
       }
     }
   ];
