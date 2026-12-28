@@ -18068,5 +18068,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File%3A%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7.png",
    "primary": true
   }
+ ],
+ "hikaru-utada--totonechan": [
+  {
+   "title": "宇多田ヒカル 新曲のタイトル名を発表！",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/utada-hikaru/news/2016-03-10-1/",
+   "primary": true
+  },
+  {
+   "title": "花束を君に[デジタル配信] - 宇多田ヒカル",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/utada-hikaru/products/uv1hs-00003/",
+   "primary": true
+  },
+  {
+   "title": "とと姉ちゃん",
+   "site": "NHKエンタープライズ",
+   "url": "https://www.nhk-ep.com/special/totoneichan",
+   "primary": true
+  },
+  {
+   "title": "とと姉ちゃん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%A8%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93",
+   "primary": false
+  }
  ]
 };
