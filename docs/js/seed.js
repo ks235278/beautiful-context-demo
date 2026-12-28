@@ -4289,6 +4289,13 @@
       credit: '作者 Joseph-Siffred Duplessis／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg',
       summary: 'アメリカの政治家、著述家、科学者、発明家。避雷針の考案や独立宣言への署名でも知られる。'
+    },
+    gALaRechercheDuTempsPerdu: {
+      title: '『失われた時を求めて』', type: '小説', year: '1913', creator: 'マルセル・プルースト',
+      slug: 'a-la-recherche-du-temps-perdu', order: 621, image: 'img/works/a-la-recherche-du-temps-perdu.jpg',
+      credit: '作者 Original upload: en.wikipedia 21:16, 4 October 2004 . . Soli／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MS_A_la_recherche_du_temps_perdu.jpg',
+      summary: 'プルーストの長編小説。第1篇『スワン家のほうへ』から始まり、語り手の記憶や社交界をめぐる物語が展開する。'
     }
   };
 
@@ -25389,6 +25396,34 @@
           '<p><strong>ヒュームとフランクリンは、思想を語り合うだけでなく、雷から建物を守る技術をめぐっても手紙を交わした。</strong></p>' +
           '<p>1760年、フランクリンはヒュームに、貿易への嫉妬を論じたエッセイを読んだと書き、植民地との通商を疑う英国の見方を和らげる助けになると期待した。これは影響を一方通行で語るより、互いの考えを手紙で確かめ合った関係を示す。</p>' +
           '<p>さらに1762年、フランクリンは雷から家を守る避雷針の仕組みをヒュームに詳しく説明した。ヒュームはその方法を哲学協会に伝え、改善案を返している。雷を地面へ導く金属の道筋のように、科学と思想も二人のあいだを行き来した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-madeleine--a-la-recherche-du-temps-perdu',
+      createdAt: '2026-12-28T23:27:19.340Z',
+      updatedAt: '2026-12-28T23:27:19.340Z',
+      a: W.gMadeleine,
+      b: W.gALaRechercheDuTempsPerdu,
+      context: {
+        routeName: '記憶のひと口',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '紅茶に浸した小さなマドレーヌ',
+        score: [3, 5, 5, 5],
+        headline: '菓子ひと口から、\n町じゅうが戻る。',
+        slug: 'madeleine--a-la-recherche-du-temps-perdu',
+        relation: 'マドレーヌ ── 紅茶に浸した小さなマドレーヌ ── 『失われた時を求めて』',
+        leftStation: 'マドレーヌ',
+        rightStation: '失われた時を求めて',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>紅茶に浸したマドレーヌの味が、プルーストの小説では語り手の幼年時代の町コンブレーを呼び戻す。</strong></p>' +
+          '<p>きっかけは大きな事件ではなく、ひと口の菓子だ。フランス国立図書館（BnF）の資料によれば、『スワン家のほうへ』で語り手は、紅茶に浸した小さなマドレーヌの味から、幼いころに叔母レオニーがくれた菓子の記憶を取り戻す。</p>' +
+          '<p>菓子の形にも土地の影がある。日本語版ウィキペディアは、作中のものを、コメルシーの名産として広まった平たい型とは異なる、丸みを帯びた貝型として説明している。町の銘菓そのものを味わう場面というより、味がひらく記憶の町へ歩き出す場面なのである。</p>'
       }
     }
   ];
