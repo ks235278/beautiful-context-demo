@@ -4083,6 +4083,13 @@
       credit: '作者 Jean-Auguste-Dominique Ingres／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:NiccoloPaganini.jpeg',
       summary: 'イタリアのヴァイオリニスト、作曲家。超絶技巧で知られ、同時代の作曲家にも影響を与えた。'
+    },
+    gKimIlSung: {
+      title: '金日成', type: '人物', year: '1912', creator: '北朝鮮の政治指導者（1912–1994）',
+      slug: 'kim-il-sung', order: 591, image: 'img/works/kim-il-sung.jpg',
+      credit: '金日成の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kim_Il-sung_in_1950_(cropped).jpg',
+      summary: '朝鮮民主主義人民共和国の初代指導者。1972年に国家主席となり、朝鮮労働党総書記も務めた。'
     }
   };
 
@@ -24203,6 +24210,34 @@
           '<p><strong>パガニーニのヴィオラのための依頼から、独奏者が主役になりきらない交響曲『イタリアのハロルド』が生まれた。</strong></p>' +
           '<p>1834年、パガニーニはベルリオーズに、手に入れたストラディヴァリウスのヴィオラを披露できる作品を求めた。ベルリオーズは当初の構想を改め、ヴィオラ独奏を含む四楽章の交響曲としてまとめた。</p>' +
           '<p>この曲では、ヴィオラは技巧を見せつける独奏者というより、管弦楽の場面を見つめる「ハロルド」として現れる。パガニーニは独奏部に休みが多いとして演奏しなかったが、のちに作品を評価し、ベルリオーズへ二万フランを贈ったと伝わる。その資金は『ロメオとジュリエット』の作曲を可能にしたという。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamaguchi-yoshiko--kim-il-sung',
+      createdAt: '2026-12-28T05:49:16.466Z',
+      updatedAt: '2026-12-28T05:49:16.466Z',
+      a: W.gYamaguchiYoshiko,
+      b: W.gKimIlSung,
+      context: {
+        routeName: '平壌の面会',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1975年の訪朝と会談',
+        score: [3, 3, 4, 2],
+        headline: '映画を見た主席\n李香蘭に声をかけた',
+        slug: 'yamaguchi-yoshiko--kim-il-sung',
+        relation: '山口淑子 ── 1975年の訪朝と会談 ── 金日成',
+        leftStation: '山口淑子',
+        rightStation: '金日成',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>1975年7月27日、訪朝中の山口淑子は、金日成との会談の場で映画を見たと声をかけられたという。</strong></p>' +
+          '<p>山口は参議院議員として自民党議員団に加わり、平壌を訪れた。テレビ朝日が当時の映像をたどった記事によれば、金日成と議員団の会談は4時間以上に及び、日朝関係や朝鮮半島の平和的統一が話題になった。山口自身は映像に写っていないが、握手を求められた際に映画の話をされたという逸話が記されている。</p>' +
+          '<p>12月28日は、1972年に金日成が新憲法で新設された国家主席に就任した日でもある。首相から主席へ、国家の制度上の地位が変わったその人物と、かつて李香蘭の名で映画に出演した山口が、三年後、訪朝団の一員として対面した。二人の間に残る接点は、政治交渉の記録と映画スターの記憶が同じ会談に交差したことだ。</p>'
       }
     }
   ];

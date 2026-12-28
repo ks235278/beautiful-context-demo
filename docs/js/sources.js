@@ -17322,5 +17322,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%AD%E3%83%BB%E3%83%91%E3%82%AC%E3%83%8B%E3%83%BC%E3%83%8B",
    "primary": false
   }
+ ],
+ "yamaguchi-yoshiko--kim-il-sung": [
+  {
+   "title": "金日成主席　自民党訪朝議員団と会談　山口淑子さんに語ったこと　1975年",
+   "site": "テレビ朝日ニュース",
+   "url": "https://news.tv-asahi.co.jp/news_international/articles/000295452.html",
+   "primary": true
+  },
+  {
+   "title": "外交青書 1973年版 －朝鮮半島の情勢－",
+   "site": "外務省",
+   "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1973/s48-1-1-6.htm",
+   "primary": true
+  },
+  {
+   "title": "山口淑子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E6%B7%91%E5%AD%90",
+   "primary": false
+  },
+  {
+   "title": "金日成",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%97%A5%E6%88%90",
+   "primary": false
+  }
  ]
 };
