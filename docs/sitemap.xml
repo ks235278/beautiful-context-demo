@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/mao-zedong--sanguozhi-yanyi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tsuji-masanobu--yamato-battleship/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/heinrich-heine--karl-marx/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoshinaka/</loc><lastmod>2026-12-28</lastmod></url>
@@ -743,6 +744,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/mao-zedong/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/sanguozhi-yanyi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsuji-masanobu/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/yamato-battleship/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/heinrich-heine/</loc><lastmod>2026-12-28</lastmod></url>
@@ -790,7 +793,6 @@
   <url><loc>https://beautifulcontext.com/w/yoko-ono/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rock-and-roll-hall-of-fame/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/david-byrne/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/mao-zedong/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/woodrow-wilson/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/some-like-it-hot/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jack-lemmon/</loc><lastmod>2026-12-28</lastmod></url>
@@ -1350,8 +1352,8 @@
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-28</lastmod></url>

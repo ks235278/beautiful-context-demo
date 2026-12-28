@@ -4179,6 +4179,13 @@
       credit: '大和の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamato_during_Trial_Service.jpg',
       summary: '大日本帝国海軍の大和型戦艦一番艦。1940年に進水し、連合艦隊旗艦を務めた。'
+    },
+    gSanguozhiYanyi: {
+      title: '『三国志演義』', type: '小説', year: '1364', creator: '羅貫中（作者とされる）',
+      slug: 'sanguozhi-yanyi', order: 605, image: 'img/works/sanguozhi-yanyi.jpg',
+      credit: '『三国志演義』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Three_Brothers_(Bei,_Yu,_Fei).jpg',
+      summary: '明代に成立したと考えられる中国の長編小説。後漢末から三国時代を舞台に、歴史と伝承を織り交ぜて描く。'
     }
   };
 
@@ -24747,6 +24754,34 @@
           '<p><strong>1942年9月24日、辻政信はトラック泊地の大和を訪ね、ガダルカナル島への輸送作戦をめぐって山本五十六と会談した。</strong></p>' +
           '<p>大和は連合艦隊の旗艦としてトラックに停泊していた。最前線の補給をどう支えるか、陸軍参謀が海軍の司令長官に向き合う場所が、巨大戦艦の艦内だった。</p>' +
           '<p>辻の戦後の回想によれば、食卓には山海の珍味が並び、彼は「海軍はゼイタクですね」と口にしたという。食事は山本の心遣いだったと後で知り、辻は自分の受け取り方を恥じた、とも記している。海上の会談と食卓の逸話を結ぶと、大和は艦隊の旗艦であると同時に、陸海軍の距離が見える場所でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mao-zedong--sanguozhi-yanyi',
+      createdAt: '2026-12-28T13:24:08.282Z',
+      updatedAt: '2026-12-28T13:24:08.282Z',
+      a: W.gMaoZedong,
+      b: W.gSanguozhiYanyi,
+      context: {
+        routeName: '読書と戦略',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '読み継いだ三国',
+        score: [3, 4, 5, 5],
+        headline: '少年の愛読書が、\n政治家の比喩になった。',
+        slug: 'mao-zedong--sanguozhi-yanyi',
+        relation: '毛沢東 ── 読み継いだ三国 ── 『三国志演義』',
+        leftStation: '毛沢東',
+        rightStation: '三国志演義',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>毛沢東は少年時代から『三国志演義』を読み、のちには登場人物や物語を、政治や軍事を語る比喩として繰り返し用いた。</strong></p>' +
+          '<p>中国共産党新聞網の論考によれば、毛沢東は若いころからこの小説を読み、講堂や演説、談話のなかで三国の人物や場面を引き合いに出した。物語を知っているというだけでなく、組織づくりや人材登用を説明する言葉として使ったのである。</p>' +
+          '<p>たとえば1953年、青年幹部の登用をめぐる話で、毛沢東は周瑜が若くして呉軍を率いた物語を持ち出し、年功だけで判断しない考えを説いたと記録される。明代の小説が、二十世紀の政治の場で共有された説明の道具にもなっていた。</p>'
       }
     }
   ];

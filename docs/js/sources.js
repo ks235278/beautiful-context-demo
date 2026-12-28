@@ -17696,5 +17696,25 @@ window.BC_SOURCES = {
    "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000014479",
    "primary": true
   }
+ ],
+ "mao-zedong--sanguozhi-yanyi": [
+  {
+   "title": "毛泽东如何活学活用《三国》",
+   "site": "中国共产党新闻网（人民网）",
+   "url": "https://cpc.people.com.cn/n1/2025/0122/c443712-40406698.html",
+   "primary": true
+  },
+  {
+   "title": "三国志演義",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E5%BF%97%E6%BC%94%E7%BE%A9",
+   "primary": false
+  },
+  {
+   "title": "毛沢東",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1",
+   "primary": false
+  }
  ]
 };
