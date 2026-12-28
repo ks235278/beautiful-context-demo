@@ -4172,6 +4172,13 @@
       credit: '作者 John Jabez Edwin Mayall／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_(3x4_cropped_b).png',
       summary: 'プロイセン王国出身の哲学者、経済学者、革命家。フリードリヒ・エンゲルスとともに『共産党宣言』を著した。'
+    },
+    gYamatoBattleship: {
+      title: '大和', type: '乗り物', year: '1940', creator: '大日本帝国海軍',
+      slug: 'yamato-battleship', order: 604, image: 'img/works/yamato-battleship.jpg',
+      credit: '大和の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamato_during_Trial_Service.jpg',
+      summary: '大日本帝国海軍の大和型戦艦一番艦。1940年に進水し、連合艦隊旗艦を務めた。'
     }
   };
 
@@ -24712,6 +24719,34 @@
           '<p><strong>パリで親交を結んだハイネとマルクスは、詩を読み、意見を交わす間柄だった。</strong></p>' +
           '<p>二人の接点は、名前が並ぶだけのものではない。マルクスはハイネの詩集『ドイツ冬物語』の出版を助け、ハイネは自作の詩を読み聞かせて意見を求めたと記録されている。革命家の仕事場に、詩人の言葉が行き来していたのである。</p>' +
           '<p>マルクスは若いころ、修辞を身につけようとハイネを読んだという。交流はマルクスが1845年にパリを去るまで続き、別れの手紙では、残していく人々の中でハイネを最も惜しむと伝えた。思想家と詩人の友情は、同じ時代を動かす言葉が、詩と政治のあいだを往復した記録でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsuji-masanobu--yamato-battleship',
+      createdAt: '2026-12-28T12:58:13.816Z',
+      updatedAt: '2026-12-28T12:58:13.816Z',
+      a: W.gTsujiMasanobu,
+      b: W.gYamatoBattleship,
+      context: {
+        routeName: 'トラック会談',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1942年9月24日の大和来艦',
+        score: [4, 3, 4, 4],
+        headline: '戦艦の食卓で、\n陸海軍が向き合う。',
+        slug: 'tsuji-masanobu--yamato-battleship',
+        relation: '辻政信 ── 1942年9月24日の大和来艦 ── 大和',
+        leftStation: '辻政信',
+        rightStation: '大和',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1942年9月24日、辻政信はトラック泊地の大和を訪ね、ガダルカナル島への輸送作戦をめぐって山本五十六と会談した。</strong></p>' +
+          '<p>大和は連合艦隊の旗艦としてトラックに停泊していた。最前線の補給をどう支えるか、陸軍参謀が海軍の司令長官に向き合う場所が、巨大戦艦の艦内だった。</p>' +
+          '<p>辻の戦後の回想によれば、食卓には山海の珍味が並び、彼は「海軍はゼイタクですね」と口にしたという。食事は山本の心遣いだったと後で知り、辻は自分の受け取り方を恥じた、とも記している。海上の会談と食卓の逸話を結ぶと、大和は艦隊の旗艦であると同時に、陸海軍の距離が見える場所でもあった。</p>'
       }
     }
   ];

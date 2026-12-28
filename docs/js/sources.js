@@ -17676,5 +17676,25 @@ window.BC_SOURCES = {
    "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/geteilte-geschichte/339782/schreibfeder-opernglas-und-ein-karl-marx-zitierender-essay/",
    "primary": true
   }
+ ],
+ "tsuji-masanobu--yamato-battleship": [
+  {
+   "title": "大和 (戦艦)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C_(%E6%88%A6%E8%89%A6)",
+   "primary": false
+  },
+  {
+   "title": "辻政信",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%94%BF%E4%BF%A1",
+   "primary": false
+  },
+  {
+   "title": "ガダルカナル",
+   "site": "昭和館デジタルアーカイブ",
+   "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000014479",
+   "primary": true
+  }
  ]
 };
