@@ -17282,5 +17282,25 @@ window.BC_SOURCES = {
    "url": "https://internetshakespeare.uvic.ca/Library/SLT/history/prehistory/lear.html",
    "primary": false
   }
+ ],
+ "did-someone-happen-to-mention-me--richard-iii-play": [
+  {
+   "title": "役所広司が魅せる、衝撃の七変化！Netflixシリーズ 「俺のこと、なんか言ってた？」ティーザー予告編・ティーザーアートを解禁！",
+   "site": "About Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-teaser",
+   "primary": true
+  },
+  {
+   "title": "Richard III",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/richard-iii/",
+   "primary": false
+  },
+  {
+   "title": "Richard III: what’s it all about?",
+   "site": "Shakespeare's Globe",
+   "url": "https://www.shakespearesglobe.com/discover/blogs-and-features/2024/04/29/richard-iii-whats-it-all-about/",
+   "primary": true
+  }
  ]
 };
