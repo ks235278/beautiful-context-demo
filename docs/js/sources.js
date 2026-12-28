@@ -17584,5 +17584,31 @@ window.BC_SOURCES = {
    "url": "https://www.slam.org/publications/millet-and-modern-art-from-van-gogh-to-dali/",
    "primary": true
   }
+ ],
+ "shusaku-endo--hikaru-utada": [
+  {
+   "title": "遠藤周作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E5%91%A8%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "DEEP RIVER[CD] - 宇多田ヒカル",
+   "site": "UNIVERSAL MUSIC JAPAN",
+   "url": "https://www.universal-music.co.jp/utada-hikaru/products/toct-24819/",
+   "primary": true
+  },
+  {
+   "title": "７月３日。宇多田ヒカルと『ＤＥＥＰ ＲＩＶＥＲ』の真実",
+   "site": "HIKARU UTADA OFFICIAL WEBSITE（Sony Music）",
+   "url": "https://www.sonymusic.co.jp/Music/Info/utadahikaru/gallery/backnumber/interview2002/p01.htm",
+   "primary": true
+  },
+  {
+   "title": "宇多田ヒカル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB",
+   "primary": false
+  }
  ]
 };

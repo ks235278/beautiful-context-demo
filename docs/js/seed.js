@@ -4144,6 +4144,13 @@
       credit: '作者 Nadar／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jean-FrancoisMillet(Nadar).jpg',
       summary: '19世紀フランスの画家。農民の労働や暮らしを描いた作品で知られる。'
+    },
+    gHikaruUtada: {
+      title: '宇多田ヒカル', type: '人物', year: '1983', creator: 'シンガーソングライター（1983–）',
+      slug: 'hikaru-utada', order: 600, image: 'img/works/hikaru-utada.jpg',
+      credit: '作者 GOLDNRUSH PODCAST／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Utada_Hikaru_2026.png',
+      summary: 'ニューヨーク生まれの日系アメリカ人シンガーソングライター。日本語と英語の両方で楽曲を発表している。'
     }
   };
 
@@ -24572,6 +24579,34 @@
           '<p><strong>1882年3月、ゴッホはミレーの伝記を読み、弟テオに感激を伝えた。やがてミレーの農民画を模写し、その主題を自分の絵へと移していく。</strong></p>' +
           '<p>ゴッホがミレーの『種まく人』や『麦刈る人』を生涯にわたり模写したことは、日本語版Wikipediaにも記されている。ファン・ゴッホ美術館も、ミレーの版画をもとにした模写を、白黒の図像を色彩のある絵へ「翻訳」する試みとして紹介する。</p>' +
           '<p>つながりは、似た農村画を描いたというだけではない。ミレーの絵と、その伝記の双方がゴッホに届き、反復する制作の手本になった。ミレーの農民像を受け取ったゴッホは、色と筆触を通して別の画面に置き直したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shusaku-endo--hikaru-utada',
+      createdAt: '2026-12-28T10:51:44.716Z',
+      updatedAt: '2026-12-28T10:51:44.716Z',
+      a: W.gShusakuEndo,
+      b: W.gHikaruUtada,
+      context: {
+        routeName: '小説から歌へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『深い河』／「Deep River」',
+        score: [4, 5, 4, 5],
+        headline: '小説の河が、\n歌になって流れる',
+        slug: 'shusaku-endo--hikaru-utada',
+        relation: '遠藤周作 ── 『深い河』／「Deep River」 ── 宇多田ヒカル',
+        leftStation: '遠藤周作',
+        rightStation: '宇多田ヒカル',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>遠藤周作の小説『深い河』は、宇多田ヒカルのアルバム『DEEP RIVER』と表題曲「Deep River」へ、題名の源として流れ込んだ。</strong></p>' +
+          '<p>宇多田は2002年の公式インタビューで、アルバムについて「ディープなもの」を作ろうとした経緯を語っている。アルバムは同年6月に発売され、収録曲には「Deep River」が並ぶ。</p>' +
+          '<p>小説の題がポップスのアルバム名になり、その中の一曲にも同じ名が置かれた。文字の題名を借りただけでなく、音が小説の内省的な深みを別の器へ運ぶ。河の流れを思わせるタイトルは、遠藤の物語から宇多田の声へと、聴き手の中で橋を架ける。</p>'
       }
     }
   ];
