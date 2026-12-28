@@ -17400,5 +17400,31 @@ window.BC_SOURCES = {
    "url": "https://groveatlantic.com/book/an-introduction-to-zen-buddhism/",
    "primary": true
   }
+ ],
+ "the-great-gatsby-2013--f-scott-fitzgerald": [
+  {
+   "title": "Great Gatsby, The",
+   "site": "Screen Australia",
+   "url": "https://www.screenaustralia.gov.au/screen-guide/great-gatsby-the-30106/",
+   "primary": true
+  },
+  {
+   "title": "華麗なるギャツビー (2013年の映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E3%82%AE%E3%83%A3%E3%83%84%E3%83%93%E3%83%BC_(2013%E5%B9%B4%E3%81%AE%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "F・スコット・フィッツジェラルド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/F%E3%83%BB%E3%82%B9%E3%82%B3%E3%83%83%E3%83%88%E3%83%BB%E3%83%95%E3%82%A3%E3%83%83%E3%83%84%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%AB%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "File:F Scott Fitzgerald 1921.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg",
+   "primary": false
+  }
  ]
 };

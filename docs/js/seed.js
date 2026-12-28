@@ -4104,6 +4104,13 @@
       credit: '作者 Shigeru Tamura／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Daisetsu_Teitar%C5%8D_Suzuki_photographed_by_Shigeru_Tamura.jpg',
       summary: '禅と仏教思想を研究し、日本語・英語の著作を通じて禅への関心を世界に広めた仏教学者。'
+    },
+    gFScottFitzgerald: {
+      title: 'F・スコット・フィッツジェラルド', type: '人物', year: '1896', creator: '小説家（1896–1940）',
+      slug: 'f-scott-fitzgerald', order: 594, image: 'img/works/f-scott-fitzgerald.jpg',
+      credit: 'F・スコット・フィッツジェラルドの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:F_Scott_Fitzgerald_1921.jpg',
+      summary: 'アメリカの小説家。1925年に『グレート・ギャツビー』を発表し、ジャズ・エイジを描いた作品で知られる。'
     }
   };
 
@@ -24308,6 +24315,34 @@
           '<p><strong>1953年、スイスのアスコーナで鈴木大拙がエラノス会議に講演者として招かれ、ユングの禅への関心と交差した。</strong></p>' +
           '<p>会議の舞台はマッジョーレ湖畔。ユングは鈴木の『禅仏教入門』ドイツ語版に1939年、序文を寄せており、鈴木の仕事を知っていた。鈴木は1953年に「禅仏教における自然の役割」、翌年には「禅における新しい意識の覚醒」を発表した。</p>' +
           '<p>二人の接点は会議だけではない。鈴木は1953年6月、チューリヒのユング研究所を訪れ、ユング夫妻の前で約二時間講演したと年譜に記される。日本の禅を英語で伝えた鈴木の言葉は、心理学者ユングの序文を経て欧州へ届き、スイスで対面の場を得たのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-great-gatsby-2013--f-scott-fitzgerald',
+      createdAt: '2026-12-28T07:04:07.388Z',
+      updatedAt: '2026-12-28T07:04:07.388Z',
+      a: W.gTheGreatGatsby2013,
+      b: W.gFScottFitzgerald,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『グレート・ギャツビー』',
+        score: [2, 4, 4, 5],
+        headline: '小説の光景を、\n映画が受け継ぐ。',
+        slug: 'the-great-gatsby-2013--f-scott-fitzgerald',
+        relation: '『華麗なるギャツビー』 ── 『グレート・ギャツビー』 ── F・スコット・フィッツジェラルド',
+        leftStation: '華麗なるギャツビー',
+        rightStation: 'フィッツジェラルド',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>2013年の『華麗なるギャツビー』は、F・スコット・フィッツジェラルドが1925年に発表した小説を原作とする映画である。</strong></p>' +
+          '<p>Screen Australiaの記録でも、映画はフィッツジェラルドの小説の翻案とされ、原作の執筆者に彼の名が記されている。小説から映画へ、作品の骨格が受け継がれた関係だ。</p>' +
+          '<p>映画の脚本と演出を担ったバズ・ラーマンは、物語を映像と音、衣装や美術のある映画として組み立てた。小説の言葉で読者に委ねられる印象を、映画は画面上の色彩や動きとして提示する。題名に残る「ギャツビー」の物語は同じでも、語りの手段は本からスクリーンへ移っている。</p>'
       }
     }
   ];
