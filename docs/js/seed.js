@@ -4399,6 +4399,11 @@
       credit: '作者 Ivan Shagin／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Joseph_Stalin_official_portrait.jpg',
       summary: 'ソビエト連邦を率いた政治家。1920年代後半から1953年まで事実上の最高指導者として君臨した。'
+    },
+    gMargaretThatcher: {
+      title: 'マーガレット・サッチャー', type: '人物', year: '1925', creator: '政治家・首相（1925–2013）',
+      slug: 'margaret-thatcher', order: 637, image: '',
+      summary: 'イギリスの政治家。1979年から1990年まで首相を務めた。'
     }
   };
 
@@ -26031,6 +26036,34 @@
           '<p><strong>スターリンの死の翌日、ゲオルギー・マレンコフはソ連首相と共産党第一書記に就いた。側近として長く仕えた人物が、死後の権力の一部を引き継いだのである。</strong></p>' +
           '<p>マレンコフは1930〜40年代に党内で昇進し、スターリンの目の届くところで要職を担った。1953年3月5日にスターリンが死去すると、翌6日に首相と党第一書記に指名された。</p>' +
           '<p>ただし二つの役職を長く一人で保ったわけではない。マレンコフは数週間のうちに党第一書記の座をニキータ・フルシチョフへ譲り、首相職も1955年に退いた。スターリンから受け継いだのは、単純な一枚岩の後継体制ではなく、党と政府の権力が組み替わる過渡期の役割だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-deng-xiaoping--margaret-thatcher',
+      createdAt: '2026-12-29T07:52:39.386Z',
+      updatedAt: '2026-12-29T07:52:39.386Z',
+      a: W.gDengXiaoping,
+      b: W.gMargaretThatcher,
+      context: {
+        routeName: '香港返還交渉',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '香港の将来をめぐる交渉',
+        score: [3, 3, 4, 2],
+        headline: '香港の将来をめぐり\n北京で向き合った。',
+        slug: 'deng-xiaoping--margaret-thatcher',
+        relation: '鄧小平 ── 香港の将来をめぐる交渉 ── マーガレット・サッチャー',
+        leftStation: '鄧小平',
+        rightStation: 'サッチャー',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>鄧小平とサッチャーは、香港の将来をめぐる交渉の当事者として、1984年12月に北京で会談した。</strong></p>' +
+          '<p>同月19日、中英共同宣言が北京で署名された。国連条約集は、この宣言を中国とイギリスの二国間協定として登録し、締結地と日付を北京、1984年12月19日と記録している。</p>' +
+          '<p>英国議会図書館の年表によれば、交渉は四か月にわたり、宣言は香港が中国の統治に戻る条件を定めた。二人の対話は、香港をめぐる対立を条約という形に移す過程の一場面だった。</p>'
       }
     }
   ];

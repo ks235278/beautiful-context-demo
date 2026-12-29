@@ -18588,5 +18588,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%82%AA%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%AC%E3%83%B3%E3%82%B3%E3%83%95",
    "primary": false
   }
+ ],
+ "deng-xiaoping--margaret-thatcher": [
+  {
+   "title": "Hong Kong: No.10 record of conversation (MT-Deng Xiaoping) [signature of Joint Declaration]",
+   "site": "Margaret Thatcher Foundation",
+   "url": "https://www.margaretthatcher.org/document/136839",
+   "primary": true
+  },
+  {
+   "title": "Joint Declaration on the question of Hong Kong",
+   "site": "United Nations Treaty Collection",
+   "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800d4d6e",
+   "primary": true
+  },
+  {
+   "title": "UK-China relations: a timeline",
+   "site": "英国議会図書館",
+   "url": "https://researchbriefings.files.parliament.uk/documents/CBP-8988/CBP-8988.pdf",
+   "primary": false
+  },
+  {
+   "title": "鄧小平",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%84%A7%E5%B0%8F%E5%B9%B3",
+   "primary": false
+  }
  ]
 };
