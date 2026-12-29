@@ -18226,5 +18226,31 @@ window.BC_SOURCES = {
    "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
    "primary": true
   }
+ ],
+ "pacific-rim-2013--howard-phillips-lovecraft": [
+  {
+   "title": "Guillermo del Toro",
+   "site": "Exclaim!",
+   "url": "https://exclaim.ca/music/article/guillermo_del_toro-toys_with_pacific_rim",
+   "primary": true
+  },
+  {
+   "title": "Why Pacific Rim Doesn’t Look Like Any Movie You’ve Ever Seen Before",
+   "site": "Gizmodo",
+   "url": "https://gizmodo.com/why-pacific-rim-doesnt-look-like-any-movie-youve-ever-708314921",
+   "primary": false
+  },
+  {
+   "title": "H.P. Lovecraft Archive",
+   "site": "Brown University Library",
+   "url": "https://libguides.brown.edu/weirdfiction/lovecraft",
+   "primary": true
+  },
+  {
+   "title": "Data Page for “At the Mountains of Madness”",
+   "site": "The H. P. Lovecraft Archive",
+   "url": "https://www.hplovecraft.com/writings/fiction/mm.aspx",
+   "primary": false
+  }
  ]
 };

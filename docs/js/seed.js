@@ -4296,6 +4296,13 @@
       credit: '作者 Original upload: en.wikipedia 21:16, 4 October 2004 . . Soli／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MS_A_la_recherche_du_temps_perdu.jpg',
       summary: 'プルーストの長編小説。第1篇『スワン家のほうへ』から始まり、語り手の記憶や社交界をめぐる物語が展開する。'
+    },
+    gHowardPhillipsLovecraft: {
+      title: 'ハワード・フィリップス・ラヴクラフト', type: '人物', year: '1890', creator: '小説家（1890–1937）',
+      slug: 'howard-phillips-lovecraft', order: 622, image: 'img/works/howard-phillips-lovecraft.jpg',
+      credit: '作者 Lucius B. Truesdell／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:H._P._Lovecraft,_June_1934.jpg',
+      summary: 'アメリカの怪奇・幻想小説家。『狂気の山脈にて』などの作品で知られる。'
     }
   };
 
@@ -25480,6 +25487,34 @@
           '<p><strong>『マクベス』は、先行する『リチャード三世』の「血に深く入った」という比喩を言い換え、王をめぐる悲劇をもう一度掘り下げる。</strong></p>' +
           '<p>『リチャード三世』でリチャードは、罪が次の罪を呼ぶほど自分は血の中にいる、と語る。約十年以上後に書かれた『マクベス』では、マクベスが血の中を進みすぎ、引き返すのも進み続けるのも同じほど難しい、と考える。両作の台詞を比べると、後作が先行作の表現を受け継いだことが見える。</p>' +
           '<p>ケンブリッジ大学出版局の校訂版序論は、二作の類似を長く指摘されてきたものとし、『マクベス』が『リチャード三世』の悪役英雄の問題を再訪すると論じる。王位を求める戦士が、選択と運命のあいだで血に沈んでいく。その反復は、シェイクスピアが十年余りを隔てて同じ問いを別の人物の内面から組み直した跡である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-pacific-rim-2013--howard-phillips-lovecraft',
+      createdAt: '2026-12-29T00:43:36.056Z',
+      updatedAt: '2026-12-29T00:43:36.056Z',
+      a: W.gPacificRim2013,
+      b: W.gHowardPhillipsLovecraft,
+      context: {
+        routeName: '山脈から怪獣へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『狂気の山脈にて』映画化企画',
+        score: [4, 3, 5, 5],
+        headline: '怪獣映画の背後に\n南極の山脈があった',
+        slug: 'pacific-rim-2013--howard-phillips-lovecraft',
+        relation: 'ギレルモ・デル・トロ『パシフィック・リム』 ── 『狂気の山脈にて』映画化企画 ── ハワード・フィリップス・ラヴクラフト',
+        leftStation: 'パシフィック・リム',
+        rightStation: 'ラヴクラフト',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>『パシフィック・リム』の準備と並行して、デル・トロはラヴクラフトの『狂気の山脈にて』映画化を進めていた。</strong></p>' +
+          '<p>映画化企画が頓挫した後、デル・トロは『パシフィック・リム』の監督を引き受けた。本人はインタビューで、怪獣をラヴクラフト風にしないよう意識した一方、異世界の支配者たちには「少しラヴクラフト的」な感触が出たと語っている。</p>' +
+          '<p>鍵は、似せることより境界を引くことだった。デル・トロは『狂気の山脈にて』の企画を残したいと話し、『パシフィック・リム』でその世界を先取りしないようデザインに気を配ったという。クトゥルフ神話の影は、巨大怪獣の姿そのものより、海の向こうにある異質な世界の気配に宿る。</p>'
       }
     }
   ];
