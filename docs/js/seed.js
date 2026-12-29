@@ -4526,6 +4526,13 @@
       credit: '開高健の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaikou_Ken.jpg',
       summary: '大阪生まれの小説家。小説のほか、釣りや旅の体験を綴った随筆でも知られる。'
+    },
+    gDamonHill: {
+      title: 'デイモン・ヒル', type: '人物', year: '1960', creator: 'レーシングドライバー（1960–）',
+      slug: 'damon-hill', order: 656, image: 'img/works/damon-hill.jpg',
+      credit: '作者 Yu Chu Chin／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_(028A8250).jpg',
+      summary: 'イギリスのレーシングドライバー。1996年にF1世界選手権を制した。'
     }
   };
 
@@ -26886,6 +26893,34 @@
           '<p><strong>1930年12月30日に生まれた開高健は、阿川弘之と対談集『もっと笑いを！』を残した。</strong></p>' +
           '<p>広島市立中央図書館の資料目録には、1990年刊の同書が記録され、著者として二人の名が並ぶ。二人の関係は、阿川の交友を述べる記述だけでなく、実際に言葉を交わした本として確かめられる。</p>' +
           '<p>目録が伝える対談の題は「もっと笑いを！」。開高の誕生日にあたる12月30日からたどると、二人を結ぶのは、親友という紹介の先にある一冊の対話である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-george-harrison--damon-hill',
+      createdAt: '2026-12-29T21:21:09.722Z',
+      updatedAt: '2026-12-29T21:21:09.722Z',
+      a: W.gGeorgeHarrison,
+      b: W.gDamonHill,
+      context: {
+        routeName: 'レースの友だち',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『Living in the Material World』',
+        score: [4, 4, 4, 5],
+        headline: 'ビートルの支援が\n王者への道を開く',
+        slug: 'george-harrison--damon-hill',
+        relation: 'ジョージ・ハリスン ── 『Living in the Material World』 ── デイモン・ヒル',
+        leftStation: 'ジョージ・ハリスン',
+        rightStation: 'デイモン・ヒル',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>ジョージ・ハリスンは、レース資金を求めたデイモン・ヒルを支援し、二人の友情は後年の証言映像にも残された。</strong></p>' +
+          '<p>ヒルは自伝で、レーシングドライバーを目指していた若いころ、ハリスンに手紙を書いたと振り返っている。ハリスンは資金を出し、ヒルはその助けを「必要なときに背中を押してくれた」と語った。速さを競う世界の入口に、ギターを鳴らしてきた人の手があった。</p>' +
+          '<p>その縁は、マーティン・スコセッシ監督のドキュメンタリー『Living in the Material World』にも映る。ハリスン公式サイトに掲載された作品情報では、特典映像に「Damon Hill」のインタビューが記されている。レースを愛したハリスンと、その支援を受けたヒル。作品の本編を囲む証言の一つに、二人の個人的なつながりが刻まれた。</p>'
       }
     }
   ];
