@@ -4491,6 +4491,13 @@
       credit: '作者 David Hume Kennerly／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Harrison_1974_(cropped).jpg',
       summary: 'イギリスのミュージシャン、ギタリスト、シンガーソングライター。ビートルズでは主にリードギターを担当し、ソロ活動でも作品を発表した。'
+    },
+    gIbukaMasaru: {
+      title: '井深大', type: '人物', year: '1908', creator: '弁理士・電子技術者・実業家（1908–1997）',
+      slug: 'ibuka-masaru', order: 651, image: 'img/works/ibuka-masaru.jpg',
+      credit: '作者 中日新聞社／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Chunichi1966-01-17-1.jpg',
+      summary: 'ソニーの創業者の一人。早稲田大学在学中に発明した「走るネオン」は、パリ万国博覧会で優秀発明賞を受けた。'
     }
   };
 
@@ -26627,6 +26634,34 @@
           '<p><strong>1958年2月、ジョン・レノンはポール・マッカートニーから紹介されたジョージ・ハリスンのギター演奏を認め、クオリーメンに迎えた。</strong></p>' +
           '<p>当時のクオリーメンは、レノンが率いていたスキッフル・バンドである。ハリスンはマッカートニーの紹介で参加を望み、レノンの前で演奏して加入したと伝わる。</p>' +
           '<p>この出会いでハリスンは、のちにビートルズとなるバンドの初期メンバーに加わった。若いギタリストの技量を見極めたレノンの判断が、バンドの編成に一人を加えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-waseda-daigaku--ibuka-masaru',
+      createdAt: '2026-12-29T17:59:27.310Z',
+      updatedAt: '2026-12-29T17:59:27.310Z',
+      a: W.gWasedaDaigaku,
+      b: W.gIbukaMasaru,
+      context: {
+        routeName: '発明の原点',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '走るネオン',
+        score: [3, 3, 4, 4],
+        headline: '大学で生まれた\n走るネオン',
+        slug: 'waseda-daigaku--ibuka-masaru',
+        relation: '早稲田大学 ── 走るネオン ── 井深大',
+        leftStation: '早稲田大学',
+        rightStation: '井深大',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>早稲田大学在学中、井深大は「走るネオン」を発明し、1933年のパリ万国博覧会で優秀発明賞を受けた。</strong></p>' +
+          '<p>ネオン管の光を流れるように見せるこの発明は、井深が電気工学を学んでいた時期に形になった。国立国会図書館とソニーの記録は、発明と受賞をそれぞれ紹介している。</p>' +
+          '<p>卒業後、井深は技術者として働き、1946年に盛田昭夫と東京通信工業を創立した。同社はのちのソニーである。大学での一つの発明から、電気の光を動かす試みが、家庭に届く電子製品を生む仕事へつながっていった。</p>'
       }
     }
   ];

@@ -18990,5 +18990,25 @@ window.BC_SOURCES = {
    "url": "https://www.ebsco.com/research-starters/biography/george-harrison/",
    "primary": false
   }
+ ],
+ "waseda-daigaku--ibuka-masaru": [
+  {
+   "title": "井深大｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/4177/",
+   "primary": true
+  },
+  {
+   "title": "訃報　井深 大",
+   "site": "ソニーグループポータル",
+   "url": "https://www.sony.com/ja/SonyInfo/News/Press/199801/98-0106/",
+   "primary": true
+  },
+  {
+   "title": "ソニー創業者 井深 大 (まさる)",
+   "site": "早稲田ウィークリー",
+   "url": "https://www.waseda.jp/inst/weekly/column/2014/10/27/11576/",
+   "primary": true
+  }
  ]
 };
