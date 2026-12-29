@@ -19084,5 +19084,25 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/cards/000148/card789.html",
    "primary": false
   }
+ ],
+ "junichiro-tanizaki--shiga-naoya": [
+  {
+   "title": "志賀直哉「犬」－炎天下、奈良の町で飼犬を探す",
+   "site": "奈良女子大学",
+   "url": "https://www.nara-wu.ac.jp/nwu/intro/today/32map/pdf/14%20yoshikawa1.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "2020年夏の特設展「大谷崎と文豪たち」",
+   "site": "芦屋市谷崎潤一郎記念館",
+   "url": "https://www.tanizakikan.com/history_sum.html",
+   "primary": true
+  },
+  {
+   "title": "文化勲章の人々",
+   "site": "中日映画社",
+   "url": "https://chunichieigasha.co.jp/video/14619",
+   "primary": true
+  }
  ]
 };

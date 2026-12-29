@@ -4505,6 +4505,13 @@
       credit: '作者 Крылов Иван／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0._%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82_%D0%A8%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%82%D1%8C%D0%B5%D0%B2%D0%BE.jpg',
       summary: 'ロシア・モスクワ州ヒムキにある国際空港。1959年に開港し、モスクワ地域の空の玄関口の一つとなっている。'
+    },
+    gShigaNaoya: {
+      title: '志賀直哉', type: '人物', year: '1883', creator: '小説家（1883–1971）',
+      slug: 'shiga-naoya', order: 653, image: 'img/works/shiga-naoya.jpg',
+      credit: '作者 瀧井孝作 (Kōsaku TAKII, 1894-1984)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shiga_Naoya_1938.jpg',
+      summary: '白樺派を代表する小説家。『暗夜行路』『城の崎にて』などで知られる。'
     }
   };
 
@@ -26781,6 +26788,34 @@
           '<p><strong>『吾輩は猫である』は1905年に連載が始まり、翌1906年9月、漱石は『草枕』を雑誌『新小説』に発表した。</strong></p>' +
           '<p>二作を結ぶのは、同じ作者の名だけではない。『猫』は『ホトトギス』で1905年1月から1906年8月まで十回にわたり断続連載され、『草枕』はその翌月に『新小説』へ載った。</p>' +
           '<p>猫の目を借りて明治の世間を眺める小説から、山路を行く画工の思索を描く作品へ。漱石は同じ年、異なる雑誌に異なる語りの場をひらいた。『草枕』は後に春陽堂の『鶉籠』に収められ、二つの作品は連載と単行本という出版の歩みでも時を重ねる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-junichiro-tanizaki--shiga-naoya',
+      createdAt: '2026-12-29T20:06:02.950Z',
+      updatedAt: '2026-12-29T20:06:02.950Z',
+      a: W.gJunichiroTanizaki,
+      b: W.gShigaNaoya,
+      context: {
+        routeName: '犬をめぐる縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '犬・米',
+        score: [4, 4, 4, 3],
+        headline: '犬を買った相手は、\n谷崎潤一郎だった。',
+        slug: 'junichiro-tanizaki--shiga-naoya',
+        relation: '谷崎潤一郎 ── 犬・米 ── 志賀直哉',
+        leftStation: '谷崎潤一郎',
+        rightStation: '志賀直哉',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>志賀直哉の愛犬「米」は、谷崎潤一郎と一緒に神戸で買った犬だった。</strong></p>' +
+          '<p>奈良女子大学の研究者・吉川仁子による解説によれば、志賀は自作「犬」の解説で、岡本に住んでいた谷崎を訪ねた際、二人で神戸へ出て犬を買ったと記している。犬がいなくなった経験をもとに、そのまま作品を書いたという。</p>' +
+          '<p>二人の関係は、文壇の交流だけではない。犬を探し歩いた出来事が短編の材料になった。谷崎記念館も、二人が晩年まで交友を築き、谷崎が『文章読本』で志賀の文体を称えたと紹介している。作品の外の縁が、作品の中にも残った。</p>'
       }
     }
   ];
