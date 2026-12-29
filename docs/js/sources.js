@@ -18870,5 +18870,19 @@ window.BC_SOURCES = {
    "url": "https://musee.louvre.fr/en/explore/the-palace",
    "primary": true
   }
+ ],
+ "wagahai-wa-neko-de-aru--natsume-soseki": [
+  {
+   "title": "漱石の生涯　小説執筆時代Ⅰ",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syogai-05.html",
+   "primary": true
+  },
+  {
+   "title": "図書カード：吾輩は猫である",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000148/card789.html",
+   "primary": false
+  }
  ]
 };
