@@ -19190,5 +19190,37 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%BB%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%BC%E3%83%B3",
    "primary": false
   }
+ ],
+ "interstellar--hoyte-van-hoytema": [
+  {
+   "title": "インターステラー (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%A9%E3%83%BC_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "ホイテ・ヴァン・ホイテマ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%A4%E3%83%86%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%BB%E3%83%9B%E3%82%A4%E3%83%86%E3%83%9E",
+   "primary": false
+  },
+  {
+   "title": "Paramount Pictures And Warner Bros. Pictures Announce The Start Of Principal Photography On Christopher Nolan's \"INTERSTELLAR\"",
+   "site": "Paramount Pictures / Warner Bros. Pictures（PR Newswire配信）",
+   "url": "https://www.prnewswire.com/news-releases/paramount-pictures-and-warner-bros-pictures-announce-the-start-of-principal-photography-on-christopher-nolans-interstellar-219396161.html",
+   "primary": true
+  },
+  {
+   "title": "‘Interstellar’ Exploration (of Space as Well as Filmmaking)",
+   "site": "CineMontage（Motion Picture Editors Guild）",
+   "url": "https://cinemontage.org/interstellar-exploration-space-well-filmmaking/",
+   "primary": false
+  },
+  {
+   "title": "Clubhouse Conversations — Oppenheimer",
+   "site": "American Society of Cinematographers",
+   "url": "https://theasc.com/video/clubhouse-conversations-oppenheimer/",
+   "primary": true
+  }
  ]
 };

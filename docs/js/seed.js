@@ -4540,6 +4540,13 @@
       credit: '作者 National Science and Media Museum／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ray_Harryhausen_with_a_Lifetime_Achievement_Award,_2010.png',
       summary: 'ストップモーション技法で映画の怪物や幻想的な生き物を動かした、アメリカの特撮映画監督。『アルゴ探検隊の大冒険』などを手がけた。'
+    },
+    gHoyteVanHoytema: {
+      title: 'ホイテ・ヴァン・ホイテマ', type: '人物', year: '1971', creator: '撮影監督（1971–）',
+      slug: 'hoyte-van-hoytema', order: 658, image: 'img/works/hoyte-van-hoytema.jpg',
+      credit: '作者 Asariton／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hoyte_van_Hoytema_(cropped).jpg',
+      summary: 'オランダの撮影監督。『インターステラー』以降、クリストファー・ノーラン作品に参加している。'
     }
   };
 
@@ -26956,6 +26963,34 @@
           '<p><strong>ティム・バートンは幼いころ、レイ・ハリーハウゼンが特撮を手がけた映画に惹かれ、そのストップモーション表現から影響を受けた。</strong></p>' +
           '<p>ニューヨーク近代美術館（MoMA）の回顧展記事は、バートンが『地球へ2千万マイル』や『アルゴ探検隊の大冒険』を見て、ストップモーションの生む驚きに心をつかまれたと紹介する。人形や模型を少しずつ動かして撮影する技法は、架空の生き物を画面の中で実在するように感じさせた。</p>' +
           '<p>バートンはその後、自らもストップモーションの短編を作り、のちの『ナイトメアー・ビフォア・クリスマス』や『コープスブライド』でもこの手法に戻った。ハリーハウゼンの映画で怪物に宿った動きと感情は、バートンの手で人形劇映画の表現へ受け継がれていった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-interstellar--hoyte-van-hoytema',
+      createdAt: '2026-12-29T23:02:12.612Z',
+      updatedAt: '2026-12-29T23:02:12.612Z',
+      a: W.interstellar,
+      b: W.gHoyteVanHoytema,
+      context: {
+        routeName: '撮影監督の交代',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『インターステラー』の撮影',
+        score: [3, 4, 4, 5],
+        headline: '宇宙の画面を託された\n新しい撮影監督',
+        slug: 'interstellar--hoyte-van-hoytema',
+        relation: 'クリストファー・ノーラン『インターステラー』 ── 『インターステラー』の撮影 ── ホイテ・ヴァン・ホイテマ',
+        leftStation: 'インターステラー',
+        rightStation: 'ホイテ・ヴァン・ホイテマ',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>『インターステラー』で撮影監督を務めたホイテ・ヴァン・ホイテマは、ノーラン作品に初参加し、35mmアナモフィックとIMAXフィルムを組み合わせた。</strong></p>' +
+          '<p>それまでノーラン作品の撮影を多く担ってきたウォーリー・フィスターは、同作の撮影時に監督デビュー作『トランセンデンス』に取り組んでいた。そこでホイテマが撮影監督に起用されたという経緯が、作品のクレジットの背後にある。</p>' +
+          '<p>ホイテマはIMAXカメラを手持ちで扱う方法を見つけ、広大な宇宙の景色に加え、親密な場面や即興的な動きも撮影できる幅を広げた。2014年のこの仕事を起点に、彼は『ダンケルク』『テネット』『オッペンハイマー』など、ノーランとの撮影協働を重ねていく。</p>'
       }
     }
   ];
