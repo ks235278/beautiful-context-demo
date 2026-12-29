@@ -4533,6 +4533,13 @@
       credit: '作者 Yu Chu Chin／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_(028A8250).jpg',
       summary: 'イギリスのレーシングドライバー。1996年にF1世界選手権を制した。'
+    },
+    gRayHarryhausen: {
+      title: 'レイ・ハリーハウゼン', type: '人物', year: '1920', creator: '特撮映画監督・ストップモーションアニメーター（1920–2013）',
+      slug: 'ray-harryhausen', order: 657, image: 'img/works/ray-harryhausen.jpg',
+      credit: '作者 National Science and Media Museum／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ray_Harryhausen_with_a_Lifetime_Achievement_Award,_2010.png',
+      summary: 'ストップモーション技法で映画の怪物や幻想的な生き物を動かした、アメリカの特撮映画監督。『アルゴ探検隊の大冒険』などを手がけた。'
     }
   };
 
@@ -26921,6 +26928,34 @@
           '<p><strong>ジョージ・ハリスンは、レース資金を求めたデイモン・ヒルを支援し、二人の友情は後年の証言映像にも残された。</strong></p>' +
           '<p>ヒルは自伝で、レーシングドライバーを目指していた若いころ、ハリスンに手紙を書いたと振り返っている。ハリスンは資金を出し、ヒルはその助けを「必要なときに背中を押してくれた」と語った。速さを競う世界の入口に、ギターを鳴らしてきた人の手があった。</p>' +
           '<p>その縁は、マーティン・スコセッシ監督のドキュメンタリー『Living in the Material World』にも映る。ハリスン公式サイトに掲載された作品情報では、特典映像に「Damon Hill」のインタビューが記されている。レースを愛したハリスンと、その支援を受けたヒル。作品の本編を囲む証言の一つに、二人の個人的なつながりが刻まれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tim-burton--ray-harryhausen',
+      createdAt: '2026-12-29T22:12:16.127Z',
+      updatedAt: '2026-12-29T22:12:16.127Z',
+      a: W.gTimBurton,
+      b: W.gRayHarryhausen,
+      context: {
+        routeName: '影響の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ストップモーション',
+        score: [3, 4, 4, 5],
+        headline: '怪物に命を吹く技法\nバートンへ渡る',
+        slug: 'tim-burton--ray-harryhausen',
+        relation: 'ティム・バートン ── ストップモーション ── レイ・ハリーハウゼン',
+        leftStation: 'ティム・バートン',
+        rightStation: 'レイ・ハリーハウゼン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>ティム・バートンは幼いころ、レイ・ハリーハウゼンが特撮を手がけた映画に惹かれ、そのストップモーション表現から影響を受けた。</strong></p>' +
+          '<p>ニューヨーク近代美術館（MoMA）の回顧展記事は、バートンが『地球へ2千万マイル』や『アルゴ探検隊の大冒険』を見て、ストップモーションの生む驚きに心をつかまれたと紹介する。人形や模型を少しずつ動かして撮影する技法は、架空の生き物を画面の中で実在するように感じさせた。</p>' +
+          '<p>バートンはその後、自らもストップモーションの短編を作り、のちの『ナイトメアー・ビフォア・クリスマス』や『コープスブライド』でもこの手法に戻った。ハリーハウゼンの映画で怪物に宿った動きと感情は、バートンの手で人形劇映画の表現へ受け継がれていった。</p>'
       }
     }
   ];

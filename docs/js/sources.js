@@ -19170,5 +19170,25 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Damon_Hill",
    "primary": false
   }
+ ],
+ "tim-burton--ray-harryhausen": [
+  {
+   "title": "Crude Elegance: Stop-motion Animation and Tim Burton",
+   "site": "MoMA",
+   "url": "https://www.moma.org/explore/inside_out/2010/04/07/crude-elegance-stop-motion-animation-and-tim-burton/",
+   "primary": true
+  },
+  {
+   "title": "The fantasy world of Ray Harryhausen comes to Devon",
+   "site": "University of Exeter",
+   "url": "https://news-archive.exeter.ac.uk/2014/july/title_404217_en.html",
+   "primary": true
+  },
+  {
+   "title": "レイ・ハリーハウゼン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%BB%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%BC%E3%83%B3",
+   "primary": false
+  }
  ]
 };
