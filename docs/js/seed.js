@@ -4315,6 +4315,13 @@
       credit: '作者 jon rubin／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Brian_De_Palma_(Venice_2007).jpg',
       summary: 'アメリカの映画監督。『アンタッチャブル』などを手がけた。'
+    },
+    gAntonioInoki: {
+      title: 'アントニオ猪木', type: '人物', year: '1943', creator: 'プロレスラー・実業家・政治家（1943–2022）',
+      slug: 'antonio-inoki', order: 625, image: 'img/works/antonio-inoki.jpg',
+      credit: '作者 Ogiyoshisan／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Antonio_Inoki_IMG_0398-2_20121224.JPG',
+      summary: '新日本プロレスを旗揚げし、リングの内外で活動したプロレスラー、実業家、政治家。入場曲「炎のファイター」とともに広く知られる。'
     }
   };
 
@@ -25583,6 +25590,34 @@
           '<p><strong>1925年の『戦艦ポチョムキン』で知られるオデッサの階段の場面は、ブライアン・デ・パルマ監督の1987年作『アンタッチャブル』で、シカゴの駅の銃撃場面へ移し替えられた。</strong></p>' +
           '<p>『戦艦ポチョムキン』は1925年12月24日に公開されたサイレント映画である。オデッサの階段で市民が銃撃される場面は、後の映画に影響を与えた場面として知られる。</p>' +
           '<p>『アンタッチャブル』では舞台が駅の階段となり、警察とギャングの銃撃戦の中に乳母車が登場する。カールスルーエの芸術・メディアセンターZKMも、この場面をエイゼンシュテイン作品のパラフレーズと紹介している。革命を描くソ連映画の階段が、禁酒法時代のシカゴを舞台にしたデ・パルマの映画へ受け継がれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shinichi-chiba--antonio-inoki',
+      createdAt: '2026-12-29T01:58:52.771Z',
+      updatedAt: '2026-12-29T01:58:52.771Z',
+      a: W.gShinichiChiba,
+      b: W.gAntonioInoki,
+      context: {
+        routeName: '空手から闘魂へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '極真空手',
+        score: [3, 4, 4, 5],
+        headline: '映画の空手から、\nリングの闘魂へ。',
+        slug: 'shinichi-chiba--antonio-inoki',
+        relation: '千葉真一 ── 極真空手 ── アントニオ猪木',
+        leftStation: '千葉真一',
+        rightStation: 'アントニオ猪木',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>千葉真一とアントニオ猪木は、極真空手を広めた映画と、空手家との異種格闘技戦を通じて、格闘技の熱を異なる舞台へ運んだ。</strong></p>' +
+          '<p>千葉は1975年の映画『けんか空手 極真拳』で大山倍達を演じ、極真会館の年表にも主演作として記録されている。劇中の打撃や鍛錬は、空手の強さを映画の画面に刻んだ。</p>' +
+          '<p>猪木は1980年、極真のウィリー・ウイリアムスと異種格闘技戦を行った。二人の直接共演を結ぶのではなく、空手が映画で見せるものからリングで試されるものへと広がった時代の景色が、二人を同じ格闘技の世界観に置く。猪木の入場曲「炎のファイター」が鳴るとき、その舞台にもまた、鍛錬と対決の物語が立ち上がる。</p>'
       }
     }
   ];

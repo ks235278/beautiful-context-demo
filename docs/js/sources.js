@@ -18304,5 +18304,31 @@ window.BC_SOURCES = {
    "url": "https://www.thewrap.com/brian-de-palma-director-documentary-revelations-star-wars-fatal-attraction/",
    "primary": false
   }
+ ],
+ "shinichi-chiba--antonio-inoki": [
+  {
+   "title": "極真の歴史",
+   "site": "極真会館",
+   "url": "https://www.kyokushinkaikan.org/philosophy/history/",
+   "primary": true
+  },
+  {
+   "title": "千葉真一氏の訃報に寄せて",
+   "site": "極真会館",
+   "url": "https://www.kyokushinkaikan.org/blog/news/headquarter/15421/",
+   "primary": true
+  },
+  {
+   "title": "けんか空手 極真拳",
+   "site": "allcinema",
+   "url": "https://www.allcinema.net/cinema/87711",
+   "primary": false
+  },
+  {
+   "title": "格闘技世界一 四角いジャングル（1978）",
+   "site": "allcinema",
+   "url": "https://www.allcinema.net/cinema/146491",
+   "primary": false
+  }
  ]
 };
