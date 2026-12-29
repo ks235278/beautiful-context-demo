@@ -18330,5 +18330,19 @@ window.BC_SOURCES = {
    "url": "https://www.allcinema.net/cinema/146491",
    "primary": false
   }
+ ],
+ "catherine-ii--daikokuya-kodayu": [
+  {
+   "title": "漂流ものがたり｜大黒屋光太夫の漂流記録③・④",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/hyoryu/contents/20.html",
+   "primary": true
+  },
+  {
+   "title": "鈴鹿 若松周辺　歩いてみよう",
+   "site": "鈴鹿市観光協会",
+   "url": "https://www.kanko.suzuka.mie.jp/pdfs/pamphlet/pamphlet_aruitemiyou_wakamatsu.pdf",
+   "primary": true
+  }
  ]
 };

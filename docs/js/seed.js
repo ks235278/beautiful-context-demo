@@ -4322,6 +4322,13 @@
       credit: '作者 Ogiyoshisan／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Antonio_Inoki_IMG_0398-2_20121224.JPG',
       summary: '新日本プロレスを旗揚げし、リングの内外で活動したプロレスラー、実業家、政治家。入場曲「炎のファイター」とともに広く知られる。'
+    },
+    gDaikokuyaKodayu: {
+      title: '大黒屋光太夫', type: '人物', year: '1751', creator: '船頭（1751–1828）',
+      slug: 'daikokuya-kodayu', order: 626, image: 'img/works/daikokuya-kodayu.jpg',
+      credit: '大黒屋光太夫の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792.png',
+      summary: '伊勢国の船頭。漂流してロシアに渡り、帰国後はその見聞が『北槎聞略』にまとめられた。'
     }
   };
 
@@ -25618,6 +25625,34 @@
           '<p><strong>千葉真一とアントニオ猪木は、極真空手を広めた映画と、空手家との異種格闘技戦を通じて、格闘技の熱を異なる舞台へ運んだ。</strong></p>' +
           '<p>千葉は1975年の映画『けんか空手 極真拳』で大山倍達を演じ、極真会館の年表にも主演作として記録されている。劇中の打撃や鍛錬は、空手の強さを映画の画面に刻んだ。</p>' +
           '<p>猪木は1980年、極真のウィリー・ウイリアムスと異種格闘技戦を行った。二人の直接共演を結ぶのではなく、空手が映画で見せるものからリングで試されるものへと広がった時代の景色が、二人を同じ格闘技の世界観に置く。猪木の入場曲「炎のファイター」が鳴るとき、その舞台にもまた、鍛錬と対決の物語が立ち上がる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-catherine-ii--daikokuya-kodayu',
+      createdAt: '2026-12-29T02:23:38.384Z',
+      updatedAt: '2026-12-29T02:23:38.384Z',
+      a: W.gCatherineIi,
+      b: W.gDaikokuyaKodayu,
+      context: {
+        routeName: '女帝への嘆願',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1791年の謁見',
+        score: [4, 4, 4, 4],
+        headline: '遠い帝都で、\n帰国を願った。',
+        slug: 'catherine-ii--daikokuya-kodayu',
+        relation: 'エカチェリーナ2世 ── 1791年の謁見 ── 大黒屋光太夫',
+        leftStation: 'エカチェリーナ2世',
+        rightStation: '大黒屋光太夫',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1791年、ロシア帝都ペテルブルクで、漂流民の大黒屋光太夫は女帝エカチェリーナ2世に謁見し、帰国を願い出た。</strong></p>' +
+          '<p>伊勢白子から江戸へ向かう船で遭難した光太夫は、アリューシャン列島を経てロシアへ渡った。帰国への道は、漂流民自身の訴えだけで開いたのではない。彼を支えたキリル・ラックスマンらの助力と、女帝の判断が重なった。</p>' +
+          '<p>エカチェリーナ2世は光太夫らの送還と日本への使節派遣を命じた。翌1792年、アダム・ラックスマンが光太夫らを伴い根室へ来航する。遠い宮廷での一度の謁見は、漂流民の帰還と、ロシアから日本へ向かう最初の公式使節を結びつけた。</p>'
       }
     }
   ];
