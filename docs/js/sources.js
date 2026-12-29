@@ -18772,5 +18772,31 @@ window.BC_SOURCES = {
    "url": "https://www.nikkansports.com/entertainment/news/201908220000542.html",
    "primary": false
   }
+ ],
+ "taisho-emperor--changdeokgung": [
+  {
+   "title": "大正天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "昌徳宮",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%8C%E5%BE%B3%E5%AE%AE",
+   "primary": false
+  },
+  {
+   "title": "Changdeokgung Palace Complex",
+   "site": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/816/",
+   "primary": true
+  },
+  {
+   "title": "대한제국기 일본 황태자 迎接 儀禮 고찰 －1907년 일본 황태자[大正天皇]의 訪韓을 중심으로－",
+   "site": "서울과 역사（韓国歴史編纂院・KCI）",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003176015",
+   "primary": false
+  }
  ]
 };
