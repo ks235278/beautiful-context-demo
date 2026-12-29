@@ -18344,5 +18344,31 @@ window.BC_SOURCES = {
    "url": "https://www.kanko.suzuka.mie.jp/pdfs/pamphlet/pamphlet_aruitemiyou_wakamatsu.pdf",
    "primary": true
   }
+ ],
+ "johnny-depp--kate-moss": [
+  {
+   "title": "ジョニー・デップ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
+   "primary": false
+  },
+  {
+   "title": "ケイト・モス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%88%E3%83%BB%E3%83%A2%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "Johnny Be Good",
+   "site": "Vanity Fair",
+   "url": "https://www.vanityfair.com/news/1997/02/johnny-depp-199702",
+   "primary": true
+  },
+  {
+   "title": "Johnny And Me",
+   "site": "British Vogue",
+   "url": "https://www.vogue.co.uk/article/kate-moss-talks-johnny-depp",
+   "primary": true
+  }
  ]
 };

@@ -4329,6 +4329,13 @@
       credit: '大黒屋光太夫の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792.png',
       summary: '伊勢国の船頭。漂流してロシアに渡り、帰国後はその見聞が『北槎聞略』にまとめられた。'
+    },
+    gKateMoss: {
+      title: 'ケイト・モス', type: '人物', year: '1974', creator: 'ファッションモデル（1974–）',
+      slug: 'kate-moss', order: 627, image: 'img/works/kate-moss.jpg',
+      credit: '作者 Crooked House Films／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kate_Moss_-_Decort%C3%A9_advertisement_(cropped2).jpg',
+      summary: 'イギリスのファッションモデル。1990年代には、従来のスーパーモデル像と対照的な存在として活躍した。'
     }
   };
 
@@ -25653,6 +25660,34 @@
           '<p><strong>1791年、ロシア帝都ペテルブルクで、漂流民の大黒屋光太夫は女帝エカチェリーナ2世に謁見し、帰国を願い出た。</strong></p>' +
           '<p>伊勢白子から江戸へ向かう船で遭難した光太夫は、アリューシャン列島を経てロシアへ渡った。帰国への道は、漂流民自身の訴えだけで開いたのではない。彼を支えたキリル・ラックスマンらの助力と、女帝の判断が重なった。</p>' +
           '<p>エカチェリーナ2世は光太夫らの送還と日本への使節派遣を命じた。翌1792年、アダム・ラックスマンが光太夫らを伴い根室へ来航する。遠い宮廷での一度の謁見は、漂流民の帰還と、ロシアから日本へ向かう最初の公式使節を結びつけた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-johnny-depp--kate-moss',
+      createdAt: '2026-12-29T02:49:53.998Z',
+      updatedAt: '2026-12-29T02:49:53.998Z',
+      a: W.depp,
+      b: W.gKateMoss,
+      context: {
+        routeName: '私服の相互作用',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '交際とスタイル',
+        score: [4, 3, 3, 4],
+        headline: '恋人として並び、\n服装にも影響した。',
+        slug: 'johnny-depp--kate-moss',
+        relation: 'ジョニー・デップ ── 交際とスタイル ── ケイト・モス',
+        leftStation: 'ジョニー・デップ',
+        rightStation: 'ケイト・モス',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>ジョニー・デップとケイト・モスは1990年代に交際し、ケイトのスタイルはデップの独特な私服にも影響したと記されている。</strong></p>' +
+          '<p>二人の関係は、俳優とモデルという肩書きだけでなく、互いの装いをめぐる話にも広がる。ケイトは1990年代、長身と曲線美を前面に出す当時のスーパーモデル像とは異なる存在として活動した。</p>' +
+          '<p>1997年の『ヴァニティ・フェア』は、モスをデップの恋人として紹介し、二人が1994年にニューヨークで出会ったと報じた。後年の日本語記事は、デップの私服のセンスがケイトに影響を受けたとも伝える。恋愛の記録と服装の変化が重なり、二人のつながりは一時の交際以上に、90年代の人物像を映すものとなった。</p>'
       }
     }
   ];
