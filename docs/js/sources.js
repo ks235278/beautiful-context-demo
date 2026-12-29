@@ -18252,5 +18252,31 @@ window.BC_SOURCES = {
    "url": "https://www.hplovecraft.com/writings/fiction/mm.aspx",
    "primary": false
   }
+ ],
+ "tenkai--oda-nobunaga": [
+  {
+   "title": "天海",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B5%B7",
+   "primary": false
+  },
+  {
+   "title": "伝教大師1200年大遠忌記念 特別展「最澄と天台宗のすべて」",
+   "site": "京都国立博物館",
+   "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/saicho_2022/",
+   "primary": true
+  },
+  {
+   "title": "織田信長",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B9%94%E7%94%B0%E4%BF%A1%E9%95%B7",
+   "primary": false
+  },
+  {
+   "title": "開山堂 両大師について",
+   "site": "開山堂 両大師",
+   "url": "https://kaisando.kaneiji.jp/about",
+   "primary": true
+  }
  ]
 };
