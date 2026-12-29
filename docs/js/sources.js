@@ -18206,5 +18206,25 @@ window.BC_SOURCES = {
    "url": "https://www.college-de-france.fr/fr/agenda/cours/proust-en-1913/proust-en-1913-1-0",
    "primary": true
   }
+ ],
+ "richard-iii-play--macbeth-shakespeare": [
+  {
+   "title": "King Richard III: Introduction",
+   "site": "Cambridge University Press",
+   "url": "https://assets.cambridge.org/97805212/56506/sample/9780521256506ws.pdf#page=20",
+   "primary": true
+  },
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/richard-iii/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Dates and Sources | Macbeth",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+   "primary": true
+  }
  ]
 };
