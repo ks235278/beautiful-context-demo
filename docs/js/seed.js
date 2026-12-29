@@ -4432,6 +4432,13 @@
       credit: '作者 丸山可澄／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MASAMUNE777.PNG',
       summary: '伊達氏第17代当主で、仙台藩初代藩主。戦国時代から江戸時代前期にかけて東北を治めた。'
+    },
+    gPierreTaki: {
+      title: 'ピエール瀧', type: '人物', year: '1967', creator: 'ミュージシャン・俳優（1967–）',
+      slug: 'pierre-taki', order: 642, image: 'img/works/pierre-taki.jpg',
+      credit: '作者 Nesnad／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Pierre_Taki_-_Denki_Groove_-_countdownjapan-dec29-2011b.jpg',
+      summary: '電気グルーヴのメンバーとして音楽活動を続ける一方、俳優としても映画やテレビドラマに出演する。'
     }
   };
 
@@ -26260,6 +26267,34 @@
           '<p><strong>坂上田村麻呂の子孫を称した田村氏は、伊達政宗の妻・愛姫の遺言を受け、政宗の孫・宗良によって再興された。</strong></p>' +
           '<p>田村氏は陸奥国の田村郡を領した一族で、坂上田村麻呂を祖とする系譜を掲げていた。ただし、これは田村氏が称した由緒であり、確定した血縁としてではなく、家の伝承として扱う必要がある。</p>' +
           '<p>田村氏は豊臣秀吉の奥州仕置で一時途絶えた。伊達政宗の正室となった田村清顕の娘・愛姫は、1653年に田村家の再興を遺言し、政宗の孫で伊達忠宗の子・宗良が田村姓を名乗った。古代の武将の名を祖とする家の記憶が、江戸時代、伊達家の縁を通じてふたたび家名となったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-amachan--pierre-taki',
+      createdAt: '2026-12-29T11:14:17.132Z',
+      updatedAt: '2026-12-29T11:14:17.132Z',
+      a: W.gAmachan,
+      b: W.gPierreTaki,
+      context: {
+        routeName: '海から東京へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '無頼鮨の梅頭',
+        score: [3, 4, 4, 5],
+        headline: '海の町の味を、\n東京の鮨屋が運ぶ。',
+        slug: 'amachan--pierre-taki',
+        relation: '『あまちゃん』 ── 無頼鮨の梅頭 ── ピエール瀧',
+        leftStation: '『あまちゃん』',
+        rightStation: 'ピエール瀧',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>『あまちゃん』でピエール瀧が演じたのは、東京の寿司屋「無頼鮨」の大将・梅頭である。物語の海辺の町と東京を、鮨屋のカウンターがつないだ。</strong></p>' +
+          '<p>梅頭は東京編でアキたちが出会う店の主だ。ドラマの人物紹介によれば、震災後に北三陸へ帰った種市を追い、愛車で十時間かけて喫茶リアスまでやって来る。東京から北へ伸びるその道のりは、店の大将が客の暮らしに踏み込む距離でもある。</p>' +
+          '<p>瀧は電気グルーヴのメンバーとして音楽活動を続けながら、俳優としても活動してきた。『あまちゃん』では音楽家の肩書きが画面の外に残り、梅頭のぶっきらぼうな声と、海の町を気にかける手つきが前に出る。東京の店から北三陸へ向かう一人の大将に、ドラマの土地の温度が宿った。</p>'
       }
     }
   ];

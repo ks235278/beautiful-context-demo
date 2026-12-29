@@ -18752,5 +18752,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E6%94%BF%E5%AE%97",
    "primary": false
   }
+ ],
+ "amachan--pierre-taki": [
+  {
+   "title": "あまちゃん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%BE%E3%81%A1%E3%82%83%E3%82%93",
+   "primary": false
+  },
+  {
+   "title": "キューンアーティスツ所属のピエール瀧 日本アカデミーなど４賞で助演男優賞を受賞！",
+   "site": "ソニーミュージックオフィシャルサイト",
+   "url": "https://www.sme.co.jp/pressrelease/news/pdf/20140310-1.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "ＮＨＫが23日からピエール瀧出演番組を配信再開へ",
+   "site": "日刊スポーツ",
+   "url": "https://www.nikkansports.com/entertainment/news/201908220000542.html",
+   "primary": false
+  }
  ]
 };
