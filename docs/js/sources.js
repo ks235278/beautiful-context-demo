@@ -18898,5 +18898,19 @@ window.BC_SOURCES = {
    "url": "https://www.bfi.org.uk/film/ec064a2a-f7a8-536a-afa2-ed076aad151f/blade-runner",
    "primary": false
   }
+ ],
+ "sanshiro--suzuki-miekichi": [
+  {
+   "title": "夏目漱石「三四郎」論　佐々木与次郎についての考察～物語を紡ぐ男～",
+   "site": "比較思想・文化研究",
+   "url": "https://thought-and-culture.a.la9.jp/Vol.8_01_pp.1-15_okamoto.pdf",
+   "primary": false
+  },
+  {
+   "title": "鈴木三重吉｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6260/index.html",
+   "primary": true
+  }
  ]
 };

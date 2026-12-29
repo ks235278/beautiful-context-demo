@@ -4463,6 +4463,13 @@
       credit: '作者 Maksim Sokolov (maxergon.com)／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Louvre_museum_01.jpg',
       summary: 'パリの旧王宮を利用した美術館。1793年に開館し、古代から近代まで幅広い地域と時代の作品を収蔵する。'
+    },
+    gSuzukiMiekichi: {
+      title: '鈴木三重吉', type: '人物', year: '1882', creator: '小説家・児童文学者（1882–1936）',
+      slug: 'suzuki-miekichi', order: 647, image: 'img/works/suzuki-miekichi.jpg',
+      credit: '鈴木三重吉の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Suzuki_Miekichi.JPG',
+      summary: '小説家、童話作家。児童雑誌『赤い鳥』を創刊し、児童文化運動を推進した。'
     }
   };
 
@@ -26487,6 +26494,34 @@
           '<p><strong>1936年のビルマと、1982年公開の映画が描く2019年のロサンゼルスでは、権力を持つ者もまた、見られることで役を演じる。</strong></p>' +
           '<p>オーウェルの随筆では、ビルマの植民地警察官が群衆の期待を前に、撃つ意思がない象を撃つと決める。彼は群衆に笑われないよう「サーヒブらしく」振る舞わねばならないと記し、支配者が人々の視線に縛られる矛盾を見つめた。</p>' +
           '<p>『ブレードランナー』の舞台は2019年のロサンゼルス。人間と、奴隷として使われる人工生命体レプリカントが対峙するディストピアを、リドリー・スコットが映画化した。両作を直接結ぶ制作上の関係は確認できないが、権力の側にいる人物が他者の視線や期待に規定される構図が重なる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sanshiro--suzuki-miekichi',
+      createdAt: '2026-12-29T15:26:39.210Z',
+      updatedAt: '2026-12-29T15:26:39.210Z',
+      a: W.gSanshiro,
+      b: W.gSuzukiMiekichi,
+      context: {
+        routeName: 'モデルの縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '佐々木与次郎のモデル説',
+        score: [4, 3, 4, 4],
+        headline: '小説の友人に、\n漱石の弟子の面影。',
+        slug: 'sanshiro--suzuki-miekichi',
+        relation: '『三四郎』 ── 佐々木与次郎のモデル説 ── 鈴木三重吉',
+        leftStation: '『三四郎』',
+        rightStation: '鈴木三重吉',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>『三四郎』の佐々木与次郎は、漱石の弟子・鈴木三重吉がモデルとされる。</strong></p>' +
+          '<p>この説を紹介する学術論文は、三重吉を与次郎のモデルとする見方に触れながら、与次郎が主人公を東京の学生生活へ導き、物語を動かす役割を論じている。人物そのものの写しというより、漱石の近くにいた若者の気配が小説に残ったと読める。</p>' +
+          '<p>三重吉は東京帝国大学在学中、漱石の推薦で『ホトトギス』に「千鳥」を発表して作家として出発した。のちに児童文学へ進み、1918年には雑誌『赤い鳥』を創刊する。小説の一登場人物をたどると、近代文学から児童文化へ活動を広げた書き手の出発点にも行き着く。</p>'
       }
     }
   ];
