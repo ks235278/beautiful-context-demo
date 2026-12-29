@@ -4512,6 +4512,13 @@
       credit: '作者 瀧井孝作 (Kōsaku TAKII, 1894-1984)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shiga_Naoya_1938.jpg',
       summary: '白樺派を代表する小説家。『暗夜行路』『城の崎にて』などで知られる。'
+    },
+    gOsakaCastle: {
+      title: '大坂城', type: '場所', year: '1583', creator: '豊臣秀吉',
+      slug: 'osaka-castle', order: 654, image: 'img/works/osaka-castle.jpg',
+      credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg',
+      summary: '豊臣秀吉が築城を始めた城。現在の天守閣は1931年、市民の寄付によって復興された。'
     }
   };
 
@@ -26816,6 +26823,34 @@
           '<p><strong>志賀直哉の愛犬「米」は、谷崎潤一郎と一緒に神戸で買った犬だった。</strong></p>' +
           '<p>奈良女子大学の研究者・吉川仁子による解説によれば、志賀は自作「犬」の解説で、岡本に住んでいた谷崎を訪ねた際、二人で神戸へ出て犬を買ったと記している。犬がいなくなった経験をもとに、そのまま作品を書いたという。</p>' +
           '<p>二人の関係は、文壇の交流だけではない。犬を探し歩いた出来事が短編の材料になった。谷崎記念館も、二人が晩年まで交友を築き、谷崎が『文章読本』で志賀の文体を称えたと紹介している。作品の外の縁が、作品の中にも残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-godzilla-raids-again--osaka-castle',
+      createdAt: '2026-12-29T20:33:32.951Z',
+      updatedAt: '2026-12-29T20:33:32.951Z',
+      a: W.gGodzillaRaidsAgain,
+      b: W.gOsakaCastle,
+      context: {
+        routeName: '実景の模型化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '大阪の実景を写したミニチュア',
+        score: [4, 3, 4, 4],
+        headline: '城を写した模型が、\n怪獣映画の舞台に。',
+        slug: 'godzilla-raids-again--osaka-castle',
+        relation: '『ゴジラの逆襲』 ── 大阪の実景を写したミニチュア ── 大坂城',
+        leftStation: 'ゴジラの逆襲',
+        rightStation: '大坂城',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>『ゴジラの逆襲』の大坂城は、実景を写して作られたミニチュアとして、怪獣の戦いの舞台になった。</strong></p>' +
+          '<p>1955年公開の映画では、大阪湾や淀屋橋、北浜などとともに大坂城でもロケハンが行われ、実景写真に合わせた精巧な模型が作られた。城のミニチュアは高さ約2メートル、当時50万円をかけて約1か月で制作されたという。</p>' +
+          '<p>映画のセットに再現されたのは、歴史ある城そのものではなく、撮影時に見られた景観である。大坂城は1583年に豊臣秀吉が築城を始めたが、いまの天守閣は1931年に市民の寄付で復興されたものだ。スクリーンの城は、そうした時間を持つ実景を縮尺に置き換え、映画の舞台へ運び込んだ。</p>'
       }
     }
   ];

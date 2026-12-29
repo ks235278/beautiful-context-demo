@@ -19104,5 +19104,31 @@ window.BC_SOURCES = {
    "url": "https://chunichieigasha.co.jp/video/14619",
    "primary": true
   }
+ ],
+ "godzilla-raids-again--osaka-castle": [
+  {
+   "title": "ゴジラの逆襲",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B8%E3%83%A9%E3%81%AE%E9%80%86%E8%A5%B2",
+   "primary": false
+  },
+  {
+   "title": "49．大坂城跡（天守閣）・50．旧大阪市立博物館",
+   "site": "大阪市",
+   "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000009663.html",
+   "primary": true
+  },
+  {
+   "title": "動乱の歴史を刻む大阪城",
+   "site": "大阪城天守閣",
+   "url": "https://www.osakacastle.net/pdf/leaflet/japanese_202204.pdf",
+   "primary": true
+  },
+  {
+   "title": "ゴジラの逆襲｜日本映画作品",
+   "site": "ボーダーレス",
+   "url": "https://www.borderless-tokyo.co.jp/video-trivia/movielist/japanese/godzilla.html",
+   "primary": false
+  }
  ]
 };
