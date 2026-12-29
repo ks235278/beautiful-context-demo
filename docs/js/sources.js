@@ -18410,5 +18410,25 @@ window.BC_SOURCES = {
    "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/blade_runner.pdf",
    "primary": true
   }
+ ],
+ "omori-shell-mound--heinrich-von-siebold": [
+  {
+   "title": "蔵出し！文書館　第49回「大森貝塚」をめぐる文書たち",
+   "site": "東京大学",
+   "url": "https://www.u-tokyo.ac.jp/adm/history/09_k049_j.html",
+   "primary": true
+  },
+  {
+   "title": "『大森貝塚とモース博士 vol.2』",
+   "site": "国際縄文学協会",
+   "url": "https://www.jomon.or.jp/archives/87.php",
+   "primary": false
+  },
+  {
+   "title": "1．ハインリッヒ・フォン・シーボルトをめぐる人びと",
+   "site": "好古家ネットワーク研究プロジェクト",
+   "url": "https://hcra.sakura.ne.jp/hvsiebold/wp-content/uploads/2023/04/jinbun2022.pdf",
+   "primary": false
+  }
  ]
 };

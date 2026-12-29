@@ -4350,6 +4350,13 @@
       credit: '作者 lukeford.net／CC BY-SA 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Syd_Mead_LF.JPG',
       summary: 'アメリカの工業デザイナー、イラストレーター。自らを「ビジュアル・フューチャリスト」と称し、映画の未来世界を数多く設計した。'
+    },
+    gHeinrichVonSiebold: {
+      title: 'ハインリヒ・フォン・シーボルト', type: '人物', year: '1852', creator: '外交官・考古学者（1852–1908）',
+      slug: 'heinrich-von-siebold', order: 630, image: 'img/works/heinrich-von-siebold.jpg',
+      credit: '作者 公爵松方正義伝記発行所／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Count_Matsukata_and_Heinrich_von_Siebold_in_1902.jpg',
+      summary: 'オーストリア＝ハンガリー帝国の外交官として日本に滞在し、考古学や民族学の調査、古物収集に取り組んだ人物。大森貝塚をめぐってモースと競い合った。'
     }
   };
 
@@ -25758,6 +25765,34 @@
           '<p><strong>『ブレードランナー』の未来都市は、車両デザインを頼まれたシド・ミードが、街そのものまで描き込んだことから広がった。</strong></p>' +
           '<p>ミードは当初、映画に登場する車のデザイナーとして起用された。リドリー・スコットが目を留めたのは、ミードの画集にあった雨の未来の高速道路の絵であり、背景の都市にも惹かれたスコットは、車以外のセットや小道具、建築や都市の外観まで依頼した。</p>' +
           '<p>米国議会図書館の映画解説も、作品を作った一人としてミードを「ビジュアル・フューチャリスト」と記す。車だけでなく、それが走る場所や暮らしの気配まで描く姿勢が、2019年のロサンゼルスを、単なる背景ではなく生活の手触りを持つ未来として組み立てた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-omori-shell-mound--heinrich-von-siebold',
+      createdAt: '2026-12-29T04:05:45.186Z',
+      updatedAt: '2026-12-29T04:05:45.186Z',
+      a: W.gOmoriShellMound,
+      b: W.gHeinrichVonSiebold,
+      context: {
+        routeName: '貝塚を掘る人',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1877年の大森貝塚調査',
+        score: [4, 4, 4, 5],
+        headline: '貝塚の発掘地に\nもう一人の調査者',
+        slug: 'omori-shell-mound--heinrich-von-siebold',
+        relation: '大森貝塚 ── 1877年の大森貝塚調査 ── ハインリヒ・フォン・シーボルト',
+        leftStation: '大森貝塚',
+        rightStation: 'ハインリヒ・フォン・シーボルト',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>1877年の大森貝塚には、モースだけでなく、外交官ハインリヒ・フォン・シーボルトも調査に入っていた。</strong></p>' +
+          '<p>東京大学文書館に残る同年の記録には、モースの発掘地点の近くで、外国人一人と日本人二人が発掘を始めたという報告がある。大学側はその人物名を記していないが、後年の研究はシーボルトを含む競争の一端として、この一件を読み直している。</p>' +
+          '<p>地元の考古学史研究によれば、シーボルトらも大森貝塚を調査し、土器や石器をウィーン民族学博物館へ送った。駅から線路沿いに歩けば碑が立つこの場所は、モースの発見譚だけでなく、初期の発掘をめぐる研究者たちの競い合いが交差した現場でもある。</p>'
       }
     }
   ];
