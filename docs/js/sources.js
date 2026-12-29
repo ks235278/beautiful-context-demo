@@ -18450,5 +18450,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%8D%E3%82%AC%E3%83%B3%E3%82%BA%E3%83%BB%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF",
    "primary": false
   }
+ ],
+ "richard-iii-play--a-midsummer-nights-dream": [
+  {
+   "title": "Shakespeare's First Folio",
+   "site": "British Library",
+   "url": "https://www.britishlibrary.cn/en/works/first-folio/",
+   "primary": true
+  },
+  {
+   "title": "First Folio (1623) :: Facsimile Info",
+   "site": "Internet Shakespeare Editions（University of Victoria）",
+   "url": "https://hcmc.uvic.ca/eol/internetshakespeare.uvic.ca/Library/facsimile/overview/book/F1.html",
+   "primary": true
+  },
+  {
+   "title": "A Midsummer Night’s Dream",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/",
+   "primary": true
+  }
  ]
 };
