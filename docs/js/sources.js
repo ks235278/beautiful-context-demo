@@ -18614,5 +18614,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%84%A7%E5%B0%8F%E5%B9%B3",
    "primary": false
   }
+ ],
+ "finnegans-wake--james-joyce": [
+  {
+   "title": "Work",
+   "site": "The James Joyce Centre",
+   "url": "https://jamesjoyce.ie/work/",
+   "primary": true
+  },
+  {
+   "title": "Finnegans Wake by James Joyce",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/321920/finnegans-wake-by-james-joyce/",
+   "primary": true
+  }
  ]
 };
