@@ -4364,6 +4364,13 @@
       credit: '作者 Faber and Faber／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Joyce_wake.jpg',
       summary: 'アイルランドの作家ジェイムズ・ジョイスの小説。多言語を織り込んだ独特の言語表現で知られ、1939年に刊行された。'
+    },
+    gWakabayashiAkiko: {
+      title: '若林映子', type: '人物', year: '1939', creator: '女優（1939–）',
+      slug: 'wakabayashi-akiko', order: 632, image: 'img/works/wakabayashi-akiko.jpg',
+      credit: '作者 Luigi Filippo D\'Amico / Alfio Contini／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Akiko_Wakabayashi.jpg',
+      summary: '東宝映画を中心に活躍した日本の女優。『007は二度死ぬ』のアキ役でも知られる。'
     }
   };
 
@@ -25856,6 +25863,34 @@
           '<p><strong>ロンドンで1623年に刊行されたシェイクスピアの第一・二折本には、『夏の夜の夢』と『リチャード三世』の両方が収められた。</strong></p>' +
           '<p>この大判本は、シェイクスピアの戯曲をまとめた最初の版である。編纂と刊行を担ったのは、彼の同僚俳優で友人でもあったジョン・ヘミングスとヘンリー・コンデルだった。</p>' +
           '<p>折本の目次では、『夏の夜の夢』は喜劇の部に、『リチャード三世』は史劇の部に置かれている。初期の刊行では別々の本として出た二作が、死後七年の一冊で隣り合う区分に収まり、後世に伝わる作品集の一部となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ishiro-honda--wakabayashi-akiko',
+      createdAt: '2026-12-29T05:21:56.261Z',
+      updatedAt: '2026-12-29T05:21:56.261Z',
+      a: W.gIshiroHonda,
+      b: W.gWakabayashiAkiko,
+      context: {
+        routeName: '私服が衣裳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '金星人の衣裳',
+        score: [4, 3, 4, 4],
+        headline: '私服から生まれた\n金星人の衣裳',
+        slug: 'ishiro-honda--wakabayashi-akiko',
+        relation: '本多猪四郎 ── 金星人の衣裳 ── 若林映子',
+        leftStation: '本多猪四郎',
+        rightStation: '若林映子',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>若林映子が金星人として登場する場面の衣裳は、本多猪四郎が彼女の私服姿を見て採用したものだ。</strong></p>' +
+          '<p>若林は1964年公開の本多監督作『三大怪獣 地球最大の決戦』で、金星人を名乗るサルノ王女を演じた。異星人の装いは、撮影用に一から作られたものではなく、若林の日常の服が出発点だった。</p>' +
+          '<p>二人の接点は、怪獣映画の監督と出演者というだけではない。演じる人の持ち物を見て、その役の見え方に取り入れる。本多の現場には、そんな具体的なやりとりが残っている。</p>'
       }
     }
   ];

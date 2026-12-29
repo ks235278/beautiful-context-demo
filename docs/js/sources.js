@@ -18470,5 +18470,19 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/",
    "primary": true
   }
+ ],
+ "ishiro-honda--wakabayashi-akiko": [
+  {
+   "title": "若林映子",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9E%97%E6%98%A0%E5%AD%90",
+   "primary": false
+  },
+  {
+   "title": "＜全3回＞『007は二度死ぬ』若林映子インタビュー Part1",
+   "site": "SCREEN ONLINE",
+   "url": "https://screenonline.jp/_ct/17658820",
+   "primary": true
+  }
  ]
 };
