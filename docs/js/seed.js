@@ -4519,6 +4519,13 @@
       credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg',
       summary: '豊臣秀吉が築城を始めた城。現在の天守閣は1931年、市民の寄付によって復興された。'
+    },
+    gKaikoTakeshi: {
+      title: '開高健', type: '人物', year: '1930', creator: '小説家（1930–1989）',
+      slug: 'kaiko-takeshi', order: 655, image: 'img/works/kaiko-takeshi.jpg',
+      credit: '開高健の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaikou_Ken.jpg',
+      summary: '大阪生まれの小説家。小説のほか、釣りや旅の体験を綴った随筆でも知られる。'
     }
   };
 
@@ -26851,6 +26858,34 @@
           '<p><strong>『ゴジラの逆襲』の大坂城は、実景を写して作られたミニチュアとして、怪獣の戦いの舞台になった。</strong></p>' +
           '<p>1955年公開の映画では、大阪湾や淀屋橋、北浜などとともに大坂城でもロケハンが行われ、実景写真に合わせた精巧な模型が作られた。城のミニチュアは高さ約2メートル、当時50万円をかけて約1か月で制作されたという。</p>' +
           '<p>映画のセットに再現されたのは、歴史ある城そのものではなく、撮影時に見られた景観である。大坂城は1583年に豊臣秀吉が築城を始めたが、いまの天守閣は1931年に市民の寄付で復興されたものだ。スクリーンの城は、そうした時間を持つ実景を縮尺に置き換え、映画の舞台へ運び込んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-agawa-hiroyuki--kaiko-takeshi',
+      createdAt: '2026-12-29T20:56:41.603Z',
+      updatedAt: '2026-12-29T20:56:41.603Z',
+      a: W.gAgawaHiroyuki,
+      b: W.gKaikoTakeshi,
+      context: {
+        routeName: '笑いを交わす',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '対談集『もっと笑いを！』',
+        score: [3, 4, 4, 4],
+        headline: '誕生日を結ぶ、\n笑いの対談。',
+        slug: 'agawa-hiroyuki--kaiko-takeshi',
+        relation: '阿川弘之 ── 対談集『もっと笑いを！』 ── 開高健',
+        leftStation: '阿川弘之',
+        rightStation: '開高健',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>1930年12月30日に生まれた開高健は、阿川弘之と対談集『もっと笑いを！』を残した。</strong></p>' +
+          '<p>広島市立中央図書館の資料目録には、1990年刊の同書が記録され、著者として二人の名が並ぶ。二人の関係は、阿川の交友を述べる記述だけでなく、実際に言葉を交わした本として確かめられる。</p>' +
+          '<p>目録が伝える対談の題は「もっと笑いを！」。開高の誕生日にあたる12月30日からたどると、二人を結ぶのは、親友という紹介の先にある一冊の対話である。</p>'
       }
     }
   ];

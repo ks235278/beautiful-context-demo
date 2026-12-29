@@ -19130,5 +19130,25 @@ window.BC_SOURCES = {
    "url": "https://www.borderless-tokyo.co.jp/video-trivia/movielist/japanese/godzilla.html",
    "primary": false
   }
+ ],
+ "agawa-hiroyuki--kaiko-takeshi": [
+  {
+   "title": "阿川 弘之『広島文学資料目録』",
+   "site": "広島市立中央図書館",
+   "url": "https://www.library.city.hiroshima.jp/assets/pdf/hiroshima/literature/room/person/agawa.pdf",
+   "primary": true
+  },
+  {
+   "title": "阿川弘之",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%B7%9D%E5%BC%98%E4%B9%8B",
+   "primary": false
+  },
+  {
+   "title": "開高健",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E9%AB%98%E5%81%A5",
+   "primary": false
+  }
  ]
 };
