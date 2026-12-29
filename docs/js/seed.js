@@ -4547,6 +4547,13 @@
       credit: '作者 Asariton／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hoyte_van_Hoytema_(cropped).jpg',
       summary: 'オランダの撮影監督。『インターステラー』以降、クリストファー・ノーラン作品に参加している。'
+    },
+    gJamesIOfEngland: {
+      title: 'ジェームズ1世', type: '人物', year: '1566', creator: 'スコットランド王・イングランド王・アイルランド王（1566–1625）',
+      slug: 'james-i-of-england', order: 659, image: 'img/works/james-i-of-england.jpg',
+      credit: '作者 Attributed to John de Critz／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JamesIEngland.jpg',
+      summary: 'ステュアート朝の君主。スコットランド王ジェームズ6世として即位し、1603年にイングランド王位を継承した。'
     }
   };
 
@@ -26991,6 +26998,34 @@
           '<p><strong>『インターステラー』で撮影監督を務めたホイテ・ヴァン・ホイテマは、ノーラン作品に初参加し、35mmアナモフィックとIMAXフィルムを組み合わせた。</strong></p>' +
           '<p>それまでノーラン作品の撮影を多く担ってきたウォーリー・フィスターは、同作の撮影時に監督デビュー作『トランセンデンス』に取り組んでいた。そこでホイテマが撮影監督に起用されたという経緯が、作品のクレジットの背後にある。</p>' +
           '<p>ホイテマはIMAXカメラを手持ちで扱う方法を見つけ、広大な宇宙の景色に加え、親密な場面や即興的な動きも撮影できる幅を広げた。2014年のこの仕事を起点に、彼は『ダンケルク』『テネット』『オッペンハイマー』など、ノーランとの撮影協働を重ねていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-macbeth-shakespeare--james-i-of-england',
+      createdAt: '2026-12-29T23:53:17.808Z',
+      updatedAt: '2026-12-29T23:53:17.808Z',
+      a: W.gMacbethShakespeare,
+      b: W.gJamesIOfEngland,
+      context: {
+        routeName: '王の系譜',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'バンクォーの血筋',
+        score: [4, 3, 4, 5],
+        headline: '王の祖先を、\n舞台に立たせた。',
+        slug: 'macbeth-shakespeare--james-i-of-england',
+        relation: '『マクベス』 ── バンクォーの血筋 ── ジェームズ1世',
+        leftStation: '『マクベス』',
+        rightStation: 'ジェームズ1世',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>『マクベス』は、王位を継いだジェームズ1世の祖先とされたバンクォーを、劇中で忠義ある人物として描き直した。</strong></p>' +
+          '<p>シェイクスピアが参照したホリンシェッドの年代記では、バンクォーはマクベスによるダンカン王打倒に加担する。ところが劇では、バンクォーとその子孫はマクベスに敵対する側に置かれた。王の祖先を裏切り者として描かないこの改変は、当時の君主ジェームズへの配慮と考えられている。</p>' +
+          '<p>ジェームズはスコットランド王ジェームズ6世として生まれ、1603年にイングランド王位を継いだ。『マクベス』の執筆時期は正確には定まらないが、王の祖先を舞台に取り込んだ筋立ては、新しい王の系譜が劇の歴史を動かす仕掛けになったことを示している。</p>'
       }
     }
   ];

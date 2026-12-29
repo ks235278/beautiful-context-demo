@@ -19222,5 +19222,31 @@ window.BC_SOURCES = {
    "url": "https://theasc.com/video/clubhouse-conversations-oppenheimer/",
    "primary": true
   }
+ ],
+ "macbeth-shakespeare--james-i-of-england": [
+  {
+   "title": "Dates and Sources | Macbeth",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Macbeth",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/",
+   "primary": true
+  },
+  {
+   "title": "ジェームズ1世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA1%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  },
+  {
+   "title": "マクベス (シェイクスピア)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%99%E3%82%B9_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
+   "primary": false
+  }
  ]
 };
