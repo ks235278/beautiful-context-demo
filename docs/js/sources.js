@@ -18536,5 +18536,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%82%BA_%28%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%29",
    "primary": false
   }
+ ],
+ "david-bowie--iman-abdulmajid": [
+  {
+   "title": "Iman on Life With David Bowie and Her Tribute to Love in Perfume Form",
+   "site": "Vanity Fair",
+   "url": "https://www.vanityfair.com/style/2021/11/iman-love-memory-perfume-david-bowie-tribute",
+   "primary": true
+  },
+  {
+   "title": "イマン・アブドゥルマジド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%9E%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%96%E3%83%89%E3%82%A5%E3%83%AB%E3%83%9E%E3%82%B8%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "デヴィッド・ボウイ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%9C%E3%82%A6%E3%82%A4",
+   "primary": false
+  },
+  {
+   "title": "Bowie marries",
+   "site": "Cayman Compass（AP配信）",
+   "url": "https://www.caymancompass.com/1992/05/05/bowie-marries",
+   "primary": false
+  }
  ]
 };

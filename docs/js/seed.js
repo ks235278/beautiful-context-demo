@@ -4385,6 +4385,13 @@
       credit: '作者 Beat 768／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:TheBeatles68LP.jpg',
       summary: '1968年に発表されたビートルズの2枚組スタジオ・アルバム。通称「ホワイト・アルバム」。'
+    },
+    gImanAbdulmajid: {
+      title: 'イマン・アブドゥルマジド', type: '人物', year: '1955', creator: 'モデル・女優（1955–）',
+      slug: 'iman-abdulmajid', order: 635, image: 'img/works/iman-abdulmajid.jpg',
+      credit: '作者 David Shankbone／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Iman_at_the_2009_Tribeca_Film_Festival.jpg',
+      summary: 'ソマリア出身のモデル、女優。1970年代に米国でモデルとして活動を始めた。'
     }
   };
 
@@ -25961,6 +25968,34 @@
           '<p><strong>1968年11月22日に発売された『ザ・ビートルズ』で、オノ・ヨーコは「バースデイ」のバックコーラスを歌った。</strong></p>' +
           '<p>同作は二枚組で、通称「ホワイト・アルバム」。ヨーコの参加はコーラスだけではない。公式サイトの曲解説によれば、「レボリューション9」はジョン・レノンが中心となり、ヨーコの助力を得て作られた。</p>' +
           '<p>ポップな誕生日の歌と、テープや声を組み合わせた八分を超える音のコラージュ。同じアルバムの中で、ヨーコは異なる二つの音楽の場に加わっている。発売日は11月22日、録音記録では「バースデイ」は同年9月18日に録音された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-david-bowie--iman-abdulmajid',
+      createdAt: '2026-12-29T06:36:39.825Z',
+      updatedAt: '2026-12-29T06:36:39.825Z',
+      a: W.bowie,
+      b: W.gImanAbdulmajid,
+      context: {
+        routeName: '舞台袖の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1990年の初対面と1992年の結婚',
+        score: [3, 4, 4, 5],
+        headline: '客席から舞台袖へ\n音楽が縁を結んだ',
+        slug: 'david-bowie--iman-abdulmajid',
+        relation: 'デヴィッド・ボウイ ── 1990年の初対面と1992年の結婚 ── イマン・アブドゥルマジド',
+        leftStation: 'デヴィッド・ボウイ',
+        rightStation: 'イマン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>イマンはボウイの音楽を聴きに行ったコンサートで本人と出会い、二人は1992年に結婚した。</strong></p>' +
+          '<p>イマンはニューヨークに来た1976年以降、ボウイのコンサートにほぼ足を運んでいたという。舞台裏で会う機会もあったが、気後れして訪ねなかった。ロサンゼルスで再び彼の公演を見に行った夜、客席へ向かう途中で、開演前のボウイとすれ違い、握手を交わした。</p>' +
+          '<p>数週間後、共通の美容師テディ・アントリンが二人を食事に誘い、そこで親しくなった。最初の縁はステージ上の演出ではなく、客席に向かう短い通路にあった。やがて二人は1992年に結婚し、ボウイはその式のための音楽を書いた。</p>'
       }
     }
   ];
