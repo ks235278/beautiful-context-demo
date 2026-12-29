@@ -4470,6 +4470,13 @@
       credit: '鈴木三重吉の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Suzuki_Miekichi.JPG',
       summary: '小説家、童話作家。児童雑誌『赤い鳥』を創刊し、児童文化運動を推進した。'
+    },
+    gLeoTolstoy: {
+      title: 'レフ・トルストイ', type: '人物', year: '1828', creator: '小説家（1828–1910）',
+      slug: 'leo-tolstoy', order: 648, image: 'img/works/leo-tolstoy.jpg',
+      credit: '作者 В.Г. Чертков／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:LNTolstoy.jpg',
+      summary: 'ロシア帝国の小説家。『戦争と平和』『アンナ・カレーニナ』などで知られる。'
     }
   };
 
@@ -26522,6 +26529,34 @@
           '<p><strong>『三四郎』の佐々木与次郎は、漱石の弟子・鈴木三重吉がモデルとされる。</strong></p>' +
           '<p>この説を紹介する学術論文は、三重吉を与次郎のモデルとする見方に触れながら、与次郎が主人公を東京の学生生活へ導き、物語を動かす役割を論じている。人物そのものの写しというより、漱石の近くにいた若者の気配が小説に残ったと読める。</p>' +
           '<p>三重吉は東京帝国大学在学中、漱石の推薦で『ホトトギス』に「千鳥」を発表して作家として出発した。のちに児童文学へ進み、1918年には雑誌『赤い鳥』を創刊する。小説の一登場人物をたどると、近代文学から児童文化へ活動を広げた書き手の出発点にも行き着く。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fyodor-dostoevsky--leo-tolstoy',
+      createdAt: '2026-12-29T16:18:39.674Z',
+      updatedAt: '2026-12-29T16:18:39.674Z',
+      a: W.dost,
+      b: W.gLeoTolstoy,
+      context: {
+        routeName: '死後の称賛',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1881年の手紙',
+        score: [4, 5, 4, 5],
+        headline: '会わぬまま友と呼び、\n死後に言葉を残した。',
+        slug: 'fyodor-dostoevsky--leo-tolstoy',
+        relation: 'ドストエフスキー ── 1881年の手紙 ── レフ・トルストイ',
+        leftStation: 'ドストエフスキー',
+        rightStation: 'トルストイ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>1881年、ドストエフスキーの死後、トルストイは友人ストラーホフへの手紙に、会ったことのない彼を「最も近く、最も大切で、必要な人」と記した。</strong></p>' +
+          '<p>二人は生前に会わず、直接の関係もなかった。トルストイは、いつか会うつもりでいたのに実現しなかったと振り返り、訃報を食事中に読んで涙したと書いている。</p>' +
+          '<p>その手紙は、作家同士の称賛が単純な相互評価ではなかったことも伝える。ドストエフスキーは1876年の手紙で、現実を細部まで知る作家としてトルストイを際立って評価した。一方、トルストイの言葉は、死を境に表へ出た親愛の告白だった。</p>'
       }
     }
   ];

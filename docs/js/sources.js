@@ -18912,5 +18912,31 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/6260/index.html",
    "primary": true
   }
+ ],
+ "fyodor-dostoevsky--leo-tolstoy": [
+  {
+   "title": "Tolstoy’s Letters, vol. 2",
+   "site": "Tolstoy Archive",
+   "url": "https://tolstoyarchive.org/Non-fiction/files/Tolstoy%27s%20Letters%202.pdf#page=14",
+   "primary": true
+  },
+  {
+   "title": "Fyodor Dostoevsky to Mme. Ch. D. Altschevsky, 9 April 1876",
+   "site": "Letters of Fyodor Michailovitch Dostoevsky to His Family and Friends",
+   "url": "https://paperlanterns.ink/collections/dostoevsky-family-friends-1914/66/",
+   "primary": false
+  },
+  {
+   "title": "Celebrating Leo Tolstoy’s Birthday at Yasnaya Polyana",
+   "site": "ヤースナヤ・ポリャーナ博物館",
+   "url": "https://www.ypmuseum.ru/event/1985?lang=en",
+   "primary": true
+  },
+  {
+   "title": "フョードル・ドストエフスキー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A7%E3%83%BC%E3%83%89%E3%83%AB%E3%83%BB%E3%83%89%E3%82%B9%E3%83%88%E3%82%A8%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
+   "primary": false
+  }
  ]
 };
