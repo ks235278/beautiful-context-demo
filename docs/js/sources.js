@@ -18726,5 +18726,31 @@ window.BC_SOURCES = {
    "url": "https://www.animatetimes.com/news/details.php?id=1445891463",
    "primary": false
   }
+ ],
+ "sakanoue-tamuramaro--date-masamune": [
+  {
+   "title": "坂上田村麻呂",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E4%B8%8A%E7%94%B0%E6%9D%91%E9%BA%BB%E5%91%82",
+   "primary": false
+  },
+  {
+   "title": "岩沼藩三万石ものがたり",
+   "site": "岩沼市",
+   "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/nyumon/sanmangoku.html",
+   "primary": true
+  },
+  {
+   "title": "戦国大名田村家と愛姫",
+   "site": "福島県田村郡三春町",
+   "url": "https://miharu-megohime.com/transition/",
+   "primary": true
+  },
+  {
+   "title": "伊達政宗",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E6%94%BF%E5%AE%97",
+   "primary": false
+  }
  ]
 };

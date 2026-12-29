@@ -4425,6 +4425,13 @@
       credit: '作者 Airman 1st Class Natalie Doan／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mayumi_Tanaka_2023.jpg',
       summary: '日本の声優、女優。『巨神ゴーグ』の田神悠宇や、『機動戦士ガンダム THE ORIGIN』の少年期キャスバルを演じた。'
+    },
+    gDateMasamune: {
+      title: '伊達政宗', type: '人物', year: '1567', creator: '武将・戦国大名（1567–1636）',
+      slug: 'date-masamune', order: 641, image: 'img/works/date-masamune.jpg',
+      credit: '作者 丸山可澄／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MASAMUNE777.PNG',
+      summary: '伊達氏第17代当主で、仙台藩初代藩主。戦国時代から江戸時代前期にかけて東北を治めた。'
     }
   };
 
@@ -26225,6 +26232,34 @@
           '<p><strong>安彦良和と田中真弓は1984年の『巨神ゴーグ』で組み、後年、安彦は『機動戦士ガンダム THE ORIGIN』の少年期キャスバル役に田中を指名した。</strong></p>' +
           '<p>『巨神ゴーグ』で田中が演じたのは主人公・田神悠宇。安彦が田中の少年声を評価して起用したと、東京国際映画祭のトークレポートは伝えている。田中自身も、安彦の作品とともに歩んだ声優人生を振り返っている。</p>' +
           '<p>『THE ORIGIN』での再起用には、池田秀一と田中の対談を読んだ安彦のひらめきがあった。池田が演じるシャアの幼少期を、以前から知る田中に託す。その配役は、二人が重ねた少年役の仕事が次の世代の物語へつながった例でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sakanoue-tamuramaro--date-masamune',
+      createdAt: '2026-12-29T10:49:58.072Z',
+      updatedAt: '2026-12-29T10:49:58.072Z',
+      a: W.gSakanoueTamuramaro,
+      b: W.gDateMasamune,
+      context: {
+        routeName: '田村家の系譜',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '田村氏',
+        score: [4, 3, 4, 4],
+        headline: '坂上将軍の名を継ぎ、\n伊達家から田村家へ。',
+        slug: 'sakanoue-tamuramaro--date-masamune',
+        relation: '坂上田村麻呂 ── 田村氏 ── 伊達政宗',
+        leftStation: '坂上田村麻呂',
+        rightStation: '伊達政宗',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>坂上田村麻呂の子孫を称した田村氏は、伊達政宗の妻・愛姫の遺言を受け、政宗の孫・宗良によって再興された。</strong></p>' +
+          '<p>田村氏は陸奥国の田村郡を領した一族で、坂上田村麻呂を祖とする系譜を掲げていた。ただし、これは田村氏が称した由緒であり、確定した血縁としてではなく、家の伝承として扱う必要がある。</p>' +
+          '<p>田村氏は豊臣秀吉の奥州仕置で一時途絶えた。伊達政宗の正室となった田村清顕の娘・愛姫は、1653年に田村家の再興を遺言し、政宗の孫で伊達忠宗の子・宗良が田村姓を名乗った。古代の武将の名を祖とする家の記憶が、江戸時代、伊達家の縁を通じてふたたび家名となったのである。</p>'
       }
     }
   ];
