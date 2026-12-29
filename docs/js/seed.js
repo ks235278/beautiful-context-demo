@@ -4484,6 +4484,13 @@
       credit: '作者 Kakidai／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG',
       summary: '東京・日比谷にあるホテル。1890年に開業し、海外の賓客を迎えてきた。'
+    },
+    gGeorgeHarrison: {
+      title: 'ジョージ・ハリスン', type: '人物', year: '1943', creator: 'ミュージシャン（1943–2001）',
+      slug: 'george-harrison', order: 650, image: 'img/works/george-harrison.jpg',
+      credit: '作者 David Hume Kennerly／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Harrison_1974_(cropped).jpg',
+      summary: 'イギリスのミュージシャン、ギタリスト、シンガーソングライター。ビートルズでは主にリードギターを担当し、ソロ活動でも作品を発表した。'
     }
   };
 
@@ -26592,6 +26599,34 @@
           '<p><strong>1995年の映画『JM』で、キアヌ・リーブスは東京の帝国ホテルの洗濯に触れる台詞をアドリブで加えたと、ホテル社長が語っている。</strong></p>' +
           '<p>その話をしたのは、帝国ホテル社長の定保英弥である。2016年のインタビューで、リーブスが宿泊客としてホテルを訪れ、ランドリーサービスに感心し、シャツを汚す場面でサービスの質に触れる一言を即興で入れたと振り返った。</p>' +
           '<p>台詞の細部には複数の日本語訳があるが、結びつきの芯は洗濯にある。東京・日比谷のホテルで受けたサービスが、海の向こうから来た俳優の映画の一言として残った。帝国ホテルのランドリーは1911年に始まり、ホテルの来歴と並んで語られている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-lennon--george-harrison',
+      createdAt: '2026-12-29T17:33:31.139Z',
+      updatedAt: '2026-12-29T17:33:31.139Z',
+      a: W.gJohnLennon,
+      b: W.gGeorgeHarrison,
+      context: {
+        routeName: '加入の審査',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'クオリーメン加入',
+        score: [3, 4, 4, 5],
+        headline: '腕前を見て\n仲間に迎えた',
+        slug: 'john-lennon--george-harrison',
+        relation: 'ジョン・レノン ── クオリーメン加入 ── ジョージ・ハリスン',
+        leftStation: 'ジョン・レノン',
+        rightStation: 'ジョージ・ハリスン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1958年2月、ジョン・レノンはポール・マッカートニーから紹介されたジョージ・ハリスンのギター演奏を認め、クオリーメンに迎えた。</strong></p>' +
+          '<p>当時のクオリーメンは、レノンが率いていたスキッフル・バンドである。ハリスンはマッカートニーの紹介で参加を望み、レノンの前で演奏して加入したと伝わる。</p>' +
+          '<p>この出会いでハリスンは、のちにビートルズとなるバンドの初期メンバーに加わった。若いギタリストの技量を見極めたレノンの判断が、バンドの編成に一人を加えたのである。</p>'
       }
     }
   ];

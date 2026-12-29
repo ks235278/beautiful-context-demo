@@ -18964,5 +18964,31 @@ window.BC_SOURCES = {
    "url": "https://www.imperialhotel.co.jp/company/overview",
    "primary": true
   }
+ ],
+ "john-lennon--george-harrison": [
+  {
+   "title": "ジョン・レノン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%8E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "ジョージ・ハリスン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%83%8F%E3%83%AA%E3%82%B9%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Today Would Have Been George's Birthday",
+   "site": "The Beatles（Apple Corps）",
+   "url": "https://www.thebeatles.com/today-would-have-been-georges-birthday-2",
+   "primary": true
+  },
+  {
+   "title": "George Harrison | Biography | Research Starters",
+   "site": "EBSCO",
+   "url": "https://www.ebsco.com/research-starters/biography/george-harrison/",
+   "primary": false
+  }
  ]
 };
