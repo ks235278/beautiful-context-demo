@@ -4343,6 +4343,13 @@
       credit: '作者 Carl Frederik von Breda／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emanuel_Swedenborg.PNG',
       summary: 'スウェーデンの科学者・思想家。機械や冶金を研究し、後半生には神学書を著した。'
+    },
+    gSydMead: {
+      title: 'シド・ミード', type: '人物', year: '1933', creator: 'コンセプトアーティスト（1933–2019）',
+      slug: 'syd-mead', order: 629, image: 'img/works/syd-mead.jpg',
+      credit: '作者 lukeford.net／CC BY-SA 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Syd_Mead_LF.JPG',
+      summary: 'アメリカの工業デザイナー、イラストレーター。自らを「ビジュアル・フューチャリスト」と称し、映画の未来世界を数多く設計した。'
     }
   };
 
@@ -25723,6 +25730,34 @@
           '<p><strong>スウェーデンの科学者スヴェーデンボリの霊界論を、日本で読める形にした一人が、禅の研究者・鈴木大拙だった。</strong></p>' +
           '<p>大拙は滞米中にスヴェーデンボリの思想に触れ、帰国後の1910年に『天界と地獄』を訳して出版した。スヴェーデンボリは機械や冶金、解剖学なども研究した人物で、後半生には霊界についての著作を重ねた。</p>' +
           '<p>この訳書は後に『鈴木大拙全集』第23巻にも収録された。科学者が自然の仕組みを記述するように、スヴェーデンボリは天界・精霊界・地獄界を体系立てて描こうとした。その霊的な地図を、大拙が日本語へ移したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blade-runner--syd-mead',
+      createdAt: '2026-12-29T03:40:13.438Z',
+      updatedAt: '2026-12-29T03:40:13.438Z',
+      a: W.br,
+      b: W.gSydMead,
+      context: {
+        routeName: '未来都市設計',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '2019年のロサンゼルス',
+        score: [4, 4, 5, 5],
+        headline: '車の依頼から、\n都市の設計へ。',
+        slug: 'blade-runner--syd-mead',
+        relation: 'リドリー・スコット『ブレードランナー』 ── 2019年のロサンゼルス ── シド・ミード',
+        leftStation: 'ブレードランナー',
+        rightStation: 'シド・ミード',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>『ブレードランナー』の未来都市は、車両デザインを頼まれたシド・ミードが、街そのものまで描き込んだことから広がった。</strong></p>' +
+          '<p>ミードは当初、映画に登場する車のデザイナーとして起用された。リドリー・スコットが目を留めたのは、ミードの画集にあった雨の未来の高速道路の絵であり、背景の都市にも惹かれたスコットは、車以外のセットや小道具、建築や都市の外観まで依頼した。</p>' +
+          '<p>米国議会図書館の映画解説も、作品を作った一人としてミードを「ビジュアル・フューチャリスト」と記す。車だけでなく、それが走る場所や暮らしの気配まで描く姿勢が、2019年のロサンゼルスを、単なる背景ではなく生活の手触りを持つ未来として組み立てた。</p>'
       }
     }
   ];

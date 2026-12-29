@@ -18390,5 +18390,25 @@ window.BC_SOURCES = {
    "url": "https://www.tekniskamuseet.se/lar-dig-mer/svenska-uppfinnare-och-innovatorer/emanuel-swedenborg/",
    "primary": true
   }
+ ],
+ "blade-runner--syd-mead": [
+  {
+   "title": "ブレードランナー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "Biography",
+   "site": "Syd Mead公式サイト",
+   "url": "https://www.sydmead.com/biography",
+   "primary": true
+  },
+  {
+   "title": "film essay for \"Blade Runner\"",
+   "site": "Library of Congress",
+   "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/blade_runner.pdf",
+   "primary": true
+  }
  ]
 };
