@@ -18628,5 +18628,31 @@ window.BC_SOURCES = {
    "url": "https://www.penguinrandomhouse.com/books/321920/finnegans-wake-by-james-joyce/",
    "primary": true
   }
+ ],
+ "maekawa-kihei--hosei-university": [
+  {
+   "title": "前川喜平",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B7%9D%E5%96%9C%E5%B9%B3",
+   "primary": false
+  },
+  {
+   "title": "法政大学次期総長候補者に田中優子現総長を選出 任期は2017年4月1日～2021年3月31日",
+   "site": "法政大学",
+   "url": "https://www.hosei.ac.jp/NEWS/newsrelease/161118/?auth=9abbb458a78210eb174f4bdd385bcf54",
+   "primary": true
+  },
+  {
+   "title": "株主提案に対する当社取締役会意見",
+   "site": "テレビ朝日ホールディングス",
+   "url": "https://www.tv-asahihd.co.jp/pdf/ir_news/pdf/2024/20240527_iken.pdf",
+   "primary": true
+  },
+  {
+   "title": "法政大学",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6",
+   "primary": false
+  }
  ]
 };

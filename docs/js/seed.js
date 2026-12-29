@@ -4404,6 +4404,13 @@
       title: 'マーガレット・サッチャー', type: '人物', year: '1925', creator: '政治家・首相（1925–2013）',
       slug: 'margaret-thatcher', order: 637, image: '',
       summary: 'イギリスの政治家。1979年から1990年まで首相を務めた。'
+    },
+    gHoseiUniversity: {
+      title: '法政大学', type: '場所', year: '1880', creator: '薩埵正邦ら',
+      slug: 'hosei-university', order: 638, image: 'img/works/hosei-university.jpg',
+      credit: '作者 Unagi special／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6%E5%B8%82%E3%83%B6%E8%B0%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9.jpg',
+      summary: '東京法学社を起源とする私立大学。市ケ谷キャンパスを中心に、東京に複数のキャンパスを置く。'
     }
   };
 
@@ -26092,6 +26099,34 @@
           '<p><strong>ジェイムズ・ジョイスは1923年に『フィネガンズ・ウェイク』の執筆を始め、十六年をかけて1939年5月に完成・刊行した。</strong></p>' +
           '<p>長い制作期間は、作品の成り立ちを読む手がかりになる。ジョイスは執筆中、作品の一部を「Work in Progress（執筆中の作品）」という題で発表し、最終題名を長く秘密にしていたという。</p>' +
           '<p>ジョイス・センターは、この小説が夢の形式を用い、多言語の語呂合わせや造語を取り込んだ作品だと紹介する。刊行元ペンギンも、夢の言葉を作るために約六十の言語を用いたと説明している。長い歳月をかけた改稿が、言葉の重なり合う独特の小説を形づくった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-maekawa-kihei--hosei-university',
+      createdAt: '2026-12-29T08:43:12.845Z',
+      updatedAt: '2026-12-29T08:43:12.845Z',
+      a: W.gMaekawaKihei,
+      b: W.gHoseiUniversity,
+      context: {
+        routeName: '総長から株主提案へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '田中優子',
+        score: [3, 3, 4, 3],
+        headline: '市ケ谷から株主総会へ\n総長がつないだ二人',
+        slug: 'maekawa-kihei--hosei-university',
+        relation: '前川喜平 ── 田中優子 ── 法政大学',
+        leftStation: '前川喜平',
+        rightStation: '法政大学',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>法政大学の総長を務めた田中優子は、前川喜平と市民グループの共同代表として、テレビ朝日ホールディングスへの株主提案に加わった。</strong></p>' +
+          '<p>接点はキャンパスの教室ではなく、株主総会へ向かう提案書にある。2024年、二人が共同代表を務める「テレビ輝け！市民ネットワーク」は、前川を社外取締役に推薦するなど四議案を提出した。</p>' +
+          '<p>田中は法政大学の総長を2014年から務め、大学の公式略歴には、法政大学文学部の卒業から教員、社会学部長、総長へ進んだ経歴が記されている。大学の役職を離れた後も、田中の名前は前川と並んで、テレビ局の株主提案という別の場に現れた。法政大学から伸びる一本の道は、総長経験者を経て市民グループの活動へつながっている。</p>'
       }
     }
   ];
