@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/keanu-reeves--imperial-hotel-tokyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fyodor-dostoevsky--leo-tolstoy/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sanshiro--suzuki-miekichi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shooting-an-elephant--blade-runner/</loc><lastmod>2026-12-30</lastmod></url>
@@ -207,7 +208,7 @@
   <url><loc>https://beautifulcontext.com/c/late-spring-1949--ozu-yasujiro/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/las-vegas--howard-hughes/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/masakazu-tamura--renzaburo-shibata/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/shinichi-chiba--keanu-reeves/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/shinichi-chiba--keanu-reeves/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/danny-elfman--paul-thomas-anderson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--shinichiro-nakamura/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tomoyuki-tanaka--godzilla-1954/</loc><lastmod>2026-12-28</lastmod></url>
@@ -797,6 +798,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/keanu-reeves/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/imperial-hotel-tokyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fyodor-dostoevsky/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/leo-tolstoy/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sanshiro/</loc><lastmod>2026-12-30</lastmod></url>
@@ -1092,7 +1095,6 @@
   <url><loc>https://beautifulcontext.com/w/las-vegas/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/masakazu-tamura/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/renzaburo-shibata/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/keanu-reeves/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/danny-elfman/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/paul-thomas-anderson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tomoyuki-tanaka/</loc><lastmod>2026-12-25</lastmod></url>
@@ -1453,7 +1455,7 @@
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-29</lastmod></url>

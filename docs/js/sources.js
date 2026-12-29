@@ -18938,5 +18938,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A7%E3%83%BC%E3%83%89%E3%83%AB%E3%83%BB%E3%83%89%E3%82%B9%E3%83%88%E3%82%A8%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
    "primary": false
   }
+ ],
+ "keanu-reeves--imperial-hotel-tokyo": [
+  {
+   "title": "Historic landmark hotel preserves legacy of quality and broad appeal",
+   "site": "The Worldfolio",
+   "url": "https://www.theworldfolio.com/interviews/historic-landmark-ho/3996/",
+   "primary": true
+  },
+  {
+   "title": "ランドリーが象徴する、サービスの神髄",
+   "site": "NIPPONIA（Web Japan）",
+   "url": "https://web-japan.org/nipponia/nipponia39/ja/feature/07_1.html",
+   "primary": false
+  },
+  {
+   "title": "伝説の東京帝国ホテルのランドリーサービスとは？",
+   "site": "人民網日本語版",
+   "url": "https://j.people.com.cn/n3/2016/0921/c94475-9117708.html",
+   "primary": false
+  },
+  {
+   "title": "会社概要・役員一覧 | 会社情報 | 帝国ホテル",
+   "site": "帝国ホテル",
+   "url": "https://www.imperialhotel.co.jp/company/overview",
+   "primary": true
+  }
  ]
 };

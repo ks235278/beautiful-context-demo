@@ -4477,6 +4477,13 @@
       credit: '作者 В.Г. Чертков／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:LNTolstoy.jpg',
       summary: 'ロシア帝国の小説家。『戦争と平和』『アンナ・カレーニナ』などで知られる。'
+    },
+    gImperialHotelTokyo: {
+      title: '帝国ホテル', type: '場所', year: '1890', creator: '株式会社帝国ホテル',
+      slug: 'imperial-hotel-tokyo', order: 649, image: 'img/works/imperial-hotel-tokyo.jpg',
+      credit: '作者 Kakidai／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG',
+      summary: '東京・日比谷にあるホテル。1890年に開業し、海外の賓客を迎えてきた。'
     }
   };
 
@@ -26557,6 +26564,34 @@
           '<p><strong>1881年、ドストエフスキーの死後、トルストイは友人ストラーホフへの手紙に、会ったことのない彼を「最も近く、最も大切で、必要な人」と記した。</strong></p>' +
           '<p>二人は生前に会わず、直接の関係もなかった。トルストイは、いつか会うつもりでいたのに実現しなかったと振り返り、訃報を食事中に読んで涙したと書いている。</p>' +
           '<p>その手紙は、作家同士の称賛が単純な相互評価ではなかったことも伝える。ドストエフスキーは1876年の手紙で、現実を細部まで知る作家としてトルストイを際立って評価した。一方、トルストイの言葉は、死を境に表へ出た親愛の告白だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-keanu-reeves--imperial-hotel-tokyo',
+      createdAt: '2026-12-29T17:08:52.789Z',
+      updatedAt: '2026-12-29T17:08:52.789Z',
+      a: W.gKeanuReeves,
+      b: W.gImperialHotelTokyo,
+      context: {
+        routeName: '海の向こうから',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『JM』のアドリブ',
+        score: [4, 4, 3, 3],
+        headline: '東京の洗濯が、\n映画の台詞になった。',
+        slug: 'keanu-reeves--imperial-hotel-tokyo',
+        relation: 'キアヌ・リーブス ── 『JM』のアドリブ ── 帝国ホテル',
+        leftStation: 'キアヌ・リーブス',
+        rightStation: '帝国ホテル',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>1995年の映画『JM』で、キアヌ・リーブスは東京の帝国ホテルの洗濯に触れる台詞をアドリブで加えたと、ホテル社長が語っている。</strong></p>' +
+          '<p>その話をしたのは、帝国ホテル社長の定保英弥である。2016年のインタビューで、リーブスが宿泊客としてホテルを訪れ、ランドリーサービスに感心し、シャツを汚す場面でサービスの質に触れる一言を即興で入れたと振り返った。</p>' +
+          '<p>台詞の細部には複数の日本語訳があるが、結びつきの芯は洗濯にある。東京・日比谷のホテルで受けたサービスが、海の向こうから来た俳優の映画の一言として残った。帝国ホテルのランドリーは1911年に始まり、ホテルの来歴と並んで語られている。</p>'
       }
     }
   ];
