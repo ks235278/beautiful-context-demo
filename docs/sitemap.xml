@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/yoko-ono--the-beatles-white-album/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/philip-k-dick--william-gibson/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ishiro-honda--wakabayashi-akiko/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--a-midsummer-nights-dream/</loc><lastmod>2026-12-29</lastmod></url>
@@ -778,6 +779,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yoko-ono/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/the-beatles-white-album/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/philip-k-dick/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/william-gibson/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ishiro-honda/</loc><lastmod>2026-12-29</lastmod></url>
@@ -831,7 +834,6 @@
   <url><loc>https://beautifulcontext.com/w/anno-hideaki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/omura-masujiro/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/yoko-ono/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/zhou-enlai/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/aisin-gioro-pujie/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/abe-kobo/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1417,9 +1419,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-29</lastmod></url>

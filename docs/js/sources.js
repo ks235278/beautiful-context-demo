@@ -18510,5 +18510,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%AE%E3%83%96%E3%82%B9%E3%83%B3",
    "primary": false
   }
+ ],
+ "yoko-ono--the-beatles-white-album": [
+  {
+   "title": "Birthday",
+   "site": "The Beatles（公式サイト）",
+   "url": "https://www.thebeatles.com/birthday",
+   "primary": true
+  },
+  {
+   "title": "Revolution 9",
+   "site": "The Beatles（公式サイト）",
+   "url": "https://www.thebeatles.com/revolution-9",
+   "primary": true
+  },
+  {
+   "title": "オノ・ヨーコ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%B3",
+   "primary": false
+  },
+  {
+   "title": "ザ・ビートルズ (アルバム)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%82%BA_%28%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%29",
+   "primary": false
+  }
  ]
 };

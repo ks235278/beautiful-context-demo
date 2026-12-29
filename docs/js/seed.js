@@ -4378,6 +4378,13 @@
       credit: '作者 Gonzo Bonzo／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:William_Gibson_60th_birthday_portrait.jpg',
       summary: 'アメリカの小説家。『ニューロマンサー』などの作品で知られる。'
+    },
+    gTheBeatlesWhiteAlbum: {
+      title: '『ザ・ビートルズ』', type: '音楽', year: '1968', creator: 'ザ・ビートルズ',
+      slug: 'the-beatles-white-album', order: 634, image: 'img/works/the-beatles-white-album.jpg',
+      credit: '作者 Beat 768／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:TheBeatles68LP.jpg',
+      summary: '1968年に発表されたビートルズの2枚組スタジオ・アルバム。通称「ホワイト・アルバム」。'
     }
   };
 
@@ -25926,6 +25933,34 @@
           '<p><strong>ディックの影響を受けた作家として名が挙がるギブスンは、自身については「彼は影響ではなかった」と答えている。</strong></p>' +
           '<p>2000年、英紙『ガーディアン』のオンラインインタビューで、読者から「作家としての成功をディックにどれほど負っているか」と問われたギブスンは、「自分にとっては影響ではなかった」と返した。二人の関係を語る鍵は、影響関係の断定より、この本人の明確な否定にある。</p>' +
           '<p>一方、ギブスンは1986年のインタビューで、執筆を始めたころディックをあまり読んでおらず、トマス・ピンチョンからディック的なものを得ていたと述べている。日本語版ウィキペディアの「影響を受けた作家」という記述と本人の言葉にはずれがある。話題の作家同士を結ぶのは、単純な継承ではなく、その見方を問い直す証言だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yoko-ono--the-beatles-white-album',
+      createdAt: '2026-12-29T06:13:03.333Z',
+      updatedAt: '2026-12-29T06:13:03.333Z',
+      a: W.gYokoOno,
+      b: W.gTheBeatlesWhiteAlbum,
+      context: {
+        routeName: '録音参加の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「バースデイ」',
+        score: [4, 3, 4, 4],
+        headline: '白い二枚組に、\nヨーコの声が残る。',
+        slug: 'yoko-ono--the-beatles-white-album',
+        relation: 'オノ・ヨーコ ── 「バースデイ」 ── ザ・ビートルズ',
+        leftStation: 'オノ・ヨーコ',
+        rightStation: 'ザ・ビートルズ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>1968年11月22日に発売された『ザ・ビートルズ』で、オノ・ヨーコは「バースデイ」のバックコーラスを歌った。</strong></p>' +
+          '<p>同作は二枚組で、通称「ホワイト・アルバム」。ヨーコの参加はコーラスだけではない。公式サイトの曲解説によれば、「レボリューション9」はジョン・レノンが中心となり、ヨーコの助力を得て作られた。</p>' +
+          '<p>ポップな誕生日の歌と、テープや声を組み合わせた八分を超える音のコラージュ。同じアルバムの中で、ヨーコは異なる二つの音楽の場に加わっている。発売日は11月22日、録音記録では「バースデイ」は同年9月18日に録音された。</p>'
       }
     }
   ];
