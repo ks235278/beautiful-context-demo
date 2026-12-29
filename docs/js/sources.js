@@ -19044,5 +19044,25 @@ window.BC_SOURCES = {
    "url": "https://www.svo.aero/bitrix/upload/sprint.editor/b01/b0166e6fb690595cfba1c8e646b4c732.pdf#page=9",
    "primary": true
   }
+ ],
+ "gundam-the-origin--tanaka-mayumi": [
+  {
+   "title": "WORLD｜機動戦士ガンダム THE ORIGIN Ⅰ 青い瞳のキャスバル",
+   "site": "機動戦士ガンダム THE ORIGIN 公式サイト",
+   "url": "https://www.gundam-the-origin.net/world/01.html",
+   "primary": true
+  },
+  {
+   "title": "機動戦士ガンダム THE ORIGIN I 青い瞳のキャスバル",
+   "site": "松竹・映画作品データベース",
+   "url": "https://www.shochiku.co.jp/cinema/database/04826/",
+   "primary": true
+  },
+  {
+   "title": "機動戦士ガンダム THE ORIGIN シャア・セイラ編",
+   "site": "バンダイチャンネル",
+   "url": "https://www.b-ch.com/titles/4419/",
+   "primary": true
+  }
  ]
 };
