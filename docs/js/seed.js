@@ -4418,6 +4418,13 @@
       credit: '作者 Raph_PH／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg',
       summary: 'アメリカの俳優、映画プロデューサー。『ウルフ・オブ・ウォールストリート』ではジョーダン・ベルフォートを演じた。'
+    },
+    gTanakaMayumi: {
+      title: '田中真弓', type: '人物', year: '1955', creator: '声優・女優（1955–）',
+      slug: 'tanaka-mayumi', order: 640, image: 'img/works/tanaka-mayumi.jpg',
+      credit: '作者 Airman 1st Class Natalie Doan／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mayumi_Tanaka_2023.jpg',
+      summary: '日本の声優、女優。『巨神ゴーグ』の田神悠宇や、『機動戦士ガンダム THE ORIGIN』の少年期キャスバルを演じた。'
     }
   };
 
@@ -26190,6 +26197,34 @@
           '<p><strong>ジョーダン・ベルフォートの回想録を映画化した『ウルフ・オブ・ウォールストリート』で、レオナルド・ディカプリオはベルフォートを演じた。</strong></p>' +
           '<p>本の書き手が物語の中心人物となり、映画では別の人がその役を担う。2013年公開の映画で、ディカプリオが演じたのは、ウォール街で株式ブローカーとして活動したベルフォート本人だ。</p>' +
           '<p>原作はベルフォートの回想録『ウォール街狂乱日記』。映画はスコセッシ監督、ディカプリオ主演で、実在の人物の語りをスクリーン上の演技へ移した。二人の接点は、本人の人生が本になり、その本が映画になったという変換の鎖にある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yasuhiko-yoshikazu--tanaka-mayumi',
+      createdAt: '2026-12-29T10:25:57.110Z',
+      updatedAt: '2026-12-29T10:25:57.110Z',
+      a: W.yasuhiko,
+      b: W.gTanakaMayumi,
+      context: {
+        routeName: '少年役の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '少年役で再共演',
+        score: [4, 4, 5, 5],
+        headline: 'ゴーグの少年役が、\nシャアの幼少期へ。',
+        slug: 'yasuhiko-yoshikazu--tanaka-mayumi',
+        relation: '安彦良和 ── 少年役で再共演 ── 田中真弓',
+        leftStation: '安彦良和',
+        rightStation: '田中真弓',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>安彦良和と田中真弓は1984年の『巨神ゴーグ』で組み、後年、安彦は『機動戦士ガンダム THE ORIGIN』の少年期キャスバル役に田中を指名した。</strong></p>' +
+          '<p>『巨神ゴーグ』で田中が演じたのは主人公・田神悠宇。安彦が田中の少年声を評価して起用したと、東京国際映画祭のトークレポートは伝えている。田中自身も、安彦の作品とともに歩んだ声優人生を振り返っている。</p>' +
+          '<p>『THE ORIGIN』での再起用には、池田秀一と田中の対談を読んだ安彦のひらめきがあった。池田が演じるシャアの幼少期を、以前から知る田中に託す。その配役は、二人が重ねた少年役の仕事が次の世代の物語へつながった例でもある。</p>'
       }
     }
   ];

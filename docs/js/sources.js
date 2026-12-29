@@ -18700,5 +18700,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%8A%E3%83%AB%E3%83%89%E3%83%BB%E3%83%87%E3%82%A3%E3%82%AB%E3%83%97%E3%83%AA%E3%82%AA",
    "primary": false
   }
+ ],
+ "yasuhiko-yoshikazu--tanaka-mayumi": [
+  {
+   "title": "巨神ゴーグ",
+   "site": "サンライズワールド",
+   "url": "https://www.sunrise-world.net/titles/pickup_065.php",
+   "primary": true
+  },
+  {
+   "title": "安彦良和さん「第44回日本アカデミー賞」協会特別賞受賞お祝いメッセージ ４",
+   "site": "サンライズワールド",
+   "url": "https://www.sunrise-world.net/feature/feature.php?id=7744",
+   "primary": true
+  },
+  {
+   "title": "安彦良和監督、「ガンダム」に「ワンピース」ルフィの田中真弓を起用した理由を明かす",
+   "site": "シネマトゥデイ",
+   "url": "https://www.cinematoday.jp/news/N0077416",
+   "primary": false
+  },
+  {
+   "title": "東京国際映画祭「ガンダムとその世界」安彦良和監督トークレポ",
+   "site": "アニメイトタイムズ",
+   "url": "https://www.animatetimes.com/news/details.php?id=1445891463",
+   "primary": false
+  }
  ]
 };
