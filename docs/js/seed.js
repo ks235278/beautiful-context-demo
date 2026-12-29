@@ -4392,6 +4392,13 @@
       credit: '作者 David Shankbone／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Iman_at_the_2009_Tribeca_Film_Festival.jpg',
       summary: 'ソマリア出身のモデル、女優。1970年代に米国でモデルとして活動を始めた。'
+    },
+    gYosifStalin: {
+      title: 'ヨシフ・スターリン', type: '人物', year: '1878', creator: 'ソビエト連邦最高指導者（1878–1953）',
+      slug: 'yosif-stalin', order: 636, image: 'img/works/yosif-stalin.jpg',
+      credit: '作者 Ivan Shagin／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Joseph_Stalin_official_portrait.jpg',
+      summary: 'ソビエト連邦を率いた政治家。1920年代後半から1953年まで事実上の最高指導者として君臨した。'
     }
   };
 
@@ -25996,6 +26003,34 @@
           '<p><strong>イマンはボウイの音楽を聴きに行ったコンサートで本人と出会い、二人は1992年に結婚した。</strong></p>' +
           '<p>イマンはニューヨークに来た1976年以降、ボウイのコンサートにほぼ足を運んでいたという。舞台裏で会う機会もあったが、気後れして訪ねなかった。ロサンゼルスで再び彼の公演を見に行った夜、客席へ向かう途中で、開演前のボウイとすれ違い、握手を交わした。</p>' +
           '<p>数週間後、共通の美容師テディ・アントリンが二人を食事に誘い、そこで親しくなった。最初の縁はステージ上の演出ではなく、客席に向かう短い通路にあった。やがて二人は1992年に結婚し、ボウイはその式のための音楽を書いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-georgy-malenkov--yosif-stalin',
+      createdAt: '2026-12-29T07:27:13.341Z',
+      updatedAt: '2026-12-29T07:27:13.341Z',
+      a: W.gGeorgyMalenkov,
+      b: W.gYosifStalin,
+      context: {
+        routeName: '後継の座',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1953年の政権継承',
+        score: [3, 2, 4, 5],
+        headline: '後継の座を継ぎ、\n党の席は譲った。',
+        slug: 'georgy-malenkov--yosif-stalin',
+        relation: 'ゲオルギー・マレンコフ ── 1953年の政権継承 ── ヨシフ・スターリン',
+        leftStation: 'マレンコフ',
+        rightStation: 'スターリン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>スターリンの死の翌日、ゲオルギー・マレンコフはソ連首相と共産党第一書記に就いた。側近として長く仕えた人物が、死後の権力の一部を引き継いだのである。</strong></p>' +
+          '<p>マレンコフは1930〜40年代に党内で昇進し、スターリンの目の届くところで要職を担った。1953年3月5日にスターリンが死去すると、翌6日に首相と党第一書記に指名された。</p>' +
+          '<p>ただし二つの役職を長く一人で保ったわけではない。マレンコフは数週間のうちに党第一書記の座をニキータ・フルシチョフへ譲り、首相職も1955年に退いた。スターリンから受け継いだのは、単純な一枚岩の後継体制ではなく、党と政府の権力が組み替わる過渡期の役割だった。</p>'
       }
     }
   ];

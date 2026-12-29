@@ -18562,5 +18562,31 @@ window.BC_SOURCES = {
    "url": "https://www.caymancompass.com/1992/05/05/bowie-marries",
    "primary": false
   }
+ ],
+ "georgy-malenkov--yosif-stalin": [
+  {
+   "title": "Georgy Malenkov succeeds Stalin",
+   "site": "HISTORY",
+   "url": "https://www.history.com/this-day-in-history/march-6/georgi-malenkov-succeeds-stalin",
+   "primary": true
+  },
+  {
+   "title": "Malenkov, Stalin’s Successor, Dead at 86 : Deposed Soviet Leader, Top Aide During Purge Era, Lived in Obscurity",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-1988-02-02-mn-39873-story.html",
+   "primary": false
+  },
+  {
+   "title": "Joseph Stalin",
+   "site": "HISTORY",
+   "url": "https://www.history.com/articles/joseph-stalin",
+   "primary": false
+  },
+  {
+   "title": "ゲオルギー・マレンコフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%82%AA%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%AC%E3%83%B3%E3%82%B3%E3%83%95",
+   "primary": false
+  }
  ]
 };
