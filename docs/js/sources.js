@@ -18884,5 +18884,19 @@ window.BC_SOURCES = {
    "url": "https://www.aozora.gr.jp/cards/000148/card789.html",
    "primary": false
   }
+ ],
+ "shooting-an-elephant--blade-runner": [
+  {
+   "title": "Shooting an Elephant",
+   "site": "The Orwell Foundation",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/shooting-an-elephant/",
+   "primary": true
+  },
+  {
+   "title": "Blade Runner (1982)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/ec064a2a-f7a8-536a-afa2-ed076aad151f/blade-runner",
+   "primary": false
+  }
  ]
 };
