@@ -4336,6 +4336,13 @@
       credit: '作者 Crooked House Films／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kate_Moss_-_Decort%C3%A9_advertisement_(cropped2).jpg',
       summary: 'イギリスのファッションモデル。1990年代には、従来のスーパーモデル像と対照的な存在として活躍した。'
+    },
+    gEmanuelSwedenborg: {
+      title: 'エマヌエル・スヴェーデンボリ', type: '人物', year: '1688', creator: '科学者・神学者（1688–1772）',
+      slug: 'emanuel-swedenborg', order: 628, image: 'img/works/emanuel-swedenborg.jpg',
+      credit: '作者 Carl Frederik von Breda／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emanuel_Swedenborg.PNG',
+      summary: 'スウェーデンの科学者・思想家。機械や冶金を研究し、後半生には神学書を著した。'
     }
   };
 
@@ -25688,6 +25695,34 @@
           '<p><strong>ジョニー・デップとケイト・モスは1990年代に交際し、ケイトのスタイルはデップの独特な私服にも影響したと記されている。</strong></p>' +
           '<p>二人の関係は、俳優とモデルという肩書きだけでなく、互いの装いをめぐる話にも広がる。ケイトは1990年代、長身と曲線美を前面に出す当時のスーパーモデル像とは異なる存在として活動した。</p>' +
           '<p>1997年の『ヴァニティ・フェア』は、モスをデップの恋人として紹介し、二人が1994年にニューヨークで出会ったと報じた。後年の日本語記事は、デップの私服のセンスがケイトに影響を受けたとも伝える。恋愛の記録と服装の変化が重なり、二人のつながりは一時の交際以上に、90年代の人物像を映すものとなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-daisetsu-suzuki--emanuel-swedenborg',
+      createdAt: '2026-12-29T03:14:50.421Z',
+      updatedAt: '2026-12-29T03:14:50.421Z',
+      a: W.gDaisetsuSuzuki,
+      b: W.gEmanuelSwedenborg,
+      context: {
+        routeName: '訳書の航路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『天界と地獄』の翻訳',
+        score: [4, 3, 4, 3],
+        headline: '科学者の霊界を\n禅者が日本語に',
+        slug: 'daisetsu-suzuki--emanuel-swedenborg',
+        relation: '鈴木大拙 ── 『天界と地獄』の翻訳 ── エマヌエル・スヴェーデンボリ',
+        leftStation: '鈴木大拙',
+        rightStation: 'スヴェーデンボリ',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>スウェーデンの科学者スヴェーデンボリの霊界論を、日本で読める形にした一人が、禅の研究者・鈴木大拙だった。</strong></p>' +
+          '<p>大拙は滞米中にスヴェーデンボリの思想に触れ、帰国後の1910年に『天界と地獄』を訳して出版した。スヴェーデンボリは機械や冶金、解剖学なども研究した人物で、後半生には霊界についての著作を重ねた。</p>' +
+          '<p>この訳書は後に『鈴木大拙全集』第23巻にも収録された。科学者が自然の仕組みを記述するように、スヴェーデンボリは天界・精霊界・地獄界を体系立てて描こうとした。その霊的な地図を、大拙が日本語へ移したのである。</p>'
       }
     }
   ];

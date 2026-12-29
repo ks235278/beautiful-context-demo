@@ -18370,5 +18370,25 @@ window.BC_SOURCES = {
    "url": "https://www.vogue.co.uk/article/kate-moss-talks-johnny-depp",
    "primary": true
   }
+ ],
+ "daisetsu-suzuki--emanuel-swedenborg": [
+  {
+   "title": "天界と地獄",
+   "site": "CiNii Books（国立情報学研究所）",
+   "url": "https://ci.nii.ac.jp/ncid/BB21867561",
+   "primary": false
+  },
+  {
+   "title": "鈴木大拙",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99",
+   "primary": false
+  },
+  {
+   "title": "Emanuel Swedenborg",
+   "site": "Tekniska museet（スウェーデン国立科学技術博物館）",
+   "url": "https://www.tekniskamuseet.se/lar-dig-mer/svenska-uppfinnare-och-innovatorer/emanuel-swedenborg/",
+   "primary": true
+  }
  ]
 };
