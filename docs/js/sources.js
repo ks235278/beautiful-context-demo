@@ -18818,5 +18818,25 @@ window.BC_SOURCES = {
    "url": "https://www.youtube.com/watch?v=nlXBaP7l5n4",
    "primary": true
   }
+ ],
+ "terada-torahiko--wagahai-wa-neko-de-aru": [
+  {
+   "title": "夏目漱石先生の追憶",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000042/files/2472_9315.html",
+   "primary": true
+  },
+  {
+   "title": "吾輩は猫である",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-neko.html",
+   "primary": true
+  },
+  {
+   "title": "「天災は忘れた頃にやってくる」が物理学者の口癖だった",
+   "site": "中部原子力懇談会",
+   "url": "https://www.chugenkon.org/public_past/great/98.html",
+   "primary": false
+  }
  ]
 };

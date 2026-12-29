@@ -4451,6 +4451,11 @@
       credit: '作者 "Copyright © 1960 – United Artists Corporation ."／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Magnificent_Seven_(1960_poster).jpg',
       summary: '黒澤明『七人の侍』を西部劇に翻案した1960年のアメリカ映画。メキシコの村を守るため、七人のガンマンが集められる。'
+    },
+    gWagahaiWaNekoDeAru: {
+      title: '『吾輩は猫である』', type: '小説', year: '1905', creator: '夏目漱石',
+      slug: 'wagahai-wa-neko-de-aru', order: 645, image: '',
+      summary: '猫の目を通して、苦沙弥先生の家に集う人々をユーモラスに描く夏目漱石の小説。1905年に連載が始まった。'
     }
   };
 
@@ -26363,6 +26368,34 @@
           '<p><strong>チャールズ・ブロンソンは、1960年の『荒野の七人』でベルナルド・オライリーを演じた。</strong></p>' +
           '<p>黒澤明『七人の侍』の物語をメキシコの村とガンマンの世界へ移した本作で、ブロンソンは七人の一人として出演する。侍の集団劇を西部劇へ置き換えた作品の中に、後年の映画スターとして知られる彼の名が加わった。</p>' +
           '<p>日本語版ウィキペディアは、本作などのヒット作への出演がブロンソンの俳優としての地位確立につながったと記す。映画の側から見れば、のちに名を広く知られる俳優たちが並ぶ初期の代表作の一つであり、ブロンソンの側から見れば、スターへの歩みを支えた出演作の一つである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-terada-torahiko--wagahai-wa-neko-de-aru',
+      createdAt: '2026-12-29T12:28:41.792Z',
+      updatedAt: '2026-12-29T12:28:41.792Z',
+      a: W.gTeradaTorahiko,
+      b: W.gWagahaiWaNekoDeAru,
+      context: {
+        routeName: '寒月の科学',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '寒月の講演',
+        score: [4, 4, 4, 4],
+        headline: '物理学者の論文が\n猫の小説の講演に',
+        slug: 'terada-torahiko--wagahai-wa-neko-de-aru',
+        relation: '寺田寅彦 ── 寒月の講演 ── 『吾輩は猫である』',
+        leftStation: '寺田寅彦',
+        rightStation: '吾輩は猫である',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>寺田寅彦が見つけた実在の力学論文は、『吾輩は猫である』の理学士・寒月の講演になった。</strong></p>' +
+          '<p>寺田の回想によれば、学校で古い『フィロソフィカル・マガジン』を読んでいたとき、「首つりの力学」を論じるハウトンの論文を見つけ、漱石に報告した。漱石は興味を示し、寺田は論文を借りて届けたという。</p>' +
+          '<p>その内容は小説の寒月君の講演として現れる。研究室の論文が小説の材料へ移るように、科学の知識は二人のあいだを渡り、猫の目が見つめる人間模様の一場面になった。東北大学附属図書館によれば、小説は1905年1月に連載が始まり、10回にわたり続いた。</p>'
       }
     }
   ];
