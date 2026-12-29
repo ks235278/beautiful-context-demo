@@ -18484,5 +18484,31 @@ window.BC_SOURCES = {
    "url": "https://screenonline.jp/_ct/17658820",
    "primary": true
   }
+ ],
+ "philip-k-dick--william-gibson": [
+  {
+   "title": "William Gibson online: the transcript",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/books/2000/mar/24/sciencefictionfantasyandhorror.williamgibson",
+   "primary": true
+  },
+  {
+   "title": "William Gibson On Philip K. Dick",
+   "site": "Philip K. Dick",
+   "url": "https://philipdick.com/resources/articles/william-gibson-on-philip-k-dick/",
+   "primary": true
+  },
+  {
+   "title": "フィリップ・K・ディック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BBK%E3%83%BB%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "ウィリアム・ギブスン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%AE%E3%83%96%E3%82%B9%E3%83%B3",
+   "primary": false
+  }
  ]
 };

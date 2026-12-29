@@ -4371,6 +4371,13 @@
       credit: '作者 Luigi Filippo D\'Amico / Alfio Contini／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Akiko_Wakabayashi.jpg',
       summary: '東宝映画を中心に活躍した日本の女優。『007は二度死ぬ』のアキ役でも知られる。'
+    },
+    gWilliamGibson: {
+      title: 'ウィリアム・ギブスン', type: '人物', year: '1948', creator: '小説家（1948–）',
+      slug: 'william-gibson', order: 633, image: 'img/works/william-gibson.jpg',
+      credit: '作者 Gonzo Bonzo／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:William_Gibson_60th_birthday_portrait.jpg',
+      summary: 'アメリカの小説家。『ニューロマンサー』などの作品で知られる。'
     }
   };
 
@@ -25891,6 +25898,34 @@
           '<p><strong>若林映子が金星人として登場する場面の衣裳は、本多猪四郎が彼女の私服姿を見て採用したものだ。</strong></p>' +
           '<p>若林は1964年公開の本多監督作『三大怪獣 地球最大の決戦』で、金星人を名乗るサルノ王女を演じた。異星人の装いは、撮影用に一から作られたものではなく、若林の日常の服が出発点だった。</p>' +
           '<p>二人の接点は、怪獣映画の監督と出演者というだけではない。演じる人の持ち物を見て、その役の見え方に取り入れる。本多の現場には、そんな具体的なやりとりが残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-philip-k-dick--william-gibson',
+      createdAt: '2026-12-29T05:49:04.537Z',
+      updatedAt: '2026-12-29T05:49:04.537Z',
+      a: W.gPhilipKDick,
+      b: W.gWilliamGibson,
+      context: {
+        routeName: '影響のすれ違い',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '影響をめぐる発言',
+        score: [4, 3, 4, 4],
+        headline: '影響を問われた\nギブスンの返答',
+        slug: 'philip-k-dick--william-gibson',
+        relation: 'フィリップ・K・ディック ── 影響をめぐる発言 ── ウィリアム・ギブスン',
+        leftStation: 'ディック',
+        rightStation: 'ギブスン',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>ディックの影響を受けた作家として名が挙がるギブスンは、自身については「彼は影響ではなかった」と答えている。</strong></p>' +
+          '<p>2000年、英紙『ガーディアン』のオンラインインタビューで、読者から「作家としての成功をディックにどれほど負っているか」と問われたギブスンは、「自分にとっては影響ではなかった」と返した。二人の関係を語る鍵は、影響関係の断定より、この本人の明確な否定にある。</p>' +
+          '<p>一方、ギブスンは1986年のインタビューで、執筆を始めたころディックをあまり読んでおらず、トマス・ピンチョンからディック的なものを得ていたと述べている。日本語版ウィキペディアの「影響を受けた作家」という記述と本人の言葉にはずれがある。話題の作家同士を結ぶのは、単純な継承ではなく、その見方を問い直す証言だ。</p>'
       }
     }
   ];
