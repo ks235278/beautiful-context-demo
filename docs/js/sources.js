@@ -18674,5 +18674,31 @@ window.BC_SOURCES = {
    "url": "https://yamato-museum.com/yamato-data/",
    "primary": true
   }
+ ],
+ "jordan-belfort--leonardo-dicaprio": [
+  {
+   "title": "ジョーダン・ベルフォート",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%80%E3%83%B3%E3%83%BB%E3%83%99%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "The Wolf of Wall Street",
+   "site": "Paramount",
+   "url": "https://www.paramount.com/movies/the-wolf-of-wall-street",
+   "primary": true
+  },
+  {
+   "title": "The Wolf of Wall Street",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/69901-",
+   "primary": true
+  },
+  {
+   "title": "レオナルド・ディカプリオ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%8A%E3%83%AB%E3%83%89%E3%83%BB%E3%83%87%E3%82%A3%E3%82%AB%E3%83%97%E3%83%AA%E3%82%AA",
+   "primary": false
+  }
  ]
 };

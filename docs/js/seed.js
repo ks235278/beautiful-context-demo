@@ -4411,6 +4411,13 @@
       credit: '作者 Unagi special／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6%E5%B8%82%E3%83%B6%E8%B0%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9.jpg',
       summary: '東京法学社を起源とする私立大学。市ケ谷キャンパスを中心に、東京に複数のキャンパスを置く。'
+    },
+    gLeonardoDicaprio: {
+      title: 'レオナルド・ディカプリオ', type: '人物', year: '1974', creator: '俳優・映画プロデューサー（1974–）',
+      slug: 'leonardo-dicaprio', order: 639, image: 'img/works/leonardo-dicaprio.jpg',
+      credit: '作者 Raph_PH／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg',
+      summary: 'アメリカの俳優、映画プロデューサー。『ウルフ・オブ・ウォールストリート』ではジョーダン・ベルフォートを演じた。'
     }
   };
 
@@ -26155,6 +26162,34 @@
           '<p><strong>広島県呉市で建造された戦艦「大和」の記憶を、呉市海事歴史科学館は模型と資料で伝えている。</strong></p>' +
           '<p>呉市には明治22（1889）年に呉鎮守府、明治36（1903）年に呉海軍工廠が置かれた。大和ミュージアムの公式説明によれば、呉は戦前、戦艦「大和」を建造した軍港・海軍工廠のまちとして栄えた。</p>' +
           '<p>館内には全長26.3メートルの10分の1模型があり、呉の歴史や大和の建造から沈没までを図面、乗組員の手紙などで紹介する。街の産業史と艦の歩みが、同じ展示室の中で重なっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jordan-belfort--leonardo-dicaprio',
+      createdAt: '2026-12-29T09:58:49.348Z',
+      updatedAt: '2026-12-29T09:58:49.348Z',
+      a: W.gJordanBelfort,
+      b: W.gLeonardoDicaprio,
+      context: {
+        routeName: '回想録の映画化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ウルフ・オブ・ウォールストリート』',
+        score: [2, 3, 5, 4],
+        headline: '回想録の本人が、\n映画では主演のモデル',
+        slug: 'jordan-belfort--leonardo-dicaprio',
+        relation: 'ジョーダン・ベルフォート ── 『ウルフ・オブ・ウォールストリート』 ── レオナルド・ディカプリオ',
+        leftStation: 'ジョーダン・ベルフォート',
+        rightStation: 'レオナルド・ディカプリオ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>ジョーダン・ベルフォートの回想録を映画化した『ウルフ・オブ・ウォールストリート』で、レオナルド・ディカプリオはベルフォートを演じた。</strong></p>' +
+          '<p>本の書き手が物語の中心人物となり、映画では別の人がその役を担う。2013年公開の映画で、ディカプリオが演じたのは、ウォール街で株式ブローカーとして活動したベルフォート本人だ。</p>' +
+          '<p>原作はベルフォートの回想録『ウォール街狂乱日記』。映画はスコセッシ監督、ディカプリオ主演で、実在の人物の語りをスクリーン上の演技へ移した。二人の接点は、本人の人生が本になり、その本が映画になったという変換の鎖にある。</p>'
       }
     }
   ];
