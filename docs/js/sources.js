@@ -19024,5 +19024,25 @@ window.BC_SOURCES = {
    "url": "https://www.gq.com/story/baz-luhrmann-catherine-martin-great-gatsby-interview",
    "primary": false
   }
+ ],
+ "edward-snowden--sheremetyevo-international-airport": [
+  {
+   "title": "Edward Snowden granted asylum in Russia",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/world/2013/aug/01/edward-snowden-asylum-russia-nsa",
+   "primary": false
+  },
+  {
+   "title": "Snowden Granted Temporary Asylum, Leaves Moscow Airport",
+   "site": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/russia-snowden-immigration-papers/25063361.html",
+   "primary": false
+  },
+  {
+   "title": "OJSC International Airport Sheremetyevo: Separate financial statements for 2012",
+   "site": "Sheremetyevo International Airport",
+   "url": "https://www.svo.aero/bitrix/upload/sprint.editor/b01/b0166e6fb690595cfba1c8e646b4c732.pdf#page=9",
+   "primary": true
+  }
  ]
 };

@@ -4498,6 +4498,13 @@
       credit: '作者 中日新聞社／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Chunichi1966-01-17-1.jpg',
       summary: 'ソニーの創業者の一人。早稲田大学在学中に発明した「走るネオン」は、パリ万国博覧会で優秀発明賞を受けた。'
+    },
+    gSheremetyevoInternationalAirport: {
+      title: 'シェレメーチエヴォ国際空港', type: '場所', year: '1959', creator: 'Sheremetyevo International Airport',
+      slug: 'sheremetyevo-international-airport', order: 652, image: 'img/works/sheremetyevo-international-airport.jpg',
+      credit: '作者 Крылов Иван／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0._%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82_%D0%A8%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%82%D1%8C%D0%B5%D0%B2%D0%BE.jpg',
+      summary: 'ロシア・モスクワ州ヒムキにある国際空港。1959年に開港し、モスクワ地域の空の玄関口の一つとなっている。'
     }
   };
 
@@ -26690,6 +26697,34 @@
           '<p><strong>レオナルド・ディカプリオは『華麗なるギャツビー』でジェイ・ギャツビーを演じ、撮影前から約18か月、監督らと役の表現を探った。</strong></p>' +
           '<p>制作会社レッド・ワゴン・エンターテインメントの作品紹介は、バズ・ラーマン監督、2013年公開の映画として本作を掲げ、ディカプリオをギャツビー役と明記する。これは出演者一覧に名前が載るだけの関係ではない。</p>' +
           '<p>2013年のGQインタビューでラーマンは、ディカプリオ、トビー・マグワイアと撮影のおよそ18か月前から協働し、小説の内面描写を映画に移す方法を考えたと語った。ギャツビーの笑顔の場面では、ディカプリオと原作の初期稿などを読み込み、何度も撮影したという。役の造形を、準備と反復で詰めた過程が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edward-snowden--sheremetyevo-international-airport',
+      createdAt: '2026-12-29T18:50:00.820Z',
+      updatedAt: '2026-12-29T18:50:00.820Z',
+      a: W.gEdwardSnowden,
+      b: W.gSheremetyevoInternationalAirport,
+      context: {
+        routeName: '乗り継ぎの一月',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2013年の空港滞在',
+        score: [4, 3, 4, 3],
+        headline: 'ひと月の乗継地が\n滞在先に変わった',
+        slug: 'edward-snowden--sheremetyevo-international-airport',
+        relation: 'エドワード・スノーデン ── 2013年の空港滞在 ── シェレメーチエヴォ国際空港',
+        leftStation: 'スノーデン',
+        rightStation: 'シェレメーチエヴォ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>2013年6月、香港から到着したスノーデンは、シェレメーチエヴォ国際空港の乗継区域に足止めされ、8月1日にロシアの一時亡命許可を得て空港を離れた。</strong></p>' +
+          '<p>空港の乗継区域は、旅の途中で通り抜けるための場所である。スノーデンの場合、米国当局が旅券を無効にしたことで、そこがひと月以上の滞在場所になった。</p>' +
+          '<p>ロシア人弁護士アナトリー・クチェレナは、許可を得たスノーデンが空港を出て、安全な場所へ向かったと発表した。モスクワ近郊の空港は、彼にとって到着地でも出発地でもなく、国境を越える許可を待つ時間そのものを抱えた場所だった。</p>'
       }
     }
   ];
