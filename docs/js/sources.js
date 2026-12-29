@@ -19064,5 +19064,25 @@ window.BC_SOURCES = {
    "url": "https://www.b-ch.com/titles/4419/",
    "primary": true
   }
+ ],
+ "wagahai-wa-neko-de-aru--kusamakura": [
+  {
+   "title": "漱石の主要作品",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-top.html",
+   "primary": true
+  },
+  {
+   "title": "草枕",
+   "site": "東北大学附属図書館",
+   "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-kusamakura.html",
+   "primary": true
+  },
+  {
+   "title": "図書カード：吾輩は猫である／草枕",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000148/card789.html",
+   "primary": false
+  }
  ]
 };
