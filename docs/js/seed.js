@@ -4456,6 +4456,13 @@
       title: '『吾輩は猫である』', type: '小説', year: '1905', creator: '夏目漱石',
       slug: 'wagahai-wa-neko-de-aru', order: 645, image: '',
       summary: '猫の目を通して、苦沙弥先生の家に集う人々をユーモラスに描く夏目漱石の小説。1905年に連載が始まった。'
+    },
+    gLouvreMuseum: {
+      title: 'ルーヴル美術館', type: '場所', year: '1793', creator: 'ルーヴル美術館',
+      slug: 'louvre-museum', order: 646, image: 'img/works/louvre-museum.jpg',
+      credit: '作者 Maksim Sokolov (maxergon.com)／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Louvre_museum_01.jpg',
+      summary: 'パリの旧王宮を利用した美術館。1793年に開館し、古代から近代まで幅広い地域と時代の作品を収蔵する。'
     }
   };
 
@@ -26396,6 +26403,34 @@
           '<p><strong>寺田寅彦が見つけた実在の力学論文は、『吾輩は猫である』の理学士・寒月の講演になった。</strong></p>' +
           '<p>寺田の回想によれば、学校で古い『フィロソフィカル・マガジン』を読んでいたとき、「首つりの力学」を論じるハウトンの論文を見つけ、漱石に報告した。漱石は興味を示し、寺田は論文を借りて届けたという。</p>' +
           '<p>その内容は小説の寒月君の講演として現れる。研究室の論文が小説の材料へ移るように、科学の知識は二人のあいだを渡り、猫の目が見つめる人間模様の一場面になった。東北大学附属図書館によれば、小説は1905年1月に連載が始まり、10回にわたり続いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-francois-millet--louvre-museum',
+      createdAt: '2026-12-29T13:20:34.371Z',
+      updatedAt: '2026-12-29T13:20:34.371Z',
+      a: W.gJeanFrancoisMillet,
+      b: W.gLouvreMuseum,
+      context: {
+        routeName: '絵を学ぶ場所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ルーヴルへの通い',
+        score: [3, 4, 4, 4],
+        headline: '農村を描く画家は、\n王宮の絵画を見た。',
+        slug: 'jean-francois-millet--louvre-museum',
+        relation: 'ジャン＝フランソワ・ミレー ── ルーヴルへの通い ── ルーヴル美術館',
+        leftStation: 'ミレー',
+        rightStation: 'ルーヴル',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>農村の人々を描いたミレーは、パリで暮らした時期にルーヴルへ足しげく通っていた。</strong></p>' +
+          '<p>アルルのヴァン・ゴッホ財団による略歴は、ミレーがルーヴルとサント＝ジュヌヴィエーヴ図書館に定期的に通った一方、パリ暮らしを好まなかったと記す。1849年、彼はバルビゾンへ移り、人間と自然の結びつきを描くことに軸足を置いた。</p>' +
+          '<p>ルーヴルの大回廊は、王宮を美術館へ変える過程で公開された場所の一つで、1793年に中央芸術博物館として開館した。いまも館のコレクションにはミレーの作品があり、《箕をふるう男》は展示室番号まで案内されている。通って見た場所と、作品が収まる場所が、ここで重なる。</p>'
       }
     }
   ];

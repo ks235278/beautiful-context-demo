@@ -18838,5 +18838,37 @@ window.BC_SOURCES = {
    "url": "https://www.chugenkon.org/public_past/great/98.html",
    "primary": false
   }
+ ],
+ "jean-francois-millet--louvre-museum": [
+  {
+   "title": "Jean-François Millet",
+   "site": "Fondation Vincent van Gogh Arles",
+   "url": "https://www.fondation-vincentvangogh-arles.org/en/biographie/jean-francois-millet/",
+   "primary": false
+  },
+  {
+   "title": "La peinture italienne en perspective - Grande Galerie",
+   "site": "Musée du Louvre",
+   "url": "https://musee.louvre.fr/decouvrir/le-palais/la-peinture-italienne-en-perspective",
+   "primary": true
+  },
+  {
+   "title": "Un vanneur",
+   "site": "Louvre site des collections",
+   "url": "https://collections.louvre.fr/ark:/53355/cl010059358",
+   "primary": true
+  },
+  {
+   "title": "Drawings by Jean-François Millet",
+   "site": "Musée d'Orsay",
+   "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/drawings-jean-francois-millet",
+   "primary": true
+  },
+  {
+   "title": "The palace - From the former palace of the French monarchs to the largest museum in the world",
+   "site": "Musée du Louvre",
+   "url": "https://musee.louvre.fr/en/explore/the-palace",
+   "primary": true
+  }
  ]
 };
