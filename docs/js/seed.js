@@ -4444,6 +4444,13 @@
       title: '昌徳宮', type: '場所', year: '1405', creator: '李氏朝鮮',
       slug: 'changdeokgung', order: 643, image: '',
       summary: 'ソウルにある朝鮮王朝の宮殿。景福宮の離宮として築かれ、地形と庭園を生かした建築群で知られる。'
+    },
+    gMagnificentSeven1960: {
+      title: '『荒野の七人』', type: '映画', year: '1960', creator: 'ジョン・スタージェス',
+      slug: 'magnificent-seven-1960', order: 644, image: 'img/works/magnificent-seven-1960.jpg',
+      credit: '作者 "Copyright © 1960 – United Artists Corporation ."／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Magnificent_Seven_(1960_poster).jpg',
+      summary: '黒澤明『七人の侍』を西部劇に翻案した1960年のアメリカ映画。メキシコの村を守るため、七人のガンマンが集められる。'
     }
   };
 
@@ -26328,6 +26335,34 @@
           '<p><strong>1907年10月、皇太子だった大正天皇はソウルの昌徳宮を訪れた。</strong></p>' +
           '<p>この訪問は、即位前の嘉仁親王が東京を発ち、仁川を経て漢城（現在のソウル）へ入った旅の一部である。10月17日から19日まで滞在し、昌徳宮や景福宮などを巡ったと記録されている。</p>' +
           '<p>当時の昌徳宮は、同年に皇帝となった純宗が宮殿として用いはじめた場所だった。訪問先の一つという短い記録の背後には、王宮の役割が移り変わる時期と、日本の皇太子の海を越えた訪問が重なっている。昌徳宮の建造物群は、のちに1997年、ユネスコ世界遺産に登録された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-charles-bronson--magnificent-seven-1960',
+      createdAt: '2026-12-29T12:03:46.777Z',
+      updatedAt: '2026-12-29T12:03:46.777Z',
+      a: W.gCharlesBronson,
+      b: W.gMagnificentSeven1960,
+      context: {
+        routeName: 'スターへの道',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『荒野の七人』への出演',
+        score: [3, 4, 4, 3],
+        headline: '荒野に集った七人、\nブロンソンの名も残る。',
+        slug: 'charles-bronson--magnificent-seven-1960',
+        relation: 'チャールズ・ブロンソン ── 『荒野の七人』への出演 ── 『荒野の七人』',
+        leftStation: 'ブロンソン',
+        rightStation: '荒野の七人',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>チャールズ・ブロンソンは、1960年の『荒野の七人』でベルナルド・オライリーを演じた。</strong></p>' +
+          '<p>黒澤明『七人の侍』の物語をメキシコの村とガンマンの世界へ移した本作で、ブロンソンは七人の一人として出演する。侍の集団劇を西部劇へ置き換えた作品の中に、後年の映画スターとして知られる彼の名が加わった。</p>' +
+          '<p>日本語版ウィキペディアは、本作などのヒット作への出演がブロンソンの俳優としての地位確立につながったと記す。映画の側から見れば、のちに名を広く知られる俳優たちが並ぶ初期の代表作の一つであり、ブロンソンの側から見れば、スターへの歩みを支えた出演作の一つである。</p>'
       }
     }
   ];

@@ -18798,5 +18798,25 @@ window.BC_SOURCES = {
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003176015",
    "primary": false
   }
+ ],
+ "charles-bronson--magnificent-seven-1960": [
+  {
+   "title": "荒野の七人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E9%87%8E%E3%81%AE%E4%B8%83%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "チャールズ・ブロンソン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%83%96%E3%83%AD%E3%83%B3%E3%82%BD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "THE MAGNIFICENT SEVEN (1960) | Official Trailer | MGM",
+   "site": "MGM（YouTube）",
+   "url": "https://www.youtube.com/watch?v=nlXBaP7l5n4",
+   "primary": true
+  }
  ]
 };
