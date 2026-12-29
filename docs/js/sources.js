@@ -18430,5 +18430,25 @@ window.BC_SOURCES = {
    "url": "https://hcra.sakura.ne.jp/hvsiebold/wp-content/uploads/2023/04/jinbun2022.pdf",
    "primary": false
   }
+ ],
+ "john-cage--finnegans-wake": [
+  {
+   "title": "The Wonderful Widow of Eighteen Springs",
+   "site": "John Cage Complete Works",
+   "url": "https://www.data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=202",
+   "primary": true
+  },
+  {
+   "title": "James Joyce and Avant-Garde Music",
+   "site": "Contemporary Music Centre",
+   "url": "https://www.cmc.ie/features/james-joyce-and-avant-garde-music",
+   "primary": false
+  },
+  {
+   "title": "フィネガンズ・ウェイク",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%8D%E3%82%AC%E3%83%B3%E3%82%BA%E3%83%BB%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AF",
+   "primary": false
+  }
  ]
 };

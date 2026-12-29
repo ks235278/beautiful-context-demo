@@ -4357,6 +4357,13 @@
       credit: '作者 公爵松方正義伝記発行所／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Count_Matsukata_and_Heinrich_von_Siebold_in_1902.jpg',
       summary: 'オーストリア＝ハンガリー帝国の外交官として日本に滞在し、考古学や民族学の調査、古物収集に取り組んだ人物。大森貝塚をめぐってモースと競い合った。'
+    },
+    gFinnegansWake: {
+      title: '『フィネガンズ・ウェイク』', type: '小説', year: '1939', creator: 'ジェイムズ・ジョイス',
+      slug: 'finnegans-wake', order: 631, image: 'img/works/finnegans-wake.jpg',
+      credit: '作者 Faber and Faber／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Joyce_wake.jpg',
+      summary: 'アイルランドの作家ジェイムズ・ジョイスの小説。多言語を織り込んだ独特の言語表現で知られ、1939年に刊行された。'
     }
   };
 
@@ -25793,6 +25800,34 @@
           '<p><strong>1877年の大森貝塚には、モースだけでなく、外交官ハインリヒ・フォン・シーボルトも調査に入っていた。</strong></p>' +
           '<p>東京大学文書館に残る同年の記録には、モースの発掘地点の近くで、外国人一人と日本人二人が発掘を始めたという報告がある。大学側はその人物名を記していないが、後年の研究はシーボルトを含む競争の一端として、この一件を読み直している。</p>' +
           '<p>地元の考古学史研究によれば、シーボルトらも大森貝塚を調査し、土器や石器をウィーン民族学博物館へ送った。駅から線路沿いに歩けば碑が立つこの場所は、モースの発見譚だけでなく、初期の発掘をめぐる研究者たちの競い合いが交差した現場でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-cage--finnegans-wake',
+      createdAt: '2026-12-29T04:31:08.515Z',
+      updatedAt: '2026-12-29T04:31:08.515Z',
+      a: W.gJohnCage,
+      b: W.gFinnegansWake,
+      context: {
+        routeName: '本から音へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ケージによる二つの音楽化',
+        score: [4, 3, 5, 5],
+        headline: '小説の言葉が\n音の風景になる',
+        slug: 'john-cage--finnegans-wake',
+        relation: 'ジョン・ケージ ── ケージによる二つの音楽化 ── 『フィネガンズ・ウェイク』',
+        leftStation: 'ジョン・ケージ',
+        rightStation: 'フィネガンズ・ウェイク',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>ケージは『フィネガンズ・ウェイク』の言葉を歌曲にし、さらに小説の音と場所を編み込むラジオ作品へと広げた。</strong></p>' +
+          '<p>1942年に作曲した「The Wonderful Widow of Eighteen Springs」は、声と閉じたピアノのための二重奏曲である。ケージ作品目録によれば、歌詞にはジョイスの小説から取ったテキストが使われ、ピアノは鍵盤を弾かず胴を指や拳で叩く。</p>' +
+          '<p>この小さな歌曲から数十年後、1979年の『ロアラトリオ』では小説が音響の設計図になる。ケージの朗読に、作品中の場所で録音した環境音やケルト音楽を重ね、文字の響きと世界の音を一つの時間に配置した。読むための小説が、声と雑音を含む広い音の場へ移されている。</p>'
       }
     }
   ];
