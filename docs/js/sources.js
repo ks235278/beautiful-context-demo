@@ -19010,5 +19010,19 @@ window.BC_SOURCES = {
    "url": "https://www.waseda.jp/inst/weekly/column/2014/10/27/11576/",
    "primary": true
   }
+ ],
+ "the-great-gatsby-2013--leonardo-dicaprio": [
+  {
+   "title": "THE GREAT GATSBY",
+   "site": "Red Wagon Entertainment",
+   "url": "https://www.redwagonentertainment.com/filmtv/gatsby",
+   "primary": true
+  },
+  {
+   "title": "The GQ+A: Baz Luhrmann and Catherine Martin on the 5 Greatest Moments in The Great Gatsby",
+   "site": "GQ",
+   "url": "https://www.gq.com/story/baz-luhrmann-catherine-martin-great-gatsby-interview",
+   "primary": false
+  }
  ]
 };
