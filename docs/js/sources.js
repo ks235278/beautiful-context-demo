@@ -18278,5 +18278,31 @@ window.BC_SOURCES = {
    "url": "https://kaisando.kaneiji.jp/about",
    "primary": true
   }
+ ],
+ "battleship-potemkin--brian-de-palma": [
+  {
+   "title": "戦艦ポチョムキン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E8%89%A6%E3%83%9D%E3%83%81%E3%83%A7%E3%83%A0%E3%82%AD%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "ブライアン・デ・パルマ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%87%E3%83%BB%E3%83%91%E3%83%AB%E3%83%9E",
+   "primary": false
+  },
+  {
+   "title": "Tribute to Odessa",
+   "site": "ZKM | Center for Art and Media Karlsruhe",
+   "url": "https://zkm.de/sites/default/files/file/en/220319_zkm_press_release_tribute_to_odessa_en.pdf",
+   "primary": true
+  },
+  {
+   "title": "13 Hollywood Revelations From 'De Palma' Documentary: The Director Helped Cast 'Star Wars'",
+   "site": "TheWrap",
+   "url": "https://www.thewrap.com/brian-de-palma-director-documentary-revelations-star-wars-fatal-attraction/",
+   "primary": false
+  }
  ]
 };
