@@ -18654,5 +18654,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6",
    "primary": false
   }
+ ],
+ "kure-maritime-museum--kure": [
+  {
+   "title": "趣旨・基本方針・方向性",
+   "site": "大和ミュージアム（呉市海事歴史科学館）",
+   "url": "https://yamato-museum.com/%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E8%B6%A3%E6%97%A8%E3%83%BB%E5%9F%BA%E6%9C%AC%E6%96%B9%E9%87%9D%E3%83%BB%E6%96%B9%E5%90%91%E6%80%A7/",
+   "primary": true
+  },
+  {
+   "title": "フロアマップ",
+   "site": "大和ミュージアム（呉市海事歴史科学館）",
+   "url": "https://yamato-museum.com/%E9%A4%A8%E5%86%85%E6%A1%88%E5%86%85/%E3%83%95%E3%83%AD%E3%82%A2%E3%83%9E%E3%83%83%E3%83%97/",
+   "primary": true
+  },
+  {
+   "title": "数字で見る戦艦「大和」",
+   "site": "大和ミュージアム（呉市海事歴史科学館）",
+   "url": "https://yamato-museum.com/yamato-data/",
+   "primary": true
+  }
  ]
 };
