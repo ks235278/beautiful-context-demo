@@ -4806,6 +4806,13 @@
       credit: '田中義一の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Giichi_Tanaka_formal.jpg',
       summary: '萩出身の陸軍軍人、政治家。1927年に首相となり、外相を兼ねた。'
+    },
+    gYamakawaKenjiro: {
+      title: '山川健次郎', type: '人物', year: '1854', creator: '物理学者（1854–1931）',
+      slug: 'yamakawa-kenjiro', order: 696, image: 'img/works/yamakawa-kenjiro.jpg',
+      credit: '山川健次郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kenjiro_Yamakawa_2.jpg',
+      summary: '会津出身の物理学者。東京大学初の日本人理学部教授となり、日本の物理学教育の草創期を支えた。'
     }
   };
 
@@ -28538,6 +28545,34 @@
           '<p><strong>1904年、日露戦争下の新民で日本軍に捕らえられた張作霖の助命に、田中義一が関わった。</strong></p>' +
           '<p>早稲田大学の研究論文が引く記述によれば、満洲軍総司令部作戦課長だった田中は、児玉源太郎を説き伏せ、張の一命を取り留めた。張は、日本軍のために尽くすと誓ったとされる。</p>' +
           '<p>この一度の判断は、後年の関係を考える起点にもなる。国立国会図書館の人物紹介によれば、田中は1927年に首相となり、1929年には張作霖暗殺事件の責任を取る形で内閣が総辞職した。助命の伝令と、首相として向き合った張の死。その間には、満洲をめぐる日本の政策が広がっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-taisho-emperor--yamakawa-kenjiro',
+      createdAt: '2026-12-30T21:50:43.473Z',
+      updatedAt: '2026-12-30T21:50:43.473Z',
+      a: W.gTaishoEmperor,
+      b: W.gYamakawaKenjiro,
+      context: {
+        routeName: '遠眼鏡の目撃',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1912年の帝国議会開会式',
+        score: [4, 3, 4, 3],
+        headline: '物理学者が見た、\n天皇の遠眼鏡',
+        slug: 'taisho-emperor--yamakawa-kenjiro',
+        relation: '大正天皇 ── 1912年の帝国議会開会式 ── 山川健次郎',
+        leftStation: '大正天皇',
+        rightStation: '山川健次郎',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>大正天皇が1912年に初めて帝国議会の開会式に臨んだ際、巻いた勅書を遠眼鏡のように覗いた光景を、物理学者の山川健次郎が目撃したと山川三千子は記している。</strong></p>' +
+          '<p>三千子は元女官で、山川健次郎は姑の弟にあたる。彼女の著書『女官』に記されたのは、二人が宮中で同じ出来事を見たという直接の接点である。</p>' +
+          '<p>ただし、遠眼鏡事件の細部には異なる回想や解釈があり、決定的な史料はないとされる。健次郎は物理学者として日本の物理学教育の草創期を担った人物だが、この一場面では科学者もまた、歴史の目撃者として登場する。</p>'
       }
     }
   ];

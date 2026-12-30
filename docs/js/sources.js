@@ -20238,5 +20238,31 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/e/datas/126/",
    "primary": true
   }
+ ],
+ "taisho-emperor--yamakawa-kenjiro": [
+  {
+   "title": "大正天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "山川健次郎｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/470",
+   "primary": true
+  },
+  {
+   "title": "『女官　明治宮中出仕の記』",
+   "site": "講談社",
+   "url": "https://www.kodansha.co.jp/book/products/0000211856",
+   "primary": true
+  },
+  {
+   "title": "健康だった頃の大正天皇が残した「お言葉」",
+   "site": "PRESIDENT Online",
+   "url": "https://president.jp/articles/-/28371?page=1",
+   "primary": false
+  }
  ]
 };
