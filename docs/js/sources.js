@@ -20028,5 +20028,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%BC%E3%83%AA%E3%82%A2%E3%82%B9",
    "primary": false
   }
+ ],
+ "isaac-asimov--sputnik-shock": [
+  {
+   "title": "Conversations with Isaac Asimov",
+   "site": "IsaacAsimov.it（インタビュー掲載）",
+   "url": "https://www.isaacasimov.it/The_Plowboy_interview.pdf",
+   "primary": true
+  },
+  {
+   "title": "アイザック・アシモフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B6%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "スプートニク・ショック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%97%E3%83%BC%E3%83%88%E3%83%8B%E3%82%AF%E3%83%BB%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "Isaac Asimov Papers: Finding Aid",
+   "site": "Boston University Libraries",
+   "url": "https://www.bu.edu/library/wp-assets/finding-aids/Asimov-Isaac-809.pdf",
+   "primary": true
+  }
  ]
 };

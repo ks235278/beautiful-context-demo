@@ -4757,6 +4757,13 @@
       credit: '『イーリアス』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:VA024RN-0025.jpg',
       summary: '古代ギリシアの叙事詩。トロイア戦争を背景に、アキレウスの怒りからヘクトールの葬儀までを描く。'
+    },
+    gSputnikShock: {
+      title: 'スプートニク・ショック', type: '出来事', year: '1957', creator: 'ソビエト連邦',
+      slug: 'sputnik-shock', order: 689, image: 'img/works/sputnik-shock.jpg',
+      credit: '作者 NSSDC, NASA [1]／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg',
+      summary: '1957年のソ連によるスプートニク1号打ち上げを受け、米国など西側諸国に広がった危機意識と反応。'
     }
   };
 
@@ -28237,6 +28244,34 @@
           '<p><strong>チョーサーは『イーリアス』をそのまま翻案したのではなく、トロイア戦争の物語を伝えた中世の作品群を経て、『トロイルスとクリセイデ』を書いた。</strong></p>' +
           '<p>『イーリアス』は紀元前8世紀末ごろの形にまとめられたと考えられる叙事詩で、戦争の一局面と英雄たちを描く。チョーサーの詩は同じトロイアを舞台にしながら、トロイルスとクリセイデの恋を中心に据える。</p>' +
           '<p>その物語は、12世紀フランス語の『ロマン・ド・トロワ』で初めて語られ、ラテン語作品やボッカッチョのイタリア語詩『イル・フィロストラート』を経てチョーサーに届いた。つまり両作を結ぶのは直接の翻案関係ではなく、古代の戦争叙事詩を起点に、語り手ごとに焦点を移して受け継がれたトロイアの物語である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-asimov--sputnik-shock',
+      createdAt: '2026-12-30T17:14:11.742Z',
+      updatedAt: '2026-12-30T17:14:11.742Z',
+      a: W.asimov,
+      b: W.gSputnikShock,
+      context: {
+        routeName: '科学の追い風',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'スプートニク1号の打ち上げ',
+        score: [4, 4, 4, 4],
+        headline: '衛星の一歩が\n書き手を変えた',
+        slug: 'isaac-asimov--sputnik-shock',
+        relation: 'アイザック・アシモフ ── スプートニク1号の打ち上げ ── スプートニク・ショック',
+        leftStation: 'アシモフ',
+        rightStation: 'スプートニク・ショック',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>スプートニク1号の打ち上げは、アシモフに科学の本をもっと書こうと思わせ、彼の執筆の重心をSFから科学解説へ移すきっかけになった。</strong></p>' +
+          '<p>1957年、ソ連が人工衛星スプートニク1号を打ち上げると、米国では科学教育への不安が強まった。ボストン大学医学部で教えながら科学書も書いていたアシモフは、後年のインタビューで、この出来事を受けて自分も科学の本を増やすべきだと感じたと振り返っている。</p>' +
+          '<p>衛星が空に開いたのは軌道だけではない。科学を学びたいという社会の需要が広がり、科学を一般の読者に伝える書き手にも仕事の場が生まれた。アシモフにとってスプートニク・ショックは、科学解説を担う決意を促した節目だった。</p>'
       }
     }
   ];
