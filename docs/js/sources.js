@@ -19956,5 +19956,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A7%80%E5%BE%81",
    "primary": false
   }
+ ],
+ "edgar-allan-poe--sergei-rachmaninoff": [
+  {
+   "title": "The Bells (1913)",
+   "site": "Boosey & Hawkes",
+   "url": "https://www.boosey.com/cr/sample_detail/The-Bells-1913/231?jwsource=cl",
+   "primary": true
+  },
+  {
+   "title": "The Bells, Sergei Rachmaninoff",
+   "site": "American Symphony Orchestra",
+   "url": "https://americansymphony.org/concert-notes/the-bells-sergei-rachmaninoff/",
+   "primary": false
+  },
+  {
+   "title": "エドガー・アラン・ポー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%AC%E3%83%BC%E3%83%BB%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%9D%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "セルゲイ・ラフマニノフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%82%B2%E3%82%A4%E3%83%BB%E3%83%A9%E3%83%95%E3%83%9E%E3%83%8B%E3%83%8Eフ",
+   "primary": false
+  }
  ]
 };

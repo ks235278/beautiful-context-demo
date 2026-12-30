@@ -4736,6 +4736,13 @@
       credit: '作者 内閣府男女共同参画局／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%86%85%E9%96%A3%E5%BA%9C%E7%94%B7%E5%A5%B3%E5%85%B1%E5%90%8C%E5%8F%82%E7%94%BB%E5%B1%80%E6%94%BF%E5%BA%9C%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%86%E3%83%AC%E3%83%93%E6%96%B0%E6%98%A5%E5%BA%A7%E8%AB%87%E4%BC%9A(cropped).png',
       summary: '群馬県出身のタレント。テレビ番組の司会やバラエティー出演などで活動する。'
+    },
+    gSergeiRachmaninoff: {
+      title: 'セルゲイ・ラフマニノフ', type: '人物', year: '1873', creator: '作曲家・ピアニスト（1873–1943）',
+      slug: 'sergei-rachmaninoff', order: 686, image: 'img/works/sergei-rachmaninoff.jpg',
+      credit: '作者 Kubey-Rembrandt Studios (Philadephia, Pennsylvania)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_cph.3a40575.jpg',
+      summary: 'ロシアの作曲家、ピアニスト。交響曲やピアノ協奏曲などを残した。'
     }
   };
 
@@ -28132,6 +28139,34 @@
           '<p><strong>太田光は中山秀征の番組『DAISUKI!』に出演し、後年には二人でテレビの未来を語り合った。</strong></p>' +
           '<p>中山によれば、太田は『DAISUKI!』を好み、爆笑問題が番組に出演した際、浴衣姿の三人が海を見ながら花火をする背中に心を動かされたと話した。中山はその感想から、太田に「普通の視点」があると感じたという。</p>' +
           '<p>2025年、二人はBSフジの対談番組で再び向き合った。音楽、トーク、コントのあるテレビをもう一度作りたいという思いを語り合い、「俺たちのテレビをやりましょう」とうなずき合った。かつて番組を見て涙した太田と、その番組を担った中山が、今度はテレビの記憶とこれからを並んで話した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edgar-allan-poe--sergei-rachmaninoff',
+      createdAt: '2026-12-30T15:59:25.985Z',
+      updatedAt: '2026-12-30T15:59:25.985Z',
+      a: W.gEdgarAllanPoe,
+      b: W.gSergeiRachmaninoff,
+      context: {
+        routeName: '詩から鐘へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'バリモント訳「鐘」',
+        score: [4, 3, 4, 5],
+        headline: 'ポーの詩が\n鐘の交響曲に',
+        slug: 'edgar-allan-poe--sergei-rachmaninoff',
+        relation: 'エドガー・アラン・ポー ── バリモント訳「鐘」 ── セルゲイ・ラフマニノフ',
+        leftStation: 'ポー',
+        rightStation: 'ラフマニノフ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>ポーの詩「鐘」は、コンスタンチン・バリモントのロシア語訳を経て、ラフマニノフの合唱交響曲『鐘』になった。</strong></p>' +
+          '<p>ラフマニノフが手にしたのは、詩の翻訳と、これに曲をつけてはどうかという匿名の手紙だった。1913年に完成した作品は、独唱者、合唱、オーケストラのための四楽章からなる。</p>' +
+          '<p>詩の四つの連は、そりの鈴、婚礼の鐘、警報の鐘、葬送の鐘へと移る。音も景色も明るさから重さへ傾いていく構成が、ポーの言葉をラフマニノフの響きへ渡す。二人を結ぶのは、鐘の音を人生の移ろいに重ねた詩の世界である。</p>'
       }
     }
   ];
