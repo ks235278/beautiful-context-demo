@@ -19514,5 +19514,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9E%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%A0",
    "primary": false
   }
+ ],
+ "lin-manuel-miranda--university-of-pennsylvania": [
+  {
+   "title": "Commencement 2016",
+   "site": "ペンシルベニア大学学長室アーカイブ",
+   "url": "https://gutmann-archived.president.upenn.edu/meet-president/commencement-2016",
+   "primary": true
+  },
+  {
+   "title": "Alphabetical Listing of Honorary Degree Recipients",
+   "site": "ペンシルベニア大学 University Secretary",
+   "url": "https://secretary.upenn.edu/sites/default/files/2023-04/Alphabetical-Penn-HDR-Listing-2023.pdf#page=44",
+   "primary": true
+  },
+  {
+   "title": "リン＝マニュエル・ミランダ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%B3%EF%BC%9D%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9F%E3%83%A9%E3%83%B3%E3%83%80",
+   "primary": false
+  },
+  {
+   "title": "ペンシルベニア大学",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%AB%E3%83%99%E3%83%8B%E3%82%A2%E5%A4%A7%E5%AD%A6",
+   "primary": false
+  }
  ]
 };

@@ -4610,6 +4610,13 @@
       credit: '作者 Anefo／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:William_Somerset_Maugham_1965.jpg',
       summary: 'イギリスの小説家、劇作家。『月と六ペンス』『人間の絆』などで知られる。'
+    },
+    gUniversityOfPennsylvania: {
+      title: 'ペンシルベニア大学', type: '場所', year: '1740', creator: 'ペンシルベニア大学',
+      slug: 'university-of-pennsylvania', order: 668, image: 'img/works/university-of-pennsylvania.jpg',
+      credit: '作者 Bryan Y.W. Shin／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Penn_campus_2.jpg',
+      summary: 'フィラデルフィアにある私立大学。1740年に設立され、略称はPenn。'
     }
   };
 
@@ -27446,6 +27453,34 @@
           '<p><strong>モームは『世界の十大小説』でバルザックの『ゴリオ爺さん』を選び、彼を天才と評した。</strong></p>' +
           '<p>きのうよく読まれた二人の記事をたどると、接点は単なる称賛にとどまらない。モームは十作を選んで作家と小説を論じる本のなかで、バルザックの代表作の一つ『ゴリオ爺さん』を取り上げている。</p>' +
           '<p>この本が示すのは、モームがバルザックを高く評価したことに加え、作品を読む入口として作家の生涯や人物像にも目を向けたことだ。十作の一角に置かれたバルザックは、モーム自身の小説観を語る相手でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-lin-manuel-miranda--university-of-pennsylvania',
+      createdAt: '2026-12-30T06:12:53.468Z',
+      updatedAt: '2026-12-30T06:12:53.468Z',
+      a: W.gLinManuelMiranda,
+      b: W.gUniversityOfPennsylvania,
+      context: {
+        routeName: '卒業式の一日',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2016年5月16日の卒業式',
+        score: [3, 3, 3, 2],
+        headline: '大学が招いたのは、\n舞台の語り手だった。',
+        slug: 'lin-manuel-miranda--university-of-pennsylvania',
+        relation: 'リン＝マニュエル・ミランダ ── 2016年5月16日の卒業式 ── ペンシルベニア大学',
+        leftStation: 'ミランダ',
+        rightStation: 'ペンシルベニア大学',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>2016年5月16日、リン＝マニュエル・ミランダはペンシルベニア大学の第260回卒業式で祝辞を述べ、名誉芸術学位を受けた。</strong></p>' +
+          '<p>舞台『ハミルトン』で、移民としてアメリカの金融制度づくりに関わったアレクサンダー・ハミルトンを演じ、脚本と作詞・作曲も担ったミランダ。その作品が語る移民の歴史を携え、彼はフィラデルフィアの卒業式に立った。</p>' +
+          '<p>大学の記録では、この日の式はフランクリン・フィールドで行われた。式典の祝辞と名誉学位授与が、劇作家と大学を結ぶ。舞台上の歴史の語り手が、ひとつの大学の節目に招かれた日である。</p>'
       }
     }
   ];
