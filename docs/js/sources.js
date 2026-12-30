@@ -19560,5 +19560,25 @@ window.BC_SOURCES = {
    "url": "https://book.asahi.com/article/14969926",
    "primary": false
   }
+ ],
+ "jimmy-carter--hiroshima-peace-memorial-museum": [
+  {
+   "title": "ジミー・カーター",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%9F%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%BC%E3%82%BF%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "広島平和記念資料館",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+   "primary": false
+  },
+  {
+   "title": "被爆資料",
+   "site": "広島平和記念資料館平和データベース",
+   "url": "https://hpmm-db.jp/artifact/",
+   "primary": true
+  }
  ]
 };

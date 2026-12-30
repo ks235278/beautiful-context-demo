@@ -4624,6 +4624,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ikematsu_Sosuke_from_%22Ravens%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54577780201).jpg',
       summary: '福岡県生まれの俳優。映画やドラマを中心に幅広く出演する。'
+    },
+    gHiroshimaPeaceMemorialMuseum: {
+      title: '広島平和記念資料館', type: '場所', year: '1955', creator: '広島市',
+      slug: 'hiroshima-peace-memorial-museum', order: 670, image: 'img/works/hiroshima-peace-memorial-museum.jpg',
+      credit: '作者 Taisyo／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_2008_01.JPG',
+      summary: '広島市中区にある、原爆被害の資料を収集・展示する博物館。丹下健三の設計で1955年に開館した。'
     }
   };
 
@@ -27516,6 +27523,34 @@
           '<p><strong>宮藤官九郎が企画・監督・脚本を担ったドラマ『季節のない街』で、池松壮亮は街を見つめる主人公・半助を演じた。</strong></p>' +
           '<p>原作は山本周五郎の短編集。宮藤は、黒澤明の映画『どですかでん』には登場しない「半助と猫」の半助を、物語の案内役として池松に託した。池松は、半助の目を通して街の住人をどう見るかが作品の色を決めると語っている。</p>' +
           '<p>この街の音楽を担うのは大友良英だ。宮藤は「民族学的かつ狂騒的」な曲を求めたとインタビューで話している。人々の暮らしを遠巻きに眺めていた半助が街へ近づいていく、その視線と、足どりを揺らすような音が、群像劇の世界をともに立ち上げる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jimmy-carter--hiroshima-peace-memorial-museum',
+      createdAt: '2026-12-30T07:03:05.341Z',
+      updatedAt: '2026-12-30T07:03:05.341Z',
+      a: W.gJimmyCarter,
+      b: W.gHiroshimaPeaceMemorialMuseum,
+      context: {
+        routeName: '海を越えた記帳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1984年5月25日の来館と平和メッセージ',
+        score: [3, 4, 4, 4],
+        headline: '広島で記した\n平和への言葉',
+        slug: 'jimmy-carter--hiroshima-peace-memorial-museum',
+        relation: 'ジミー・カーター ── 1984年5月25日の来館と平和メッセージ ── 広島平和記念資料館',
+        leftStation: 'カーター',
+        rightStation: '広島の資料館',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>1984年5月25日、元米大統領ジミー・カーターは広島平和記念資料館を訪れ、平和へのメッセージを記帳した。</strong></p>' +
+          '<p>広島市中区のこの館は、丹下健三の設計で1955年に開館した。被爆資料を集め、原爆の惨状を伝える場には、開館以来、各国の元首や平和活動家らが訪れてきた。</p>' +
+          '<p>カーターの訪問は大統領退任後のものだった。資料館に残された言葉は、海の向こうから来た元大統領が、広島の記憶に応答した記録でもある。訪館日とメッセージが並んで残ることで、二者の接点は単なる名簿上の一行を越える。</p>'
       }
     }
   ];
