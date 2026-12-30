@@ -4659,6 +4659,13 @@
       credit: '作者 Emilio J. Rodríguez Posada／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg',
       summary: 'スペイン・マドリードにある国立美術館。1819年に王立絵画美術館として開館した。'
+    },
+    gHirotsuKazuo: {
+      title: '広津和郎', type: '人物', year: '1891', creator: '小説家（1891–1968）',
+      slug: 'hirotsu-kazuo', order: 675, image: 'img/works/hirotsu-kazuo.jpg',
+      credit: '広津和郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kazuo_Hirotsu_01.jpg',
+      summary: '明治から昭和にかけて活動した小説家・評論家。馬込文士村で宇野千代らと交流した。'
     }
   };
 
@@ -27719,6 +27726,34 @@
           '<p><strong>ホイテ・ヴァン・ホイテマとスピルバーグ『宇宙戦争』は、撮影監督ヤヌス・カミンスキーを介してつながる。</strong></p>' +
           '<p>2005年の『宇宙戦争』で撮影監督を務めたのは、スティーヴン・スピルバーグ作品を長く支えたカミンスキーである。映画の公式紹介は、彼を同作の撮影監督として記載している。</p>' +
           '<p>一方、ヴァン・ホイテマは2014年の『インターステラー』で撮影を担当し、クリストファー・ノーランとの仕事で知られる。二人が同じ作品を撮った記録は確認できないが、スピルバーグ作品を撮り続けたカミンスキーと、ノーラン作品を撮ったヴァン・ホイテマは、監督の世界を画面に定着させる撮影監督という仕事で接続する。異なる監督の宇宙を、カメラの側からたどる路線である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-blossom-2026--hirotsu-kazuo',
+      createdAt: '2026-12-30T10:00:21.279Z',
+      updatedAt: '2026-12-30T10:00:21.279Z',
+      a: W.gBlossom2026,
+      b: W.gHirotsuKazuo,
+      context: {
+        routeName: '馬込文士の縁',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '馬込文士村',
+        score: [4, 4, 4, 4],
+        headline: 'ドラマの一役に、\n馬込の実在文士。',
+        slug: 'blossom-2026--hirotsu-kazuo',
+        relation: '『ブラッサム』 ── 馬込文士村 ── 広津和郎',
+        leftStation: 'ブラッサム',
+        rightStation: '広津和郎',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>『ブラッサム』の広瀬和郎は、馬込文士村で宇野千代らと交流した広津和郎をモデルにした人物とされる。</strong></p>' +
+          '<p>ドラマでは広瀬和郎を小説家として描く。公式発表で個別のモデルは明言されていないが、役名の響きや設定から広津和郎がモデルの一人とみられる、と紹介されている。ここは確定情報と推定を分けて読むところだ。</p>' +
+          '<p>史実の広津は1891年生まれの小説家・評論家で、1926年ごろから馬込に住んだとされる。大田区の公式ガイドによれば、馬込文士村の中心人物だった宇野千代と交流し、仲間たちと麻雀やダンスを楽しんだ。ドラマの役名の背後には、同じ土地で文士たちが交わった時代の記憶がある。</p>'
       }
     }
   ];

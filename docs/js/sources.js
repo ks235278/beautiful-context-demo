@@ -19686,5 +19686,31 @@ window.BC_SOURCES = {
    "url": "https://theasc.com/news/new-asc-member-hoyte-van-hoytema/",
    "primary": false
   }
+ ],
+ "blossom-2026--hirotsu-kazuo": [
+  {
+   "title": "ブラッサム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "「ブラッサム」馬込村に集まる文士は誰？川岸康成・広瀬和郎・萩宮朔太郎のモデル",
+   "site": "NHK朝ドラマニア",
+   "url": "https://asa-dora.com/33739/",
+   "primary": false
+  },
+  {
+   "title": "大田区の文化がアツい！～OMAISEN PROJECT～",
+   "site": "大田区",
+   "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/culture/art/omaisenproject.html",
+   "primary": true
+  },
+  {
+   "title": "廣津和郎",
+   "site": "まごめぐり 馬込文士村公式ガイドアプリ",
+   "url": "https://magome.machi-aruki.city.ota.tokyo.jp/spot/k-21/",
+   "primary": true
+  }
  ]
 };
