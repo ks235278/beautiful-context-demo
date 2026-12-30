@@ -20332,5 +20332,31 @@ window.BC_SOURCES = {
    "url": "https://rsafilms.com/us/directors/ridley-scott/apple-1984-319",
    "primary": true
   }
+ ],
+ "mick-jagger--brian-jones": [
+  {
+   "title": "Rolling Stones – 1960s",
+   "site": "Bill Wyman公式サイト",
+   "url": "https://billwyman.com/rolling-stones/rolling-stones-1960s/",
+   "primary": true
+  },
+  {
+   "title": "“I Hope They Don’t Think We’re a Rock ‘n’ Roll Outfit”: The Rolling Stones Debut, 12 July 1962",
+   "site": "Oxford University Press（OUPblog）",
+   "url": "https://blog.oup.com/2012/07/rock-n-roll-rolling-stones-debut-12-july-1962/",
+   "primary": false
+  },
+  {
+   "title": "Brian Jones",
+   "site": "National Portrait Gallery",
+   "url": "https://www.npg.org.uk/collections/search/person/mp05463/brian-jones",
+   "primary": true
+  },
+  {
+   "title": "ブライアン・ジョーンズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%B3%E3%82%BA",
+   "primary": false
+  }
  ]
 };

@@ -4820,6 +4820,13 @@
       credit: '作者 Ken Fielding／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JA8025_Convair_CV.880_Japan_A-l_LHR_02SEP63_(6794810645).jpg',
       summary: 'コンベアが開発した中型ジェット旅客機。1959年に初飛行し、エルヴィス・プレスリーの専用機にもなった。'
+    },
+    gBrianJones: {
+      title: 'ブライアン・ジョーンズ', type: '人物', year: '1942', creator: 'ミュージシャン（1942–1969）',
+      slug: 'brian-jones', order: 698, image: 'img/works/brian-jones.jpg',
+      credit: '作者 Steve Denenberg／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Brian_Jones,_Statesboro,_Georgia,_May_4,_1965_(377872218).jpg',
+      summary: 'ローリング・ストーンズの創設メンバーで、ギターやハーモニカなどを演奏したイギリスのミュージシャン。'
     }
   };
 
@@ -28692,6 +28699,34 @@
           '<p><strong>ジョージ・オーウェルの小説『1984年』を題材にした広告を、リドリー・スコットが監督した。スコットはその前年、映画『ブレードランナー』を監督している。</strong></p>' +
           '<p>1984年、アップルのマッキントッシュ発売を告げる広告は、巨大なスクリーンに映る「ビッグ・ブラザー」の像を描いた。BFIによれば、この広告を監督したのは『ブレードランナー』のリドリー・スコットである。</p>' +
           '<p>二作の間を結ぶのは、オーウェルの小説が広告の物語と映像の核になった仕事だ。『ブレードランナー』の監督が、オーウェルの監視社会をめぐるイメージを別の媒体で映像化した。その接点は、未来を描く映画から、現実の新製品を売り出す広告へと伸びている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mick-jagger--brian-jones',
+      createdAt: '2026-12-30T23:58:18.045Z',
+      updatedAt: '2026-12-30T23:58:18.045Z',
+      a: W.gMickJagger,
+      b: W.gBrianJones,
+      context: {
+        routeName: '出会いと結成',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'イーリング・クラブ',
+        score: [3, 4, 5, 5],
+        headline: '一夜の演奏が、\nストーンズの始点に。',
+        slug: 'mick-jagger--brian-jones',
+        relation: 'ミック・ジャガー ── イーリング・クラブ ── ブライアン・ジョーンズ',
+        leftStation: 'ミック・ジャガー',
+        rightStation: 'ブライアン・ジョーンズ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>1962年4月、イーリングのクラブでブライアン・ジョーンズのスライドギターを聴いたミック・ジャガーは、演奏後に彼と言葉を交わした。</strong></p>' +
+          '<p>ジョーンズはエルモ・ルイスの名で、エルモア・ジェームスの曲をスライドギターで演奏していた。ジャガーとキース・リチャーズはその音に感銘を受け、二人とジョーンズの交流が始まる。</p>' +
+          '<p>その後、三人は仲間を集めてリズム＆ブルースのバンドを組んだ。ジョーンズが「Rollin’ Stones」という名を提案し、バンドは1962年7月にマーキー・クラブで初公演を行う。出会いの場は、やがてローリング・ストーンズとなる編成の出発点だった。</p>'
       }
     }
   ];
