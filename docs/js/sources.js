@@ -20192,5 +20192,31 @@ window.BC_SOURCES = {
    "url": "https://www.motogp.com/en/riders/kenny-roberts/9cb1d90f-bcca-4e81-90ed-59d97b857bb3",
    "primary": true
   }
+ ],
+ "hagiwara-kenichi--maeda-gin": [
+  {
+   "title": "若き日の萩原健一、研ぎ澄まされた感性の演技！――春日太一の木曜邦画劇場",
+   "site": "文春オンライン（週刊文春）",
+   "url": "https://bunshun.jp/articles/-/11464",
+   "primary": true
+  },
+  {
+   "title": "約束 作品データベース",
+   "site": "松竹",
+   "url": "https://www.shochiku.co.jp/cinema/database/03925/",
+   "primary": true
+  },
+  {
+   "title": "前田吟",
+   "site": "T-artist",
+   "url": "https://www.t-artist.net/maeda-gin.html",
+   "primary": true
+  },
+  {
+   "title": "プロフィール",
+   "site": "萩原 健一 KENICHI HAGIWARA OFFICIAL WEB SITE",
+   "url": "https://www.kenichihagiwara.com/profile.html",
+   "primary": true
+  }
  ]
 };

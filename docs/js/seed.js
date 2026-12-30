@@ -4792,6 +4792,13 @@
       credit: '作者 Stephan Gross／CC BY 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kenny_Roberts.JPG',
       summary: 'アメリカのモーターサイクル・レーシングライダー。1978年に500cc世界選手権を制し、以後2年連続でタイトルを獲得した。'
+    },
+    gMaedaGin: {
+      title: '前田吟', type: '人物', year: '1944', creator: '俳優（1944–）',
+      slug: 'maeda-gin', order: 694, image: 'img/works/maeda-gin.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Maeda_Gin_from_%22Tora-san,_Wish_You_Were_Here%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013480578).jpg',
+      summary: '山口県出身の俳優。映画やテレビドラマで幅広く活動し、『男はつらいよ』シリーズの諏訪博役などで知られる。'
     }
   };
 
@@ -28468,6 +28475,34 @@
           '<p><strong>F1昇格前のデイモン・ヒルの部屋には、ケニー・ロバーツが乗ったヤマハYZR500の模型が飾られていた。</strong></p>' +
           '<p>その接点を記したのは、ヒルの自宅訪問インタビューについての記録だ。棚にあったのはタミヤ製の12分の1スケール模型。二輪レースにも出場したヒルは、オートバイ世界グランプリのファンだったとされる。</p>' +
           '<p>ロバーツは1951年12月31日生まれ。1978年、ヤマハYZR500でアメリカ人初の500cc世界王者となり、1980年まで三連覇した。ヒルの部屋に置かれた模型は、のちにF1世界王者となる人物の棚に、二輪の世界王者のマシンが小さく収まっていたことを伝える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hagiwara-kenichi--maeda-gin',
+      createdAt: '2026-12-30T20:35:51.578Z',
+      updatedAt: '2026-12-30T20:35:51.578Z',
+      a: W.gHagiwaraKenichi,
+      b: W.gMaedaGin,
+      context: {
+        routeName: '感性の共演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '映画『約束』',
+        score: [3, 4, 4, 4],
+        headline: '歌うショーケン、\n吟の耳に残る。',
+        slug: 'hagiwara-kenichi--maeda-gin',
+        relation: '萩原健一 ── 映画『約束』 ── 前田吟',
+        leftStation: '萩原健一',
+        rightStation: '前田吟',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>歌手から俳優へ移った萩原健一との共演は、前田吟にとって「物凄く勉強になった」と振り返る経験だった。</strong></p>' +
+          '<p>二人が顔を合わせたのは、斎藤耕一監督の映画『約束』（1972年）。萩原は俳優として本格的に歩みはじめた時期で、前田はその演技を、計算で役を組み立てず、研ぎ澄まされた感性で演じるものとして記憶している。</p>' +
+          '<p>台本の言葉が現場で揺れ、次の動きが読み切れない。その自由さが画面に生々しさを生み、前田の耳と目に残ったのだろう。歌声を持つ俳優が、共演者の演技の呼吸まで変えていく。『約束』は、音楽家としての萩原の来歴が、俳優の現場にも響いた接点である。</p>'
       }
     }
   ];
