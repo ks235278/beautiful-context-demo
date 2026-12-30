@@ -19930,5 +19930,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E6%85%B6%E5%96%9C",
    "primary": false
   }
+ ],
+ "ota-hikari--nakayama-hideyuki": [
+  {
+   "title": "好き嫌いが分かれた『DAISUKI!』。中山秀征がテレビタレントとして歩んだ40年",
+   "site": "WANI BOOKS Newsクランチ！",
+   "url": "https://wanibooks-newscrunch.com/article/63944?page=2",
+   "primary": false
+  },
+  {
+   "title": "『太田光のテレビの向こうで』",
+   "site": "BSフジ",
+   "url": "https://www.bsfuji.tv/ootaterebi/pub/006.html",
+   "primary": true
+  },
+  {
+   "title": "太田光",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%85%89",
+   "primary": false
+  },
+  {
+   "title": "中山秀征",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A7%80%E5%BE%81",
+   "primary": false
+  }
  ]
 };

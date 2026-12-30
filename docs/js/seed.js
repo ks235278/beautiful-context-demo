@@ -4729,6 +4729,13 @@
       credit: '徳川慶喜の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshinobu_as_Shogun.jpg',
       summary: '江戸幕府第15代将軍。一橋家を継いだのち、将軍継嗣問題で井伊直弼と対立した。'
+    },
+    gNakayamaHideyuki: {
+      title: '中山秀征', type: '人物', year: '1967', creator: 'タレント（1967–）',
+      slug: 'nakayama-hideyuki', order: 685, image: 'img/works/nakayama-hideyuki.jpg',
+      credit: '作者 内閣府男女共同参画局／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E5%86%85%E9%96%A3%E5%BA%9C%E7%94%B7%E5%A5%B3%E5%85%B1%E5%90%8C%E5%8F%82%E7%94%BB%E5%B1%80%E6%94%BF%E5%BA%9C%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%86%E3%83%AC%E3%83%93%E6%96%B0%E6%98%A5%E5%BA%A7%E8%AB%87%E4%BC%9A(cropped).png',
+      summary: '群馬県出身のタレント。テレビ番組の司会やバラエティー出演などで活動する。'
     }
   };
 
@@ -28097,6 +28104,34 @@
           '<p><strong>第13代将軍・徳川家定の後継をめぐり、井伊直弼は徳川慶福を推し、慶喜を推す一橋派と対立した。</strong></p>' +
           '<p>慶喜は水戸藩主・徳川斉昭の子で、1847年に一橋家を相続した。彦根城博物館の解説によれば、斉昭や島津斉彬ら一橋派は慶喜を次期将軍にしようと政治運動を展開し、直弼が大老に就任した後も後継者決定をめぐって対立が続いた。</p>' +
           '<p>国立国会図書館は、慶喜の継嗣争いで直弼と対立し、安政の大獄で謹慎処分を受けたと記す。二人の関係は、幕末の政局を動かした将軍継嗣問題の当事者同士という、記録に残る直接のつながりである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ota-hikari--nakayama-hideyuki',
+      createdAt: '2026-12-30T15:34:12.460Z',
+      updatedAt: '2026-12-30T15:34:12.460Z',
+      a: W.gOtaHikari,
+      b: W.gNakayamaHideyuki,
+      context: {
+        routeName: 'DAISUKI!の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『DAISUKI!』出演と対談',
+        score: [3, 4, 5, 4],
+        headline: '花火に泣いた太田、\n中山とテレビを語る。',
+        slug: 'ota-hikari--nakayama-hideyuki',
+        relation: '太田光 ── 『DAISUKI!』出演と対談 ── 中山秀征',
+        leftStation: '太田光',
+        rightStation: '中山秀征',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>太田光は中山秀征の番組『DAISUKI!』に出演し、後年には二人でテレビの未来を語り合った。</strong></p>' +
+          '<p>中山によれば、太田は『DAISUKI!』を好み、爆笑問題が番組に出演した際、浴衣姿の三人が海を見ながら花火をする背中に心を動かされたと話した。中山はその感想から、太田に「普通の視点」があると感じたという。</p>' +
+          '<p>2025年、二人はBSフジの対談番組で再び向き合った。音楽、トーク、コントのあるテレビをもう一度作りたいという思いを語り合い、「俺たちのテレビをやりましょう」とうなずき合った。かつて番組を見て涙した太田と、その番組を担った中山が、今度はテレビの記憶とこれからを並んで話した。</p>'
       }
     }
   ];
