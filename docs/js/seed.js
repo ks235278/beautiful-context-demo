@@ -4568,6 +4568,13 @@
       credit: '作者 三代歌川豊国（一陽斎豊国）／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E4%B8%80%E6%9D%A1%E5%85%BC%E8%89%AF%E5%83%8F%EF%BC%88%E3%80%8E%E6%96%B0%E7%B7%A8%E6%AD%8C%E4%BF%B3%E7%99%BE%E4%BA%BA%E6%92%B0%E3%80%8F%EF%BC%89.jpg',
       summary: '室町時代の公卿・古典学者。一条家の当主として摂政・関白を務め、古典の注釈など多くの著作を残した。'
+    },
+    gHoshiShinichi: {
+      title: '星新一', type: '人物', year: '1926', creator: '小説家、SF作家（1926–1997）',
+      slug: 'hoshi-shinichi', order: 662, image: 'img/works/hoshi-shinichi.jpg',
+      credit: '作者 早川書房／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:SF-Magazine-1963-December-1.jpg',
+      summary: '日本の小説家、SF作家。ショートショートを中心に多くの作品を残した。'
     }
   };
 
@@ -27124,6 +27131,34 @@
           '<p><strong>後醍醐天皇の皇子・護良親王の読みをめぐる論争に、一条兼良の著作と伝わる『諱訓抄』が関わっている。</strong></p>' +
           '<p>護良親王の名は「もりなが」か「もりよし」か、読み方に議論がある。「なが」説の根拠の一つは、『諱訓抄』の写本に「護良」を「モリナカ」と読む注記があることだ。</p>' +
           '<p>ただし、その読みを載せる現存写本で最古とされるのは1681年のものだ。一条兼良が生きた室町時代まで注記を遡らせられるかは疑問が残り、著者名が伝わることだけで読みの決着がつくわけではない。皇子の名の読みをめぐる手がかりは、後世の書写を経て今に届いている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-bond--hoshi-shinichi',
+      createdAt: '2026-12-30T01:35:21.470Z',
+      updatedAt: '2026-12-30T01:35:21.470Z',
+      a: W.gJamesBond,
+      b: W.gHoshiShinichi,
+      context: {
+        routeName: '007亜流小説',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '007亜流小説',
+        score: [4, 2, 4, 3],
+        headline: '007の影を追い、\n星新一は嘆いた。',
+        slug: 'james-bond--hoshi-shinichi',
+        relation: 'ジェームズ・ボンド ── 007亜流小説 ── 星新一',
+        leftStation: 'ジェームズ・ボンド',
+        rightStation: '星新一',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>007シリーズのヒットが生んだ亜流小説を、星新一は「悲しくなるほど安易な物まね」と評した。フレミングが1953年に生み出したボンドは、数々の小説や映画などに広がり、日本でも模倣作が注目される土台となった。</strong></p>' +
+          '<p>ジェームズ・ボンドを主人公とする物語は、冷戦期のスパイ小説ブームを押し広げた。日本にも007に似た小説が多数現れ、星はその作りの粗さを『きまぐれ博物誌』で批判している。短い形式の作品を得意とし、代表作に「ボッコちゃん」などを持つ星にとって、流行に乗るだけの模倣は創作の姿勢を問うものだった。</p>' +
+          '<p>星新一が亡くなったのは1997年12月30日。日付は、ボンドの成功が広げた模倣の波に対する、作家の短い異議を思い出させる。彼はショートショートを得意とし、目標としていた1001編を1983年に達成した。模倣への批判も、簡潔な物語を積み重ねた作家らしい、創作への目配りとして読める。</p>'
       }
     }
   ];
