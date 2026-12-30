@@ -19824,5 +19824,25 @@ window.BC_SOURCES = {
    "url": "https://www.ritsumei.ac.jp/lib/b07/020/030/",
    "primary": true
   }
+ ],
+ "crime-and-punishment--ikuta-shungetsu": [
+  {
+   "title": "罪と罰",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%BD%AA%E3%81%A8%E7%BD%B0",
+   "primary": false
+  },
+  {
+   "title": "生田春月（いくた しゅんげつ）",
+   "site": "鳥取県立図書館",
+   "url": "https://www.library.pref.tottori.jp/information/cat4/cat18/post-10.html",
+   "primary": true
+  },
+  {
+   "title": "罪と罰",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BA78214050",
+   "primary": true
+  }
  ]
 };

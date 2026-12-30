@@ -4701,6 +4701,13 @@
       credit: '加藤周一の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sh%C5%ABichi_Kat%C5%8D,_circa_1942.jpg',
       summary: '日本の評論家・著作家。東京帝国大学医学部で医学を学び、文学や文化、社会について幅広く論じた。'
+    },
+    gIkutaShungetsu: {
+      title: '生田春月', type: '人物', year: '1892', creator: '詩人・翻訳家（1892–1930）',
+      slug: 'ikuta-shungetsu', order: 681, image: 'img/works/ikuta-shungetsu.jpg',
+      credit: '生田春月の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ikuta_Shungetsu.jpg',
+      summary: '米子生まれの詩人、翻訳家。『霊魂の秋』『感傷の春』などの詩集を著し、ドストエフスキーやハイネらの翻訳も手がけた。'
     }
   };
 
@@ -27929,6 +27936,34 @@
           '<p><strong>医学を学んでいた加藤周一は、中村真一郎らと詩の朗読会「マチネ・ポエティク」を結成した。</strong></p>' +
           '<p>立命館大学図書館の展示によると、加藤らは1942年秋、詩歌や小説、評論を朗読する集まりを始めた。フランス文学を好み、戦争に疑問や批判を持つ若者たちが、主に加藤の家に月一度集まったという。</p>' +
           '<p>彼らが力を注いだのは、脚韻を取り入れた定型詩だった。加藤は医学部の学生として医学を学ぶ一方、文学部のフランス文学研究室にも出入りしていた。1947年刊の『1946・文学的考察』は加藤、中村、福永武彦の共著として国立国会図書館に登録されている。医学の講義と詩の朗読会は、同じ青年の時間の中に並んでいた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-crime-and-punishment--ikuta-shungetsu',
+      createdAt: '2026-12-30T12:58:13.809Z',
+      updatedAt: '2026-12-30T12:58:13.809Z',
+      a: W.crime,
+      b: W.gIkutaShungetsu,
+      context: {
+        routeName: '共訳の書棚',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1915年の共訳',
+        score: [4, 3, 4, 2],
+        headline: '詩人の名が、\nロシア文学の訳書に。',
+        slug: 'crime-and-punishment--ikuta-shungetsu',
+        relation: '罪と罰 ── 1915年の共訳 ── 生田春月',
+        leftStation: '罪と罰',
+        rightStation: '生田春月',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>生田春月は詩人として知られる一方、1915年刊の『罪と罰』を生田長江と共訳している。</strong></p>' +
+          '<p>鳥取県立図書館の著書案内は、春月の翻訳作品としてドストエフスキー『罪と罰』を挙げる。書誌情報では、植竹書院の「植竹文庫」第3編として同年2月に刊行され、訳者は生田長江と生田春月の二人と記録されている。</p>' +
+          '<p>この版はロシア語からの直接訳ではなく、ドイツ語訳全集を底本にした翻訳だった。春月は独学で語学と文学を学び、のちに詩集『霊魂の秋』などで知られるが、この一冊では師の長江と並んで、ドストエフスキー作品を日本語へ移す仕事を担った。</p>'
       }
     }
   ];
