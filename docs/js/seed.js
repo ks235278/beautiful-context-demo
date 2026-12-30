@@ -4771,6 +4771,13 @@
       credit: '作者 J o／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hankyu-Corp-headoffice-01.jpg',
       summary: '大阪・神戸・京都を中心に鉄道を運営する会社。阪急今津線もその路線の一つである。'
+    },
+    gEmileRousseau: {
+      title: '『エミール』', type: '書籍', year: '1762', creator: 'ジャン＝ジャック・ルソー',
+      slug: 'emile-rousseau', order: 691, image: 'img/works/emile-rousseau.jpg',
+      credit: '作者 Jean-Jacques Rousseau (1712-1778)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:EmileTitle.jpeg',
+      summary: 'ルソーが自然に即した教育を論じた著作。五篇からなり、成長段階に応じた教育を描く。'
     }
   };
 
@@ -28335,6 +28342,34 @@
           '<p><strong>『阪急電車』が描いた阪急今津線は、映画化の際、阪急電鉄が撮影列車や駅、車庫を用意して支えた舞台でもある。</strong></p>' +
           '<p>小説の舞台は、宝塚から西宮北口までを結ぶ今津線。阪急電鉄の資料は、沿線風景とともに物語をスクリーンに登場させるため、同社などが撮影用列車を運行し、駅や車庫、沿線施設で映画製作に協力したと記している。</p>' +
           '<p>つながりは題名だけではない。小説の乗客たちが行き交う線路と駅を、運営する会社が撮影の場として開いた。2011年の公開記念には、阪急電鉄が今津線沿線の「ええはがきコンテスト」も開催し、物語の舞台を歩いて見つける企画へとつないだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-immanuel-kant--emile-rousseau',
+      createdAt: '2026-12-30T18:30:12.091Z',
+      updatedAt: '2026-12-30T18:30:12.091Z',
+      a: W.gImmanuelKant,
+      b: W.gEmileRousseau,
+      context: {
+        routeName: '読書の足止め',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『エミール』を読む',
+        score: [4, 3, 3, 4],
+        headline: '規則正しい哲学者、\n本に散歩を忘れる。',
+        slug: 'immanuel-kant--emile-rousseau',
+        relation: 'イマヌエル・カント ── 『エミール』を読む ── 『エミール』',
+        leftStation: 'カント',
+        rightStation: '『エミール』',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>カントが日課の散歩を忘れるほど読みふけった本として、ルソーの『エミール』が伝えられている。</strong></p>' +
+          '<p>ただし、この逸話は確定した同時代記録ではなく、伝承として扱うのが妥当だ。スタンフォード哲学百科事典も、カントが散歩を忘れたのは『エミール』を読んでいた時だけだったという話を「伝説」と記す。</p>' +
+          '<p>本書は1762年刊。自然に即した教育を、子どもの成長に沿って五篇で論じる。散歩を止めた一冊という小話の背後には、カントの思想にも影響したルソーとの知的な出会いがある。</p>'
       }
     }
   ];

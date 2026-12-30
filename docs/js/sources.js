@@ -20094,5 +20094,31 @@ window.BC_SOURCES = {
    "url": "https://www.hankyu.co.jp/company/news/pdf/ER201109021N1.pdf#page=1",
    "primary": true
   }
+ ],
+ "immanuel-kant--emile-rousseau": [
+  {
+   "title": "Jean Jacques Rousseau",
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/archives/fall2025/entries/rousseau/",
+   "primary": false
+  },
+  {
+   "title": "L'Emile ou de l'Education",
+   "site": "Assemblée nationale",
+   "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/patrimoine/la-bibliotheque/le-fonds-ancien-de-la-bibliotheque/les-fonds-numerises-de-jean-jacques-rousseau/l-emile-ou-de-l-education",
+   "primary": true
+  },
+  {
+   "title": "イマヌエル・カント",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%9E%E3%83%8C%E3%82%A8%E3%83%AB%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "エミール (ルソー)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%9F%E3%83%BC%E3%83%AB_(%E3%83%AB%E3%82%BD%E3%83%BC)",
+   "primary": false
+  }
  ]
 };
