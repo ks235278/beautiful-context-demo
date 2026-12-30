@@ -20074,5 +20074,25 @@ window.BC_SOURCES = {
    "url": "https://www.pref.nara.lg.jp/narakikimanyo/2853.html",
    "primary": true
   }
+ ],
+ "hankyu-densha--hankyu-dentetsu": [
+  {
+   "title": "阪急電車 (小説)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E6%80%A5%E9%9B%BB%E8%BB%8A_(%E5%B0%8F%E8%AA%AC)",
+   "primary": false
+  },
+  {
+   "title": "4月、全国東宝系で公開！ 阪急今津線を舞台にしたベストセラー小説『阪急電車』が映画化",
+   "site": "阪急阪神ホールディングス",
+   "url": "https://www.hankyu-hanshin.co.jp/upload/irRelatedInfo/48.pdf#page=7",
+   "primary": true
+  },
+  {
+   "title": "『今津線 ええはがきコンテスト』の入選作品が決定しました",
+   "site": "阪急電鉄",
+   "url": "https://www.hankyu.co.jp/company/news/pdf/ER201109021N1.pdf#page=1",
+   "primary": true
+  }
  ]
 };

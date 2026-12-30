@@ -4764,6 +4764,13 @@
       credit: '作者 NSSDC, NASA [1]／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg',
       summary: '1957年のソ連によるスプートニク1号打ち上げを受け、米国など西側諸国に広がった危機意識と反応。'
+    },
+    gHankyuDentetsu: {
+      title: '阪急電鉄', type: '場所', year: '1989', creator: '阪急電鉄株式会社',
+      slug: 'hankyu-dentetsu', order: 690, image: 'img/works/hankyu-dentetsu.jpg',
+      credit: '作者 J o／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hankyu-Corp-headoffice-01.jpg',
+      summary: '大阪・神戸・京都を中心に鉄道を運営する会社。阪急今津線もその路線の一つである。'
     }
   };
 
@@ -28300,6 +28307,34 @@
           '<p><strong>667年、中大兄皇子は飛鳥から近江大津宮へ都を移し、翌年に即位して天智天皇となった。</strong></p>' +
           '<p>白村江の戦いで敗れた後、唐・新羅の連合軍が攻めてくる可能性を警戒するなかでの遷都だった。宮が置かれた大津は、天智天皇の即位前後に政治の中心となる。</p>' +
           '<p>大津宮では、全国規模では初とされる戸籍「庚午年籍」の編成など、政治改革が進められた。天智天皇が671年に崩御すると、翌年の壬申の乱を経て都は再び飛鳥へ移り、近江大津宮は五年余りで役目を終えた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hankyu-densha--hankyu-dentetsu',
+      createdAt: '2026-12-30T18:05:29.733Z',
+      updatedAt: '2026-12-30T18:05:29.733Z',
+      a: W.gHankyuDensha,
+      b: W.gHankyuDentetsu,
+      context: {
+        routeName: '小説から車庫へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '今津線と映画撮影協力',
+        score: [3, 5, 4, 5],
+        headline: '小説の舞台を、\n会社が映画を支えた。',
+        slug: 'hankyu-densha--hankyu-dentetsu',
+        relation: '『阪急電車』 ── 今津線と映画撮影協力 ── 阪急電鉄',
+        leftStation: '阪急電車',
+        rightStation: '阪急電鉄',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>『阪急電車』が描いた阪急今津線は、映画化の際、阪急電鉄が撮影列車や駅、車庫を用意して支えた舞台でもある。</strong></p>' +
+          '<p>小説の舞台は、宝塚から西宮北口までを結ぶ今津線。阪急電鉄の資料は、沿線風景とともに物語をスクリーンに登場させるため、同社などが撮影用列車を運行し、駅や車庫、沿線施設で映画製作に協力したと記している。</p>' +
+          '<p>つながりは題名だけではない。小説の乗客たちが行き交う線路と駅を、運営する会社が撮影の場として開いた。2011年の公開記念には、阪急電鉄が今津線沿線の「ええはがきコンテスト」も開催し、物語の舞台を歩いて見つける企画へとつないだ。</p>'
       }
     }
   ];
