@@ -20120,5 +20120,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%9F%E3%83%BC%E3%83%AB_(%E3%83%AB%E3%82%BD%E3%83%BC)",
    "primary": false
   }
+ ],
+ "richard-iii-play--romeo-and-juliet": [
+  {
+   "title": "First Folios online",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/blogs/collation/first-folios-online/",
+   "primary": true
+  },
+  {
+   "title": "Shakespeare First Folio",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/",
+   "primary": true
+  },
+  {
+   "title": "Dates and sources | Richard III",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/richard-iii/about-the-play/dates-and-sources",
+   "primary": false
+  },
+  {
+   "title": "Dates and Sources | Romeo and Juliet",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/romeo-and-juliet/about-the-play/dates-and-sources",
+   "primary": false
+  }
  ]
 };
