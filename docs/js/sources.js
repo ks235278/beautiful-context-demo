@@ -20002,5 +20002,31 @@ window.BC_SOURCES = {
    "url": "https://www.kodomo.go.jp/yareki/person/person_26.html",
    "primary": true
   }
+ ],
+ "geoffrey-chaucer--iliad": [
+  {
+   "title": "Troilus and Criseyde: A Reader’s Guide（抜粋）",
+   "site": "Cambridge University Press",
+   "url": "https://assets.cambridge.org/97805211/91449/excerpt/9780521191449_excerpt.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "Homer: Iliad Book I（抜粋）",
+   "site": "Cambridge University Press & Assessment",
+   "url": "https://assets.cambridge.org/97811084/20082/excerpt/9781108420082_excerpt.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "Chaucer and Homer",
+   "site": "The Cambridge Guide to Homer（Cambridge University Press）",
+   "url": "https://www.cambridge.org/core/books/abs/cambridge-guide-to-homer/chaucer-and-homer/A05A7C332F0852BFF99A59920BC8FF3A",
+   "primary": true
+  },
+  {
+   "title": "イーリアス／ジェフリー・チョーサー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%BC%E3%83%AA%E3%82%A2%E3%82%B9",
+   "primary": false
+  }
  ]
 };

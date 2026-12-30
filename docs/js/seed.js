@@ -4750,6 +4750,13 @@
       credit: '梁啓超の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Liang_Qichao_portrait.jpg',
       summary: '清末から中華民国初期に活動した中国のジャーナリスト、文学者、革命家。日本亡命中に松陰の著作を読み、その思想を論じた。'
+    },
+    gIliad: {
+      title: '『イーリアス』', type: '書籍', year: '750', creator: 'ホメーロス（作者と伝えられる）',
+      slug: 'iliad', order: 688, image: 'img/works/iliad.jpg',
+      credit: '『イーリアス』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:VA024RN-0025.jpg',
+      summary: '古代ギリシアの叙事詩。トロイア戦争を背景に、アキレウスの怒りからヘクトールの葬儀までを描く。'
     }
   };
 
@@ -28202,6 +28209,34 @@
           '<p><strong>日本亡命中の梁啓超は、吉田松陰の著作を読み、松陰と高杉晋作にちなむ「吉田晋」を名乗った。</strong></p>' +
           '<p>梁は師の康有為から松陰の『幽室文稿』を受け取り、来日後も松陰への関心を深めた。1902年には『新民叢報』で松陰の肖像と略伝を紹介し、革命家として顕彰している。</p>' +
           '<p>梁が松陰の遺稿を選び、評を添えて編んだ『松陰文鈔』は、上海で1906年4月に刊行された。著作を読むこと、名を借りること、そして中国の読者へ届けること。松陰の言葉は海を渡り、梁の筆を通して別の国の改革論の中に置かれた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-geoffrey-chaucer--iliad',
+      createdAt: '2026-12-30T16:49:34.385Z',
+      updatedAt: '2026-12-30T16:49:34.385Z',
+      a: W.gGeoffreyChaucer,
+      b: W.gIliad,
+      context: {
+        routeName: '叙事詩の継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'トロイア戦争の物語',
+        score: [4, 3, 4, 4],
+        headline: '古代の戦記が\n恋の物語へ',
+        slug: 'geoffrey-chaucer--iliad',
+        relation: 'ジェフリー・チョーサー ── トロイア戦争の物語 ── 『イーリアス』',
+        leftStation: 'チョーサー',
+        rightStation: '『イーリアス』',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>チョーサーは『イーリアス』をそのまま翻案したのではなく、トロイア戦争の物語を伝えた中世の作品群を経て、『トロイルスとクリセイデ』を書いた。</strong></p>' +
+          '<p>『イーリアス』は紀元前8世紀末ごろの形にまとめられたと考えられる叙事詩で、戦争の一局面と英雄たちを描く。チョーサーの詩は同じトロイアを舞台にしながら、トロイルスとクリセイデの恋を中心に据える。</p>' +
+          '<p>その物語は、12世紀フランス語の『ロマン・ド・トロワ』で初めて語られ、ラテン語作品やボッカッチョのイタリア語詩『イル・フィロストラート』を経てチョーサーに届いた。つまり両作を結ぶのは直接の翻案関係ではなく、古代の戦争叙事詩を起点に、語り手ごとに焦点を移して受け継がれたトロイアの物語である。</p>'
       }
     }
   ];
