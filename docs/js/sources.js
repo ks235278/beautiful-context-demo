@@ -19380,5 +19380,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%9D%AA%E5%86%85%E9%80%8D%E9%81%A5",
    "primary": false
   }
+ ],
+ "albert-einstein--max-planck": [
+  {
+   "title": "アルベルト・アインシュタイン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Albert Einstein",
+   "site": "Max-Planck-Gesellschaft",
+   "url": "https://www.mpg.de/947161/1932-albert-einstein",
+   "primary": true
+  },
+  {
+   "title": "Why Einstein?",
+   "site": "Vassar College Archives & Special Collections Library",
+   "url": "https://www.vassar.edu/specialcollections/exhibit-highlights/2001-2005/einstein/essay2.html",
+   "primary": false
+  },
+  {
+   "title": "Max Planck",
+   "site": "Max-Planck-Gesellschaft",
+   "url": "https://www.mpg.de/8241451/max-planck",
+   "primary": true
+  }
  ]
 };

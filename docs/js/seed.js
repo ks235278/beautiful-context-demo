@@ -4589,6 +4589,13 @@
       credit: '作者 Ford Madox Brown／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg',
       summary: 'シェイクスピアによる、ヴェローナの敵対する家に生まれた若い男女を描く悲劇。1597年に初めて印刷された。'
+    },
+    gMaxPlanck: {
+      title: 'マックス・プランク', type: '人物', year: '1858', creator: '物理学者（1858–1947）',
+      slug: 'max-planck', order: 665, image: 'img/works/max-planck.jpg',
+      credit: '作者 Hugo Erfurth／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg',
+      summary: 'ドイツの物理学者。黒体放射の研究からプランクの放射法則を導き、量子論の基礎を築いた。'
     }
   };
 
@@ -27229,6 +27236,34 @@
           '<p><strong>東京で坪内逍遥は、シェイクスピアの『ロミオとジュリエット』を訳し、刊行に先立って第四幕以降を雑誌に載せた。</strong></p>' +
           '<p>明治の日本でこの戯曲は、まずバルコニーの場面が人々の心をとらえたと研究者は整理する。逍遥が先に選んだのは、その有名な場面を含む第二幕ではなく、第四幕以降だった。</p>' +
           '<p>中央大学の論文要旨は、この選択を、初期の受容がバルコニー場面だけで足りるかのようだったことへの応答と読む。イングランドで1597年に初めて印刷された戯曲が、東京では翻訳の順番によって別の読み口を得た。海を渡ったのは筋だけではなく、どこから読ませるかという逍遥の判断でもあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-albert-einstein--max-planck',
+      createdAt: '2026-12-30T03:15:19.489Z',
+      updatedAt: '2026-12-30T03:15:19.489Z',
+      a: W.gAlbertEinstein,
+      b: W.gMaxPlanck,
+      context: {
+        routeName: '相対論の受容',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '特殊相対性理論の支持',
+        score: [3, 3, 4, 4],
+        headline: '無名の論文を\n学界へひらいた人',
+        slug: 'albert-einstein--max-planck',
+        relation: 'アルベルト・アインシュタイン ── 特殊相対性理論の支持 ── マックス・プランク',
+        leftStation: 'アインシュタイン',
+        rightStation: 'プランク',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>アインシュタインの特殊相対性理論を、マックス・プランクは早くから評価し、物理学界に広める役割を担った。</strong></p>' +
+          '<p>1905年、特許局員だったアインシュタインは特殊相対性理論を発表した。プランクはその意義を認め、1905〜06年の冬学期にベルリンの物理学コロキウムで理論を紹介した。</p>' +
+          '<p>新しい理論が学界に届くには、提案する人だけでなく、読み解き、議論の場へ運ぶ人も要る。プランクの支持と紹介は、相対性理論が物理学者たちの検討に入る早いきっかけの一つとなった。彼自身も後に、アインシュタインをベルリンへ招くなど、二人の関係は学術的な後押しへ続いていく。</p>'
       }
     }
   ];
