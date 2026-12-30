@@ -4799,6 +4799,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Maeda_Gin_from_%22Tora-san,_Wish_You_Were_Here%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013480578).jpg',
       summary: '山口県出身の俳優。映画やテレビドラマで幅広く活動し、『男はつらいよ』シリーズの諏訪博役などで知られる。'
+    },
+    gTanakaGiichi: {
+      title: '田中義一', type: '人物', year: '1864', creator: '陸軍軍人・政治家（1864–1929）',
+      slug: 'tanaka-giichi', order: 695, image: 'img/works/tanaka-giichi.jpg',
+      credit: '田中義一の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Giichi_Tanaka_formal.jpg',
+      summary: '萩出身の陸軍軍人、政治家。1927年に首相となり、外相を兼ねた。'
     }
   };
 
@@ -28503,6 +28510,34 @@
           '<p><strong>歌手から俳優へ移った萩原健一との共演は、前田吟にとって「物凄く勉強になった」と振り返る経験だった。</strong></p>' +
           '<p>二人が顔を合わせたのは、斎藤耕一監督の映画『約束』（1972年）。萩原は俳優として本格的に歩みはじめた時期で、前田はその演技を、計算で役を組み立てず、研ぎ澄まされた感性で演じるものとして記憶している。</p>' +
           '<p>台本の言葉が現場で揺れ、次の動きが読み切れない。その自由さが画面に生々しさを生み、前田の耳と目に残ったのだろう。歌声を持つ俳優が、共演者の演技の呼吸まで変えていく。『約束』は、音楽家としての萩原の来歴が、俳優の現場にも響いた接点である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zhang-zuolin--tanaka-giichi',
+      createdAt: '2026-12-30T21:00:47.919Z',
+      updatedAt: '2026-12-30T21:00:47.919Z',
+      a: W.gZhangZuolin,
+      b: W.gTanakaGiichi,
+      context: {
+        routeName: '助命の伝令',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '張作霖の助命',
+        score: [4, 3, 4, 4],
+        headline: '処刑を免れた張作霖\n伝令は田中義一',
+        slug: 'zhang-zuolin--tanaka-giichi',
+        relation: '張作霖 ── 張作霖の助命 ── 田中義一',
+        leftStation: '張作霖',
+        rightStation: '田中義一',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>1904年、日露戦争下の新民で日本軍に捕らえられた張作霖の助命に、田中義一が関わった。</strong></p>' +
+          '<p>早稲田大学の研究論文が引く記述によれば、満洲軍総司令部作戦課長だった田中は、児玉源太郎を説き伏せ、張の一命を取り留めた。張は、日本軍のために尽くすと誓ったとされる。</p>' +
+          '<p>この一度の判断は、後年の関係を考える起点にもなる。国立国会図書館の人物紹介によれば、田中は1927年に首相となり、1929年には張作霖暗殺事件の責任を取る形で内閣が総辞職した。助命の伝令と、首相として向き合った張の死。その間には、満洲をめぐる日本の政策が広がっていた。</p>'
       }
     }
   ];

@@ -20218,5 +20218,25 @@ window.BC_SOURCES = {
    "url": "https://www.kenichihagiwara.com/profile.html",
    "primary": true
   }
+ ],
+ "zhang-zuolin--tanaka-giichi": [
+  {
+   "title": "城山智子「蒋介石の訪日と田中義一との会談」所収論文",
+   "site": "早稲田大学リポジトリ",
+   "url": "https://waseda.repo.nii.ac.jp/record/58326/files/Honbun-8592.pdf#page=52",
+   "primary": false
+  },
+  {
+   "title": "張作霖",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BC%B5%E4%BD%9C%E9%9C%96",
+   "primary": false
+  },
+  {
+   "title": "TANAKA Giichi",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/e/datas/126/",
+   "primary": true
+  }
  ]
 };
