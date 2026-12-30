@@ -19540,5 +19540,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%AB%E3%83%99%E3%83%8B%E3%82%A2%E5%A4%A7%E5%AD%A6",
    "primary": false
   }
+ ],
+ "kudo-kankuro--ikematsu-sosuke": [
+  {
+   "title": "企画・監督・脚本、宮藤官九郎！池松壮亮、仲野太賀、渡辺大知が出演「季節のない街」が４月５日（金）から地上波放送スタート！",
+   "site": "テレビ東京",
+   "url": "https://www.tv-tokyo.co.jp/information/202403/4369.html",
+   "primary": true
+  },
+  {
+   "title": "〖宮藤官九郎×池松壮亮が初タッグ〗「大人計画に入る前からいつか映像化したいと思ってた」ドラマ『季節のない街』対談",
+   "site": "UOMO",
+   "url": "https://www.webuomo.jp/culture/topic/317568/",
+   "primary": false
+  },
+  {
+   "title": "ドラマ「季節のない街」主演・池松壮亮さん×監督・宮藤官九郎さん　「普通じゃない」を放っておかない優しさ",
+   "site": "好書好日（朝日新聞）",
+   "url": "https://book.asahi.com/article/14969926",
+   "primary": false
+  }
  ]
 };

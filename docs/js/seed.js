@@ -4617,6 +4617,13 @@
       credit: '作者 Bryan Y.W. Shin／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Penn_campus_2.jpg',
       summary: 'フィラデルフィアにある私立大学。1740年に設立され、略称はPenn。'
+    },
+    gIkematsuSosuke: {
+      title: '池松壮亮', type: '人物', year: '1990', creator: '俳優（1990–）',
+      slug: 'ikematsu-sosuke', order: 669, image: 'img/works/ikematsu-sosuke.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ikematsu_Sosuke_from_%22Ravens%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54577780201).jpg',
+      summary: '福岡県生まれの俳優。映画やドラマを中心に幅広く出演する。'
     }
   };
 
@@ -27481,6 +27488,34 @@
           '<p><strong>2016年5月16日、リン＝マニュエル・ミランダはペンシルベニア大学の第260回卒業式で祝辞を述べ、名誉芸術学位を受けた。</strong></p>' +
           '<p>舞台『ハミルトン』で、移民としてアメリカの金融制度づくりに関わったアレクサンダー・ハミルトンを演じ、脚本と作詞・作曲も担ったミランダ。その作品が語る移民の歴史を携え、彼はフィラデルフィアの卒業式に立った。</p>' +
           '<p>大学の記録では、この日の式はフランクリン・フィールドで行われた。式典の祝辞と名誉学位授与が、劇作家と大学を結ぶ。舞台上の歴史の語り手が、ひとつの大学の節目に招かれた日である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kudo-kankuro--ikematsu-sosuke',
+      createdAt: '2026-12-30T06:37:20.095Z',
+      updatedAt: '2026-12-30T06:37:20.095Z',
+      a: W.lKudo,
+      b: W.gIkematsuSosuke,
+      context: {
+        routeName: '街の音楽線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『季節のない街』',
+        score: [3, 4, 4, 5],
+        headline: '宮藤の街に、\n池松の目が入る。',
+        slug: 'kudo-kankuro--ikematsu-sosuke',
+        relation: '宮藤官九郎 ── 『季節のない街』 ── 池松壮亮',
+        leftStation: '宮藤官九郎',
+        rightStation: '池松壮亮',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>宮藤官九郎が企画・監督・脚本を担ったドラマ『季節のない街』で、池松壮亮は街を見つめる主人公・半助を演じた。</strong></p>' +
+          '<p>原作は山本周五郎の短編集。宮藤は、黒澤明の映画『どですかでん』には登場しない「半助と猫」の半助を、物語の案内役として池松に託した。池松は、半助の目を通して街の住人をどう見るかが作品の色を決めると語っている。</p>' +
+          '<p>この街の音楽を担うのは大友良英だ。宮藤は「民族学的かつ狂騒的」な曲を求めたとインタビューで話している。人々の暮らしを遠巻きに眺めていた半助が街へ近づいていく、その視線と、足どりを揺らすような音が、群像劇の世界をともに立ち上げる。</p>'
       }
     }
   ];
