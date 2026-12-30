@@ -4722,6 +4722,13 @@
       credit: '作者 Kanō Tan\'yū／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Tenji_(Kanou_Tanyuu).jpg',
       summary: '日本の第38代天皇。中大兄皇子として政治を担い、近江に都を移した。'
+    },
+    gTokugawaYoshinobu: {
+      title: '徳川慶喜', type: '人物', year: '1837', creator: '江戸幕府第15代将軍（1837–1913）',
+      slug: 'tokugawa-yoshinobu', order: 684, image: 'img/works/tokugawa-yoshinobu.jpg',
+      credit: '徳川慶喜の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshinobu_as_Shogun.jpg',
+      summary: '江戸幕府第15代将軍。一橋家を継いだのち、将軍継嗣問題で井伊直弼と対立した。'
     }
   };
 
@@ -28062,6 +28069,34 @@
           '<p><strong>天智天皇の死の翌年、弟の大海人皇子は壬申の乱で天智の子・大友皇子を破り、翌年に天武天皇として即位した。</strong></p>' +
           '<p>天智は大友皇子を太政大臣に任じた一方、病床では大海人皇子を後継者に指名したとされる。大海人はその申し出を辞退して吉野へ移り、天智の崩御後に挙兵した。</p>' +
           '<p>672年の戦いは、兄の後継をめぐる争いから起きた。天智の子と弟が対立し、勝者が天皇となる。天智と天武は、兄弟でありながら皇位継承の転換点をはさんで向き合う関係にあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ii-naosuke--tokugawa-yoshinobu',
+      createdAt: '2026-12-30T15:10:16.192Z',
+      updatedAt: '2026-12-30T15:10:16.192Z',
+      a: W.gIiNaosuke,
+      b: W.gTokugawaYoshinobu,
+      context: {
+        routeName: '将軍継嗣問題',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '第13代将軍の後継争い',
+        score: [3, 4, 4, 4],
+        headline: '将軍の座をめぐり\n直弼と慶喜が対立',
+        slug: 'ii-naosuke--tokugawa-yoshinobu',
+        relation: '井伊直弼 ── 第13代将軍の後継争い ── 徳川慶喜',
+        leftStation: '井伊直弼',
+        rightStation: '徳川慶喜',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>第13代将軍・徳川家定の後継をめぐり、井伊直弼は徳川慶福を推し、慶喜を推す一橋派と対立した。</strong></p>' +
+          '<p>慶喜は水戸藩主・徳川斉昭の子で、1847年に一橋家を相続した。彦根城博物館の解説によれば、斉昭や島津斉彬ら一橋派は慶喜を次期将軍にしようと政治運動を展開し、直弼が大老に就任した後も後継者決定をめぐって対立が続いた。</p>' +
+          '<p>国立国会図書館は、慶喜の継嗣争いで直弼と対立し、安政の大獄で謹慎処分を受けたと記す。二人の関係は、幕末の政局を動かした将軍継嗣問題の当事者同士という、記録に残る直接のつながりである。</p>'
       }
     }
   ];

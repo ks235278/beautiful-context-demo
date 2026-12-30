@@ -19904,5 +19904,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%99%BA%E5%A4%A9%E7%9A%87",
    "primary": false
   }
+ ],
+ "ii-naosuke--tokugawa-yoshinobu": [
+  {
+   "title": "徳川慶喜",
+   "site": "国立国会図書館・近代日本人の肖像",
+   "url": "https://www.ndl.go.jp/portrait/datas/147/",
+   "primary": true
+  },
+  {
+   "title": "井伊直弼の大老政治について",
+   "site": "彦根城博物館",
+   "url": "https://hikone-castle-museum.jp/history/naosuke.php/",
+   "primary": true
+  },
+  {
+   "title": "井伊直弼",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BC%8A%E7%9B%B4%E5%BC%BC",
+   "primary": false
+  },
+  {
+   "title": "徳川慶喜",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E6%85%B6%E5%96%9C",
+   "primary": false
+  }
  ]
 };
