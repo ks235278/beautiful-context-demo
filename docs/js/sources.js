@@ -19758,5 +19758,31 @@ window.BC_SOURCES = {
    "url": "https://www.radiotimes.com/movies/interview-johnny-depp-pirates-4/",
    "primary": false
   }
+ ],
+ "andrzej-wajda--bando-tamasaburo": [
+  {
+   "title": "Nastazja",
+   "site": "アンジェイ・ワイダ・アーカイブ",
+   "url": "https://wajda.pl/film/nastazja/",
+   "primary": true
+  },
+  {
+   "title": "ナスターシャ",
+   "site": "松竹シネマプラス",
+   "url": "https://cinemaplus.shochiku.co.jp/titles/detail/623/",
+   "primary": true
+  },
+  {
+   "title": "坂東 玉三郎",
+   "site": "高松宮殿下記念世界文化賞",
+   "url": "https://www.praemiumimperiale.org/laureate/tamasaburo/",
+   "primary": true
+  },
+  {
+   "title": "五代目 坂東 玉三郎",
+   "site": "京都賞",
+   "url": "https://www.kyotoprize.org/laureates/tamasaburo_bando/",
+   "primary": true
+  }
  ]
 };

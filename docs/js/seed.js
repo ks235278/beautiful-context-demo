@@ -4680,6 +4680,13 @@
       credit: '作者 Georges Biard／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:VANESSA_PARADIS_DEAUVILLE_2020.jpg',
       summary: 'フランスの歌手、女優。1987年に「Joe le taxi」で知られるようになり、音楽と映画の両方で活動してきた。'
+    },
+    gBandoTamasaburo: {
+      title: '坂東玉三郎', type: '人物', year: '1950', creator: '歌舞伎役者・映画監督（1950–）',
+      slug: 'bando-tamasaburo', order: 678, image: 'img/works/bando-tamasaburo.jpg',
+      credit: '作者 大臣官房人事課／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shinichi_Morita_cropped_2_Shinichi_Morita_201911.jpg',
+      summary: '歌舞伎の女形として活躍する俳優、演出家、映画監督。アンジェイ・ワイダ演出の舞台『ナスターシャ』とその映画版に主演した。'
     }
   };
 
@@ -27824,6 +27831,34 @@
           '<p><strong>ヴァネッサ・パラディの曲「Bliss」では、歌う彼女の声に、ジョニー・デップが作曲した旋律が重なる。</strong></p>' +
           '<p>2000年発表のアルバム『Bliss』に収められた同名曲は、配信クレジットでヴァネッサが歌唱と作詞、デップが作曲を担当したと記録されている。二人の関係を語るだけでなく、デップの音楽の仕事が彼女のアルバムに刻まれた一曲でもある。</p>' +
           '<p>アルバム名にもなった「Bliss」は、二人が交際していた時期に生まれた共作だ。映画『ナインスゲート』の撮影で出会った二人のつながりは、ここではスクリーンを離れ、彼女の歌声と彼の旋律が交わる場所に残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-andrzej-wajda--bando-tamasaburo',
+      createdAt: '2026-12-30T11:41:48.194Z',
+      updatedAt: '2026-12-30T11:41:48.194Z',
+      a: W.gAndrzejWajda,
+      b: W.gBandoTamasaburo,
+      context: {
+        routeName: '海を越えた舞台',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ナスターシャ』',
+        score: [4, 4, 4, 5],
+        headline: 'ワルシャワで映した、\n二つの役の交差点',
+        slug: 'andrzej-wajda--bando-tamasaburo',
+        relation: 'アンジェイ・ワイダ ── 『ナスターシャ』 ── 坂東玉三郎',
+        leftStation: 'アンジェイ・ワイダ',
+        rightStation: '坂東玉三郎',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>1989年、東京でワイダが演出した舞台『ナスターシャ』に、坂東玉三郎が主演した。五年後、その共同作業はワルシャワで映画になった。</strong></p>' +
+          '<p>原作はドストエフスキーの『白痴』。ワイダは京都で『椿姫』の玉三郎を見たことをきっかけに、男と女の二役を一人の俳優が演じる構想を抱いたと語っている。舞台はまず東京、次いで大阪で上演され、映画はその舞台を記録するために作られたという。</p>' +
+          '<p>1994年の映画で玉三郎が演じたのは、ナスターシャとムイシュキン公爵の二役である。ポーランドと日本をまたいだ作品は、ワイダの映画史に加わると同時に、歌舞伎の女形がドストエフスキーの人物たちを引き受けた記録にもなった。</p>'
       }
     }
   ];
