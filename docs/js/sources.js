@@ -19738,5 +19738,25 @@ window.BC_SOURCES = {
    "url": "https://sengokukomonjo.hatenablog.com/entry/2018/04/25/222651",
    "primary": false
   }
+ ],
+ "johnny-depp--vanessa-paradis": [
+  {
+   "title": "Vanessa Paradis",
+   "site": "Universal Music France",
+   "url": "https://universalmusic.fr/artistes/20000149334",
+   "primary": true
+  },
+  {
+   "title": "Bliss",
+   "site": "Universal Music Group（YouTube公式音源）",
+   "url": "https://www.youtube.com/watch?v=vl0TujJm9ak",
+   "primary": true
+  },
+  {
+   "title": "Interview: Johnny Depp - Pirates 4",
+   "site": "Radio Times",
+   "url": "https://www.radiotimes.com/movies/interview-johnny-depp-pirates-4/",
+   "primary": false
+  }
  ]
 };

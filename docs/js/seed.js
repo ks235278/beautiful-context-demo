@@ -4673,6 +4673,13 @@
       credit: '足利義教の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%95%99%E3%81%AE%E8%8A%B1%E6%8A%BC.jpg',
       summary: '室町幕府第6代将軍。後花園天皇の元服をめぐり、左大臣として理髪役を務めることになった。'
+    },
+    gVanessaParadis: {
+      title: 'ヴァネッサ・パラディ', type: '人物', year: '1972', creator: '歌手・女優（1972–）',
+      slug: 'vanessa-paradis', order: 677, image: 'img/works/vanessa-paradis.jpg',
+      credit: '作者 Georges Biard／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:VANESSA_PARADIS_DEAUVILLE_2020.jpg',
+      summary: 'フランスの歌手、女優。1987年に「Joe le taxi」で知られるようになり、音楽と映画の両方で活動してきた。'
     }
   };
 
@@ -27789,6 +27796,34 @@
           '<p><strong>1432年、後花園天皇の元服をめぐり、一条兼良は摂政と左大臣の地位を二条持基と足利義教に譲ることになった。</strong></p>' +
           '<p>元服の儀では、冠を授ける加冠役と、髪を整える理髪役が置かれた。国立国会図書館によれば、天皇の元服では加冠役を太政大臣、理髪役を左大臣かそれに準ずる者が主に務めた。</p>' +
           '<p>後小松天皇の元服の先例を踏まえ、後花園天皇の儀式でも摂政が加冠、将軍が左大臣として理髪を担うべきだという主張が出た。兼良は摂政を二条持基に、左大臣を義教に譲ったと記録される。儀式の役割をめぐる先例が、公家の官職と将軍の地位を動かしたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-johnny-depp--vanessa-paradis',
+      createdAt: '2026-12-30T11:16:57.564Z',
+      updatedAt: '2026-12-30T11:16:57.564Z',
+      a: W.depp,
+      b: W.gVanessaParadis,
+      context: {
+        routeName: '曲に残る共作',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「Bliss」',
+        score: [4, 4, 4, 4],
+        headline: '恋人の旋律が、\n彼女の歌になった。',
+        slug: 'johnny-depp--vanessa-paradis',
+        relation: 'ジョニー・デップ ── 「Bliss」 ── ヴァネッサ・パラディ',
+        leftStation: 'ジョニー・デップ',
+        rightStation: 'ヴァネッサ・パラディ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>ヴァネッサ・パラディの曲「Bliss」では、歌う彼女の声に、ジョニー・デップが作曲した旋律が重なる。</strong></p>' +
+          '<p>2000年発表のアルバム『Bliss』に収められた同名曲は、配信クレジットでヴァネッサが歌唱と作詞、デップが作曲を担当したと記録されている。二人の関係を語るだけでなく、デップの音楽の仕事が彼女のアルバムに刻まれた一曲でもある。</p>' +
+          '<p>アルバム名にもなった「Bliss」は、二人が交際していた時期に生まれた共作だ。映画『ナインスゲート』の撮影で出会った二人のつながりは、ここではスクリーンを離れ、彼女の歌声と彼の旋律が交わる場所に残っている。</p>'
       }
     }
   ];
