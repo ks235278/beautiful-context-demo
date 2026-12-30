@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/pablo-picasso--museo-del-prado/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--geoffrey-chaucer/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fyodor-dostoevsky--carl-friedrich-gauss/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hagiwara-sakutaro--ishikawa-takuboku/</loc><lastmod>2026-12-30</lastmod></url>
@@ -95,7 +96,7 @@
   <url><loc>https://beautifulcontext.com/c/kazuo-ishiguro--mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shusaku-endo--hikaru-utada/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/vincent-van-gogh--jean-francois-millet/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/salvador-dali--pablo-picasso/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/salvador-dali--pablo-picasso/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/agatha-christie--orient-express-murder-2015-drama/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--tsubouchi-shoyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/university-of-edinburgh--philip-duke-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>
@@ -830,6 +831,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/pablo-picasso/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/museo-del-prado/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/a-midsummer-nights-dream/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/geoffrey-chaucer/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fyodor-dostoevsky/</loc><lastmod>2026-12-30</lastmod></url>
@@ -985,7 +988,6 @@
   <url><loc>https://beautifulcontext.com/w/mikio-naruse/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/vincent-van-gogh/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/salvador-dali/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/pablo-picasso/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/agatha-christie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/orient-express-murder-2015-drama/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/university-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>

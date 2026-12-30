@@ -19646,5 +19646,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%95%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%81%E3%83%A7%E3%83%BC%E3%82%B5%E3%83%BC",
    "primary": false
   }
+ ],
+ "pablo-picasso--museo-del-prado": [
+  {
+   "title": "Un museo de su tiempo（論文掲載ページ）",
+   "site": "Boletín del Museo del Prado",
+   "url": "https://boletin.museodelprado.es/index.php/bmp/es/article/download/1415/1415/1415#page=6",
+   "primary": false
+  },
+  {
+   "title": "Certificate of appointment for Pablo Picasso as director of the Museo Nacional del Prado",
+   "site": "Museo Reina Sofía, Repensar Guernica",
+   "url": "https://guernica.museoreinasofia.es/en/document/certificate-appointment-pablo-picasso-director-museo-nacional-del-prado",
+   "primary": true
+  },
+  {
+   "title": "Antonio Rodríguez Morey's, Manuel Azaña's and Jesús Hernández Tomás's letter to Pablo Picasso",
+   "site": "Museo Reina Sofía, Repensar Guernica",
+   "url": "https://guernica.museoreinasofia.es/en/document/antonio-rodriguez-moreys-manuel-azanas-and-jesus-hernandez-tomass-letter-pablo-picasso",
+   "primary": true
+  },
+  {
+   "title": "Un museo de su tiempo",
+   "site": "Museo Nacional del Prado",
+   "url": "https://servicios.museodelprado.es/doclinks/pdf/visita/plano/m/2025/plano_esp.pdf?v=20250314#page=7",
+   "primary": true
+  }
  ]
 };

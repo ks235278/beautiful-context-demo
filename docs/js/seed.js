@@ -4652,6 +4652,13 @@
       credit: 'ジェフリー・チョーサーの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Geoffrey_Chaucer_(4671380)_(cropped)_02.jpg',
       summary: '中世イングランドの詩人。代表作『カンタベリー物語』には、騎士が語る「騎士の話」が含まれる。'
+    },
+    gMuseoDelPrado: {
+      title: 'プラド美術館', type: '場所', year: '1819', creator: 'スペイン政府',
+      slug: 'museo-del-prado', order: 674, image: 'img/works/museo-del-prado.jpg',
+      credit: '作者 Emilio J. Rodríguez Posada／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg',
+      summary: 'スペイン・マドリードにある国立美術館。1819年に王立絵画美術館として開館した。'
     }
   };
 
@@ -27656,6 +27663,34 @@
           '<p><strong>『夏の夜の夢』のアテネ公シーシアスとヒポリタの枠組みには、チョーサーの「騎士の話」が参照されている。</strong></p>' +
           '<p>『騎士の話』では、アマゾンを征服したシーシアスがヒポリタを伴って帰還する。続いて、牢に囚われた二人の若い騎士が森へ逃れ、同じ女性への恋をめぐって争う。王侯の婚礼と、森で絡み合う恋と対立。その二つの舞台装置が、シェイクスピアの戯曲へ受け渡された。</p>' +
           '<p>ただし『夏の夜の夢』は「騎士の話」の翻案ではない。ロイヤル・シェイクスピア・カンパニーは、チョーサーが戯曲の枠組みを与えたと説明する。中世の物語から受け継いだ骨組みに、妖精たちや職人の劇中劇が重なり、別の夜の森が立ち上がる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-pablo-picasso--museo-del-prado',
+      createdAt: '2026-12-30T08:44:49.881Z',
+      updatedAt: '2026-12-30T08:44:49.881Z',
+      a: W.gPabloPicasso,
+      b: W.gMuseoDelPrado,
+      context: {
+        routeName: '模写から館長へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'プラド美術館での模写と任命',
+        score: [4, 4, 4, 5],
+        headline: '模写に通った館へ\n館長に任命された',
+        slug: 'pablo-picasso--museo-del-prado',
+        relation: 'パブロ・ピカソ ── プラド美術館での模写と任命 ── プラド美術館',
+        leftStation: 'ピカソ',
+        rightStation: 'プラド美術館',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1897年、ピカソはプラド美術館でベラスケスを模写するため、模写画家として登録した。約39年後、今度は同館の館長に任命される。</strong></p>' +
+          '<p>マドリードに開いたプラド美術館は、古い絵を並べる場所であると同時に、若い画家が手を動かして学ぶ現場でもあった。ピカソの登録記録には、模写の対象としてベラスケスの名が記されている。</p>' +
+          '<p>1936年、スペイン政府はピカソを館長に任命した。任命を示す文書は9月の日付で残るが、ピカソはスペインへ戻らず、実際に館長職を務めることはなかった。マドリードの館内で模写を始めた画家が、遠く離れた場所からその館の長に指名されたのである。</p>'
       }
     }
   ];
