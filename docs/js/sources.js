@@ -20298,5 +20298,25 @@ window.BC_SOURCES = {
    "url": "https://en.wikipedia.org/wiki/Convair_880",
    "primary": false
   }
+ ],
+ "emile-rousseau--jean-jacques-rousseau": [
+  {
+   "title": "Jean-Jacques Rousseau. Émile, ou de l’éducation",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://www.bnf.fr/fr/mediatheque/jean-jacques-rousseau-emile-ou-de-leducation",
+   "primary": true
+  },
+  {
+   "title": "13. Genève, 1738-1762",
+   "site": "ジュネーヴ国立公文書館",
+   "url": "https://archives-etat-ge.ch/page_de_base/13-geneve-1738-1762/",
+   "primary": true
+  },
+  {
+   "title": "Émile, ou de l'Éducation, par J.-J. Rousseau",
+   "site": "フランス国立図書館（BnF）",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb31257464x",
+   "primary": true
+  }
  ]
 };
