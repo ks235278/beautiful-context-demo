@@ -20318,5 +20318,19 @@ window.BC_SOURCES = {
    "url": "https://catalogue.bnf.fr/ark:/12148/cb31257464x",
    "primary": true
   }
+ ],
+ "george-orwell--blade-runner": [
+  {
+   "title": "Other Oceanias: a short history of Nineteen Eighty-Four adaptations",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/features/nineteen-eighty-four-adaptations",
+   "primary": false
+  },
+  {
+   "title": "Ridley Scott",
+   "site": "RSA Films",
+   "url": "https://rsafilms.com/us/directors/ridley-scott/apple-1984-319",
+   "primary": true
+  }
  ]
 };
