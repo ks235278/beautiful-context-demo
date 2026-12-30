@@ -4561,6 +4561,13 @@
       credit: '作者 Hannah／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jippensya_Ikku.jpg',
       summary: '江戸後期の戯作者、絵師。弥次郎兵衛と喜多八の旅を描く『東海道中膝栗毛』で知られる。'
+    },
+    gIchijoKaneyoshi: {
+      title: '一条兼良', type: '人物', year: '1402', creator: '公卿・古典学者（1402–1481）',
+      slug: 'ichijo-kaneyoshi', order: 661, image: 'img/works/ichijo-kaneyoshi.jpg',
+      credit: '作者 三代歌川豊国（一陽斎豊国）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E4%B8%80%E6%9D%A1%E5%85%BC%E8%89%AF%E5%83%8F%EF%BC%88%E3%80%8E%E6%96%B0%E7%B7%A8%E6%AD%8C%E4%BF%B3%E7%99%BE%E4%BA%BA%E6%92%B0%E3%80%8F%EF%BC%89.jpg',
+      summary: '室町時代の公卿・古典学者。一条家の当主として摂政・関白を務め、古典の注釈など多くの著作を残した。'
     }
   };
 
@@ -27089,6 +27096,34 @@
           '<p><strong>遠藤周作が中学時代に憧れた弥次喜多は、十返舎一九が生んだ江戸の旅のコンビである。</strong></p>' +
           '<p>遠藤が熱中したのは、一九の『東海道中膝栗毛』だった。弥次郎兵衛と喜多八を「ぐうたら人間」の象徴と見て、その生き方に憧れたと、長崎市の人物紹介は記す。二人に倣い、友人と西宮から京都まで歩こうとして途中で断念したことも紹介されている。</p>' +
           '<p>この本は1802年に刊行が始まった滑稽本で、弥次喜多が東海道を旅する失敗や笑いを、当時の口語で描いた。遠藤は戦時中に再び本を探し、二人のなかに「失われた日本人」を見ようとしたという。笑いの旅本は、少年期の憧れから、時代の空気を問い直す読書へとつながっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-godaigo-tenno--ichijo-kaneyoshi',
+      createdAt: '2026-12-30T01:11:37.790Z',
+      updatedAt: '2026-12-30T01:11:37.790Z',
+      a: W.gGodaigoTenno,
+      b: W.gIchijoKaneyoshi,
+      context: {
+        routeName: '読みの継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『諱訓抄』',
+        score: [4, 3, 4, 3],
+        headline: '皇子の読みを記した\n学者の名が残る',
+        slug: 'godaigo-tenno--ichijo-kaneyoshi',
+        relation: '後醍醐天皇 ── 『諱訓抄』 ── 一条兼良',
+        leftStation: '後醍醐天皇',
+        rightStation: '一条兼良',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>後醍醐天皇の皇子・護良親王の読みをめぐる論争に、一条兼良の著作と伝わる『諱訓抄』が関わっている。</strong></p>' +
+          '<p>護良親王の名は「もりなが」か「もりよし」か、読み方に議論がある。「なが」説の根拠の一つは、『諱訓抄』の写本に「護良」を「モリナカ」と読む注記があることだ。</p>' +
+          '<p>ただし、その読みを載せる現存写本で最古とされるのは1681年のものだ。一条兼良が生きた室町時代まで注記を遡らせられるかは疑問が残り、著者名が伝わることだけで読みの決着がつくわけではない。皇子の名の読みをめぐる手がかりは、後世の書写を経て今に届いている。</p>'
       }
     }
   ];

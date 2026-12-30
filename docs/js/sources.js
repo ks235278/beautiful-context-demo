@@ -19294,5 +19294,25 @@ window.BC_SOURCES = {
    "url": "https://www.ktr.mlit.go.jp/yokohama/tokaido/02_tokaido/04_qa/index6/answer3.htm",
    "primary": true
   }
+ ],
+ "godaigo-tenno--ichijo-kaneyoshi": [
+  {
+   "title": "後醍醐天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E9%86%8D%E9%86%90%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "一条兼良",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9D%A1%E5%85%BC%E8%89%AF",
+   "primary": false
+  },
+  {
+   "title": "一条, 兼良, 1402-1481",
+   "site": "国立国会図書館 Web NDL Authorities",
+   "url": "https://id.ndl.go.jp/auth/ndlna/00270096",
+   "primary": true
+  }
  ]
 };
