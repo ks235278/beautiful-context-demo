@@ -20278,5 +20278,25 @@ window.BC_SOURCES = {
    "url": "https://www.cbsnews.com/news/dakotas-view-of-war/",
    "primary": false
   }
+ ],
+ "elvis-presley--convair-880": [
+  {
+   "title": "Elvis Presley's Airplanes",
+   "site": "Graceland",
+   "url": "https://www.graceland.com/airplanes",
+   "primary": true
+  },
+  {
+   "title": "Destinations: Pilgrimage to Graceland",
+   "site": "AOPA",
+   "url": "https://www.aopa.org/news-and-media/all-news/2019/june/pilot/destinations-graceland",
+   "primary": false
+  },
+  {
+   "title": "Convair 880",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Convair_880",
+   "primary": false
+  }
  ]
 };

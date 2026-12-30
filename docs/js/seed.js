@@ -4813,6 +4813,13 @@
       credit: '山川健次郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kenjiro_Yamakawa_2.jpg',
       summary: '会津出身の物理学者。東京大学初の日本人理学部教授となり、日本の物理学教育の草創期を支えた。'
+    },
+    gConvair880: {
+      title: 'コンベア880', type: '乗り物', year: '1959', creator: 'コンベア',
+      slug: 'convair-880', order: 697, image: 'img/works/convair-880.jpg',
+      credit: '作者 Ken Fielding／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:JA8025_Convair_CV.880_Japan_A-l_LHR_02SEP63_(6794810645).jpg',
+      summary: 'コンベアが開発した中型ジェット旅客機。1959年に初飛行し、エルヴィス・プレスリーの専用機にもなった。'
     }
   };
 
@@ -28601,6 +28608,34 @@
           '<p><strong>スティーヴン・スピルバーグは『宇宙戦争』を作ると決めた瞬間から、ダコタ・ファニングを念頭に置いていた。</strong></p>' +
           '<p>2005年公開の映画で、ファニングはトム・クルーズ演じるレイの娘、レイチェルを演じた。映画の公式紹介では、彼女は主要キャストとして記され、物語は侵略にさらされた一家の視点から描かれる。</p>' +
           '<p>公開時のCBS Newsのインタビュー記事は、スピルバーグが製作ノートで語ったこの起用の経緯を伝えている。娘役の配役は、監督が作品を考え始めた段階から結びついていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elvis-presley--convair-880',
+      createdAt: '2026-12-30T22:41:25.175Z',
+      updatedAt: '2026-12-30T22:41:25.175Z',
+      a: W.gElvisPresley,
+      b: W.gConvair880,
+      context: {
+        routeName: 'グレイスランドの翼',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'リサ・マリー号',
+        score: [3, 4, 4, 4],
+        headline: '邸宅の隣に、\n空を渡った居間。',
+        slug: 'elvis-presley--convair-880',
+        relation: 'エルヴィス・プレスリー ── リサ・マリー号 ── コンベア880',
+        leftStation: 'エルヴィス',
+        rightStation: 'コンベア880',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>エルヴィス・プレスリーが1975年に購入したコンベア880は、娘の名を冠した「リサ・マリー号」となり、いまもグレイスランドで機内まで見学できる。</strong></p>' +
+          '<p>メンフィスのグレイスランドでは、邸宅のそばに旅客機が一機、地上にとどまっている。公式案内によれば、プレスリーは1958年製の機体を1975年4月に買い、改装に80万ドル超をかけた。居間、会議室、客室、寝室を備えた「空飛ぶグレイスランド」である。</p>' +
+          '<p>飛行機は移動の道具であると同時に、彼の暮らしを運ぶ部屋でもあった。航空界の団体AOPAの記事は、機体がデルタ航空で使われた旅客機で、購入後に家族や友人がくつろげる内装へ改められたと記す。展示機の中を歩けば、旅客機の客席配置より、持ち主の生活の間取りが先に目に入る。</p>'
       }
     }
   ];
