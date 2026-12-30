@@ -4708,6 +4708,13 @@
       credit: '生田春月の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ikuta_Shungetsu.jpg',
       summary: '米子生まれの詩人、翻訳家。『霊魂の秋』『感傷の春』などの詩集を著し、ドストエフスキーやハイネらの翻訳も手がけた。'
+    },
+    gDakotaFanning: {
+      title: 'ダコタ・ファニング', type: '人物', year: '1994', creator: '女優（1994–）',
+      slug: 'dakota-fanning', order: 682, image: 'img/works/dakota-fanning.jpg',
+      credit: '作者 Crislapi3／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Dakota_Fanning_SAG_AWARDS_2020.jpg',
+      summary: 'アメリカ合衆国の女優。2005年の映画『宇宙戦争』でレイチェル役を演じた。'
     }
   };
 
@@ -27964,6 +27971,34 @@
           '<p><strong>生田春月は詩人として知られる一方、1915年刊の『罪と罰』を生田長江と共訳している。</strong></p>' +
           '<p>鳥取県立図書館の著書案内は、春月の翻訳作品としてドストエフスキー『罪と罰』を挙げる。書誌情報では、植竹書院の「植竹文庫」第3編として同年2月に刊行され、訳者は生田長江と生田春月の二人と記録されている。</p>' +
           '<p>この版はロシア語からの直接訳ではなく、ドイツ語訳全集を底本にした翻訳だった。春月は独学で語学と文学を学び、のちに詩集『霊魂の秋』などで知られるが、この一冊では師の長江と並んで、ドストエフスキー作品を日本語へ移す仕事を担った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-war-of-the-worlds--dakota-fanning',
+      createdAt: '2026-12-30T13:49:36.499Z',
+      updatedAt: '2026-12-30T13:49:36.499Z',
+      a: W.wotw,
+      b: W.gDakotaFanning,
+      context: {
+        routeName: '原作から映画へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '2005年の映画版',
+        score: [3, 3, 4, 4],
+        headline: '火星人の物語に、\n少女の視点が加わる。',
+        slug: 'the-war-of-the-worlds--dakota-fanning',
+        relation: 'H・G・ウェルズ『宇宙戦争』 ── 2005年の映画版 ── ダコタ・ファニング',
+        leftStation: '宇宙戦争',
+        rightStation: 'ダコタ・ファニング',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>ウェルズの小説『宇宙戦争』は、2005年の映画版でダコタ・ファニングが演じる少女レイチェルの視点を迎えた。</strong></p>' +
+          '<p>映画はスティーヴン・スピルバーグ監督、トム・クルーズ主演で、ファニングはレイチェル役を担った。原作の火星人襲来を、映画は一家が生き延びようとする物語として描き直している。</p>' +
+          '<p>小説から映画への移し替えで、侵略の規模を見つめる語りは、父と子の避難行に結び直された。レイチェルを演じるファニングは、その家族の危機を子どもの側から映す役を担う。ウェルズの物語が別の時代に届くとき、戦争の恐怖は家族の経験としても語られた。</p>'
       }
     }
   ];

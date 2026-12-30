@@ -19844,5 +19844,25 @@ window.BC_SOURCES = {
    "url": "https://ci.nii.ac.jp/ncid/BA78214050",
    "primary": true
   }
+ ],
+ "the-war-of-the-worlds--dakota-fanning": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "War of the Worlds (2005)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/67276",
+   "primary": false
+  },
+  {
+   "title": "宇宙戦争 (H・G・ウェルズ)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA)",
+   "primary": false
+  }
  ]
 };
