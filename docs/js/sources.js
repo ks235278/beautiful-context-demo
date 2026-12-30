@@ -19448,5 +19448,25 @@ window.BC_SOURCES = {
    "url": "https://nickhernbooksblog.com/2022/07/04/he-was-a-giant-in-the-world-of-theatre-a-tribute-to-peter-brook/",
    "primary": true
   }
+ ],
+ "romeo-and-juliet--king-lear": [
+  {
+   "title": "Sources for the tragedies",
+   "site": "Internet Shakespeare Editions（ヴィクトリア大学）",
+   "url": "https://internetshakespeare.uvic.ca/Library/SLT/reference/sources/sourcetragedies.html",
+   "primary": false
+  },
+  {
+   "title": "Dates and sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/king-lear/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "Romeo and Juliet",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
+   "primary": true
+  }
  ]
 };
