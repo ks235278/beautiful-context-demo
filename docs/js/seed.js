@@ -4666,6 +4666,13 @@
       credit: '広津和郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kazuo_Hirotsu_01.jpg',
       summary: '明治から昭和にかけて活動した小説家・評論家。馬込文士村で宇野千代らと交流した。'
+    },
+    gAshikagaYoshinori: {
+      title: '足利義教', type: '人物', year: '1394', creator: '室町幕府第6代将軍（1394–1441）',
+      slug: 'ashikaga-yoshinori', order: 676, image: 'img/works/ashikaga-yoshinori.jpg',
+      credit: '足利義教の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%95%99%E3%81%AE%E8%8A%B1%E6%8A%BC.jpg',
+      summary: '室町幕府第6代将軍。後花園天皇の元服をめぐり、左大臣として理髪役を務めることになった。'
     }
   };
 
@@ -27754,6 +27761,34 @@
           '<p><strong>『ブラッサム』の広瀬和郎は、馬込文士村で宇野千代らと交流した広津和郎をモデルにした人物とされる。</strong></p>' +
           '<p>ドラマでは広瀬和郎を小説家として描く。公式発表で個別のモデルは明言されていないが、役名の響きや設定から広津和郎がモデルの一人とみられる、と紹介されている。ここは確定情報と推定を分けて読むところだ。</p>' +
           '<p>史実の広津は1891年生まれの小説家・評論家で、1926年ごろから馬込に住んだとされる。大田区の公式ガイドによれば、馬込文士村の中心人物だった宇野千代と交流し、仲間たちと麻雀やダンスを楽しんだ。ドラマの役名の背後には、同じ土地で文士たちが交わった時代の記憶がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ichijo-kaneyoshi--ashikaga-yoshinori',
+      createdAt: '2026-12-30T10:52:15.820Z',
+      updatedAt: '2026-12-30T10:52:15.820Z',
+      a: W.gIchijoKaneyoshi,
+      b: W.gAshikagaYoshinori,
+      context: {
+        routeName: '元服の役目',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '後花園天皇の元服',
+        score: [4, 2, 4, 5],
+        headline: '天皇の元服で、\n左大臣の席が動く。',
+        slug: 'ichijo-kaneyoshi--ashikaga-yoshinori',
+        relation: '一条兼良 ── 後花園天皇の元服 ── 足利義教',
+        leftStation: '一条兼良',
+        rightStation: '足利義教',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1432年、後花園天皇の元服をめぐり、一条兼良は摂政と左大臣の地位を二条持基と足利義教に譲ることになった。</strong></p>' +
+          '<p>元服の儀では、冠を授ける加冠役と、髪を整える理髪役が置かれた。国立国会図書館によれば、天皇の元服では加冠役を太政大臣、理髪役を左大臣かそれに準ずる者が主に務めた。</p>' +
+          '<p>後小松天皇の元服の先例を踏まえ、後花園天皇の儀式でも摂政が加冠、将軍が左大臣として理髪を担うべきだという主張が出た。兼良は摂政を二条持基に、左大臣を義教に譲ったと記録される。儀式の役割をめぐる先例が、公家の官職と将軍の地位を動かしたのである。</p>'
       }
     }
   ];

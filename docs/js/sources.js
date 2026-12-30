@@ -19712,5 +19712,31 @@ window.BC_SOURCES = {
    "url": "https://magome.machi-aruki.city.ota.tokyo.jp/spot/k-21/",
    "primary": true
   }
+ ],
+ "ichijo-kaneyoshi--ashikaga-yoshinori": [
+  {
+   "title": "一条兼良",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9D%A1%E5%85%BC%E8%89%AF",
+   "primary": false
+  },
+  {
+   "title": "第1章　公家の成人",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/kaleido/entry/31/1.html",
+   "primary": true
+  },
+  {
+   "title": "足利義教",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%95%99",
+   "primary": false
+  },
+  {
+   "title": "後花園天皇の生涯−永享四年正月一日〜十二月三十日",
+   "site": "室町・戦国時代の歴史・古文書講座",
+   "url": "https://sengokukomonjo.hatenablog.com/entry/2018/04/25/222651",
+   "primary": false
+  }
  ]
 };
