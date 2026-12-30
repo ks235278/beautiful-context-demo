@@ -20264,5 +20264,19 @@ window.BC_SOURCES = {
    "url": "https://president.jp/articles/-/28371?page=1",
    "primary": false
   }
+ ],
+ "war-of-the-worlds-2005--dakota-fanning": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "Dakota's View Of 'War'",
+   "site": "CBS News",
+   "url": "https://www.cbsnews.com/news/dakotas-view-of-war/",
+   "primary": false
+  }
  ]
 };
