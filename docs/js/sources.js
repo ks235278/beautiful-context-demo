@@ -19488,5 +19488,31 @@ window.BC_SOURCES = {
    "url": "https://www.esquire.com/jp/entertainment/drama/a74244185/didsomeonehappentomentionme-isoyama-okano-producers-interview/",
    "primary": false
   }
+ ],
+ "honore-de-balzac--somerset-maugham": [
+  {
+   "title": "Ten Novels And Their Authors",
+   "site": "Browns Books",
+   "url": "https://www.brownsbfs.co.uk/Product/Maugham-W-Somerset/Ten-Novels-And-Their-Authors/9780099286783",
+   "primary": true
+  },
+  {
+   "title": "W. Somerset Maugham — Book factsheet",
+   "site": "Diogenes Verlag",
+   "url": "https://www.diogenes.ch/factsheet2/rights?titleID=095b11b6-27ca-4a65-839b-fc8dee6a87b7",
+   "primary": true
+  },
+  {
+   "title": "オノレ・ド・バルザック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8E%E3%83%AC%E3%83%BB%E3%83%89%E3%83%BB%E3%83%90%E3%83%AB%E3%82%B6%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "サマセット・モーム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9E%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%A0",
+   "primary": false
+  }
  ]
 };

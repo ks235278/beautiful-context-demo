@@ -4603,6 +4603,13 @@
       credit: '作者 Diliff／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg',
       summary: 'イングランドのウィンザーにある城。約千年にわたり王室の居城として使われ、エリザベス2世が晩年を過ごした。'
+    },
+    gSomersetMaugham: {
+      title: 'サマセット・モーム', type: '人物', year: '1874', creator: '小説家・劇作家（1874–1965）',
+      slug: 'somerset-maugham', order: 667, image: 'img/works/somerset-maugham.jpg',
+      credit: '作者 Anefo／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:William_Somerset_Maugham_1965.jpg',
+      summary: 'イギリスの小説家、劇作家。『月と六ペンス』『人間の絆』などで知られる。'
     }
   };
 
@@ -27411,6 +27418,34 @@
           '<p><strong>現代のドラマと古典戯曲を結ぶ場所は、ロンドンのシェイクスピア・グローブ座である。</strong></p>' +
           '<p>2026年配信の『俺のこと、なんか言ってた？』は、主人公の俳優・高瀬川玄がグローブ座で『リア王』の主役を演じる場面から始まる。Netflixの公式紹介によれば、楽屋で彼は周囲の反応を気にして「俺のこと、何か言ってた？」と尋ねる。</p>' +
           '<p>一方、『ロミオとジュリエット』はシェイクスピアの戯曲で、グローブ座の公式ページにも作品として掲載されている。同ページは、ヴェローナの敵対する家の若者たちが、憎しみの連鎖の中で結びつこうとする物語と紹介する。ドラマが同作を引用した証拠は確認できない。確かめられる接点は、シェイクスピア劇を掲げる劇場という共通の舞台だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-honore-de-balzac--somerset-maugham',
+      createdAt: '2026-12-30T05:49:30.172Z',
+      updatedAt: '2026-12-30T05:49:30.172Z',
+      a: W.gHonoreDeBalzac,
+      b: W.gSomersetMaugham,
+      context: {
+        routeName: '十大小説の選者',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『世界の十大小説』',
+        score: [3, 4, 4, 4],
+        headline: '十作に選ばれた\nバルザックを天才と評す',
+        slug: 'honore-de-balzac--somerset-maugham',
+        relation: 'オノレ・ド・バルザック ── 『世界の十大小説』 ── サマセット・モーム',
+        leftStation: 'バルザック',
+        rightStation: 'モーム',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>モームは『世界の十大小説』でバルザックの『ゴリオ爺さん』を選び、彼を天才と評した。</strong></p>' +
+          '<p>きのうよく読まれた二人の記事をたどると、接点は単なる称賛にとどまらない。モームは十作を選んで作家と小説を論じる本のなかで、バルザックの代表作の一つ『ゴリオ爺さん』を取り上げている。</p>' +
+          '<p>この本が示すのは、モームがバルザックを高く評価したことに加え、作品を読む入口として作家の生涯や人物像にも目を向けたことだ。十作の一角に置かれたバルザックは、モーム自身の小説観を語る相手でもあった。</p>'
       }
     }
   ];
