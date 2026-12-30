@@ -19468,5 +19468,25 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
    "primary": true
   }
+ ],
+ "did-someone-happen-to-mention-me--romeo-and-juliet": [
+  {
+   "title": "役所広司が魅せる、衝撃の七変化！Netflixシリーズ「俺のこと、なんか言ってた？」ティーザー予告編・ティーザーアートを解禁！",
+   "site": "About Netflix",
+   "url": "https://about.netflix.com/ja/news/did-someone-happen-to-mention-me-teaser",
+   "primary": true
+  },
+  {
+   "title": "Romeo & Juliet | Explore The Play",
+   "site": "Shakespeare’s Globe",
+   "url": "https://www.shakespearesglobe.com/discover/shakespeares-plays/romeo-and-juliet/",
+   "primary": true
+  },
+  {
+   "title": "磯山晶×岡野真紀子が語る「俺のこと、なんか言ってた？」の舞台裏｜役所広司主演Netflix最新ドラマ",
+   "site": "Esquire Japan",
+   "url": "https://www.esquire.com/jp/entertainment/drama/a74244185/didsomeonehappentomentionme-isoyama-okano-producers-interview/",
+   "primary": false
+  }
  ]
 };
