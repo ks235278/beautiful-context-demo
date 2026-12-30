@@ -19434,5 +19434,19 @@ window.BC_SOURCES = {
    "url": "https://www.windsor.gov.uk/ideas-and-inspiration/royal-connections/her-majesty-queen-elizabeth-ii",
    "primary": false
   }
+ ],
+ "romeo-and-juliet--peter-brook": [
+  {
+   "title": "THEATRE & OPERA",
+   "site": "Peter Brook Foundation",
+   "url": "https://www.peterbrook.foundation/en/theatre-opera/",
+   "primary": true
+  },
+  {
+   "title": "‘He was a giant in the world of theatre’ – a tribute to Peter Brook",
+   "site": "The Prompt Book（Nick Hern Books）",
+   "url": "https://nickhernbooksblog.com/2022/07/04/he-was-a-giant-in-the-world-of-theatre-a-tribute-to-peter-brook/",
+   "primary": true
+  }
  ]
 };
