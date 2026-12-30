@@ -4778,6 +4778,13 @@
       credit: '作者 Jean-Jacques Rousseau (1712-1778)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:EmileTitle.jpeg',
       summary: 'ルソーが自然に即した教育を論じた著作。五篇からなり、成長段階に応じた教育を描く。'
+    },
+    gMyoshinji: {
+      title: '妙心寺', type: '場所', year: '1337', creator: '花園法皇',
+      slug: 'myoshinji', order: 692, image: 'img/works/myoshinji.jpg',
+      credit: '作者 Tomomarusan／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Myoshinji-temple.jpg',
+      summary: '京都市右京区にある臨済宗妙心寺派の大本山。境内には多数の塔頭がある。'
     }
   };
 
@@ -28398,6 +28405,34 @@
           '<p><strong>ロンドンで1623年に刊行されたシェイクスピアの第一フォリオには、『リチャード三世』と『ロミオとジュリエット』の両方が収められた。</strong></p>' +
           '<p>二作は刊行の歩みが異なる。『リチャード三世』は1597年に初出版され、『ロミオとジュリエット』も同じ1597年に初めて印刷されたが、その版は俳優の記憶から再構成されたとされる。</p>' +
           '<p>第一フォリオはシェイクスピアの死から七年後、友人で元同僚のジョン・ヘミングとヘンリー・コンデルが戯曲を集めて刊行した作品集である。二作はそこで同じ本に入り、初期の単独刊本とは別のかたちで後世へ受け渡された。</p>'
+      }
+    },
+
+    {
+      id: 'seed-date-masamune--myoshinji',
+      createdAt: '2026-12-30T19:48:41.815Z',
+      updatedAt: '2026-12-30T19:48:41.815Z',
+      a: W.gDateMasamune,
+      b: W.gMyoshinji,
+      context: {
+        routeName: '塔頭の庇護',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '蟠桃院',
+        score: [4, 4, 4, 4],
+        headline: '仙台の武将が、\n京都の塔頭を支えた。',
+        slug: 'date-masamune--myoshinji',
+        relation: '伊達政宗 ── 蟠桃院 ── 妙心寺',
+        leftStation: '伊達政宗',
+        rightStation: '妙心寺',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>伊達政宗は妙心寺の塔頭・蟠桃院の大檀越となり、伊達家の菩提寺とした。</strong></p>' +
+          '<p>妙心寺は京都市右京区にある臨済宗妙心寺派の大本山で、境内には多くの塔頭が並ぶ。その一つ、蟠桃院は1601年に創建され、政宗が大檀越に加わったことで伊達家の菩提寺となった。</p>' +
+          '<p>寺と政宗を結ぶのは、京都に残る墓所の名だけではない。東京国立博物館の妙心寺展作品リストには、江戸時代の「伊達政宗夫妻像」が蟠桃院蔵として記録されている。政宗の信仰が、塔頭への庇護と家の菩提寺というかたちで、寺の歴史に刻まれている。</p>'
       }
     }
   ];

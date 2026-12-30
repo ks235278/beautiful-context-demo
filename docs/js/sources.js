@@ -20146,5 +20146,31 @@ window.BC_SOURCES = {
    "url": "https://www.rsc.org.uk/romeo-and-juliet/about-the-play/dates-and-sources",
    "primary": false
   }
+ ],
+ "date-masamune--myoshinji": [
+  {
+   "title": "伊達政宗",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E6%94%BF%E5%AE%97",
+   "primary": false
+  },
+  {
+   "title": "妙心寺",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%BF%83%E5%AF%BA",
+   "primary": false
+  },
+  {
+   "title": "開山無相大師650年遠諱記念特別展「妙心寺」作品リスト",
+   "site": "東京国立博物館",
+   "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=63",
+   "primary": true
+  },
+  {
+   "title": "妙心寺について",
+   "site": "妙心寺",
+   "url": "https://www.myoshinji.or.jp/about_zen/kyougi/about-myoshinji",
+   "primary": true
+  }
  ]
 };
