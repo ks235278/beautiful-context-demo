@@ -4715,6 +4715,13 @@
       credit: '作者 Crislapi3／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Dakota_Fanning_SAG_AWARDS_2020.jpg',
       summary: 'アメリカ合衆国の女優。2005年の映画『宇宙戦争』でレイチェル役を演じた。'
+    },
+    gTenjiTenno: {
+      title: '天智天皇', type: '人物', year: '626', creator: '天皇（626–672）',
+      slug: 'tenji-tenno', order: 683, image: 'img/works/tenji-tenno.jpg',
+      credit: '作者 Kanō Tan\'yū／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Emperor_Tenji_(Kanou_Tanyuu).jpg',
+      summary: '日本の第38代天皇。中大兄皇子として政治を担い、近江に都を移した。'
     }
   };
 
@@ -28027,6 +28034,34 @@
           '<p><strong>1882年、ロンドンのリーシアム劇場で『ロミオとジュリエット』を上演したヘンリー・アーヴィング一座は、六年後に『マクベス』も舞台にかけた。</strong></p>' +
           '<p>リーシアム劇場を運営した俳優ヘンリー・アーヴィングは、1878年に一座を設立し、エレン・テリーを主演女優として迎えた。二人は1882年の『ロミオとジュリエット』などでシェイクスピア劇を重ね、1888年にはアーヴィングがマクベス、テリーがマクベス夫人を演じた。</p>' +
           '<p>その『マクベス』は1888年12月29日に初日を迎え、舞台装置や衣装に歴史考証を取り入れた大規模な演出となった。恋に向かう若者たちの劇から、権力をめぐる悲劇へ。同じ劇場と一座が、シェイクスピアの異なる世界を六年隔ててロンドンの観客に届けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-temmu-tenno--tenji-tenno',
+      createdAt: '2026-12-30T14:42:07.038Z',
+      updatedAt: '2026-12-30T14:42:07.038Z',
+      a: W.gTemmuTenno,
+      b: W.gTenjiTenno,
+      context: {
+        routeName: '皇位継承線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '壬申の乱',
+        score: [4, 3, 5, 5],
+        headline: '兄の死後、\n弟は兵を挙げた。',
+        slug: 'temmu-tenno--tenji-tenno',
+        relation: '天武天皇 ── 壬申の乱 ── 天智天皇',
+        leftStation: '天武天皇',
+        rightStation: '天智天皇',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>天智天皇の死の翌年、弟の大海人皇子は壬申の乱で天智の子・大友皇子を破り、翌年に天武天皇として即位した。</strong></p>' +
+          '<p>天智は大友皇子を太政大臣に任じた一方、病床では大海人皇子を後継者に指名したとされる。大海人はその申し出を辞退して吉野へ移り、天智の崩御後に挙兵した。</p>' +
+          '<p>672年の戦いは、兄の後継をめぐる争いから起きた。天智の子と弟が対立し、勝者が天皇となる。天智と天武は、兄弟でありながら皇位継承の転換点をはさんで向き合う関係にあった。</p>'
       }
     }
   ];

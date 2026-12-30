@@ -19878,5 +19878,31 @@ window.BC_SOURCES = {
    "url": "https://www.rsc.org.uk/macbeth/",
    "primary": false
   }
+ ],
+ "temmu-tenno--tenji-tenno": [
+  {
+   "title": "壬申の乱",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/ikasu-nara/fukabori/detail12/index.html",
+   "primary": true
+  },
+  {
+   "title": "天武天皇",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/ikasu-nara/ijin/tenmu/index.html",
+   "primary": true
+  },
+  {
+   "title": "天武天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%AD%A6%E5%A4%A9%E7%9A%87",
+   "primary": false
+  },
+  {
+   "title": "天智天皇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%99%BA%E5%A4%A9%E7%9A%87",
+   "primary": false
+  }
  ]
 };
