@@ -19804,5 +19804,25 @@ window.BC_SOURCES = {
    "url": "https://www.pbs.org/wnet/americanmasters/john-cassavetes-about-john-cassavetes/548/",
    "primary": true
   }
+ ],
+ "shinichiro-nakamura--shuichi-kato": [
+  {
+   "title": "第5部 大学時代",
+   "site": "立命館大学図書館",
+   "url": "https://www.ritsumei.ac.jp/lib/f09/040/060/",
+   "primary": true
+  },
+  {
+   "title": "1946 : 文学的考察",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000686064",
+   "primary": true
+  },
+  {
+   "title": "加藤周一先生の経歴と写真",
+   "site": "立命館大学図書館",
+   "url": "https://www.ritsumei.ac.jp/lib/b07/020/030/",
+   "primary": true
+  }
  ]
 };

@@ -4694,6 +4694,13 @@
       credit: '作者 NBC Television／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Cassavetes_as_Johnny_Staccato_1959.jpg',
       summary: 'アメリカの俳優、映画監督。自発的で親密な作風の自主映画を手がけ、後続の映画作家に影響を与えた。'
+    },
+    gShuichiKato: {
+      title: '加藤周一', type: '人物', year: '1919', creator: '評論家・著作家（1919–2008）',
+      slug: 'shuichi-kato', order: 680, image: 'img/works/shuichi-kato.jpg',
+      credit: '加藤周一の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sh%C5%ABichi_Kat%C5%8D,_circa_1942.jpg',
+      summary: '日本の評論家・著作家。東京帝国大学医学部で医学を学び、文学や文化、社会について幅広く論じた。'
     }
   };
 
@@ -27894,6 +27901,34 @@
           '<p><strong>ジョン・カサヴェテスの即興的で会話の弾む作風は、マーティン・スコセッシの脚本や制作に影響を与えた。</strong></p>' +
           '<p>カサヴェテスはハリウッドの外で映画を作る可能性を示し、MoMAはその作品がスコセッシら一世代の映画作家に続く粗削りな美学と心理的主題を形づくったと記す。影響は、作品の題材を借りることより、俳優のやりとりや場面の呼吸を信じる方法にあった。</p>' +
           '<p>スコセッシの初長編は、ニューヨーク大学で始めた『I Call First』を改稿し、『ドアをノックするのは誰？』として公開された。師ハイグ・マノージアンからはイタリア人を描くなと言われる一方、カサヴェテスは「自分の知っていることを撮れ」と勧めたと、全米人文科学基金の伝記は伝えている。若い監督が自分の場所へ戻る選択にも、先輩の言葉が残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shinichiro-nakamura--shuichi-kato',
+      createdAt: '2026-12-30T12:33:23.665Z',
+      updatedAt: '2026-12-30T12:33:23.665Z',
+      a: W.gShinichiroNakamura,
+      b: W.gShuichiKato,
+      context: {
+        routeName: '医学から詩へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'マチネ・ポエティク',
+        score: [3, 4, 4, 4],
+        headline: '医学を学ぶ青年が、\n詩の仲間になった。',
+        slug: 'shinichiro-nakamura--shuichi-kato',
+        relation: '中村真一郎 ── マチネ・ポエティク ── 加藤周一',
+        leftStation: '中村真一郎',
+        rightStation: '加藤周一',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>医学を学んでいた加藤周一は、中村真一郎らと詩の朗読会「マチネ・ポエティク」を結成した。</strong></p>' +
+          '<p>立命館大学図書館の展示によると、加藤らは1942年秋、詩歌や小説、評論を朗読する集まりを始めた。フランス文学を好み、戦争に疑問や批判を持つ若者たちが、主に加藤の家に月一度集まったという。</p>' +
+          '<p>彼らが力を注いだのは、脚韻を取り入れた定型詩だった。加藤は医学部の学生として医学を学ぶ一方、文学部のフランス文学研究室にも出入りしていた。1947年刊の『1946・文学的考察』は加藤、中村、福永武彦の共著として国立国会図書館に登録されている。医学の講義と詩の朗読会は、同じ青年の時間の中に並んでいた。</p>'
       }
     }
   ];
