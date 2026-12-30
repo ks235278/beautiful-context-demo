@@ -27265,6 +27265,34 @@
           '<p>1905年、特許局員だったアインシュタインは特殊相対性理論を発表した。プランクはその意義を認め、1905〜06年の冬学期にベルリンの物理学コロキウムで理論を紹介した。</p>' +
           '<p>新しい理論が学界に届くには、提案する人だけでなく、読み解き、議論の場へ運ぶ人も要る。プランクの支持と紹介は、相対性理論が物理学者たちの検討に入る早いきっかけの一つとなった。彼自身も後に、アインシュタインをベルリンへ招くなど、二人の関係は学術的な後押しへ続いていく。</p>'
       }
+    },
+
+    {
+      id: 'seed-romeo-and-juliet--william-shakespeare',
+      createdAt: '2026-12-30T03:39:42.589Z',
+      updatedAt: '2026-12-30T03:39:42.589Z',
+      a: W.gRomeoAndJuliet,
+      b: W.lShakespeare,
+      context: {
+        routeName: '初版の作者欄',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '1597年の初版',
+        score: [2, 4, 3, 5],
+        headline: '初版に記された名、\n戯曲を結ぶ作者。',
+        slug: 'romeo-and-juliet--william-shakespeare',
+        relation: '『ロミオとジュリエット』 ── 1597年の初版 ── ウィリアム・シェイクスピア',
+        leftStation: 'ロミオとジュリエット',
+        rightStation: 'シェイクスピア',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>『ロミオとジュリエット』の1597年初版は、資料上の作者をウィリアム・シェイクスピアと記している。</strong></p>' +
+          '<p>この初版は『An excellent conceited tragedie of Romeo and Iuliet』の題でロンドンに刊行された。現存する一冊は大英図書館の所蔵で、Folger Shakespeare Libraryの資料サイトが書誌情報を公開している。</p>' +
+          '<p>初版は後の版と長さや言葉、劇の構成に違いがある。Folgerの編集者たちは、1597年の初出から1623年の第一二折本への収録まで、戯曲が異なる形で印刷された経緯をたどっている。作者名は一つでも、読者に届いた本文は版を重ねるなかで揺れ動いた。</p>'
+      }
     }
   ];
 

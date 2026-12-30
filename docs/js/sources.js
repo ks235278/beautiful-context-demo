@@ -19406,5 +19406,19 @@ window.BC_SOURCES = {
    "url": "https://www.mpg.de/8241451/max-planck",
    "primary": true
   }
+ ],
+ "romeo-and-juliet--william-shakespeare": [
+  {
+   "title": "Romeo and Juliet, first edition",
+   "site": "Shakespeare Documented（Folger Shakespeare Library）",
+   "url": "https://shakespearedocumented.folger.edu/resource/document/romeo-and-juliet-first-edition",
+   "primary": true
+  },
+  {
+   "title": "An Introduction to This Text: Romeo and Juliet",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/an-introduction-to-this-text/",
+   "primary": false
+  }
  ]
 };
