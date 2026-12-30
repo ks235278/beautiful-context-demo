@@ -19784,5 +19784,25 @@ window.BC_SOURCES = {
    "url": "https://www.kyotoprize.org/laureates/tamasaburo_bando/",
    "primary": true
   }
+ ],
+ "martin-scorsese--john-cassavetes": [
+  {
+   "title": "Martin Scorsese",
+   "site": "National Endowment for the Humanities",
+   "url": "https://www.neh.gov/about/awards/jefferson-lecture/martin-scorsese-biography",
+   "primary": true
+  },
+  {
+   "title": "John Cassavetes: From the Archive",
+   "site": "MoMA",
+   "url": "https://www.moma.org/calendar/film/836",
+   "primary": true
+  },
+  {
+   "title": "John Cassavetes | About John Cassavetes",
+   "site": "PBS American Masters",
+   "url": "https://www.pbs.org/wnet/americanmasters/john-cassavetes-about-john-cassavetes/548/",
+   "primary": true
+  }
  ]
 };

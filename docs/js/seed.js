@@ -4687,6 +4687,13 @@
       credit: '作者 大臣官房人事課／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shinichi_Morita_cropped_2_Shinichi_Morita_201911.jpg',
       summary: '歌舞伎の女形として活躍する俳優、演出家、映画監督。アンジェイ・ワイダ演出の舞台『ナスターシャ』とその映画版に主演した。'
+    },
+    gJohnCassavetes: {
+      title: 'ジョン・カサヴェテス', type: '人物', year: '1929', creator: '俳優・映画監督（1929–1989）',
+      slug: 'john-cassavetes', order: 679, image: 'img/works/john-cassavetes.jpg',
+      credit: '作者 NBC Television／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Cassavetes_as_Johnny_Staccato_1959.jpg',
+      summary: 'アメリカの俳優、映画監督。自発的で親密な作風の自主映画を手がけ、後続の映画作家に影響を与えた。'
     }
   };
 
@@ -27859,6 +27866,34 @@
           '<p><strong>1989年、東京でワイダが演出した舞台『ナスターシャ』に、坂東玉三郎が主演した。五年後、その共同作業はワルシャワで映画になった。</strong></p>' +
           '<p>原作はドストエフスキーの『白痴』。ワイダは京都で『椿姫』の玉三郎を見たことをきっかけに、男と女の二役を一人の俳優が演じる構想を抱いたと語っている。舞台はまず東京、次いで大阪で上演され、映画はその舞台を記録するために作られたという。</p>' +
           '<p>1994年の映画で玉三郎が演じたのは、ナスターシャとムイシュキン公爵の二役である。ポーランドと日本をまたいだ作品は、ワイダの映画史に加わると同時に、歌舞伎の女形がドストエフスキーの人物たちを引き受けた記録にもなった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-martin-scorsese--john-cassavetes',
+      createdAt: '2026-12-30T12:07:23.535Z',
+      updatedAt: '2026-12-30T12:07:23.535Z',
+      a: W.gMartinScorsese,
+      b: W.gJohnCassavetes,
+      context: {
+        routeName: '受け継ぐ作法',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '即興的な作風',
+        score: [3, 4, 4, 5],
+        headline: '即興の息づかいが\n次の映画へ残る',
+        slug: 'martin-scorsese--john-cassavetes',
+        relation: 'マーティン・スコセッシ ── 即興的な作風 ── ジョン・カサヴェテス',
+        leftStation: 'スコセッシ',
+        rightStation: 'カサヴェテス',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>ジョン・カサヴェテスの即興的で会話の弾む作風は、マーティン・スコセッシの脚本や制作に影響を与えた。</strong></p>' +
+          '<p>カサヴェテスはハリウッドの外で映画を作る可能性を示し、MoMAはその作品がスコセッシら一世代の映画作家に続く粗削りな美学と心理的主題を形づくったと記す。影響は、作品の題材を借りることより、俳優のやりとりや場面の呼吸を信じる方法にあった。</p>' +
+          '<p>スコセッシの初長編は、ニューヨーク大学で始めた『I Call First』を改稿し、『ドアをノックするのは誰？』として公開された。師ハイグ・マノージアンからはイタリア人を描くなと言われる一方、カサヴェテスは「自分の知っていることを撮れ」と勧めたと、全米人文科学基金の伝記は伝えている。若い監督が自分の場所へ戻る選択にも、先輩の言葉が残った。</p>'
       }
     }
   ];
