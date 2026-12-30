@@ -19268,5 +19268,31 @@ window.BC_SOURCES = {
    "url": "https://theasc.com/news/nolan-thomas-and-van-hoytema-discuss-dunkirk-at-clubhouse/",
    "primary": false
   }
+ ],
+ "shusaku-endo--jippensha-ikku": [
+  {
+   "title": "おどけと哀しみの原点 戦争体験と狐狸庵の誕生",
+   "site": "長崎市",
+   "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/40576.pdf",
+   "primary": true
+  },
+  {
+   "title": "遠藤周作",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E5%91%A8%E4%BD%9C",
+   "primary": false
+  },
+  {
+   "title": "十返舎一九",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E8%BF%94%E8%88%8E%E4%B8%80%E4%B9%9D",
+   "primary": false
+  },
+  {
+   "title": "「東海道中膝栗毛」って、どんな本なのですか？",
+   "site": "国土交通省 関東地方整備局 横浜国道事務所",
+   "url": "https://www.ktr.mlit.go.jp/yokohama/tokaido/02_tokaido/04_qa/index6/answer3.htm",
+   "primary": true
+  }
  ]
 };

@@ -4554,6 +4554,13 @@
       credit: '作者 Attributed to John de Critz／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:JamesIEngland.jpg',
       summary: 'ステュアート朝の君主。スコットランド王ジェームズ6世として即位し、1603年にイングランド王位を継承した。'
+    },
+    gJippenshaIkku: {
+      title: '十返舎一九', type: '人物', year: '1765', creator: '戯作者・絵師（1765–1831）',
+      slug: 'jippensha-ikku', order: 660, image: 'img/works/jippensha-ikku.jpg',
+      credit: '作者 Hannah／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jippensya_Ikku.jpg',
+      summary: '江戸後期の戯作者、絵師。弥次郎兵衛と喜多八の旅を描く『東海道中膝栗毛』で知られる。'
     }
   };
 
@@ -27054,6 +27061,34 @@
           '<p><strong>2017年の映画『ダンケルク』で、クリストファー・ノーランは監督を務め、ホイテ・ヴァン・ホイテマは撮影監督として組んだ。</strong></p>' +
           '<p>舞台は第二次世界大戦中の1940年、フランス北部の港町ダンケルクからの撤退である。制作資料によれば、ノーランは陸・海・空の視点と異なる時間幅を編み、観客を現場に置くような映画を目指した。</p>' +
           '<p>撮影は2016年5月、ダンケルクで始まった。ヴァン・ホイテマはIMAXと65ミリのフィルムカメラを用い、可能な限り自然光で撮る方針をノーランと共有した。『インターステラー』での大判撮影の経験を踏まえ、船や飛行機へのカメラ搭載にも取り組んだと、撮影素材を提供したコダックの記事は記している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shusaku-endo--jippensha-ikku',
+      createdAt: '2026-12-30T00:44:39.272Z',
+      updatedAt: '2026-12-30T00:44:39.272Z',
+      a: W.gShusakuEndo,
+      b: W.gJippenshaIkku,
+      context: {
+        routeName: '膝栗毛の熱',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '『東海道中膝栗毛』',
+        score: [3, 5, 4, 4],
+        headline: '江戸の旅本が、\n少年作家の憧れに',
+        slug: 'shusaku-endo--jippensha-ikku',
+        relation: '遠藤周作 ── 『東海道中膝栗毛』 ── 十返舎一九',
+        leftStation: '遠藤周作',
+        rightStation: '十返舎一九',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>遠藤周作が中学時代に憧れた弥次喜多は、十返舎一九が生んだ江戸の旅のコンビである。</strong></p>' +
+          '<p>遠藤が熱中したのは、一九の『東海道中膝栗毛』だった。弥次郎兵衛と喜多八を「ぐうたら人間」の象徴と見て、その生き方に憧れたと、長崎市の人物紹介は記す。二人に倣い、友人と西宮から京都まで歩こうとして途中で断念したことも紹介されている。</p>' +
+          '<p>この本は1802年に刊行が始まった滑稽本で、弥次喜多が東海道を旅する失敗や笑いを、当時の口語で描いた。遠藤は戦時中に再び本を探し、二人のなかに「失われた日本人」を見ようとしたという。笑いの旅本は、少年期の憧れから、時代の空気を問い直す読書へとつながっていた。</p>'
       }
     }
   ];
