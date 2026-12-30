@@ -19626,5 +19626,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%82%AC%E3%82%A6%E3%82%B9",
    "primary": false
   }
+ ],
+ "a-midsummer-nights-dream--geoffrey-chaucer": [
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "1.2 The Knight's Tale",
+   "site": "Harvard's Geoffrey Chaucer Website",
+   "url": "https://chaucer.fas.harvard.edu/pages/knights-tale",
+   "primary": false
+  },
+  {
+   "title": "ジェフリー・チョーサー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%95%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%81%E3%83%A7%E3%83%BC%E3%82%B5%E3%83%BC",
+   "primary": false
+  }
  ]
 };

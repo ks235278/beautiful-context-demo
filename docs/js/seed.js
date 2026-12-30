@@ -4645,6 +4645,13 @@
       credit: '作者 Christian Albrecht Jensen／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg',
       summary: 'ドイツの数学者、天文学者、物理学者。数論や幾何学をはじめ、幅広い分野に大きな業績を残した。'
+    },
+    gGeoffreyChaucer: {
+      title: 'ジェフリー・チョーサー', type: '人物', year: '1343', creator: '詩人（1343–1400）',
+      slug: 'geoffrey-chaucer', order: 673, image: 'img/works/geoffrey-chaucer.jpg',
+      credit: 'ジェフリー・チョーサーの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Geoffrey_Chaucer_(4671380)_(cropped)_02.jpg',
+      summary: '中世イングランドの詩人。代表作『カンタベリー物語』には、騎士が語る「騎士の話」が含まれる。'
     }
   };
 
@@ -27621,6 +27628,34 @@
           '<p><strong>アインシュタインは、ドストエフスキーから科学者の誰よりも多くを得る、と語り、その比較にガウスの名を挙げたと伝えられる。</strong></p>' +
           '<p>この言葉は、アレクサンダー・モスコフスキーが1921年の著書『Einstein the Searcher』で記した対話にある。アインシュタインは、当時もっとも関心を寄せる作家としてドストエフスキーを挙げ、「どの科学者よりも、ガウスよりも多くを与えてくれる」と述べた。</p>' +
           '<p>ただし、これは数学の業績を順位づけた発言ではない。モスコフスキーの記録では、アインシュタインは芸術がもたらす倫理的な高揚を語り、ガウスの幾何学もまた他者に置き換えがたい仕事だったと認めている。二人は、科学と文学という別の道から、アインシュタインの知的な世界に並んでいたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-a-midsummer-nights-dream--geoffrey-chaucer',
+      createdAt: '2026-12-30T08:18:41.479Z',
+      updatedAt: '2026-12-30T08:18:41.479Z',
+      a: W.gAMidsummerNightsDream,
+      b: W.gGeoffreyChaucer,
+      context: {
+        routeName: '騎士の話から',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『カンタベリー物語』の「騎士の話」',
+        score: [4, 3, 4, 4],
+        headline: '森へ続く道は、\n騎士の物語から。',
+        slug: 'a-midsummer-nights-dream--geoffrey-chaucer',
+        relation: '『夏の夜の夢』 ── 『カンタベリー物語』の「騎士の話」 ── ジェフリー・チョーサー',
+        leftStation: '夏の夜の夢',
+        rightStation: 'チョーサー',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>『夏の夜の夢』のアテネ公シーシアスとヒポリタの枠組みには、チョーサーの「騎士の話」が参照されている。</strong></p>' +
+          '<p>『騎士の話』では、アマゾンを征服したシーシアスがヒポリタを伴って帰還する。続いて、牢に囚われた二人の若い騎士が森へ逃れ、同じ女性への恋をめぐって争う。王侯の婚礼と、森で絡み合う恋と対立。その二つの舞台装置が、シェイクスピアの戯曲へ受け渡された。</p>' +
+          '<p>ただし『夏の夜の夢』は「騎士の話」の翻案ではない。ロイヤル・シェイクスピア・カンパニーは、チョーサーが戯曲の枠組みを与えたと説明する。中世の物語から受け継いだ骨組みに、妖精たちや職人の劇中劇が重なり、別の夜の森が立ち上がる。</p>'
       }
     }
   ];
