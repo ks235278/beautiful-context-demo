@@ -4575,6 +4575,13 @@
       credit: '作者 早川書房／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:SF-Magazine-1963-December-1.jpg',
       summary: '日本の小説家、SF作家。ショートショートを中心に多くの作品を残した。'
+    },
+    gMickJagger: {
+      title: 'ミック・ジャガー', type: '人物', year: '1943', creator: 'ミュージシャン、俳優（1943–）',
+      slug: 'mick-jagger', order: 663, image: 'img/works/mick-jagger.jpg',
+      credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg',
+      summary: 'ローリング・ストーンズのボーカルとして知られるイギリスのミュージシャン、俳優。'
     }
   };
 
@@ -27159,6 +27166,34 @@
           '<p><strong>007シリーズのヒットが生んだ亜流小説を、星新一は「悲しくなるほど安易な物まね」と評した。フレミングが1953年に生み出したボンドは、数々の小説や映画などに広がり、日本でも模倣作が注目される土台となった。</strong></p>' +
           '<p>ジェームズ・ボンドを主人公とする物語は、冷戦期のスパイ小説ブームを押し広げた。日本にも007に似た小説が多数現れ、星はその作りの粗さを『きまぐれ博物誌』で批判している。短い形式の作品を得意とし、代表作に「ボッコちゃん」などを持つ星にとって、流行に乗るだけの模倣は創作の姿勢を問うものだった。</p>' +
           '<p>星新一が亡くなったのは1997年12月30日。日付は、ボンドの成功が広げた模倣の波に対する、作家の短い異議を思い出させる。彼はショートショートを得意とし、目標としていた1001編を1983年に達成した。模倣への批判も、簡潔な物語を積み重ねた作家らしい、創作への目配りとして読める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-damon-hill--mick-jagger',
+      createdAt: '2026-12-30T01:59:59.010Z',
+      updatedAt: '2026-12-30T01:59:59.010Z',
+      a: W.gDamonHill,
+      b: W.gMickJagger,
+      context: {
+        routeName: 'エストリルの縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1995年ポルトガルGP',
+        score: [3, 3, 3, 4],
+        headline: 'レースの場に\nストーンズの声',
+        slug: 'damon-hill--mick-jagger',
+        relation: 'デイモン・ヒル ── 1995年ポルトガルGP ── ミック・ジャガー',
+        leftStation: 'デイモン・ヒル',
+        rightStation: 'ミック・ジャガー',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>1995年のポルトガルGPで、ミック・ジャガーはデイモン・ヒルのいるエストリルのパドックを訪れていた。</strong></p>' +
+          '<p>この接点は、機械が拾った一文だけの偶然ではない。日本語版ウィキペディアはジャガーが「陣中見舞いに訪れ」たと記し、当時の写真のキャプションにも、決勝前のグリッドでヒルとジャガーが並ぶ姿が記録されている。</p>' +
+          '<p>その日の主役はコース上の争いだった。ヒルは決勝で2位となり、ジャガーはバーニー・エクレストンに招かれて現地にいたと、F1の記録とレース回顧は伝える。ストーンズの歌声が鳴るステージから遠く離れた場所で、ふたりの名前はエストリルのレースウィークエンドに並んだ。</p>'
       }
     }
   ];
