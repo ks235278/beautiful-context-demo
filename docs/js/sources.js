@@ -19672,5 +19672,19 @@ window.BC_SOURCES = {
    "url": "https://servicios.museodelprado.es/doclinks/pdf/visita/plano/m/2025/plano_esp.pdf?v=20250314#page=7",
    "primary": true
   }
+ ],
+ "hoyte-van-hoytema--war-of-the-worlds-2005": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "New Member: Hoyte van Hoytema, ASC, FSF, NSC",
+   "site": "American Society of Cinematographers",
+   "url": "https://theasc.com/news/new-asc-member-hoyte-van-hoytema/",
+   "primary": false
+  }
  ]
 };
