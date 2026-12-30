@@ -19354,5 +19354,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AC%E3%83%BC",
    "primary": false
   }
+ ],
+ "tsubouchi-shoyo--romeo-and-juliet": [
+  {
+   "title": "明治の『ロミオとジュリエット』―シェイクスピアと日本の英語教育―",
+   "site": "CiNii Research（中央大学人文科学研究所）",
+   "url": "https://cir.nii.ac.jp/crid/1050001202715970176",
+   "primary": false
+  },
+  {
+   "title": "Romeo and Juliet",
+   "site": "Folger Shakespeare Library",
+   "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
+   "primary": true
+  },
+  {
+   "title": "幽玄音楽劇『ロミオとヂュリエット』",
+   "site": "鮭スペアレ 公式サイト",
+   "url": "https://syake-speare.com/stage_post/romeo-and-juliet/",
+   "primary": true
+  },
+  {
+   "title": "坪内逍遥",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%AA%E5%86%85%E9%80%8D%E9%81%A5",
+   "primary": false
+  }
  ]
 };

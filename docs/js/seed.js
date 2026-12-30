@@ -4582,6 +4582,13 @@
       credit: '作者 Raph_PH／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg',
       summary: 'ローリング・ストーンズのボーカルとして知られるイギリスのミュージシャン、俳優。'
+    },
+    gRomeoAndJuliet: {
+      title: '『ロミオとジュリエット』', type: '戯曲', year: '1597', creator: 'ウィリアム・シェイクスピア',
+      slug: 'romeo-and-juliet', order: 664, image: 'img/works/romeo-and-juliet.jpg',
+      credit: '作者 Ford Madox Brown／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg',
+      summary: 'シェイクスピアによる、ヴェローナの敵対する家に生まれた若い男女を描く悲劇。1597年に初めて印刷された。'
     }
   };
 
@@ -27194,6 +27201,34 @@
           '<p><strong>1995年のポルトガルGPで、ミック・ジャガーはデイモン・ヒルのいるエストリルのパドックを訪れていた。</strong></p>' +
           '<p>この接点は、機械が拾った一文だけの偶然ではない。日本語版ウィキペディアはジャガーが「陣中見舞いに訪れ」たと記し、当時の写真のキャプションにも、決勝前のグリッドでヒルとジャガーが並ぶ姿が記録されている。</p>' +
           '<p>その日の主役はコース上の争いだった。ヒルは決勝で2位となり、ジャガーはバーニー・エクレストンに招かれて現地にいたと、F1の記録とレース回顧は伝える。ストーンズの歌声が鳴るステージから遠く離れた場所で、ふたりの名前はエストリルのレースウィークエンドに並んだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-tsubouchi-shoyo--romeo-and-juliet',
+      createdAt: '2026-12-30T02:25:06.532Z',
+      updatedAt: '2026-12-30T02:25:06.532Z',
+      a: W.gTsubouchiShoyo,
+      b: W.gRomeoAndJuliet,
+      context: {
+        routeName: '海を渡る翻訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '逍遥訳と先行公開',
+        score: [4, 4, 4, 4],
+        headline: 'ヴェローナの恋を、\n逍遥、第四幕から訳す。',
+        slug: 'tsubouchi-shoyo--romeo-and-juliet',
+        relation: '坪内逍遥 ── 逍遥訳と先行公開 ── 『ロミオとジュリエット』',
+        leftStation: '坪内逍遥',
+        rightStation: 'ロミオとジュリエット',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>東京で坪内逍遥は、シェイクスピアの『ロミオとジュリエット』を訳し、刊行に先立って第四幕以降を雑誌に載せた。</strong></p>' +
+          '<p>明治の日本でこの戯曲は、まずバルコニーの場面が人々の心をとらえたと研究者は整理する。逍遥が先に選んだのは、その有名な場面を含む第二幕ではなく、第四幕以降だった。</p>' +
+          '<p>中央大学の論文要旨は、この選択を、初期の受容がバルコニー場面だけで足りるかのようだったことへの応答と読む。イングランドで1597年に初めて印刷された戯曲が、東京では翻訳の順番によって別の読み口を得た。海を渡ったのは筋だけではなく、どこから読ませるかという逍遥の判断でもあった。</p>'
       }
     }
   ];
