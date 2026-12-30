@@ -19606,5 +19606,25 @@ window.BC_SOURCES = {
    "url": "https://www.library.pref.gunma.jp/wysiwyg/file/download/1/208#page=45",
    "primary": true
   }
+ ],
+ "fyodor-dostoevsky--carl-friedrich-gauss": [
+  {
+   "title": "Einstein, the searcher; his work explained from dialogues with Einstein",
+   "site": "Internet Archive / Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Einstein%2C_the_searcher%3B_his_work_explained_from_dialogues_with_Einstein_%28IA_einsteinsearcher00moszrich%29.pdf",
+   "primary": true
+  },
+  {
+   "title": "Einstein and Dostoevski",
+   "site": "Cambridge University Press（Diogenes）",
+   "url": "https://www.cambridge.org/core/journals/diogenes/article/abs/einstein-and-dostoevski/CF5678E0BA3E3E6666D73D224204F9B9",
+   "primary": false
+  },
+  {
+   "title": "カール・フリードリヒ・ガウス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%82%AC%E3%82%A6%E3%82%B9",
+   "primary": false
+  }
  ]
 };

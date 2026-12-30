@@ -4638,6 +4638,13 @@
       credit: '石川啄木の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Takuboku_Ishikawa.jpg',
       summary: '明治期に詩や短歌を発表した歌人・詩人。歌集『一握の砂』などで知られる。'
+    },
+    gCarlFriedrichGauss: {
+      title: 'カール・フリードリヒ・ガウス', type: '人物', year: '1777', creator: '数学者・天文学者・物理学者（1777–1855）',
+      slug: 'carl-friedrich-gauss', order: 672, image: 'img/works/carl-friedrich-gauss.jpg',
+      credit: '作者 Christian Albrecht Jensen／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg',
+      summary: 'ドイツの数学者、天文学者、物理学者。数論や幾何学をはじめ、幅広い分野に大きな業績を残した。'
     }
   };
 
@@ -27586,6 +27593,34 @@
           '<p><strong>萩原朔太郎と石川啄木は、1903年に与謝野鉄幹主宰の新詩社に加わり、『明星』を足場に文学活動を始めた。</strong></p>' +
           '<p>朔太郎は前橋中学在学中、与謝野晶子の歌集『みだれ髪』を読み、短歌を書き始めた。同年、『明星』に短歌三首が載り、新詩社の同人となったと前橋文学館は年譜に記す。啄木も新詩社同人として『明星』で活動し、詩人として名を広げていった。</p>' +
           '<p>二人をつないだのは、のちに別々の表現へ向かう前の雑誌と結社である。朔太郎は口語自由詩で独自の詩風を築き、啄木は生活の現実を日常語の短歌に刻んだ。新詩社という同じ入口から、詩と短歌の異なる道が伸びた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fyodor-dostoevsky--carl-friedrich-gauss',
+      createdAt: '2026-12-30T07:53:15.227Z',
+      updatedAt: '2026-12-30T07:53:15.227Z',
+      a: W.dost,
+      b: W.gCarlFriedrichGauss,
+      context: {
+        routeName: '芸術と発見',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'アインシュタインの評価',
+        score: [5, 4, 4, 3],
+        headline: '小説家が数学者を越えた\nアインシュタインの読書',
+        slug: 'fyodor-dostoevsky--carl-friedrich-gauss',
+        relation: 'ドストエフスキー ── アインシュタインの評価 ── カール・フリードリヒ・ガウス',
+        leftStation: 'ドストエフスキー',
+        rightStation: 'ガウス',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>アインシュタインは、ドストエフスキーから科学者の誰よりも多くを得る、と語り、その比較にガウスの名を挙げたと伝えられる。</strong></p>' +
+          '<p>この言葉は、アレクサンダー・モスコフスキーが1921年の著書『Einstein the Searcher』で記した対話にある。アインシュタインは、当時もっとも関心を寄せる作家としてドストエフスキーを挙げ、「どの科学者よりも、ガウスよりも多くを与えてくれる」と述べた。</p>' +
+          '<p>ただし、これは数学の業績を順位づけた発言ではない。モスコフスキーの記録では、アインシュタインは芸術がもたらす倫理的な高揚を語り、ガウスの幾何学もまた他者に置き換えがたい仕事だったと認めている。二人は、科学と文学という別の道から、アインシュタインの知的な世界に並んでいたのである。</p>'
       }
     }
   ];
