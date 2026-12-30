@@ -19580,5 +19580,31 @@ window.BC_SOURCES = {
    "url": "https://hpmm-db.jp/artifact/",
    "primary": true
   }
+ ],
+ "hagiwara-sakutaro--ishikawa-takuboku": [
+  {
+   "title": "萩原朔太郎の説明",
+   "site": "前橋文学館",
+   "url": "https://www.maebashibungakukan.jp/sakutaro",
+   "primary": true
+  },
+  {
+   "title": "石川啄木｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/6251/index.html",
+   "primary": true
+  },
+  {
+   "title": "石川啄木",
+   "site": "偕成社",
+   "url": "https://www.kaiseisha.co.jp/authors/14069",
+   "primary": true
+  },
+  {
+   "title": "8. 詩・短歌・俳句・エッセイ",
+   "site": "群馬県立図書館",
+   "url": "https://www.library.pref.gunma.jp/wysiwyg/file/download/1/208#page=45",
+   "primary": true
+  }
  ]
 };

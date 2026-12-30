@@ -4631,6 +4631,13 @@
       credit: '作者 Taisyo／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_2008_01.JPG',
       summary: '広島市中区にある、原爆被害の資料を収集・展示する博物館。丹下健三の設計で1955年に開館した。'
+    },
+    gIshikawaTakuboku: {
+      title: '石川啄木', type: '人物', year: '1886', creator: '歌人・詩人（1886–1912）',
+      slug: 'ishikawa-takuboku', order: 671, image: 'img/works/ishikawa-takuboku.jpg',
+      credit: '石川啄木の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Takuboku_Ishikawa.jpg',
+      summary: '明治期に詩や短歌を発表した歌人・詩人。歌集『一握の砂』などで知られる。'
     }
   };
 
@@ -27551,6 +27558,34 @@
           '<p><strong>1984年5月25日、元米大統領ジミー・カーターは広島平和記念資料館を訪れ、平和へのメッセージを記帳した。</strong></p>' +
           '<p>広島市中区のこの館は、丹下健三の設計で1955年に開館した。被爆資料を集め、原爆の惨状を伝える場には、開館以来、各国の元首や平和活動家らが訪れてきた。</p>' +
           '<p>カーターの訪問は大統領退任後のものだった。資料館に残された言葉は、海の向こうから来た元大統領が、広島の記憶に応答した記録でもある。訪館日とメッセージが並んで残ることで、二者の接点は単なる名簿上の一行を越える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hagiwara-sakutaro--ishikawa-takuboku',
+      createdAt: '2026-12-30T07:27:51.463Z',
+      updatedAt: '2026-12-30T07:27:51.463Z',
+      a: W.gHagiwaraSakutaro,
+      b: W.gIshikawaTakuboku,
+      context: {
+        routeName: '新詩社の縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '新詩社',
+        score: [3, 3, 3, 4],
+        headline: '同じ新詩社から、\n詩人と歌人へ。',
+        slug: 'hagiwara-sakutaro--ishikawa-takuboku',
+        relation: '萩原朔太郎 ── 新詩社 ── 石川啄木',
+        leftStation: '朔太郎',
+        rightStation: '啄木',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>萩原朔太郎と石川啄木は、1903年に与謝野鉄幹主宰の新詩社に加わり、『明星』を足場に文学活動を始めた。</strong></p>' +
+          '<p>朔太郎は前橋中学在学中、与謝野晶子の歌集『みだれ髪』を読み、短歌を書き始めた。同年、『明星』に短歌三首が載り、新詩社の同人となったと前橋文学館は年譜に記す。啄木も新詩社同人として『明星』で活動し、詩人として名を広げていった。</p>' +
+          '<p>二人をつないだのは、のちに別々の表現へ向かう前の雑誌と結社である。朔太郎は口語自由詩で独自の詩風を築き、啄木は生活の現実を日常語の短歌に刻んだ。新詩社という同じ入口から、詩と短歌の異なる道が伸びた。</p>'
       }
     }
   ];
