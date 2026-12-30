@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/damon-hill--kenny-roberts/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/date-masamune--myoshinji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--romeo-and-juliet/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/immanuel-kant--emile-rousseau/</loc><lastmod>2026-12-31</lastmod></url>
@@ -39,7 +40,7 @@
   <url><loc>https://beautifulcontext.com/c/romeo-and-juliet--william-shakespeare/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/albert-einstein--max-planck/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tsubouchi-shoyo--romeo-and-juliet/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/damon-hill--mick-jagger/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/damon-hill--mick-jagger/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/james-bond--hoshi-shinichi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/godaigo-tenno--ichijo-kaneyoshi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shusaku-endo--jippensha-ikku/</loc><lastmod>2026-12-30</lastmod></url>
@@ -47,7 +48,7 @@
   <url><loc>https://beautifulcontext.com/c/macbeth-shakespeare--james-i-of-england/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/interstellar--hoyte-van-hoytema/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tim-burton--ray-harryhausen/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/george-harrison--damon-hill/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/george-harrison--damon-hill/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/agawa-hiroyuki--kaiko-takeshi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/godzilla-raids-again--osaka-castle/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/junichiro-tanizaki--shiga-naoya/</loc><lastmod>2026-12-30</lastmod></url>
@@ -853,6 +854,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/damon-hill/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/kenny-roberts/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/date-masamune/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/myoshinji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/richard-iii-play/</loc><lastmod>2026-12-31</lastmod></url>
@@ -919,7 +922,6 @@
   <url><loc>https://beautifulcontext.com/w/albert-einstein/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/max-planck/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsubouchi-shoyo/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/damon-hill/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/mick-jagger/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/james-bond/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hoshi-shinichi/</loc><lastmod>2026-12-30</lastmod></url>
@@ -1548,10 +1550,10 @@
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-31</lastmod></url>

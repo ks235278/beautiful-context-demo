@@ -4785,6 +4785,13 @@
       credit: '作者 Tomomarusan／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Myoshinji-temple.jpg',
       summary: '京都市右京区にある臨済宗妙心寺派の大本山。境内には多数の塔頭がある。'
+    },
+    gKennyRoberts: {
+      title: 'ケニー・ロバーツ', type: '人物', year: '1951', creator: 'モーターサイクル・レーシングライダー（1951–）',
+      slug: 'kenny-roberts', order: 693, image: 'img/works/kenny-roberts.jpg',
+      credit: '作者 Stephan Gross／CC BY 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kenny_Roberts.JPG',
+      summary: 'アメリカのモーターサイクル・レーシングライダー。1978年に500cc世界選手権を制し、以後2年連続でタイトルを獲得した。'
     }
   };
 
@@ -28433,6 +28440,34 @@
           '<p><strong>伊達政宗は妙心寺の塔頭・蟠桃院の大檀越となり、伊達家の菩提寺とした。</strong></p>' +
           '<p>妙心寺は京都市右京区にある臨済宗妙心寺派の大本山で、境内には多くの塔頭が並ぶ。その一つ、蟠桃院は1601年に創建され、政宗が大檀越に加わったことで伊達家の菩提寺となった。</p>' +
           '<p>寺と政宗を結ぶのは、京都に残る墓所の名だけではない。東京国立博物館の妙心寺展作品リストには、江戸時代の「伊達政宗夫妻像」が蟠桃院蔵として記録されている。政宗の信仰が、塔頭への庇護と家の菩提寺というかたちで、寺の歴史に刻まれている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-damon-hill--kenny-roberts',
+      createdAt: '2026-12-30T20:11:10.757Z',
+      updatedAt: '2026-12-30T20:11:10.757Z',
+      a: W.gDamonHill,
+      b: W.gKennyRoberts,
+      context: {
+        routeName: '棚のレーサー',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'タミヤ製YZR500模型',
+        score: [4, 4, 3, 4],
+        headline: '棚にいたのは、\n世界王者のYZR500。',
+        slug: 'damon-hill--kenny-roberts',
+        relation: 'デイモン・ヒル ── タミヤ製YZR500模型 ── ケニー・ロバーツ',
+        leftStation: 'デイモン・ヒル',
+        rightStation: 'ケニー・ロバーツ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>F1昇格前のデイモン・ヒルの部屋には、ケニー・ロバーツが乗ったヤマハYZR500の模型が飾られていた。</strong></p>' +
+          '<p>その接点を記したのは、ヒルの自宅訪問インタビューについての記録だ。棚にあったのはタミヤ製の12分の1スケール模型。二輪レースにも出場したヒルは、オートバイ世界グランプリのファンだったとされる。</p>' +
+          '<p>ロバーツは1951年12月31日生まれ。1978年、ヤマハYZR500でアメリカ人初の500cc世界王者となり、1980年まで三連覇した。ヒルの部屋に置かれた模型は、のちにF1世界王者となる人物の棚に、二輪の世界王者のマシンが小さく収まっていたことを伝える。</p>'
       }
     }
   ];

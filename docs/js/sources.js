@@ -20172,5 +20172,25 @@ window.BC_SOURCES = {
    "url": "https://www.myoshinji.or.jp/about_zen/kyougi/about-myoshinji",
    "primary": true
   }
+ ],
+ "damon-hill--kenny-roberts": [
+  {
+   "title": "デイモン・ヒル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%A2%E3%83%B3%E3%83%BB%E3%83%92%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "Kenny Roberts",
+   "site": "Motorsports Hall of Fame of America",
+   "url": "https://www.mshf.com/hall-of-fame/inductees/kenny-roberts.html",
+   "primary": true
+  },
+  {
+   "title": "MotoGP™ Riders | Kenny Roberts",
+   "site": "MotoGP",
+   "url": "https://www.motogp.com/en/riders/kenny-roberts/9cb1d90f-bcca-4e81-90ed-59d97b857bb3",
+   "primary": true
+  }
  ]
 };
