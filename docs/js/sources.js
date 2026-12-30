@@ -19248,5 +19248,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%99%E3%82%B9_(%E3%82%B7%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%94%E3%82%A2)",
    "primary": false
   }
+ ],
+ "christopher-nolan--hoyte-van-hoytema": [
+  {
+   "title": "“Dunkirk” Production Notes",
+   "site": "in70mm.com",
+   "url": "https://in70mm.com/presents/1970_imax/2017_dunkirk/press/index.htm",
+   "primary": true
+  },
+  {
+   "title": "Kodak large format film enables IMAX™ and 65mm capture on…",
+   "site": "Kodak",
+   "url": "https://www.kodak.com/en/motion/blog-post/dunkirk-imax/",
+   "primary": true
+  },
+  {
+   "title": "Nolan, Thomas and van Hoytema Discuss Dunkirk at Clubhouse",
+   "site": "American Society of Cinematographers",
+   "url": "https://theasc.com/news/nolan-thomas-and-van-hoytema-discuss-dunkirk-at-clubhouse/",
+   "primary": false
+  }
  ]
 };
