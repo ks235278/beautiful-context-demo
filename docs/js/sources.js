@@ -19982,5 +19982,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%82%B2%E3%82%A4%E3%83%BB%E3%83%A9%E3%83%95%E3%83%9E%E3%83%8B%E3%83%8Eフ",
    "primary": false
   }
+ ],
+ "yoshida-shoin--liang-qichao": [
+  {
+   "title": "郭 連友：梁啓超と吉田松陰",
+   "site": "お茶の水女子大学リポジトリ",
+   "url": "https://teapot.lib.ocha.ac.jp/record/6654/files/P196-206.pdf#page=5",
+   "primary": false
+  },
+  {
+   "title": "梁啟超與日本武士道",
+   "site": "2022漢學研究國際學術研討會論文集（Researchmap掲載）",
+   "url": "https://researchmap.jp/read0166945/published_papers/40818359/attachment_file.pdf#page=6",
+   "primary": false
+  },
+  {
+   "title": "吉田 松陰（よしだ しょういん）",
+   "site": "国立国会図書館 国際子ども図書館",
+   "url": "https://www.kodomo.go.jp/yareki/person/person_26.html",
+   "primary": true
+  }
  ]
 };

@@ -4743,6 +4743,13 @@
       credit: '作者 Kubey-Rembrandt Studios (Philadephia, Pennsylvania)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_cph.3a40575.jpg',
       summary: 'ロシアの作曲家、ピアニスト。交響曲やピアノ協奏曲などを残した。'
+    },
+    gLiangQichao: {
+      title: '梁啓超', type: '人物', year: '1873', creator: 'ジャーナリスト・文学者・革命家（1873–1929）',
+      slug: 'liang-qichao', order: 687, image: 'img/works/liang-qichao.jpg',
+      credit: '梁啓超の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Liang_Qichao_portrait.jpg',
+      summary: '清末から中華民国初期に活動した中国のジャーナリスト、文学者、革命家。日本亡命中に松陰の著作を読み、その思想を論じた。'
     }
   };
 
@@ -28167,6 +28174,34 @@
           '<p><strong>ポーの詩「鐘」は、コンスタンチン・バリモントのロシア語訳を経て、ラフマニノフの合唱交響曲『鐘』になった。</strong></p>' +
           '<p>ラフマニノフが手にしたのは、詩の翻訳と、これに曲をつけてはどうかという匿名の手紙だった。1913年に完成した作品は、独唱者、合唱、オーケストラのための四楽章からなる。</p>' +
           '<p>詩の四つの連は、そりの鈴、婚礼の鐘、警報の鐘、葬送の鐘へと移る。音も景色も明るさから重さへ傾いていく構成が、ポーの言葉をラフマニノフの響きへ渡す。二人を結ぶのは、鐘の音を人生の移ろいに重ねた詩の世界である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yoshida-shoin--liang-qichao',
+      createdAt: '2026-12-30T16:24:17.414Z',
+      updatedAt: '2026-12-30T16:24:17.414Z',
+      a: W.gYoshidaShoin,
+      b: W.gLiangQichao,
+      context: {
+        routeName: '海を越えた松陰',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『松陰文鈔』と吉田晋',
+        score: [4, 4, 5, 4],
+        headline: '松陰を読み、\n吉田晋を名乗る。',
+        slug: 'yoshida-shoin--liang-qichao',
+        relation: '吉田松陰 ── 『松陰文鈔』と吉田晋 ── 梁啓超',
+        leftStation: '吉田松陰',
+        rightStation: '梁啓超',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>日本亡命中の梁啓超は、吉田松陰の著作を読み、松陰と高杉晋作にちなむ「吉田晋」を名乗った。</strong></p>' +
+          '<p>梁は師の康有為から松陰の『幽室文稿』を受け取り、来日後も松陰への関心を深めた。1902年には『新民叢報』で松陰の肖像と略伝を紹介し、革命家として顕彰している。</p>' +
+          '<p>梁が松陰の遺稿を選び、評を添えて編んだ『松陰文鈔』は、上海で1906年4月に刊行された。著作を読むこと、名を借りること、そして中国の読者へ届けること。松陰の言葉は海を渡り、梁の筆を通して別の国の改革論の中に置かれた。</p>'
       }
     }
   ];
