@@ -20054,5 +20054,25 @@ window.BC_SOURCES = {
    "url": "https://www.bu.edu/library/wp-assets/finding-aids/Asimov-Isaac-809.pdf",
    "primary": true
   }
+ ],
+ "omi-otsu-no-miya--tenji-tenno": [
+  {
+   "title": "近江大津宮｜テーマ展示｜常設展示室",
+   "site": "大津市歴史博物館",
+   "url": "https://www.rekihaku.otsu.shiga.jp/event/jyousetsu/theme_6.html",
+   "primary": true
+  },
+  {
+   "title": "天智天皇｜歴史事典",
+   "site": "大津市歴史博物館",
+   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/226.html",
+   "primary": true
+  },
+  {
+   "title": "大津宮",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/narakikimanyo/2853.html",
+   "primary": true
+  }
  ]
 };
