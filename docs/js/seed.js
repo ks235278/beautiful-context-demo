@@ -4596,6 +4596,13 @@
       credit: '作者 Hugo Erfurth／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg',
       summary: 'ドイツの物理学者。黒体放射の研究からプランクの放射法則を導き、量子論の基礎を築いた。'
+    },
+    gWindsorCastle: {
+      title: 'ウィンザー城', type: '場所', year: '1070', creator: 'ウィリアム征服王',
+      slug: 'windsor-castle', order: 666, image: 'img/works/windsor-castle.jpg',
+      credit: '作者 Diliff／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg',
+      summary: 'イングランドのウィンザーにある城。約千年にわたり王室の居城として使われ、エリザベス2世が晩年を過ごした。'
     }
   };
 
@@ -27292,6 +27299,34 @@
           '<p><strong>『ロミオとジュリエット』の1597年初版は、資料上の作者をウィリアム・シェイクスピアと記している。</strong></p>' +
           '<p>この初版は『An excellent conceited tragedie of Romeo and Iuliet』の題でロンドンに刊行された。現存する一冊は大英図書館の所蔵で、Folger Shakespeare Libraryの資料サイトが書誌情報を公開している。</p>' +
           '<p>初版は後の版と長さや言葉、劇の構成に違いがある。Folgerの編集者たちは、1597年の初出から1623年の第一二折本への収録まで、戯曲が異なる形で印刷された経緯をたどっている。作者名は一つでも、読者に届いた本文は版を重ねるなかで揺れ動いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elizabeth-ii--windsor-castle',
+      createdAt: '2026-12-30T04:05:32.119Z',
+      updatedAt: '2026-12-30T04:05:32.119Z',
+      a: W.gElizabethIi,
+      b: W.gWindsorCastle,
+      context: {
+        routeName: '王室の居場所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウィンザー城',
+        score: [3, 5, 4, 5],
+        headline: '城は女王の\n帰る場所だった',
+        slug: 'elizabeth-ii--windsor-castle',
+        relation: 'エリザベス2世 ── ウィンザー城 ── ウィンザー城',
+        leftStation: 'エリザベス2世',
+        rightStation: 'ウィンザー城',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>晩年のエリザベス2世にとって、ウィンザー城は公務の場であると同時に、ロンドンを離れて過ごす「家」だった。</strong></p>' +
+          '<p>ウィンザーの観光案内によれば、彼女は春のイースターと夏のガーター勲章・ロイヤルアスコットの時期に、年二回それぞれ約一か月、城を住まいにした。王室の公式案内も、晩年に城で謁見やレセプションを開き、新型コロナ禍のあいだもここを住居としていたと記している。</p>' +
+          '<p>街の中心から見上げる城は、式典の舞台として知られる一方、女王の日々の暮らしを受け止めた場所でもあった。2022年の国葬後、棺はロング・ウォークを進み、城内の聖ジョージ礼拝堂で埋葬式が行われた。公の儀式と私的な帰宅の感覚が、同じ城の石壁の内外に重なっている。</p>'
       }
     }
   ];

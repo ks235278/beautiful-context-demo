@@ -19420,5 +19420,19 @@ window.BC_SOURCES = {
    "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/an-introduction-to-this-text/",
    "primary": false
   }
+ ],
+ "elizabeth-ii--windsor-castle": [
+  {
+   "title": "Royal Residences: Windsor Castle",
+   "site": "The Royal Family",
+   "url": "https://www.royal.uk/royal-residences-windsor-castle",
+   "primary": true
+  },
+  {
+   "title": "Her Majesty Queen Elizabeth II",
+   "site": "Visit Windsor",
+   "url": "https://www.windsor.gov.uk/ideas-and-inspiration/royal-connections/her-majesty-queen-elizabeth-ii",
+   "primary": false
+  }
  ]
 };
