@@ -19864,5 +19864,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E6%88%A6%E4%BA%89_(H%E3%83%BBG%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%BA)",
    "primary": false
   }
+ ],
+ "romeo-and-juliet--macbeth-shakespeare": [
+  {
+   "title": "Celebrity Partners — London 1888",
+   "site": "Folger Shakespeare Library Stories",
+   "url": "https://stories.folger.edu/macbeth-on-stage/london-1888/",
+   "primary": true
+  },
+  {
+   "title": "Macbeth",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/macbeth/",
+   "primary": false
+  }
  ]
 };
