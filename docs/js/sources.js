@@ -21192,5 +21192,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%89%E3%83%BB%E3%83%AC%E3%82%B6%E3%83%BC%E3%83%BB%E3%83%91%E3%83%95%E3%83%A9%E3%83%B4%E3%82%A3%E3%83%BC",
    "primary": false
   }
+ ],
+ "steven-spielberg--dakota-fanning": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "Steven Spielberg Presents Taken (2002) - About the Miniseries",
+   "site": "Amblin",
+   "url": "https://amblin.com/tv/taken/",
+   "primary": true
+  },
+  {
+   "title": "Dakota's View Of 'War'",
+   "site": "CBS News",
+   "url": "https://www.cbsnews.com/news/dakotas-view-of-war/",
+   "primary": false
+  }
  ]
 };
