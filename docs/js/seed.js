@@ -4998,6 +4998,13 @@
       credit: '作者 Fanny Schertzer／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Financiers.jpg',
       summary: 'アーモンド、卵白、焦がしバターなどを使うフランス起源の焼き菓子。小さな長方形や台形に焼かれることが多い。'
+    },
+    gCharlesIi: {
+      title: 'チャールズ2世', type: '人物', year: '1630', creator: 'イングランド、スコットランド、アイルランド王（1630–1685）',
+      slug: 'charles-ii', order: 724, image: 'img/works/charles-ii.jpg',
+      credit: '作者 John Michael Wright／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg',
+      summary: '17世紀のイングランド、スコットランド、アイルランドを治めた王。王政復古後、1661年にウェストミンスター寺院で戴冠した。'
     }
   };
 
@@ -29711,6 +29718,34 @@
           '<p><strong>卵の使い分けが、マドレーヌとフィナンシェを分ける手がかりになる。全卵を使う前者に対し、後者は卵白だけを使う。</strong></p>' +
           '<p>どちらもフランス起源の焼き菓子で、バターを使う点も共通する。だがマドレーヌは貝殻型がよく知られ、フィナンシェはアーモンドと焦がしバターの香ばしさを持つ、小ぶりの菓子として紹介される。</p>' +
           '<p>レシピの材料を見れば、似た棚に並ぶ二品の輪郭が少し変わる。卵黄も含む全卵か、卵白だけか。その違いが食感や風味にも関わり、ひと口サイズのフランス菓子を見分ける入口となる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-westminster-abbey--charles-ii',
+      createdAt: '2026-12-31T16:03:33.134Z',
+      updatedAt: '2026-12-31T16:03:33.134Z',
+      a: W.gWestminsterAbbey,
+      b: W.gCharlesIi,
+      context: {
+        routeName: '戴冠の日付',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1661年4月23日の戴冠',
+        score: [3, 3, 4, 4],
+        headline: '王冠を受けた日、\n寺院に刻まれる。',
+        slug: 'westminster-abbey--charles-ii',
+        relation: 'ウェストミンスター寺院 ── 1661年4月23日の戴冠 ── チャールズ2世',
+        leftStation: 'ウェストミンスター寺院',
+        rightStation: 'チャールズ2世',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>1661年4月23日、チャールズ2世はウェストミンスター寺院で戴冠した。スコットランド王として即位した1651年1月1日から、十年後のことである。</strong></p>' +
+          '<p>1651年1月1日、チャールズ2世はスコットランド王に即位したが、イングランド王位への復帰はすぐには果たせなかった。王政復古を経て、寺院での正式な戴冠式が実現したのは1661年だった。</p>' +
+          '<p>戴冠式を描いたロイヤル・コレクションの版画では、チャールズ2世が戴冠の瞬間と、その後に高座に座る姿の二度描かれている。日付は王位への道の節目であり、寺院はその回復を公に示す場所となった。</p>'
       }
     }
   ];

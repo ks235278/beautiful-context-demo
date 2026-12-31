@@ -21034,5 +21034,25 @@ window.BC_SOURCES = {
    "url": "https://gateaux.or.jp/ufaqs/%E3%83%95%E3%82%A3%E3%83%8A%E3%83%B3%E3%82%B7%E3%82%A8/",
    "primary": false
   }
+ ],
+ "westminster-abbey--charles-ii": [
+  {
+   "title": "Charles II",
+   "site": "Westminster Abbey",
+   "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii/",
+   "primary": true
+  },
+  {
+   "title": "チャールズ2世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA2%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  },
+  {
+   "title": "The Coronation of King Charles the II in Westminster Abbey the 23 of April 1661",
+   "site": "Royal Collection Trust",
+   "url": "https://www.rct.uk/collection/805164/the-coronation-of-king-charles-the-ii-in-westminster-abbey-the-23-of-april-1661",
+   "primary": true
+  }
  ]
 };
