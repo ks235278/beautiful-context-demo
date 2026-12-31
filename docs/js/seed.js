@@ -5068,6 +5068,13 @@
       credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yasuhiro_Nakasone_19821127.jpg',
       summary: '日本の政治家。1982年から1987年まで内閣総理大臣を務めた。'
+    },
+    gIchikawaKon: {
+      title: '市川崑', type: '人物', year: '1915', creator: '映画監督（1915–2008）',
+      slug: 'ichikawa-kon', order: 734, image: 'img/works/ichikawa-kon.jpg',
+      credit: '作者 産業経済新聞社（Sankei Shinbun Co., Ltd.）／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ichikawa-Kon-2.jpg',
+      summary: '日本映画を代表する監督の一人。『犬神家の一族』などで、映像と文字を組み合わせた独自の演出を手がけた。'
     }
   };
 
@@ -30117,6 +30124,35 @@
           '<p><strong>1983年5月、米国ウィリアムズバーグで、サッチャー英首相は中曽根康弘首相に日産の英国投資を求めた。</strong></p>' +
           '<p>二人の会話記録には、経済回復や為替、軍縮をめぐる意見交換が残る。サッチャーは日産の投資を歓迎すると述べ、中曽根は政府が民間企業に投資を促している一方、最終判断は企業にあると応じた。</p>' +
           '<p>この時点で、英国首相の働きかけと日本首相の返答は、貿易摩擦の向こうにある具体的な交渉だった。翌1984年6月、中曽根は英国を訪問し、二人はロンドン・サミットでも会う。海を隔てた首脳外交は、同盟の言葉と工場への投資の話を同じ席に置いていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-anno-hideaki--ichikawa-kon',
+      createdAt: '2026-12-31T22:48:49.171Z',
+      updatedAt: '2026-12-31T22:48:49.171Z',
+      a: W.gAnnoHideaki,
+      b: W.gIchikawaKon,
+      context: {
+        routeName: '明朝体の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『犬神家の一族』の文字演出',
+        score: [4, 3, 5, 4],
+        headline: '映画の明朝体が、\nアニメに受け継がれた。',
+        slug: 'anno-hideaki--ichikawa-kon',
+        relation: '庵野秀明 ── 『犬神家の一族』の文字演出 ── 市川崑',
+        leftStation: '庵野秀明',
+        rightStation: '市川崑',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>市川崑監督の『犬神家の一族』が作った巨大な明朝体の画面表現は、庵野秀明のアニメ作品に受け継がれた。</strong></p>' +
+          '<p>1976年公開の『犬神家の一族』では、黒地に白抜きの大きな明朝体でスタッフやキャストの名を組み、文字そのものを画面の構図にした。島根大学紀要のタイポグラフィ研究は、このレイアウトが庵野作品の表現の原型になったと指摘する。</p>' +
+          '<p>庵野は『トップをねらえ！』のプロモーション映像で、市川作品のタイトルシークエンスを意識したスタッフ名表示を行った。同研究は、のちの『新世紀エヴァンゲリオン』にも監督表記や予告題字でそのスタイルが残り、引用元を思わせながら独自の調整が加わったと分析している。</p>' +
+          '<p>受け継がれたのは、明朝体の太さだけではない。文字を画面の一部として配置し、クレジットを映像の印象に結びつける方法である。市川の映画で確立した視覚的な型は、アニメの画面に合わせて組み替えられた。</p>'
       }
     }
   ];

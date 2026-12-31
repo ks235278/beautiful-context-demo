@@ -21316,5 +21316,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88%E3%83%BB%E3%82%B5%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC",
    "primary": false
   }
+ ],
+ "anno-hideaki--ichikawa-kon": [
+  {
+   "title": "犬神家の一族",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=169&mode=0",
+   "primary": true
+  },
+  {
+   "title": "映像におけるタイポグラフィの構造分析─市川崑の明朝体表現─",
+   "site": "島根大学教育学部紀要",
+   "url": "https://ir.lib.shimane-u.ac.jp/48855/files/769#page=9",
+   "primary": false
+  },
+  {
+   "title": "庵野秀明",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BA%B5%E9%87%8E%E7%A7%80%E6%98%8E",
+   "primary": false
+  },
+  {
+   "title": "市川崑",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B4%91",
+   "primary": false
+  }
  ]
 };
