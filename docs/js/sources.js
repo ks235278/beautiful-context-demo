@@ -20704,5 +20704,25 @@ window.BC_SOURCES = {
    "url": "https://umdb.um.u-tokyo.ac.jp/DPastExh/Publish_db/1998Portrait/03/03200.html",
    "primary": true
   }
+ ],
+ "apocalypse-now--golden-bough": [
+  {
+   "title": "Apocalypse Now",
+   "site": "La Casa de la Arquitectura",
+   "url": "https://lacasadelaarquitectura.es/en/resource/apocalypse-now/c8f64b8a-2971-43e1-8458-4eb9b26c5df7",
+   "primary": false
+  },
+  {
+   "title": "The golden bough: a study in comparative religion, by J. G. Frazer",
+   "site": "University of Pennsylvania Libraries（Harvard University所蔵本デジタル化）",
+   "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Frazer_Golden_Bough_1890_v2.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "金枝篇",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%9E%9D%E7%AF%87",
+   "primary": false
+  }
  ]
 };

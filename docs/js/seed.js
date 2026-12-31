@@ -4923,6 +4923,13 @@
       credit: 'エルヴィン・フォン・ベルツの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Erwin_von_B%C3%A4lz.jpg',
       summary: 'ドイツ出身の医師。1876年に来日し、東京医学校や東京大学医学部で教えた。'
+    },
+    gGoldenBough: {
+      title: '『金枝篇』', type: '書籍', year: '1890', creator: 'ジェームズ・フレイザー',
+      slug: 'golden-bough', order: 713, image: 'img/works/golden-bough.jpg',
+      credit: '作者 Sir James George Frazer／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Goldenboughstudy01fraz_0011.jpg',
+      summary: 'ジェームズ・フレイザーが各地の神話や呪術、信仰を集めて論じた研究書。初版は1890年刊行の二巻本である。'
     }
   };
 
@@ -29215,6 +29222,34 @@
           '<p><strong>1876年にドイツから来日した医師ベルツは、日本で外交官ハインリヒ・フォン・シーボルトの親友となり、主治医も務めた。</strong></p>' +
           '<p>二人の関係は、名前が記録に並ぶだけではない。ベルツの日記には、ハインリヒ一家がベルツの別荘へ海水浴に出かけたことや、ベルツが目黒の別荘を訪ねたこと、連れ立って歌舞伎を見たことが記されている。</p>' +
           '<p>医師として日本へ招かれたベルツと、外交官として日本にいたシーボルト。ベルツは日本の美術工芸品の収集にも取り組み、二人は品を集め、守ろうとする関心も分かち合った。異国で築いた親交は、診察室の外にもひろがっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-apocalypse-now--golden-bough',
+      createdAt: '2026-12-31T07:32:04.224Z',
+      updatedAt: '2026-12-31T07:32:04.224Z',
+      a: W.apocalypse,
+      b: W.gGoldenBough,
+      context: {
+        routeName: '本棚の神話',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'カーツの机に開かれた本',
+        score: [4, 3, 4, 5],
+        headline: '戦場の映画に\n神話の本が開く',
+        slug: 'apocalypse-now--golden-bough',
+        relation: 'コッポラ『地獄の黙示録』 ── カーツの机に開かれた本 ── 『金枝篇』',
+        leftStation: '地獄の黙示録',
+        rightStation: '金枝篇',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>『地獄の黙示録』では、カーツの机にフレイザーの『金枝篇』が開かれて置かれている。</strong></p>' +
+          '<p>この本は、1890年に二巻本で刊行された神話・呪術・信仰の研究書である。題名のもとになったネーミの伝承には、金枝を得て現職の祭司を殺した者が「森の王」になるという筋立てがある。</p>' +
+          '<p>映画の画面に置かれた一冊は、戦争の物語に古い儀礼をめぐる読書の痕跡を差し込む。さらに『金枝篇』は、T・S・エリオットが『荒地』の主要な着想源として挙げた本でもあり、映画にはエリオットの詩句も引用される。小道具は、映画と書物、そして詩を結ぶ小さな本棚となっている。</p>'
       }
     }
   ];
