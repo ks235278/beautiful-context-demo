@@ -4937,6 +4937,13 @@
       credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Taruhito_Arisugawanomiya.jpg',
       summary: '幕末から明治にかけて国事に奔走し、陸軍大将や参謀総長を務めた皇族。日清戦争中に病没した。'
+    },
+    gPrinceOfWalesBattleship: {
+      title: 'プリンス・オブ・ウェールズ', type: '乗り物', year: '1939', creator: 'イギリス海軍',
+      slug: 'prince-of-wales-battleship', order: 715, image: 'img/works/prince-of-wales-battleship.jpg',
+      credit: '作者 Coote, R G G (Lt), Royal Navy official photographer／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A3869_(cropped).jpg',
+      summary: 'キング・ジョージ5世級のイギリス海軍戦艦。1941年12月、マレー沖で日本軍機の攻撃を受けた。'
     }
   };
 
@@ -29313,6 +29320,34 @@
           '<p><strong>1977年7月7日、アン王女は映画『007／私を愛したスパイ』のロンドン慈善プレミアに出席した。</strong></p>' +
           '<p>会場はレスター・スクエアのオデオン座。ボンド役のロジャー・ムーアや監督ルイス・ギルバートらも出席し、英国王室の一員がシリーズ作品の公開行事に立ち会う一夜となった。</p>' +
           '<p>この記録がつなぐのは、架空の英国諜報員と王女の私的な関係ではない。映画の公開を祝う慈善プレミアという場で、アン王女がボンド作品の出演者やスタッフと同じ場にいたという、具体的な接点である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamamoto-isoroku--prince-of-wales-battleship',
+      createdAt: '2026-12-31T08:48:16.508Z',
+      updatedAt: '2026-12-31T08:48:16.508Z',
+      a: W.gYamamotoIsoroku,
+      b: W.gPrinceOfWalesBattleship,
+      context: {
+        routeName: 'マレー沖の賭け',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'マレー沖海戦',
+        score: [4, 2, 4, 3],
+        headline: '長門の賭けは、\nマレー沖へ届いた。',
+        slug: 'yamamoto-isoroku--prince-of-wales-battleship',
+        relation: '山本五十六 ── マレー沖海戦 ── プリンス・オブ・ウェールズ',
+        leftStation: '山本五十六',
+        rightStation: 'プリンス・オブ・ウェールズ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1941年12月、戦艦長門で山本五十六は、マレー沖へ向かう英戦艦プリンス・オブ・ウェールズの戦果をめぐり、参謀の三和義勇とビールを賭けたと伝わる。</strong></p>' +
+          '<p>山本はレパルスは沈められても、プリンス・オブ・ウェールズは大破にとどまると見立てた。三和は二隻とも沈むと主張し、山本が十ダース、三和が一ダースを賭けたという。賭けの細部は、三和の回想などを引く後年の記述に残る。</p>' +
+          '<p>その朝、両艦はマレー半島東岸沖で日本軍機の攻撃を受けて沈没した。英国側の沈没調査報告も、1941年12月10日の撃沈と、戦艦プリンス・オブ・ウェールズの艦歴を記録している。長門の艦内で交わされた賭け話は、海の向こうの作戦結果を待つ時間を伝える小さな窓でもある。</p>'
       }
     }
   ];

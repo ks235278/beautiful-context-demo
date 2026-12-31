@@ -20758,5 +20758,31 @@ window.BC_SOURCES = {
    "url": "https://www.007.com/the-films/the-spy-who-loved-me",
    "primary": true
   }
+ ],
+ "yamamoto-isoroku--prince-of-wales-battleship": [
+  {
+   "title": "山本五十六",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%94%E5%8D%81%E5%85%AD",
+   "primary": false
+  },
+  {
+   "title": "プリンス・オブ・ウェールズ (戦艦)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%AB%E3%82%BA_(%E6%88%A6%E8%89%A6)",
+   "primary": false
+  },
+  {
+   "title": "HMS Prince of Wales and HMS Repulse Wreck Assessment",
+   "site": "英国議会提出資料（英国国防省委託調査）",
+   "url": "https://data.parliament.uk/DepositedPapers/Files/DEP2023-0636/FOI20190_7097_HMSPOW_repulse_FINAL.pdf",
+   "primary": true
+  },
+  {
+   "title": "Singapore Harbour, Singapore. 1941-12-08. The RN warship HMS Prince of Wales leaving the harbour ...",
+   "site": "Australian War Memorial",
+   "url": "https://www.awm.gov.au/collection/041562",
+   "primary": true
+  }
  ]
 };
