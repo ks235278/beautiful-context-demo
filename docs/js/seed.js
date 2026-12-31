@@ -4972,6 +4972,13 @@
       credit: '作者 Asasa198／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:MishimaKitaHighschool.JPG',
       summary: '静岡県三島市の高校を舞台に、仏教系男子校とカトリック系女子校の合併をめぐる人間模様を描く青春コメディ。'
+    },
+    gJonathanNolan: {
+      title: 'ジョナサン・ノーラン', type: '人物', year: '1976', creator: '脚本家（1976–）',
+      slug: 'jonathan-nolan', order: 720, image: 'img/works/jonathan-nolan.jpg',
+      credit: '作者 Jonathan_Nolan_2.jpg : Genevieve719 derivative work: RanZag／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jonathan_Nolan_2_cropped.jpg',
+      summary: 'イギリス出身の脚本家。兄クリストファーの映画作品にも脚本家として参加している。'
     }
   };
 
@@ -29517,6 +29524,34 @@
           '<p><strong>宮藤官九郎脚本の『ごめんね青春!』で、架空の東高の外観を担ったのは静岡県立三島北高校である。</strong></p>' +
           '<p>ドラマの舞台は静岡県三島市。男子校と女子校の合併をめぐる物語のなかで、校舎は登場人物たちが行き交う場所として画面に現れる。東高の名は架空でも、外観には実在の学校が使われた。</p>' +
           '<p>三島観光協会が作ったロケ地マップを紹介した記事には、三島北高校が「東高外観ロケ地」と記されている。物語の学校を立ち上げるため、街の建物が撮影場所として働いた。三島の町を歩けば、川や駅と並んで、ドラマの風景を支えた校舎にも行き当たる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-christopher-nolan--jonathan-nolan',
+      createdAt: '2026-12-31T12:38:30.445Z',
+      updatedAt: '2026-12-31T12:38:30.445Z',
+      a: W.nolan,
+      b: W.gJonathanNolan,
+      context: {
+        routeName: '短編から映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『メメント』',
+        score: [3, 4, 5, 5],
+        headline: '弟の短編が、\n兄の映画の起点に。',
+        slug: 'christopher-nolan--jonathan-nolan',
+        relation: 'クリストファー・ノーラン ── 『メメント』 ── ジョナサン・ノーラン',
+        leftStation: 'クリストファー',
+        rightStation: 'ジョナサン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>ジョナサン・ノーランの短編の着想を、兄クリストファーが映画『メメント』の脚本へと展開した。</strong></p>' +
+          '<p>ジョナサンは、被害に遭ったことを覚えていられない人物の物語を思いつき、兄に話した。クリストファーはその核を映画にできると考え、弟が短編を書き進めるあいだに脚本を執筆した。</p>' +
+          '<p>二人の作業は単純な映像化ではなかった。クリストファーは記憶障害を持つ主人公の視点に合わせ、物語を断片化して組み直した。ジョナサンの発想は残りながら、映画では時間の配置と語りの仕組みが独自の形をとった。</p>'
       }
     }
   ];

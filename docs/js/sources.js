@@ -20908,5 +20908,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%81%94%E3%82%81%E3%82%93%E3%81%AD%E9%9D%92%E6%98%A5!",
    "primary": false
   }
+ ],
+ "christopher-nolan--jonathan-nolan": [
+  {
+   "title": "Screen Writer and Director Christopher Nolan",
+   "site": "NPR（Fresh Air Archive）",
+   "url": "https://freshairarchive.org/segments/christopher-nolan",
+   "primary": true
+  },
+  {
+   "title": "Science vs. Fiction: A Conversation With Jonathan Nolan",
+   "site": "Sundance Institute",
+   "url": "https://www.sundance.org/blogs/science-vs-fiction-a-conversation-with-jonathan-nolan",
+   "primary": true
+  },
+  {
+   "title": "ジョナサン・ノーラン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%BB%E3%83%8E%E3%83%BC%E3%83%A9%E3%83%B3",
+   "primary": false
+  }
  ]
 };
