@@ -20954,5 +20954,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%82%AC%E3%83%AA%E5%8D%9A%E5%A3%AB",
    "primary": false
   }
+ ],
+ "canterbury-tales--geoffrey-chaucer": [
+  {
+   "title": "Geoffrey Chaucer's Canterbury Tales",
+   "site": "大英図書館",
+   "url": "https://www.britishlibrary.cn/en/works/canterbury-tales/",
+   "primary": true
+  },
+  {
+   "title": "Lansdowne MS 851",
+   "site": "大英図書館 Archives and Manuscripts Catalogue",
+   "url": "https://searcharchives.bl.uk/catalog/040-002078368",
+   "primary": true
+  }
  ]
 };
