@@ -21342,5 +21342,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B4%91",
    "primary": false
   }
+ ],
+ "benjamin-franklin--john-adams": [
+  {
+   "title": "Benjamin Franklin’s Inventions",
+   "site": "The Franklin Institute",
+   "url": "https://fi.edu/en/science-and-education/benjamin-franklin/inventions",
+   "primary": true
+  },
+  {
+   "title": "The United Kingdom - Countries",
+   "site": "U.S. Department of State, Office of the Historian",
+   "url": "https://history.state.gov/countries/united-kingdom",
+   "primary": true
+  },
+  {
+   "title": "ジョン・アダムズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%80%E3%83%A0%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "ベンジャミン・フランクリン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%B3",
+   "primary": false
+  }
  ]
 };

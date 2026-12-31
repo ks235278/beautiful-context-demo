@@ -5075,6 +5075,13 @@
       credit: '作者 産業経済新聞社（Sankei Shinbun Co., Ltd.）／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ichikawa-Kon-2.jpg',
       summary: '日本映画を代表する監督の一人。『犬神家の一族』などで、映像と文字を組み合わせた独自の演出を手がけた。'
+    },
+    gJohnAdams: {
+      title: 'ジョン・アダムズ', type: '人物', year: '1735', creator: '政治家・第2代アメリカ合衆国大統領（1735–1826）',
+      slug: 'john-adams', order: 735, image: 'img/works/john-adams.jpg',
+      credit: '作者 Gilbert Stuart／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Adams_Portrait.jpg',
+      summary: 'アメリカ独立期の政治家で、独立宣言の起草に加わり、のちに第2代大統領を務めた。'
     }
   };
 
@@ -30153,6 +30160,34 @@
           '<p>1976年公開の『犬神家の一族』では、黒地に白抜きの大きな明朝体でスタッフやキャストの名を組み、文字そのものを画面の構図にした。島根大学紀要のタイポグラフィ研究は、このレイアウトが庵野作品の表現の原型になったと指摘する。</p>' +
           '<p>庵野は『トップをねらえ！』のプロモーション映像で、市川作品のタイトルシークエンスを意識したスタッフ名表示を行った。同研究は、のちの『新世紀エヴァンゲリオン』にも監督表記や予告題字でそのスタイルが残り、引用元を思わせながら独自の調整が加わったと分析している。</p>' +
           '<p>受け継がれたのは、明朝体の太さだけではない。文字を画面の一部として配置し、クレジットを映像の印象に結びつける方法である。市川の映画で確立した視覚的な型は、アニメの画面に合わせて組み替えられた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-benjamin-franklin--john-adams',
+      createdAt: '2026-12-31T23:14:56.489Z',
+      updatedAt: '2026-12-31T23:14:56.489Z',
+      a: W.gBenjaminFranklin,
+      b: W.gJohnAdams,
+      context: {
+        routeName: '独立の署名',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'パリ条約（1783年）',
+        score: [3, 4, 4, 3],
+        headline: '発明家と大統領\n同じ条約に署名',
+        slug: 'benjamin-franklin--john-adams',
+        relation: 'ベンジャミン・フランクリン ── パリ条約（1783年） ── ジョン・アダムズ',
+        leftStation: 'フランクリン',
+        rightStation: 'アダムズ',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>雷を避ける避雷針を考案したベンジャミン・フランクリンと、のちの第2代大統領ジョン・アダムズは、1783年のパリ条約にアメリカ代表として署名した。</strong></p>' +
+          '<p>フランクリンは電気の実験を重ね、建物を落雷から守る避雷針を設計した発明家である。アダムズは独立戦争期の外交官で、二人はジョン・ジェイとともにイギリスとの講和交渉にあたった。</p>' +
+          '<p>条約はアメリカの独立をイギリスが認めるものだった。科学者と政治家という異なる仕事をしていた二人が、戦争を終わらせる文書に並んで署名したのである。避雷針が雷の被害を抑える道具なら、この条約は新しい国の独立を国際的に認めさせる一歩となった。</p>'
       }
     }
   ];
