@@ -5054,6 +5054,13 @@
       credit: '作者 Shampoorobot at Japanese Wikipedia aka ja:User:A16504601／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Roppongi_Hills_2013-12-01.jpg',
       summary: '東京都港区にある、オフィスや住宅、商業施設、文化施設などが集まる複合施設。'
+    },
+    gCWNicol: {
+      title: 'C・W・ニコル', type: '人物', year: '1940', creator: '作家・環境保護活動家（1940–2020）',
+      slug: 'c-w-nicol', order: 732, image: 'img/works/c-w-nicol.jpg',
+      credit: '作者 Conan Morimoto／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:C.W._Nicol_-_Headshot_in_Afan_Woodland.jpg',
+      summary: 'ウェールズ生まれの作家、ナチュラリスト、環境保護活動家。長野にアファンの森を育てた。'
     }
   };
 
@@ -30047,6 +30054,34 @@
           '<p><strong>六本木ヒルズの計画には、開業前から映画館が組み込まれていた。2003年に開いたその劇場が、現在のTOHOシネマズ六本木ヒルズである。</strong></p>' +
           '<p>森ビルは六本木ヒルズを、職・住・商・文化などの機能を徒歩圏に複合させる「文化都心」として構想した。森ビルの施設一覧では、映画館を含むけやき坂コンプレックスも、六本木ヒルズの主要施設として2003年4月に開業したと記されている。</p>' +
           '<p>当初の名はヴァージンシネマズ六本木ヒルズ。TOHOシネマズの公式発表によれば、劇場は2003年に誕生し、上映に加えて来日プレミアや国際映画祭、音楽・スポーツ中継も担ってきた。街の中を歩いて劇場へ向かうと、映画館は複合施設の一室であると同時に、文化を街へ招く入口でもあったことが見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-brian-jones--c-w-nicol',
+      createdAt: '2026-12-31T21:58:19.924Z',
+      updatedAt: '2026-12-31T21:58:19.924Z',
+      a: W.gBrianJones,
+      b: W.gCWNicol,
+      context: {
+        routeName: '学校の音',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'チェルトナムのグラマースクール',
+        score: [4, 4, 4, 5],
+        headline: '森を育てた先輩と\nストーンズの音の芽',
+        slug: 'brian-jones--c-w-nicol',
+        relation: 'ブライアン・ジョーンズ ── チェルトナムのグラマースクール ── C・W・ニコル',
+        leftStation: 'ブライアン・ジョーンズ',
+        rightStation: 'C・W・ニコル',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>チェルトナムのグラマースクールで、後輩のブライアン・ジョーンズと先輩のC・W・ニコルは同じ時間を過ごした。</strong></p>' +
+          '<p>ニコルは自身のインタビューで、ブライアンは一学年下で、二人は同じ男子校に通ったと振り返っている。学校にいたウェールズ系の生徒は740人中わずか三人で、その一人がブライアンだったという。</p>' +
+          '<p>のちにジョーンズはローリング・ストーンズの結成に加わり、シタールやサックス、ハーモニカで曲に異国の色やざらつきを足した。ニコルは自然を語り、森を育てる作家となる。校舎で隣り合った二つの世界は、片方では音のうねりに、もう片方では森の静けさに伸びていった。</p>'
       }
     }
   ];

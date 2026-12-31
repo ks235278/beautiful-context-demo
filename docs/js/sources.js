@@ -21264,5 +21264,31 @@ window.BC_SOURCES = {
    "url": "https://www.re-port.net/article/news/0000001889/",
    "primary": false
   }
+ ],
+ "brian-jones--c-w-nicol": [
+  {
+   "title": "〖インタビュー〗C.W. ニコル「道志の森に響くハーモニー」",
+   "site": "Natural High!",
+   "url": "https://www.earth-garden.jp/festival/50339/",
+   "primary": true
+  },
+  {
+   "title": "風の通り道 vol.3",
+   "site": "Audible.co.jp",
+   "url": "https://www.audible.co.jp/pd/%E9%A2%A8%E3%81%AE%E9%80%9A%E3%82%8A%E9%81%93-vol-3-%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%96%E3%83%83%E3%82%AF/B01616A8C6?intent=discovery",
+   "primary": true
+  },
+  {
+   "title": "Brian Jones (1942-1969)",
+   "site": "The Wilson Art Gallery and Museum",
+   "url": "https://wilsonmuseum.org.uk/collection/brian-jones-1942-1969/",
+   "primary": true
+  },
+  {
+   "title": "C・W・ニコル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/C%E3%83%BBW%E3%83%BB%E3%83%8B%E3%82%B3%E3%83%AB",
+   "primary": false
+  }
  ]
 };
