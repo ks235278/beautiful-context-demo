@@ -21238,5 +21238,31 @@ window.BC_SOURCES = {
    "url": "https://www.meihaku.jp/hyakunin-isshu-kajin/kajin-fujiwarano-yoshitaka/",
    "primary": false
   }
+ ],
+ "toho-cinemas--roppongi-hills": [
+  {
+   "title": "森ビル株式会社グループ 2002年度（2003年３月期）業績報告",
+   "site": "森ビル",
+   "url": "https://www.mori.co.jp/press/release/_20022003/",
+   "primary": true
+  },
+  {
+   "title": "主要ビル・施設一覧",
+   "site": "森ビル",
+   "url": "https://www.mori.co.jp/projects/buildings/",
+   "primary": true
+  },
+  {
+   "title": "ＴＯＨＯシネマズ六本木ヒルズ、2015年春リニューアル",
+   "site": "TOHOシネマズ",
+   "url": "https://www.tohotheater.jp/news/rh20140912.html",
+   "primary": true
+  },
+  {
+   "title": "森ビル、六本木ヒルズ内のシネコン「ヴァージンシネマズ」に",
+   "site": "R.E.port",
+   "url": "https://www.re-port.net/article/news/0000001889/",
+   "primary": false
+  }
  ]
 };

@@ -5047,6 +5047,13 @@
       credit: '藤原義孝の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Hyakuninisshu_050.jpg',
       summary: '平安時代中期の公家・歌人。小倉百人一首の第50番に歌が採られている。'
+    },
+    gRoppongiHills: {
+      title: '六本木ヒルズ', type: '場所', year: '2003', creator: '森ビル',
+      slug: 'roppongi-hills', order: 731, image: 'img/works/roppongi-hills.jpg',
+      credit: '作者 Shampoorobot at Japanese Wikipedia aka ja:User:A16504601／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Roppongi_Hills_2013-12-01.jpg',
+      summary: '東京都港区にある、オフィスや住宅、商業施設、文化施設などが集まる複合施設。'
     }
   };
 
@@ -30012,6 +30019,34 @@
           '<p><strong>『とと姉ちゃん』で常子と君子の名を結ぶ手がかりは、藤原義孝が詠んだ百人一首第50番の歌である。</strong></p>' +
           '<p>劇中では、二人の名は光孝天皇の歌に由来すると考えられていたが、隈井の証言で義孝の歌から採られたと分かる。朝ドラの家族の名前が、平安時代の恋歌へつながる場面だ。</p>' +
           '<p>義孝は954年生まれの公家・歌人で、百人一首には「君がため」で始まる一首が選ばれている。歌では、会う前には惜しくなかった命が、会った後には長く続いてほしいと願うものへ変わる。ドラマの名づけに重ねると、家族と長く生きたいという願いまで響いてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-toho-cinemas--roppongi-hills',
+      createdAt: '2026-12-31T21:31:54.808Z',
+      updatedAt: '2026-12-31T21:31:54.808Z',
+      a: W.gTohoCinemas,
+      b: W.gRoppongiHills,
+      context: {
+        routeName: '文化都心の映画館',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '六本木ヒルズ内の映画館',
+        score: [3, 4, 4, 5],
+        headline: '街の構想に、\n映画館もいた。',
+        slug: 'toho-cinemas--roppongi-hills',
+        relation: 'TOHOシネマズ ── 六本木ヒルズ内の映画館 ── 六本木ヒルズ',
+        leftStation: 'TOHOシネマズ',
+        rightStation: '六本木ヒルズ',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>六本木ヒルズの計画には、開業前から映画館が組み込まれていた。2003年に開いたその劇場が、現在のTOHOシネマズ六本木ヒルズである。</strong></p>' +
+          '<p>森ビルは六本木ヒルズを、職・住・商・文化などの機能を徒歩圏に複合させる「文化都心」として構想した。森ビルの施設一覧では、映画館を含むけやき坂コンプレックスも、六本木ヒルズの主要施設として2003年4月に開業したと記されている。</p>' +
+          '<p>当初の名はヴァージンシネマズ六本木ヒルズ。TOHOシネマズの公式発表によれば、劇場は2003年に誕生し、上映に加えて来日プレミアや国際映画祭、音楽・スポーツ中継も担ってきた。街の中を歩いて劇場へ向かうと、映画館は複合施設の一室であると同時に、文化を街へ招く入口でもあったことが見えてくる。</p>'
       }
     }
   ];
