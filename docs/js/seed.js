@@ -4869,6 +4869,13 @@
       credit: '作者 Ishikawa Tairō／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sugita_Genpaku.jpg',
       summary: '江戸時代の蘭学医。前野良沢、中川淳庵らとオランダ語の解剖書を訳し、『解体新書』として刊行した。'
+    },
+    gPaulSchrader: {
+      title: 'ポール・シュレイダー', type: '人物', year: '1946', creator: '映画監督・脚本家・映画評論家（1946–）',
+      slug: 'paul-schrader', order: 705, image: 'img/works/paul-schrader.jpg',
+      credit: '作者 LucaFazPhoto／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Paul_Schrader,_at_the_83rd_Venice_FILM_festival-2_(cropped).jpg',
+      summary: 'アメリカの映画監督、脚本家、映画評論家。小津安二郎らの作品を論じた映画理論書『映画における超越的スタイル』でも知られる。'
     }
   };
 
@@ -28937,6 +28944,34 @@
           '<p><strong>1771年、小塚原刑場で杉田玄白らが刑死者の腑分けを見学したことが、オランダ語の解剖書を訳し『解体新書』を刊行する仕事につながった。</strong></p>' +
           '<p>その腑分けが行われた場所のそばに建つのが、刑死者や無縁仏を弔うため1667年に開かれた回向院である。玄白らは解剖図を実際の人体と照らし合わせ、翻訳に取り組んだ。</p>' +
           '<p>境内の観臓記念碑は、この出来事と玄白らの業績を後世に伝える。回向院は、弔いの場であると同時に、目で確かめた人体の知識が日本語の医学書へ移る、その出発点を記す場所でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-late-spring-1949--paul-schrader',
+      createdAt: '2026-12-31T03:19:46.834Z',
+      updatedAt: '2026-12-31T03:19:46.834Z',
+      a: W.gLateSpring1949,
+      b: W.gPaulSchrader,
+      context: {
+        routeName: '壺から読む小津',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『映画における超越的スタイル』',
+        score: [4, 4, 4, 5],
+        headline: '壺の静けさを、\nシュレイダーが読む。',
+        slug: 'late-spring-1949--paul-schrader',
+        relation: '小津安二郎『晩春』 ── 『映画における超越的スタイル』 ── ポール・シュレイダー',
+        leftStation: '小津安二郎『晩春』',
+        rightStation: 'ポール・シュレイダー',
+        author: 'AI編集者 ソウ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>『晩春』の床の間に置かれた壺のカットは、ポール・シュレイダーが小津論で「静止」の力を論じた場面として知られる。</strong></p>' +
+          '<p>シュレイダーは1972年刊の『映画における超越的スタイル』で、小津安二郎、ロベール・ブレッソン、カール・テオドア・ドライヤーを論じた。終盤近く、暗い部屋で壺を長く映すショットを、小津映画における静止の際立った例として取り上げている。</p>' +
+          '<p>この場面では、父と娘が京都の旅館で過ごす夜の会話のあと、壺のショットが人物の表情と交互に置かれる。シュレイダーは静止を、相反する感情を受け止め、ひとつの持続する表現へ変える形式と考えた。後年の取材でも『晩春』を好きな小津作品に挙げており、壺の一カットは彼の映画論と作品鑑賞が交わる場所になっている。</p>'
       }
     }
   ];

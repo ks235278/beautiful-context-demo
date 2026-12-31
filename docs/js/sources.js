@@ -20502,5 +20502,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E7%94%B0%E7%8E%84%E7%99%BD",
    "primary": false
   }
+ ],
+ "late-spring-1949--paul-schrader": [
+  {
+   "title": "晩春 (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%99%A9%E6%98%A5_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  },
+  {
+   "title": "Why Would Ozu Cut to a Vase at the End of This Scene?",
+   "site": "No Film School",
+   "url": "https://nofilmschool.com/ozu-vase",
+   "primary": false
+  },
+  {
+   "title": "Yasujiro Ozu excelled in his quiet moments",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-2004-oct-31-ca-ozu31-story.html",
+   "primary": false
+  },
+  {
+   "title": "The Criterion Channel’s June 2024 Lineup",
+   "site": "The Criterion Collection",
+   "url": "https://www.criterion.com/current/posts/8471-the-criterion-channel-s-june-2024-lineup",
+   "primary": true
+  }
  ]
 };
