@@ -21290,5 +21290,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/C%E3%83%BBW%E3%83%BB%E3%83%8B%E3%82%B3%E3%83%AB",
    "primary": false
   }
+ ],
+ "margaret-thatcher--yasuhiro-nakasone": [
+  {
+   "title": "Record of a Conversation between the Prime Minister and the Prime Minister of Japan at Williamsburg",
+   "site": "Margaret Thatcher Foundation（英国政府記録アーカイブ）",
+   "url": "https://archive.margaretthatcher.org/PREM19/PREM19-1009.pdf#page=104",
+   "primary": true
+  },
+  {
+   "title": "「鉄の女」サッチャーと日本",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/ja/column/g00100/",
+   "primary": false
+  },
+  {
+   "title": "中曽根康弘",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9B%BD%E6%A0%B9%E5%BA%B7%E5%BC%98",
+   "primary": false
+  },
+  {
+   "title": "マーガレット・サッチャー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88%E3%83%BB%E3%82%B5%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC",
+   "primary": false
+  }
  ]
 };

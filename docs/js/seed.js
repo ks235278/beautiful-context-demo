@@ -5061,6 +5061,13 @@
       credit: '作者 Conan Morimoto／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:C.W._Nicol_-_Headshot_in_Afan_Woodland.jpg',
       summary: 'ウェールズ生まれの作家、ナチュラリスト、環境保護活動家。長野にアファンの森を育てた。'
+    },
+    gYasuhiroNakasone: {
+      title: '中曽根康弘', type: '人物', year: '1918', creator: '政治家（1918–2019）',
+      slug: 'yasuhiro-nakasone', order: 733, image: 'img/works/yasuhiro-nakasone.jpg',
+      credit: '作者 内閣官房内閣広報室／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yasuhiro_Nakasone_19821127.jpg',
+      summary: '日本の政治家。1982年から1987年まで内閣総理大臣を務めた。'
     }
   };
 
@@ -30082,6 +30089,34 @@
           '<p><strong>チェルトナムのグラマースクールで、後輩のブライアン・ジョーンズと先輩のC・W・ニコルは同じ時間を過ごした。</strong></p>' +
           '<p>ニコルは自身のインタビューで、ブライアンは一学年下で、二人は同じ男子校に通ったと振り返っている。学校にいたウェールズ系の生徒は740人中わずか三人で、その一人がブライアンだったという。</p>' +
           '<p>のちにジョーンズはローリング・ストーンズの結成に加わり、シタールやサックス、ハーモニカで曲に異国の色やざらつきを足した。ニコルは自然を語り、森を育てる作家となる。校舎で隣り合った二つの世界は、片方では音のうねりに、もう片方では森の静けさに伸びていった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-margaret-thatcher--yasuhiro-nakasone',
+      createdAt: '2026-12-31T22:22:54.774Z',
+      updatedAt: '2026-12-31T22:22:54.774Z',
+      a: W.gMargaretThatcher,
+      b: W.gYasuhiroNakasone,
+      context: {
+        routeName: '首脳外交',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウィリアムズバーグ会談',
+        score: [4, 3, 4, 4],
+        headline: '英国首相が日本へ\n日産投資を求めた',
+        slug: 'margaret-thatcher--yasuhiro-nakasone',
+        relation: 'マーガレット・サッチャー ── ウィリアムズバーグ会談 ── 中曽根康弘',
+        leftStation: 'サッチャー',
+        rightStation: '中曽根',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>1983年5月、米国ウィリアムズバーグで、サッチャー英首相は中曽根康弘首相に日産の英国投資を求めた。</strong></p>' +
+          '<p>二人の会話記録には、経済回復や為替、軍縮をめぐる意見交換が残る。サッチャーは日産の投資を歓迎すると述べ、中曽根は政府が民間企業に投資を促している一方、最終判断は企業にあると応じた。</p>' +
+          '<p>この時点で、英国首相の働きかけと日本首相の返答は、貿易摩擦の向こうにある具体的な交渉だった。翌1984年6月、中曽根は英国を訪問し、二人はロンドン・サミットでも会う。海を隔てた首脳外交は、同盟の言葉と工場への投資の話を同じ席に置いていた。</p>'
       }
     }
   ];
