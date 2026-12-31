@@ -20784,5 +20784,25 @@ window.BC_SOURCES = {
    "url": "https://www.awm.gov.au/collection/041562",
    "primary": true
   }
+ ],
+ "a-midsummer-nights-dream--romeo-and-juliet": [
+  {
+   "title": "A Midsummer Night’s Dream",
+   "site": "Shakespeare’s Globe",
+   "url": "https://www.shakespearesglobe.com/discover/william-shakespeare/shakespeares-plays/a-midsummer-nights-dream/",
+   "primary": true
+  },
+  {
+   "title": "Shakespeare as ADAPTOR / ADAPTING Shakespeare",
+   "site": "Yale Repertory Theatre",
+   "url": "https://yale-rep-assets.s3.amazonaws.com/uploads/2020/06/RandJ_study_guide.pdf",
+   "primary": true
+  },
+  {
+   "title": "Romeo and Juliet: Introduction（Excerpt）",
+   "site": "Cambridge University Press & Assessment",
+   "url": "https://assets.cambridge.org/97811084/73514/excerpt/9781108473514_excerpt.pdf",
+   "primary": true
+  }
  ]
 };
