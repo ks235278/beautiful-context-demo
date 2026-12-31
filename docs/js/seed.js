@@ -4991,6 +4991,13 @@
       credit: 'エドワード4世の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:British_School,_16th_century_-_Edward_IV_(1442-83)_-_RCIN_403435_-_Royal_Collection.jpg',
       summary: 'ヨーク家の王で、1461年と1471年に即位した。ウィンザー城の聖ジョージ礼拝堂を建設させ、自身もそこに葬られた。'
+    },
+    gFinancier: {
+      title: '『フィナンシェ』', type: '料理', year: '1890', creator: 'ラヌ',
+      slug: 'financier', order: 723, image: 'img/works/financier.jpg',
+      credit: '作者 Fanny Schertzer／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Financiers.jpg',
+      summary: 'アーモンド、卵白、焦がしバターなどを使うフランス起源の焼き菓子。小さな長方形や台形に焼かれることが多い。'
     }
   };
 
@@ -29676,6 +29683,34 @@
           '<p><strong>H・G・ウェルズの小説『宇宙戦争』は、2005年のスティーヴン・スピルバーグ監督作となり、ダコタ・ファニングが娘レイチェルを演じた。</strong></p>' +
           '<p>映画の公式紹介によれば、これはウェルズの小説をもとにした現代版である。ファニングは、地球への侵略を逃れようとする米国の一家の物語で、トム・クルーズ演じるレイの幼い娘を担った。</p>' +
           '<p>小説の作者と映画の出演者は、作品の翻案を介して結ばれる。ウェルズが描いた侵略譚は、時代と舞台を移し、2005年の映画では父と子の逃避行として観客の前に現れた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-madeleine--financier',
+      createdAt: '2026-12-31T15:40:49.814Z',
+      updatedAt: '2026-12-31T15:40:49.814Z',
+      a: W.gMadeleine,
+      b: W.gFinancier,
+      context: {
+        routeName: '卵の使い分け',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '卵の部位',
+        score: [3, 4, 3, 5],
+        headline: '卵ひとつで\nふたつの焼き菓子',
+        slug: 'madeleine--financier',
+        relation: 'マドレーヌ ── 卵の部位 ── フィナンシェ',
+        leftStation: 'マドレーヌ',
+        rightStation: 'フィナンシェ',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>卵の使い分けが、マドレーヌとフィナンシェを分ける手がかりになる。全卵を使う前者に対し、後者は卵白だけを使う。</strong></p>' +
+          '<p>どちらもフランス起源の焼き菓子で、バターを使う点も共通する。だがマドレーヌは貝殻型がよく知られ、フィナンシェはアーモンドと焦がしバターの香ばしさを持つ、小ぶりの菓子として紹介される。</p>' +
+          '<p>レシピの材料を見れば、似た棚に並ぶ二品の輪郭が少し変わる。卵黄も含む全卵か、卵白だけか。その違いが食感や風味にも関わり、ひと口サイズのフランス菓子を見分ける入口となる。</p>'
       }
     }
   ];

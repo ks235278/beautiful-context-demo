@@ -21002,5 +21002,37 @@ window.BC_SOURCES = {
    "url": "https://www.cinemablend.com/interviews/dakota-fanning-remembers-steven-spielberg-war-of-the-worlds-the-watchers",
    "primary": false
   }
+ ],
+ "madeleine--financier": [
+  {
+   "title": "「マドレーヌ」と「フィナンシェ」の違いを徹底解説！特徴やレシピも紹介",
+   "site": "ふるなび公式ブログ ふるさと納税DISCOVERY",
+   "url": "https://furunavi.jp/discovery/knowledge_food/202503-madeleine_financier/",
+   "primary": false
+  },
+  {
+   "title": "フィナンシェ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%8A%E3%83%B3%E3%82%B7%E3%82%A7",
+   "primary": false
+  },
+  {
+   "title": "Définitions : financier",
+   "site": "Larousse",
+   "url": "https://www.larousse.fr/dictionnaires/francais/financier/33803",
+   "primary": true
+  },
+  {
+   "title": "Financiers, friands and madeleines: much-loved little cakes",
+   "site": "SBS Food",
+   "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/article/financiers-friands-madeleines-recipes/zm94gqj0n",
+   "primary": false
+  },
+  {
+   "title": "フィナンシエ",
+   "site": "一般社団法人 日本洋菓子協会連合会",
+   "url": "https://gateaux.or.jp/ufaqs/%E3%83%95%E3%82%A3%E3%83%8A%E3%83%B3%E3%82%B7%E3%82%A8/",
+   "primary": false
+  }
  ]
 };
