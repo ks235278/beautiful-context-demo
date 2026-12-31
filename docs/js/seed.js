@@ -4909,6 +4909,13 @@
       credit: '作者 UK Home Office／CC BY 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Princess_Anne_September_2025.jpg',
       summary: 'エリザベス2世の長女で、英国王室の公務を担うプリンセス・ロイヤル。エディンバラ大学の総長を務める。'
+    },
+    gRichardStrauss: {
+      title: 'リヒャルト・シュトラウス', type: '人物', year: '1864', creator: '作曲家・指揮者（1864–1949）',
+      slug: 'richard-strauss', order: 711, image: 'img/works/richard-strauss.jpg',
+      credit: '作者 Max Liebermann／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Max_Liebermann_Bildnis_Richard_Strauss.jpg',
+      summary: 'ドイツの作曲家・指揮者。交響詩やオペラで知られ、「ツァラトゥストラはかく語りき」も作曲した。'
     }
   };
 
@@ -29145,6 +29152,34 @@
           '<p><strong>エディンバラ大学総長のアン王女は、2023年、キングズ・ビルディングス・キャンパスのニュークリアス棟を公式に開いた。</strong></p>' +
           '<p>この建物には講義室や実験室に加え、四つの階に400を超える学習席が設けられた。アン王女は内部を見学し、学生や職員と会ったあと、開館を記念する銘板を披露した。</p>' +
           '<p>総長の役目は、学位を授与し、大学の知名度を高めることだ。アン王女は2011年に父フィリップからその職を引き継ぎ、大学の新しい建物を開く場にも立ってきた。キャンパスを歩くと、肩書きが建物の使われ方と結びつく瞬間が見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-friedrich-nietzsche--richard-strauss',
+      createdAt: '2026-12-31T06:41:32.752Z',
+      updatedAt: '2026-12-31T06:41:32.752Z',
+      a: W.gFriedrichNietzsche,
+      b: W.gRichardStrauss,
+      context: {
+        routeName: '思想を鳴らす',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '交響詩『ツァラトゥストラ』',
+        score: [3, 3, 4, 5],
+        headline: '哲学の章立てが\nオーケストラになる',
+        slug: 'friedrich-nietzsche--richard-strauss',
+        relation: 'フリードリヒ・ニーチェ ── 交響詩『ツァラトゥストラ』 ── リヒャルト・シュトラウス',
+        leftStation: 'ニーチェ',
+        rightStation: 'シュトラウス',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>ニーチェの『ツァラトゥストラはかく語りき』に触発され、リヒャルト・シュトラウスは1895〜96年に同名の交響詩を書いた。</strong></p>' +
+          '<p>曲は本の筋をそのまま音に置き換えたものではない。導入のあとに続く八つの部分には、ニーチェの章題と重なる名が並ぶが、シュトラウスは作品を「自由にニーチェに触発された」と位置づけた。</p>' +
+          '<p>冒頭では低い響きから音がせり上がり、金管が「自然」の主題を掲げる。1896年の初演はシュトラウス自身の指揮で行われた。哲学書の見出しを道しるべにしながら、音楽は別の大きな景色をひらいていく。</p>'
       }
     }
   ];

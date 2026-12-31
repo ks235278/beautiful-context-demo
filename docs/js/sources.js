@@ -20652,5 +20652,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E7%8E%8B%E5%A5%B3%E3%80%811950%E5%B9%B4%E7%94%9F)",
    "primary": false
   }
+ ],
+ "friedrich-nietzsche--richard-strauss": [
+  {
+   "title": "Programme Note “Also sprach Zarathustra” (Thus spoke Zarathustra), op. 30",
+   "site": "ベルリン・フィルハーモニー管弦楽団",
+   "url": "https://www.berliner-philharmoniker.de/en/programme-notes/richard-strauss-also-sprach-zarathustra-thus-spoke-zarathustra-op-30/",
+   "primary": true
+  },
+  {
+   "title": "Also Sprach Zarathustra",
+   "site": "Indianapolis Symphony Orchestra",
+   "url": "https://www.indianapolissymphony.org/backstage/program-notes/strauss-also-sprach-zarathustra/",
+   "primary": false
+  },
+  {
+   "title": "フリードリヒ・ニーチェ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%81%E3%82%A7",
+   "primary": false
+  },
+  {
+   "title": "リヒャルト・シュトラウス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%92%E3%83%A3%E3%83%AB%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%88%E3%83%A9%E3%82%A6%E3%82%B9",
+   "primary": false
+  }
  ]
 };
