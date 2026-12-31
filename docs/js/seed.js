@@ -4930,6 +4930,13 @@
       credit: '作者 Sir James George Frazer／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Goldenboughstudy01fraz_0011.jpg',
       summary: 'ジェームズ・フレイザーが各地の神話や呪術、信仰を集めて論じた研究書。初版は1890年刊行の二巻本である。'
+    },
+    gArisugawanomiyaTaruhito: {
+      title: '有栖川宮熾仁親王', type: '人物', year: '1835', creator: '皇族・陸軍大将（1835–1895）',
+      slug: 'arisugawanomiya-taruhito', order: 714, image: 'img/works/arisugawanomiya-taruhito.jpg',
+      credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Taruhito_Arisugawanomiya.jpg',
+      summary: '幕末から明治にかけて国事に奔走し、陸軍大将や参謀総長を務めた皇族。日清戦争中に病没した。'
     }
   };
 
@@ -29250,6 +29257,34 @@
           '<p><strong>『地獄の黙示録』では、カーツの机にフレイザーの『金枝篇』が開かれて置かれている。</strong></p>' +
           '<p>この本は、1890年に二巻本で刊行された神話・呪術・信仰の研究書である。題名のもとになったネーミの伝承には、金枝を得て現職の祭司を殺した者が「森の王」になるという筋立てがある。</p>' +
           '<p>映画の画面に置かれた一冊は、戦争の物語に古い儀礼をめぐる読書の痕跡を差し込む。さらに『金枝篇』は、T・S・エリオットが『荒地』の主要な着想源として挙げた本でもあり、映画にはエリオットの詩句も引用される。小道具は、映画と書物、そして詩を結ぶ小さな本棚となっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-erwin-von-baelz--arisugawanomiya-taruhito',
+      createdAt: '2026-12-31T07:57:12.263Z',
+      updatedAt: '2026-12-31T07:57:12.263Z',
+      a: W.gErwinVonBaelz,
+      b: W.gArisugawanomiyaTaruhito,
+      context: {
+        routeName: '舞子の診察',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1895年の治療',
+        score: [4, 3, 4, 3],
+        headline: '戦場を指揮した親王を\nドイツ人医師が診た',
+        slug: 'erwin-von-baelz--arisugawanomiya-taruhito',
+        relation: 'エルヴィン・フォン・ベルツ ── 1895年の治療 ── 有栖川宮熾仁親王',
+        leftStation: 'ベルツ',
+        rightStation: '熾仁親王',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1895年、日清戦争で参謀総長を務めた有栖川宮熾仁親王が病に倒れ、エルヴィン・フォン・ベルツらの治療を受けた。</strong></p>' +
+          '<p>熾仁親王は広島大本営で腸チフスを発症したとされ、舞子の別邸で静養した。いったん症状は軽くなったが、翌年初めに再び悪化し、池田謙斎とベルツらが診療にあたった。</p>' +
+          '<p>ベルツは東京医学校で内科などを教え、明治期の日本に近代西洋医学を伝えた医師である。親王の治療は、医学を教える側にいた外国人医師が、皇族の臨床にも関わった記録として残る。戦争の指揮を担う立場と、病床で医師の診察を受ける立場が、舞子の一室で交差した。</p>'
       }
     }
   ];

@@ -20724,5 +20724,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%9E%9D%E7%AF%87",
    "primary": false
   }
+ ],
+ "erwin-von-baelz--arisugawanomiya-taruhito": [
+  {
+   "title": "有栖川宮熾仁親王",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%A0%96%E5%B7%9D%E5%AE%AE%E7%86%BE%E4%BB%81%E8%A6%AA%E7%8E%8B",
+   "primary": false
+  },
+  {
+   "title": "エルヴィン・フォン・ベルツ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%BB%E3%83%99%E3%83%AB%E3%83%84",
+   "primary": false
+  },
+  {
+   "title": "熾仁親王",
+   "site": "国立国会図書館「近代日本人の肖像」",
+   "url": "https://www.ndl.go.jp/portrait/datas/6126/",
+   "primary": true
+  }
  ]
 };
