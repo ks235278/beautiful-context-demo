@@ -5005,6 +5005,13 @@
       credit: '作者 John Michael Wright／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg',
       summary: '17世紀のイングランド、スコットランド、アイルランドを治めた王。王政復古後、1661年にウェストミンスター寺院で戴冠した。'
+    },
+    gGeorgeForeman: {
+      title: 'ジョージ・フォアマン', type: '人物', year: '1949', creator: 'プロボクサー（1949–2025）',
+      slug: 'george-foreman', order: 725, image: 'img/works/george-foreman.jpg',
+      credit: '作者 Gage Skidmore from Peoria, AZ, United States of America／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Foreman_071516.jpg',
+      summary: 'アメリカのプロボクサー。1974年、キンシャサでモハメド・アリと世界ヘビー級王座を懸けて戦った。'
     }
   };
 
@@ -29746,6 +29753,34 @@
           '<p><strong>1661年4月23日、チャールズ2世はウェストミンスター寺院で戴冠した。スコットランド王として即位した1651年1月1日から、十年後のことである。</strong></p>' +
           '<p>1651年1月1日、チャールズ2世はスコットランド王に即位したが、イングランド王位への復帰はすぐには果たせなかった。王政復古を経て、寺院での正式な戴冠式が実現したのは1661年だった。</p>' +
           '<p>戴冠式を描いたロイヤル・コレクションの版画では、チャールズ2世が戴冠の瞬間と、その後に高座に座る姿の二度描かれている。日付は王位への道の節目であり、寺院はその回復を公に示す場所となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-antonio-inoki--george-foreman',
+      createdAt: '2026-12-31T16:29:10.532Z',
+      updatedAt: '2026-12-31T16:29:10.532Z',
+      a: W.gAntonioInoki,
+      b: W.gGeorgeForeman,
+      context: {
+        routeName: 'ボンバイエの道',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'キンシャサの声援',
+        score: [4, 4, 3, 3],
+        headline: 'キンシャサの声が\n猪木の入場曲へ',
+        slug: 'antonio-inoki--george-foreman',
+        relation: 'アントニオ猪木 ── キンシャサの声援 ── ジョージ・フォアマン',
+        leftStation: 'アントニオ猪木',
+        rightStation: 'ジョージ・フォアマン',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1974年のキンシャサでフォアマンと戦ったモハメド・アリへの声援が、猪木の入場曲「炎のファイター」につながったとされる。</strong></p>' +
+          '<p>キンシャサでは、アリに向けて「アリ・ボンバイエ」と叫ぶ声が上がったという。後年、その「アリ・ボンバイエ」の部分を置き換えて「猪木ボンバイエ」とした曲が、猪木のテーマとして知られるようになった。</p>' +
+          '<p>猪木とフォアマンがリングで向き合ったわけではない。二人を結ぶのは、フォアマンが立ったキンシャサの試合会場から遠くへ渡った声である。街の熱気は、アリの試合を越えて、日本のプロレス会場で猪木を迎える音になった。</p>'
       }
     }
   ];

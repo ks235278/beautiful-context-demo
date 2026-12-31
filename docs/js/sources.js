@@ -21054,5 +21054,31 @@ window.BC_SOURCES = {
    "url": "https://www.rct.uk/collection/805164/the-coronation-of-king-charles-the-ii-in-westminster-abbey-the-23-of-april-1661",
    "primary": true
   }
+ ],
+ "antonio-inoki--george-foreman": [
+  {
+   "title": "燃える闘魂、アントニオ猪木",
+   "site": "テレコム・トリビューン",
+   "url": "https://www.telecom-tribune.com/tomodream/text-fight/inoki.html",
+   "primary": false
+  },
+  {
+   "title": "入場曲を語ろう VOL.2",
+   "site": "SPOAL",
+   "url": "https://spoal.jp/2022/01/14/7948/",
+   "primary": false
+  },
+  {
+   "title": "Celebration of the 50th Anniversary of the Ali-Foreman “Rumble in the Jungle” in Kinshasa",
+   "site": "在コンゴ民主共和国米国大使館",
+   "url": "https://cd.usembassy.gov/celebration-of-the-50th-anniversary-of-the-ali-foreman-rumble-in-the-jungle-in-kinshasa/",
+   "primary": true
+  },
+  {
+   "title": "アントニオ猪木",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%88%E3%83%8B%E3%82%AA%E7%8C%AA%E6%9C%A8",
+   "primary": false
+  }
  ]
 };
