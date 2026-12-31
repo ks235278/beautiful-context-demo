@@ -4984,6 +4984,13 @@
       title: '『カリガリ博士』', type: '映画', year: '1920', creator: 'ロベルト・ヴィーネ',
       slug: 'cabinet-of-dr-caligari', order: 721, image: '',
       summary: 'ロベルト・ヴィーネ監督によるドイツのサイレント映画。歪んだ遠近法や幻想的な舞台美術で知られる。'
+    },
+    gEdwardIv: {
+      title: 'エドワード4世', type: '人物', year: '1442', creator: 'イングランド王（1442–1483）',
+      slug: 'edward-iv', order: 722, image: 'img/works/edward-iv.jpg',
+      credit: 'エドワード4世の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:British_School,_16th_century_-_Edward_IV_(1442-83)_-_RCIN_403435_-_Royal_Collection.jpg',
+      summary: 'ヨーク家の王で、1461年と1471年に即位した。ウィンザー城の聖ジョージ礼拝堂を建設させ、自身もそこに葬られた。'
     }
   };
 
@@ -29613,6 +29620,34 @@
           '<p><strong>ジェフリー・チョーサーは『カンタベリー物語』の作者であり、その死後も写本が作られた。</strong></p>' +
           '<p>大英図書館は、同作の写本をチョーサーの作品として記録している。ランズダウン写本851は、チョーサーの死後まもなく作られたものとされ、伝統的に1400年に位置づけられている。</p>' +
           '<p>この写本には「騎士の話」から「牧師の話」まで複数の物語が収められ、各部分の所在も目録に記される。作者の名が作品に残る一方、現存する形は写本を通して伝わった。ここでは作者と作品の関係に、伝承の手触りも重なる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-windsor-castle--edward-iv',
+      createdAt: '2026-12-31T13:55:05.709Z',
+      updatedAt: '2026-12-31T13:55:05.709Z',
+      a: W.gWindsorCastle,
+      b: W.gEdwardIv,
+      context: {
+        routeName: '王の墓所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '聖ジョージ礼拝堂',
+        score: [3, 3, 4, 4],
+        headline: '王が建てた礼拝堂\n王自身の墓所に',
+        slug: 'windsor-castle--edward-iv',
+        relation: 'ウィンザー城 ── 聖ジョージ礼拝堂 ── エドワード4世',
+        leftStation: 'ウィンザー城',
+        rightStation: 'エドワード4世',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>ウィンザー城内の聖ジョージ礼拝堂は、エドワード4世が自らの墓所として計画し、1475年に建設を始めさせた。</strong></p>' +
+          '<p>礼拝堂は城の敷地にある。1475年6月、王は礼拝堂の建設を命じ、その八日後の遺言で、完成した礼拝堂に自分を葬るよう記した。墓の周囲には、祈りや礼拝に参加する人々のための場所まで指定している。</p>' +
+          '<p>エドワード4世は1483年に没し、聖ジョージ礼拝堂に埋葬された。礼拝堂は王の死後も工事が続き、完成まで五十年以上を要した。城を歩くとき、王のための墓所として始まった建物が、いまも城内の礼拝の場であることに気づく。</p>'
       }
     }
   ];
