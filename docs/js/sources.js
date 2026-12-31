@@ -21368,5 +21368,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%B3",
    "primary": false
   }
+ ],
+ "prince-of-wales-battleship--george-v": [
+  {
+   "title": "HMS Prince of Wales (1860)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/HMS_Prince_of_Wales_(1860)",
+   "primary": false
+  },
+  {
+   "title": "HMS Prince of Wales, British battleship, WW2",
+   "site": "Naval-History.net",
+   "url": "https://naval-history.net/xGM-Chrono-01BB-HMS_Prince_of_Wales.htm",
+   "primary": false
+  },
+  {
+   "title": "Marvel at HMS Prince of Wales as Britain's new carrier is named",
+   "site": "Royal Navy",
+   "url": "https://www.royalnavy.mod.uk/news/2017/september/08/170908-hms-prince-of-wales-naming-ceremony",
+   "primary": true
+  }
  ]
 };
