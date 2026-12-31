@@ -20456,5 +20456,31 @@ window.BC_SOURCES = {
    "url": "https://kyoto-gosho.kunaicho.go.jp/",
    "primary": true
   }
+ ],
+ "franz-joseph-i--napoleon-iii": [
+  {
+   "title": "Historic Centre of Vienna",
+   "site": "UNESCO世界遺産センター",
+   "url": "https://whc.unesco.org/uploads/nominations/1033.pdf",
+   "primary": true
+  },
+  {
+   "title": "Vienna 1900: Art, Architecture & Design",
+   "site": "ニューヨーク近代美術館（MoMA）",
+   "url": "https://www.moma.org/documents/moma_catalogue_1729_300364082.pdf",
+   "primary": false
+  },
+  {
+   "title": "ナポレオン3世",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B33%E4%B8%96",
+   "primary": false
+  },
+  {
+   "title": "フランツ・ヨーゼフ1世 (オーストリア皇帝)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%BC%E3%83%951%E4%B8%96_(%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2%E7%9A%87%E5%B8%9D)",
+   "primary": false
+  }
  ]
 };

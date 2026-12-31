@@ -4855,6 +4855,13 @@
       credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kyoto-gosho_Kenreimon_(closed).JPG',
       summary: '京都市上京区にある旧内裏。現在の建物は1855年に造営された安政度内裏を中心とする。'
+    },
+    gNapoleonIii: {
+      title: 'ナポレオン3世', type: '人物', year: '1808', creator: 'フランス皇帝（1808–1873）',
+      slug: 'napoleon-iii', order: 703, image: 'img/works/napoleon-iii.jpg',
+      credit: '作者 Franz Xaver Winterhalter／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg',
+      summary: 'フランス第二共和政の大統領を経て皇帝となり、ジョルジュ・オスマンにパリ改造を進めさせた。'
     }
   };
 
@@ -28867,6 +28874,34 @@
           '<p><strong>1891年5月10日、来日中のロシア皇太子ニコライは京都御所を訪れた。のちのニコライ2世が、皇帝になる前に京都の旧内裏を歩いた記録である。</strong></p>' +
           '<p>この訪問は、東アジアを巡る旅の一場面だった。ニコライは神戸から汽車で京都に入り、大宮御所や二条離宮なども訪ねている。翌11日に大津で襲撃される前日、京都府の記録には接待や遊覧の様子が残された。</p>' +
           '<p>現在の京都御所は京都市上京区にあり、現存する建物の多くは1855年造営の安政度内裏である。宮内庁の案内によれば、皇居が東京へ移った後も、即位の礼や天皇の京都滞在に用いられてきた。ニコライが見たのは、皇室の場として続く御所が、外交上の訪問先にもなった時期だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-franz-joseph-i--napoleon-iii',
+      createdAt: '2026-12-31T02:29:33.755Z',
+      updatedAt: '2026-12-31T02:29:33.755Z',
+      a: W.gFranzJosephI,
+      b: W.gNapoleonIii,
+      context: {
+        routeName: '都市改造の先例',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'パリ改造とリングシュトラーセ',
+        score: [4, 3, 4, 4],
+        headline: 'パリの改造が、\nウィーンへ渡る。',
+        slug: 'franz-joseph-i--napoleon-iii',
+        relation: 'フランツ・ヨーゼフ1世 ── パリ改造とリングシュトラーセ ── ナポレオン3世',
+        leftStation: 'フランツ・ヨーゼフ',
+        rightStation: 'ナポレオン3世',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>フランツ・ヨーゼフ1世が進めたウィーン改造は、ナポレオン3世とオスマンによるパリ改造から影響を受けた。</strong></p>' +
+          '<p>1857年、フランツ・ヨーゼフはウィーンの城壁撤去と、その跡に大通りを設けることを命じた。整備されたリングシュトラーセには議会、市庁舎、大学などが並び、帝都の新しい顔となった。</p>' +
+          '<p>先例となったパリの大改造を進めたのは、皇帝ナポレオン3世とセーヌ県知事ジョルジュ・オスマンである。ウィーンは広い街路を取り入れながら、建物ごとに古代ギリシャ風やゴシック風など異なる様式を選び、パリとは異なる景観を形づくった。都市を近代化するという発想は渡り、皇帝の権威を街に示す方法にはそれぞれの都市の色が残った。</p>'
       }
     }
   ];
