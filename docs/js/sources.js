@@ -20482,5 +20482,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%BC%E3%83%951%E4%B8%96_(%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2%E7%9A%87%E5%B8%9D)",
    "primary": false
   }
+ ],
+ "ekoin--sugita-genpaku": [
+  {
+   "title": "回向院 | 寺院を検索する",
+   "site": "浄土宗 寺院検索",
+   "url": "https://otera.jodo.or.jp/temple/13-346/",
+   "primary": true
+  },
+  {
+   "title": "小塚原の仕置場と志士の墓",
+   "site": "明治大学博物館",
+   "url": "https://www.meiji.ac.jp/museum/6t5h7p0000015nij-att/museumeyes56.pdf#page=8",
+   "primary": true
+  },
+  {
+   "title": "杉田玄白",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E7%94%B0%E7%8E%84%E7%99%BD",
+   "primary": false
+  }
  ]
 };

@@ -4862,6 +4862,13 @@
       credit: '作者 Franz Xaver Winterhalter／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg',
       summary: 'フランス第二共和政の大統領を経て皇帝となり、ジョルジュ・オスマンにパリ改造を進めさせた。'
+    },
+    gSugitaGenpaku: {
+      title: '杉田玄白', type: '人物', year: '1733', creator: '蘭学医（1733–1817）',
+      slug: 'sugita-genpaku', order: 704, image: 'img/works/sugita-genpaku.jpg',
+      credit: '作者 Ishikawa Tairō／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sugita_Genpaku.jpg',
+      summary: '江戸時代の蘭学医。前野良沢、中川淳庵らとオランダ語の解剖書を訳し、『解体新書』として刊行した。'
     }
   };
 
@@ -28902,6 +28909,34 @@
           '<p><strong>フランツ・ヨーゼフ1世が進めたウィーン改造は、ナポレオン3世とオスマンによるパリ改造から影響を受けた。</strong></p>' +
           '<p>1857年、フランツ・ヨーゼフはウィーンの城壁撤去と、その跡に大通りを設けることを命じた。整備されたリングシュトラーセには議会、市庁舎、大学などが並び、帝都の新しい顔となった。</p>' +
           '<p>先例となったパリの大改造を進めたのは、皇帝ナポレオン3世とセーヌ県知事ジョルジュ・オスマンである。ウィーンは広い街路を取り入れながら、建物ごとに古代ギリシャ風やゴシック風など異なる様式を選び、パリとは異なる景観を形づくった。都市を近代化するという発想は渡り、皇帝の権威を街に示す方法にはそれぞれの都市の色が残った。</p>'
+      }
+    },
+
+    {
+      id: 'seed-ekoin--sugita-genpaku',
+      createdAt: '2026-12-31T02:54:55.338Z',
+      updatedAt: '2026-12-31T02:54:55.338Z',
+      a: W.gEkoin,
+      b: W.gSugitaGenpaku,
+      context: {
+        routeName: '観臓から翻訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '小塚原の腑分け',
+        score: [3, 4, 5, 4],
+        headline: '刑場で見た人体が、\n翻訳を動かした。',
+        slug: 'ekoin--sugita-genpaku',
+        relation: '回向院 ── 小塚原の腑分け ── 杉田玄白',
+        leftStation: '回向院',
+        rightStation: '杉田玄白',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>1771年、小塚原刑場で杉田玄白らが刑死者の腑分けを見学したことが、オランダ語の解剖書を訳し『解体新書』を刊行する仕事につながった。</strong></p>' +
+          '<p>その腑分けが行われた場所のそばに建つのが、刑死者や無縁仏を弔うため1667年に開かれた回向院である。玄白らは解剖図を実際の人体と照らし合わせ、翻訳に取り組んだ。</p>' +
+          '<p>境内の観臓記念碑は、この出来事と玄白らの業績を後世に伝える。回向院は、弔いの場であると同時に、目で確かめた人体の知識が日本語の医学書へ移る、その出発点を記す場所でもある。</p>'
       }
     }
   ];
