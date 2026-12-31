@@ -21132,5 +21132,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%82%AC%E3%83%AA%E5%8D%9A%E5%A3%AB",
    "primary": false
   }
+ ],
+ "interstellar--matthew-mcconaughey": [
+  {
+   "title": "Matthew McConaughey covers British GQ",
+   "site": "British GQ",
+   "url": "https://www.gq-magazine.co.uk/article/matthew-mcconaughey-british-gq-cover-interview-pictures-shoot",
+   "primary": true
+  },
+  {
+   "title": "Matthew McConaughey talks Christopher Nolan's Interstellar",
+   "site": "GamesRadar+",
+   "url": "https://www.gamesradar.com/matthew-mcconaughey-talks-christopher-nolan-s-interstellar/",
+   "primary": true
+  },
+  {
+   "title": "Paramount Pictures And Warner Bros. Pictures Announce The Start Of Principal Photography On Christopher Nolan's \"INTERSTELLAR\"",
+   "site": "Paramount Pictures Investor Relations",
+   "url": "https://ir.paramount.com/static-files/539c8331-2761-4710-a24a-39f2b2eeda58",
+   "primary": true
+  },
+  {
+   "title": "インターステラー (映画)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%A9%E3%83%BC_(%E6%98%A0%E7%94%BB)",
+   "primary": false
+  }
  ]
 };

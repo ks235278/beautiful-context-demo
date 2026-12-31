@@ -5026,6 +5026,13 @@
       credit: '作者 Teinosuke Kinugasa／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Eiko_Minami_A_Page_Of_Madness.jpg',
       summary: '精神病院を舞台に、光と影や多重露光などの映像技法を用いた日本の前衛映画。川端康成が原作・脚本に関わった。'
+    },
+    gMatthewMcconaughey: {
+      title: 'マシュー・マコノヒー', type: '人物', year: '1969', creator: '俳優（1969–）',
+      slug: 'matthew-mcconaughey', order: 728, image: 'img/works/matthew-mcconaughey.jpg',
+      credit: '作者 Gabriel Hutchinson／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_(Cropped).jpg',
+      summary: 'アメリカ合衆国の俳優。映画『インターステラー』では宇宙飛行士クーパーを演じた。'
     }
   };
 
@@ -29851,6 +29858,34 @@
           '<p><strong>『狂つた一頁』は、『カリガリ博士』の精神病院と幻想表現を受け継ぎながら、家庭悲劇の情感へと重心を移した。</strong></p>' +
           '<p>1926年の日本映画『狂つた一頁』は、精神病院を舞台に、患者の幻想を映像化する。映画研究者の山本喜久男は、そこに「狂人の幻想というカリガリ的世界」が展開すると述べている。</p>' +
           '<p>ただし、受け継がれたのは同じ物語ではない。研究者の佐藤は、『カリガリ博士』が不気味な不安を強めるのに対し、『狂つた一頁』では家庭悲劇性が前に出ると指摘する。歪んだセットで圧迫感を作るドイツ映画に比べ、後者は通常の造りのセットや、光と影、ぼかしを使って叙情も映した。欧州の表現主義を日本の新感覚派が取り込み、別の心の風景へ変えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-interstellar--matthew-mcconaughey',
+      createdAt: '2026-12-31T18:10:13.103Z',
+      updatedAt: '2026-12-31T18:10:13.103Z',
+      a: W.interstellar,
+      b: W.gMatthewMcconaughey,
+      context: {
+        routeName: 'キャスティングの縁',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『インターステラー』の配役',
+        score: [3, 4, 4, 4],
+        headline: '『マッド』を見た監督が\n宇宙の主役に選んだ',
+        slug: 'interstellar--matthew-mcconaughey',
+        relation: 'クリストファー・ノーラン『インターステラー』 ── 『インターステラー』の配役 ── マシュー・マコノヒー',
+        leftStation: 'インターステラー',
+        rightStation: 'マコノヒー',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>『インターステラー』でマシュー・マコノヒーが宇宙飛行士クーパーを演じた背景には、ノーランが映画『マッド』で見た彼の演技があった。</strong></p>' +
+          '<p>2014年の映画をめぐり、ノーランは英版『GQ』の取材で、マコノヒーを起用した理由を説明している。友人のプロデューサー、アーロン・ライダーを通じて『マッド』の初期版を見て、彼の演技に目を開かされたという。</p>' +
+          '<p>マコノヒー自身も当時のインタビューで、ノーランから「『マッド』を見た。好きだ」と声をかけられ、その後自宅で長く話したと振り返った。一本の映画が、地上のミシシッピ川沿いで生きる男を演じた俳優と、宇宙を旅する父親役を結ぶきっかけになったのである。</p>'
       }
     }
   ];
