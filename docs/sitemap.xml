@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/steven-spielberg--george-lucas/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/mick-jagger--brian-jones/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/george-orwell--blade-runner/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/emile-rousseau--jean-jacques-rousseau/</loc><lastmod>2026-12-31</lastmod></url>
@@ -383,7 +384,7 @@
   <url><loc>https://beautifulcontext.com/c/do-androids-dream--minority-report-2002/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kojiki--temmu-tenno/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elvis-sandwich--bread/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/minority-report-2002--steven-spielberg/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/minority-report-2002--steven-spielberg/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/philip-k-dick--minority-report-2002/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/miura-jun--charles-bronson/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/washida-kiyokazu--kawai-hayao/</loc><lastmod>2026-12-23</lastmod></url>
@@ -506,7 +507,7 @@
   <url><loc>https://beautifulcontext.com/c/vaslav-nijinsky--rite-of-spring/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/anthony-hopkins--oliver-stone/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/anatole-france--akutagawa-ryunosuke/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/h-g-wells--steven-spielberg/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/h-g-wells--steven-spielberg/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--tsuji-masanobu/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/guy-fawkes--thames-river/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/apocalypse-now--isao-tomita/</loc><lastmod>2026-12-23</lastmod></url>
@@ -535,7 +536,7 @@
   <url><loc>https://beautifulcontext.com/c/francis-ford-coppola--spike-jonze/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/parasyte--takashi-yamazaki/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/marcel-proust--madeleine/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--steven-spielberg/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--steven-spielberg/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/inukai-tsuyoshi--sun-yat-sen/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tatsuya-nakadai--toshiro-mifune/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/saigo-takamori--gessho/</loc><lastmod>2026-12-29</lastmod></url>
@@ -862,6 +863,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/steven-spielberg/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/george-lucas/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/mick-jagger/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/brian-jones/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-orwell/</loc><lastmod>2026-12-31</lastmod></url>
@@ -1314,7 +1317,6 @@
   <url><loc>https://beautifulcontext.com/w/do-androids-dream/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/elvis-sandwich/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/bread/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/steven-spielberg/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/miura-jun/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/washida-kiyokazu/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kawai-hayao/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1565,9 +1567,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-31</lastmod></url>

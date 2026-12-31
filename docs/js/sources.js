@@ -20358,5 +20358,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%B3%E3%82%BA",
    "primary": false
   }
+ ],
+ "steven-spielberg--george-lucas": [
+  {
+   "title": "Indiana Jones and the Raiders of the Lost Ark",
+   "site": "Lucasfilm",
+   "url": "https://www.lucasfilm.com/productions/raiders-of-the-lost-ark/",
+   "primary": true
+  },
+  {
+   "title": "Steven Spielberg",
+   "site": "Amblin",
+   "url": "https://amblin.com/steven-spielberg/",
+   "primary": true
+  },
+  {
+   "title": "スティーヴン・スピルバーグ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B4%E3%83%B3%E3%83%BB%E3%82%B9%E3%83%94%E3%83%AB%E3%83%90%E3%83%BC%E3%82%B0",
+   "primary": false
+  },
+  {
+   "title": "ジョージ・ルーカス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%83%AB%E3%83%BC%E3%82%AB%E3%82%B9",
+   "primary": false
+  }
  ]
 };

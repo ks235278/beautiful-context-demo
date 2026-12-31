@@ -4827,6 +4827,13 @@
       credit: '作者 Steve Denenberg／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Brian_Jones,_Statesboro,_Georgia,_May_4,_1965_(377872218).jpg',
       summary: 'ローリング・ストーンズの創設メンバーで、ギターやハーモニカなどを演奏したイギリスのミュージシャン。'
+    },
+    gGeorgeLucas: {
+      title: 'ジョージ・ルーカス', type: '人物', year: '1944', creator: '映画製作者（1944–）',
+      slug: 'george-lucas', order: 699, image: 'img/works/george-lucas.jpg',
+      credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Lucas_by_Gage_Skidmore.jpg',
+      summary: 'アメリカの映画監督・プロデューサー。『スター・ウォーズ』や『インディ・ジョーンズ』シリーズを生み出した。'
     }
   };
 
@@ -28727,6 +28734,34 @@
           '<p><strong>1962年4月、イーリングのクラブでブライアン・ジョーンズのスライドギターを聴いたミック・ジャガーは、演奏後に彼と言葉を交わした。</strong></p>' +
           '<p>ジョーンズはエルモ・ルイスの名で、エルモア・ジェームスの曲をスライドギターで演奏していた。ジャガーとキース・リチャーズはその音に感銘を受け、二人とジョーンズの交流が始まる。</p>' +
           '<p>その後、三人は仲間を集めてリズム＆ブルースのバンドを組んだ。ジョーンズが「Rollin’ Stones」という名を提案し、バンドは1962年7月にマーキー・クラブで初公演を行う。出会いの場は、やがてローリング・ストーンズとなる編成の出発点だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-steven-spielberg--george-lucas',
+      createdAt: '2026-12-31T00:25:45.614Z',
+      updatedAt: '2026-12-31T00:25:45.614Z',
+      a: W.gStevenSpielberg,
+      b: W.gGeorgeLucas,
+      context: {
+        routeName: '冒険映画の盟友',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『レイダース／失われたアーク』',
+        score: [3, 4, 5, 5],
+        headline: '親友の構想が、\n冒険家を生んだ。',
+        slug: 'steven-spielberg--george-lucas',
+        relation: 'スティーヴン・スピルバーグ ── 『レイダース／失われたアーク』 ── ジョージ・ルーカス',
+        leftStation: 'スピルバーグ',
+        rightStation: 'ルーカス',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>『レイダース／失われたアーク』は、ルーカスの構想をスピルバーグが監督して映画にした、二人の共同作業だった。</strong></p>' +
+          '<p>いま二人の名を結ぶ糸をたどると、映画『インディ・ジョーンズ』シリーズの出発点に行き着く。1981年公開の第一作について、ルーカスフィルムは「ジョージ・ルーカスとスティーヴン・スピルバーグの協働」と記し、監督はスピルバーグとしている。</p>' +
+          '<p>スピルバーグの公式プロフィールも、親友ルーカスの最初の構想をもとに、脚本家ローレンス・カスダンと協力してスピルバーグが監督したと説明する。二人は親交だけでなく、一方が物語の種を出し、もう一方が画面に組み立てる仕事でつながっていた。</p>'
       }
     }
   ];
