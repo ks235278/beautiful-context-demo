@@ -4916,6 +4916,13 @@
       credit: '作者 Max Liebermann／CC0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Max_Liebermann_Bildnis_Richard_Strauss.jpg',
       summary: 'ドイツの作曲家・指揮者。交響詩やオペラで知られ、「ツァラトゥストラはかく語りき」も作曲した。'
+    },
+    gErwinVonBaelz: {
+      title: 'エルヴィン・フォン・ベルツ', type: '人物', year: '1849', creator: '医師（1849–1913）',
+      slug: 'erwin-von-baelz', order: 712, image: 'img/works/erwin-von-baelz.jpg',
+      credit: 'エルヴィン・フォン・ベルツの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Erwin_von_B%C3%A4lz.jpg',
+      summary: 'ドイツ出身の医師。1876年に来日し、東京医学校や東京大学医学部で教えた。'
     }
   };
 
@@ -29180,6 +29187,34 @@
           '<p><strong>ニーチェの『ツァラトゥストラはかく語りき』に触発され、リヒャルト・シュトラウスは1895〜96年に同名の交響詩を書いた。</strong></p>' +
           '<p>曲は本の筋をそのまま音に置き換えたものではない。導入のあとに続く八つの部分には、ニーチェの章題と重なる名が並ぶが、シュトラウスは作品を「自由にニーチェに触発された」と位置づけた。</p>' +
           '<p>冒頭では低い響きから音がせり上がり、金管が「自然」の主題を掲げる。1896年の初演はシュトラウス自身の指揮で行われた。哲学書の見出しを道しるべにしながら、音楽は別の大きな景色をひらいていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-heinrich-von-siebold--erwin-von-baelz',
+      createdAt: '2026-12-31T07:06:23.306Z',
+      updatedAt: '2026-12-31T07:06:23.306Z',
+      a: W.gHeinrichVonSiebold,
+      b: W.gErwinVonBaelz,
+      context: {
+        routeName: '海の向こう',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '親友・主治医',
+        score: [3, 4, 4, 4],
+        headline: '異国で結んだ縁\n医師と外交官',
+        slug: 'heinrich-von-siebold--erwin-von-baelz',
+        relation: 'ハインリヒ・フォン・シーボルト ── 親友・主治医 ── エルヴィン・フォン・ベルツ',
+        leftStation: 'シーボルト',
+        rightStation: 'ベルツ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>1876年にドイツから来日した医師ベルツは、日本で外交官ハインリヒ・フォン・シーボルトの親友となり、主治医も務めた。</strong></p>' +
+          '<p>二人の関係は、名前が記録に並ぶだけではない。ベルツの日記には、ハインリヒ一家がベルツの別荘へ海水浴に出かけたことや、ベルツが目黒の別荘を訪ねたこと、連れ立って歌舞伎を見たことが記されている。</p>' +
+          '<p>医師として日本へ招かれたベルツと、外交官として日本にいたシーボルト。ベルツは日本の美術工芸品の収集にも取り組み、二人は品を集め、守ろうとする関心も分かち合った。異国で築いた親交は、診察室の外にもひろがっていた。</p>'
       }
     }
   ];

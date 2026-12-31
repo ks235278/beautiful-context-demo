@@ -20678,5 +20678,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%92%E3%83%A3%E3%83%AB%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%88%E3%83%A9%E3%82%A6%E3%82%B9",
    "primary": false
   }
+ ],
+ "heinrich-von-siebold--erwin-von-baelz": [
+  {
+   "title": "ハインリヒ・フォン・シーボルト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%AA%E3%83%92%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%9C%E3%83%AB%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "Heinrich von Siebold",
+   "site": "Siebold-Museum",
+   "url": "https://siebold-museum.byseum.de/de/geschichte/die-wuerzburger-siebold/heinrich-von-siebold",
+   "primary": true
+  },
+  {
+   "title": "25. エルヴィン・フォン・ベルツ",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/rekishihouko/h27contents/27_5250.html",
+   "primary": true
+  },
+  {
+   "title": "博士の肖像",
+   "site": "東京大学総合研究博物館",
+   "url": "https://umdb.um.u-tokyo.ac.jp/DPastExh/Publish_db/1998Portrait/03/03200.html",
+   "primary": true
+  }
  ]
 };
