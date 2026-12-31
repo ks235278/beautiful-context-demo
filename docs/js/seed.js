@@ -5019,6 +5019,13 @@
       credit: '成田為三の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Tamezo_Narita.jpg',
       summary: '秋田県出身の作曲家・教育者。「浜辺の歌」や童謡を作曲し、子どもの歌の世界に作品を残した。'
+    },
+    gKuruttaIppeiji: {
+      title: '衣笠貞之助『狂つた一頁』', type: '映画', year: '1926', creator: '衣笠貞之助',
+      slug: 'kurutta-ippeiji', order: 727, image: 'img/works/kurutta-ippeiji.jpg',
+      credit: '作者 Teinosuke Kinugasa／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Eiko_Minami_A_Page_Of_Madness.jpg',
+      summary: '精神病院を舞台に、光と影や多重露光などの映像技法を用いた日本の前衛映画。川端康成が原作・脚本に関わった。'
     }
   };
 
@@ -29816,6 +29823,34 @@
           '<p><strong>鈴木三重吉が主宰した『赤い鳥』で、成田為三は西條八十の「かなりや」に曲をつけ、童謡を誌面から歌声へ送り出した。</strong></p>' +
           '<p>『赤い鳥』は1918年に創刊された児童雑誌である。翌1919年5月号から曲譜の掲載が始まり、巻頭には成田作曲の「かなりや」が載った。詩の行間に旋律が入り、読むための言葉が、子どもたちの口から歌になる道が開いた。</p>' +
           '<p>同年6月には創刊一周年の音楽会が帝国劇場で開かれた。三重吉が誌面に招き入れた詩と、成田がそこに与えた旋律は、雑誌のページを会場へとひらき、童謡を耳で受け継ぐものにしたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-cabinet-of-dr-caligari--kurutta-ippeiji',
+      createdAt: '2026-12-31T17:45:15.285Z',
+      updatedAt: '2026-12-31T17:45:15.285Z',
+      a: W.gCabinetOfDrCaligari,
+      b: W.gKuruttaIppeiji,
+      context: {
+        routeName: '表現主義の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '精神病院の幻想表現',
+        score: [4, 3, 5, 4],
+        headline: 'ベルリンの影が、\n日本の病院へ。',
+        slug: 'cabinet-of-dr-caligari--kurutta-ippeiji',
+        relation: '『カリガリ博士』 ── 精神病院の幻想表現 ── 『狂つた一頁』',
+        leftStation: 'カリガリ博士',
+        rightStation: '狂つた一頁',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>『狂つた一頁』は、『カリガリ博士』の精神病院と幻想表現を受け継ぎながら、家庭悲劇の情感へと重心を移した。</strong></p>' +
+          '<p>1926年の日本映画『狂つた一頁』は、精神病院を舞台に、患者の幻想を映像化する。映画研究者の山本喜久男は、そこに「狂人の幻想というカリガリ的世界」が展開すると述べている。</p>' +
+          '<p>ただし、受け継がれたのは同じ物語ではない。研究者の佐藤は、『カリガリ博士』が不気味な不安を強めるのに対し、『狂つた一頁』では家庭悲劇性が前に出ると指摘する。歪んだセットで圧迫感を作るドイツ映画に比べ、後者は通常の造りのセットや、光と影、ぼかしを使って叙情も映した。欧州の表現主義を日本の新感覚派が取り込み、別の心の風景へ変えたのである。</p>'
       }
     }
   ];

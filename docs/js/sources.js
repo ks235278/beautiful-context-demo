@@ -21106,5 +21106,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E4%B8%89%E9%87%8D%E5%90%89",
    "primary": false
   }
+ ],
+ "cabinet-of-dr-caligari--kurutta-ippeiji": [
+  {
+   "title": "狂つた一頁",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8B%82%E3%81%A4%E3%81%9F%E4%B8%80%E9%A0%81",
+   "primary": false
+  },
+  {
+   "title": "国立映画アーカイブ所蔵映画フィルム検索システム：狂った一頁",
+   "site": "国立映画アーカイブ",
+   "url": "https://nfad.nfaj.go.jp/det.php?data_id=65289&key=&key_y=&mode=3&notation_id=&op=AND&page=0&s_page=&sakuhin_id=454",
+   "primary": true
+  },
+  {
+   "title": "A Page of Madness",
+   "site": "BFI Player",
+   "url": "https://player.bfi.org.uk/subscription/film/watch-a-page-of-madness-1926-online?play-film=",
+   "primary": true
+  },
+  {
+   "title": "カリガリ博士",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%82%AC%E3%83%AA%E5%8D%9A%E5%A3%AB",
+   "primary": false
+  }
  ]
 };
