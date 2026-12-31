@@ -21158,5 +21158,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%A9%E3%83%BC_(%E6%98%A0%E7%94%BB)",
    "primary": false
   }
+ ],
+ "tokyo-story-1953--paul-schrader": [
+  {
+   "title": "Transcendental Style in Film",
+   "site": "University of California Press",
+   "url": "https://www.ucpress.edu/books/transcendental-style-in-film/paper",
+   "primary": true
+  },
+  {
+   "title": "Transcendental Style in Film",
+   "site": "Paul Schrader公式サイト",
+   "url": "https://www.paulschrader.org/articles/pdf/1972-TransFilmSeriesNotes.pdf#page=2",
+   "primary": true
+  }
  ]
 };
