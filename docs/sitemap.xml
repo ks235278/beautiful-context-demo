@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/minamoto-no-yoritomo--zenkoji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/late-spring-1949--paul-schrader/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ekoin--sugita-genpaku/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-joseph-i--napoleon-iii/</loc><lastmod>2026-12-31</lastmod></url>
@@ -314,13 +315,13 @@
   <url><loc>https://beautifulcontext.com/c/terada-torahiko--kusamakura/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kafka-the-trial--franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/temmu-tenno--ise-jingu/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kamakura--minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kamakura--minamoto-no-yoritomo/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/natsume-soseki--terada-torahiko/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sakamoto-ryoma--teradaya-jiken-1862/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/uchida-roan--voltaire/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/keith-emerson--higashi-nihon-daishinsai/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/elton-john--george-michael/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoritomo/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hojoki--minamoto-no-yoritomo/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--tsubouchi-shoyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/william-shakespeare--tsubouchi-shoyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fyodor-dostoevsky--kafka-the-trial/</loc><lastmod>2026-12-30</lastmod></url>
@@ -869,6 +870,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/minamoto-no-yoritomo/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/zenkoji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/late-spring-1949/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/paul-schrader/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ekoin/</loc><lastmod>2026-12-31</lastmod></url>
@@ -1273,7 +1276,6 @@
   <url><loc>https://beautifulcontext.com/w/franz-kafka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ise-jingu/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kamakura/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/minamoto-no-yoritomo/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakamoto-ryoma/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/teradaya-jiken-1862/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/uchida-roan/</loc><lastmod>2026-12-25</lastmod></url>
@@ -1575,8 +1577,8 @@
   <url><loc>https://beautifulcontext.com/w/sobagome-jiru/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grechka/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/desk/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-31</lastmod></url>

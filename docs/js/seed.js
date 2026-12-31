@@ -4876,6 +4876,13 @@
       credit: '作者 LucaFazPhoto／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Paul_Schrader,_at_the_83rd_Venice_FILM_festival-2_(cropped).jpg',
       summary: 'アメリカの映画監督、脚本家、映画評論家。小津安二郎らの作品を論じた映画理論書『映画における超越的スタイル』でも知られる。'
+    },
+    gZenkoji: {
+      title: '善光寺', type: '場所', year: '644', creator: '本田善光',
+      slug: 'zenkoji', order: 706, image: 'img/works/zenkoji.jpg',
+      credit: '作者 快速踊り子／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Zenkoji_Temple_Hondo.jpg',
+      summary: '長野県長野市にある寺院。一光三尊阿弥陀如来を本尊とし、宗派を問わず人々を受け入れてきた信仰の場。'
     }
   };
 
@@ -28972,6 +28979,34 @@
           '<p><strong>『晩春』の床の間に置かれた壺のカットは、ポール・シュレイダーが小津論で「静止」の力を論じた場面として知られる。</strong></p>' +
           '<p>シュレイダーは1972年刊の『映画における超越的スタイル』で、小津安二郎、ロベール・ブレッソン、カール・テオドア・ドライヤーを論じた。終盤近く、暗い部屋で壺を長く映すショットを、小津映画における静止の際立った例として取り上げている。</p>' +
           '<p>この場面では、父と娘が京都の旅館で過ごす夜の会話のあと、壺のショットが人物の表情と交互に置かれる。シュレイダーは静止を、相反する感情を受け止め、ひとつの持続する表現へ変える形式と考えた。後年の取材でも『晩春』を好きな小津作品に挙げており、壺の一カットは彼の映画論と作品鑑賞が交わる場所になっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-minamoto-no-yoritomo--zenkoji',
+      createdAt: '2026-12-31T03:46:01.192Z',
+      updatedAt: '2026-12-31T03:46:01.192Z',
+      a: W.gMinamotoNoYoritomo,
+      b: W.gZenkoji,
+      context: {
+        routeName: '参詣と再興',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '善光寺の再興・参詣',
+        score: [3, 4, 4, 4],
+        headline: '再興を命じ、\n自ら参詣した。',
+        slug: 'minamoto-no-yoritomo--zenkoji',
+        relation: '源頼朝 ── 善光寺の再興・参詣 ── 善光寺',
+        leftStation: '源頼朝',
+        rightStation: '善光寺',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>源頼朝は善光寺の再興を命じたとされ、のちに自ら参詣した記録も伝わる。寺の公式史は、鎌倉時代に頼朝が諸堂の造営や田地の寄進をしたと記す。</strong></p>' +
+          '<p>長野県立歴史館の『信濃史料』は、建久八年（一一九七）三月二十三日の項に「頼朝、善光寺に参詣すと伝ふ」と載せ、相良家文書などを出典に挙げる。善光寺の参道入口にある駒返橋にも、頼朝の参詣にまつわる故事が伝わる。</p>' +
+          '<p>再興の手がかりは『吾妻鏡』にもある。長野県立歴史館の資料紹介によれば、文治三年（一一八七）七月二十七日、頼朝は善光寺再興を命じる下文を出した。山門へ向かう参道を歩けば、信仰の記録と寺に伝わる参詣の記憶が、同じ場所に重なって見えてくる。</p>'
       }
     }
   ];

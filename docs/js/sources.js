@@ -20528,5 +20528,31 @@ window.BC_SOURCES = {
    "url": "https://www.criterion.com/current/posts/8471-the-criterion-channel-s-june-2024-lineup",
    "primary": true
   }
+ ],
+ "minamoto-no-yoritomo--zenkoji": [
+  {
+   "title": "紹介｜善光寺",
+   "site": "善光寺",
+   "url": "https://www.zenkoji.jp/about/",
+   "primary": true
+  },
+  {
+   "title": "信濃史料",
+   "site": "長野県立歴史館",
+   "url": "https://adeac.jp/npmh/texthtml/d100010/mp000000/ht032320",
+   "primary": true
+  },
+  {
+   "title": "善光寺の火災と復興",
+   "site": "長野県立歴史館",
+   "url": "https://adeac.jp/viewitem/shinshu-chiiki/viewer/viewer/pf04-02/data/pf04-02.pdf#page=1",
+   "primary": true
+  },
+  {
+   "title": "その他施設｜善光寺",
+   "site": "善光寺",
+   "url": "https://www.zenkoji.jp/about/other/",
+   "primary": true
+  }
  ]
 };
