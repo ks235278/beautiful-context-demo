@@ -4965,6 +4965,13 @@
       credit: '作者 Ateliers Nadar／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gustave_Courbet_by_Nadar_1860s.png',
       summary: 'フランスの画家。身近な人々や土地の暮らしを大画面に描き、写実主義を代表する存在となった。'
+    },
+    gGomenneSeishun: {
+      title: '『ごめんね青春!』', type: 'ドラマ', year: '2014', creator: '宮藤官九郎',
+      slug: 'gomenne-seishun', order: 719, image: 'img/works/gomenne-seishun.jpg',
+      credit: '作者 Asasa198／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:MishimaKitaHighschool.JPG',
+      summary: '静岡県三島市の高校を舞台に、仏教系男子校とカトリック系女子校の合併をめぐる人間模様を描く青春コメディ。'
     }
   };
 
@@ -29482,6 +29489,34 @@
           '<p>1877年12月31日、クールベはスイスのラ・トゥール＝ド＝ペで亡くなった。ミレーが没したのはその二年前であり、二人を結ぶのは同じ時代のフランスで農民を描いた画家という文脈である。</p>' +
           '<p>ミレーは農民の労働と生活に向き合い、クールベは故郷の普通の人々を歴史画級の大画面に描いた。メトロポリタン美術館は、ミレーの農民像に彫刻的な存在感と一般化された表現を見いだし、クールベの無理想化された描写と区別している。</p>' +
           '<p>二人の違いは、農民を風景の一部や象徴にとどめず、見る側の前にどう立たせるかにある。ミレーは生活の重さを静かな姿に託し、クールベは日常の人々を歴史画の大きさで示した。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kudo-kankuro--gomenne-seishun',
+      createdAt: '2026-12-31T11:22:57.839Z',
+      updatedAt: '2026-12-31T11:22:57.839Z',
+      a: W.lKudo,
+      b: W.gGomenneSeishun,
+      context: {
+        routeName: '三島の校舎',
+        label: 'CONTEXT',
+        kind: '作者と作品',
+        hub: '三島北高校',
+        score: [3, 4, 4, 4],
+        headline: '架空の高校を\n三島の校舎が支える',
+        slug: 'kudo-kankuro--gomenne-seishun',
+        relation: '宮藤官九郎 ── 三島北高校 ── 『ごめんね青春!』',
+        leftStation: '宮藤官九郎',
+        rightStation: 'ごめんね青春!',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>宮藤官九郎脚本の『ごめんね青春!』で、架空の東高の外観を担ったのは静岡県立三島北高校である。</strong></p>' +
+          '<p>ドラマの舞台は静岡県三島市。男子校と女子校の合併をめぐる物語のなかで、校舎は登場人物たちが行き交う場所として画面に現れる。東高の名は架空でも、外観には実在の学校が使われた。</p>' +
+          '<p>三島観光協会が作ったロケ地マップを紹介した記事には、三島北高校が「東高外観ロケ地」と記されている。物語の学校を立ち上げるため、街の建物が撮影場所として働いた。三島の町を歩けば、川や駅と並んで、ドラマの風景を支えた校舎にも行き当たる。</p>'
       }
     }
   ];

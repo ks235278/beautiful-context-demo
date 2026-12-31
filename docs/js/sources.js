@@ -20882,5 +20882,31 @@ window.BC_SOURCES = {
    "url": "https://musee-courbet.fr/en/welcome-to-courbet-country/who-is-gustave-courbet/",
    "primary": true
   }
+ ],
+ "kudo-kankuro--gomenne-seishun": [
+  {
+   "title": "日曜劇場「ごめんね青春！」後編",
+   "site": "KADOKAWA",
+   "url": "https://www.kadokawa.co.jp/product/301412000426/",
+   "primary": true
+  },
+  {
+   "title": "街を挙げてのロケ地紹介！ 『TBS「日曜劇場『ごめんね青春！』」ロケ地マップ好評配布中！",
+   "site": "LOCATION JAPAN.net",
+   "url": "https://locationjapan.net/newss/2015073003/",
+   "primary": false
+  },
+  {
+   "title": "宮藤官九郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E8%97%A4%E5%AE%98%E4%B9%9D%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "ごめんね青春!",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%94%E3%82%81%E3%82%93%E3%81%AD%E9%9D%92%E6%98%A5!",
+   "primary": false
+  }
  ]
 };
