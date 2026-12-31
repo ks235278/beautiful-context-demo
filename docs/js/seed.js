@@ -5012,6 +5012,13 @@
       credit: '作者 Gage Skidmore from Peoria, AZ, United States of America／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Foreman_071516.jpg',
       summary: 'アメリカのプロボクサー。1974年、キンシャサでモハメド・アリと世界ヘビー級王座を懸けて戦った。'
+    },
+    gNaritaTamezo: {
+      title: '成田為三', type: '人物', year: '1893', creator: '作曲家（1893–1945）',
+      slug: 'narita-tamezo', order: 726, image: 'img/works/narita-tamezo.jpg',
+      credit: '成田為三の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Tamezo_Narita.jpg',
+      summary: '秋田県出身の作曲家・教育者。「浜辺の歌」や童謡を作曲し、子どもの歌の世界に作品を残した。'
     }
   };
 
@@ -29781,6 +29788,34 @@
           '<p><strong>1974年のキンシャサでフォアマンと戦ったモハメド・アリへの声援が、猪木の入場曲「炎のファイター」につながったとされる。</strong></p>' +
           '<p>キンシャサでは、アリに向けて「アリ・ボンバイエ」と叫ぶ声が上がったという。後年、その「アリ・ボンバイエ」の部分を置き換えて「猪木ボンバイエ」とした曲が、猪木のテーマとして知られるようになった。</p>' +
           '<p>猪木とフォアマンがリングで向き合ったわけではない。二人を結ぶのは、フォアマンが立ったキンシャサの試合会場から遠くへ渡った声である。街の熱気は、アリの試合を越えて、日本のプロレス会場で猪木を迎える音になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-suzuki-miekichi--narita-tamezo',
+      createdAt: '2026-12-31T16:54:38.645Z',
+      updatedAt: '2026-12-31T16:54:38.645Z',
+      a: W.gSuzukiMiekichi,
+      b: W.gNaritaTamezo,
+      context: {
+        routeName: '童謡の誕生',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『赤い鳥』の「かなりや」',
+        score: [4, 4, 5, 5],
+        headline: '子どもの詩に、\n歌う翼をつけた。',
+        slug: 'suzuki-miekichi--narita-tamezo',
+        relation: '鈴木三重吉 ── 『赤い鳥』の「かなりや」 ── 成田為三',
+        leftStation: '鈴木三重吉',
+        rightStation: '成田為三',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>鈴木三重吉が主宰した『赤い鳥』で、成田為三は西條八十の「かなりや」に曲をつけ、童謡を誌面から歌声へ送り出した。</strong></p>' +
+          '<p>『赤い鳥』は1918年に創刊された児童雑誌である。翌1919年5月号から曲譜の掲載が始まり、巻頭には成田作曲の「かなりや」が載った。詩の行間に旋律が入り、読むための言葉が、子どもたちの口から歌になる道が開いた。</p>' +
+          '<p>同年6月には創刊一周年の音楽会が帝国劇場で開かれた。三重吉が誌面に招き入れた詩と、成田がそこに与えた旋律は、雑誌のページを会場へとひらき、童謡を耳で受け継ぐものにしたのである。</p>'
       }
     }
   ];

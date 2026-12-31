@@ -21080,5 +21080,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%88%E3%83%8B%E3%82%AA%E7%8C%AA%E6%9C%A8",
    "primary": false
   }
+ ],
+ "suzuki-miekichi--narita-tamezo": [
+  {
+   "title": "「赤い鳥」とは｜関連年表",
+   "site": "広島市立中央図書館",
+   "url": "https://www.library.city.hiroshima.jp/akaitori/akaitori/nenpyou.html",
+   "primary": true
+  },
+  {
+   "title": "雑誌のとびら",
+   "site": "神奈川県立図書館",
+   "url": "https://www.klnet.pref.kanagawa.jp/publications/public-relations/topicsnotobira/2021/01/topics_tobira150.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "成田為三",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E7%82%BA%E4%B8%89",
+   "primary": false
+  },
+  {
+   "title": "鈴木三重吉",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E4%B8%89%E9%87%8D%E5%90%89",
+   "primary": false
+  }
  ]
 };
