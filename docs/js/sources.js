@@ -21172,5 +21172,25 @@ window.BC_SOURCES = {
    "url": "https://www.paulschrader.org/articles/pdf/1972-TransFilmSeriesNotes.pdf#page=2",
    "primary": true
   }
+ ],
+ "disneyland-anaheim--mohammad-reza-pahlavi": [
+  {
+   "title": "Who went to Disneyland?",
+   "site": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/visitors-disneyland/",
+   "primary": true
+  },
+  {
+   "title": "Walt Disney | American Experience",
+   "site": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/films/walt-disney/",
+   "primary": true
+  },
+  {
+   "title": "モハンマド・レザー・パフラヴィー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%89%E3%83%BB%E3%83%AC%E3%82%B6%E3%83%BC%E3%83%BB%E3%83%91%E3%83%95%E3%83%A9%E3%83%B4%E3%82%A3%E3%83%BC",
+   "primary": false
+  }
  ]
 };

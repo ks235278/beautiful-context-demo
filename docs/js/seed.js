@@ -5033,6 +5033,13 @@
       credit: '作者 Gabriel Hutchinson／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_(Cropped).jpg',
       summary: 'アメリカ合衆国の俳優。映画『インターステラー』では宇宙飛行士クーパーを演じた。'
+    },
+    gMohammadRezaPahlavi: {
+      title: 'モハンマド・レザー・パフラヴィー', type: '人物', year: '1919', creator: 'イラン皇帝（1919–1980）',
+      slug: 'mohammad-reza-pahlavi', order: 729, image: 'img/works/mohammad-reza-pahlavi.jpg',
+      credit: '作者 Ghazarians／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shah_Mohammad_Reza_Pahlavi,_1973.jpg',
+      summary: 'パフラヴィー朝イランの第2代皇帝。1962年、皇后ファラとともに米国訪問中にディズニーランドを訪れた。'
     }
   };
 
@@ -29914,6 +29921,34 @@
           '<p><strong>ポール・シュレイダーは著書『Transcendental Style in Film』で『東京物語』を論じ、小津映画の形式を「超越的スタイル」の要として位置づけた。</strong></p>' +
           '<p>シュレイダーの議論では、映画の超越的スタイルは「日常」「隔たり」「静止」の三段階をたどる。彼は『東京物語』をフランスのロベール・ブレッソン監督作『スリ』と並べ、家族を共同体として描く小津と、個人の道を描くブレッソンの違いを読み解いた。</p>' +
           '<p>シュレイダーは、反復される日常の会話や出来事が、やがて意味の立ち上がる瞬間へ向かうと説明する。作品を理論の実例として細部から読むこの仕事が、映画作家シュレイダーと小津の『東京物語』を結ぶ線である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-disneyland-anaheim--mohammad-reza-pahlavi',
+      createdAt: '2026-12-31T19:00:16.014Z',
+      updatedAt: '2026-12-31T19:00:16.014Z',
+      a: W.gDisneylandAnaheim,
+      b: W.gMohammadRezaPahlavi,
+      context: {
+        routeName: '王族の休日',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1962年4月の訪問',
+        score: [4, 3, 4, 2],
+        headline: '王が乗ったのは、\nマッターホルンのそり。',
+        slug: 'disneyland-anaheim--mohammad-reza-pahlavi',
+        relation: 'ディズニーランド ── 1962年4月の訪問 ── モハンマド・レザー・パフラヴィー',
+        leftStation: 'ディズニーランド',
+        rightStation: 'パフラヴィー',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>1962年4月、イラン国王モハンマド・レザー・パフラヴィーは皇后ファラとディズニーランドを訪れ、ウォルト・ディズニーとともにボブスレー型の乗り物に乗った。</strong></p>' +
+          '<p>アナハイムの園内で、王夫妻を案内したのは創設者本人だった。PBSの写真資料は、ディズニーランドの案内係ドナ・ジャクソンも写る一枚を、夫妻が「bobsled ride」を楽しむ場面として記録している。</p>' +
+          '<p>王の訪問は、テーマパークが外国の要人にとって米国文化を手早く見る窓にもなっていた時代の一場面である。PBSの番組資料は、ネルーやネパール国王夫妻らと並べて、イラン国王も米国巡歴中に園を訪れたと記す。王冠をかぶった人物が、そりのコースに身を任せる。その距離の近さが、この場所の見せ方をよく伝える。</p>'
       }
     }
   ];
