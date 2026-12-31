@@ -20744,5 +20744,19 @@ window.BC_SOURCES = {
    "url": "https://www.ndl.go.jp/portrait/datas/6126/",
    "primary": true
   }
+ ],
+ "james-bond--anne-princess-royal": [
+  {
+   "title": "JAMES BOND 007 MAGAZINE | London Calling! 007 in the cinema",
+   "site": "007 Magazine",
+   "url": "https://www.007magazine.co.uk/london_calling5.htm",
+   "primary": false
+  },
+  {
+   "title": "The Spy Who Loved Me | James Bond 007",
+   "site": "007.com",
+   "url": "https://www.007.com/the-films/the-spy-who-loved-me",
+   "primary": true
+  }
  ]
 };
