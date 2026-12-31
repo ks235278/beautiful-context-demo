@@ -20384,5 +20384,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%83%AB%E3%83%BC%E3%82%AB%E3%82%B9",
    "primary": false
   }
+ ],
+ "nikita-khrushchev--nicholas-ii": [
+  {
+   "title": "Сравнительные оценки руководителей страны в ХХ веке",
+   "site": "レヴァダ・センター",
+   "url": "https://www.levada.ru/2006/05/09/sravnitelnye-otsenki-rukovoditelej-strany-v-hh-veke/",
+   "primary": true
+  },
+  {
+   "title": "ニキータ・フルシチョフ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%AD%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%83%AB%E3%82%B7%E3%83%81%E3%83%A7%E3%83%95",
+   "primary": false
+  },
+  {
+   "title": "Россияне стали больше ценить времена Николая II и Сталина",
+   "site": "インターファクス",
+   "url": "https://www.interfax.ru/russia/496815",
+   "primary": false
+  },
+  {
+   "title": "ニコライ2世 (ロシア皇帝)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%82%A42%E4%B8%96_(%E3%83%AD%E3%82%B7%E3%82%A2%E7%9A%87%E5%B8%9D)",
+   "primary": false
+  }
  ]
 };

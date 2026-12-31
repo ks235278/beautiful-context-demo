@@ -4834,6 +4834,13 @@
       credit: '作者 Gage Skidmore／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Lucas_by_Gage_Skidmore.jpg',
       summary: 'アメリカの映画監督・プロデューサー。『スター・ウォーズ』や『インディ・ジョーンズ』シリーズを生み出した。'
+    },
+    gNicholasIi: {
+      title: 'ニコライ2世', type: '人物', year: '1868', creator: 'ロシア皇帝（1868–1918）',
+      slug: 'nicholas-ii', order: 700, image: 'img/works/nicholas-ii.jpg',
+      credit: 'ニコライ2世の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg',
+      summary: 'ロマノフ朝第14代にして最後のロシア皇帝。1894年から1917年まで在位した。'
     }
   };
 
@@ -28762,6 +28769,34 @@
           '<p><strong>『レイダース／失われたアーク』は、ルーカスの構想をスピルバーグが監督して映画にした、二人の共同作業だった。</strong></p>' +
           '<p>いま二人の名を結ぶ糸をたどると、映画『インディ・ジョーンズ』シリーズの出発点に行き着く。1981年公開の第一作について、ルーカスフィルムは「ジョージ・ルーカスとスティーヴン・スピルバーグの協働」と記し、監督はスピルバーグとしている。</p>' +
           '<p>スピルバーグの公式プロフィールも、親友ルーカスの最初の構想をもとに、脚本家ローレンス・カスダンと協力してスピルバーグが監督したと説明する。二人は親交だけでなく、一方が物語の種を出し、もう一方が画面に組み立てる仕事でつながっていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nikita-khrushchev--nicholas-ii',
+      createdAt: '2026-12-31T00:49:12.173Z',
+      updatedAt: '2026-12-31T00:49:12.173Z',
+      a: W.gNikitaKhrushchev,
+      b: W.gNicholasIi,
+      context: {
+        routeName: '世論の記憶',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ロシア人の政権評価',
+        score: [3, 3, 4, 4],
+        headline: '皇帝と党書記長\n世論に残る二時代',
+        slug: 'nikita-khrushchev--nicholas-ii',
+        relation: 'ニキータ・フルシチョフ ── ロシア人の政権評価 ── ニコライ2世',
+        leftStation: 'フルシチョフ',
+        rightStation: 'ニコライ2世',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>2006年のレヴァダ・センター調査では、ニコライ2世とフルシチョフへの評価はいずれも肯定的な回答が否定的な回答を上回った。</strong></p>' +
+          '<p>調査は同年4月、ロシアの46地域で成人1600人を対象に行われた。好意や尊敬などの肯定的評価から、嫌悪や恐怖などの否定的評価を差し引いた値は、ニコライ2世がプラス32、フルシチョフがプラス13だった。</p>' +
+          '<p>別の調査を報じたインターファクスも、2016年にニコライ2世の時代を肯定する回答が30％、否定が19％、フルシチョフ時代は肯定31％、否定29％と伝えている。王朝最後の皇帝とソ連の党指導者は、制度も時代も異なる。それでも、ロシアの世論調査には両時代がともに肯定側へ傾く結果が現れている。</p>'
       }
     }
   ];
