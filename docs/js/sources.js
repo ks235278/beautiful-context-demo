@@ -20554,5 +20554,31 @@ window.BC_SOURCES = {
    "url": "https://www.zenkoji.jp/about/other/",
    "primary": true
   }
+ ],
+ "howard-phillips-lovecraft--grimms-fairy-tales": [
+  {
+   "title": "Autobiography (Lovecraft)",
+   "site": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Autobiography_(Lovecraft)",
+   "primary": true
+  },
+  {
+   "title": "グリム童話",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%A0%E7%AB%A5%E8%A9%B1",
+   "primary": false
+  },
+  {
+   "title": "Lovecraft, H.P. (20 August 1890–15 March 1937), author",
+   "site": "American National Biography, Oxford University Press",
+   "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570468919",
+   "primary": false
+  },
+  {
+   "title": "ハワード・フィリップス・ラヴクラフト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%E3%83%BB%E3%83%A9%E3%83%B4%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
+   "primary": false
+  }
  ]
 };

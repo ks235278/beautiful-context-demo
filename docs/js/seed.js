@@ -4883,6 +4883,13 @@
       credit: '作者 快速踊り子／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Zenkoji_Temple_Hondo.jpg',
       summary: '長野県長野市にある寺院。一光三尊阿弥陀如来を本尊とし、宗派を問わず人々を受け入れてきた信仰の場。'
+    },
+    gGrimmsFairyTales: {
+      title: '『グリム童話』', type: '書籍', year: '1812', creator: 'ヤーコプ・グリム、ヴィルヘルム・グリム',
+      slug: 'grimms-fairy-tales', order: 707, image: 'img/works/grimms-fairy-tales.jpg',
+      credit: '作者 Ludwig Emil Grimm／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinder_title_page.jpg',
+      summary: 'グリム兄弟が編纂したドイツのメルヘン集。初版は1812年に第1巻、1815年に第2巻が刊行された。'
     }
   };
 
@@ -29007,6 +29014,34 @@
           '<p><strong>源頼朝は善光寺の再興を命じたとされ、のちに自ら参詣した記録も伝わる。寺の公式史は、鎌倉時代に頼朝が諸堂の造営や田地の寄進をしたと記す。</strong></p>' +
           '<p>長野県立歴史館の『信濃史料』は、建久八年（一一九七）三月二十三日の項に「頼朝、善光寺に参詣すと伝ふ」と載せ、相良家文書などを出典に挙げる。善光寺の参道入口にある駒返橋にも、頼朝の参詣にまつわる故事が伝わる。</p>' +
           '<p>再興の手がかりは『吾妻鏡』にもある。長野県立歴史館の資料紹介によれば、文治三年（一一八七）七月二十七日、頼朝は善光寺再興を命じる下文を出した。山門へ向かう参道を歩けば、信仰の記録と寺に伝わる参詣の記憶が、同じ場所に重なって見えてくる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-howard-phillips-lovecraft--grimms-fairy-tales',
+      createdAt: '2026-12-31T04:10:37.537Z',
+      updatedAt: '2026-12-31T04:10:37.537Z',
+      a: W.gHowardPhillipsLovecraft,
+      b: W.gGrimmsFairyTales,
+      context: {
+        routeName: '幼年の読書',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '四歳の読書',
+        score: [3, 4, 3, 3],
+        headline: '怪奇作家の原点は\n四歳のグリムだった',
+        slug: 'howard-phillips-lovecraft--grimms-fairy-tales',
+        relation: 'ハワード・フィリップス・ラヴクラフト ── 四歳の読書 ── 『グリム童話』',
+        leftStation: 'ラヴクラフト',
+        rightStation: 'グリム童話',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>ラヴクラフトは自伝で、グリム童話を四歳のころに読んだ最初期の本の一つと振り返っている。</strong></p>' +
+          '<p>彼は三歳以下のころから子ども向けの妖精譚を聞き、四歳でグリムの物語を読んだという。後年、怪奇小説へ向かう関心を語った自伝の冒頭近くに、この幼い読書の記憶が置かれている。</p>' +
+          '<p>『グリム童話集』は、ヤーコプとヴィルヘルムのグリム兄弟が編纂したドイツのメルヘン集である。初版は1812年に第1巻、1815年に第2巻が刊行された。ラヴクラフトにとっては、後年の宇宙的恐怖よりずっと前に出会った、物語の入口の一冊だった。</p>'
       }
     }
   ];
