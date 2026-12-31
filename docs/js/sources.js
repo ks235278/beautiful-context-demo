@@ -20430,5 +20430,31 @@ window.BC_SOURCES = {
    "url": "https://www.ig-arena.jp/news/201/",
    "primary": true
   }
+ ],
+ "nicholas-ii--kyoto-gosho": [
+  {
+   "title": "ニコライ2世 (ロシア皇帝)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%82%A42%E4%B8%96_(%E3%83%AD%E3%82%B7%E3%82%A2%E7%9A%87%E5%B8%9D)",
+   "primary": false
+  },
+  {
+   "title": "京都御所",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80",
+   "primary": false
+  },
+  {
+   "title": "京都府立京都学・歴彩館所蔵資料目録",
+   "site": "京都府立京都学・歴彩館",
+   "url": "https://www.pref.kyoto.jp/rekisaikan/documents/gyosei-kaidai.pdf#page=110",
+   "primary": true
+  },
+  {
+   "title": "ホーム - 京都御所",
+   "site": "宮内庁",
+   "url": "https://kyoto-gosho.kunaicho.go.jp/",
+   "primary": true
+  }
  ]
 };

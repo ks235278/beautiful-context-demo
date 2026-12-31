@@ -4848,6 +4848,13 @@
       credit: '作者 円周率３パーセント／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:NGO_Kita_Meijokoen_20250712_1446d.jpg',
       summary: '名古屋城を望む名城公園内にある、最大収容人数約17,000人のスポーツ・音楽のハイブリッドアリーナ。2025年7月に開業した。'
+    },
+    gKyotoGosho: {
+      title: '京都御所', type: '場所', year: '1855', creator: '宮内庁京都事務所',
+      slug: 'kyoto-gosho', order: 702, image: 'img/works/kyoto-gosho.jpg',
+      credit: '作者 Saigen Jiro／CC0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kyoto-gosho_Kenreimon_(closed).JPG',
+      summary: '京都市上京区にある旧内裏。現在の建物は1855年に造営された安政度内裏を中心とする。'
     }
   };
 
@@ -28832,6 +28839,34 @@
           '<p><strong>2025年5月24日、ハンス・ジマーのツアー公演が、開業を控えたIGアリーナで開かれた。</strong></p>' +
           '<p>この公演は「Hans Zimmer Live in Nagoya」。IGアリーナの公式案内は、映画音楽の代表作を19人編成のバンドとフルオーケストラでたどるステージとして紹介している。</p>' +
           '<p>会場のグランドオープンは同年7月の大相撲名古屋場所を迎える時期で、このコンサートはその前のプレイベントにあたった。まだ本格稼働前の大きな空間に、映画のために書かれた音がバンドとオーケストラの生演奏で満ちる。二つを結ぶのは、アリーナの最初期に刻まれたこの一夜である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nicholas-ii--kyoto-gosho',
+      createdAt: '2026-12-31T02:04:45.257Z',
+      updatedAt: '2026-12-31T02:04:45.257Z',
+      a: W.gNicholasIi,
+      b: W.gKyotoGosho,
+      context: {
+        routeName: '皇太子の訪問',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1891年5月10日の京都訪問',
+        score: [3, 4, 3, 4],
+        headline: 'ロシア皇太子、\n御所を訪ねる。',
+        slug: 'nicholas-ii--kyoto-gosho',
+        relation: 'ニコライ2世 ── 1891年5月10日の京都訪問 ── 京都御所',
+        leftStation: 'ニコライ2世',
+        rightStation: '京都御所',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1891年5月10日、来日中のロシア皇太子ニコライは京都御所を訪れた。のちのニコライ2世が、皇帝になる前に京都の旧内裏を歩いた記録である。</strong></p>' +
+          '<p>この訪問は、東アジアを巡る旅の一場面だった。ニコライは神戸から汽車で京都に入り、大宮御所や二条離宮なども訪ねている。翌11日に大津で襲撃される前日、京都府の記録には接待や遊覧の様子が残された。</p>' +
+          '<p>現在の京都御所は京都市上京区にあり、現存する建物の多くは1855年造営の安政度内裏である。宮内庁の案内によれば、皇居が東京へ移った後も、即位の礼や天皇の京都滞在に用いられてきた。ニコライが見たのは、皇室の場として続く御所が、外交上の訪問先にもなった時期だった。</p>'
       }
     }
   ];
