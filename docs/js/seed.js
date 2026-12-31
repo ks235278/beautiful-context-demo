@@ -4890,6 +4890,11 @@
       credit: '作者 Ludwig Emil Grimm／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kinder_title_page.jpg',
       summary: 'グリム兄弟が編纂したドイツのメルヘン集。初版は1812年に第1巻、1815年に第2巻が刊行された。'
+    },
+    gCanterburyTales: {
+      title: '『カンタベリー物語』', type: '物語集', year: '1400', creator: 'ジェフリー・チョーサー',
+      slug: 'canterbury-tales', order: 708, image: '',
+      summary: '巡礼に向かう人々が道中で語り合う物語を集めた作品。「騎士の話」では、アテネ公テセウスと二人の騎士の恋が描かれる。'
     }
   };
 
@@ -29042,6 +29047,34 @@
           '<p><strong>ラヴクラフトは自伝で、グリム童話を四歳のころに読んだ最初期の本の一つと振り返っている。</strong></p>' +
           '<p>彼は三歳以下のころから子ども向けの妖精譚を聞き、四歳でグリムの物語を読んだという。後年、怪奇小説へ向かう関心を語った自伝の冒頭近くに、この幼い読書の記憶が置かれている。</p>' +
           '<p>『グリム童話集』は、ヤーコプとヴィルヘルムのグリム兄弟が編纂したドイツのメルヘン集である。初版は1812年に第1巻、1815年に第2巻が刊行された。ラヴクラフトにとっては、後年の宇宙的恐怖よりずっと前に出会った、物語の入口の一冊だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-a-midsummer-nights-dream--canterbury-tales',
+      createdAt: '2026-12-31T05:00:46.354Z',
+      updatedAt: '2026-12-31T05:00:46.354Z',
+      a: W.gAMidsummerNightsDream,
+      b: W.gCanterburyTales,
+      context: {
+        routeName: '騎士の話経由',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『騎士の話』',
+        score: [4, 3, 4, 4],
+        headline: '妖精喜劇の手前に\n中世の騎士物語',
+        slug: 'a-midsummer-nights-dream--canterbury-tales',
+        relation: '『夏の夜の夢』 ── 『騎士の話』 ── 『カンタベリー物語』',
+        leftStation: '夏の夜の夢',
+        rightStation: 'カンタベリー物語',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>『夏の夜の夢』の結婚前夜を支える枠組みには、『カンタベリー物語』の「騎士の話」がある。シェイクスピアは、テセウスとヒッポリタの婚礼をめぐる物語を、森で恋と争いが交差する喜劇へつないだ。</strong></p>' +
+          '<p>「騎士の話」では、アテネ公テセウスがアマゾンの女王ヒッポリタを伴って帰還する。囚われた二人の騎士は、同じ女性エミーリエに恋をし、森で対立する。RSCの解説は、この物語を『夏の夜の夢』の枠組みの源として挙げ、若い恋人たちの衝突も共通点として示す。</p>' +
+          '<p>ただし、戯曲全体がチョーサーの物語をそのまま移したわけではない。森の妖精や職人たちの芝居が加わり、古い騎士物語の枠は、恋の行方が揺れる幻想喜劇の舞台へ広がっていく。</p>'
       }
     }
   ];

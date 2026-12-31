@@ -20580,5 +20580,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%E3%83%BB%E3%83%A9%E3%83%B4%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88",
    "primary": false
   }
+ ],
+ "a-midsummer-nights-dream--canterbury-tales": [
+  {
+   "title": "Dates and Sources",
+   "site": "Royal Shakespeare Company",
+   "url": "https://www.rsc.org.uk/a-midsummer-nights-dream/about-the-play/dates-and-sources",
+   "primary": true
+  },
+  {
+   "title": "1.2 The Knight's Tale",
+   "site": "Harvard's Geoffrey Chaucer Website",
+   "url": "https://chaucer.fas.harvard.edu/pages/knights-tale",
+   "primary": false
+  },
+  {
+   "title": "夏の夜の夢",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E5%A4%A2",
+   "primary": false
+  },
+  {
+   "title": "カンタベリー物語",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%99%E3%83%AA%E3%83%BC%E7%89%A9%E8%AA%9E",
+   "primary": false
+  }
  ]
 };
