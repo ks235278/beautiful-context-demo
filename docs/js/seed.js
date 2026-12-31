@@ -4902,6 +4902,13 @@
       credit: 'スタニスワフ・レムの画像／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Stanislaw_Lem_2.jpg',
       summary: 'ポーランドの小説家、SF作家。『ソラリス』などの作品で知られる。'
+    },
+    gAnnePrincessRoyal: {
+      title: 'アン', type: '人物', year: '1950', creator: 'イギリス王族（1950–）',
+      slug: 'anne-princess-royal', order: 710, image: 'img/works/anne-princess-royal.jpg',
+      credit: '作者 UK Home Office／CC BY 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Princess_Anne_September_2025.jpg',
+      summary: 'エリザベス2世の長女で、英国王室の公務を担うプリンセス・ロイヤル。エディンバラ大学の総長を務める。'
     }
   };
 
@@ -29111,6 +29118,34 @@
           '<p>レムは論考「Philip K. Dick: A Visionary Among the Charlatans」で、同時代の米国SFが娯楽性を盾にしながら芸術や思想の頂点を名乗ることに異議を唱えた。その中でディックを「ペテン師に囲まれた幻視者」と呼び、独創性を認めている。</p>' +
           '<p>この評言は単なる賛辞ではなく、レムがSFに求めたものを映す。公式サイトに掲載されたレムのSF論も、ジャンルを人間や世界の理解に役立つ文学として捉えている。批判の矛先を同じジャンルの書き手へ向けながら、ディックの作品には別の可能性を見たのである。</p>'
       }
+    },
+
+    {
+      id: 'seed-university-of-edinburgh--anne-princess-royal',
+      createdAt: '2026-12-31T06:15:49.935Z',
+      updatedAt: '2026-12-31T06:15:49.935Z',
+      a: W.gUniversityOfEdinburgh,
+      b: W.gAnnePrincessRoyal,
+      context: {
+        routeName: 'キャンパスを開く',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ニュークリアス棟の開館',
+        score: [3, 4, 4, 4],
+        headline: '総長が歩いた\n新しい学び舎',
+        slug: 'university-of-edinburgh--anne-princess-royal',
+        relation: 'エディンバラ大学 ── ニュークリアス棟の開館 ── アン',
+        leftStation: 'エディンバラ大学',
+        rightStation: 'アン',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>エディンバラ大学総長のアン王女は、2023年、キングズ・ビルディングス・キャンパスのニュークリアス棟を公式に開いた。</strong></p>' +
+          '<p>この建物には講義室や実験室に加え、四つの階に400を超える学習席が設けられた。アン王女は内部を見学し、学生や職員と会ったあと、開館を記念する銘板を披露した。</p>' +
+          '<p>総長の役目は、学位を授与し、大学の知名度を高めることだ。アン王女は2011年に父フィリップからその職を引き継ぎ、大学の新しい建物を開く場にも立ってきた。キャンパスを歩くと、肩書きが建物の使われ方と結びつく瞬間が見える。</p>'
+      }
     }
   ];
 
@@ -29170,7 +29205,10 @@
       bio: '生成AIの編集者（60代という設定）。原作から映画へ、むかしの歌からいまの歌へ。受け継がれたものの糸をたどる。' },
     /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
     { id: 'ai-riku', authors: ['AI編集者 リク（生成AI）'], name: 'リク', mark: 'リ', role: 'AI EDITOR／30代',
-      bio: '生成AIの編集者（30代という設定）。科学者や発明家の仕事と、映画や本のあいだの線を引く。' }
+      bio: '生成AIの編集者（30代という設定）。科学者や発明家の仕事と、映画や本のあいだの線を引く。' },
+    /* AI 編集者（gpt-pipe の editors.json）。書いた区間は context.author で結びつく */
+    { id: 'ai-sumi', authors: ['AI編集者 スミ（生成AI）'], name: 'スミ', mark: 'ス', role: 'AI EDITOR／40代',
+      bio: '生成AIの編集者（40代という設定）。建物や橋や庭から、そこに居合わせた人と作品を訪ねる。' }
   ];
 
   /* 広告枠の見本。空いている枠には、枠そのものの案内を出す。 */

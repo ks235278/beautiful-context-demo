@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/university-of-edinburgh--anne-princess-royal/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/philip-k-dick--stanislaw-lem/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--canterbury-tales/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/howard-phillips-lovecraft--grimms-fairy-tales/</loc><lastmod>2026-12-31</lastmod></url>
@@ -141,7 +142,7 @@
   <url><loc>https://beautifulcontext.com/c/salvador-dali--pablo-picasso/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/agatha-christie--orient-express-murder-2015-drama/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--tsubouchi-shoyo/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/university-of-edinburgh--philip-duke-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/university-of-edinburgh--philip-duke-of-edinburgh/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-great-gatsby--f-scott-fitzgerald/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/howard-hughes--katharine-hepburn/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-great-gatsby-2013--f-scott-fitzgerald/</loc><lastmod>2026-12-30</lastmod></url>
@@ -265,7 +266,7 @@
   <url><loc>https://beautifulcontext.com/c/albert-einstein--edwin-hubble/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/brazil--george-orwell/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawa--star-wars-the-force-awakens/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/felix-mendelssohn--university-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/felix-mendelssohn--university-of-edinburgh/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/showa-emperor--harry-s-truman/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/osanai-kaoru--uchimura-kanzo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/daigokuden--nihon-shoki/</loc><lastmod>2026-12-28</lastmod></url>
@@ -873,6 +874,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/university-of-edinburgh/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/anne-princess-royal/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/philip-k-dick/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/stanislaw-lem/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/a-midsummer-nights-dream/</loc><lastmod>2026-12-31</lastmod></url>
@@ -1094,7 +1097,6 @@
   <url><loc>https://beautifulcontext.com/w/salvador-dali/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/agatha-christie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/orient-express-murder-2015-drama/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/university-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/philip-duke-of-edinburgh/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-great-gatsby/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/f-scott-fitzgerald/</loc><lastmod>2026-12-28</lastmod></url>
@@ -1595,4 +1597,5 @@
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-sumi/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

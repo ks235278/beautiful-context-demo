@@ -20632,5 +20632,25 @@ window.BC_SOURCES = {
    "url": "https://lem.pl/en/home",
    "primary": true
   }
+ ],
+ "university-of-edinburgh--anne-princess-royal": [
+  {
+   "title": "The Chancellor",
+   "site": "エディンバラ大学",
+   "url": "https://www.ed.ac.uk/about/people/officials/chancellor",
+   "primary": true
+  },
+  {
+   "title": "The Princess Royal opens new science and engineering building",
+   "site": "エディンバラ大学",
+   "url": "https://edwebprofiles.ed.ac.uk/news/2023/princess-royal-opens-science-engineering-building",
+   "primary": true
+  },
+  {
+   "title": "アン (イギリス王女、1950年生)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3_(%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E7%8E%8B%E5%A5%B3%E3%80%811950%E5%B9%B4%E7%94%9F)",
+   "primary": false
+  }
  ]
 };
