@@ -4951,6 +4951,13 @@
       credit: '作者 myself／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Gotemba_premium_outlets1.jpg',
       summary: '静岡県御殿場市にあるショッピングリゾート。2000年に開業した。'
+    },
+    gSakumaShozan: {
+      title: '佐久間象山', type: '人物', year: '1811', creator: '兵学者・朱子学者・思想家（1811–1864）',
+      slug: 'sakuma-shozan', order: 717, image: 'img/works/sakuma-shozan.jpg',
+      credit: '佐久間象山の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakuma_Shozan.jpg',
+      summary: '松代藩士として兵学や朱子学を学び、幕末の思想家としても活動した人物。京都で暗殺され、大法院に墓が設けられた。'
     }
   };
 
@@ -29411,6 +29418,34 @@
           '<p><strong>三島駅と御殿場プレミアム・アウトレットは、富士急モビリティの直通バス「三島アウトレット線」で結ばれている。</strong></p>' +
           '<p>三島駅南口から出る一般路線バスに加え、北口発の特急便もある。特急便は事前予約制で、アウトレットのWESTゾーンにも乗り場が設けられている。駅を起点に、買い物の目的地まで乗り換えずに向かえる関係だ。</p>' +
           '<p>三島駅は1934年開業。アウトレットは2000年に御殿場市で開業した。66年の隔たりがある二つの場所は、いまではバス路線の名前にも互いを刻んでいる。駅から先へ伸びる線が、鉄道の玄関口と郊外の商業施設をひと続きの行き先にする。</p>'
+      }
+    },
+
+    {
+      id: 'seed-myoshinji--sakuma-shozan',
+      createdAt: '2026-12-31T10:35:16.806Z',
+      updatedAt: '2026-12-31T10:35:16.806Z',
+      a: W.gMyoshinji,
+      b: W.gSakumaShozan,
+      context: {
+        routeName: '墓の道標',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '妙心寺塔頭・大法院',
+        score: [3, 3, 3, 2],
+        headline: '藩主の菩提寺に\n象山の墓がある',
+        slug: 'myoshinji--sakuma-shozan',
+        relation: '妙心寺 ── 妙心寺塔頭・大法院 ── 佐久間象山',
+        leftStation: '妙心寺',
+        rightStation: '佐久間象山',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>妙心寺の塔頭・大法院には、松代藩士・佐久間象山の墓がある。大法院は主君・真田信之の菩提寺でもあった。</strong></p>' +
+          '<p>妙心寺の記事が挙げる大法院の項には、真田信之の菩提寺であることと、象山の墓があることが並ぶ。象山は松代藩に仕えた兵学者・朱子学者で、墓石には「元治元季七月十一日没」「孝子格建」と刻まれているという。</p>' +
+          '<p>象山の墓はその後も京都の顕彰の場となり、妙心寺境内には大法院へ導く墓道標が建てられた。1922年には遺骨の一部が松代の佐久間家菩提寺・蓮乗寺へ分葬されている。墓の所在をたどると、藩主家の寺と、象山を記憶する二つの土地がつながって見える。</p>'
       }
     }
   ];

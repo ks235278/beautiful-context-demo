@@ -20830,5 +20830,31 @@ window.BC_SOURCES = {
    "url": "https://www.premiumoutlets.co.jp/gotemba/access/bus/detail7028.html",
    "primary": true
   }
+ ],
+ "myoshinji--sakuma-shozan": [
+  {
+   "title": "妙心寺",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%BF%83%E5%AF%BA",
+   "primary": false
+  },
+  {
+   "title": "真田宝物館収蔵品目録 近山家旧蔵 佐久間象山関係資料",
+   "site": "真田宝物館",
+   "url": "https://www.sanadahoumotsukan.com/up_images/bok/bok_fc72aa13.pdf#page=16",
+   "primary": true
+  },
+  {
+   "title": "佐久間象山先生の墓",
+   "site": "信州松代観光協会",
+   "url": "https://www.matsushiro-kankou.com/spot/spot-022/",
+   "primary": true
+  },
+  {
+   "title": "佐久間象山",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E9%96%93%E8%B1%A1%E5%B1%B1",
+   "primary": false
+  }
  ]
 };
