@@ -20856,5 +20856,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E9%96%93%E8%B1%A1%E5%B1%B1",
    "primary": false
   }
+ ],
+ "jean-francois-millet--gustave-courbet": [
+  {
+   "title": "ジャン＝フランソワ・ミレー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AF%E3%83%BB%E3%83%9F%E3%83%AC%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "ギュスターヴ・クールベ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A5%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%B4%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%99",
+   "primary": false
+  },
+  {
+   "title": "Nineteenth-Century French Realism",
+   "site": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/essays/nineteenth-century-french-realism",
+   "primary": true
+  },
+  {
+   "title": "Who is Gustave Courbet?",
+   "site": "Musée Courbet",
+   "url": "https://musee-courbet.fr/en/welcome-to-courbet-country/who-is-gustave-courbet/",
+   "primary": true
+  }
  ]
 };

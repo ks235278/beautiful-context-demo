@@ -4958,6 +4958,13 @@
       credit: '佐久間象山の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sakuma_Shozan.jpg',
       summary: '松代藩士として兵学や朱子学を学び、幕末の思想家としても活動した人物。京都で暗殺され、大法院に墓が設けられた。'
+    },
+    gGustaveCourbet: {
+      title: 'ギュスターヴ・クールベ', type: '人物', year: '1819', creator: '画家（1819–1877）',
+      slug: 'gustave-courbet', order: 718, image: 'img/works/gustave-courbet.jpg',
+      credit: '作者 Ateliers Nadar／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gustave_Courbet_by_Nadar_1860s.png',
+      summary: 'フランスの画家。身近な人々や土地の暮らしを大画面に描き、写実主義を代表する存在となった。'
     }
   };
 
@@ -29446,6 +29453,35 @@
           '<p><strong>妙心寺の塔頭・大法院には、松代藩士・佐久間象山の墓がある。大法院は主君・真田信之の菩提寺でもあった。</strong></p>' +
           '<p>妙心寺の記事が挙げる大法院の項には、真田信之の菩提寺であることと、象山の墓があることが並ぶ。象山は松代藩に仕えた兵学者・朱子学者で、墓石には「元治元季七月十一日没」「孝子格建」と刻まれているという。</p>' +
           '<p>象山の墓はその後も京都の顕彰の場となり、妙心寺境内には大法院へ導く墓道標が建てられた。1922年には遺骨の一部が松代の佐久間家菩提寺・蓮乗寺へ分葬されている。墓の所在をたどると、藩主家の寺と、象山を記憶する二つの土地がつながって見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-francois-millet--gustave-courbet',
+      createdAt: '2026-12-31T10:58:26.540Z',
+      updatedAt: '2026-12-31T10:58:26.540Z',
+      a: W.gJeanFrancoisMillet,
+      b: W.gGustaveCourbet,
+      context: {
+        routeName: '農民画の分岐',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: '19世紀フランスの農民画',
+        score: [3, 4, 4, 5],
+        headline: '農民を描く二人、\n田園の理想と現実',
+        slug: 'jean-francois-millet--gustave-courbet',
+        relation: 'ジャン＝フランソワ・ミレー ── 19世紀フランスの農民画 ── ギュスターヴ・クールベ',
+        leftStation: 'ミレー',
+        rightStation: 'クールベ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>ミレーとクールベは、農民を描きながら、田園の理想と人々の現実という異なる視線を画面に置いた。</strong></p>' +
+          '<p>1877年12月31日、クールベはスイスのラ・トゥール＝ド＝ペで亡くなった。ミレーが没したのはその二年前であり、二人を結ぶのは同じ時代のフランスで農民を描いた画家という文脈である。</p>' +
+          '<p>ミレーは農民の労働と生活に向き合い、クールベは故郷の普通の人々を歴史画級の大画面に描いた。メトロポリタン美術館は、ミレーの農民像に彫刻的な存在感と一般化された表現を見いだし、クールベの無理想化された描写と区別している。</p>' +
+          '<p>二人の違いは、農民を風景の一部や象徴にとどめず、見る側の前にどう立たせるかにある。ミレーは生活の重さを静かな姿に託し、クールベは日常の人々を歴史画の大きさで示した。</p>'
       }
     }
   ];
