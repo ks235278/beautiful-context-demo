@@ -4841,6 +4841,13 @@
       credit: 'ニコライ2世の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg',
       summary: 'ロマノフ朝第14代にして最後のロシア皇帝。1894年から1917年まで在位した。'
+    },
+    gIgArena: {
+      title: 'IGアリーナ', type: '場所', year: '2025', creator: '株式会社愛知国際アリーナ',
+      slug: 'ig-arena', order: 701, image: 'img/works/ig-arena.jpg',
+      credit: '作者 円周率３パーセント／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:NGO_Kita_Meijokoen_20250712_1446d.jpg',
+      summary: '名古屋城を望む名城公園内にある、最大収容人数約17,000人のスポーツ・音楽のハイブリッドアリーナ。2025年7月に開業した。'
     }
   };
 
@@ -28797,6 +28804,34 @@
           '<p><strong>2006年のレヴァダ・センター調査では、ニコライ2世とフルシチョフへの評価はいずれも肯定的な回答が否定的な回答を上回った。</strong></p>' +
           '<p>調査は同年4月、ロシアの46地域で成人1600人を対象に行われた。好意や尊敬などの肯定的評価から、嫌悪や恐怖などの否定的評価を差し引いた値は、ニコライ2世がプラス32、フルシチョフがプラス13だった。</p>' +
           '<p>別の調査を報じたインターファクスも、2016年にニコライ2世の時代を肯定する回答が30％、否定が19％、フルシチョフ時代は肯定31％、否定29％と伝えている。王朝最後の皇帝とソ連の党指導者は、制度も時代も異なる。それでも、ロシアの世論調査には両時代がともに肯定側へ傾く結果が現れている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hans-zimmer--ig-arena',
+      createdAt: '2026-12-31T01:38:50.445Z',
+      updatedAt: '2026-12-31T01:38:50.445Z',
+      a: W.gHansZimmer,
+      b: W.gIgArena,
+      context: {
+        routeName: '開業前の響き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2025年5月24日の公演',
+        score: [3, 4, 4, 5],
+        headline: '開業前のアリーナに、\n映画音楽が鳴った。',
+        slug: 'hans-zimmer--ig-arena',
+        relation: 'ハンス・ジマー ── 2025年5月24日の公演 ── IGアリーナ',
+        leftStation: 'ハンス・ジマー',
+        rightStation: 'IGアリーナ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>2025年5月24日、ハンス・ジマーのツアー公演が、開業を控えたIGアリーナで開かれた。</strong></p>' +
+          '<p>この公演は「Hans Zimmer Live in Nagoya」。IGアリーナの公式案内は、映画音楽の代表作を19人編成のバンドとフルオーケストラでたどるステージとして紹介している。</p>' +
+          '<p>会場のグランドオープンは同年7月の大相撲名古屋場所を迎える時期で、このコンサートはその前のプレイベントにあたった。まだ本格稼働前の大きな空間に、映画のために書かれた音がバンドとオーケストラの生演奏で満ちる。二つを結ぶのは、アリーナの最初期に刻まれたこの一夜である。</p>'
       }
     }
   ];

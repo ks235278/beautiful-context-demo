@@ -20410,5 +20410,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%82%A42%E4%B8%96_(%E3%83%AD%E3%82%B7%E3%82%A2%E7%9A%87%E5%B8%9D)",
    "primary": false
   }
+ ],
+ "hans-zimmer--ig-arena": [
+  {
+   "title": "Hans Zimmer Live in Nagoya",
+   "site": "AEGX",
+   "url": "https://aegx.jp/schedule/05/2025/1386/",
+   "primary": true
+  },
+  {
+   "title": "Hans Zimmer Legend of Film Music: Pre-Opening Event",
+   "site": "IGアリーナ",
+   "url": "https://www.ig-arena.jp/en/events/9901190/",
+   "primary": true
+  },
+  {
+   "title": "グローバルアリーナ「IGアリーナ」が誕生",
+   "site": "IGアリーナ",
+   "url": "https://www.ig-arena.jp/news/201/",
+   "primary": true
+  }
  ]
 };
