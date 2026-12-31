@@ -20988,5 +20988,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%894%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "h-g-wells--dakota-fanning": [
+  {
+   "title": "War of the Worlds (2005) - About the Movie",
+   "site": "Amblin Entertainment",
+   "url": "https://amblin.com/movie/war-of-the-worlds/",
+   "primary": true
+  },
+  {
+   "title": "What Dakota Fanning Still Remembers From Steven Spielberg’s War Of The Worlds That She Brought To The Watchers",
+   "site": "CinemaBlend",
+   "url": "https://www.cinemablend.com/interviews/dakota-fanning-remembers-steven-spielberg-war-of-the-worlds-the-watchers",
+   "primary": false
+  }
  ]
 };
