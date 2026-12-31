@@ -20928,5 +20928,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%BB%E3%83%8E%E3%83%BC%E3%83%A9%E3%83%B3",
    "primary": false
   }
+ ],
+ "osanai-kaoru--cabinet-of-dr-caligari": [
+  {
+   "title": "連載１『カリガリ博士』：百年の衝撃",
+   "site": "『キネマ旬報』を読む（文生書院）",
+   "url": "https://www.bunsei.co.jp/wp-content/uploads/PDF/kawasaki1.pdf#page=1",
+   "primary": false
+  },
+  {
+   "title": "Be Caligari! – The Virtual Cabinet",
+   "site": "Deutsche Kinemathek",
+   "url": "https://www.deutsche-kinemathek.de/en/visit/exhibitions/be-caligari-virtual-cabinet",
+   "primary": true
+  },
+  {
+   "title": "小山内薫",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%86%85%E8%96%AB",
+   "primary": false
+  },
+  {
+   "title": "カリガリ博士",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%82%AC%E3%83%AA%E5%8D%9A%E5%A3%AB",
+   "primary": false
+  }
  ]
 };

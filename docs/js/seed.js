@@ -4979,6 +4979,11 @@
       credit: '作者 Jonathan_Nolan_2.jpg : Genevieve719 derivative work: RanZag／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jonathan_Nolan_2_cropped.jpg',
       summary: 'イギリス出身の脚本家。兄クリストファーの映画作品にも脚本家として参加している。'
+    },
+    gCabinetOfDrCaligari: {
+      title: '『カリガリ博士』', type: '映画', year: '1920', creator: 'ロベルト・ヴィーネ',
+      slug: 'cabinet-of-dr-caligari', order: 721, image: '',
+      summary: 'ロベルト・ヴィーネ監督によるドイツのサイレント映画。歪んだ遠近法や幻想的な舞台美術で知られる。'
     }
   };
 
@@ -29552,6 +29557,34 @@
           '<p><strong>ジョナサン・ノーランの短編の着想を、兄クリストファーが映画『メメント』の脚本へと展開した。</strong></p>' +
           '<p>ジョナサンは、被害に遭ったことを覚えていられない人物の物語を思いつき、兄に話した。クリストファーはその核を映画にできると考え、弟が短編を書き進めるあいだに脚本を執筆した。</p>' +
           '<p>二人の作業は単純な映像化ではなかった。クリストファーは記憶障害を持つ主人公の視点に合わせ、物語を断片化して組み直した。ジョナサンの発想は残りながら、映画では時間の配置と語りの仕組みが独自の形をとった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-osanai-kaoru--cabinet-of-dr-caligari',
+      createdAt: '2026-12-31T13:04:09.440Z',
+      updatedAt: '2026-12-31T13:04:09.440Z',
+      a: W.gOsanaiKaoru,
+      b: W.gCabinetOfDrCaligari,
+      context: {
+        routeName: '映画と表現',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '表現主義の受容',
+        score: [4, 3, 4, 4],
+        headline: '映画の表現主義、\n舞台人は危ぶんだ。',
+        slug: 'osanai-kaoru--cabinet-of-dr-caligari',
+        relation: '小山内薫 ── 表現主義の受容 ── 『カリガリ博士』',
+        leftStation: '小山内薫',
+        rightStation: 'カリガリ博士',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>小山内薫は『カリガリ博士』を通じて日本に伝わった表現主義が、怪奇や病的な芸術として誤解されたと嘆いた。</strong></p>' +
+          '<p>1920年にベルリンで初公開されたこのサイレント映画は、歪んだ遠近法や幻想的な舞台美術で知られる。映画史を扱うドイツのキネマテークによれば、その反現実的な造形は後続の表現主義映画にも模倣された。</p>' +
+          '<p>小山内は、同じ表現主義でも、叫喚に満ちた舞台とモノクロの映画では伝わり方が異なると考えた。作品を一本の窓にたとえるなら、映画が日本の観客に開いたのは、表現主義そのものというより、強烈な映像を通した眺めだったのかもしれない。</p>'
       }
     }
   ];
