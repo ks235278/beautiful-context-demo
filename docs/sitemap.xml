@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/totonechan--fujiwara-no-yoshitaka/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/steven-spielberg--dakota-fanning/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/disneyland-anaheim--mohammad-reza-pahlavi/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/tokyo-story-1953--paul-schrader/</loc><lastmod>2027-01-01</lastmod></url>
@@ -142,7 +143,7 @@
   <url><loc>https://beautifulcontext.com/c/david-hume--benjamin-franklin/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/martin-scorsese--harvey-keitel/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/mamoru-oshii--pacific-rim-2013/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/hikaru-utada--totonechan/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/hikaru-utada--totonechan/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shigeru-yoshida--jiang-jieshi/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/umberto-eco--james-joyce/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kure-maritime-museum--kongo-battleship/</loc><lastmod>2026-12-29</lastmod></url>
@@ -899,6 +900,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/totonechan/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/fujiwara-no-yoshitaka/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/steven-spielberg/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/dakota-fanning/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/disneyland-anaheim/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1117,7 +1120,6 @@
   <url><loc>https://beautifulcontext.com/w/harvey-keitel/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/mamoru-oshii/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hikaru-utada/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/totonechan/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shigeru-yoshida/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jiang-jieshi/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/umberto-eco/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1632,9 +1634,9 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2026-12-31</lastmod></url>

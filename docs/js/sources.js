@@ -21212,5 +21212,31 @@ window.BC_SOURCES = {
    "url": "https://www.cbsnews.com/news/dakotas-view-of-war/",
    "primary": false
   }
+ ],
+ "totonechan--fujiwara-no-yoshitaka": [
+  {
+   "title": "とと姉ちゃん",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%A8%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93",
+   "primary": false
+  },
+  {
+   "title": "藤原義孝",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E7%BE%A9%E5%AD%9D",
+   "primary": false
+  },
+  {
+   "title": "百人一首（1/2）",
+   "site": "玉川大学 教育学術情報図書館",
+   "url": "https://www.tamagawa.jp/university/library/introduction/specialdocument/waso_1.html",
+   "primary": true
+  },
+  {
+   "title": "藤原義孝と百人一首",
+   "site": "名古屋刀剣博物館・名古屋刀剣ワールド",
+   "url": "https://www.meihaku.jp/hyakunin-isshu-kajin/kajin-fujiwarano-yoshitaka/",
+   "primary": false
+  }
  ]
 };

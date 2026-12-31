@@ -5040,6 +5040,13 @@
       credit: '作者 Ghazarians／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shah_Mohammad_Reza_Pahlavi,_1973.jpg',
       summary: 'パフラヴィー朝イランの第2代皇帝。1962年、皇后ファラとともに米国訪問中にディズニーランドを訪れた。'
+    },
+    gFujiwaraNoYoshitaka: {
+      title: '藤原義孝', type: '人物', year: '954', creator: '公家・歌人（954–974）',
+      slug: 'fujiwara-no-yoshitaka', order: 730, image: 'img/works/fujiwara-no-yoshitaka.jpg',
+      credit: '藤原義孝の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Hyakuninisshu_050.jpg',
+      summary: '平安時代中期の公家・歌人。小倉百人一首の第50番に歌が採られている。'
     }
   };
 
@@ -29977,6 +29984,34 @@
           '<p><strong>2005年の映画『宇宙戦争』で、スティーヴン・スピルバーグは監督を務め、ダコタ・ファニングは娘レイチェルを演じた。</strong></p>' +
           '<p>この共演には、宇宙人をめぐる先行作がある。2002年のミニシリーズ『Taken』は、ドリームワークス・テレビジョンが制作した全10夜の作品で、ファニングが出演し、スピルバーグの名を冠して放送された。</p>' +
           '<p>『宇宙戦争』の公式紹介でも、ファニングの役名に続けて『Taken』への出演が示されている。宇宙から来た存在をめぐる二作で、三年の間を置いて、ファニングはスピルバーグの制作現場に再び加わった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-totonechan--fujiwara-no-yoshitaka',
+      createdAt: '2026-12-31T20:17:00.383Z',
+      updatedAt: '2026-12-31T20:17:00.383Z',
+      a: W.gTotonechan,
+      b: W.gFujiwaraNoYoshitaka,
+      context: {
+        routeName: '名づけの和歌',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '百人一首第50番',
+        score: [4, 4, 4, 3],
+        headline: '朝ドラの姉妹を\n結んだ百人一首',
+        slug: 'totonechan--fujiwara-no-yoshitaka',
+        relation: '『とと姉ちゃん』 ── 百人一首第50番 ── 藤原義孝',
+        leftStation: 'とと姉ちゃん',
+        rightStation: '藤原義孝',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>『とと姉ちゃん』で常子と君子の名を結ぶ手がかりは、藤原義孝が詠んだ百人一首第50番の歌である。</strong></p>' +
+          '<p>劇中では、二人の名は光孝天皇の歌に由来すると考えられていたが、隈井の証言で義孝の歌から採られたと分かる。朝ドラの家族の名前が、平安時代の恋歌へつながる場面だ。</p>' +
+          '<p>義孝は954年生まれの公家・歌人で、百人一首には「君がため」で始まる一首が選ばれている。歌では、会う前には惜しくなかった命が、会った後には長く続いてほしいと願うものへ変わる。ドラマの名づけに重ねると、家族と長く生きたいという願いまで響いてくる。</p>'
       }
     }
   ];
