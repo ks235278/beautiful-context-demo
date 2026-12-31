@@ -20606,5 +20606,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%99%E3%83%AA%E3%83%BC%E7%89%A9%E8%AA%9E",
    "primary": false
   }
+ ],
+ "philip-k-dick--stanislaw-lem": [
+  {
+   "title": "Philip K. Dick: A Visionary Among the Charlatans",
+   "site": "University of California Press",
+   "url": "https://online.ucpress.edu/sfs/article-abstract/2/Part%201%20(5)/54/211735/Philip-K-Dick-A-Visionary-Among-the-Charlatans?redirectedFrom=fulltext",
+   "primary": true
+  },
+  {
+   "title": "フィリップ・K・ディック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BBK%E3%83%BB%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF",
+   "primary": false
+  },
+  {
+   "title": "スタニスワフ・レム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%8B%E3%82%B9%E3%83%AF%E3%83%95%E3%83%BB%E3%83%AC%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "Stanisław Lem",
+   "site": "Stanisław Lem Official Website",
+   "url": "https://lem.pl/en/home",
+   "primary": true
+  }
  ]
 };

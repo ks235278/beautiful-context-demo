@@ -4895,6 +4895,13 @@
       title: '『カンタベリー物語』', type: '物語集', year: '1400', creator: 'ジェフリー・チョーサー',
       slug: 'canterbury-tales', order: 708, image: '',
       summary: '巡礼に向かう人々が道中で語り合う物語を集めた作品。「騎士の話」では、アテネ公テセウスと二人の騎士の恋が描かれる。'
+    },
+    gStanislawLem: {
+      title: 'スタニスワフ・レム', type: '人物', year: '1921', creator: 'SF作家（1921–2006）',
+      slug: 'stanislaw-lem', order: 709, image: 'img/works/stanislaw-lem.jpg',
+      credit: 'スタニスワフ・レムの画像／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Stanislaw_Lem_2.jpg',
+      summary: 'ポーランドの小説家、SF作家。『ソラリス』などの作品で知られる。'
     }
   };
 
@@ -29075,6 +29082,34 @@
           '<p><strong>『夏の夜の夢』の結婚前夜を支える枠組みには、『カンタベリー物語』の「騎士の話」がある。シェイクスピアは、テセウスとヒッポリタの婚礼をめぐる物語を、森で恋と争いが交差する喜劇へつないだ。</strong></p>' +
           '<p>「騎士の話」では、アテネ公テセウスがアマゾンの女王ヒッポリタを伴って帰還する。囚われた二人の騎士は、同じ女性エミーリエに恋をし、森で対立する。RSCの解説は、この物語を『夏の夜の夢』の枠組みの源として挙げ、若い恋人たちの衝突も共通点として示す。</p>' +
           '<p>ただし、戯曲全体がチョーサーの物語をそのまま移したわけではない。森の妖精や職人たちの芝居が加わり、古い騎士物語の枠は、恋の行方が揺れる幻想喜劇の舞台へ広がっていく。</p>'
+      }
+    },
+
+    {
+      id: 'seed-philip-k-dick--stanislaw-lem',
+      createdAt: '2026-12-31T05:28:26.546Z',
+      updatedAt: '2026-12-31T05:28:26.546Z',
+      a: W.gPhilipKDick,
+      b: W.gStanislawLem,
+      context: {
+        routeName: '批判の例外',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「ペテン師に囲まれた幻視者」',
+        score: [4, 4, 4, 3],
+        headline: '米SFを批判したレム\nディックだけは称賛',
+        slug: 'philip-k-dick--stanislaw-lem',
+        relation: 'フィリップ・K・ディック ── 「ペテン師に囲まれた幻視者」 ── スタニスワフ・レム',
+        leftStation: 'フィリップ・K・ディック',
+        rightStation: 'スタニスワフ・レム',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>米国SFを厳しく批判したレムは、ディックをその例外として高く評価した。二人を結ぶのは、1975年に発表されたレムの批評文である。</strong></p>' +
+          '<p>レムは論考「Philip K. Dick: A Visionary Among the Charlatans」で、同時代の米国SFが娯楽性を盾にしながら芸術や思想の頂点を名乗ることに異議を唱えた。その中でディックを「ペテン師に囲まれた幻視者」と呼び、独創性を認めている。</p>' +
+          '<p>この評言は単なる賛辞ではなく、レムがSFに求めたものを映す。公式サイトに掲載されたレムのSF論も、ジャンルを人間や世界の理解に役立つ文学として捉えている。批判の矛先を同じジャンルの書き手へ向けながら、ディックの作品には別の可能性を見たのである。</p>'
       }
     }
   ];
