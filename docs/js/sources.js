@@ -20804,5 +20804,31 @@ window.BC_SOURCES = {
    "url": "https://assets.cambridge.org/97811084/73514/excerpt/9781108473514_excerpt.pdf",
    "primary": true
   }
+ ],
+ "mishima-station--gotemba-premium-outlets": [
+  {
+   "title": "三島駅",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E9%A7%85",
+   "primary": false
+  },
+  {
+   "title": "御殿場プレミアム・アウトレット",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+   "primary": false
+  },
+  {
+   "title": "御殿場地区を発着するバス",
+   "site": "富士急モビリティ",
+   "url": "https://www.fujikyumobility.com/rosen/",
+   "primary": true
+  },
+  {
+   "title": "三島駅（特急）発着",
+   "site": "御殿場プレミアム・アウトレット",
+   "url": "https://www.premiumoutlets.co.jp/gotemba/access/bus/detail7028.html",
+   "primary": true
+  }
  ]
 };

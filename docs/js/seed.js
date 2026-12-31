@@ -4944,6 +4944,13 @@
       credit: '作者 Coote, R G G (Lt), Royal Navy official photographer／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A3869_(cropped).jpg',
       summary: 'キング・ジョージ5世級のイギリス海軍戦艦。1941年12月、マレー沖で日本軍機の攻撃を受けた。'
+    },
+    gGotembaPremiumOutlets: {
+      title: '御殿場プレミアム・アウトレット', type: '場所', year: '2000', creator: '三菱地所・サイモン',
+      slug: 'gotemba-premium-outlets', order: 716, image: 'img/works/gotemba-premium-outlets.jpg',
+      credit: '作者 myself／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Gotemba_premium_outlets1.jpg',
+      summary: '静岡県御殿場市にあるショッピングリゾート。2000年に開業した。'
     }
   };
 
@@ -29376,6 +29383,34 @@
           '<p><strong>『夏の夜の夢』の職人たちは、劇中劇でピラマスとティスベの恋を演じる。この物語は『ロミオとジュリエット』にも通じる筋立てを持つ。</strong></p>' +
           '<p>ピラマスとティスベは、家同士の反目で隔てられ、壁のすき間を通して言葉を交わす恋人たちとして語られてきた。シェイクスピアはこの古い物語を『夏の夜の夢』の婚礼の余興に置き、職人たちの不器用な芝居として見せる。</p>' +
           '<p>イェール・レパートリー・シアターの教材は、家族の憎しみで引き離される恋人や、逢瀬を隔てる壁など、ピラマスとティスベの要素が『ロミオとジュリエット』にも見られると説明する。ケンブリッジ大学出版局の序文も、劇中劇の悲喜劇的な演じ方を二作の明確な接点に挙げる。古い恋物語が、一方では舞台上の笑いに包まれ、もう一方では悲劇の物語を照らすのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-mishima-station--gotemba-premium-outlets',
+      createdAt: '2026-12-31T10:04:32.687Z',
+      updatedAt: '2026-12-31T10:04:32.687Z',
+      a: W.gMishimaStation,
+      b: W.gGotembaPremiumOutlets,
+      context: {
+        routeName: '直通バスの線',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '三島アウトレット線',
+        score: [3, 4, 3, 2],
+        headline: '駅から買い物へ、\n直通バスがつなぐ。',
+        slug: 'mishima-station--gotemba-premium-outlets',
+        relation: '三島駅 ── 三島アウトレット線 ── 御殿場プレミアム・アウトレット',
+        leftStation: '三島駅',
+        rightStation: '御殿場アウトレット',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>三島駅と御殿場プレミアム・アウトレットは、富士急モビリティの直通バス「三島アウトレット線」で結ばれている。</strong></p>' +
+          '<p>三島駅南口から出る一般路線バスに加え、北口発の特急便もある。特急便は事前予約制で、アウトレットのWESTゾーンにも乗り場が設けられている。駅を起点に、買い物の目的地まで乗り換えずに向かえる関係だ。</p>' +
+          '<p>三島駅は1934年開業。アウトレットは2000年に御殿場市で開業した。66年の隔たりがある二つの場所は、いまではバス路線の名前にも互いを刻んでいる。駅から先へ伸びる線が、鉄道の玄関口と郊外の商業施設をひと続きの行き先にする。</p>'
       }
     }
   ];
