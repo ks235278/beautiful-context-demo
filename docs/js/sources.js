@@ -21896,5 +21896,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Sofia_Coppola_at_82nd_Venice_International_Film_Festival-8_(cropped).jpg",
    "primary": false
   }
+ ],
+ "ikuta-shungetsu--fyodor-dostoevsky": [
+  {
+   "title": "生田春月（いくた　しゅんげつ）",
+   "site": "鳥取県立図書館",
+   "url": "https://www.library.pref.tottori.jp/information/cat4/cat18/post-10.html",
+   "primary": true
+  },
+  {
+   "title": "罪と罰",
+   "site": "CiNii Books",
+   "url": "https://ci.nii.ac.jp/ncid/BA78214050",
+   "primary": false
+  },
+  {
+   "title": "漱石とロシアの世紀末文学―「それから」の周辺―",
+   "site": "早稲田大学総合人文科学研究センター",
+   "url": "https://www.waseda.jp/flas/rilas/assets/uploads/2015/12/6f02b3e191c4986d14580678e41b7693.pdf",
+   "primary": false
+  }
  ]
 };
