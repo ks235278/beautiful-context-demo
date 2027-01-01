@@ -5206,6 +5206,13 @@
       credit: '作者 LucaFazPhoto／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Sofia_Coppola_at_82nd_Venice_International_Film_Festival-8_(cropped).jpg',
       summary: 'アメリカの映画製作者。監督作に『ロスト・イン・トランスレーション』などがある。'
+    },
+    gVivant: {
+      title: '『VIVANT』', type: 'ドラマ', year: '2023', creator: '福澤克雄',
+      slug: 'vivant', order: 754, image: 'img/works/vivant.jpg',
+      credit: '作者 TBS／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:VIVANT_TBS_2023.png',
+      summary: '2023年にTBS系「日曜劇場」枠で放送されたオリジナルドラマ。堺雅人演じる商社マン・乃木憂助が、海外で大きな事件に巻き込まれていく。'
     }
   };
 
@@ -31013,6 +31020,34 @@
           '<p><strong>1915年、詩人・生田春月は生田長江とともに、ドストエフスキーの『罪と罰』を日本語に訳した。</strong></p>' +
           '<p>春月は1892年、現在の鳥取県米子市に生まれた。高等教育を受けられず、独学で語学と文学を学び、詩人として活動する一方、翻訳も手がけた。鳥取県立図書館の著作案内は、植竹書院から大正4年に出た『罪と罰』を春月の翻訳として挙げている。</p>' +
           '<p>国立情報学研究所の書誌では、この本はドストイヱフスキイ原作、生田長江・生田春月共訳として1915年2月刊と記録される。注記には「ドイツ譯全集中からの翻訳」とあり、ロシア語からの直接訳ではなかった。米子で独学した詩人が、長江との共訳でロシアの長編小説を日本語の読者へ渡したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-masato-sakai--vivant',
+      createdAt: '2027-01-01T11:26:57.576Z',
+      updatedAt: '2027-01-01T11:26:57.576Z',
+      a: W.gMasatoSakai,
+      b: W.gVivant,
+      context: {
+        routeName: '同名のテント',
+        label: 'CONTEXT',
+        kind: '似ている',
+        hub: 'テント',
+        score: [5, 4, 5, 2],
+        headline: '劇中組織と\n堺の事務所が同じ名',
+        slug: 'masato-sakai--vivant',
+        relation: '堺雅人 ── テント ── 『VIVANT』',
+        leftStation: '堺雅人',
+        rightStation: 'VIVANT',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#2f8f5b' },
+        body:
+          '<p><strong>堺雅人の個人事務所も、『VIVANT』に登場する国際テロ組織も、名前は「テント」だ。</strong></p>' +
+          '<p>堺が演じる乃木憂助は、物語の中で「テント」と呼ばれる組織に向き合う。一方、堺は2023年1月に個人事務所「株式会社テント」を設立していた。名前が重なったことで、放送時に話題になったと報じられている。</p>' +
+          '<p>ドラマの放送は2023年7月から9月まで。事務所の設立が先だったという時系列も、この一致を少し面白くする。画面の中では謎を呼ぶ組織名が、画面の外では俳優の仕事の拠点を指す。同じ四文字が、まったく違う場所に立っている。</p>'
       }
     }
   ];

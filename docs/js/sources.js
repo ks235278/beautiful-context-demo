@@ -21916,5 +21916,31 @@ window.BC_SOURCES = {
    "url": "https://www.waseda.jp/flas/rilas/assets/uploads/2015/12/6f02b3e191c4986d14580678e41b7693.pdf",
    "primary": false
   }
+ ],
+ "masato-sakai--vivant": [
+  {
+   "title": "堺雅人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A0%BA%E9%9B%85%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "VIVANT(2023)",
+   "site": "TBSチャンネル",
+   "url": "https://www.tbs.co.jp/tbs-ch/item/d3316/",
+   "primary": true
+  },
+  {
+   "title": "日曜劇場『VIVANT』",
+   "site": "TBSテレビ",
+   "url": "https://www.tbs.co.jp/VIVANT_tbs/",
+   "primary": true
+  },
+  {
+   "title": "『VIVANT』早期の続編を期待させる主演＆監督の作品への思い…堺雅人の事務所の名は「テント」だった！",
+   "site": "Smart FLASH（光文社）",
+   "url": "https://smart-flash.jp/entertainment/entertainment-news/253425/image/1/",
+   "primary": false
+  }
  ]
 };
