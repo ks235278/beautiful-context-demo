@@ -5171,6 +5171,13 @@
       credit: '作者 own work／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Heiankyouhukugenmokei.jpg',
       summary: '桓武天皇の時代に造営された古代の都。現在の京都市街の基礎となる、条坊制の計画都市であった。'
+    },
+    gGeorgeMartin: {
+      title: 'ジョージ・マーティン', type: '人物', year: '1926', creator: '音楽プロデューサー（1926–2016）',
+      slug: 'george-martin', order: 749, image: 'img/works/george-martin.jpg',
+      credit: '作者 Adamsharp／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Martin_-_backstage_at_LOVE.jpg',
+      summary: 'ビートルズの録音を数多く手がけたイギリスの音楽プロデューサー。編曲や演奏でも作品に加わった。'
     }
   };
 
@@ -30782,6 +30789,34 @@
           '<p><strong>784年に始まった長岡京は、わずか十年後の794年、平安京へ都の座を譲った。</strong></p>' +
           '<p>長岡京市の説明によれば、長岡京は碁盤の目のような道路をもち、東西4.3キロ、南北5.3キロに広がる都だった。政治の宮、市、港が分かれて置かれ、川と陸路をつなぐ都市の骨格が整えられていた。</p>' +
           '<p>次の都、平安京もまた、朱雀大路を中心軸に据えた左右対称の計画都市として造営された。京都市の資料は、794年に長岡京から遷都し、その造営が遷都前年から805年まで続いたと記す。十年で都は移ったが、長岡京で進められた都づくりは、次の都の基礎になったと長岡京市は位置づけている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-the-beatles-white-album--george-martin',
+      createdAt: '2027-01-01T08:05:50.987Z',
+      updatedAt: '2027-01-01T08:05:50.987Z',
+      a: W.gTheBeatlesWhiteAlbum,
+      b: W.gGeorgeMartin,
+      context: {
+        routeName: '二枚組の選択',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '一枚盤か二枚組か',
+        score: [3, 4, 4, 5],
+        headline: '一枚に絞る案を、\n四人は押し返した。',
+        slug: 'the-beatles-white-album--george-martin',
+        relation: '『ザ・ビートルズ』 ── 一枚盤か二枚組か ── ジョージ・マーティン',
+        leftStation: 'ザ・ビートルズ',
+        rightStation: 'ジョージ・マーティン',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>『ザ・ビートルズ』が二枚組になった背景には、プロデューサーのジョージ・マーティンが一枚に曲を絞ろうと提案し、メンバーが全曲を出す意思を通した経緯がある。</strong></p>' +
+          '<p>1968年、インド滞在中に多くの曲を書いたビートルズは、帰国後それらをまとめて録音した。マーティンはよい曲を選んで一枚のアルバムにするよう求めたが、メンバーは曲を減らすことを望まず、録音は二枚組へ向かった。</p>' +
+          '<p>白いジャケットを開けば、四人それぞれの歌が広い盤面に並ぶ。マーティンは後年、当時は一枚の傑作にまとめたかったと振り返りつつ、結果としてアルバムは成功し、自分の判断より彼らの判断が正しかったと語った。削る提案と残す意志、その綱引きがこの作品の大きさを形づくった。</p>'
       }
     }
   ];

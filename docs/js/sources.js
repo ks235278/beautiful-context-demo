@@ -21770,5 +21770,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E4%BA%AC",
    "primary": false
   }
+ ],
+ "the-beatles-white-album--george-martin": [
+  {
+   "title": "The Beatles",
+   "site": "The Beatles（公式サイト）",
+   "url": "https://www.thebeatles.com/beatles-0",
+   "primary": true
+  },
+  {
+   "title": "Interview: Sir George Martin (Pt. 3)",
+   "site": "All About Jazz（JazzWax提供）",
+   "url": "https://www.allaboutjazz.com/news/interview-sir-george-martin-pt-3/",
+   "primary": true
+  },
+  {
+   "title": "ザ・ビートルズ (アルバム)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%82%BA_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+   "primary": false
+  },
+  {
+   "title": "George Martin",
+   "site": "Television Academy",
+   "url": "https://www.televisionacademy.com/bios/george-martin",
+   "primary": true
+  }
  ]
 };
