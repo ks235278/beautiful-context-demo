@@ -21842,5 +21842,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E7%94%B0%E5%97%A3%E6%B2%BB",
    "primary": false
   }
+ ],
+ "carl-friedrich-gauss--bernhard-riemann": [
+  {
+   "title": "8. Not Altogether Unworthy",
+   "site": "National Academies Press",
+   "url": "https://www.nationalacademies.org/read/10532/chapter/10",
+   "primary": true
+  },
+  {
+   "title": "ベルンハルト・リーマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  }
  ]
 };

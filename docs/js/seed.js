@@ -5192,6 +5192,13 @@
       credit: '作者 MK Products／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Fukuoka_Art_Museum_1.jpg',
       summary: '大濠公園内にある福岡市立の美術館。1979年に開館し、幅広い分野の美術作品を収集・展示する。'
+    },
+    gBernhardRiemann: {
+      title: 'ベルンハルト・リーマン', type: '人物', year: '1826', creator: '数学者（1826–1866）',
+      slug: 'bernhard-riemann', order: 752, image: 'img/works/bernhard-riemann.jpg',
+      credit: 'ベルンハルト・リーマンの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg',
+      summary: '19世紀ドイツの数学者。複素解析や幾何学に大きな業績を残した。'
     }
   };
 
@@ -30887,6 +30894,34 @@
           '<p><strong>藤田嗣治は、フューズリの《夢魔》に由来するポーズを、福岡市美術館所蔵の《仰臥裸婦》で乳白色の静かな裸婦像へと描き換えた。</strong></p>' +
           '<p>1931年作の《仰臥裸婦》は、足を交差させ、髪を垂らして横たわる女性を描いた油彩である。美術館の解説は、そのポーズがスイスの画家ヘンリ・フューズリによる1781年の《夢魔》から引用されたと説明する。悪夢の気配を帯びた元の図像に対し、藤田はなめらかな乳白色の肌と安らかな表情を与え、足元には猫を置いた。</p>' +
           '<p>作品研究によれば、藤田は1930年の鉛筆デッサンをもとに、このポーズの別のヴァリエーションとして翌年に《仰臥裸婦》を制作した。福岡市美術館は作品を所蔵し、1931年作、油彩・画布、96.9×162.2センチと記録している。公園の中に1979年開館した美術館に、古い西洋絵画の姿勢を藤田が変奏した一枚が収蔵されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-carl-friedrich-gauss--bernhard-riemann',
+      createdAt: '2027-01-01T09:21:00.434Z',
+      updatedAt: '2027-01-01T09:21:00.434Z',
+      a: W.gCarlFriedrichGauss,
+      b: W.gBernhardRiemann,
+      context: {
+        routeName: '幾何学の継承',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1854年の教授資格講演',
+        score: [4, 3, 5, 5],
+        headline: '師が選んだ講演が\n空間の見方を広げた。',
+        slug: 'carl-friedrich-gauss--bernhard-riemann',
+        relation: 'カール・フリードリヒ・ガウス ── 1854年の教授資格講演 ── ベルンハルト・リーマン',
+        leftStation: 'ガウス',
+        rightStation: 'リーマン',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>ガウスは1854年、リーマンの教授資格講演の題目に幾何学の基礎を選び、その講演は空間を多次元へ広げて考える道を開いた。</strong></p>' +
+          '<p>リーマンは三つの候補題目を提出し、指導教員のガウスがその一つを選んだ。6月10日の講演「幾何学の基礎にある仮説について」で、リーマンはガウスの曲面研究を引き継ぎ、任意の次元をもつ空間へ一般化した。</p>' +
+          '<p>たとえるなら、ガウスが曲がった紙の性質を調べたのに対し、リーマンは紙を外から眺めず、その面の内側から測る方法へ進んだのである。指導教員が選んだ一題が、幾何学の射程を二次元の曲面から多次元の空間へ押し広げる契機になった。</p>'
       }
     }
   ];
