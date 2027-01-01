@@ -5234,6 +5234,13 @@
       credit: 'ホワイトハウスの画像／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Whitehousetour_cropped.jpg',
       summary: 'アメリカ合衆国大統領の公邸兼官邸。1792年に着工し、現在も大統領府として使われている。'
+    },
+    gDanielBarenboim: {
+      title: 'ダニエル・バレンボイム', type: '人物', year: '1942', creator: 'ピアニスト・指揮者（1942–）',
+      slug: 'daniel-barenboim', order: 758, image: 'img/works/daniel-barenboim.jpg',
+      credit: '作者 Raimond Spekking／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Verleihung_Konrad-Adenauer-Preis_der_Stadt_K%C3%B6ln_2019_an_Daniel_Barenboim-9423.jpg',
+      summary: 'アルゼンチン生まれのピアニスト、指揮者。エドワード・サイードとともにウェスト＝イースタン・ディヴァン管弦楽団を創設した。'
     }
   };
 
@@ -31153,6 +31160,34 @@
           '<p><strong>1800年11月1日、ジョン・アダムズは完成途上のホワイトハウスに移り住み、その最初の住人となった。</strong></p>' +
           '<p>ワシントンD.C.に建てられた大統領官邸は、初代大統領ジョージ・ワシントンの時代に着工した。設計案を選ばれたのはアイルランド出身の建築家ジェームズ・ホーバンである。</p>' +
           '<p>国立公園局の案内によれば、アダムズが入居した時点で建物の内装はまだ完成していなかった。大統領として政務を行う場所が新首都へ移る、その始まりを、未完成の部屋が迎えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-edward-said--daniel-barenboim',
+      createdAt: '2027-01-01T13:08:04.610Z',
+      updatedAt: '2027-01-01T13:08:04.610Z',
+      a: W.gEdwardSaid,
+      b: W.gDanielBarenboim,
+      context: {
+        routeName: '対話の響き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウェスト＝イースタン・ディヴァン管弦楽団',
+        score: [3, 4, 4, 5],
+        headline: '対立を越えて\n同じ譜面台へ',
+        slug: 'edward-said--daniel-barenboim',
+        relation: 'エドワード・サイード ── ウェスト＝イースタン・ディヴァン管弦楽団 ── ダニエル・バレンボイム',
+        leftStation: 'サイード',
+        rightStation: 'バレンボイム',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#b8792c' },
+        body:
+          '<p><strong>エドワード・サイードとダニエル・バレンボイムは1999年、イスラエル、パレスチナ、アラブ諸国の若い音楽家が共に学ぶ管弦楽団を創設した。</strong></p>' +
+          '<p>始まりはドイツのヴァイマルで交わした二人の対話だった。文学研究者で音楽批評家でもあったサイードと、ピアニスト・指揮者のバレンボイムは、音楽や文化、人間について話し合い、対立に向き合う別の道を探った。</p>' +
+          '<p>最初のワークショップでは、戦争を通してしか接点のなかった若者たちが、同僚として暮らし、演奏し、互いの音に耳を傾けた。その試みはウェスト＝イースタン・ディヴァン管弦楽団へ育つ。政治の溝を消すと約束するのではなく、同じ音楽をつくる時間を重ねることが、二人の構想の芯にあった。</p>'
       }
     }
   ];

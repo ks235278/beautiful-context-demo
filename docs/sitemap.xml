@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/edward-said--daniel-barenboim/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/john-adams--white-house/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/alfred-hitchcock--james-matthew-barrie/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sushun-tenno--soga-no-umako/</loc><lastmod>2027-01-01</lastmod></url>
@@ -278,7 +279,7 @@
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--william-shakespeare/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/edwin-hubble--enrico-fermi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/james-bond--michael-caine/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--edward-said/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--edward-said/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/harry-s-truman--tsuneo-watanabe/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sakanoue-tamuramaro--nagaokakyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--dalai-lama-14th/</loc><lastmod>2026-12-29</lastmod></url>
@@ -934,6 +935,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/edward-said/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/daniel-barenboim/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/john-adams/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/white-house/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/alfred-hitchcock/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1313,7 +1316,6 @@
   <url><loc>https://beautifulcontext.com/w/edwin-hubble/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/enrico-fermi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kenzaburo-oe/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/edward-said/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsuneo-watanabe/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/dalai-lama-14th/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/richard-iii/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1699,8 +1701,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sumi/</loc><lastmod>2027-01-01</lastmod></url>

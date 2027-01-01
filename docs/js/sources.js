@@ -22026,5 +22026,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9",
    "primary": false
   }
+ ],
+ "edward-said--daniel-barenboim": [
+  {
+   "title": "エドワード・サイード",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B5%E3%82%A4%E3%83%BC%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "The West-Eastern Divan Orchestra",
+   "site": "Barenboim-Said Akademie",
+   "url": "https://www.barenboimsaid.de/en/about/history/west-eastern-divan-orchestra",
+   "primary": true
+  },
+  {
+   "title": "The Founders",
+   "site": "West-Eastern Divan Orchestra",
+   "url": "https://west-eastern-divan.org/en/founders",
+   "primary": true
+  },
+  {
+   "title": "Daniel Barenboim",
+   "site": "Praemium Imperiale（日本美術協会）",
+   "url": "https://www.praemiumimperiale.org/en/laureate/barenboim/",
+   "primary": true
+  }
  ]
 };
