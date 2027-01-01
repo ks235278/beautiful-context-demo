@@ -5276,6 +5276,13 @@
       credit: '西田幾多郎の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait-of-Kitaro-Nishida.png',
       summary: '石川県に生まれた哲学者。『善の研究』などを著し、独自の哲学を展開した。'
+    },
+    gKokyo: {
+      title: '皇居', type: '場所', year: '1868', creator: '明治天皇',
+      slug: 'kokyo', order: 764, image: 'img/works/kokyo.jpg',
+      credit: '作者 Fg2／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg',
+      summary: '東京都千代田区にある、明治天皇以降の歴代天皇の住まい。宮殿では国賓を迎える宮中晩餐会などが行われる。'
     }
   };
 
@@ -31447,6 +31454,34 @@
           '<p><strong>鈴木大拙と西田幾多郎は、旧制第四高等学校で出会い、西田が没するまで六十年弱にわたって交流を続けた。</strong></p>' +
           '<p>二人はともに1870年、石川県に生まれた。同じ学び舎で知り合ったあと、日本とアメリカ、京都と東京など離れた場所で活動しながらも、関係は続いたという。</p>' +
           '<p>晩年には著書を贈り合い、意見を頻繁に交換した。西田の最後の完成論文にも、大燈国師の「億劫相別れて須臾も離れず」という言葉が引かれている。いま二人の関係をたどれるのは、思想の交流だけでなく、交わした本や言葉が残っているからだ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-elizabeth-ii--kokyo',
+      createdAt: '2027-01-01T17:22:50.042Z',
+      updatedAt: '2027-01-01T17:22:50.042Z',
+      a: W.gElizabethIi,
+      b: W.gKokyo,
+      context: {
+        routeName: '晩餐会の記録',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1975年5月7日の宮中晩餐会',
+        score: [3, 3, 4, 3],
+        headline: '1月2日の橋から、\n女王を迎えた宮殿へ。',
+        slug: 'elizabeth-ii--kokyo',
+        relation: 'エリザベス2世 ── 1975年5月7日の宮中晩餐会 ── 皇居',
+        leftStation: 'エリザベス2世',
+        rightStation: '皇居',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1975年5月7日、エリザベス2世は皇居の宮殿で開かれた宮中晩餐会に出席し、スピーチをした。</strong></p>' +
+          '<p>女王夫妻は英国君主として初めて日本を訪れ、昭和天皇と香淳皇后が主催する晩餐会に招かれた。現在の宮内庁の案内でも、皇居の宮殿は国賓を迎える宮中晩餐会など、公的な行事の場とされている。</p>' +
+          '<p>皇居には、国賓が宮殿へ向かう際に渡る二重橋がある。1954年1月2日の新年一般参賀では、橋上で群衆事故が起き、16人が亡くなった。同じ皇居の橋と宮殿は、参賀者を迎える場と国賓を迎える場という、異なる二つの日付の記録を残している。</p>'
       }
     }
   ];

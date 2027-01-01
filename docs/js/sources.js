@@ -22218,5 +22218,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99",
    "primary": false
   }
+ ],
+ "elizabeth-ii--kokyo": [
+  {
+   "title": "天皇陛下、秋篠宮さま、佳子さまもイギリスへ留学 縁深いイギリス王室と日本の皇室のあゆみを振り返る エリザベス女王死去",
+   "site": "TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/148366?page=2",
+   "primary": false
+  },
+  {
+   "title": "皇居",
+   "site": "宮内庁",
+   "url": "https://www.kunaicho.go.jp/learn/institution/shisetsu/kokyo/index.html",
+   "primary": true
+  },
+  {
+   "title": "皇居前広場（二重橋事件直前）",
+   "site": "昭和館デジタルアーカイブ",
+   "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90100546",
+   "primary": true
+  }
  ]
 };
