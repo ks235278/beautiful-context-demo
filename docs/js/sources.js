@@ -22152,5 +22152,25 @@ window.BC_SOURCES = {
    "url": "https://www.ozorasha.co.jp/nada/page050.html",
    "primary": false
   }
+ ],
+ "sofia-coppola--lost-in-translation": [
+  {
+   "title": "Lost In Translation",
+   "site": "Lost in Translation 公式サイト",
+   "url": "https://www.lost-in-translation.com/qaPopup.html",
+   "primary": true
+  },
+  {
+   "title": "LOST IN TRANSLATION",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Film/54274-LOST-INTRANSLATION",
+   "primary": false
+  },
+  {
+   "title": "Finding Japan In Lost In Translation",
+   "site": "Focus Features",
+   "url": "https://www.focusfeatures.com/article/film-locations_japan_lost-in-translation",
+   "primary": true
+  }
  ]
 };
