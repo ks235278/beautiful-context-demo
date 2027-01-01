@@ -21710,5 +21710,25 @@ window.BC_SOURCES = {
    "url": "https://www.royalnavymuseums.org.uk/news/trafalgar-day-vice-admiral-lord-horatio-nelson",
    "primary": true
   }
+ ],
+ "magnificent-seven-1960--a-fistful-of-dollars-1964": [
+  {
+   "title": "荒野の七人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E9%87%8E%E3%81%AE%E4%B8%83%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "荒野の用心棒",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E9%87%8E%E3%81%AE%E7%94%A8%E5%BF%83%E6%A3%92",
+   "primary": false
+  },
+  {
+   "title": "A Fistful of Dollars",
+   "site": "Turner Classic Movies",
+   "url": "https://www.tcm.com/articles/1085/a-fistful-of-dollars",
+   "primary": true
+  }
  ]
 };

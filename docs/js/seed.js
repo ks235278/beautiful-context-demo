@@ -5150,6 +5150,13 @@
       credit: '作者 Lemuel Francis Abbott／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:HoratioNelson1.jpg',
       summary: 'イギリス海軍の提督。トラファルガー海戦などで知られる。'
+    },
+    gAFistfulOfDollars1964: {
+      title: 'セルジオ・レオーネ『荒野の用心棒』', type: '映画', year: '1964', creator: 'セルジオ・レオーネ',
+      slug: 'a-fistful-of-dollars-1964', order: 746, image: 'img/works/a-fistful-of-dollars-1964.jpg',
+      credit: '作者 Jolly Film／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Clint_Eastwood_and_Marianne_Koch_in_%22A_Fistful_of_Dollars%22,_1964.jpg',
+      summary: 'セルジオ・レオーネ監督のイタリア製西部劇。名無しの流れ者が、対立する二つの勢力を利用する。'
     }
   };
 
@@ -30677,6 +30684,34 @@
           '<p><strong>東郷平八郎とホレーショ・ネルソンの遺髪は、江田島の教育参考館に並んで納められている。二人の提督を結ぶのは、海戦の記憶を伝える場所だ。</strong></p>' +
           '<p>東郷は日本海海戦を率いた後、イギリスで「東洋のネルソン」と呼ばれた。米海軍大学校博物館の展覧会図録は、東郷が1873年に英国でトラファルガー海戦の記念式典を見たことが、ネルソンを手本にしたとされる経緯につながる、と紹介している。</p>' +
           '<p>二人は同じ時代を生きたわけではない。ネルソンは1758年生まれ、東郷は1848年生まれだ。江田島では遺髪が同じ場所に保管され、その関係を形にしている。昭和館デジタルアーカイブが所蔵書の目次に記録するのも、教育参考館の展示に並ぶ二人の遺髪である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-magnificent-seven-1960--a-fistful-of-dollars-1964',
+      createdAt: '2027-01-01T06:52:07.322Z',
+      updatedAt: '2027-01-01T06:52:07.322Z',
+      a: W.gMagnificentSeven1960,
+      b: W.gAFistfulOfDollars1964,
+      context: {
+        routeName: '西部劇の影響',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『荒野の七人』の影響',
+        score: [3, 4, 4, 5],
+        headline: '侍の物語から\n西部劇が枝分かれ',
+        slug: 'magnificent-seven-1960--a-fistful-of-dollars-1964',
+        relation: '『荒野の七人』 ── 影響 ── 『荒野の用心棒』',
+        leftStation: '荒野の七人',
+        rightStation: '荒野の用心棒',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>『荒野の七人』の影響を受けたと評される西部劇が、セルジオ・レオーネ監督の『荒野の用心棒』である。</strong></p>' +
+          '<p>『荒野の七人』は、黒澤明『七人の侍』を西部劇に置き換えた作品として知られる。日本語版Wikipediaは、1964年公開のイタリア映画『荒野の用心棒』も本作の影響を受けているとの評を紹介している。</p>' +
+          '<p>ただし、レオーネが同作の翻案を企てた直接のきっかけとして資料が挙げるのは、黒澤の『用心棒』だ。TCMも『荒野の用心棒』を『用心棒』の西部劇化と説明し、『荒野の七人』との関係は、黒澤作品が二つの西部劇へ渡った流れの中にある。一本の映画から一本へ直線で移ったというより、侍映画を介して枝分かれした系譜と読める。</p>'
       }
     }
   ];
