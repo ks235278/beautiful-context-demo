@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/brothers-karamazov--ikuta-shungetsu/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ishibutai-kofun--soga-no-umako/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/keio-university-hospital--shibasaburo-kitasato/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/f-w-murnau--dracula-novel/</loc><lastmod>2027-01-01</lastmod></url>
@@ -11,7 +12,7 @@
   <url><loc>https://beautifulcontext.com/c/alfred-hitchcock--james-matthew-barrie/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sushun-tenno--soga-no-umako/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/masato-sakai--vivant/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/ikuta-shungetsu--fyodor-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/ikuta-shungetsu--fyodor-dostoevsky/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shibuya-scramble-crossing--sofia-coppola/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/idiot-dostoevsky--fyodor-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/carl-friedrich-gauss--bernhard-riemann/</loc><lastmod>2027-01-01</lastmod></url>
@@ -102,7 +103,7 @@
   <url><loc>https://beautifulcontext.com/c/temmu-tenno--tenji-tenno/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romeo-and-juliet--macbeth-shakespeare/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-war-of-the-worlds--dakota-fanning/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/crime-and-punishment--ikuta-shungetsu/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/crime-and-punishment--ikuta-shungetsu/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shinichiro-nakamura--shuichi-kato/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/martin-scorsese--john-cassavetes/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/andrzej-wajda--bando-tamasaburo/</loc><lastmod>2027-01-01</lastmod></url>
@@ -357,8 +358,8 @@
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--macbeth-shakespeare/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/macbeth-shakespeare--tsubouchi-shoyo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/john-lennon--dakota-house/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/brothers-karamazov--fyodor-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/crime-and-punishment--brothers-karamazov/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/brothers-karamazov--fyodor-dostoevsky/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/crime-and-punishment--brothers-karamazov/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kazuo-koike--frank-miller/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/felix-mendelssohn--heinrich-heine/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/isaac-newton--westminster-abbey/</loc><lastmod>2027-01-01</lastmod></url>
@@ -939,6 +940,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/brothers-karamazov/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/ikuta-shungetsu/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ishibutai-kofun/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/soga-no-umako/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/keio-university-hospital/</loc><lastmod>2027-01-01</lastmod></url>
@@ -956,7 +959,6 @@
   <url><loc>https://beautifulcontext.com/w/sushun-tenno/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/masato-sakai/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/vivant/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/ikuta-shungetsu/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fyodor-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shibuya-scramble-crossing/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sofia-coppola/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1389,7 +1391,6 @@
   <url><loc>https://beautifulcontext.com/w/paul-thomas-anderson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tomoyuki-tanaka/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/dakota-house/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/brothers-karamazov/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kazuo-koike/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/frank-miller/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/thames-river/</loc><lastmod>2026-12-25</lastmod></url>
@@ -1707,8 +1708,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2027-01-01</lastmod></url>

@@ -22138,5 +22138,19 @@ window.BC_SOURCES = {
    "url": "https://asukamura.com/sightseeing/ishibutai-kofun/",
    "primary": true
   }
+ ],
+ "brothers-karamazov--ikuta-shungetsu": [
+  {
+   "title": "生田春月（いくた　しゅんげつ）",
+   "site": "鳥取県立図書館",
+   "url": "https://www.library.pref.tottori.jp/information/cat4/cat18/post-10.html",
+   "primary": true
+  },
+  {
+   "title": "ドストエフスキー翻訳作品年表",
+   "site": "大空社出版",
+   "url": "https://www.ozorasha.co.jp/nada/page050.html",
+   "primary": false
+  }
  ]
 };
