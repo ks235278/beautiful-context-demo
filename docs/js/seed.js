@@ -5110,6 +5110,11 @@
       credit: '作者 Korea.net / Korean Culture and Information Service／CC BY-SA 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg',
       summary: '韓国の政治家、軍人。第5代から第9代まで大韓民国大統領を務めた。'
+    },
+    gHojoYoshitoki: {
+      title: '北条義時', type: '人物', year: '1163', creator: '武将（1163–1224）',
+      slug: 'hojo-yoshitoki', order: 740, image: '',
+      summary: '鎌倉幕府の第2代執権。源頼朝の挙兵に従い、頼朝の死後は幕府の運営を担った。'
     }
   };
 
@@ -30384,6 +30389,34 @@
           '<p><strong>福田恆存は、朴正煕の死後、二人で過ごした時間を回想する文章「孤独の人、朴正煕」を発表した。</strong></p>' +
           '<p>国立国会図書館の書誌によれば、文章は福田を著者として『文芸春秋』1980年1月号に掲載され、160〜173ページに収録された。朴正煕が暗殺されたのは1979年10月26日であり、福田はその死を受けて、親交のあった大統領との記憶を書き残した。</p>' +
           '<p>回想の核にあるのは、公的な肩書だけでは見えにくい人物の姿である。福田は朴との昼食の場面を描き、のちにその文章は福田恆存評論集第10巻にも収められた。二人のつながりは、外交史の大きな出来事というより、一人の書き手が知人の死後に記録した個人的な証言として残っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-minamoto-no-yoritomo--hojo-yoshitoki',
+      createdAt: '2027-01-01T02:11:18.445Z',
+      updatedAt: '2027-01-01T02:11:18.445Z',
+      a: W.gMinamotoNoYoritomo,
+      b: W.gHojoYoshitoki,
+      context: {
+        routeName: '法華堂の並び',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '法華堂跡',
+        score: [4, 4, 4, 5],
+        headline: '墓所は、\n約六十メートル。',
+        slug: 'minamoto-no-yoritomo--hojo-yoshitoki',
+        relation: '源頼朝 ── 法華堂跡 ── 北条義時',
+        leftStation: '源頼朝',
+        rightStation: '北条義時',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>今日は1月1日。源頼朝と北条義時は、死後、それぞれの法華堂が並ぶ鎌倉の丘に祀られた。</strong></p>' +
+          '<p>頼朝の法華堂は、もとは自らの守り本尊を祀る持仏堂で、死後に供養の場となったとされる。義時の法華堂はその東側にあり、2005年の発掘で見つかった建物跡は、『吾妻鏡』の記述と位置や地形が合うことから、義時を祀った堂の跡と推定されている。</p>' +
+          '<p>二つの跡は丘の中腹に約60メートル離れて並ぶ。頼朝は武家政権を開いた人物、義時はその政権の第2代執権である。後世の墓所が近くに置かれたというだけでなく、二つの墳墓堂の遺構が同じ史跡として保護されている。</p>'
       }
     }
   ];

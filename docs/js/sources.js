@@ -21500,5 +21500,31 @@ window.BC_SOURCES = {
    "url": "https://www.kawade.co.jp/np/isbn/9784309247090/",
    "primary": true
   }
+ ],
+ "minamoto-no-yoritomo--hojo-yoshitoki": [
+  {
+   "title": "史跡法華堂跡（源頼朝墓・北条義時墓）",
+   "site": "鎌倉市",
+   "url": "https://www.city.kamakura.kanagawa.jp/treasury/hokkedo.html",
+   "primary": true
+  },
+  {
+   "title": "法華堂跡（源頼朝墓・北条義時墓）",
+   "site": "日本遺産ポータルサイト",
+   "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1882/",
+   "primary": true
+  },
+  {
+   "title": "ニュースを読む「北条義時と鎌倉時代」",
+   "site": "山口県立山口図書館",
+   "url": "https://library.pref.yamaguchi.lg.jp/news/news-15778/",
+   "primary": true
+  },
+  {
+   "title": "File:Yoshitoki777.PNG",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File%3AYoshitoki777.PNG",
+   "primary": false
+  }
  ]
 };
