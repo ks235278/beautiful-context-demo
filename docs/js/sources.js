@@ -21480,5 +21480,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:King_William_III_of_England.jpg",
    "primary": false
   }
+ ],
+ "fukuda-tsuneari--park-chung-hee": [
+  {
+   "title": "朴正煕",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%B4%E6%AD%A3%E7%85%95",
+   "primary": false
+  },
+  {
+   "title": "孤独の人,朴正煕",
+   "site": "国立国会図書館サーチ",
+   "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I2030841",
+   "primary": true
+  },
+  {
+   "title": "福田恆存",
+   "site": "河出書房新社",
+   "url": "https://www.kawade.co.jp/np/isbn/9784309247090/",
+   "primary": true
+  }
  ]
 };

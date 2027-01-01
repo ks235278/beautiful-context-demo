@@ -5103,6 +5103,13 @@
       credit: '作者 Godfrey Kneller／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:King_William_III_of_England.jpg',
       summary: 'オランダ総督を経てイングランド王となった人物。ウィリアム・オブ・オレンジとも呼ばれる。'
+    },
+    gParkChungHee: {
+      title: '朴正煕', type: '人物', year: '1917', creator: '韓国の政治家・軍人（1917–1979）',
+      slug: 'park-chung-hee', order: 739, image: 'img/works/park-chung-hee.jpg',
+      credit: '作者 Korea.net / Korean Culture and Information Service／CC BY-SA 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg',
+      summary: '韓国の政治家、軍人。第5代から第9代まで大韓民国大統領を務めた。'
     }
   };
 
@@ -30349,6 +30356,34 @@
           '<p><strong>『ガリバー旅行記』で知られるジョナサン・スウィフトは、若き日にウィリアム3世へ三年ごとの議会を求める法案への賛同を促した。</strong></p>' +
           '<p>スウィフトは外交官ウィリアム・テンプルの秘書として働いていた。テンプルはウィリアム3世にしばしば相談される立場でもあり、1693年、スウィフトを王のもとへ送り、三年ごとの議会を定める法案への賛同を説かせたと伝記資料に記されている。</p>' +
           '<p>王は説得に応じなかった。スウィフトの初期の仕事は、宮廷への取り次ぎや政治への進言とも隣り合っていた。後年の風刺家と王を結ぶのは、作品の題材ではなく、秘書が運んだ議会政治の提案だった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fukuda-tsuneari--park-chung-hee',
+      createdAt: '2027-01-01T01:47:54.480Z',
+      updatedAt: '2027-01-01T01:47:54.480Z',
+      a: W.gFukudaTsuneari,
+      b: W.gParkChungHee,
+      context: {
+        routeName: '追悼の回想',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「孤独の人、朴正煕」',
+        score: [4, 3, 4, 3],
+        headline: '大統領との昼食が、\n追悼文になった。',
+        slug: 'fukuda-tsuneari--park-chung-hee',
+        relation: '福田恆存 ── 「孤独の人、朴正煕」 ── 朴正煕',
+        leftStation: '福田恆存',
+        rightStation: '朴正煕',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>福田恆存は、朴正煕の死後、二人で過ごした時間を回想する文章「孤独の人、朴正煕」を発表した。</strong></p>' +
+          '<p>国立国会図書館の書誌によれば、文章は福田を著者として『文芸春秋』1980年1月号に掲載され、160〜173ページに収録された。朴正煕が暗殺されたのは1979年10月26日であり、福田はその死を受けて、親交のあった大統領との記憶を書き残した。</p>' +
+          '<p>回想の核にあるのは、公的な肩書だけでは見えにくい人物の姿である。福田は朴との昼食の場面を描き、のちにその文章は福田恆存評論集第10巻にも収められた。二人のつながりは、外交史の大きな出来事というより、一人の書き手が知人の死後に記録した個人的な証言として残っている。</p>'
       }
     }
   ];
