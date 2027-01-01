@@ -22454,5 +22454,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%98%E3%83%AB%E3%83%A04%E4%B8%96_(%E3%83%97%E3%83%AD%E3%82%A4%E3%82%BB%E3%83%B3%E7%8E%8B)",
    "primary": false
   }
+ ],
+ "yone-noguchi--isamu-noguchi": [
+  {
+   "title": "野口米次郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%A3%E7%B1%B3%E6%AC%A1%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "Isamu Noguchi: from sculpture to body and garden [Profile]",
+   "site": "Tokyo Opera City Art Gallery",
+   "url": "https://www.operacity.jp/ag/exh211/e/profile.php",
+   "primary": true
+  },
+  {
+   "title": "Isamu Noguchi: from sculpture to body and garden [Introduction]",
+   "site": "Tokyo Opera City Art Gallery",
+   "url": "https://www.operacity.jp/ag/exh211/e/introduction.php",
+   "primary": true
+  },
+  {
+   "title": "File:Isamu Noguchi.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Isamu_Noguchi.jpg",
+   "primary": false
+  }
  ]
 };

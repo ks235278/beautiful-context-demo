@@ -5346,6 +5346,13 @@
       credit: '作者 Hermann Biow／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_IV_of_Prussia_(1847).jpg',
       summary: 'プロイセン王国第6代国王。1840年から1861年まで在位した。'
+    },
+    gIsamuNoguchi: {
+      title: 'イサム・ノグチ', type: '人物', year: '1904', creator: '彫刻家・造園家（1904–1988）',
+      slug: 'isamu-noguchi', order: 774, image: 'img/works/isamu-noguchi.jpg',
+      credit: '作者 Jun Miki／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Isamu_Noguchi.jpg',
+      summary: '彫刻に加え、庭園や舞台美術、家具なども手がけた芸術家。'
     }
   };
 
@@ -31797,6 +31804,34 @@
           '<p><strong>1847年、フリードリヒ・ヴィルヘルム4世の求めでベルリオーズはベルリンで『ファウストの劫罰』を演奏し、赤鷲勲章を受けた。</strong></p>' +
           '<p>この接点の少し前、ベルリオーズはロシア行きの途中でベルリンに数時間滞在し、プロイセン王に紹介状を頼んでいる。自伝によれば、王はロシア皇帝の妹にあたる大公妃エレナ・パヴロヴナ宛ての紹介状をすぐに送った。</p>' +
           '<p>帰路には再びベルリンへ立ち寄り、王の希望に応えて『ファウストの劫罰』を披露した。フリードリヒ・ヴィルヘルム4世はその演奏に勲章を授け、サンスーシ宮殿での晩餐にも招いたという。1861年1月2日に没した王の名が忌日として挙がる日に、ベルリオーズとの縁は、旅先の紹介状から宮廷での演奏へとつながっていたことをたどれる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yone-noguchi--isamu-noguchi',
+      createdAt: '2027-01-01T22:49:03.943Z',
+      updatedAt: '2027-01-01T22:49:03.943Z',
+      a: W.gYoneNoguchi,
+      b: W.gIsamuNoguchi,
+      context: {
+        routeName: '父から庭へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '野口米次郎とイサム・ノグチの父子関係',
+        score: [3, 4, 4, 5],
+        headline: '詩人の父から、\n空間を彫る息子へ。',
+        slug: 'yone-noguchi--isamu-noguchi',
+        relation: '野口米次郎 ── 父子関係 ── イサム・ノグチ',
+        leftStation: '野口米次郎',
+        rightStation: 'イサム・ノグチ',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>野口米次郎はイサム・ノグチの父であり、詩人の言葉は息子の庭や風景彫刻へ、別のかたちの「空間」としてつながっていく。</strong></p>' +
+          '<p>イサムは1904年、ロサンゼルスで米次郎とアメリカ人作家レオニー・ギルモアの子として生まれた。米次郎は出生前に日本へ戻り、二人が再び同じ場所にいた時間は長くない。親子の関係をたどると、海を隔てた距離そのものがまず見えてくる。</p>' +
+          '<p>歩いて庭に入ると、ノグチが彫刻を置く対象を石だけに限らなかったことがわかる。庭を「空間の彫刻」と捉え、遊具やランドスケープにも関心を広げた。詩人の父から彫刻家の息子へ、言葉と場所は別々の仕事になりながら、空間を読む感覚で一本につながる。</p>'
       }
     }
   ];
