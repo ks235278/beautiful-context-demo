@@ -22428,5 +22428,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BA%95%E3%81%8B%E3%81%8A%E3%82%8A",
    "primary": false
   }
+ ],
+ "hector-berlioz--friedrich-wilhelm-iv-of-prussia": [
+  {
+   "title": "Mémoires de Hector Berlioz/55",
+   "site": "Wikisource（フランス語版）",
+   "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_de_Hector_Berlioz/55",
+   "primary": true
+  },
+  {
+   "title": "エクトル・ベルリオーズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BB%E3%83%99%E3%83%AB%E3%83%AA%E3%82%AA%E3%83%BC%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "Biographie H. Berlioz",
+   "site": "Association Nationale Hector Berlioz",
+   "url": "https://www.berlioz-anhb.com/documents/AnHB-Connaitre-Berlioz-Bio-Complete.pdf",
+   "primary": true
+  },
+  {
+   "title": "フリードリヒ・ヴィルヘルム4世 (プロイセン王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%98%E3%83%AB%E3%83%A04%E4%B8%96_(%E3%83%97%E3%83%AD%E3%82%A4%E3%82%BB%E3%83%B3%E7%8E%8B)",
+   "primary": false
+  }
  ]
 };

@@ -5339,6 +5339,13 @@
       credit: '作者 No machine-readable author provided. Maboko~commonswiki assu／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaori_Momoi.JPG',
       summary: '映画やテレビドラマで活動する俳優、映画監督。1971年にデビューし、2006年には長編映画監督デビューを果たした。'
+    },
+    gFriedrichWilhelmIvOfPrussia: {
+      title: 'フリードリヒ・ヴィルヘルム4世', type: '人物', year: '1795', creator: 'プロイセン国王（1795–1861）',
+      slug: 'friedrich-wilhelm-iv-of-prussia', order: 773, image: 'img/works/friedrich-wilhelm-iv-of-prussia.jpg',
+      credit: '作者 Hermann Biow／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_IV_of_Prussia_(1847).jpg',
+      summary: 'プロイセン王国第6代国王。1840年から1861年まで在位した。'
     }
   };
 
@@ -31762,6 +31769,34 @@
           '<p><strong>2019年、萩原健一を悼んだ桃井かおりは、二人が共演したドラマ『前略おふくろ様』の役名で言葉を結んだ。</strong></p>' +
           '<p>桃井はこのドラマで、萩原演じる主人公・三郎のはとこ、岡野海を演じた。訃報の翌日、ロサンゼルスから「青春をショーケンと一緒に過ごしました」とコメントし、海の名で感謝を伝えたと報じられている。</p>' +
           '<p>二人の共演はテレビドラマだけではない。国立映画アーカイブの上映資料には、神代辰巳監督の映画『青春の蹉跌』（1974年）の出演者として萩原と桃井の名が並ぶ。『前略おふくろ様』での役名が、共演した俳優同士の時間を振り返る言葉になった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hector-berlioz--friedrich-wilhelm-iv-of-prussia',
+      createdAt: '2027-01-01T22:24:34.441Z',
+      updatedAt: '2027-01-01T22:24:34.441Z',
+      a: W.gHectorBerlioz,
+      b: W.gFriedrichWilhelmIvOfPrussia,
+      context: {
+        routeName: 'ベルリンの勲章',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ファウストの劫罰』と赤鷲勲章',
+        score: [4, 3, 4, 3],
+        headline: '王の望みで響いた\nファウスト、勲章へ',
+        slug: 'hector-berlioz--friedrich-wilhelm-iv-of-prussia',
+        relation: 'エクトル・ベルリオーズ ── 『ファウストの劫罰』と赤鷲勲章 ── フリードリヒ・ヴィルヘルム4世',
+        leftStation: 'ベルリオーズ',
+        rightStation: 'フリードリヒ・ヴィルヘルム4世',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>1847年、フリードリヒ・ヴィルヘルム4世の求めでベルリオーズはベルリンで『ファウストの劫罰』を演奏し、赤鷲勲章を受けた。</strong></p>' +
+          '<p>この接点の少し前、ベルリオーズはロシア行きの途中でベルリンに数時間滞在し、プロイセン王に紹介状を頼んでいる。自伝によれば、王はロシア皇帝の妹にあたる大公妃エレナ・パヴロヴナ宛ての紹介状をすぐに送った。</p>' +
+          '<p>帰路には再びベルリンへ立ち寄り、王の希望に応えて『ファウストの劫罰』を披露した。フリードリヒ・ヴィルヘルム4世はその演奏に勲章を授け、サンスーシ宮殿での晩餐にも招いたという。1861年1月2日に没した王の名が忌日として挙がる日に、ベルリオーズとの縁は、旅先の紹介状から宮廷での演奏へとつながっていたことをたどれる。</p>'
       }
     }
   ];
