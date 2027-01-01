@@ -5353,6 +5353,13 @@
       credit: '作者 Jun Miki／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Isamu_Noguchi.jpg',
       summary: '彫刻に加え、庭園や舞台美術、家具なども手がけた芸術家。'
+    },
+    gJeffBeck: {
+      title: 'ジェフ・ベック', type: '人物', year: '1944', creator: 'ギタリスト（1944–2023）',
+      slug: 'jeff-beck', order: 775, image: 'img/works/jeff-beck.jpg',
+      credit: '作者 Mandy Hall／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Jeff_Beck_EnmoreTheatre.jpg',
+      summary: 'イングランド出身のギタリスト。ヤードバーズやソロ活動を経て、幅広い音楽家と共演した。'
     }
   };
 
@@ -31832,6 +31839,34 @@
           '<p><strong>野口米次郎はイサム・ノグチの父であり、詩人の言葉は息子の庭や風景彫刻へ、別のかたちの「空間」としてつながっていく。</strong></p>' +
           '<p>イサムは1904年、ロサンゼルスで米次郎とアメリカ人作家レオニー・ギルモアの子として生まれた。米次郎は出生前に日本へ戻り、二人が再び同じ場所にいた時間は長くない。親子の関係をたどると、海を隔てた距離そのものがまず見えてくる。</p>' +
           '<p>歩いて庭に入ると、ノグチが彫刻を置く対象を石だけに限らなかったことがわかる。庭を「空間の彫刻」と捉え、遊具やランドスケープにも関心を広げた。詩人の父から彫刻家の息子へ、言葉と場所は別々の仕事になりながら、空間を読む感覚で一本につながる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-johnny-depp--jeff-beck',
+      createdAt: '2027-01-01T23:15:02.812Z',
+      updatedAt: '2027-01-01T23:15:02.812Z',
+      a: W.depp,
+      b: W.gJeffBeck,
+      context: {
+        routeName: '孤独の共演',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ジョン・レノン「孤独」',
+        score: [3, 4, 4, 4],
+        headline: '映画スターの声に、\nベックが応じた。',
+        slug: 'johnny-depp--jeff-beck',
+        relation: 'ジョニー・デップ ── ジョン・レノン「孤独」 ── ジェフ・ベック',
+        leftStation: 'ジョニー・デップ',
+        rightStation: 'ジェフ・ベック',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#f2cf12' },
+        body:
+          '<p><strong>俳優ジョニー・デップとギタリストのジェフ・ベックは、ジョン・レノンの「孤独」を二人の初シングルとして2020年4月に発表した。</strong></p>' +
+          '<p>録音は前年、スタジオで行われていた。ベックのギターにデップの歌声が重なり、ドラムにヴィニー・カリウタ、ベースにロンダ・スミスが加わる。二人はこの曲を、孤立や不安が広がる時期に届ける意味を語っている。</p>' +
+          '<p>出会いは2016年。音楽を一緒に作りはじめた二人は、2022年にアルバム『18』を発表した。レノンの曲で始まった共同作業は、モータウンやヴェルヴェット・アンダーグラウンドなど幅のあるカバーと、デップの自作曲を並べた一枚へ広がった。</p>'
       }
     }
   ];

@@ -22480,5 +22480,25 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Isamu_Noguchi.jpg",
    "primary": false
   }
+ ],
+ "johnny-depp--jeff-beck": [
+  {
+   "title": "Jeff Beck & Johnny Depp Release “Isolation”",
+   "site": "Jeff Beck公式サイト",
+   "url": "https://www.jeffbeck.com/jeff-beck-johnny-depp-release-cover-john-lennons-isolation/",
+   "primary": true
+  },
+  {
+   "title": "Jeff Beck and Johnny Depp New Album 18 – Out Today – July 15",
+   "site": "Jeff Beck公式サイト",
+   "url": "https://www.jeffbeck.com/jeff-beck-and-johnny-depp-new-album-18-out-today-july-15%EF%BF%BC%EF%BF%BC/",
+   "primary": true
+  },
+  {
+   "title": "ジョニー・デップ／ジェフ・ベック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
+   "primary": false
+  }
  ]
 };
