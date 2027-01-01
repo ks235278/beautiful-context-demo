@@ -22104,5 +22104,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%90%B8%E8%A1%80%E9%AC%BC%E3%83%89%E3%83%A9%E3%82%AD%E3%83%A5%E3%83%A9",
    "primary": false
   }
+ ],
+ "keio-university-hospital--shibasaburo-kitasato": [
+  {
+   "title": "医学の進歩と共にある、創立100年の歴史",
+   "site": "慶應義塾大学",
+   "url": "https://www.keio.ac.jp/ja/med/about/history/",
+   "primary": true
+  },
+  {
+   "title": "北里柴三郎と慶應義塾大学医学部",
+   "site": "慶應義塾大学",
+   "url": "https://www.keio.ac.jp/ja/med/about/kitasato/",
+   "primary": true
+  }
  ]
 };

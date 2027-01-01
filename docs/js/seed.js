@@ -5255,6 +5255,13 @@
       credit: '『吸血鬼ドラキュラ』の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Dracula1st.jpeg',
       summary: 'ブラム・ストーカーが1897年に発表したゴシック小説。複数の語り手による記録を通じて、吸血鬼ドラキュラの物語を描く。'
+    },
+    gShibasaburoKitasato: {
+      title: '北里柴三郎', type: '人物', year: '1853', creator: '微生物学者・医師（1853–1931）',
+      slug: 'shibasaburo-kitasato', order: 761, image: 'img/works/shibasaburo-kitasato.jpg',
+      credit: '作者 北里研究所／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Shibasabur%C5%8D_Kitasato_1910.jpg',
+      summary: '日本の微生物学者、医師。破傷風の研究で知られ、慶應義塾大学医学部の創設と大学病院の開院に尽力した。'
     }
   };
 
@@ -31258,6 +31265,34 @@
           '<p><strong>ムルナウの『吸血鬼ノスフェラトゥ』は、ブラム・ストーカーの小説『吸血鬼ドラキュラ』を無断で翻案した映画である。</strong></p>' +
           '<p>1922年の映画で、ストーカーの伯爵ドラキュラはオルロック伯爵へ、ジョナサン・ハーカーはフッターへと名を変えた。BFIは、原作の洒脱な伯爵に対して、ムルナウの吸血鬼は禿げた異形として造形されたと記す。</p>' +
           '<p>映画は物語の名札を替えながら、吸血鬼が異国から来て人々の日常に恐怖を持ち込む骨格を引き継いだ。ストーカーの未亡人フローレンスは製作会社を訴え、ドイツの裁判所はフィルムの破棄を命じたが、現存する版が後世に伝わった。小説の影を借りた映画は、権利をめぐる争いの記録とともに、映画の吸血鬼像を広げた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-keio-university-hospital--shibasaburo-kitasato',
+      createdAt: '2027-01-01T14:23:55.446Z',
+      updatedAt: '2027-01-01T14:23:55.446Z',
+      a: W.gKeioUniversityHospital,
+      b: W.gShibasaburoKitasato,
+      context: {
+        routeName: '医学の礎',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '初代病院長',
+        score: [3, 4, 4, 5],
+        headline: '細菌学者が築いた\n病院のはじまり',
+        slug: 'keio-university-hospital--shibasaburo-kitasato',
+        relation: '慶應義塾大学病院 ── 初代病院長 ── 北里柴三郎',
+        leftStation: '慶應義塾大学病院',
+        rightStation: '北里柴三郎',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>北里柴三郎は慶應義塾大学病院の初代病院長として、1920年の開院に関わった。慶應義塾が医学科を設立した1917年、北里は設立委員会の中心となり、初代学科長に就任した。</strong></p>' +
+          '<p>慶應義塾大学部医学科は1917年、北里を学部長に迎えて発足した。北里は学科の設立委員会の中心となり、予防医学の教育にも力を入れた。基礎医学と臨床医学の連携を重視し、各科が分立する弊害を避ける教育組織を目指した。</p>' +
+          '<p>1920年に附属病院が開院すると、北里は初代病院長に就任した。細菌学の研究者が、大学で医学を教える仕組みを整え、その学びを患者の診療へつなぐ病院の出発点にも立ったのである。北里は十年余り病院長を務め、報酬を受け取らずにその任にあたった。慶應義塾大学病院の沿革では、医学部と病院の開院式が同年11月6日に行われたと記されている。</p>'
       }
     }
   ];
