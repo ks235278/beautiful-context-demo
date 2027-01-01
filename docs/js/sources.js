@@ -21552,5 +21552,31 @@ window.BC_SOURCES = {
    "url": "https://www.ucl.ac.uk/library/sites/library/files/soseki-pamphlet.pdf",
    "primary": true
   }
+ ],
+ "jean-jacques-rousseau--osamu-dazai": [
+  {
+   "title": "ジャン＝ジャック・ルソー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AB%E3%82%BD%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "東京八景 （苦難の或人に贈る）",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000035/files/1569_23528.html",
+   "primary": true
+  },
+  {
+   "title": "思案の敗北",
+   "site": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000035/files/1590_18115.html",
+   "primary": true
+  },
+  {
+   "title": "太宰治",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E6%B2%BB",
+   "primary": false
+  }
  ]
 };

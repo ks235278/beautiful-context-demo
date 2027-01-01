@@ -5122,6 +5122,13 @@
       credit: '作者 Diliff／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Wilkins_Building_2,_UCL,_London_-_Diliff_(cropped).jpg',
       summary: 'ロンドン中心部ブルームズベリーに主要キャンパスを置く大学。ガウアー・ストリート沿いに校舎が広がる。'
+    },
+    gOsamuDazai: {
+      title: '太宰治', type: '人物', year: '1909', creator: '小説家（1909–1948）',
+      slug: 'osamu-dazai', order: 742, image: 'img/works/osamu-dazai.jpg',
+      credit: '作者 Shigeru Tamura／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Osamu_Dazai.jpg',
+      summary: '青森県生まれの日本の小説家。『東京八景』などで、自身の生活や記憶を題材にした。'
     }
   };
 
@@ -30453,6 +30460,34 @@
           '<p>1900年、文部省から英国留学を命じられた漱石は、英語研究のためロンドンへ向かった。大学の講義には数か月出席したが、授業料を払って聴く価値がないと考え、やがて通うのをやめた。</p>' +
           '<p>その後はシェイクスピア研究家ウィリアム・クレイグの個人教授を受け、ロンドンでの読書や研究を続けた。いまUCLの主要キャンパスがあるブルームズベリーの通りを歩くと、漱石が講義室へ向かった時間と、そこを離れて自分の学び方を探した時間が、同じ場所に重なって見える。</p>' +
           '<p>帰国後、漱石は英国での研究をもとに『文学論』をまとめた。UCLの図書館展示資料も、この本を英国での研究と東京帝国大学での講義に基づく著作として紹介している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jean-jacques-rousseau--osamu-dazai',
+      createdAt: '2027-01-01T03:27:03.090Z',
+      updatedAt: '2027-01-01T03:27:03.090Z',
+      a: W.gJeanJacquesRousseau,
+      b: W.gOsamuDazai,
+      context: {
+        routeName: '海を越えた告白',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ルソー『懺悔録』',
+        score: [4, 4, 4, 5],
+        headline: '東京の夜、\nルソーを読む',
+        slug: 'jean-jacques-rousseau--osamu-dazai',
+        relation: 'ジャン＝ジャック・ルソー ── ルソー『懺悔録』 ── 太宰治',
+        leftStation: 'ルソー',
+        rightStation: '太宰治',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>1940年、東京で太宰治はルソーの『懺悔録』を読み、自作『東京八景』にその夜の記憶を書きとめた。</strong></p>' +
+          '<p>きっかけは、太宰が同居する女性について聞かされた話だった。彼はその夜、ルソーの告白に触れた箇所を読み、相手を信じられなくなった経緯を作品に記す。読書は物語の外にある自分の生活へ、細い針のように入っていった。</p>' +
+          '<p>『東京八景』は昭和十五年、伊豆で書き始められた回想である。ルソーの『告白』は日本では『懺悔録』の名でも読まれ、太宰は別の随筆『思案の敗北』でも、告白の相手が神ではなく世間である点に言及した。海の向こうで生まれた自伝は、東京の作家にとって、読むだけの本ではなかった。</p>'
       }
     }
   ];
