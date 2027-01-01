@@ -22284,5 +22284,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%BB%E3%82%B6%E3%83%83%E3%83%91",
    "primary": false
   }
+ ],
+ "hoshi-shinichi--ray-bradbury": [
+  {
+   "title": "星新一",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E6%96%B0%E4%B8%80",
+   "primary": false
+  },
+  {
+   "title": "星新一公式サイト-作品一覧-",
+   "site": "星新一公式サイト",
+   "url": "https://www.hoshishinichi.com/list/list10.html",
+   "primary": true
+  },
+  {
+   "title": "Ray Bradbury",
+   "site": "National Endowment for the Arts",
+   "url": "https://www.arts.gov/honors/medals/ray-bradbury",
+   "primary": true
+  },
+  {
+   "title": "レイ・ブラッドベリ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%83%99%E3%83%AA",
+   "primary": false
+  }
  ]
 };

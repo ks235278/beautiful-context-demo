@@ -5297,6 +5297,13 @@
       credit: '作者 Helge Øverås／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Zappa_16011977_01_300.jpg',
       summary: 'アメリカのシンガーソングライター、作曲家、ギタリスト。ザ・マザーズ・オブ・インヴェンションを率い、多彩な音楽を発表した。'
+    },
+    gRayBradbury: {
+      title: 'レイ・ブラッドベリ', type: '人物', year: '1920', creator: '作家（1920–2012）',
+      slug: 'ray-bradbury', order: 767, image: 'img/works/ray-bradbury.jpg',
+      credit: '作者 Alan Light／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg',
+      summary: 'アメリカの作家。『火星年代記』や『華氏451度』で知られる。'
     }
   };
 
@@ -31552,6 +31559,34 @@
           '<p><strong>カフカの短編「流刑地にて」は、フランク・ザッパのアルバムを閉じる不穏な音の設計図になった。</strong></p>' +
           '<p>1968年発表の『We\'re Only in It for the Money』の最後には、電子音の軋みやざらつきが立ち上がるインストゥルメンタル「The Chrome Plated Megaphone of Destiny」が置かれている。ザッパはアルバム内の解説で、この曲をカフカの短編を音楽で表したものだと説明した。</p>' +
           '<p>短編では、処刑の装置が人の身体に判決を刻む。ザッパは物語を旋律でなぞる代わりに、耳を刺す響きと途切れそうな音の連なりへ移した。文学の冷たい機械が、レコードの溝の中で鳴り続ける。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hoshi-shinichi--ray-bradbury',
+      createdAt: '2027-01-01T18:37:26.912Z',
+      updatedAt: '2027-01-01T18:37:26.912Z',
+      a: W.gHoshiShinichi,
+      b: W.gRayBradbury,
+      context: {
+        routeName: '火星からの一冊',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『火星年代記』',
+        score: [4, 4, 4, 4],
+        headline: '病床の星新一、\n火星からSFへ。',
+        slug: 'hoshi-shinichi--ray-bradbury',
+        relation: '星新一 ── 『火星年代記』 ── レイ・ブラッドベリ',
+        leftStation: '星新一',
+        rightStation: 'レイ・ブラッドベリ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d2691e' },
+        body:
+          '<p><strong>会社を手放した直後の星新一は、病床でレイ・ブラッドベリの『火星年代記』を読み、SF作家への道を考えるほどの感銘を受けた。</strong></p>' +
+          '<p>星製薬の経営を引き継いだ星は、会社を譲るまでの処理に追われた。その直後に読んだ一冊との出会いを、星は「この出会いがなければSFの道には進まなかっただろう」と振り返っている。</p>' +
+          '<p>ブラッドベリは1920年、米国イリノイ州ウォキーガン生まれ。『火星年代記』は1950年に刊行され、彼のSF作家としての地位を築いた作品である。日本では1956年に『火星人記録』の題で刊行され、翌1957年1月、星は日記に「コンナ面白いのはめつたにない」と記した。海の向こうで生まれた火星の物語は、日本の作家が進路を選ぶ節目に届いた。</p>'
       }
     }
   ];
