@@ -21526,5 +21526,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File%3AYoshitoki777.PNG",
    "primary": false
   }
+ ],
+ "natsume-soseki--university-college-london": [
+  {
+   "title": "Soseki Natsume in the UK",
+   "site": "在英国日本国大使館",
+   "url": "https://www.uk.emb-japan.go.jp/japanuk150/events/academia/UCL_Soseki.html",
+   "primary": true
+  },
+  {
+   "title": "夏目漱石",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3",
+   "primary": false
+  },
+  {
+   "title": "ユニヴァーシティ・カレッジ・ロンドン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%B7%E3%83%86%E3%82%A3%E3%83%BB%E3%82%AB%E3%83%AC%E3%83%83%E3%82%B8%E3%83%BB%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "Literary Criticism (Bungaku-Hyoron, 1909)",
+   "site": "UCL Library",
+   "url": "https://www.ucl.ac.uk/library/sites/library/files/soseki-pamphlet.pdf",
+   "primary": true
+  }
  ]
 };

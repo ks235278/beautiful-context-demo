@@ -5115,6 +5115,13 @@
       title: '北条義時', type: '人物', year: '1163', creator: '武将（1163–1224）',
       slug: 'hojo-yoshitoki', order: 740, image: '',
       summary: '鎌倉幕府の第2代執権。源頼朝の挙兵に従い、頼朝の死後は幕府の運営を担った。'
+    },
+    gUniversityCollegeLondon: {
+      title: 'ユニヴァーシティ・カレッジ・ロンドン', type: '場所', year: '1826', creator: 'University College London',
+      slug: 'university-college-london', order: 741, image: 'img/works/university-college-london.jpg',
+      credit: '作者 Diliff／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Wilkins_Building_2,_UCL,_London_-_Diliff_(cropped).jpg',
+      summary: 'ロンドン中心部ブルームズベリーに主要キャンパスを置く大学。ガウアー・ストリート沿いに校舎が広がる。'
     }
   };
 
@@ -30417,6 +30424,35 @@
           '<p><strong>今日は1月1日。源頼朝と北条義時は、死後、それぞれの法華堂が並ぶ鎌倉の丘に祀られた。</strong></p>' +
           '<p>頼朝の法華堂は、もとは自らの守り本尊を祀る持仏堂で、死後に供養の場となったとされる。義時の法華堂はその東側にあり、2005年の発掘で見つかった建物跡は、『吾妻鏡』の記述と位置や地形が合うことから、義時を祀った堂の跡と推定されている。</p>' +
           '<p>二つの跡は丘の中腹に約60メートル離れて並ぶ。頼朝は武家政権を開いた人物、義時はその政権の第2代執権である。後世の墓所が近くに置かれたというだけでなく、二つの墳墓堂の遺構が同じ史跡として保護されている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-natsume-soseki--university-college-london',
+      createdAt: '2027-01-01T02:37:04.010Z',
+      updatedAt: '2027-01-01T02:37:04.010Z',
+      a: W.soseki,
+      b: W.gUniversityCollegeLondon,
+      context: {
+        routeName: '聴講の足あと',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '英文学の聴講',
+        score: [4, 4, 3, 4],
+        headline: '漱石が通った\nブルームズベリー',
+        slug: 'natsume-soseki--university-college-london',
+        relation: '夏目漱石 ── 英文学の聴講 ── ユニヴァーシティ・カレッジ・ロンドン',
+        leftStation: '夏目漱石',
+        rightStation: 'UCL',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>ロンドンのブルームズベリーで、夏目漱石はユニヴァーシティ・カレッジ・ロンドンの英文学講義に通った。</strong></p>' +
+          '<p>1900年、文部省から英国留学を命じられた漱石は、英語研究のためロンドンへ向かった。大学の講義には数か月出席したが、授業料を払って聴く価値がないと考え、やがて通うのをやめた。</p>' +
+          '<p>その後はシェイクスピア研究家ウィリアム・クレイグの個人教授を受け、ロンドンでの読書や研究を続けた。いまUCLの主要キャンパスがあるブルームズベリーの通りを歩くと、漱石が講義室へ向かった時間と、そこを離れて自分の学び方を探した時間が、同じ場所に重なって見える。</p>' +
+          '<p>帰国後、漱石は英国での研究をもとに『文学論』をまとめた。UCLの図書館展示資料も、この本を英国での研究と東京帝国大学での講義に基づく著作として紹介している。</p>'
       }
     }
   ];
