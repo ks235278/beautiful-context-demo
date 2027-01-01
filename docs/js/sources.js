@@ -22376,5 +22376,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%B4%E3%83%B3",
    "primary": false
   }
+ ],
+ "kenzaburo-oe--juzo-itami": [
+  {
+   "title": "「伊丹さんに。」38.『静かな生活』と大江健三郎さん。",
+   "site": "ほぼ日刊イトイ新聞",
+   "url": "https://www.1101.com/itami/miyamoto/2010-02-09.html",
+   "primary": false
+  },
+  {
+   "title": "作品詳細「静かな生活」",
+   "site": "伊丹十三記念館",
+   "url": "https://www.itami-kinenkan.jp/about/movie08.html",
+   "primary": true
+  },
+  {
+   "title": "『静かな生活』（大江健三郎、伊丹十三）",
+   "site": "講談社",
+   "url": "https://www.kodansha.co.jp/book/products/0000167746",
+   "primary": true
+  },
+  {
+   "title": "大江健三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%81%A5%E4%B8%89%E9%83%8E",
+   "primary": false
+  }
  ]
 };

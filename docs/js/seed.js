@@ -5325,6 +5325,13 @@
       credit: '作者 Employee(s) of Samuel Goldwyn Productions／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Niven_in_Enchantment_(1948).jpg',
       summary: 'イギリスの俳優。映画『セパレート・テーブルズ』でアカデミー主演男優賞を受賞し、回想録も執筆した。'
+    },
+    gJuzoItami: {
+      title: '伊丹十三', type: '人物', year: '1933', creator: '映画製作者・俳優・エッセイスト（1933–1997）',
+      slug: 'juzo-itami', order: 771, image: 'img/works/juzo-itami.jpg',
+      credit: '伊丹十三の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Itami_Juzo.jpg',
+      summary: '俳優、エッセイスト、映画監督として活動した人物。大江健三郎とは高校時代に出会い、後年は大江の小説を映画化した。'
     }
   };
 
@@ -31692,6 +31699,34 @@
           '<p><strong>1967年の映画『カジノ・ロワイヤル』で、デヴィッド・ニーヴンはジェームズ・ボンドを演じた。</strong></p>' +
           '<p>この映画は、イアン・フレミングの1953年の小説をもとにした作品である。権利関係のため、イーオン・プロダクションズのボンド映画とは別に、コロンビア・ピクチャーズが制作権を得て映画化した。</p>' +
           '<p>原作小説の主人公が、独立した映画でニーヴンの演じる役になる。映画では複数の人物が007の名を担うパロディとして作られ、ニーヴンはその中心に「サー・ジェームズ・ボンド」として立った。小説の人物像と映画の喜劇的な仕立てが、同じ名前を異なる時代のスクリーンへ運んだのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kenzaburo-oe--juzo-itami',
+      createdAt: '2027-01-01T21:33:59.029Z',
+      updatedAt: '2027-01-01T21:33:59.029Z',
+      a: W.gKenzaburoOe,
+      b: W.gJuzoItami,
+      context: {
+        routeName: '高校から映画へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『静かな生活』',
+        score: [4, 4, 5, 4],
+        headline: '高校の盟友が\n小説を映画にした',
+        slug: 'kenzaburo-oe--juzo-itami',
+        relation: '大江健三郎 ── 『静かな生活』 ── 伊丹十三',
+        leftStation: '大江健三郎',
+        rightStation: '伊丹十三',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>松山東高校で出会った大江健三郎と伊丹十三は、30年余りを経て『静かな生活』で小説家と映画監督として再び組んだ。</strong></p>' +
+          '<p>二人は高校時代から親交を結び、伊丹は大江の妹・ゆかりと結婚して義兄になった。友情と家族の縁が重なった関係である。</p>' +
+          '<p>大江が1990年に発表した小説を、伊丹は1995年に映画化した。伊丹の監督作で唯一、原作のある作品と記念館は紹介している。二人の関係は、同級生という肩書きだけでなく、互いの仕事に届くほど長く続いた。</p>'
       }
     }
   ];
