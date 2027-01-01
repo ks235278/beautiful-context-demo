@@ -21968,5 +21968,37 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:Soga_no_Umako.jpg",
    "primary": false
   }
+ ],
+ "alfred-hitchcock--james-matthew-barrie": [
+  {
+   "title": "The 10 best Alfred Hitchcock films never made",
+   "site": "BFI",
+   "url": "https://www.bfi.org.uk/lists/10-best-films-alfred-hitchcock-never-made",
+   "primary": true
+  },
+  {
+   "title": "Hitchcock’s obsession with play reveals connections to ‘Peter Pan’ author",
+   "site": "University of Kansas News",
+   "url": "https://news.ku.edu/news/article/2017/10/26/hitchcocks-obsession-play-reveals-connections-peter-pan-author",
+   "primary": false
+  },
+  {
+   "title": "Mary Rose : A play in three acts by J. M. Barrie",
+   "site": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/71067",
+   "primary": true
+  },
+  {
+   "title": "ジェームス・マシュー・バリー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%BB%E3%83%9E%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%90%E3%83%AA%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "File:James Matthew Barrie00.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg",
+   "primary": false
+  }
  ]
 };

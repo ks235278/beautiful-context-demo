@@ -5220,6 +5220,13 @@
       credit: '蘇我馬子の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Soga_no_Umako.jpg',
       summary: '飛鳥時代の大臣。敏達・用明・崇峻・推古の四朝に仕え、朝廷の政治を担った。'
+    },
+    gJamesMatthewBarrie: {
+      title: 'ジェームス・マシュー・バリー', type: '人物', year: '1860', creator: 'イギリスの劇作家、童話作家（1860–1937）',
+      slug: 'james-matthew-barrie', order: 756, image: 'img/works/james-matthew-barrie.jpg',
+      credit: '作者 Herbert Rose Barraud／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg',
+      summary: '『ピーター・パン』で知られるイギリスの劇作家、童話作家。戯曲『メアリー・ローズ』も執筆した。'
     }
   };
 
@@ -31083,6 +31090,34 @@
           '<p><strong>蘇我馬子は崇峻天皇を擁立し、即位から五年後には部下に暗殺させたと伝わる。</strong></p>' +
           '<p>崇峻天皇は用明天皇の死後、物部守屋との争いに勝った馬子に推されて即位した。馬子は敏達・用明・崇峻・推古の四朝で大臣を務めた有力者であり、二人の関係は、即位を支える政治的な後ろ盾から緊張をはらむものへと変わった。</p>' +
           '<p>『日本書紀』に基づく説明では、天皇が猪を見て、嫌いな者の首を切りたいと語ったことを馬子が聞き、東漢直駒に暗殺を命じたという。奈良県も崇峻天皇が馬子に暗殺された後、推古天皇が即位したと紹介する。天皇を立てた大臣がその命を奪わせたという関係が、この二人を結ぶ確かな一本である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-alfred-hitchcock--james-matthew-barrie',
+      createdAt: '2027-01-01T12:17:18.803Z',
+      updatedAt: '2027-01-01T12:17:18.803Z',
+      a: W.gAlfredHitchcock,
+      b: W.gJamesMatthewBarrie,
+      context: {
+        routeName: '未完の映画化',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '戯曲『メアリー・ローズ』',
+        score: [4, 3, 4, 4],
+        headline: '映画にならなかった\nバリーの幽霊譚',
+        slug: 'alfred-hitchcock--james-matthew-barrie',
+        relation: 'アルフレッド・ヒッチコック ── 戯曲『メアリー・ローズ』 ── ジェームス・マシュー・バリー',
+        leftStation: 'ヒッチコック',
+        rightStation: 'バリー',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#2f8f5b' },
+        body:
+          '<p><strong>1920年、ロンドンでバリーの戯曲『メアリー・ローズ』を観たヒッチコックは、これを映画化したいと考えた。</strong></p>' +
+          '<p>ヒッチコックとバリーが会った記録はない。二人を結んだのは、バリーが書いたこの舞台劇である。ヒッチコックはロンドンでの観劇に強く心を動かされ、映画化を望んだと、カンザス大学の映画研究者ジョン・ティベッツは紹介している。</p>' +
+          '<p>企画は長く実現しなかったが、1964年には脚本家ジェイ・プレッソン・アレンに脚本化を依頼した。ユニバーサルの反対もあり、映画は作られなかった。バリーの戯曲は、観客に届く舞台として生まれながら、ヒッチコックの映画になりかけた作品でもある。</p>'
       }
     }
   ];
