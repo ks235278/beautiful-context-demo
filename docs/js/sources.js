@@ -21796,5 +21796,25 @@ window.BC_SOURCES = {
    "url": "https://www.televisionacademy.com/bios/george-martin",
    "primary": true
   }
+ ],
+ "masakazu-tamura--james-dean": [
+  {
+   "title": "田村正和",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E6%AD%A3%E5%92%8C",
+   "primary": false
+  },
+  {
+   "title": "James Dean: Biography, Actor, Movies, Death, Quotes",
+   "site": "Biography.com",
+   "url": "https://www.biography.com/actors/james-dean",
+   "primary": false
+  },
+  {
+   "title": "勝新太郎やウルトラマンにも影響を与えた夭逝の天才、ジェームズ・ディーンの影響力",
+   "site": "MOVIE WALKER PRESS",
+   "url": "https://press.moviewalker.jp/news/article/1018766/",
+   "primary": false
+  }
  ]
 };

@@ -5178,6 +5178,13 @@
       credit: '作者 Adamsharp／CC BY-SA 3.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:George_Martin_-_backstage_at_LOVE.jpg',
       summary: 'ビートルズの録音を数多く手がけたイギリスの音楽プロデューサー。編曲や演奏でも作品に加わった。'
+    },
+    gJamesDean: {
+      title: 'ジェームズ・ディーン', type: '人物', year: '1931', creator: '俳優（1931–1955）',
+      slug: 'james-dean', order: 750, image: 'img/works/james-dean.jpg',
+      credit: '作者 movie studio／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Dean_-_publicity_-_early.JPG',
+      summary: 'アメリカの俳優。『エデンの東』『理由なき反抗』など三本の映画で知られる。'
     }
   };
 
@@ -30817,6 +30824,34 @@
           '<p><strong>『ザ・ビートルズ』が二枚組になった背景には、プロデューサーのジョージ・マーティンが一枚に曲を絞ろうと提案し、メンバーが全曲を出す意思を通した経緯がある。</strong></p>' +
           '<p>1968年、インド滞在中に多くの曲を書いたビートルズは、帰国後それらをまとめて録音した。マーティンはよい曲を選んで一枚のアルバムにするよう求めたが、メンバーは曲を減らすことを望まず、録音は二枚組へ向かった。</p>' +
           '<p>白いジャケットを開けば、四人それぞれの歌が広い盤面に並ぶ。マーティンは後年、当時は一枚の傑作にまとめたかったと振り返りつつ、結果としてアルバムは成功し、自分の判断より彼らの判断が正しかったと語った。削る提案と残す意志、その綱引きがこの作品の大きさを形づくった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-masakazu-tamura--james-dean',
+      createdAt: '2027-01-01T08:31:41.824Z',
+      updatedAt: '2027-01-01T08:31:41.824Z',
+      a: W.gMasakazuTamura,
+      b: W.gJamesDean,
+      context: {
+        routeName: '若き日の憧れ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ジェームズ・ディーンへの憧れ',
+        score: [3, 4, 3, 3],
+        headline: '東京の二枚目が、\n米国の反逆児に憧れた。',
+        slug: 'masakazu-tamura--james-dean',
+        relation: '田村正和 ── ジェームズ・ディーンへの憧れ ── ジェームズ・ディーン',
+        leftStation: '田村正和',
+        rightStation: 'ジェームズ・ディーン',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#b8792c' },
+        body:
+          '<p><strong>田村正和は若いころ、米国の俳優ジェームズ・ディーンに憧れていたと、同期の俳優・岡崎二朗が語っている。</strong></p>' +
+          '<p>田村は1943年、京都市に生まれた。1960年に映画の撮影現場を訪れたことを機に俳優となり、テレビ時代劇やホームドラマで二枚目の像を築いていく。一方のディーンは1931年、米国インディアナ州マリオン生まれ。1950年代半ば、三本の映画で若者の揺らぎを演じた。</p>' +
+          '<p>二人が共演した記録や、田村が演技を直接受け継いだという資料は確認できない。確かめられるのは、遠く米国で映画に刻まれたディーンの姿が、田村の若い時期の憧れの対象だったという一点である。京都からハリウッドへ、スクリーンを介した憧れが海を渡っていた。</p>'
       }
     }
   ];
