@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/renzaburo-shibata--denzuin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/somerset-maugham--paul-gauguin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hoshi-shinichi--ray-bradbury/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-kafka--frank-zappa/</loc><lastmod>2027-01-02</lastmod></url>
@@ -357,7 +358,7 @@
   <url><loc>https://beautifulcontext.com/c/shimazu-nariakira--saigo-takamori/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/late-spring-1949--ozu-yasujiro/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/las-vegas--howard-hughes/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/masakazu-tamura--renzaburo-shibata/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/masakazu-tamura--renzaburo-shibata/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shinichi-chiba--keanu-reeves/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/danny-elfman--paul-thomas-anderson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yukio-mishima--shinichiro-nakamura/</loc><lastmod>2026-12-30</lastmod></url>
@@ -948,6 +949,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/renzaburo-shibata/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/denzuin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/somerset-maugham/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/paul-gauguin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hoshi-shinichi/</loc><lastmod>2027-01-02</lastmod></url>
@@ -1403,7 +1406,6 @@
   <url><loc>https://beautifulcontext.com/w/heian-jingu/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/shimazu-nariakira/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/las-vegas/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/renzaburo-shibata/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/danny-elfman/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/paul-thomas-anderson/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tomoyuki-tanaka/</loc><lastmod>2026-12-25</lastmod></url>

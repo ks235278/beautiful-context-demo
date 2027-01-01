@@ -5311,6 +5311,13 @@
       credit: 'ポール・ゴーギャンの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:PaulGauguinblackwhite.jpg',
       summary: 'フランスのポスト印象派の画家。タヒチなどで制作し、近代美術に影響を与えた。'
+    },
+    gDenzuin: {
+      title: '伝通院', type: '場所', year: '1415', creator: '了誉聖冏',
+      slug: 'denzuin', order: 769, image: 'img/works/denzuin.jpg',
+      credit: '作者 三人日／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Denduin20131123.jpg',
+      summary: '東京都文京区小石川にある浄土宗の寺院。徳川家康の生母・於大の方の菩提寺として知られ、境内には歴史上の人物や文化人の墓がある。'
     }
   };
 
@@ -31622,6 +31629,34 @@
           '<p><strong>モームはゴーギャンの生涯を下敷きに『月と六ペンス』を書き、実在の画家を小説の主人公チャールズ・ストリックランドへと作り替えた。</strong></p>' +
           '<p>モームの日本語版人物記事は、1916年に南太平洋を訪れた後、療養中に作品の構想を練り、1919年に刊行したと記す。出版社ペンギン・ランダムハウスも、この小説をゴーギャンの生涯に基づく作品と紹介している。</p>' +
           '<p>残ったのは、画家が既存の生活を離れて制作へ向かうという大きな輪郭である。小説は伝記そのものではなく、主人公の名もストリックランドとした。ゴーギャンの生を物語の骨格に借り、人物像と細部をフィクションへ移したところに、二人の接点がある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-renzaburo-shibata--denzuin',
+      createdAt: '2027-01-01T20:18:57.510Z',
+      updatedAt: '2027-01-01T20:18:57.510Z',
+      a: W.gRenzaburoShibata,
+      b: W.gDenzuin,
+      context: {
+        routeName: '小石川の墓所',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '伝通院の墓所',
+        score: [3, 4, 3, 4],
+        headline: '剣豪小説家の墓は、\n師と同じ寺にある。',
+        slug: 'renzaburo-shibata--denzuin',
+        relation: '柴田錬三郎 ── 伝通院の墓所 ── 伝通院',
+        leftStation: '柴田錬三郎',
+        rightStation: '伝通院',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>柴田錬三郎の墓所は、師の佐藤春夫と同じ文京区小石川の伝通院にある。寺の墓地をたどると、二人の師弟関係が場所の記録に重なって見えてくる。</strong></p>' +
+          '<p>伝通院は、徳川家康の生母・於大の方を葬ったことから寺名が広まった浄土宗の寺である。現在の文京区の案内では、小石川三丁目に所在し、将軍家ゆかりの墓が境内にあると紹介されている。</p>' +
+          '<p>寺の案内には柴田錬三郎と佐藤春夫の墓が並んで記される。柴田は佐藤に師事した作家で、作品の師弟関係を知ったあとに墓所を訪ねれば、伝通院は歴史上の人物だけでなく近代文学の縁も抱える場所だとわかる。</p>'
       }
     }
   ];

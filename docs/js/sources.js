@@ -22330,5 +22330,25 @@ window.BC_SOURCES = {
    "url": "https://www.guggenheim.org/artwork/artist/paul-gauguin",
    "primary": true
   }
+ ],
+ "renzaburo-shibata--denzuin": [
+  {
+   "title": "柴田錬三郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E9%8C%AC%E4%B8%89%E9%83%8E",
+   "primary": false
+  },
+  {
+   "title": "無量山 傳通院",
+   "site": "無量山 傳通院（指定石材店 株式会社 彩石）",
+   "url": "https://denzuin.jp/",
+   "primary": true
+  },
+  {
+   "title": "傳通院（でんづういん）",
+   "site": "文京区",
+   "url": "https://www.city.bunkyo.lg.jp/b014/p003801.html",
+   "primary": true
+  }
  ]
 };
