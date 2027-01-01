@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/nagaokakyo--heiankyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kitaoji-rosanjin--adachi-museum-of-art/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/magnificent-seven-1960--a-fistful-of-dollars-1964/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/togo-heihachiro--horatio-nelson/</loc><lastmod>2027-01-01</lastmod></url>
@@ -268,7 +269,7 @@
   <url><loc>https://beautifulcontext.com/c/james-bond--michael-caine/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kenzaburo-oe--edward-said/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/harry-s-truman--tsuneo-watanabe/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/sakanoue-tamuramaro--nagaokakyo/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/sakanoue-tamuramaro--nagaokakyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/zhou-enlai--dalai-lama-14th/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii--richard-iii-play/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/nikko-toshogu--tenkai/</loc><lastmod>2026-12-29</lastmod></url>
@@ -922,6 +923,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/nagaokakyo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/heiankyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kitaoji-rosanjin/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/adachi-museum-of-art/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/magnificent-seven-1960/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1289,7 +1292,6 @@
   <url><loc>https://beautifulcontext.com/w/kenzaburo-oe/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/edward-said/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/tsuneo-watanabe/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/nagaokakyo/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/dalai-lama-14th/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/richard-iii/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/nikko-toshogu/</loc><lastmod>2026-12-27</lastmod></url>

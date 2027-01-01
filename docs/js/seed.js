@@ -5164,6 +5164,13 @@
       credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Adachi_Museum_of_Art10st3200.jpg',
       summary: '島根県安来市にある美術館。足立全康が収集した美術品をもとに1970年に開館し、魯山人の陶芸を含む約2,000点を所蔵する。'
+    },
+    gHeiankyo: {
+      title: '平安京', type: '場所', year: '794', creator: '桓武天皇',
+      slug: 'heiankyo', order: 748, image: 'img/works/heiankyo.jpg',
+      credit: '作者 own work／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Heiankyouhukugenmokei.jpg',
+      summary: '桓武天皇の時代に造営された古代の都。現在の京都市街の基礎となる、条坊制の計画都市であった。'
     }
   };
 
@@ -30747,6 +30754,34 @@
           '<p><strong>1970年11月に開館した足立美術館は、北大路魯山人の陶芸を収蔵し、作品を展示している。</strong></p>' +
           '<p>島根県安来市にあるこの館は、実業家・足立全康が長年集めた美術品をもとに生まれた。公式サイトによれば、所蔵品は約2,000点にのぼり、近代日本画を核としながら魯山人の陶芸や平櫛田中の木彫なども含む。</p>' +
           '<p>魯山人の作品は、器だけでなく書、篆刻、絵画、漆芸にも及ぶ。2025年の開館55周年記念展では約500点のコレクションから約150点を魯山人館などで展示し、複数の表現を一つの館で見渡せる機会を設けた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-nagaokakyo--heiankyo',
+      createdAt: '2027-01-01T07:41:02.167Z',
+      updatedAt: '2027-01-01T07:41:02.167Z',
+      a: W.gNagaokakyo,
+      b: W.gHeiankyo,
+      context: {
+        routeName: '都の引き継ぎ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '794年の遷都',
+        score: [3, 4, 4, 5],
+        headline: '十年の都から、\n千年の都へ。',
+        slug: 'nagaokakyo--heiankyo',
+        relation: '長岡京 ── 794年の遷都 ── 平安京',
+        leftStation: '長岡京',
+        rightStation: '平安京',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>784年に始まった長岡京は、わずか十年後の794年、平安京へ都の座を譲った。</strong></p>' +
+          '<p>長岡京市の説明によれば、長岡京は碁盤の目のような道路をもち、東西4.3キロ、南北5.3キロに広がる都だった。政治の宮、市、港が分かれて置かれ、川と陸路をつなぐ都市の骨格が整えられていた。</p>' +
+          '<p>次の都、平安京もまた、朱雀大路を中心軸に据えた左右対称の計画都市として造営された。京都市の資料は、794年に長岡京から遷都し、その造営が遷都前年から805年まで続いたと記す。十年で都は移ったが、長岡京で進められた都づくりは、次の都の基礎になったと長岡京市は位置づけている。</p>'
       }
     }
   ];

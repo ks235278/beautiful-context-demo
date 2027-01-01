@@ -21750,5 +21750,25 @@ window.BC_SOURCES = {
    "url": "https://www.adachi-museum.or.jp/archives/exhibition/rosanjin2025",
    "primary": true
   }
+ ],
+ "nagaokakyo--heiankyo": [
+  {
+   "title": "「長岡京」とは",
+   "site": "長岡京市公式ホームページ",
+   "url": "https://www.city.nagaokakyo.lg.jp/0000000674.html",
+   "primary": true
+  },
+  {
+   "title": "京都　都市のかたちの変遷",
+   "site": "京都市",
+   "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/toshi_hensen.html",
+   "primary": true
+  },
+  {
+   "title": "平安京",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E4%BA%AC",
+   "primary": false
+  }
  ]
 };
