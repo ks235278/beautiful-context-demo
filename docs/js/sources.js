@@ -21664,5 +21664,25 @@ window.BC_SOURCES = {
    "url": "https://www.bunpaku.or.jp/exhi_special_post/yomigaerujoukyuunoran/",
    "primary": true
   }
+ ],
+ "hirotsu-kazuo--uno-chiyo": [
+  {
+   "title": "宇野千代年譜",
+   "site": "NPO宇野千代生家",
+   "url": "https://unochiyoseika.jp/content/unochiyo_b.html",
+   "primary": true
+  },
+  {
+   "title": "自宅に投石、「もう命が持たない」…宇野千代の麻雀の師・広津和郎は泥沼の男女関係をどう終わらせたのか",
+   "site": "JBpress",
+   "url": "https://jbpress.ismedia.jp/articles/-/98799?page=1",
+   "primary": false
+  },
+  {
+   "title": "広津 和郎（ひろつ かずお）",
+   "site": "新宿区ゆかりの人物データベース",
+   "url": "https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/060/post48.html",
+   "primary": true
+  }
  ]
 };
