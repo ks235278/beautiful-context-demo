@@ -21942,5 +21942,31 @@ window.BC_SOURCES = {
    "url": "https://smart-flash.jp/entertainment/entertainment-news/253425/image/1/",
    "primary": false
   }
+ ],
+ "sushun-tenno--soga-no-umako": [
+  {
+   "title": "蘇我馬子",
+   "site": "コトバンク（日本大百科全書）",
+   "url": "https://kotobank.jp/word/%E8%98%87%E6%88%91%E9%A6%AC%E5%AD%90-89813",
+   "primary": false
+  },
+  {
+   "title": "ぶらり日本書紀",
+   "site": "奈良県",
+   "url": "https://www.pref.nara.lg.jp/n002/55928.html",
+   "primary": true
+  },
+  {
+   "title": "第3面・4面 | デジタルアートビューア 国宝 聖徳太子絵伝",
+   "site": "国立文化財機構",
+   "url": "https://edu-cpcp.nich.go.jp/eden/ja/panel-3-4.html",
+   "primary": true
+  },
+  {
+   "title": "File:Soga no Umako.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Soga_no_Umako.jpg",
+   "primary": false
+  }
  ]
 };

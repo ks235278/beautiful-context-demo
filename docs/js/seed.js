@@ -5213,6 +5213,13 @@
       credit: '作者 TBS／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:VIVANT_TBS_2023.png',
       summary: '2023年にTBS系「日曜劇場」枠で放送されたオリジナルドラマ。堺雅人演じる商社マン・乃木憂助が、海外で大きな事件に巻き込まれていく。'
+    },
+    gSogaNoUmako: {
+      title: '蘇我馬子', type: '人物', year: '0551', creator: '豪族（551–626）',
+      slug: 'soga-no-umako', order: 755, image: 'img/works/soga-no-umako.jpg',
+      credit: '蘇我馬子の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Soga_no_Umako.jpg',
+      summary: '飛鳥時代の大臣。敏達・用明・崇峻・推古の四朝に仕え、朝廷の政治を担った。'
     }
   };
 
@@ -31048,6 +31055,34 @@
           '<p><strong>堺雅人の個人事務所も、『VIVANT』に登場する国際テロ組織も、名前は「テント」だ。</strong></p>' +
           '<p>堺が演じる乃木憂助は、物語の中で「テント」と呼ばれる組織に向き合う。一方、堺は2023年1月に個人事務所「株式会社テント」を設立していた。名前が重なったことで、放送時に話題になったと報じられている。</p>' +
           '<p>ドラマの放送は2023年7月から9月まで。事務所の設立が先だったという時系列も、この一致を少し面白くする。画面の中では謎を呼ぶ組織名が、画面の外では俳優の仕事の拠点を指す。同じ四文字が、まったく違う場所に立っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-sushun-tenno--soga-no-umako',
+      createdAt: '2027-01-01T11:54:23.608Z',
+      updatedAt: '2027-01-01T11:54:23.608Z',
+      a: W.gSushunTenno,
+      b: W.gSogaNoUmako,
+      context: {
+        routeName: '擁立と対立',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '崇峻天皇の擁立と暗殺',
+        score: [4, 3, 4, 4],
+        headline: '即位を支えた大臣が\n天皇を暗殺させた',
+        slug: 'sushun-tenno--soga-no-umako',
+        relation: '崇峻天皇 ── 擁立と暗殺 ── 蘇我馬子',
+        leftStation: '崇峻天皇',
+        rightStation: '蘇我馬子',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>蘇我馬子は崇峻天皇を擁立し、即位から五年後には部下に暗殺させたと伝わる。</strong></p>' +
+          '<p>崇峻天皇は用明天皇の死後、物部守屋との争いに勝った馬子に推されて即位した。馬子は敏達・用明・崇峻・推古の四朝で大臣を務めた有力者であり、二人の関係は、即位を支える政治的な後ろ盾から緊張をはらむものへと変わった。</p>' +
+          '<p>『日本書紀』に基づく説明では、天皇が猪を見て、嫌いな者の首を切りたいと語ったことを馬子が聞き、東漢直駒に暗殺を命じたという。奈良県も崇峻天皇が馬子に暗殺された後、推古天皇が即位したと紹介する。天皇を立てた大臣がその命を奪わせたという関係が、この二人を結ぶ確かな一本である。</p>'
       }
     }
   ];
