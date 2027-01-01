@@ -22500,5 +22500,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%87%E3%83%83%E3%83%97",
    "primary": false
   }
+ ],
+ "james-i-of-england--william-adams": [
+  {
+   "title": "ウィリアム・アダムス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%83%80%E3%83%A0%E3%82%B9",
+   "primary": false
+  },
+  {
+   "title": "William Adams – from Gillingham to Japan",
+   "site": "大英図書館",
+   "url": "https://www.bl.uk/stories/blogs/posts/william-adams-from-gillingham-to-japan",
+   "primary": true
+  },
+  {
+   "title": "Discovery of Historical Documents Related to William Adams",
+   "site": "国際日本文化研究センター",
+   "url": "https://www.nichibun.ac.jp/en/uploads/pdf/press_20210215_01.pdf",
+   "primary": true
+  }
  ]
 };

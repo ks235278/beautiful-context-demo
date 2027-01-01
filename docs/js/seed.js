@@ -5360,6 +5360,13 @@
       credit: '作者 Mandy Hall／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Jeff_Beck_EnmoreTheatre.jpg',
       summary: 'イングランド出身のギタリスト。ヤードバーズやソロ活動を経て、幅広い音楽家と共演した。'
+    },
+    gWilliamAdams: {
+      title: 'ウィリアム・アダムス', type: '人物', year: '1564', creator: '航海士・貿易家（1564–1620）',
+      slug: 'william-adams', order: 776, image: 'img/works/william-adams.jpg',
+      credit: '作者 Editor = Dalton, W. / (Dalton, William).／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:William-Adams-before-Shogun-Tokugawa-Ieyasu.png',
+      summary: '三浦按針の名でも知られるイングランド人航海士。江戸初期に徳川家康の外交顧問・通訳を務めた。'
     }
   };
 
@@ -31867,6 +31874,34 @@
           '<p><strong>俳優ジョニー・デップとギタリストのジェフ・ベックは、ジョン・レノンの「孤独」を二人の初シングルとして2020年4月に発表した。</strong></p>' +
           '<p>録音は前年、スタジオで行われていた。ベックのギターにデップの歌声が重なり、ドラムにヴィニー・カリウタ、ベースにロンダ・スミスが加わる。二人はこの曲を、孤立や不安が広がる時期に届ける意味を語っている。</p>' +
           '<p>出会いは2016年。音楽を一緒に作りはじめた二人は、2022年にアルバム『18』を発表した。レノンの曲で始まった共同作業は、モータウンやヴェルヴェット・アンダーグラウンドなど幅のあるカバーと、デップの自作曲を並べた一枚へ広がった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-i-of-england--william-adams',
+      createdAt: '2027-01-01T23:39:47.362Z',
+      updatedAt: '2027-01-01T23:39:47.362Z',
+      a: W.gJamesIOfEngland,
+      b: W.gWilliamAdams,
+      context: {
+        routeName: '海を越えた許可',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1613年、平戸での通商交渉',
+        score: [4, 3, 4, 4],
+        headline: '王の書簡が海を越え、\n按針が交渉をつないだ。',
+        slug: 'james-i-of-england--william-adams',
+        relation: 'ジェームズ1世 ── 1613年、平戸での通商交渉 ── ウィリアム・アダムス',
+        leftStation: 'ジェームズ1世',
+        rightStation: 'ウィリアム・アダムス',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>1613年、ジェームズ1世の書簡を携えたイギリス使節は、平戸でアダムスの助力を得て家康から通商許可を取りつけた。</strong></p>' +
+          '<p>1611年、アダムスが日本から送った書簡で得た情報をもとに、イギリス東インド会社は日本との通商を計画した。ジェームズ1世の許可を得て派遣されたジョン・セーリスは、国王の書簡を携え、1613年6月に平戸へ到着した。</p>' +
+          '<p>アダムスはセーリス一行に付き添い、駿府で家康らとの謁見を実現させた。交渉の結果、家康の朱印状を得て平戸にイギリス商館が置かれる。遠く離れた王の外交文書は、来日後に家康の顧問となった航海士を介して、交易の拠点へ結びついた。</p>'
       }
     }
   ];
