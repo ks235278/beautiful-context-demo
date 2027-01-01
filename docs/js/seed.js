@@ -5227,6 +5227,13 @@
       credit: '作者 Herbert Rose Barraud／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg',
       summary: '『ピーター・パン』で知られるイギリスの劇作家、童話作家。戯曲『メアリー・ローズ』も執筆した。'
+    },
+    gWhiteHouse: {
+      title: 'ホワイトハウス', type: '場所', year: '1792', creator: 'ジェームズ・ホーバン（建築家）',
+      slug: 'white-house', order: 757, image: 'img/works/white-house.jpg',
+      credit: 'ホワイトハウスの画像／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Whitehousetour_cropped.jpg',
+      summary: 'アメリカ合衆国大統領の公邸兼官邸。1792年に着工し、現在も大統領府として使われている。'
     }
   };
 
@@ -31118,6 +31125,34 @@
           '<p><strong>1920年、ロンドンでバリーの戯曲『メアリー・ローズ』を観たヒッチコックは、これを映画化したいと考えた。</strong></p>' +
           '<p>ヒッチコックとバリーが会った記録はない。二人を結んだのは、バリーが書いたこの舞台劇である。ヒッチコックはロンドンでの観劇に強く心を動かされ、映画化を望んだと、カンザス大学の映画研究者ジョン・ティベッツは紹介している。</p>' +
           '<p>企画は長く実現しなかったが、1964年には脚本家ジェイ・プレッソン・アレンに脚本化を依頼した。ユニバーサルの反対もあり、映画は作られなかった。バリーの戯曲は、観客に届く舞台として生まれながら、ヒッチコックの映画になりかけた作品でもある。</p>'
+      }
+    },
+
+    {
+      id: 'seed-john-adams--white-house',
+      createdAt: '2027-01-01T12:43:04.640Z',
+      updatedAt: '2027-01-01T12:43:04.640Z',
+      a: W.gJohnAdams,
+      b: W.gWhiteHouse,
+      context: {
+        routeName: '未完成の官邸',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1800年11月1日の入居',
+        score: [3, 4, 4, 5],
+        headline: 'まだ工事の途中で、\n初代の住人となった。',
+        slug: 'john-adams--white-house',
+        relation: 'ジョン・アダムズ ── 1800年11月1日の入居 ── ホワイトハウス',
+        leftStation: 'ジョン・アダムズ',
+        rightStation: 'ホワイトハウス',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>1800年11月1日、ジョン・アダムズは完成途上のホワイトハウスに移り住み、その最初の住人となった。</strong></p>' +
+          '<p>ワシントンD.C.に建てられた大統領官邸は、初代大統領ジョージ・ワシントンの時代に着工した。設計案を選ばれたのはアイルランド出身の建築家ジェームズ・ホーバンである。</p>' +
+          '<p>国立公園局の案内によれば、アダムズが入居した時点で建物の内装はまだ完成していなかった。大統領として政務を行う場所が新首都へ移る、その始まりを、未完成の部屋が迎えたのである。</p>'
       }
     }
   ];

@@ -22000,5 +22000,31 @@ window.BC_SOURCES = {
    "url": "https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg",
    "primary": false
   }
+ ],
+ "john-adams--white-house": [
+  {
+   "title": "Park Brochure - The White House and President’s Park",
+   "site": "National Park Service",
+   "url": "https://home.nps.gov/whho/planyourvisit/park-brochure.htm",
+   "primary": true
+  },
+  {
+   "title": "White House (U.S. National Park Service)",
+   "site": "National Park Service",
+   "url": "https://www.nps.gov/places/white-house.htm",
+   "primary": true
+  },
+  {
+   "title": "ジョン・アダムズ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%80%E3%83%A0%E3%82%BA",
+   "primary": false
+  },
+  {
+   "title": "ホワイトハウス",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9",
+   "primary": false
+  }
  ]
 };
