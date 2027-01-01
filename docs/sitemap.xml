@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/somerset-maugham--paul-gauguin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hoshi-shinichi--ray-bradbury/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-kafka--frank-zappa/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yosif-stalin--stalinist-architecture/</loc><lastmod>2027-01-02</lastmod></url>
@@ -125,7 +126,7 @@
   <url><loc>https://beautifulcontext.com/c/jimmy-carter--hiroshima-peace-memorial-museum/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kudo-kankuro--ikematsu-sosuke/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/lin-manuel-miranda--university-of-pennsylvania/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/honore-de-balzac--somerset-maugham/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/honore-de-balzac--somerset-maugham/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/did-someone-happen-to-mention-me--romeo-and-juliet/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romeo-and-juliet--king-lear/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/romeo-and-juliet--peter-brook/</loc><lastmod>2026-12-31</lastmod></url>
@@ -947,6 +948,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/somerset-maugham/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/paul-gauguin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/hoshi-shinichi/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ray-bradbury/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/franz-kafka/</loc><lastmod>2027-01-02</lastmod></url>
@@ -1153,7 +1156,6 @@
   <url><loc>https://beautifulcontext.com/w/lin-manuel-miranda/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/university-of-pennsylvania/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/honore-de-balzac/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/somerset-maugham/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/did-someone-happen-to-mention-me/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/king-lear/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/peter-brook/</loc><lastmod>2026-12-30</lastmod></url>
@@ -1724,7 +1726,7 @@
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-hibiki/</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-tsumugi/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-riku/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sumi/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/chief/</loc><lastmod>2026-11-04</lastmod></url>

@@ -5304,6 +5304,13 @@
       credit: '作者 Alan Light／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg',
       summary: 'アメリカの作家。『火星年代記』や『華氏451度』で知られる。'
+    },
+    gPaulGauguin: {
+      title: 'ポール・ゴーギャン', type: '人物', year: '1848', creator: '画家（1848–1903）',
+      slug: 'paul-gauguin', order: 768, image: 'img/works/paul-gauguin.jpg',
+      credit: 'ポール・ゴーギャンの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:PaulGauguinblackwhite.jpg',
+      summary: 'フランスのポスト印象派の画家。タヒチなどで制作し、近代美術に影響を与えた。'
     }
   };
 
@@ -31587,6 +31594,34 @@
           '<p><strong>会社を手放した直後の星新一は、病床でレイ・ブラッドベリの『火星年代記』を読み、SF作家への道を考えるほどの感銘を受けた。</strong></p>' +
           '<p>星製薬の経営を引き継いだ星は、会社を譲るまでの処理に追われた。その直後に読んだ一冊との出会いを、星は「この出会いがなければSFの道には進まなかっただろう」と振り返っている。</p>' +
           '<p>ブラッドベリは1920年、米国イリノイ州ウォキーガン生まれ。『火星年代記』は1950年に刊行され、彼のSF作家としての地位を築いた作品である。日本では1956年に『火星人記録』の題で刊行され、翌1957年1月、星は日記に「コンナ面白いのはめつたにない」と記した。海の向こうで生まれた火星の物語は、日本の作家が進路を選ぶ節目に届いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-somerset-maugham--paul-gauguin',
+      createdAt: '2027-01-01T19:02:25.234Z',
+      updatedAt: '2027-01-01T19:02:25.234Z',
+      a: W.gSomersetMaugham,
+      b: W.gPaulGauguin,
+      context: {
+        routeName: '小説の下敷き',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『月と六ペンス』',
+        score: [3, 3, 4, 3],
+        headline: '画家の生涯が、\n小説の下敷きに。',
+        slug: 'somerset-maugham--paul-gauguin',
+        relation: 'サマセット・モーム ── 『月と六ペンス』 ── ポール・ゴーギャン',
+        leftStation: 'サマセット・モーム',
+        rightStation: 'ポール・ゴーギャン',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d42b2b' },
+        body:
+          '<p><strong>モームはゴーギャンの生涯を下敷きに『月と六ペンス』を書き、実在の画家を小説の主人公チャールズ・ストリックランドへと作り替えた。</strong></p>' +
+          '<p>モームの日本語版人物記事は、1916年に南太平洋を訪れた後、療養中に作品の構想を練り、1919年に刊行したと記す。出版社ペンギン・ランダムハウスも、この小説をゴーギャンの生涯に基づく作品と紹介している。</p>' +
+          '<p>残ったのは、画家が既存の生活を離れて制作へ向かうという大きな輪郭である。小説は伝記そのものではなく、主人公の名もストリックランドとした。ゴーギャンの生を物語の骨格に借り、人物像と細部をフィクションへ移したところに、二人の接点がある。</p>'
       }
     }
   ];

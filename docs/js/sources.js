@@ -22310,5 +22310,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%83%99%E3%83%AA",
    "primary": false
   }
+ ],
+ "somerset-maugham--paul-gauguin": [
+  {
+   "title": "サマセット・モーム",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9E%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%A0",
+   "primary": false
+  },
+  {
+   "title": "The Moon and Sixpence by W. Somerset Maugham",
+   "site": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/109391/the-moon-and-sixpence-by-w-somerset-maugham/",
+   "primary": true
+  },
+  {
+   "title": "Paul Gauguin",
+   "site": "The Guggenheim Museums and Foundation",
+   "url": "https://www.guggenheim.org/artwork/artist/paul-gauguin",
+   "primary": true
+  }
  ]
 };
