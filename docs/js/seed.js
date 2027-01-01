@@ -5290,6 +5290,13 @@
       credit: '作者 I.s.kopytov／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9C%D0%93%D0%A3,_%D0%B2%D0%B8%D0%B4_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg',
       summary: 'スターリン政権期のソビエト連邦で広まった建築様式。古典主義的な装飾や上へ伸びる塔を特徴とし、モスクワ大学本館などに見られる。'
+    },
+    gFrankZappa: {
+      title: 'フランク・ザッパ', type: '人物', year: '1940', creator: 'シンガーソングライター（1940–1993）',
+      slug: 'frank-zappa', order: 766, image: 'img/works/frank-zappa.jpg',
+      credit: '作者 Helge Øverås／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Zappa_16011977_01_300.jpg',
+      summary: 'アメリカのシンガーソングライター、作曲家、ギタリスト。ザ・マザーズ・オブ・インヴェンションを率い、多彩な音楽を発表した。'
     }
   };
 
@@ -31517,6 +31524,34 @@
           '<p><strong>スターリンが署名した1948年の閣議決定で、モスクワ大学の新本館はレーニン丘陵に建てると定められた。完成した本館は、スターリン様式を代表する建物となる。</strong></p>' +
           '<p>大学の年代記に残る決定文書には、スターリンの肩書と署名がある。新本館の設計をレフ・ルドネフらに委ね、場所をモスクワ川の湾曲部に定めた記録だ。建設は1949年に始まり、1953年に本館が完成した。</p>' +
           '<p>丘の上の建物は中央塔を高く掲げ、左右へ段状に広がる。スターリン様式は政権期のソ連で広まった建築の呼び名であり、モスクワ大学本館はその代表例に数えられる。個人の名を冠した様式が、国家の決定文書と大学の建築に接している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-franz-kafka--frank-zappa',
+      createdAt: '2027-01-01T18:12:31.639Z',
+      updatedAt: '2027-01-01T18:12:31.639Z',
+      a: W.gFranzKafka,
+      b: W.gFrankZappa,
+      context: {
+        routeName: '流刑地の音像',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '「流刑地にて」',
+        score: [4, 3, 4, 5],
+        headline: '処刑機械の物語が\n歪んだ音に変わる',
+        slug: 'franz-kafka--frank-zappa',
+        relation: 'フランツ・カフカ ──「流刑地にて」── フランク・ザッパ',
+        leftStation: 'カフカ',
+        rightStation: 'ザッパ',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>カフカの短編「流刑地にて」は、フランク・ザッパのアルバムを閉じる不穏な音の設計図になった。</strong></p>' +
+          '<p>1968年発表の『We\'re Only in It for the Money』の最後には、電子音の軋みやざらつきが立ち上がるインストゥルメンタル「The Chrome Plated Megaphone of Destiny」が置かれている。ザッパはアルバム内の解説で、この曲をカフカの短編を音楽で表したものだと説明した。</p>' +
+          '<p>短編では、処刑の装置が人の身体に判決を刻む。ザッパは物語を旋律でなぞる代わりに、耳を刺す響きと途切れそうな音の連なりへ移した。文学の冷たい機械が、レコードの溝の中で鳴り続ける。</p>'
       }
     }
   ];

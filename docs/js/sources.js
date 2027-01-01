@@ -22258,5 +22258,31 @@ window.BC_SOURCES = {
    "url": "https://www.mos.ru/upload/documents/files/8317/AktGIKE_MGY_EO%281%29.pdf#page=15",
    "primary": true
   }
+ ],
+ "franz-kafka--frank-zappa": [
+  {
+   "title": "We’re Only in It for the Money",
+   "site": "Library of Congress / National Recording Preservation Board",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/WereOnlyInItForTheMoney.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "We’re Only In It For The Money",
+   "site": "Frank Zappa公式サイト",
+   "url": "https://www.zappa.com/releases-archive/were-only-it-money/",
+   "primary": true
+  },
+  {
+   "title": "フランツ・カフカ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%82%AB%E3%83%95%E3%82%AB",
+   "primary": false
+  },
+  {
+   "title": "フランク・ザッパ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%BB%E3%82%B6%E3%83%83%E3%83%91",
+   "primary": false
+  }
  ]
 };
