@@ -5143,6 +5143,13 @@
       credit: '昭憲皇太后の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Shoken2.jpg',
       summary: '明治天皇の皇后。女子教育や慈善事業を支え、和歌も多く詠んだ。'
+    },
+    gHoratioNelson: {
+      title: 'ホレーショ・ネルソン', type: '人物', year: '1758', creator: 'イギリス海軍提督（1758–1805）',
+      slug: 'horatio-nelson', order: 745, image: 'img/works/horatio-nelson.jpg',
+      credit: '作者 Lemuel Francis Abbott／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:HoratioNelson1.jpg',
+      summary: 'イギリス海軍の提督。トラファルガー海戦などで知られる。'
     }
   };
 
@@ -30642,6 +30649,34 @@
           '<p><strong>1926年、東京・馬込で、宇野千代は広津和郎に麻雀を教わった。二人を結んだのは、近所の家に集う文士たちの遊びだった。</strong></p>' +
           '<p>宇野千代の年譜を掲げるNPO宇野千代生家によれば、この年、千代は馬込で広津から麻雀を習った。後年の回想にも広津宅へ通った記録があり、初歩から教わったと紹介されている。</p>' +
           '<p>馬込での交流は、作品や文壇の評価とは別の、家を訪ねて卓を囲む日常から見えてくる。広津の名は千代の恋愛をめぐる回想にも現れるが、まず確かめられる接点は、1926年の麻雀の師弟関係である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-togo-heihachiro--horatio-nelson',
+      createdAt: '2027-01-01T06:25:23.787Z',
+      updatedAt: '2027-01-01T06:25:23.787Z',
+      a: W.gTogoHeihachiro,
+      b: W.gHoratioNelson,
+      context: {
+        routeName: '遺髪の並び',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '江田島の教育参考館',
+        score: [4, 3, 3, 4],
+        headline: '海を越えた提督が、\n江田島で並んだ。',
+        slug: 'togo-heihachiro--horatio-nelson',
+        relation: '東郷平八郎 ── 江田島の教育参考館 ── ホレーショ・ネルソン',
+        leftStation: '東郷平八郎',
+        rightStation: 'ホレーショ・ネルソン',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d42b2b' },
+        body:
+          '<p><strong>東郷平八郎とホレーショ・ネルソンの遺髪は、江田島の教育参考館に並んで納められている。二人の提督を結ぶのは、海戦の記憶を伝える場所だ。</strong></p>' +
+          '<p>東郷は日本海海戦を率いた後、イギリスで「東洋のネルソン」と呼ばれた。米海軍大学校博物館の展覧会図録は、東郷が1873年に英国でトラファルガー海戦の記念式典を見たことが、ネルソンを手本にしたとされる経緯につながる、と紹介している。</p>' +
+          '<p>二人は同じ時代を生きたわけではない。ネルソンは1758年生まれ、東郷は1848年生まれだ。江田島では遺髪が同じ場所に保管され、その関係を形にしている。昭和館デジタルアーカイブが所蔵書の目次に記録するのも、教育参考館の展示に並ぶ二人の遺髪である。</p>'
       }
     }
   ];

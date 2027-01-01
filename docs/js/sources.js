@@ -21684,5 +21684,31 @@ window.BC_SOURCES = {
    "url": "https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/060/post48.html",
    "primary": true
   }
+ ],
+ "togo-heihachiro--horatio-nelson": [
+  {
+   "title": "Catalogue of an Exhibition of the Naval War College Museum",
+   "site": "米海軍大学校博物館",
+   "url": "https://usnwc.edu/nwc-museum",
+   "primary": true
+  },
+  {
+   "title": "日本を愛した勇士たち",
+   "site": "昭和館デジタルアーカイブ",
+   "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000061532",
+   "primary": true
+  },
+  {
+   "title": "東郷平八郎のそれから",
+   "site": "WEB歴史街道（PHP研究所）",
+   "url": "https://rekishikaido.php.co.jp/detail/2338",
+   "primary": false
+  },
+  {
+   "title": "Trafalgar Day: Vice-Admiral Lord Horatio Nelson",
+   "site": "National Museum of the Royal Navy",
+   "url": "https://www.royalnavymuseums.org.uk/news/trafalgar-day-vice-admiral-lord-horatio-nelson",
+   "primary": true
+  }
  ]
 };
