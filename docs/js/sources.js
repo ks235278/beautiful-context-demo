@@ -21816,5 +21816,31 @@ window.BC_SOURCES = {
    "url": "https://press.moviewalker.jp/news/article/1018766/",
    "primary": false
   }
+ ],
+ "fujita-tsuguharu--fukuoka-art-museum": [
+  {
+   "title": "仰臥裸婦",
+   "site": "福岡市美術館",
+   "url": "https://www.fukuoka-art-museum.jp/collection_highlight/2655/",
+   "primary": true
+  },
+  {
+   "title": "藤田嗣治をめぐる追憶と哀悼の画譜－レオナール・フジタ研究・抄録－",
+   "site": "崇城大学芸術学部研究紀要",
+   "url": "https://sojo-u.repo.nii.ac.jp/record/1549/files/04%20sojogeikiyo_15_Satoshi%20MURAKAMI.pdf#page=17",
+   "primary": false
+  },
+  {
+   "title": "対象者を軸にたどる福岡市美術館の「教育普及活動」の変遷：①1979-1994",
+   "site": "福岡市美術館研究紀要",
+   "url": "https://www.fukuoka-art-museum.jp/uploads/%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114%E5%8F%B7.pdf#page=28",
+   "primary": true
+  },
+  {
+   "title": "藤田嗣治",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E7%94%B0%E5%97%A3%E6%B2%BB",
+   "primary": false
+  }
  ]
 };

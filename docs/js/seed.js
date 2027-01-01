@@ -5185,6 +5185,13 @@
       credit: '作者 movie studio／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:James_Dean_-_publicity_-_early.JPG',
       summary: 'アメリカの俳優。『エデンの東』『理由なき反抗』など三本の映画で知られる。'
+    },
+    gFukuokaArtMuseum: {
+      title: '福岡市美術館', type: '場所', year: '1979', creator: '福岡市',
+      slug: 'fukuoka-art-museum', order: 751, image: 'img/works/fukuoka-art-museum.jpg',
+      credit: '作者 MK Products／CC BY-SA 3.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Fukuoka_Art_Museum_1.jpg',
+      summary: '大濠公園内にある福岡市立の美術館。1979年に開館し、幅広い分野の美術作品を収集・展示する。'
     }
   };
 
@@ -30852,6 +30859,34 @@
           '<p><strong>田村正和は若いころ、米国の俳優ジェームズ・ディーンに憧れていたと、同期の俳優・岡崎二朗が語っている。</strong></p>' +
           '<p>田村は1943年、京都市に生まれた。1960年に映画の撮影現場を訪れたことを機に俳優となり、テレビ時代劇やホームドラマで二枚目の像を築いていく。一方のディーンは1931年、米国インディアナ州マリオン生まれ。1950年代半ば、三本の映画で若者の揺らぎを演じた。</p>' +
           '<p>二人が共演した記録や、田村が演技を直接受け継いだという資料は確認できない。確かめられるのは、遠く米国で映画に刻まれたディーンの姿が、田村の若い時期の憧れの対象だったという一点である。京都からハリウッドへ、スクリーンを介した憧れが海を渡っていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-fujita-tsuguharu--fukuoka-art-museum',
+      createdAt: '2027-01-01T08:56:15.414Z',
+      updatedAt: '2027-01-01T08:56:15.414Z',
+      a: W.gFujitaTsuguharu,
+      b: W.gFukuokaArtMuseum,
+      context: {
+        routeName: '夢の描き継ぎ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '《仰臥裸婦》',
+        score: [4, 3, 4, 4],
+        headline: '夢魔のポーズを、\n乳白色の裸婦へ。',
+        slug: 'fujita-tsuguharu--fukuoka-art-museum',
+        relation: '藤田嗣治 ── 《仰臥裸婦》 ── 福岡市美術館',
+        leftStation: '藤田嗣治',
+        rightStation: '福岡市美術館',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#b8792c' },
+        body:
+          '<p><strong>藤田嗣治は、フューズリの《夢魔》に由来するポーズを、福岡市美術館所蔵の《仰臥裸婦》で乳白色の静かな裸婦像へと描き換えた。</strong></p>' +
+          '<p>1931年作の《仰臥裸婦》は、足を交差させ、髪を垂らして横たわる女性を描いた油彩である。美術館の解説は、そのポーズがスイスの画家ヘンリ・フューズリによる1781年の《夢魔》から引用されたと説明する。悪夢の気配を帯びた元の図像に対し、藤田はなめらかな乳白色の肌と安らかな表情を与え、足元には猫を置いた。</p>' +
+          '<p>作品研究によれば、藤田は1930年の鉛筆デッサンをもとに、このポーズの別のヴァリエーションとして翌年に《仰臥裸婦》を制作した。福岡市美術館は作品を所蔵し、1931年作、油彩・画布、96.9×162.2センチと記録している。公園の中に1979年開館した美術館に、古い西洋絵画の姿勢を藤田が変奏した一枚が収蔵されている。</p>'
       }
     }
   ];
