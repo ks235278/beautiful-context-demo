@@ -21870,5 +21870,31 @@ window.BC_SOURCES = {
    "url": "https://wordsworth-editions.com/dostoevskys-the-idiot/",
    "primary": true
   }
+ ],
+ "shibuya-scramble-crossing--sofia-coppola": [
+  {
+   "title": "Finding Japan In Lost In Translation",
+   "site": "Focus Features",
+   "url": "https://www.focusfeatures.com/article/film-locations_japan_lost-in-translation",
+   "primary": true
+  },
+  {
+   "title": "Sofia Coppola: ‘I’m glad we weren’t kicked out of Tokyo making Lost in Translation’",
+   "site": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/oct/08/sofia-coppola-director-lost-in-translation-interview",
+   "primary": false
+  },
+  {
+   "title": "ソフィア・コッポラ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%82%A3%E3%82%A2%E3%83%BB%E3%82%B3%E3%83%83%E3%83%9D%E3%83%A9",
+   "primary": false
+  },
+  {
+   "title": "File:Sofia Coppola at 82nd Venice International Film Festival-8 (cropped).jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Sofia_Coppola_at_82nd_Venice_International_Film_Festival-8_(cropped).jpg",
+   "primary": false
+  }
  ]
 };

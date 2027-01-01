@@ -5199,6 +5199,13 @@
       credit: 'ベルンハルト・リーマンの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg',
       summary: '19世紀ドイツの数学者。複素解析や幾何学に大きな業績を残した。'
+    },
+    gSofiaCoppola: {
+      title: 'ソフィア・コッポラ', type: '人物', year: '1971', creator: '映画監督（1971–）',
+      slug: 'sofia-coppola', order: 753, image: 'img/works/sofia-coppola.jpg',
+      credit: '作者 LucaFazPhoto／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Sofia_Coppola_at_82nd_Venice_International_Film_Festival-8_(cropped).jpg',
+      summary: 'アメリカの映画製作者。監督作に『ロスト・イン・トランスレーション』などがある。'
     }
   };
 
@@ -30950,6 +30957,34 @@
           '<p><strong>ドストエフスキーは『白痴』で、善を体現する主人公を描くという難題に挑んだ。</strong></p>' +
           '<p>新潮社の書誌は『白痴』をドストエフスキー著と記し、作者紹介でも同作を代表作の一つに挙げる。人物と小説の関係は、題名だけでなく書誌にも明記されている。</p>' +
           '<p>英語版を刊行するWordsworth Editionsの解説は、この小説の中心に善を体現する人物を置こうとした試みを読む。新潮社が紹介するムイシュキン公爵の純真さと、周囲の人々が巻き起こす騒動。その対照に、作者が掲げた難題が物語の形を取っている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-shibuya-scramble-crossing--sofia-coppola',
+      createdAt: '2027-01-01T10:11:20.050Z',
+      updatedAt: '2027-01-01T10:11:20.050Z',
+      a: W.gShibuyaScrambleCrossing,
+      b: W.gSofiaCoppola,
+      context: {
+        routeName: '交差点の俯瞰',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ロスト・イン・トランスレーション』の俯瞰撮影',
+        score: [3, 4, 4, 4],
+        headline: '交差点を見下ろす\n映画の一瞬を盗む',
+        slug: 'shibuya-scramble-crossing--sofia-coppola',
+        relation: '渋谷スクランブル交差点 ── 『ロスト・イン・トランスレーション』の俯瞰撮影 ── ソフィア・コッポラ',
+        leftStation: '渋谷交差点',
+        rightStation: 'コッポラ',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>渋谷スクランブル交差点とソフィア・コッポラを結ぶのは、映画『ロスト・イン・トランスレーション』の俯瞰ショットである。</strong></p>' +
+          '<p>交差点を渡る人波を上から捉えた場面は、渋谷の風景を映画の記憶に刻んだ。映画の配給元Focus Featuresも、作品中でボブとシャーロットがこの交差点へ踏み入れると紹介している。</p>' +
+          '<p>コッポラは2026年のインタビューで、スカーレット・ヨハンソンを交差点で撮る俯瞰ショットについて、見晴らしのよいスターバックスに入り、許可を得て撮影することはできなかったと振り返った。信号が変わるたび人の流れが交差する場所を、店の窓から短く切り取る。その一枚の視点が、スクランブルの雑踏を映画の東京へ運んだのである。</p>'
       }
     }
   ];
