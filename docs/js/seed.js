@@ -5136,6 +5136,13 @@
       credit: '作者 Yu Chu Chin／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Adrian_Newey_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8662).jpg',
       summary: 'F1のレーシングカー設計者、空力技術者。ウィリアムズやマクラーレンなどでマシン開発を担った。'
+    },
+    gShokenKotaigo: {
+      title: '昭憲皇太后', type: '人物', year: '1849', creator: '皇后（1849–1914）',
+      slug: 'shoken-kotaigo', order: 744, image: 'img/works/shoken-kotaigo.jpg',
+      credit: '昭憲皇太后の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Empress_Shoken2.jpg',
+      summary: '明治天皇の皇后。女子教育や慈善事業を支え、和歌も多く詠んだ。'
     }
   };
 
@@ -30551,6 +30558,34 @@
           '<p><strong>承久の乱で勝利した北条義時は、鎌倉のまちを守った人物として、鎌倉市の歴史文化交流館学芸員に位置づけられている。</strong></p>' +
           '<p>義時は伊豆で生まれ、源頼朝の挙兵に協力した北条氏の一員として鎌倉に入った。頼朝の死後、幕府内で地位を固め、1213年には有力御家人・和田義盛を滅ぼして北条氏の力を確かなものにした。</p>' +
           '<p>1221年、後鳥羽院が義時追討の兵を挙げると、義時は京へ大軍を送り、勝利した。鎌倉市の紹介は、この勝利が幕府の武力を朝廷より優位にし、義時を幕府の最高権力者へ押し上げたと説明する。乱の勝者であり、鎌倉のまちを守った義時という評価が、両者を結ぶ一本の線となる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-harajuku-station--shoken-kotaigo',
+      createdAt: '2027-01-01T05:08:12.266Z',
+      updatedAt: '2027-01-01T05:08:12.266Z',
+      a: W.gHarajukuStation,
+      b: W.gShokenKotaigo,
+      context: {
+        routeName: '大喪の臨時駅',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '葬場殿仮停車場',
+        score: [4, 3, 4, 4],
+        headline: '皇后の葬送に、\n駅から支線が伸びた。',
+        slug: 'harajuku-station--shoken-kotaigo',
+        relation: '原宿駅 ── 葬場殿仮停車場 ── 昭憲皇太后',
+        leftStation: '原宿駅',
+        rightStation: '昭憲皇太后',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d2691e' },
+        body:
+          '<p><strong>1914年5月、昭憲皇太后の大喪儀に合わせ、原宿駅から代々木練兵場へ線路を分け、葬場殿仮停車場が設けられた。</strong></p>' +
+          '<p>現在の代々木公園にあたる練兵場で、5月24日に御大喪の儀が行われた。臨時駅は葬場殿の近くに置かれ、翌25日未明には霊柩列車が京都へ向けて出発した。原宿駅は、会場への参列者や葬送を支える列車の経路に組み込まれたのである。</p>' +
+          '<p>この支線と仮停車場は大喪儀のための臨時のものだった。現在、線路の跡は残らないが、代々木公園には葬場殿跡を示す碑がある。駅のそばから伸びた短い線路をたどると、原宿の街角が皇室の葬送と京都への旅路をつないだ時代が見えてくる。</p>'
       }
     }
   ];

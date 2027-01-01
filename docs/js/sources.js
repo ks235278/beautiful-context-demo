@@ -21618,5 +21618,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.kamakura.kanagawa.jp/rekibun-rekishi.html",
    "primary": true
   }
+ ],
+ "harajuku-station--shoken-kotaigo": [
+  {
+   "title": "山手線に2日間だけ開設された旅客駅があった",
+   "site": "マイナビニュース",
+   "url": "https://news.mynavi.jp/article/trivia-391/",
+   "primary": false
+  },
+  {
+   "title": "昭憲皇太后崩御",
+   "site": "明治神宮",
+   "url": "https://www.meijijingu.or.jp/goitsuwa/?id=1749458449-789953",
+   "primary": true
+  },
+  {
+   "title": "近代の大喪儀における葬送空間の形成",
+   "site": "日本建築学会計画系論文集",
+   "url": "https://www.jstage.jst.go.jp/article/aija/82/738/82_2081/_pdf#page=3",
+   "primary": false
+  },
+  {
+   "title": "昭憲皇太后について",
+   "site": "明治神宮",
+   "url": "https://www.meijijingu.or.jp/about/4.php",
+   "primary": true
+  }
  ]
 };
