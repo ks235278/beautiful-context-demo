@@ -21578,5 +21578,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E6%B2%BB",
    "primary": false
   }
+ ],
+ "damon-hill--adrian-newey": [
+  {
+   "title": "INSIGHT: A closer look at the 12 constructors’ title-winning cars Adrian Newey has designed",
+   "site": "Formula 1",
+   "url": "https://www.formula1.com/en/latest/article/insight-a-closer-look-at-the-12-constructors-title-winning-cars-adrian-newey.1QAwEdYMG8hAz76kEHGefF",
+   "primary": true
+  },
+  {
+   "title": "Damon Hill",
+   "site": "Formula 1",
+   "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-damon-hill.5Cwo2Aog5nHCR1eduIkq3y",
+   "primary": true
+  },
+  {
+   "title": "デイモン・ヒル",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%A2%E3%83%B3%E3%83%BB%E3%83%92%E3%83%AB",
+   "primary": false
+  },
+  {
+   "title": "エイドリアン・ニューウェイ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A4%E3%83%89%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A6%E3%82%A7%E3%82%A4",
+   "primary": false
+  }
  ]
 };

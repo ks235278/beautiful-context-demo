@@ -5129,6 +5129,13 @@
       credit: '作者 Shigeru Tamura／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Osamu_Dazai.jpg',
       summary: '青森県生まれの日本の小説家。『東京八景』などで、自身の生活や記憶を題材にした。'
+    },
+    gAdrianNewey: {
+      title: 'エイドリアン・ニューウェイ', type: '人物', year: '1958', creator: '自動車技術者（1958–）',
+      slug: 'adrian-newey', order: 743, image: 'img/works/adrian-newey.jpg',
+      credit: '作者 Yu Chu Chin／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Adrian_Newey_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8662).jpg',
+      summary: 'F1のレーシングカー設計者、空力技術者。ウィリアムズやマクラーレンなどでマシン開発を担った。'
     }
   };
 
@@ -30488,6 +30495,34 @@
           '<p><strong>1940年、東京で太宰治はルソーの『懺悔録』を読み、自作『東京八景』にその夜の記憶を書きとめた。</strong></p>' +
           '<p>きっかけは、太宰が同居する女性について聞かされた話だった。彼はその夜、ルソーの告白に触れた箇所を読み、相手を信じられなくなった経緯を作品に記す。読書は物語の外にある自分の生活へ、細い針のように入っていった。</p>' +
           '<p>『東京八景』は昭和十五年、伊豆で書き始められた回想である。ルソーの『告白』は日本では『懺悔録』の名でも読まれ、太宰は別の随筆『思案の敗北』でも、告白の相手が神ではなく世間である点に言及した。海の向こうで生まれた自伝は、東京の作家にとって、読むだけの本ではなかった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-damon-hill--adrian-newey',
+      createdAt: '2027-01-01T04:18:20.941Z',
+      updatedAt: '2027-01-01T04:18:20.941Z',
+      a: W.gDamonHill,
+      b: W.gAdrianNewey,
+      context: {
+        routeName: '座席から空力へ',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ウィリアムズFW18',
+        score: [4, 3, 5, 5],
+        headline: '背の高さが変えた\n速さの設計図',
+        slug: 'damon-hill--adrian-newey',
+        relation: 'デイモン・ヒル ── ウィリアムズFW18 ── エイドリアン・ニューウェイ',
+        leftStation: 'デイモン・ヒル',
+        rightStation: 'エイドリアン・ニューウェイ',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#d2691e' },
+        body:
+          '<p><strong>1996年のウィリアムズFW18では、デイモン・ヒルの体格が、エイドリアン・ニューウェイのドライバー配置の設計を変える手がかりになった。</strong></p>' +
+          '<p>ヒルは身長のため、コクピットに快適に収まるのが難しかった。ニューウェイはペダルを高く置き、頭の位置を低くして、ドライバーの姿勢をより寝かせる案を考えた。座席の悩みを、車体全体の配置を組み直す入口にしたのである。</p>' +
+          '<p>その変更は前輪サスペンションの部品配置にも影響したが、F1公式の技術解説は、得られた利点が上回り、今日まで続くドライバー姿勢の設計の型になったと説明する。1996年、ヒルはFW18で自身初のドライバーズタイトルを獲得した。速さを生む設計は、空気の流れだけでなく、乗る人の体に合わせるところから始まっていた。</p>'
       }
     }
   ];
