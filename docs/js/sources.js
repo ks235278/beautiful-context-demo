@@ -21434,5 +21434,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%BB%E3%83%AF%E3%82%A4%E3%83%80",
    "primary": false
   }
+ ],
+ "ozu-yasujiro--paul-schrader": [
+  {
+   "title": "Transcendental Style in Film",
+   "site": "University of California Press",
+   "url": "https://www.ucpress.edu/books/transcendental-style-in-film/paper",
+   "primary": true
+  },
+  {
+   "title": "TRANSCENDENTAL STYLE IN FILM",
+   "site": "Paul Schrader公式サイト",
+   "url": "https://www.paulschrader.org/articles/pdf/1972-TransFilmSeriesNotes.pdf#page=2",
+   "primary": true
+  },
+  {
+   "title": "Yasujiro Ozu excelled in his quiet moments",
+   "site": "Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-2004-oct-31-ca-ozu31-story.html",
+   "primary": false
+  }
  ]
 };
