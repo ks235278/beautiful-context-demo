@@ -22118,5 +22118,25 @@ window.BC_SOURCES = {
    "url": "https://www.keio.ac.jp/ja/med/about/kitasato/",
    "primary": true
   }
+ ],
+ "ishibutai-kofun--soga-no-umako": [
+  {
+   "title": "石舞台古墳",
+   "site": "奈良県歴史文化資源データベース「いかす・なら」",
+   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/main10646.html",
+   "primary": true
+  },
+  {
+   "title": "〖05〗石舞台古墳（国指定特別史跡）",
+   "site": "明日香村公式ホームページ",
+   "url": "https://www.asukamura.jp/gyosei_bunkazai_shitei_5.html",
+   "primary": true
+  },
+  {
+   "title": "石舞台古墳",
+   "site": "明日香村観光サイト あすか時間",
+   "url": "https://asukamura.com/sightseeing/ishibutai-kofun/",
+   "primary": true
+  }
  ]
 };
