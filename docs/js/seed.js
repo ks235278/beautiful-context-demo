@@ -5318,6 +5318,13 @@
       credit: '作者 三人日／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Denduin20131123.jpg',
       summary: '東京都文京区小石川にある浄土宗の寺院。徳川家康の生母・於大の方の菩提寺として知られ、境内には歴史上の人物や文化人の墓がある。'
+    },
+    gDavidNiven: {
+      title: 'デヴィッド・ニーヴン', type: '人物', year: '1910', creator: '俳優（1910–1983）',
+      slug: 'david-niven', order: 770, image: 'img/works/david-niven.jpg',
+      credit: '作者 Employee(s) of Samuel Goldwyn Productions／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Niven_in_Enchantment_(1948).jpg',
+      summary: 'イギリスの俳優。映画『セパレート・テーブルズ』でアカデミー主演男優賞を受賞し、回想録も執筆した。'
     }
   };
 
@@ -31657,6 +31664,34 @@
           '<p><strong>柴田錬三郎の墓所は、師の佐藤春夫と同じ文京区小石川の伝通院にある。寺の墓地をたどると、二人の師弟関係が場所の記録に重なって見えてくる。</strong></p>' +
           '<p>伝通院は、徳川家康の生母・於大の方を葬ったことから寺名が広まった浄土宗の寺である。現在の文京区の案内では、小石川三丁目に所在し、将軍家ゆかりの墓が境内にあると紹介されている。</p>' +
           '<p>寺の案内には柴田錬三郎と佐藤春夫の墓が並んで記される。柴田は佐藤に師事した作家で、作品の師弟関係を知ったあとに墓所を訪ねれば、伝通院は歴史上の人物だけでなく近代文学の縁も抱える場所だとわかる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-james-bond--david-niven',
+      createdAt: '2027-01-01T20:43:39.991Z',
+      updatedAt: '2027-01-01T20:43:39.991Z',
+      a: W.gJamesBond,
+      b: W.gDavidNiven,
+      context: {
+        routeName: 'スクリーンのボンド',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1967年『カジノ・ロワイヤル』',
+        score: [4, 3, 4, 4],
+        headline: '小説の諜報員が、\nニーヴンの役になった。',
+        slug: 'james-bond--david-niven',
+        relation: 'ジェームズ・ボンド ── 1967年『カジノ・ロワイヤル』 ── デヴィッド・ニーヴン',
+        leftStation: 'ジェームズ・ボンド',
+        rightStation: 'デヴィッド・ニーヴン',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#d42b2b' },
+        body:
+          '<p><strong>1967年の映画『カジノ・ロワイヤル』で、デヴィッド・ニーヴンはジェームズ・ボンドを演じた。</strong></p>' +
+          '<p>この映画は、イアン・フレミングの1953年の小説をもとにした作品である。権利関係のため、イーオン・プロダクションズのボンド映画とは別に、コロンビア・ピクチャーズが制作権を得て映画化した。</p>' +
+          '<p>原作小説の主人公が、独立した映画でニーヴンの演じる役になる。映画では複数の人物が007の名を担うパロディとして作られ、ニーヴンはその中心に「サー・ジェームズ・ボンド」として立った。小説の人物像と映画の喜劇的な仕立てが、同じ名前を異なる時代のスクリーンへ運んだのである。</p>'
       }
     }
   ];

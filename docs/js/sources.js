@@ -22350,5 +22350,31 @@ window.BC_SOURCES = {
    "url": "https://www.city.bunkyo.lg.jp/b014/p003801.html",
    "primary": true
   }
+ ],
+ "james-bond--david-niven": [
+  {
+   "title": "ジェームズ・ボンド",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%89",
+   "primary": false
+  },
+  {
+   "title": "David Niven",
+   "site": "Golden Globes",
+   "url": "https://goldenglobes.com/person/david-niven/",
+   "primary": true
+  },
+  {
+   "title": "Casino Royale (1967)",
+   "site": "AFI Catalog",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/23875",
+   "primary": true
+  },
+  {
+   "title": "デヴィッド・ニーヴン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%8B%E3%83%BC%E3%83%B4%E3%83%B3",
+   "primary": false
+  }
  ]
 };
