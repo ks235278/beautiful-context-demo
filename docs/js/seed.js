@@ -5269,6 +5269,13 @@
       credit: '作者 Lucien Walery／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Mata_Hari_2.jpg',
       summary: 'オランダのダンサー。本名はマルガレータ・ゲールトライダ・ゼレ。第一次世界大戦中のスパイ容疑でフランス当局に逮捕された。'
+    },
+    gNishidaKitaro: {
+      title: '西田幾多郎', type: '人物', year: '1870', creator: '哲学者（1870–1945）',
+      slug: 'nishida-kitaro', order: 763, image: 'img/works/nishida-kitaro.jpg',
+      credit: '西田幾多郎の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait-of-Kitaro-Nishida.png',
+      summary: '石川県に生まれた哲学者。『善の研究』などを著し、独自の哲学を展開した。'
     }
   };
 
@@ -31412,6 +31419,34 @@
           '<p><strong>山口淑子とマタ・ハリをつなぐのは、上海で山口と交友した川島芳子についた「東洋のマタ・ハリ」という呼び名だ。</strong></p>' +
           '<p>李香蘭として活動していた山口は、上海で川島と飲み友達になり、連夜遊び歩いたと自伝に記している。ただし、この関係をめぐる具体的な逸話には、後から照合できる第三者の証言がないと書評は指摘する。</p>' +
           '<p>川島が「東洋のマタ・ハリ」と呼ばれたことは、出版社の解説や辞典でも確認できる。マタ・ハリは第一次世界大戦期のオランダ系ダンサーで、女スパイの代名詞として名が広まった人物だ。上海の交友と異国の呼び名。その二つを介して、山口とマタ・ハリはつながる。</p>'
+      }
+    },
+
+    {
+      id: 'seed-daisetsu-suzuki--nishida-kitaro',
+      createdAt: '2027-01-01T16:58:48.680Z',
+      updatedAt: '2027-01-01T16:58:48.680Z',
+      a: W.gDaisetsuSuzuki,
+      b: W.gNishidaKitaro,
+      context: {
+        routeName: '六十年の友情',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '四高以来の交流',
+        score: [3, 5, 4, 5],
+        headline: '学び舎から続いた\n六十年の友情',
+        slug: 'daisetsu-suzuki--nishida-kitaro',
+        relation: '鈴木大拙 ── 四高以来の交流 ── 西田幾多郎',
+        leftStation: '鈴木大拙',
+        rightStation: '西田幾多郎',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#3447c9' },
+        body:
+          '<p><strong>鈴木大拙と西田幾多郎は、旧制第四高等学校で出会い、西田が没するまで六十年弱にわたって交流を続けた。</strong></p>' +
+          '<p>二人はともに1870年、石川県に生まれた。同じ学び舎で知り合ったあと、日本とアメリカ、京都と東京など離れた場所で活動しながらも、関係は続いたという。</p>' +
+          '<p>晩年には著書を贈り合い、意見を頻繁に交換した。西田の最後の完成論文にも、大燈国師の「億劫相別れて須臾も離れず」という言葉が引かれている。いま二人の関係をたどれるのは、思想の交流だけでなく、交わした本や言葉が残っているからだ。</p>'
       }
     }
   ];

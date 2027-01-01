@@ -22192,5 +22192,31 @@ window.BC_SOURCES = {
    "url": "https://kotobank.jp/word/%E3%81%BE%E3%81%9F%E3%81%AF%E3%82%8A-3171252",
    "primary": false
   }
+ ],
+ "daisetsu-suzuki--nishida-kitaro": [
+  {
+   "title": "２．金沢大学ゆかりの著名人（１）西田幾多郎と鈴木大拙",
+   "site": "金沢大学資料館",
+   "url": "https://museum.w3.kanazawa-u.ac.jp/history/09-1_nishida_daisetz/",
+   "primary": true
+  },
+  {
+   "title": "交流ネットワーク | 活動内容 | 鈴木大拙館",
+   "site": "鈴木大拙館",
+   "url": "https://kanazawa-museum.jp/daisetz/network/net_20111007.html",
+   "primary": true
+  },
+  {
+   "title": "石川県西田幾多郎記念哲学館",
+   "site": "石川県西田幾多郎記念哲学館",
+   "url": "https://www.nishidatetsugakukan.org/index.html",
+   "primary": true
+  },
+  {
+   "title": "鈴木大拙／西田幾多郎",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99",
+   "primary": false
+  }
  ]
 };
