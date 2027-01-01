@@ -5241,6 +5241,13 @@
       credit: '作者 Raimond Spekking／CC BY-SA 4.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Verleihung_Konrad-Adenauer-Preis_der_Stadt_K%C3%B6ln_2019_an_Daniel_Barenboim-9423.jpg',
       summary: 'アルゼンチン生まれのピアニスト、指揮者。エドワード・サイードとともにウェスト＝イースタン・ディヴァン管弦楽団を創設した。'
+    },
+    gYoneNoguchi: {
+      title: '野口米次郎', type: '人物', year: '1875', creator: '詩人・評論家（1875–1947）',
+      slug: 'yone-noguchi', order: 759, image: 'img/works/yone-noguchi.jpg',
+      credit: '作者 Charles W. Hearn／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yone_Noguchi.jpg',
+      summary: '英語と日本語で詩や評論を書いた日本の詩人。米国や英国でも活動し、国際的な文学交流に関わった。'
     }
   };
 
@@ -31188,6 +31195,34 @@
           '<p><strong>エドワード・サイードとダニエル・バレンボイムは1999年、イスラエル、パレスチナ、アラブ諸国の若い音楽家が共に学ぶ管弦楽団を創設した。</strong></p>' +
           '<p>始まりはドイツのヴァイマルで交わした二人の対話だった。文学研究者で音楽批評家でもあったサイードと、ピアニスト・指揮者のバレンボイムは、音楽や文化、人間について話し合い、対立に向き合う別の道を探った。</p>' +
           '<p>最初のワークショップでは、戦争を通してしか接点のなかった若者たちが、同僚として暮らし、演奏し、互いの音に耳を傾けた。その試みはウェスト＝イースタン・ディヴァン管弦楽団へ育つ。政治の溝を消すと約束するのではなく、同じ音楽をつくる時間を重ねることが、二人の構想の芯にあった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rabindranath-tagore--yone-noguchi',
+      createdAt: '2027-01-01T13:33:15.248Z',
+      updatedAt: '2027-01-01T13:33:15.248Z',
+      a: W.lTagore,
+      b: W.gYoneNoguchi,
+      context: {
+        routeName: '公開書簡の応酬',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '1938年の公開書簡',
+        score: [4, 4, 5, 4],
+        headline: '詩人どうしの友情が、\n戦争をめぐる論争へ。',
+        slug: 'rabindranath-tagore--yone-noguchi',
+        relation: 'ラビンドラナート・タゴール ── 1938年の公開書簡 ── 野口米次郎',
+        leftStation: 'タゴール',
+        rightStation: '野口米次郎',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>1938年、野口米次郎は中国との戦争をめぐってタゴールに公開書簡を送り、日本の立場への理解を求めた。返書でタゴールは、日本の軍事行動を批判した。</strong></p>' +
+          '<p>二人の接点は、友人同士の往復書簡にとどまらない。野口は「アジアのためのアジア」という戦争の論理をタゴールに訴え、タゴールはそれを政治的な脅しの道具とみなした。英語で交わされた公開書簡は新聞や雑誌を通じて各地に広がり、中国でも小冊子として流通した。</p>' +
+          '<p>野口はタゴールの日本批判を改めるよう求めたが、タゴールは中国の人々の苦しみを前に、日本を誇りの手本として掲げられないと返した。日本への来訪で自然や文化を称えた詩人と、その国の戦争を批判した詩人。二人の論争は、友情が国境を越えたまま、政治の対立に巻き込まれる場面を記録している。</p>'
       }
     }
   ];

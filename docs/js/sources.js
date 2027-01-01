@@ -22052,5 +22052,31 @@ window.BC_SOURCES = {
    "url": "https://www.praemiumimperiale.org/en/laureate/barenboim/",
    "primary": true
   }
+ ],
+ "rabindranath-tagore--yone-noguchi": [
+  {
+   "title": "ラビンドラナート・タゴール：義塾を訪れた外国人",
+   "site": "慶應義塾",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/foreign-visitors/201704-1/",
+   "primary": true
+  },
+  {
+   "title": "Yone Noguchi and India: Towards a Reappraisal of the International Conflict between",
+   "site": "International Research Center for Japanese Studies（Nichibunken）",
+   "url": "https://nichibun.repo.nii.ac.jp/record/1240/files/symp_016__121__119_128__121_130.pdf#page=8",
+   "primary": false
+  },
+  {
+   "title": "Seduced by Nationalism: Yone Noguchi's 'Terrible Mistake'. Debating the China-Japan War With Tagore",
+   "site": "The Asia-Pacific Journal: Japan Focus",
+   "url": "https://apjjf.org/zeljko-cipris/2577/article",
+   "primary": false
+  },
+  {
+   "title": "Tagore and His India",
+   "site": "The New York Review of Books",
+   "url": "https://www.nybooks.com/articles/1997/06/26/tagore-and-his-india/",
+   "primary": false
+  }
  ]
 };
