@@ -21644,5 +21644,25 @@ window.BC_SOURCES = {
    "url": "https://www.meijijingu.or.jp/about/4.php",
    "primary": true
   }
+ ],
+ "hojoki--hojo-yoshitoki": [
+  {
+   "title": "方丈記 | 書物で見る日本古典文学史",
+   "site": "国文学研究資料館",
+   "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail03-01_009.html",
+   "primary": true
+  },
+  {
+   "title": "北条義時とは？意味や使い方",
+   "site": "コトバンク（日本大百科全書・小学館）",
+   "url": "https://kotobank.jp/word/%E5%8C%97%E6%9D%A1%E7%BE%A9%E6%99%82-132179",
+   "primary": false
+  },
+  {
+   "title": "よみがえる承久の乱―後鳥羽上皇 vs 鎌倉北条氏―",
+   "site": "京都府京都文化博物館",
+   "url": "https://www.bunpaku.or.jp/exhi_special_post/yomigaerujoukyuunoran/",
+   "primary": true
+  }
  ]
 };
