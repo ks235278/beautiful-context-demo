@@ -5262,6 +5262,13 @@
       credit: '作者 北里研究所／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Shibasabur%C5%8D_Kitasato_1910.jpg',
       summary: '日本の微生物学者、医師。破傷風の研究で知られ、慶應義塾大学医学部の創設と大学病院の開院に尽力した。'
+    },
+    gMataHari: {
+      title: 'マタ・ハリ', type: '人物', year: '1876', creator: 'ダンサー（1876–1917）',
+      slug: 'mata-hari', order: 762, image: 'img/works/mata-hari.jpg',
+      credit: '作者 Lucien Walery／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mata_Hari_2.jpg',
+      summary: 'オランダのダンサー。本名はマルガレータ・ゲールトライダ・ゼレ。第一次世界大戦中のスパイ容疑でフランス当局に逮捕された。'
     }
   };
 
@@ -31377,6 +31384,34 @@
           '<p><strong>ソフィア・コッポラは、20代前半から半ばに日本を何度も訪れた経験を、東京を舞台にした『ロスト・イン・トランスレーション』へ結びつけた。</strong></p>' +
           '<p>2003年公開の映画で、コッポラは脚本と監督を担当した。本人は公式サイトのインタビューで、日本には数年のあいだに六、七回訪れ、パークハイアット東京で過ごしたことから、東京を舞台にした作品を作りたいと思ったと語っている。</p>' +
           '<p>ホテルで見知らぬ客と何度も顔を合わせる感覚や、外国で時差に悩みながら夜中に人生を考えることも、着想の一部だったという。AFIの記録によれば、撮影は東京と京都で全編ロケされ、パークハイアット東京は舞台の中心となった。旅の記憶が、映画の場所と空気の骨格になったのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yamaguchi-yoshiko--mata-hari',
+      createdAt: '2027-01-01T16:31:10.652Z',
+      updatedAt: '2027-01-01T16:31:10.652Z',
+      a: W.gYamaguchiYoshiko,
+      b: W.gMataHari,
+      context: {
+        routeName: '上海の交友録',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '川島芳子',
+        score: [4, 4, 5, 3],
+        headline: '上海の夜を歩いた二人\n「東洋のマタ・ハリ」へ',
+        slug: 'yamaguchi-yoshiko--mata-hari',
+        relation: '山口淑子 ── 川島芳子 ── マタ・ハリ',
+        leftStation: '山口淑子',
+        rightStation: 'マタ・ハリ',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>山口淑子とマタ・ハリをつなぐのは、上海で山口と交友した川島芳子についた「東洋のマタ・ハリ」という呼び名だ。</strong></p>' +
+          '<p>李香蘭として活動していた山口は、上海で川島と飲み友達になり、連夜遊び歩いたと自伝に記している。ただし、この関係をめぐる具体的な逸話には、後から照合できる第三者の証言がないと書評は指摘する。</p>' +
+          '<p>川島が「東洋のマタ・ハリ」と呼ばれたことは、出版社の解説や辞典でも確認できる。マタ・ハリは第一次世界大戦期のオランダ系ダンサーで、女スパイの代名詞として名が広まった人物だ。上海の交友と異国の呼び名。その二つを介して、山口とマタ・ハリはつながる。</p>'
       }
     }
   ];

@@ -22172,5 +22172,25 @@ window.BC_SOURCES = {
    "url": "https://www.focusfeatures.com/article/film-locations_japan_lost-in-translation",
    "primary": true
   }
+ ],
+ "yamaguchi-yoshiko--mata-hari": [
+  {
+   "title": "〖書評〗‘李香蘭’が川島芳子に仕掛けたインテリジェンス工作：川崎賢子『もう一人の彼女』",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/ja/articles/-/1544",
+   "primary": false
+  },
+  {
+   "title": "益井康一『漢奸裁判史』",
+   "site": "みすず書房",
+   "url": "https://www.msz.co.jp/topics/archives/07499.html",
+   "primary": true
+  },
+  {
+   "title": "マタハリ",
+   "site": "コトバンク（小学館『デジタル大辞泉』・『日本大百科全書』）",
+   "url": "https://kotobank.jp/word/%E3%81%BE%E3%81%9F%E3%81%AF%E3%82%8A-3171252",
+   "primary": false
+  }
  ]
 };
