@@ -5089,6 +5089,13 @@
       credit: '山内一豊の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamauchi-Kazutoyo.jpg',
       summary: '戦国時代から江戸時代初期の武将・大名。土佐山内氏の祖で、土佐藩初代藩主。'
+    },
+    gIdiotDostoevsky: {
+      title: '『白痴』', type: '小説', year: '1869', creator: 'フョードル・ドストエフスキー',
+      slug: 'idiot-dostoevsky', order: 737, image: 'img/works/idiot-dostoevsky.jpg',
+      credit: '作者 Fyodor Dostoyevsky／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Fyodor_Dostoyevsky_manuscript_and_drawing_06.jpg',
+      summary: 'ドストエフスキーが描いた長編小説。純真なムイシュキン公爵が、複雑な人間関係のなかへ戻ってくる。'
     }
   };
 
@@ -30251,6 +30258,34 @@
           '<p><strong>山内一豊は妙心寺の塔頭・大通院の建立を発願し、のちに義子の湘南がその住職を兼ねた。</strong></p>' +
           '<p>一豊夫妻が養子に迎えた拾は、のちに出家して湘南と号し、妙心寺の南化国師の弟子となった。土佐入国の翌年、一豊は湘南の行き先を吸江庵と定め、保護の文書を交付したという。</p>' +
           '<p>高知市の歴史紹介によれば、大通院は一豊の発願で建立され、湘南は同院と土佐の吸江寺の住職を兼任した。妙心寺の塔頭を訪ねる道は、戦国大名の寺への寄進だけでなく、養子が僧となり、二つの寺を行き来した時間にもつながっている。</p>'
+      }
+    },
+
+    {
+      id: 'seed-andrzej-wajda--idiot-dostoevsky',
+      createdAt: '2027-01-01T00:30:13.323Z',
+      updatedAt: '2027-01-01T00:30:13.323Z',
+      a: W.gAndrzejWajda,
+      b: W.gIdiotDostoevsky,
+      context: {
+        routeName: '舞台への翻訳',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ナスターシャ』',
+        score: [4, 4, 4, 5],
+        headline: '小説の終章を、\n二人芝居にひらく。',
+        slug: 'andrzej-wajda--idiot-dostoevsky',
+        relation: 'アンジェイ・ワイダ ── 『ナスターシャ』 ── 『白痴』',
+        leftStation: 'アンジェイ・ワイダ',
+        rightStation: '『白痴』',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>ワイダは『白痴』の終章を二人の対話に凝縮し、舞台『ナスターシャ』として演出した。</strong></p>' +
+          '<p>ワイダの公式サイトによれば、舞台は1989年3月、東京のベニサン・ピットで初演された。ムイシュキンとナスターシャの二役を歌舞伎俳優の坂東玉三郎が演じ、脚本はワイダとマチェイ・カルピンスキが小説をもとに共同で手がけた。</p>' +
+          '<p>小説全体を舞台に移すのではなく、終章の場面と二人の人物に絞ったことで、原作の対話が舞台の中心に据えられた。その上演は後に映画化され、ワイダと玉三郎の共同作業はスクリーンにも残った。『白痴』が舞台と映画へ姿を変えた、その出発点に『ナスターシャ』がある。</p>'
       }
     }
   ];

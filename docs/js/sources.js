@@ -21408,5 +21408,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%86%85%E4%B8%80%E8%B1%8A",
    "primary": false
   }
+ ],
+ "andrzej-wajda--idiot-dostoevsky": [
+  {
+   "title": "A Rebellious Reader: The Books That Inspired Andrzej Wajda",
+   "site": "Culture.pl",
+   "url": "https://culture.pl/en/article/a-rebellious-reader-the-books-that-inspired-andrzej-wajda",
+   "primary": false
+  },
+  {
+   "title": "Kalendarium - Andrzej Wajda",
+   "site": "Andrzej Wajda公式サイト",
+   "url": "https://wajda.pl/andrzej-wajda/",
+   "primary": true
+  },
+  {
+   "title": "Nastazja - Andrzej Wajda",
+   "site": "Andrzej Wajda公式サイト",
+   "url": "https://wajda.pl/film/nastazja/",
+   "primary": true
+  },
+  {
+   "title": "アンジェイ・ワイダ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%BB%E3%83%AF%E3%82%A4%E3%83%80",
+   "primary": false
+  }
  ]
 };
