@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/jonathan-swift--william-iii/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ozu-yasujiro--paul-schrader/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/andrzej-wajda--idiot-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/myoshinji--yamauchi-kazutoyo/</loc><lastmod>2027-01-01</lastmod></url>
@@ -626,7 +627,7 @@
   <url><loc>https://beautifulcontext.com/c/merry-christmas-mr-lawrence--laurens-van-der-post/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/natsume-soseki--masaoka-shiki/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/t-s-eliot--fukuda-tsuneari/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/h-g-wells--jonathan-swift/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/h-g-wells--jonathan-swift/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-wind-rises--hayao-miyazaki/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--king-lear/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/der-zauberberg--hayao-miyazaki/</loc><lastmod>2026-12-28</lastmod></url>
@@ -909,6 +910,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/jonathan-swift/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/william-iii/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ozu-yasujiro/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/paul-schrader/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/andrzej-wajda/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1543,7 +1546,6 @@
   <url><loc>https://beautifulcontext.com/w/the-old-man-and-the-sea/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/the-seed-and-the-sower/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/t-s-eliot/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/jonathan-swift/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/british-museum/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/terry-gilliam/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/seiji-ozawa/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1650,8 +1652,8 @@
   <url><loc>https://beautifulcontext.com/e/ai-chitose/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-gen/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-sou/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-minato/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/e/ai-shiori/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-kai/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-haru/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/e/ai-nagi/</loc><lastmod>2027-01-01</lastmod></url>

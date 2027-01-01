@@ -21454,5 +21454,31 @@ window.BC_SOURCES = {
    "url": "https://www.latimes.com/archives/la-xpm-2004-oct-31-ca-ozu31-story.html",
    "primary": false
   }
+ ],
+ "jonathan-swift--william-iii": [
+  {
+   "title": "Dictionary of National Biography, 1885-1900/Swift, Jonathan",
+   "site": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Swift,_Jonathan",
+   "primary": false
+  },
+  {
+   "title": "Sir William Temple, Bt",
+   "site": "National Portrait Gallery",
+   "url": "https://www.npg.org.uk/collections/search/person/mp04450/sir-william-temple-bt",
+   "primary": true
+  },
+  {
+   "title": "ウィリアム3世 (イングランド王)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A03%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+   "primary": false
+  },
+  {
+   "title": "File:King William III of England.jpg",
+   "site": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:King_William_III_of_England.jpg",
+   "primary": false
+  }
  ]
 };

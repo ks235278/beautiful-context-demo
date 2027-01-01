@@ -5096,6 +5096,13 @@
       credit: '作者 Fyodor Dostoyevsky／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Fyodor_Dostoyevsky_manuscript_and_drawing_06.jpg',
       summary: 'ドストエフスキーが描いた長編小説。純真なムイシュキン公爵が、複雑な人間関係のなかへ戻ってくる。'
+    },
+    gWilliamIii: {
+      title: 'ウィリアム3世', type: '人物', year: '1650', creator: 'オランダ総督・イングランド王（1650–1702）',
+      slug: 'william-iii', order: 738, image: 'img/works/william-iii.jpg',
+      credit: '作者 Godfrey Kneller／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:King_William_III_of_England.jpg',
+      summary: 'オランダ総督を経てイングランド王となった人物。ウィリアム・オブ・オレンジとも呼ばれる。'
     }
   };
 
@@ -30314,6 +30321,34 @@
           '<p><strong>1972年刊の『Transcendental Style in Film』で、ポール・シュレイダーは小津安二郎をロベール・ブレッソン、カール・テオドア・ドライヤーと並べ、映画の超越的スタイルを論じた。</strong></p>' +
           '<p>シュレイダーは、異なる文化の映画作家に共通する形式があると考え、その一例として小津の作品を挙げた。小津の映画では、日常、そこに生じるずれ、静止へ向かう三段階が見られると、本書の序論で説明している。</p>' +
           '<p>2004年のロサンゼルス・タイムズのインタビューによれば、シュレイダーはUCLAの学生時代に小津の作風に惹かれ、のちにこの本を執筆した。出版社の紹介は初版を1972年刊と記す。映画監督が、自身の映画論の枠組みを築く際に小津を中心的な比較対象に据えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-jonathan-swift--william-iii',
+      createdAt: '2027-01-01T01:20:52.811Z',
+      updatedAt: '2027-01-01T01:20:52.811Z',
+      a: W.gJonathanSwift,
+      b: W.gWilliamIii,
+      context: {
+        routeName: '王への進言',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '三年議会法案',
+        score: [4, 3, 4, 3],
+        headline: '王に進言したのは、\nのちの風刺家。',
+        slug: 'jonathan-swift--william-iii',
+        relation: 'ジョナサン・スウィフト ── 三年議会法案 ── ウィリアム3世',
+        leftStation: 'スウィフト',
+        rightStation: 'ウィリアム3世',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>『ガリバー旅行記』で知られるジョナサン・スウィフトは、若き日にウィリアム3世へ三年ごとの議会を求める法案への賛同を促した。</strong></p>' +
+          '<p>スウィフトは外交官ウィリアム・テンプルの秘書として働いていた。テンプルはウィリアム3世にしばしば相談される立場でもあり、1693年、スウィフトを王のもとへ送り、三年ごとの議会を定める法案への賛同を説かせたと伝記資料に記されている。</p>' +
+          '<p>王は説得に応じなかった。スウィフトの初期の仕事は、宮廷への取り次ぎや政治への進言とも隣り合っていた。後年の風刺家と王を結ぶのは、作品の題材ではなく、秘書が運んだ議会政治の提案だった。</p>'
       }
     }
   ];
