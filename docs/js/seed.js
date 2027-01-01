@@ -5082,6 +5082,13 @@
       credit: '作者 Gilbert Stuart／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_Adams_Portrait.jpg',
       summary: 'アメリカ独立期の政治家で、独立宣言の起草に加わり、のちに第2代大統領を務めた。'
+    },
+    gYamauchiKazutoyo: {
+      title: '山内一豊', type: '人物', year: '1545', creator: '武将・大名（1545–1605）',
+      slug: 'yamauchi-kazutoyo', order: 736, image: 'img/works/yamauchi-kazutoyo.jpg',
+      credit: '山内一豊の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Yamauchi-Kazutoyo.jpg',
+      summary: '戦国時代から江戸時代初期の武将・大名。土佐山内氏の祖で、土佐藩初代藩主。'
     }
   };
 
@@ -30216,6 +30223,34 @@
           '<p><strong>戦艦「プリンス・オブ・ウェールズ」より前に、同名の英海軍艦があり、後のジョージ5世はその艦で海軍士官候補生として学んだ。</strong></p>' +
           '<p>1850年代に建造され、1860年に進水したこの艦は、1869年に「ブリタニア」と改名され、ダートマスの士官候補生訓練艦となった。ジョージ5世は1877年、兄アルバート・ヴィクターとともに、そこで海軍での経歴を始めた。</p>' +
           '<p>今回の戦艦は1939年に進水したキング・ジョージ5世級の一隻で、王本人が乗った艦とは別の船である。接点は同じ艦名の系譜にある。王の海軍教育の場となった古い「プリンス・オブ・ウェールズ」の名が、後年、戦艦にも受け継がれていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-myoshinji--yamauchi-kazutoyo',
+      createdAt: '2027-01-01T00:04:40.782Z',
+      updatedAt: '2027-01-01T00:04:40.782Z',
+      a: W.gMyoshinji,
+      b: W.gYamauchiKazutoyo,
+      context: {
+        routeName: '義子が結ぶ寺',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '大通院の建立と湘南',
+        score: [4, 3, 4, 4],
+        headline: '義子の修行先が\n夫婦の縁を結ぶ',
+        slug: 'myoshinji--yamauchi-kazutoyo',
+        relation: '妙心寺 ── 大通院の建立と湘南 ── 山内一豊',
+        leftStation: '妙心寺',
+        rightStation: '山内一豊',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>山内一豊は妙心寺の塔頭・大通院の建立を発願し、のちに義子の湘南がその住職を兼ねた。</strong></p>' +
+          '<p>一豊夫妻が養子に迎えた拾は、のちに出家して湘南と号し、妙心寺の南化国師の弟子となった。土佐入国の翌年、一豊は湘南の行き先を吸江庵と定め、保護の文書を交付したという。</p>' +
+          '<p>高知市の歴史紹介によれば、大通院は一豊の発願で建立され、湘南は同院と土佐の吸江寺の住職を兼任した。妙心寺の塔頭を訪ねる道は、戦国大名の寺への寄進だけでなく、養子が僧となり、二つの寺を行き来した時間にもつながっている。</p>'
       }
     }
   ];

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/myoshinji--yamauchi-kazutoyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/prince-of-wales-battleship--george-v/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/benjamin-franklin--john-adams/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/anno-hideaki--ichikawa-kon/</loc><lastmod>2027-01-01</lastmod></url>
@@ -25,7 +26,7 @@
   <url><loc>https://beautifulcontext.com/c/christopher-nolan--jonathan-nolan/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kudo-kankuro--gomenne-seishun/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/jean-francois-millet--gustave-courbet/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/myoshinji--sakuma-shozan/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/myoshinji--sakuma-shozan/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/mishima-station--gotemba-premium-outlets/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--romeo-and-juliet/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/yamamoto-isoroku--prince-of-wales-battleship/</loc><lastmod>2027-01-01</lastmod></url>
@@ -55,7 +56,7 @@
   <url><loc>https://beautifulcontext.com/c/zhang-zuolin--tanaka-giichi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hagiwara-kenichi--maeda-gin/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/damon-hill--kenny-roberts/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/date-masamune--myoshinji/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/date-masamune--myoshinji/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/richard-iii-play--romeo-and-juliet/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/immanuel-kant--emile-rousseau/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/hankyu-densha--hankyu-dentetsu/</loc><lastmod>2026-12-31</lastmod></url>
@@ -906,6 +907,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/myoshinji/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/yamauchi-kazutoyo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/prince-of-wales-battleship/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/george-v/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/benjamin-franklin/</loc><lastmod>2027-01-01</lastmod></url>
@@ -950,7 +953,6 @@
   <url><loc>https://beautifulcontext.com/w/gomenne-seishun/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/jean-francois-millet/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gustave-courbet/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/myoshinji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sakuma-shozan/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/mishima-station/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/gotemba-premium-outlets/</loc><lastmod>2026-12-31</lastmod></url>

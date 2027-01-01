@@ -21388,5 +21388,25 @@ window.BC_SOURCES = {
    "url": "https://www.royalnavy.mod.uk/news/2017/september/08/170908-hms-prince-of-wales-naming-ceremony",
    "primary": true
   }
+ ],
+ "myoshinji--yamauchi-kazutoyo": [
+  {
+   "title": "山内一豊と吸江寺",
+   "site": "高知市広報「あかるいまち」",
+   "url": "https://www.city.kochi.kochi.jp/akarui/rekishi/re1109.htm",
+   "primary": true
+  },
+  {
+   "title": "妙心寺",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%BF%83%E5%AF%BA",
+   "primary": false
+  },
+  {
+   "title": "山内一豊",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%86%85%E4%B8%80%E8%B1%8A",
+   "primary": false
+  }
  ]
 };
