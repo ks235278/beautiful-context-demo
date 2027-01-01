@@ -21604,5 +21604,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A4%E3%83%89%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A6%E3%82%A7%E3%82%A4",
    "primary": false
   }
+ ],
+ "kamakura--hojo-yoshitoki": [
+  {
+   "title": "広報かまくら令和3年度9月1日号6-7面",
+   "site": "鎌倉市",
+   "url": "https://www.city.kamakura.kanagawa.jp/kouhou/kamakura/21/t210901-6-7.html",
+   "primary": true
+  },
+  {
+   "title": "鎌倉市の歴史",
+   "site": "鎌倉市",
+   "url": "https://www.city.kamakura.kanagawa.jp/rekibun-rekishi.html",
+   "primary": true
+  }
  ]
 };
