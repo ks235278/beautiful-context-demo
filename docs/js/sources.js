@@ -22078,5 +22078,31 @@ window.BC_SOURCES = {
    "url": "https://www.nybooks.com/articles/1997/06/26/tagore-and-his-india/",
    "primary": false
   }
+ ],
+ "f-w-murnau--dracula-novel": [
+  {
+   "title": "Bram Stoker's Dracula",
+   "site": "The British Library",
+   "url": "https://www.britishlibrary.cn/en/works/dracula/",
+   "primary": true
+  },
+  {
+   "title": "Nosferatu (1922)",
+   "site": "British Film Institute",
+   "url": "https://www.bfi.org.uk/film/3d4cb177-731b-53ff-b7e3-41ef1bbd0c9d/nosferatu",
+   "primary": false
+  },
+  {
+   "title": "Copyright registration form for Bram Stoker’s Dracula",
+   "site": "The National Archives",
+   "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/copyright-registration-form-for-bram-stokers-dracula/",
+   "primary": true
+  },
+  {
+   "title": "吸血鬼ドラキュラ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%B8%E8%A1%80%E9%AC%BC%E3%83%89%E3%83%A9%E3%82%AD%E3%83%A5%E3%83%A9",
+   "primary": false
+  }
  ]
 };

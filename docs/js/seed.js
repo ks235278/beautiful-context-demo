@@ -5248,6 +5248,13 @@
       credit: '作者 Charles W. Hearn／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Yone_Noguchi.jpg',
       summary: '英語と日本語で詩や評論を書いた日本の詩人。米国や英国でも活動し、国際的な文学交流に関わった。'
+    },
+    gDraculaNovel: {
+      title: '『吸血鬼ドラキュラ』', type: '小説', year: '1897', creator: 'ブラム・ストーカー',
+      slug: 'dracula-novel', order: 760, image: 'img/works/dracula-novel.jpg',
+      credit: '『吸血鬼ドラキュラ』の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Dracula1st.jpeg',
+      summary: 'ブラム・ストーカーが1897年に発表したゴシック小説。複数の語り手による記録を通じて、吸血鬼ドラキュラの物語を描く。'
     }
   };
 
@@ -31223,6 +31230,34 @@
           '<p><strong>1938年、野口米次郎は中国との戦争をめぐってタゴールに公開書簡を送り、日本の立場への理解を求めた。返書でタゴールは、日本の軍事行動を批判した。</strong></p>' +
           '<p>二人の接点は、友人同士の往復書簡にとどまらない。野口は「アジアのためのアジア」という戦争の論理をタゴールに訴え、タゴールはそれを政治的な脅しの道具とみなした。英語で交わされた公開書簡は新聞や雑誌を通じて各地に広がり、中国でも小冊子として流通した。</p>' +
           '<p>野口はタゴールの日本批判を改めるよう求めたが、タゴールは中国の人々の苦しみを前に、日本を誇りの手本として掲げられないと返した。日本への来訪で自然や文化を称えた詩人と、その国の戦争を批判した詩人。二人の論争は、友情が国境を越えたまま、政治の対立に巻き込まれる場面を記録している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-f-w-murnau--dracula-novel',
+      createdAt: '2027-01-01T13:57:59.697Z',
+      updatedAt: '2027-01-01T13:57:59.697Z',
+      a: W.gFWMurnau,
+      b: W.gDraculaNovel,
+      context: {
+        routeName: '無断翻案',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『吸血鬼ドラキュラ』の翻案',
+        score: [3, 4, 5, 4],
+        headline: '名を変えた吸血鬼、\n小説の影を継ぐ。',
+        slug: 'f-w-murnau--dracula-novel',
+        relation: 'F・W・ムルナウ ── 『吸血鬼ドラキュラ』の翻案 ── 『吸血鬼ドラキュラ』',
+        leftStation: 'ムルナウ',
+        rightStation: '吸血鬼ドラキュラ',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>ムルナウの『吸血鬼ノスフェラトゥ』は、ブラム・ストーカーの小説『吸血鬼ドラキュラ』を無断で翻案した映画である。</strong></p>' +
+          '<p>1922年の映画で、ストーカーの伯爵ドラキュラはオルロック伯爵へ、ジョナサン・ハーカーはフッターへと名を変えた。BFIは、原作の洒脱な伯爵に対して、ムルナウの吸血鬼は禿げた異形として造形されたと記す。</p>' +
+          '<p>映画は物語の名札を替えながら、吸血鬼が異国から来て人々の日常に恐怖を持ち込む骨格を引き継いだ。ストーカーの未亡人フローレンスは製作会社を訴え、ドイツの裁判所はフィルムの破棄を命じたが、現存する版が後世に伝わった。小説の影を借りた映画は、権利をめぐる争いの記録とともに、映画の吸血鬼像を広げた。</p>'
       }
     }
   ];
