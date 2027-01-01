@@ -22238,5 +22238,25 @@ window.BC_SOURCES = {
    "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90100546",
    "primary": true
   }
+ ],
+ "yosif-stalin--stalinist-architecture": [
+  {
+   "title": "スターリン様式",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%B3%E6%A7%98%E5%BC%8F",
+   "primary": false
+  },
+  {
+   "title": "モスクワ大学新本館の設計・配置に関する閣議決定（1948年7月3日）",
+   "site": "モスクワ大学年代記",
+   "url": "https://letopis.msu.ru/documents/2643",
+   "primary": true
+  },
+  {
+   "title": "モスクワ大学本館の歴史資料",
+   "site": "モスクワ市政府（文化遺産調査資料）",
+   "url": "https://www.mos.ru/upload/documents/files/8317/AktGIKE_MGY_EO%281%29.pdf#page=15",
+   "primary": true
+  }
  ]
 };

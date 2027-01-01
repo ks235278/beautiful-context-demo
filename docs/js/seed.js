@@ -5283,6 +5283,13 @@
       credit: '作者 Fg2／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kokyo0057.jpg',
       summary: '東京都千代田区にある、明治天皇以降の歴代天皇の住まい。宮殿では国賓を迎える宮中晩餐会などが行われる。'
+    },
+    gStalinistArchitecture: {
+      title: 'スターリン様式', type: '建築様式', year: '1933', creator: 'ソビエト連邦の建築家たち',
+      slug: 'stalinist-architecture', order: 765, image: 'img/works/stalinist-architecture.jpg',
+      credit: '作者 I.s.kopytov／CC BY-SA 4.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9C%D0%93%D0%A3,_%D0%B2%D0%B8%D0%B4_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg',
+      summary: 'スターリン政権期のソビエト連邦で広まった建築様式。古典主義的な装飾や上へ伸びる塔を特徴とし、モスクワ大学本館などに見られる。'
     }
   };
 
@@ -31482,6 +31489,34 @@
           '<p><strong>1975年5月7日、エリザベス2世は皇居の宮殿で開かれた宮中晩餐会に出席し、スピーチをした。</strong></p>' +
           '<p>女王夫妻は英国君主として初めて日本を訪れ、昭和天皇と香淳皇后が主催する晩餐会に招かれた。現在の宮内庁の案内でも、皇居の宮殿は国賓を迎える宮中晩餐会など、公的な行事の場とされている。</p>' +
           '<p>皇居には、国賓が宮殿へ向かう際に渡る二重橋がある。1954年1月2日の新年一般参賀では、橋上で群衆事故が起き、16人が亡くなった。同じ皇居の橋と宮殿は、参賀者を迎える場と国賓を迎える場という、異なる二つの日付の記録を残している。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yosif-stalin--stalinist-architecture',
+      createdAt: '2027-01-01T17:47:27.263Z',
+      updatedAt: '2027-01-01T17:47:27.263Z',
+      a: W.gYosifStalin,
+      b: W.gStalinistArchitecture,
+      context: {
+        routeName: '丘の上の命令',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'モスクワ大学新本館の建設決定',
+        score: [3, 3, 4, 5],
+        headline: '大学の丘に、\n様式の名が立つ。',
+        slug: 'yosif-stalin--stalinist-architecture',
+        relation: 'ヨシフ・スターリン ── モスクワ大学新本館の建設決定 ── スターリン様式',
+        leftStation: 'スターリン',
+        rightStation: 'スターリン様式',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#d2691e' },
+        body:
+          '<p><strong>スターリンが署名した1948年の閣議決定で、モスクワ大学の新本館はレーニン丘陵に建てると定められた。完成した本館は、スターリン様式を代表する建物となる。</strong></p>' +
+          '<p>大学の年代記に残る決定文書には、スターリンの肩書と署名がある。新本館の設計をレフ・ルドネフらに委ね、場所をモスクワ川の湾曲部に定めた記録だ。建設は1949年に始まり、1953年に本館が完成した。</p>' +
+          '<p>丘の上の建物は中央塔を高く掲げ、左右へ段状に広がる。スターリン様式は政権期のソ連で広まった建築の呼び名であり、モスクワ大学本館はその代表例に数えられる。個人の名を冠した様式が、国家の決定文書と大学の建築に接している。</p>'
       }
     }
   ];
