@@ -21730,5 +21730,25 @@ window.BC_SOURCES = {
    "url": "https://www.tcm.com/articles/1085/a-fistful-of-dollars",
    "primary": true
   }
+ ],
+ "kitaoji-rosanjin--adachi-museum-of-art": [
+  {
+   "title": "北大路魯山人",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E8%B7%AF%E9%AD%AF%E5%B1%B1%E4%BA%BA",
+   "primary": false
+  },
+  {
+   "title": "法人概要",
+   "site": "足立美術館",
+   "url": "https://www.adachi-museum.or.jp/company",
+   "primary": true
+  },
+  {
+   "title": "【開館55周年記念】北大路魯山人 足立美術館のコレクション一挙公開",
+   "site": "足立美術館",
+   "url": "https://www.adachi-museum.or.jp/archives/exhibition/rosanjin2025",
+   "primary": true
+  }
  ]
 };

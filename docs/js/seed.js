@@ -5157,6 +5157,13 @@
       credit: '作者 Jolly Film／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Clint_Eastwood_and_Marianne_Koch_in_%22A_Fistful_of_Dollars%22,_1964.jpg',
       summary: 'セルジオ・レオーネ監督のイタリア製西部劇。名無しの流れ者が、対立する二つの勢力を利用する。'
+    },
+    gAdachiMuseumOfArt: {
+      title: '足立美術館', type: '場所', year: '1970', creator: '公益財団法人足立美術館',
+      slug: 'adachi-museum-of-art', order: 747, image: 'img/works/adachi-museum-of-art.jpg',
+      credit: '作者 663highland／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Adachi_Museum_of_Art10st3200.jpg',
+      summary: '島根県安来市にある美術館。足立全康が収集した美術品をもとに1970年に開館し、魯山人の陶芸を含む約2,000点を所蔵する。'
     }
   };
 
@@ -30712,6 +30719,34 @@
           '<p><strong>『荒野の七人』の影響を受けたと評される西部劇が、セルジオ・レオーネ監督の『荒野の用心棒』である。</strong></p>' +
           '<p>『荒野の七人』は、黒澤明『七人の侍』を西部劇に置き換えた作品として知られる。日本語版Wikipediaは、1964年公開のイタリア映画『荒野の用心棒』も本作の影響を受けているとの評を紹介している。</p>' +
           '<p>ただし、レオーネが同作の翻案を企てた直接のきっかけとして資料が挙げるのは、黒澤の『用心棒』だ。TCMも『荒野の用心棒』を『用心棒』の西部劇化と説明し、『荒野の七人』との関係は、黒澤作品が二つの西部劇へ渡った流れの中にある。一本の映画から一本へ直線で移ったというより、侍映画を介して枝分かれした系譜と読める。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kitaoji-rosanjin--adachi-museum-of-art',
+      createdAt: '2027-01-01T07:14:56.647Z',
+      updatedAt: '2027-01-01T07:14:56.647Z',
+      a: W.gKitaojiRosanjin,
+      b: W.gAdachiMuseumOfArt,
+      context: {
+        routeName: '魯山人の収蔵先',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '魯山人作品の所蔵',
+        score: [2, 4, 3, 4],
+        headline: '魯山人の器は、\n安来の館に収まる。',
+        slug: 'kitaoji-rosanjin--adachi-museum-of-art',
+        relation: '北大路魯山人 ── 魯山人作品の所蔵 ── 足立美術館',
+        leftStation: '北大路魯山人',
+        rightStation: '足立美術館',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#d42b2b' },
+        body:
+          '<p><strong>1970年11月に開館した足立美術館は、北大路魯山人の陶芸を収蔵し、作品を展示している。</strong></p>' +
+          '<p>島根県安来市にあるこの館は、実業家・足立全康が長年集めた美術品をもとに生まれた。公式サイトによれば、所蔵品は約2,000点にのぼり、近代日本画を核としながら魯山人の陶芸や平櫛田中の木彫なども含む。</p>' +
+          '<p>魯山人の作品は、器だけでなく書、篆刻、絵画、漆芸にも及ぶ。2025年の開館55周年記念展では約500点のコレクションから約150点を魯山人館などで展示し、複数の表現を一つの館で見渡せる機会を設けた。</p>'
       }
     }
   ];
