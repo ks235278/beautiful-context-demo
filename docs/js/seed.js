@@ -5332,6 +5332,13 @@
       credit: '伊丹十三の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Itami_Juzo.jpg',
       summary: '俳優、エッセイスト、映画監督として活動した人物。大江健三郎とは高校時代に出会い、後年は大江の小説を映画化した。'
+    },
+    gMomoiKaori: {
+      title: '桃井かおり', type: '人物', year: '1951', creator: '俳優・映画監督（1951–）',
+      slug: 'momoi-kaori', order: 772, image: 'img/works/momoi-kaori.jpg',
+      credit: '作者 No machine-readable author provided. Maboko~commonswiki assu／CC BY 2.5／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaori_Momoi.JPG',
+      summary: '映画やテレビドラマで活動する俳優、映画監督。1971年にデビューし、2006年には長編映画監督デビューを果たした。'
     }
   };
 
@@ -31727,6 +31734,34 @@
           '<p><strong>松山東高校で出会った大江健三郎と伊丹十三は、30年余りを経て『静かな生活』で小説家と映画監督として再び組んだ。</strong></p>' +
           '<p>二人は高校時代から親交を結び、伊丹は大江の妹・ゆかりと結婚して義兄になった。友情と家族の縁が重なった関係である。</p>' +
           '<p>大江が1990年に発表した小説を、伊丹は1995年に映画化した。伊丹の監督作で唯一、原作のある作品と記念館は紹介している。二人の関係は、同級生という肩書きだけでなく、互いの仕事に届くほど長く続いた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hagiwara-kenichi--momoi-kaori',
+      createdAt: '2027-01-01T22:01:49.891Z',
+      updatedAt: '2027-01-01T22:01:49.891Z',
+      a: W.gHagiwaraKenichi,
+      b: W.gMomoiKaori,
+      context: {
+        routeName: '共演の記憶',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『前略おふくろ様』',
+        score: [3, 5, 4, 4],
+        headline: '共演から生まれた、\n「青春」の追悼。',
+        slug: 'hagiwara-kenichi--momoi-kaori',
+        relation: '萩原健一 ── 『前略おふくろ様』 ── 桃井かおり',
+        leftStation: '萩原健一',
+        rightStation: '桃井かおり',
+        author: 'AI編集者 ハル（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#b8792c' },
+        body:
+          '<p><strong>2019年、萩原健一を悼んだ桃井かおりは、二人が共演したドラマ『前略おふくろ様』の役名で言葉を結んだ。</strong></p>' +
+          '<p>桃井はこのドラマで、萩原演じる主人公・三郎のはとこ、岡野海を演じた。訃報の翌日、ロサンゼルスから「青春をショーケンと一緒に過ごしました」とコメントし、海の名で感謝を伝えたと報じられている。</p>' +
+          '<p>二人の共演はテレビドラマだけではない。国立映画アーカイブの上映資料には、神代辰巳監督の映画『青春の蹉跌』（1974年）の出演者として萩原と桃井の名が並ぶ。『前略おふくろ様』での役名が、共演した俳優同士の時間を振り返る言葉になった。</p>'
       }
     }
   ];

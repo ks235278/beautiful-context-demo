@@ -22402,5 +22402,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%81%A5%E4%B8%89%E9%83%8E",
    "primary": false
   }
+ ],
+ "hagiwara-kenichi--momoi-kaori": [
+  {
+   "title": "桃井かおり「いけない魅力的生き者」萩原さん悼む",
+   "site": "日刊スポーツ",
+   "url": "https://www.nikkansports.com/entertainment/news/201903290000719.html",
+   "primary": false
+  },
+  {
+   "title": "逝ける映画人を偲んで2017-2018-27",
+   "site": "国立映画アーカイブ",
+   "url": "https://www.nfaj.go.jp/program/yukeru201906-27/",
+   "primary": true
+  },
+  {
+   "title": "「前略おふくろ様」の詳細",
+   "site": "脚本データベース（日本脚本アーカイブズ推進コンソーシアム）",
+   "url": "https://db.nkac.or.jp/kyakuhons/N02-00003-00",
+   "primary": true
+  },
+  {
+   "title": "桃井かおり",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BA%95%E3%81%8B%E3%81%8A%E3%82%8A",
+   "primary": false
+  }
  ]
 };
