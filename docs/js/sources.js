@@ -21856,5 +21856,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3",
    "primary": false
   }
+ ],
+ "idiot-dostoevsky--fyodor-dostoevsky": [
+  {
+   "title": "『白痴〔上〕』 ドストエフスキー、木村浩／訳",
+   "site": "新潮社",
+   "url": "https://www.shinchosha.co.jp/book/201003/",
+   "primary": true
+  },
+  {
+   "title": "Dostoevsky’s ‘The Idiot’",
+   "site": "Wordsworth Editions",
+   "url": "https://wordsworth-editions.com/dostoevskys-the-idiot/",
+   "primary": true
+  }
  ]
 };
