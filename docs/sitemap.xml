@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/zenkoji--uesugi-kenshin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/phantom-of-the-opera-musical--anne-princess-royal/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/kurimoto-joun--katsu-kaishu/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/akira-kurosawa--playstation-4/</loc><lastmod>2027-01-02</lastmod></url>
@@ -91,7 +92,7 @@
   <url><loc>https://beautifulcontext.com/c/philip-k-dick--stanislaw-lem/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/a-midsummer-nights-dream--canterbury-tales/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/howard-phillips-lovecraft--grimms-fairy-tales/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/minamoto-no-yoritomo--zenkoji/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/minamoto-no-yoritomo--zenkoji/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/late-spring-1949--paul-schrader/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/ekoin--sugita-genpaku/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/franz-joseph-i--napoleon-iii/</loc><lastmod>2026-12-31</lastmod></url>
@@ -959,6 +960,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/zenkoji/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/uesugi-kenshin/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/phantom-of-the-opera-musical/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/anne-princess-royal/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/kurimoto-joun/</loc><lastmod>2027-01-02</lastmod></url>
@@ -1117,7 +1120,6 @@
   <url><loc>https://beautifulcontext.com/w/stanislaw-lem/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/howard-phillips-lovecraft/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/grimms-fairy-tales/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/zenkoji/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/late-spring-1949/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/ekoin/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/sugita-genpaku/</loc><lastmod>2026-12-31</lastmod></url>

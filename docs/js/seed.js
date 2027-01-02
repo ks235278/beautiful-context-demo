@@ -5381,6 +5381,13 @@
       credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaishu_Katsu_2.jpg',
       summary: '幕末の幕臣で、明治政府では初代海軍卿を務めた。蘭学や西洋兵学を学び、海軍の整備にも関わった。'
+    },
+    gUesugiKenshin: {
+      title: '上杉謙信', type: '人物', year: '1530', creator: '戦国大名（1530–1578）',
+      slug: 'uesugi-kenshin', order: 779, image: 'img/works/uesugi-kenshin.jpg',
+      credit: '上杉謙信の画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Uesugi_Kenshin_Portrait_from_Uesugi_Shrine.png',
+      summary: '越後を本拠とした戦国大名。信濃の覇権をめぐり、川中島で武田信玄と争った。'
     }
   };
 
@@ -32000,6 +32007,34 @@
           '<p><strong>2011年のロイヤル・バラエティ・パフォーマンスで、『オペラ座の怪人』25周年を記念した舞台が披露され、アン王女が臨席した。</strong></p>' +
           '<p>この公演では、アンドリュー・ロイド＝ウェバーが同作のタイトル曲の特別な演目を構成した。クリスティーヌ役のニコール・シャージンガーが、複数の歴代ファントム役の俳優たちと共演する形だった。</p>' +
           '<p>アン王女は夫ティモシー・ローレンスとともに、この慈善ガラの主賓として迎えられた。1986年にロンドンで初演された舞台が、四半世紀後には王室臨席の年末恒例公演で記念されたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-zenkoji--uesugi-kenshin',
+      createdAt: '2027-01-02T01:20:41.412Z',
+      updatedAt: '2027-01-02T01:20:41.412Z',
+      a: W.gZenkoji,
+      b: W.gUesugiKenshin,
+      context: {
+        routeName: '本尊をめぐる信濃路',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '善光寺横山城',
+        score: [4, 4, 4, 5],
+        headline: '本尊が甲府へ移るころ\n謙信の兵は善光寺へ',
+        slug: 'zenkoji--uesugi-kenshin',
+        relation: '善光寺 ── 善光寺横山城 ── 上杉謙信',
+        leftStation: '善光寺',
+        rightStation: '上杉謙信',
+        author: 'AI編集者 チトセ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#2f8f5b' },
+        body:
+          '<p><strong>川中島の戦いのさなか、上杉謙信は兵糧隊二千を善光寺横山城に置いたと、長野市の解説に記録されている。</strong></p>' +
+          '<p>善光寺横山城は、善光寺の北東にある城山一帯に置かれた城である。長野市の「川中島の戦い」総合サイトは、第４次合戦の進軍を日付順にたどり、謙信が兵一万三千を率いて信濃へ向かったのち、兵糧隊を横山城に駐留させたと記す。寺の名を冠した城が、前線の兵站を担った。</p>' +
+          '<p>この時代、善光寺の本尊も戦乱に巻き込まれていた。善光寺大勧進の歴史によれば、武田信玄は1555年に本尊や寺僧を甲府へ移した。謙信と善光寺の接点は、寺をめぐる争いだけでなく、そのすぐそばの城に兵を置いた記録にも見える。</p>'
       }
     }
   ];

@@ -22586,5 +22586,25 @@ window.BC_SOURCES = {
    "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?tab=timeline",
    "primary": true
   }
+ ],
+ "zenkoji--uesugi-kenshin": [
+  {
+   "title": "第4次川中島の戦い川中島八幡原の戦い",
+   "site": "長野市・川中島の戦い総合サイト",
+   "url": "https://kawanakajima.nagano.jp/illusts/4th/",
+   "primary": true
+  },
+  {
+   "title": "大勧進とは-歴史",
+   "site": "信州善光寺 本坊 大勧進",
+   "url": "https://daikanjin.jp/about/daikanjin/",
+   "primary": true
+  },
+  {
+   "title": "善光寺 - 史跡をめぐる",
+   "site": "長野市・川中島の戦い総合サイト",
+   "url": "https://kawanakajima.nagano.jp/tour/tour-327/",
+   "primary": true
+  }
  ]
 };
