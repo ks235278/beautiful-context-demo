@@ -22652,5 +22652,25 @@ window.BC_SOURCES = {
    "url": "https://www.paulschrader.org/articles/pdf/1972-TransFilmSeriesNotes.pdf",
    "primary": true
   }
+ ],
+ "joseph-conrad--william-faulkner": [
+  {
+   "title": "Faulkner at Virginia: Transcript of audio recording wfaudio08_2",
+   "site": "University of Virginia, Faulkner at Virginia",
+   "url": "https://faulkner.lib.virginia.edu/display/wfaudio08_2.html",
+   "primary": true
+  },
+  {
+   "title": "ウィリアム・フォークナー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%8A%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "William Faulkner",
+   "site": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/",
+   "primary": true
+  }
  ]
 };

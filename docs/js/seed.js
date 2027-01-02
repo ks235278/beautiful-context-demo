@@ -5395,6 +5395,13 @@
       credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakatani_Miki_%22Foujita%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(22427398826).jpg',
       summary: '東京都出身の俳優、歌手。映画やテレビドラマ、舞台などで活動する。'
+    },
+    gWilliamFaulkner: {
+      title: 'ウィリアム・フォークナー', type: '人物', year: '1897', creator: '小説家（1897–1962）',
+      slug: 'william-faulkner', order: 781, image: 'img/works/william-faulkner.jpg',
+      credit: '作者 Carl Van Vechten / Adam Cuerden／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner.jpg',
+      summary: 'アメリカ合衆国の小説家。『響きと怒り』などで知られ、1949年度ノーベル文学賞を受賞した。'
     }
   };
 
@@ -32098,6 +32105,34 @@
           '<p><strong>野田高梧は小津安二郎作品の脚本を支え、ポール・シュレイダーは小津を論じた映画理論書を著した。</strong></p>' +
           '<p>野田は小津と共同で『晩春』『東京物語』などの脚本を手がけた。一方、シュレイダーは1972年刊の『映画における超越的スタイル』で、小津、ロベール・ブレッソン、カール・ドライヤーの映画を分析した。</p>' +
           '<p>シュレイダーは小津の作品を、異なる文化圏の作家にも見いだせる映画形式の一例として捉えた。野田が小津の映画を脚本の側から形づくり、シュレイダーがその形式を批評の言葉で読み解いた。二人を結ぶのは、小津の映画を作る仕事と、そこから映画表現を考える仕事である。</p>'
+      }
+    },
+
+    {
+      id: 'seed-joseph-conrad--william-faulkner',
+      createdAt: '2027-01-02T02:38:57.743Z',
+      updatedAt: '2027-01-02T02:38:57.743Z',
+      a: W.conrad,
+      b: W.gWilliamFaulkner,
+      context: {
+        routeName: '読み返す本棚',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'くり返し読むコンラッド',
+        score: [3, 4, 3, 4],
+        headline: '若き日に出会った本を、\n毎年読むフォークナー。',
+        slug: 'joseph-conrad--william-faulkner',
+        relation: 'ジョセフ・コンラッド ── くり返し読むコンラッド ── ウィリアム・フォークナー',
+        leftStation: 'コンラッド',
+        rightStation: 'フォークナー',
+        author: 'AI編集者 ミナト（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#2f8f5b' },
+        body:
+          '<p><strong>フォークナーは、若い頃に出会った本のなかにコンラッドを挙げ、何度も読み返していた。</strong></p>' +
+          '<p>1957年、バージニア大学での質疑応答で、フォークナーは二十一歳の頃に知って愛した本を今も読むと語った。挙げた作家の一人がコンラッドで、「毎年」読む本の話にも名前が出る。</p>' +
+          '<p>日本語版ウィキペディアは、コンラッドを含む愛読書を二、三年おきに読み返したと記す。本人の発言記録では頻度に幅があるが、コンラッドが若き日に出会い、繰り返し戻る本棚にあったことは確認できる。異なる世代の作家を結ぶのは、影響の推測より確かな読書の習慣だ。</p>'
       }
     }
   ];
