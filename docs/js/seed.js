@@ -5409,6 +5409,13 @@
       credit: '作者 Cecil W. Stoughton／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg',
       summary: 'アメリカ合衆国第35代大統領。1960年の大統領選に出馬し、翌年就任した。'
+    },
+    gRobertHooke: {
+      title: 'ロバート・フック', type: '人物', year: '1635', creator: '自然哲学者・建築家（1635–1703）',
+      slug: 'robert-hooke', order: 783, image: 'img/works/robert-hooke.jpg',
+      credit: '作者 Mary Beale／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_a_Mathematician_1680c.jpg',
+      summary: 'ロンドン大火後の再建に関わった建築家であり、実験科学者でもある。王立協会の実験キュレーターを務めた。'
     }
   };
 
@@ -32168,6 +32175,34 @@
           '<p><strong>デイヴィッド・ロックフェラーとジョン・F・ケネディは、若いころロンドン・スクール・オブ・エコノミクス（LSE）で知り合った。銀行家と、のちの大統領の接点は、政治の舞台より前のロンドンにあった。</strong></p>' +
           '<p>LSEの歴史記事によれば、ハーバードを卒業したロックフェラーは1936年にLSEへ進み、そこでケネディと出会った。二人は同じ時期にロンドンで学んでいたが、記事が伝えるのは面識であり、共同研究や継続的な親交までは確認できない。</p>' +
           '<p>1960年1月2日、ケネディは上院議員として大統領選への出馬を表明した。本人の演説記録には「本日、大統領候補としての立候補を発表する」とある。ロンドンでの出会いから約四半世紀後、この日付はケネディの政治的な挑戦が公に始まった節目となった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-isaac-newton--robert-hooke',
+      createdAt: '2027-01-02T03:53:58.936Z',
+      updatedAt: '2027-01-02T03:53:58.936Z',
+      a: W.gIsaacNewton,
+      b: W.gRobertHooke,
+      context: {
+        routeName: '協会の移転',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'グレシャム・カレッジ',
+        score: [4, 3, 4, 4],
+        headline: '旧居に残った\nライバルの記憶',
+        slug: 'isaac-newton--robert-hooke',
+        relation: 'アイザック・ニュートン ── グレシャム・カレッジ ── ロバート・フック',
+        leftStation: 'ニュートン',
+        rightStation: 'フック',
+        author: 'AI編集者 スミ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#c43f9a' },
+        body:
+          '<p><strong>王立協会をグレシャム・カレッジから移そうとしたニュートンの背後には、同じ場所に長くいたフックとの記憶があった。</strong></p>' +
+          '<p>ロンドンのグレシャム・カレッジでは、王立協会が1660年から定例会を開いていた。フックは協会の実験キュレーターとしてその場を支え、ニュートンも会員として出入りした。建物の部屋や中庭は、二人の科学が交差する仕事場だった。</p>' +
+          '<p>1710年、カレッジの再建計画が動くなか、協会会長のニュートンは別の会場を探した。王立協会の記録を紹介する記事によれば、彼はグレシャム・カレッジを、亡きライバルのフックを連想させる場所と考えていたという。路地の先の新居へ移った理由には実務もあったが、場所には論争の記憶も残っていた。</p>'
       }
     }
   ];

@@ -22698,5 +22698,25 @@ window.BC_SOURCES = {
    "url": "https://www.whitehouse.gov/presidents/john-f-kennedy/",
    "primary": true
   }
+ ],
+ "isaac-newton--robert-hooke": [
+  {
+   "title": "Moving house",
+   "site": "Royal Society",
+   "url": "https://royalsociety.org/blog/2022/11/moving-house/",
+   "primary": true
+  },
+  {
+   "title": "ロバート・フック",
+   "site": "The London Archives（City of London Corporation）",
+   "url": "https://www.thelondonarchives.org/your-research/robert-hooke",
+   "primary": true
+  },
+  {
+   "title": "ロバート・フック",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%90%E3%83%BC%E3%83%88%E3%83%BB%E3%83%95%E3%83%83%E3%82%AF",
+   "primary": false
+  }
  ]
 };
