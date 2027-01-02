@@ -22824,5 +22824,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%BD%A6%E8%89%AF%E5%92%8C",
    "primary": false
   }
+ ],
+ "ryu-chishu--paul-schrader": [
+  {
+   "title": "小津と語る Talking With OZU",
+   "site": "神保町シアター（小学館）",
+   "url": "https://www.shogakukan.co.jp/jinbocho-theater/archive/program/ozu2_list.html",
+   "primary": true
+  },
+  {
+   "title": "TOKYO MONOGATARI (TOKYO STORY)",
+   "site": "カンヌ国際映画祭",
+   "url": "https://www.festival-cannes.com/en/f/tokyo-monogatari/",
+   "primary": true
+  },
+  {
+   "title": "Transcendental Style in Film by Paul Schrader",
+   "site": "University of California Press",
+   "url": "https://www.ucpress.edu/books/transcendental-style-in-film/epub-pdf",
+   "primary": true
+  }
  ]
 };
