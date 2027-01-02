@@ -22566,5 +22566,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B5%B7%E8%88%9F",
    "primary": false
   }
+ ],
+ "phantom-of-the-opera-musical--anne-princess-royal": [
+  {
+   "title": "5 Nicole Scherzinger Musical Theater Performances",
+   "site": "PBS Great Performances",
+   "url": "https://www.pbs.org/wnet/gperf/blog/5-nicole-scherzinger-musical-theater-performances/",
+   "primary": false
+  },
+  {
+   "title": "VIDEO: Nicole Scherzinger and PHANTOM OF THE OPERA Stars at the Royal Variety Gala!",
+   "site": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/article/stage-tube-nicole-scherzinger-and-phantom-of-the-opera",
+   "primary": false
+  },
+  {
+   "title": "The Phantom of the Opera",
+   "site": "Andrew Lloyd Webber Musicals",
+   "url": "https://www.andrewlloydwebber.com/show/the-phantom-of-the-opera?tab=timeline",
+   "primary": true
+  }
  ]
 };
