@@ -22606,5 +22606,31 @@ window.BC_SOURCES = {
    "url": "https://kawanakajima.nagano.jp/tour/tour-327/",
    "primary": true
   }
+ ],
+ "hankyu-densha--miki-nakatani": [
+  {
+   "title": "阪急今津線を舞台にしたベストセラー小説『阪急電車』が映画化",
+   "site": "阪急阪神ホールディングス",
+   "url": "https://www.hankyu-hanshin.co.jp/upload/irRelatedInfo/48.pdf#page=7",
+   "primary": true
+  },
+  {
+   "title": "JFDB - 阪急電車　片道15分の奇跡",
+   "site": "日本映画データベース（JFDB）",
+   "url": "https://jfdb.jp/title/2741",
+   "primary": false
+  },
+  {
+   "title": "阪急電車 (小説)",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E6%80%A5%E9%9B%BB%E8%BB%8A_(%E5%B0%8F%E8%AA%AC)",
+   "primary": false
+  },
+  {
+   "title": "中谷美紀",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%B0%B7%E7%BE%8E%E7%B4%80",
+   "primary": false
+  }
  ]
 };

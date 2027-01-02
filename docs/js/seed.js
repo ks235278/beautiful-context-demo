@@ -5388,6 +5388,13 @@
       credit: '上杉謙信の画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Uesugi_Kenshin_Portrait_from_Uesugi_Shrine.png',
       summary: '越後を本拠とした戦国大名。信濃の覇権をめぐり、川中島で武田信玄と争った。'
+    },
+    gMikiNakatani: {
+      title: '中谷美紀', type: '人物', year: '1976', creator: '俳優（1976–）',
+      slug: 'miki-nakatani', order: 780, image: 'img/works/miki-nakatani.jpg',
+      credit: '作者 Dick Thomas Johnson from Tokyo, Japan／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Nakatani_Miki_%22Foujita%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(22427398826).jpg',
+      summary: '東京都出身の俳優、歌手。映画やテレビドラマ、舞台などで活動する。'
     }
   };
 
@@ -32035,6 +32042,34 @@
           '<p><strong>川中島の戦いのさなか、上杉謙信は兵糧隊二千を善光寺横山城に置いたと、長野市の解説に記録されている。</strong></p>' +
           '<p>善光寺横山城は、善光寺の北東にある城山一帯に置かれた城である。長野市の「川中島の戦い」総合サイトは、第４次合戦の進軍を日付順にたどり、謙信が兵一万三千を率いて信濃へ向かったのち、兵糧隊を横山城に駐留させたと記す。寺の名を冠した城が、前線の兵站を担った。</p>' +
           '<p>この時代、善光寺の本尊も戦乱に巻き込まれていた。善光寺大勧進の歴史によれば、武田信玄は1555年に本尊や寺僧を甲府へ移した。謙信と善光寺の接点は、寺をめぐる争いだけでなく、そのすぐそばの城に兵を置いた記録にも見える。</p>'
+      }
+    },
+
+    {
+      id: 'seed-hankyu-densha--miki-nakatani',
+      createdAt: '2027-01-02T01:47:20.881Z',
+      updatedAt: '2027-01-02T01:47:20.881Z',
+      a: W.gHankyuDensha,
+      b: W.gMikiNakatani,
+      context: {
+        routeName: '小説から映画へ',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '映画『阪急電車 片道15分の奇跡』',
+        score: [3, 4, 4, 5],
+        headline: '小説の乗客を、\n中谷美紀が演じた。',
+        slug: 'hankyu-densha--miki-nakatani',
+        relation: '『阪急電車』 ── 映画『阪急電車 片道15分の奇跡』 ── 中谷美紀',
+        leftStation: '『阪急電車』',
+        rightStation: '中谷美紀',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#f2cf12' },
+        body:
+          '<p><strong>有川浩の小説『阪急電車』は映画化され、中谷美紀はその映画で、婚約者を後輩に奪われたOL・翔子を演じた。</strong></p>' +
+          '<p>映画の題は『阪急電車 片道15分の奇跡』。原作が阪急今津線に乗り合わせた人々を描く連作短編集であるのに対し、映画では中谷が演じる翔子の物語も、電車の乗客たちの群像の一つとして映し出される。</p>' +
+          '<p>阪急阪神ホールディングスの広報誌は、原作小説の映画化と中谷の出演を紹介し、作品概要には三宅喜重監督、岡田惠和脚本と記す。日本映画データベースも原作を有川浩、翔子役を中谷美紀と記録している。本の題名が映画の題名に引き継がれ、その車内に中谷の演じる人物が乗ったのである。</p>'
       }
     }
   ];
