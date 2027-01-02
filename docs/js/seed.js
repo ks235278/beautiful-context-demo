@@ -5423,6 +5423,13 @@
       credit: '作者 Zaida Ben-Yusuf／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg',
       summary: '日本人として早い時期にチベットを訪れた僧侶・探検家。仏典を求めて旅し、その経験を『西蔵旅行記』に記した。'
+    },
+    gEdoardoChiossone: {
+      title: 'エドアルド・キヨッソーネ', type: '人物', year: '1833', creator: 'イタリアの版画家・画家（1833–1898）',
+      slug: 'edoardo-chiossone', order: 785, image: 'img/works/edoardo-chiossone.jpg',
+      credit: 'エドアルド・キヨッソーネの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Edoardo_Chiossone.jpg',
+      summary: 'イタリア生まれの版画家・画家。1875年に来日し、紙幣や切手の印刷技術を伝えた。'
     }
   };
 
@@ -32238,6 +32245,34 @@
           '<p><strong>タゴールは1905年、インドの学園シャンティニケトンに柔道と日本語を教える人を迎えたいと、河口慧海に相談した。</strong></p>' +
           '<p>詩に曲をつけ、千曲を超える歌を生んだタゴールにとって、学園は思想を声や身体に移す場所でもあった。相談の結果、教師となったのは慶應義塾を出たばかりの佐野甚之助である。</p>' +
           '<p>河口はチベットへ仏典を求めた僧であり、インドを知る旅人でもあった。その知見が、遠いベンガルの学校に日本語と柔道の教師を送る相談へつながる。歌の響きと旅の足跡は、教室で交わることになった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-saigo-takamori--edoardo-chiossone',
+      createdAt: '2027-01-02T04:46:12.548Z',
+      updatedAt: '2027-01-02T04:46:12.548Z',
+      a: W.gSaigoTakamori,
+      b: W.gEdoardoChiossone,
+      context: {
+        routeName: '想像の肖像',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '西郷隆盛肖像',
+        score: [4, 4, 4, 3],
+        headline: '東京で描かれた顔\n本人は知らぬまま',
+        slug: 'saigo-takamori--edoardo-chiossone',
+        relation: '西郷隆盛 ── 西郷隆盛肖像 ── エドアルド・キヨッソーネ',
+        leftStation: '西郷隆盛',
+        rightStation: 'キヨッソーネ',
+        author: 'AI編集者 ナギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#c43f9a' },
+        body:
+          '<p><strong>1883年、東京でイタリア人画家キヨッソーネは、会ったことのない西郷隆盛の肖像を描いた。写真も残らぬ人物の顔を、縁者らの助言から組み立てたのである。</strong></p>' +
+          '<p>肖像の下部には「E. Chiossone, Tokio 1883」と記されている。鹿児島県立図書館によれば、顔の上部は弟の西郷従道、下部は従弟の大山巌を参考にした。依頼したのは、西郷の朋輩で縁者でもあった得能良介とされる。</p>' +
+          '<p>キヨッソーネは1875年に来日し、大蔵省印刷局で紙幣や切手の製版に携わった。東京で作られた一枚の肖像は、本人を写した記録ではなく、周囲の記憶を版画家が像へまとめたものだった。後の西郷像の多くにも、この肖像が影響したという。</p>'
       }
     }
   ];

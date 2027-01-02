@@ -22732,5 +22732,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%85%A7%E6%B5%B7",
    "primary": false
   }
+ ],
+ "saigo-takamori--edoardo-chiossone": [
+  {
+   "title": "『西郷と大久保～精忠組の有志たち～』",
+   "site": "鹿児島県立図書館",
+   "url": "https://www.library.pref.kagoshima.jp/announcements/announcements/view/657/1f903339c322e921d22499f91fabe3b9",
+   "primary": true
+  },
+  {
+   "title": "エドアルド・キヨッソーネ",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A2%E3%83%AB%E3%83%89%E3%83%BB%E3%82%AD%E3%83%A8%E3%83%83%E3%82%BD%E3%83%BC%E3%83%8D",
+   "primary": false
+  },
+  {
+   "title": "キヨソーネ（読み）きよそーね",
+   "site": "コトバンク（小学館『日本大百科全書』）",
+   "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%88%E3%81%9D%E3%83%BC%E3%81%AD-3149203",
+   "primary": false
+  },
+  {
+   "title": "西郷隆盛",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B",
+   "primary": false
+  }
  ]
 };
