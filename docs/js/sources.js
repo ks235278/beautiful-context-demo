@@ -22540,5 +22540,31 @@ window.BC_SOURCES = {
    "url": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
    "primary": true
   }
+ ],
+ "kurimoto-joun--katsu-kaishu": [
+  {
+   "title": "3-7 製鉄所建設をめぐる日仏関係",
+   "site": "外務省（外交史料館）",
+   "url": "https://www.mofa.go.jp/mofaj/files/000194546.pdf#page=29",
+   "primary": true
+  },
+  {
+   "title": "栗本鋤雲｜近代日本人の肖像",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/portrait/datas/263",
+   "primary": true
+  },
+  {
+   "title": "幻の600万ドル借款｜英仏との外債交渉と勝海舟の見方",
+   "site": "小栗上野介忠順資料と記録",
+   "url": "https://ogurikouzukenosuke.com/jiseki/keizai/shakkan/",
+   "primary": false
+  },
+  {
+   "title": "勝海舟",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B5%B7%E8%88%9F",
+   "primary": false
+  }
  ]
 };

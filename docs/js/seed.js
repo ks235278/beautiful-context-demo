@@ -5374,6 +5374,13 @@
       credit: '作者 Evan-Amos／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.png',
       summary: 'ソニー・コンピュータエンタテインメントが発売した家庭用ゲーム機。『Ghost of Tsushima』など、黒澤明の映画に影響を受けた作品も遊べる。'
+    },
+    gKatsuKaishu: {
+      title: '勝海舟', type: '人物', year: '1823', creator: '武士・政治家（1823–1899）',
+      slug: 'katsu-kaishu', order: 778, image: 'img/works/katsu-kaishu.jpg',
+      credit: '作者 published by 東洋文化協會 (The Eastern Culture Association)／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Kaishu_Katsu_2.jpg',
+      summary: '幕末の幕臣で、明治政府では初代海軍卿を務めた。蘭学や西洋兵学を学び、海軍の整備にも関わった。'
     }
   };
 
@@ -31937,6 +31944,34 @@
           '<p><strong>黒澤明の時代劇映画は、PlayStation 4用ゲーム『Ghost of Tsushima』に影響を与え、白黒の「黒澤モード」として画面に受け継がれた。</strong></p>' +
           '<p>開発陣は黒澤映画を初期の参照先とし、『椿三十郎』の決闘にある緊張感を、ゲーム内の一騎打ちへ移そうとした。『七人の侍』も制作の方向を考えるうえで挙げられている。</p>' +
           '<p>黒澤モードは白黒表示にとどまらない。開発陣は黒澤作品の照明や影を研究し、風の強さも調整したという。映画の画面づくりを、プレイヤーが歩く世界の見え方と道しるべに置き換えたのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-kurimoto-joun--katsu-kaishu',
+      createdAt: '2027-01-02T00:30:15.561Z',
+      updatedAt: '2027-01-02T00:30:15.561Z',
+      a: W.gKurimotoJoun,
+      b: W.gKatsuKaishu,
+      context: {
+        routeName: '仏借款をめぐる',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '六百万ドル借款',
+        score: [4, 3, 4, 4],
+        headline: '借款の行方に、\n二人の国家観が映る。',
+        slug: 'kurimoto-joun--katsu-kaishu',
+        relation: '栗本鋤雲 ── 六百万ドル借款 ── 勝海舟',
+        leftStation: '栗本鋤雲',
+        rightStation: '勝海舟',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 3, color: '#f2cf12' },
+        body:
+          '<p><strong>幕末の六百万ドル借款をめぐり、栗本鋤雲は交渉に赴き、勝海舟はその構想に反対したと自ら語っている。</strong></p>' +
+          '<p>幕府は海軍建設や貿易の立て直しをにらみ、フランスなどとの資金交渉を進めた。国立公文書館の展示解説によれば、鋤雲と小栗忠順は海軍の修船場が必要だと考え、フランス公使ロッシュに相談している。鋤雲は後にフランスへ派遣され、借款交渉にもあたった。</p>' +
+          '<p>勝は『氷川清話』で、小栗らの借款計画に反対したことを語る。小栗資料をまとめたサイトによれば、借款がまとまらないまま終わった一方、鋤雲には別段階の交渉指示があったとされる。二人の対立は、幕府を支える資金と西洋技術をどう得るかという、国家の舵取りをめぐるものでもあった。</p>'
       }
     }
   ];
