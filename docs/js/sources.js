@@ -22718,5 +22718,19 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%90%E3%83%BC%E3%83%88%E3%83%BB%E3%83%95%E3%83%83%E3%82%AF",
    "primary": false
   }
+ ],
+ "rabindranath-tagore--kawaguchi-ekai": [
+  {
+   "title": "ラビンドラナート・タゴール：義塾を訪れた外国人",
+   "site": "慶應義塾（三田評論オンライン）",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/foreign-visitors/201704-1/",
+   "primary": true
+  },
+  {
+   "title": "河口慧海",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%85%A7%E6%B5%B7",
+   "primary": false
+  }
  ]
 };

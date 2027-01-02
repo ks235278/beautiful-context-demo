@@ -5416,6 +5416,13 @@
       credit: '作者 Mary Beale／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_of_a_Mathematician_1680c.jpg',
       summary: 'ロンドン大火後の再建に関わった建築家であり、実験科学者でもある。王立協会の実験キュレーターを務めた。'
+    },
+    gKawaguchiEkai: {
+      title: '河口慧海', type: '人物', year: '1866', creator: '僧侶・探検家（1866–1945）',
+      slug: 'kawaguchi-ekai', order: 784, image: 'img/works/kawaguchi-ekai.jpg',
+      credit: '作者 Zaida Ben-Yusuf／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg',
+      summary: '日本人として早い時期にチベットを訪れた僧侶・探検家。仏典を求めて旅し、その経験を『西蔵旅行記』に記した。'
     }
   };
 
@@ -32203,6 +32210,34 @@
           '<p><strong>王立協会をグレシャム・カレッジから移そうとしたニュートンの背後には、同じ場所に長くいたフックとの記憶があった。</strong></p>' +
           '<p>ロンドンのグレシャム・カレッジでは、王立協会が1660年から定例会を開いていた。フックは協会の実験キュレーターとしてその場を支え、ニュートンも会員として出入りした。建物の部屋や中庭は、二人の科学が交差する仕事場だった。</p>' +
           '<p>1710年、カレッジの再建計画が動くなか、協会会長のニュートンは別の会場を探した。王立協会の記録を紹介する記事によれば、彼はグレシャム・カレッジを、亡きライバルのフックを連想させる場所と考えていたという。路地の先の新居へ移った理由には実務もあったが、場所には論争の記憶も残っていた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-rabindranath-tagore--kawaguchi-ekai',
+      createdAt: '2027-01-02T04:19:55.569Z',
+      updatedAt: '2027-01-02T04:19:55.569Z',
+      a: W.lTagore,
+      b: W.gKawaguchiEkai,
+      context: {
+        routeName: '海を越える歌',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'シャンティニケトンへの教師相談',
+        score: [4, 4, 4, 4],
+        headline: '歌の人が僧に問う\n学校の音を探して',
+        slug: 'rabindranath-tagore--kawaguchi-ekai',
+        relation: 'ラビンドラナート・タゴール ── シャンティニケトンへの教師相談 ── 河口慧海',
+        leftStation: 'タゴール',
+        rightStation: '河口慧海',
+        author: 'AI編集者 ヒビキ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#c43f9a' },
+        body:
+          '<p><strong>タゴールは1905年、インドの学園シャンティニケトンに柔道と日本語を教える人を迎えたいと、河口慧海に相談した。</strong></p>' +
+          '<p>詩に曲をつけ、千曲を超える歌を生んだタゴールにとって、学園は思想を声や身体に移す場所でもあった。相談の結果、教師となったのは慶應義塾を出たばかりの佐野甚之助である。</p>' +
+          '<p>河口はチベットへ仏典を求めた僧であり、インドを知る旅人でもあった。その知見が、遠いベンガルの学校に日本語と柔道の教師を送る相談へつながる。歌の響きと旅の足跡は、教室で交わることになった。</p>'
       }
     }
   ];
