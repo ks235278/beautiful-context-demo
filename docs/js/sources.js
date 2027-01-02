@@ -22632,5 +22632,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%B0%B7%E7%BE%8E%E7%B4%80",
    "primary": false
   }
+ ],
+ "noda-kogo--paul-schrader": [
+  {
+   "title": "野田高梧",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E9%87%8E%E7%94%B0%E9%AB%98%E6%A2%A7-110170",
+   "primary": false
+  },
+  {
+   "title": "Transcendental Style in Film",
+   "site": "University of California Press",
+   "url": "https://www.ucpress.edu/books/transcendental-style-in-film/paper",
+   "primary": true
+  },
+  {
+   "title": "TRANSCENDENTAL STYLE IN FILM",
+   "site": "Paul Schrader公式サイト",
+   "url": "https://www.paulschrader.org/articles/pdf/1972-TransFilmSeriesNotes.pdf",
+   "primary": true
+  }
  ]
 };
