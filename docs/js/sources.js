@@ -22784,5 +22784,25 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%BB%E3%83%92%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88",
    "primary": false
   }
+ ],
+ "margaret-thatcher--st-pauls-cathedral": [
+  {
+   "title": "Information on arrangements for Lady Thatcher's funeral",
+   "site": "GOV.UK（首相官邸）",
+   "url": "https://www.gov.uk/government/news/information-on-arrangements-for-lady-thatchers-funeral",
+   "primary": true
+  },
+  {
+   "title": "Lady Thatcher's funeral - timings",
+   "site": "GOV.UK（首相官邸）",
+   "url": "https://www.gov.uk/government/news/lady-thatchers-funeral-timings",
+   "primary": true
+  },
+  {
+   "title": "Our timeline",
+   "site": "St Paul's Cathedral",
+   "url": "https://www.stpauls.co.uk/our-timeline",
+   "primary": true
+  }
  ]
 };

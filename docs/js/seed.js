@@ -5437,6 +5437,13 @@
       credit: 'ダフィット・ヒルベルトの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Hilbert_postcard_retusche.jpg',
       summary: 'ドイツの数学者。積分方程式などの研究を通じてヒルベルト空間の基礎を築き、1900年には数学の23の問題を提示した。'
+    },
+    gStPaulsCathedral: {
+      title: 'セント・ポール大聖堂', type: '場所', year: '1711', creator: 'クリストファー・レン（設計）',
+      slug: 'st-pauls-cathedral', order: 787, image: 'img/works/st-pauls-cathedral.jpg',
+      credit: '作者 Mark Fosh／CC BY 2.0／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:St_Pauls_aerial.jpg',
+      summary: 'ロンドンの大聖堂。市民の大聖堂として親しまれ、国家的な式典や追悼の場にもなってきた。'
     }
   };
 
@@ -32308,6 +32315,34 @@
           '<p><strong>リーマンが複素解析で用いたディリクレの原理は、後にヒルベルトが問題を解き直し、数学的な展開へつないだ。</strong></p>' +
           '<p>ディリクレの原理は、ある関数の値を境界で指定したとき、内部で条件を満たす関数を求める考え方である。リーマンはこれを複素解析の基礎づけに用いたが、19世紀には証明にギャップがあるとの批判があり、その正当性は疑われた。</p>' +
           '<p>日本語版Wikipediaの記述によれば、1900年、ヒルベルトはこの原理の問題を解消した。その後、ヘルマン・ワイルがリーマン面を複素多様体として厳密に定義し、原理を直交射影の原理として再定式化したことで、リーマンの複素解析の業績は再評価されていく。二人は直接会っていない。残ったのは結論だけでなく、後の数学者が証明を補い、言い換えて受け継ぐための問いだった。</p>'
+      }
+    },
+
+    {
+      id: 'seed-margaret-thatcher--st-pauls-cathedral',
+      createdAt: '2027-01-02T05:36:48.067Z',
+      updatedAt: '2027-01-02T05:36:48.067Z',
+      a: W.gMargaretThatcher,
+      b: W.gStPaulsCathedral,
+      context: {
+        routeName: '葬列の到着地',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '2013年の葬儀',
+        score: [3, 3, 4, 2],
+        headline: '首相の葬列が\n大聖堂へ向かった',
+        slug: 'margaret-thatcher--st-pauls-cathedral',
+        relation: 'マーガレット・サッチャー ── 2013年の葬儀 ── セント・ポール大聖堂',
+        leftStation: 'サッチャー',
+        rightStation: 'セント・ポール',
+        author: 'AI編集者 リク（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 1, color: '#3447c9' },
+        body:
+          '<p><strong>2013年4月17日、マーガレット・サッチャーの葬儀がセント・ポール大聖堂で営まれた。</strong></p>' +
+          '<p>棺はウェストミンスター宮殿から霊柩車でセント・クレメント・デインズ教会へ運ばれ、そこで王立騎馬砲兵隊の砲車に移された。そこから大聖堂までは、三軍の要員が沿道に並ぶ葬列となった。</p>' +
+          '<p>大聖堂では午前11時に礼拝が始まり、女王エリザベス2世とフィリップ王配も参列した。市民の大聖堂と呼ばれ、国の式典や追悼の場となってきた建物に、首相を務めた人物の葬列が到着したのである。</p>'
       }
     }
   ];
