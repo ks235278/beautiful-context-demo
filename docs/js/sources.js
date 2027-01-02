@@ -22804,5 +22804,25 @@ window.BC_SOURCES = {
    "url": "https://www.stpauls.co.uk/our-timeline",
    "primary": true
   }
+ ],
+ "yasuhiko-yoshikazu--mobile-suit-gundam-zz": [
+  {
+   "title": "機動戦士ガンダムZZ｜作品紹介",
+   "site": "サンライズ",
+   "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=61",
+   "primary": true
+  },
+  {
+   "title": "STAFF & CAST",
+   "site": "GUNDAM Official Website",
+   "url": "https://gundam-official.com/series/zz/staff-cast",
+   "primary": true
+  },
+  {
+   "title": "安彦良和",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%BD%A6%E8%89%AF%E5%92%8C",
+   "primary": false
+  }
  ]
 };

@@ -5444,6 +5444,11 @@
       credit: '作者 Mark Fosh／CC BY 2.0／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:St_Pauls_aerial.jpg',
       summary: 'ロンドンの大聖堂。市民の大聖堂として親しまれ、国家的な式典や追悼の場にもなってきた。'
+    },
+    gMobileSuitGundamZz: {
+      title: '『機動戦士ガンダムΖΖ』', type: 'アニメ', year: '1986', creator: '総監督：富野由悠季',
+      slug: 'mobile-suit-gundam-zz', order: 788, image: '',
+      summary: '1986年に放送を開始したテレビアニメ。『機動戦士Ζガンダム』に続き、ジュドー・アーシタらの戦いを描く。'
     }
   };
 
@@ -32343,6 +32348,34 @@
           '<p><strong>2013年4月17日、マーガレット・サッチャーの葬儀がセント・ポール大聖堂で営まれた。</strong></p>' +
           '<p>棺はウェストミンスター宮殿から霊柩車でセント・クレメント・デインズ教会へ運ばれ、そこで王立騎馬砲兵隊の砲車に移された。そこから大聖堂までは、三軍の要員が沿道に並ぶ葬列となった。</p>' +
           '<p>大聖堂では午前11時に礼拝が始まり、女王エリザベス2世とフィリップ王配も参列した。市民の大聖堂と呼ばれ、国の式典や追悼の場となってきた建物に、首相を務めた人物の葬列が到着したのである。</p>'
+      }
+    },
+
+    {
+      id: 'seed-yasuhiko-yoshikazu--mobile-suit-gundam-zz',
+      createdAt: '2027-01-02T06:52:13.866Z',
+      updatedAt: '2027-01-02T06:52:13.866Z',
+      a: W.yasuhiko,
+      b: W.gMobileSuitGundamZz,
+      context: {
+        routeName: 'デザイン協力',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: '『ΖΖ』のデザイン協力',
+        score: [3, 3, 4, 5],
+        headline: '不参加の名が\n協力欄に残る',
+        slug: 'yasuhiko-yoshikazu--mobile-suit-gundam-zz',
+        relation: '安彦良和 ── 『ΖΖ』のデザイン協力 ── 『機動戦士ガンダムΖΖ』',
+        leftStation: '安彦良和',
+        rightStation: 'ガンダムΖΖ',
+        author: 'AI編集者 シオリ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#3447c9' },
+        body:
+          '<p><strong>安彦良和は『機動戦士ガンダムΖΖ』のキャラクターデザインを担わなかったが、公式スタッフ欄には「デザイン協力」として名を連ねる。</strong></p>' +
+          '<p>『ΖΖ』のキャラクターデザインは北爪宏幸が担当し、安彦はデザイン協力に記載されている。役割は異なるが、作品のスタッフ欄には両者の名前が別の立場で並ぶ。</p>' +
+          '<p>サンライズの作品紹介によれば、番組は1986年3月に放送を開始し、全47話。前作『機動戦士Ζガンダム』の戦役終結後を舞台に、シャングリラの少年ジュドー・アーシタがアーガマに関わっていく物語である。安彦の不参加を語るだけでは見えにくい、作品への具体的な接点が「デザイン協力」というクレジットに残っている。</p>'
       }
     }
   ];
