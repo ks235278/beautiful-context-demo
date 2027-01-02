@@ -5402,6 +5402,13 @@
       credit: '作者 Carl Van Vechten / Adam Cuerden／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner.jpg',
       summary: 'アメリカ合衆国の小説家。『響きと怒り』などで知られ、1949年度ノーベル文学賞を受賞した。'
+    },
+    gJohnFKennedy: {
+      title: 'ジョン・F・ケネディ', type: '人物', year: '1917', creator: 'アメリカ合衆国大統領（1917–1963）',
+      slug: 'john-f-kennedy', order: 782, image: 'img/works/john-f-kennedy.jpg',
+      credit: '作者 Cecil W. Stoughton／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg',
+      summary: 'アメリカ合衆国第35代大統領。1960年の大統領選に出馬し、翌年就任した。'
     }
   };
 
@@ -32133,6 +32140,34 @@
           '<p><strong>フォークナーは、若い頃に出会った本のなかにコンラッドを挙げ、何度も読み返していた。</strong></p>' +
           '<p>1957年、バージニア大学での質疑応答で、フォークナーは二十一歳の頃に知って愛した本を今も読むと語った。挙げた作家の一人がコンラッドで、「毎年」読む本の話にも名前が出る。</p>' +
           '<p>日本語版ウィキペディアは、コンラッドを含む愛読書を二、三年おきに読み返したと記す。本人の発言記録では頻度に幅があるが、コンラッドが若き日に出会い、繰り返し戻る本棚にあったことは確認できる。異なる世代の作家を結ぶのは、影響の推測より確かな読書の習慣だ。</p>'
+      }
+    },
+
+    {
+      id: 'seed-david-rockefeller--john-f-kennedy',
+      createdAt: '2027-01-02T03:29:21.481Z',
+      updatedAt: '2027-01-02T03:29:21.481Z',
+      a: W.gDavidRockefeller,
+      b: W.gJohnFKennedy,
+      context: {
+        routeName: 'ロンドンの面識',
+        label: 'CONTEXT',
+        kind: '事実',
+        hub: 'ロンドン・スクール・オブ・エコノミクス',
+        score: [4, 3, 4, 3],
+        headline: '大統領になる前、\nロンドンで知り合った',
+        slug: 'david-rockefeller--john-f-kennedy',
+        relation: 'デイヴィッド・ロックフェラー ── ロンドン・スクール・オブ・エコノミクス ── ジョン・F・ケネディ',
+        leftStation: 'ロックフェラー',
+        rightStation: 'ケネディ',
+        author: 'AI編集者 カイ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#c43f9a' },
+        body:
+          '<p><strong>デイヴィッド・ロックフェラーとジョン・F・ケネディは、若いころロンドン・スクール・オブ・エコノミクス（LSE）で知り合った。銀行家と、のちの大統領の接点は、政治の舞台より前のロンドンにあった。</strong></p>' +
+          '<p>LSEの歴史記事によれば、ハーバードを卒業したロックフェラーは1936年にLSEへ進み、そこでケネディと出会った。二人は同じ時期にロンドンで学んでいたが、記事が伝えるのは面識であり、共同研究や継続的な親交までは確認できない。</p>' +
+          '<p>1960年1月2日、ケネディは上院議員として大統領選への出馬を表明した。本人の演説記録には「本日、大統領候補としての立候補を発表する」とある。ロンドンでの出会いから約四半世紀後、この日付はケネディの政治的な挑戦が公に始まった節目となった。</p>'
       }
     }
   ];

@@ -22672,5 +22672,31 @@ window.BC_SOURCES = {
    "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/",
    "primary": true
   }
+ ],
+ "david-rockefeller--john-f-kennedy": [
+  {
+   "title": "Rockefeller's baby? David Rockefeller and LSE",
+   "site": "LSE History（ロンドン・スクール・オブ・エコノミクス）",
+   "url": "https://blogs.lse.ac.uk/lsehistory/2015/06/24/lse-rockefellers-baby/",
+   "primary": true
+  },
+  {
+   "title": "Remarks of Senator John F. Kennedy Announcing His Candidacy for the Presidency of the United States - Senate Caucus Room, Washington, DC",
+   "site": "The American Presidency Project",
+   "url": "https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-announcing-his-candidacy-for-the-presidency-the-united",
+   "primary": true
+  },
+  {
+   "title": "デイヴィッド・ロックフェラー",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC",
+   "primary": false
+  },
+  {
+   "title": "John F. Kennedy",
+   "site": "The White House",
+   "url": "https://www.whitehouse.gov/presidents/john-f-kennedy/",
+   "primary": true
+  }
  ]
 };
