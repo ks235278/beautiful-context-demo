@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beautifulcontext.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/about/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/bernhard-riemann--david-hilbert/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/saigo-takamori--edoardo-chiossone/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/rabindranath-tagore--kawaguchi-ekai/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/isaac-newton--robert-hooke/</loc><lastmod>2027-01-02</lastmod></url>
@@ -42,7 +43,7 @@
   <url><loc>https://beautifulcontext.com/c/ikuta-shungetsu--fyodor-dostoevsky/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/shibuya-scramble-crossing--sofia-coppola/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/idiot-dostoevsky--fyodor-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/c/carl-friedrich-gauss--bernhard-riemann/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://beautifulcontext.com/c/carl-friedrich-gauss--bernhard-riemann/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/fujita-tsuguharu--fukuoka-art-museum/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/masakazu-tamura--james-dean/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/the-beatles-white-album--george-martin/</loc><lastmod>2027-01-01</lastmod></url>
@@ -967,6 +968,8 @@
   <url><loc>https://beautifulcontext.com/c/yasuhiko-yoshikazu--niji-iro-no-trotsky/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/niji-iro-no-trotsky--historie/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://beautifulcontext.com/c/sobagome-jiru--grechka/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/bernhard-riemann/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://beautifulcontext.com/w/david-hilbert/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/saigo-takamori/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/edoardo-chiossone/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/rabindranath-tagore/</loc><lastmod>2027-01-02</lastmod></url>
@@ -1042,7 +1045,6 @@
   <url><loc>https://beautifulcontext.com/w/shibuya-scramble-crossing/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/idiot-dostoevsky/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/carl-friedrich-gauss/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://beautifulcontext.com/w/bernhard-riemann/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fujita-tsuguharu/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/fukuoka-art-museum/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://beautifulcontext.com/w/masakazu-tamura/</loc><lastmod>2027-01-01</lastmod></url>

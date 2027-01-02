@@ -5430,6 +5430,13 @@
       credit: 'エドアルド・キヨッソーネの画像／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Edoardo_Chiossone.jpg',
       summary: 'イタリア生まれの版画家・画家。1875年に来日し、紙幣や切手の印刷技術を伝えた。'
+    },
+    gDavidHilbert: {
+      title: 'ダフィット・ヒルベルト', type: '人物', year: '1862', creator: '数学者（1862–1943）',
+      slug: 'david-hilbert', order: 786, image: 'img/works/david-hilbert.jpg',
+      credit: 'ダフィット・ヒルベルトの画像／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:David_Hilbert_postcard_retusche.jpg',
+      summary: 'ドイツの数学者。積分方程式などの研究を通じてヒルベルト空間の基礎を築き、1900年には数学の23の問題を提示した。'
     }
   };
 
@@ -32273,6 +32280,34 @@
           '<p><strong>1883年、東京でイタリア人画家キヨッソーネは、会ったことのない西郷隆盛の肖像を描いた。写真も残らぬ人物の顔を、縁者らの助言から組み立てたのである。</strong></p>' +
           '<p>肖像の下部には「E. Chiossone, Tokio 1883」と記されている。鹿児島県立図書館によれば、顔の上部は弟の西郷従道、下部は従弟の大山巌を参考にした。依頼したのは、西郷の朋輩で縁者でもあった得能良介とされる。</p>' +
           '<p>キヨッソーネは1875年に来日し、大蔵省印刷局で紙幣や切手の製版に携わった。東京で作られた一枚の肖像は、本人を写した記録ではなく、周囲の記憶を版画家が像へまとめたものだった。後の西郷像の多くにも、この肖像が影響したという。</p>'
+      }
+    },
+
+    {
+      id: 'seed-bernhard-riemann--david-hilbert',
+      createdAt: '2027-01-02T05:11:31.712Z',
+      updatedAt: '2027-01-02T05:11:31.712Z',
+      a: W.gBernhardRiemann,
+      b: W.gDavidHilbert,
+      context: {
+        routeName: '原理の継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: 'ディリクレの原理',
+        score: [4, 3, 4, 4],
+        headline: '亡きリーマンの原理を\nヒルベルトが解き直す',
+        slug: 'bernhard-riemann--david-hilbert',
+        relation: 'ベルンハルト・リーマン ── ディリクレの原理 ── ダフィット・ヒルベルト',
+        leftStation: 'リーマン',
+        rightStation: 'ヒルベルト',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 0, color: '#3447c9' },
+        body:
+          '<p><strong>リーマンが複素解析で用いたディリクレの原理は、後にヒルベルトが問題を解き直し、数学的な展開へつないだ。</strong></p>' +
+          '<p>ディリクレの原理は、ある関数の値を境界で指定したとき、内部で条件を満たす関数を求める考え方である。リーマンはこれを複素解析の基礎づけに用いたが、19世紀には証明にギャップがあるとの批判があり、その正当性は疑われた。</p>' +
+          '<p>日本語版Wikipediaの記述によれば、1900年、ヒルベルトはこの原理の問題を解消した。その後、ヘルマン・ワイルがリーマン面を複素多様体として厳密に定義し、原理を直交射影の原理として再定式化したことで、リーマンの複素解析の業績は再評価されていく。二人は直接会っていない。残ったのは結論だけでなく、後の数学者が証明を補い、言い換えて受け継ぐための問いだった。</p>'
       }
     }
   ];

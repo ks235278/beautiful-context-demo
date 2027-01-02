@@ -22758,5 +22758,31 @@ window.BC_SOURCES = {
    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E9%9A%86%E7%9B%9B",
    "primary": false
   }
+ ],
+ "bernhard-riemann--david-hilbert": [
+  {
+   "title": "Riemann’s 1859 Manuscript",
+   "site": "Clay Mathematics Institute",
+   "url": "https://www.claymath.org/collections/riemanns-1859-manuscript/",
+   "primary": true
+  },
+  {
+   "title": "ベルンハルト・リーマン",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3",
+   "primary": false
+  },
+  {
+   "title": "David Hilbert (1862–1943) – Biography",
+   "site": "MacTutor History of Mathematics（セント・アンドルーズ大学）",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/",
+   "primary": true
+  },
+  {
+   "title": "ダフィット・ヒルベルト",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%BB%E3%83%92%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88",
+   "primary": false
+  }
  ]
 };
