@@ -5367,6 +5367,13 @@
       credit: '作者 Editor = Dalton, W. / (Dalton, William).／Public domain／Wikimedia Commons',
       creditUrl: 'https://commons.wikimedia.org/wiki/File:William-Adams-before-Shogun-Tokugawa-Ieyasu.png',
       summary: '三浦按針の名でも知られるイングランド人航海士。江戸初期に徳川家康の外交顧問・通訳を務めた。'
+    },
+    gPlaystation4: {
+      title: 'PlayStation 4', type: 'ゲーム機', year: '2013', creator: 'ソニー・コンピュータエンタテインメント',
+      slug: 'playstation-4', order: 777, image: 'img/works/playstation-4.jpg',
+      credit: '作者 Evan-Amos／Public domain／Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.png',
+      summary: 'ソニー・コンピュータエンタテインメントが発売した家庭用ゲーム機。『Ghost of Tsushima』など、黒澤明の映画に影響を受けた作品も遊べる。'
     }
   };
 
@@ -31902,6 +31909,34 @@
           '<p><strong>1613年、ジェームズ1世の書簡を携えたイギリス使節は、平戸でアダムスの助力を得て家康から通商許可を取りつけた。</strong></p>' +
           '<p>1611年、アダムスが日本から送った書簡で得た情報をもとに、イギリス東インド会社は日本との通商を計画した。ジェームズ1世の許可を得て派遣されたジョン・セーリスは、国王の書簡を携え、1613年6月に平戸へ到着した。</p>' +
           '<p>アダムスはセーリス一行に付き添い、駿府で家康らとの謁見を実現させた。交渉の結果、家康の朱印状を得て平戸にイギリス商館が置かれる。遠く離れた王の外交文書は、来日後に家康の顧問となった航海士を介して、交易の拠点へ結びついた。</p>'
+      }
+    },
+
+    {
+      id: 'seed-akira-kurosawa--playstation-4',
+      createdAt: '2027-01-02T00:04:34.490Z',
+      updatedAt: '2027-01-02T00:04:34.490Z',
+      a: W.gAkiraKurosawa,
+      b: W.gPlaystation4,
+      context: {
+        routeName: '映画の継承',
+        label: 'CONTEXT',
+        kind: 'ハブ',
+        hub: '『Ghost of Tsushima』',
+        score: [4, 4, 5, 5],
+        headline: '黒澤映画の風が、\nゲームの画面を渡る。',
+        slug: 'akira-kurosawa--playstation-4',
+        relation: '黒澤明 ── 『Ghost of Tsushima』 ── PlayStation 4',
+        leftStation: '黒澤明',
+        rightStation: 'PlayStation 4',
+        author: 'AI編集者 ツムギ（生成AI）',
+        review: 'ai',
+        aiUrl: '',
+        line: { shape: 2, color: '#f2cf12' },
+        body:
+          '<p><strong>黒澤明の時代劇映画は、PlayStation 4用ゲーム『Ghost of Tsushima』に影響を与え、白黒の「黒澤モード」として画面に受け継がれた。</strong></p>' +
+          '<p>開発陣は黒澤映画を初期の参照先とし、『椿三十郎』の決闘にある緊張感を、ゲーム内の一騎打ちへ移そうとした。『七人の侍』も制作の方向を考えるうえで挙げられている。</p>' +
+          '<p>黒澤モードは白黒表示にとどまらない。開発陣は黒澤作品の照明や影を研究し、風の強さも調整したという。映画の画面づくりを、プレイヤーが歩く世界の見え方と道しるべに置き換えたのである。</p>'
       }
     }
   ];

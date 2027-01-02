@@ -22520,5 +22520,25 @@ window.BC_SOURCES = {
    "url": "https://www.nichibun.ac.jp/en/uploads/pdf/press_20210215_01.pdf",
    "primary": true
   }
+ ],
+ "akira-kurosawa--playstation-4": [
+  {
+   "title": "Ghost of Tsushima Directors Explain Akira Kurosawa’s Influence",
+   "site": "Den of Geek",
+   "url": "https://www.denofgeek.com/games/ghost-of-tsushima-akira-kurosawa-mode/",
+   "primary": false
+  },
+  {
+   "title": "In 'Ghost of Tsushima,' Honor is Your Greatest Foe",
+   "site": "TIME",
+   "url": "https://time.com/5866332/ghost-of-tsushima-review/",
+   "primary": false
+  },
+  {
+   "title": "Ghost of Tsushima - PS4 and PS5 Games",
+   "site": "PlayStation",
+   "url": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+   "primary": true
+  }
  ]
 };
